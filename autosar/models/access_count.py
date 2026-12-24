@@ -17,14 +17,16 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class AccessCount:
     """
-    This meta-class provides one count value for a AbstractAccessPoint.
+    This meta-class provides one count value for a
+    [ARMetaClass{AbstractAccessPoint}].
 
     :ivar access_point_ref: AbstractAccessPoint for which the count
         value is applicable.
     :ivar value: This attribute represents the number of determined
         accesses
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        AccessCountSet.accessCount
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

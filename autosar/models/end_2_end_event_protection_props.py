@@ -56,7 +56,14 @@ class End2EndEventProtectionProps:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar data_ids:
+    :ivar data_ids: This represents a unique numerical identifier for
+        the referenced event or field notifier that is included in the
+        CRC calculation. Note: ID is used for protection against
+        masquerading. The details concerning the maximum number of
+        values (this information is specific for each E2E profile)
+        applicable for this attribute are controlled by a semantic
+        constraint that depends on the category of the
+        EndToEndProtection.
     :ivar data_length: Length of payload including E2E header in bits.
     :ivar data_update_period: This attribute describes the period in
         which the applications are assumed to process E2E-protected
@@ -272,17 +279,6 @@ class End2EndEventProtectionProps:
 
     @dataclass(kw_only=True)
     class DataIds:
-        """
-        :ivar data_id: This represents a unique numerical identifier for
-            the referenced event or field notifier that is included in
-            the CRC calculation. Note: ID is used for protection against
-            masquerading. The details concerning the maximum number of
-            values (this information is specific for each E2E profile)
-            applicable for this attribute are controlled by a semantic
-            constraint that depends on the category of the
-            EndToEndProtection.
-        """
-
         data_id: list[PositiveInteger] = field(
             default_factory=list,
             metadata={

@@ -79,7 +79,8 @@ class BswAsynchronousServerCallReturnsEvent:
         disabled.
     :ivar starts_on_event_ref: The entity which is started by the event.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswInternalBehavior.event
     :ivar event_source_ref: The call point to be used for retrieving the
         result.
     :ivar s: Checksum calculated by the user's tool environment for an

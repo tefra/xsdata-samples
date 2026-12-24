@@ -21,6 +21,7 @@ from .multilanguage_long_name import MultilanguageLongName
 from .nm_coordinator_role_enum import NmCoordinatorRoleEnum
 from .nm_ecu_subtypes_enum import NmEcuSubtypesEnum
 from .nm_pdu_subtypes_enum import NmPduSubtypesEnum
+from .nm_variant_enum import NmVariantEnum
 from .positive_integer import PositiveInteger
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
@@ -73,10 +74,11 @@ class FlexrayNmNode:
         in the NmCluster.
     :ivar nm_passive_mode_enabled: Enables support of the Passive Mode.
         The passive mode is configurable per channel.
+    :ivar nm_variant: Defines the functionality of Network Management.
     :ivar rx_nm_pdu_refs: receive NM Pdu.
     :ivar tx_nm_pdu_refs: transmit NM Pdu
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: NmCluster.nmNode
     :ivar nm_instance_id: The NM instance identifier is used for
         reporting of development errors to DET. It must be unique for
         each NM instance within one ECU.
@@ -227,6 +229,14 @@ class FlexrayNmNode:
         default=None,
         metadata={
             "name": "NM-PASSIVE-MODE-ENABLED",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    nm_variant: NmVariantEnum | None = field(
+        default=None,
+        metadata={
+            "name": "NM-VARIANT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

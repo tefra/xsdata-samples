@@ -1,0 +1,823 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:LONG-NAME>
+        <ns0:L-4 L="EN">AUTOSAR</ns0:L-4>
+      </ns0:LONG-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>AISpecification</ns0:SHORT-NAME>
+          <ns0:LONG-NAME>
+            <ns0:L-4 L="EN">AISpecification</ns0:L-4>
+          </ns0:LONG-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>LifeCycleInfoSets</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:REFERENCE-BASES>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>DataConstrs</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/DataConstrs_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+              </ns0:REFERENCE-BASES>
+              <ns0:ELEMENTS>
+                <ns0:LIFE-CYCLE-INFO-SET>
+                  <ns0:SHORT-NAME>DataConstrObslt</ns0:SHORT-NAME>
+                  <ns0:DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:DEFAULT-LC-STATE-REF>
+                  <ns0:LIFE-CYCLE-INFOS>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">AckSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">AckSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">AlrmSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">AlrmSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">AvlSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">AvlSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">CalSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">CalSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">CrashSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">CrashSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">CrsCtrlAndAccSwtSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">CrsCtrlAndAccSwtSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">CtrlSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">CtrlSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">DetnSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">DetnSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevErrSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevErrSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevErrSts2</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevErrSt2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevErrSts3</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevErrSt3</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevErrSts4</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevErrSt4</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevSts4</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevSt4</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevSts5</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevSt5</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevSts6</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevSt6</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevSts7</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">DevSt7</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">DoorHndlSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">DoorHndlSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">DoorSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">DoorSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">EgyMngtSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">EgyMngtSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">EpbBtnCtrlSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">EpbBtnCtrlSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">ImobSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">ImobSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">ImpctSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">ImpctSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">IndcrSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">IndcrSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">KeyInsertSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">KeyInsertSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">KeySts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">KeySt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">LockSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">LockSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">LockSts2</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">LockSt2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">LockStsOfSteerCol1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">LockStOfSteerCol1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">MoveSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">MoveSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">ObstclDstInPrkgSegSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">ObstclDstInPrkgSegSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">OperModSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">OperModSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">OutdBriSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">OutdBriSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">OvrdnSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">OvrdnSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">ProfPenSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">ProfPenSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">ReqSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">ReqSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">ReqSts2</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">ReqSt2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">RoadSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">RoadSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">StabrSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">StabrSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">StsOfObjMeasd1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">StOfObjMeasd1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">TSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">TSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">TirePMonWarnSts1</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">TirePMonWarnSt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">TirePMonWarnSts2</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">TirePMonWarnSt2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">TirePMonWarnSts3</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Change of shortname</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">TirePMonWarnSt3</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">A8</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.1.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">changed specification</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">A13</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">A9</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.1.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">changed specification</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">A14</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">WhlRotlDirStd1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">WhlRotlDirMeasd1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">RngUnlimd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">PtTqCluMaxFastIntvModTyp1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">TrsmTqReqMaxMinTyp1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.2.2</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">PtIntvModTqCluFastReqTyp1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">PtTqCluMaxFastIntvModTyp1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:REMARK>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">range extended</ns0:L-1>
+                        </ns0:P>
+                      </ns0:REMARK>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">PtIntvModTqCluFastReqTyp1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">TrsmTqReqTyp2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">TrsmTqReqTyp1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">TrsmTqReqTyp2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">Tq16</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">Tq5</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">T7</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">N2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">TrsmPwrSt1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">EnagSt1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">GearSt1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">TrsmPwrStCtrl1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.5.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">Tq5</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">TrsmIntvModReqForTqCluReqForShiftIntvTyp1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.5.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">PtIntvModTqCluFastReqTyp1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.5.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="DataConstrs" DEST="DATA-CONSTR">TrsmIntvModReqForTqCluReqForShiftIntvTyp1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="DataConstrs" DEST="DATA-CONSTR">EngRunngDir1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.3.1</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                  </ns0:LIFE-CYCLE-INFOS>
+                  <ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF DEST="LIFE-CYCLE-STATE-DEFINITION-GROUP">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates</ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF>
+                </ns0:LIFE-CYCLE-INFO-SET>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

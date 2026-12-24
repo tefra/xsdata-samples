@@ -53,7 +53,7 @@ class SwGenericAxisParamType:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar data_constr_ref: This refernce denoted data constraints
+    :ivar data_constr_ref: This reference denoted data constraints
         applicable to the generic axis parameter.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

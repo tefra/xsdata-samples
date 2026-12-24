@@ -58,9 +58,12 @@ class RecoveryNotificationToPPortPrototypeMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar process_ref: Reference to the process which represents the
-        State Management instance that the revovery notification shall
+        State Management instance that the recovery notification shall
         be applied to.
     :ivar recovery_action_iref: This reference identifies the
         PortPrototype to be addressed as part of a PHM recovery.

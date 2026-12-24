@@ -54,7 +54,7 @@ class BuildActionEnvironment:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -65,9 +65,13 @@ class BuildActionEnvironment:
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
     :ivar sdgs: This represents a general data structure  intended to
-        denote parameters for the BuildActionEnvironment.
+        denote parameters for the BuildActionEnvironment. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BuildActionManifest.buildActionEnvironment
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

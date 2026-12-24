@@ -57,7 +57,10 @@ class McGroup:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar sub_group_refs: A sub-group that is seen as part of the
         enclosing group.
     :ivar ref_calprm_set: Refers to the set of adjustable data (=

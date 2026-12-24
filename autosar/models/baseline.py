@@ -22,8 +22,13 @@ class Baseline:
     this Data Exchange Point refer to specification elements that are part
     of this specification baseline.
 
-    :ivar standard_revisions:
-    :ivar custom_specification_refs: Reference tof custom specifications
+    :ivar standard_revisions: Specifies a combination of revisions of
+        AUTOSAR standards that are used as the specification baseline of
+        this Data Exchange Point. All standard specification elements
+        that are referenced by this Profile of Data Exchange Point have
+        to be part of specifications that belong to the defined AUTOSAR
+        standards.
+    :ivar custom_specification_refs: Reference to custom specifications
         that extend this baseline,
     :ivar custom_sdg_def_refs: Reference to custom SdgDefs that extend
         the data format of this baseline,
@@ -84,15 +89,6 @@ class Baseline:
 
     @dataclass(kw_only=True)
     class StandardRevisions:
-        """
-        :ivar standard_revision: Specifies a combination of revisions of
-            AUTOSAR standards that are used as the specification
-            baseline of this Data Exchange Point. All standard
-            specification elements that are referenced by this Profile
-            of Data Exchange Point have to be part of specifications
-            that belong to the defined AUTOSAR standards.
-        """
-
         standard_revision: list[String] = field(
             default_factory=list,
             metadata={

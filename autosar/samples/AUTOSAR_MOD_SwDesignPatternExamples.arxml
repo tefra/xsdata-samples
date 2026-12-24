@@ -1,0 +1,985 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00054.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <LONG-NAME>
+        <L-4 L="EN">AUTOSAR</L-4>
+      </LONG-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>AISpecification</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>SwComponentTypes_Example</SHORT-NAME>
+              <CATEGORY>EXAMPLE</CATEGORY>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>SwDesignPatterns</SHORT-NAME>
+                  <CATEGORY>EXAMPLE</CATEGORY>
+                  <AR-PACKAGES>
+                    <AR-PACKAGE>
+                      <SHORT-NAME>SnsrActrAbstraction</SHORT-NAME>
+                      <CATEGORY>EXAMPLE</CATEGORY>
+                      <ELEMENTS>
+                        <COMPOSITION-SW-COMPONENT-TYPE>
+                          <SHORT-NAME>Actr</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Actuator without Feedback</L-4>
+                          </LONG-NAME>
+                          <DESC>
+                            <L-2 L="EN">Design pattern of components for a typical  device without feedback</L-2>
+                          </DESC>
+                          <PORTS>
+                            <R-PORT-PROTOTYPE>
+                              <SHORT-NAME>Reqd</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requested Setpoint</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Requested physical actuator setpoint</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Final requested physical actuator setpoint. Typically expressed as percentage but could also be expressed e.g. as factor.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Reqd</REQUIRED-INTERFACE-TREF>
+                            </R-PORT-PROTOTYPE>
+                            <P-PORT-PROTOTYPE>
+                              <SHORT-NAME>Consold</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Consolidated Physical Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Consolidated physical value, either a measured value or a modeled value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Consolidated physical value, either a measured value (Measd) or a modeled value (Estimd). Final filtered and offset corrected consolidated actuator value/physical sensor value. Virtual physical sensor value/fused sensor value that comes as close as possible to the technical signal. In case of inability to provide a physical sensor value (e.g. failure, implausibility or other reasons) a substitute value/default value or a frozen value is provided.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Consold</PROVIDED-INTERFACE-TREF>
+                            </P-PORT-PROTOTYPE>
+                            <P-PORT-PROTOTYPE>
+                              <SHORT-NAME>Cpby</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Capability</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Dynamic instant capability</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Provides the dynamic instant capability typically based on output limitation but could also contain the limitation on rate of change of the consolidated value. It is expressed as percentage.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Cpby</PROVIDED-INTERFACE-TREF>
+                            </P-PORT-PROTOTYPE>
+                          </PORTS>
+                          <COMPONENTS>
+                            <SW-COMPONENT-PROTOTYPE>
+                              <SHORT-NAME>DevCoorrVirt</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Virtual Device Coordinator</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Virtual device is an abstraction of the physical representation of the actuator.</L-2>
+                              </DESC>
+                              <TYPE-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevCoorrVirt</TYPE-TREF>
+                            </SW-COMPONENT-PROTOTYPE>
+                            <SW-COMPONENT-PROTOTYPE>
+                              <SHORT-NAME>DevDrvrActr</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Actuator Device Driver</L-4>
+                              </LONG-NAME>
+                              <TYPE-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr</TYPE-TREF>
+                            </SW-COMPONENT-PROTOTYPE>
+                            <SW-COMPONENT-PROTOTYPE>
+                              <SHORT-NAME>DrvrActrElec</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Electrical Actuator Driver</L-4>
+                              </LONG-NAME>
+                              <TYPE-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DrvrActrElec</TYPE-TREF>
+                            </SW-COMPONENT-PROTOTYPE>
+                            <SW-COMPONENT-PROTOTYPE>
+                              <SHORT-NAME>DevSnsrVirt</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Virtual Sensor Device Driver</L-4>
+                              </LONG-NAME>
+                              <TYPE-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt</TYPE-TREF>
+                            </SW-COMPONENT-PROTOTYPE>
+                          </COMPONENTS>
+                          <CONNECTORS>
+                            <DELEGATION-SW-CONNECTOR>
+                              <SHORT-NAME>ReqdToReqdOfDevCoorrVirt</SHORT-NAME>
+                              <INNER-PORT-IREF>
+                                <R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevCoorrVirt</CONTEXT-COMPONENT-REF>
+                                  <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevCoorrVirt/Reqd</TARGET-R-PORT-REF>
+                                </R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </INNER-PORT-IREF>
+                              <OUTER-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/Reqd</OUTER-PORT-REF>
+                            </DELEGATION-SW-CONNECTOR>
+                            <DELEGATION-SW-CONNECTOR>
+                              <SHORT-NAME>CpbyToCpbyOfDevDrvrActr</SHORT-NAME>
+                              <INNER-PORT-IREF>
+                                <P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevDrvrActr</CONTEXT-COMPONENT-REF>
+                                  <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr/Cpby</TARGET-P-PORT-REF>
+                                </P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </INNER-PORT-IREF>
+                              <OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/Cpby</OUTER-PORT-REF>
+                            </DELEGATION-SW-CONNECTOR>
+                            <DELEGATION-SW-CONNECTOR>
+                              <SHORT-NAME>ConsoldToConsoldOfDevSnsrVirt</SHORT-NAME>
+                              <INNER-PORT-IREF>
+                                <P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevSnsrVirt</CONTEXT-COMPONENT-REF>
+                                  <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Consold</TARGET-P-PORT-REF>
+                                </P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </INNER-PORT-IREF>
+                              <OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/Consold</OUTER-PORT-REF>
+                            </DELEGATION-SW-CONNECTOR>
+                            <ASSEMBLY-SW-CONNECTOR>
+                              <SHORT-NAME>SpOfDevCoorrVirtToSpOfDevDrvrActr</SHORT-NAME>
+                              <PROVIDER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevCoorrVirt</CONTEXT-COMPONENT-REF>
+                                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevCoorrVirt/Sp</TARGET-P-PORT-REF>
+                              </PROVIDER-IREF>
+                              <REQUESTER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevDrvrActr</CONTEXT-COMPONENT-REF>
+                                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr/Sp</TARGET-R-PORT-REF>
+                              </REQUESTER-IREF>
+                            </ASSEMBLY-SW-CONNECTOR>
+                            <ASSEMBLY-SW-CONNECTOR>
+                              <SHORT-NAME>OutpOfDevDrvrActrToOutpOfDrvrActrElec</SHORT-NAME>
+                              <PROVIDER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevDrvrActr</CONTEXT-COMPONENT-REF>
+                                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr/Outp</TARGET-P-PORT-REF>
+                              </PROVIDER-IREF>
+                              <REQUESTER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DrvrActrElec</CONTEXT-COMPONENT-REF>
+                                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DrvrActrElec/Outp</TARGET-R-PORT-REF>
+                              </REQUESTER-IREF>
+                            </ASSEMBLY-SW-CONNECTOR>
+                            <ASSEMBLY-SW-CONNECTOR>
+                              <SHORT-NAME>SpOfDevCoorrVirtToMeasdOfDevSnsrVirt</SHORT-NAME>
+                              <PROVIDER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevCoorrVirt</CONTEXT-COMPONENT-REF>
+                                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevCoorrVirt/Sp</TARGET-P-PORT-REF>
+                              </PROVIDER-IREF>
+                              <REQUESTER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevSnsrVirt</CONTEXT-COMPONENT-REF>
+                                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Measd</TARGET-R-PORT-REF>
+                              </REQUESTER-IREF>
+                            </ASSEMBLY-SW-CONNECTOR>
+                          </CONNECTORS>
+                        </COMPOSITION-SW-COMPONENT-TYPE>
+                        <COMPOSITION-SW-COMPONENT-TYPE>
+                          <SHORT-NAME>ActrWithFb</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Actuator with Feedback</L-4>
+                          </LONG-NAME>
+                          <DESC>
+                            <L-2 L="EN">Design pattern of components for a typical closed loop controlled device with (position) feedback</L-2>
+                          </DESC>
+                          <PORTS>
+                            <R-PORT-PROTOTYPE>
+                              <SHORT-NAME>Reqd</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requested Setpoint</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Requested physical actuator setpoint</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Requested physical actuator setpoint. Typically expressed as percentage but could also be expressed e.g. as factor.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Reqd</REQUIRED-INTERFACE-TREF>
+                            </R-PORT-PROTOTYPE>
+                            <P-PORT-PROTOTYPE>
+                              <SHORT-NAME>Consold</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Consolidated physical value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Consolidated physical value, either a measured value or a modeled value.</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Consolidated physical value, either a measured value (Measd) or a modeled value (Estimd). Final filtered and offset corrected consolidated actuator value/physical sensor value. Virtual physical sensor value/fused sensor value that comes as close as possible to the technical signal. In case of inability to provide a physical sensor value (e.g. failure, implausibility or other reasons) a substitute value/default value or a frozen value is provided.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Consold</PROVIDED-INTERFACE-TREF>
+                            </P-PORT-PROTOTYPE>
+                            <P-PORT-PROTOTYPE>
+                              <SHORT-NAME>Cpby</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Capability</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Dynamic instant capability</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Provides the dynamic instant capability typically based on output limitation but could also contain the limitation on rate of change of the consolidated value. It is expressed as percentage.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Cpby</PROVIDED-INTERFACE-TREF>
+                            </P-PORT-PROTOTYPE>
+                            <R-PORT-PROTOTYPE>
+                              <SHORT-NAME>Estimd</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Estimated Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Modeled physical sensor value or standard sensor value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Modelled value physical sensor value/standard sensor value. Can be used as a replacement for final filtered and offset corrected physical sensor value. The interface is optional.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Estimd</REQUIRED-INTERFACE-TREF>
+                            </R-PORT-PROTOTYPE>
+                          </PORTS>
+                          <COMPONENTS>
+                            <SW-COMPONENT-PROTOTYPE>
+                              <SHORT-NAME>DevCoorrVirt</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Virtual Device Coordinator</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Virtual device is an abstraction of the physical representation of the actuator.</L-2>
+                              </DESC>
+                              <TYPE-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevCoorrVirt</TYPE-TREF>
+                            </SW-COMPONENT-PROTOTYPE>
+                            <SW-COMPONENT-PROTOTYPE>
+                              <SHORT-NAME>DevDrvrActr</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Actuator Device Driver</L-4>
+                              </LONG-NAME>
+                              <TYPE-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr</TYPE-TREF>
+                            </SW-COMPONENT-PROTOTYPE>
+                            <SW-COMPONENT-PROTOTYPE>
+                              <SHORT-NAME>DrvrActrElec</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Electrical Actuator Driver</L-4>
+                              </LONG-NAME>
+                              <TYPE-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DrvrActrElec</TYPE-TREF>
+                            </SW-COMPONENT-PROTOTYPE>
+                            <SW-COMPONENT-PROTOTYPE>
+                              <SHORT-NAME>DevSnsrVirt</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Virtual Device Driver</L-4>
+                              </LONG-NAME>
+                              <TYPE-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt</TYPE-TREF>
+                            </SW-COMPONENT-PROTOTYPE>
+                            <SW-COMPONENT-PROTOTYPE>
+                              <SHORT-NAME>DevDrvrSnsr</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Sensor Device Driver</L-4>
+                              </LONG-NAME>
+                              <TYPE-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr</TYPE-TREF>
+                            </SW-COMPONENT-PROTOTYPE>
+                            <SW-COMPONENT-PROTOTYPE>
+                              <SHORT-NAME>DrvrSnsrElec</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Electrical Sensor Driver</L-4>
+                              </LONG-NAME>
+                              <TYPE-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DrvrSnsrElec</TYPE-TREF>
+                            </SW-COMPONENT-PROTOTYPE>
+                          </COMPONENTS>
+                          <CONNECTORS>
+                            <DELEGATION-SW-CONNECTOR>
+                              <SHORT-NAME>ReqdToReqdOfDevCoorrVirt</SHORT-NAME>
+                              <INNER-PORT-IREF>
+                                <R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevCoorrVirt</CONTEXT-COMPONENT-REF>
+                                  <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevCoorrVirt/Reqd</TARGET-R-PORT-REF>
+                                </R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </INNER-PORT-IREF>
+                              <OUTER-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Reqd</OUTER-PORT-REF>
+                            </DELEGATION-SW-CONNECTOR>
+                            <DELEGATION-SW-CONNECTOR>
+                              <SHORT-NAME>EstimdToEstimdOfDevSnsrVirt</SHORT-NAME>
+                              <INNER-PORT-IREF>
+                                <R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevSnsrVirt</CONTEXT-COMPONENT-REF>
+                                  <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Estimd</TARGET-R-PORT-REF>
+                                </R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </INNER-PORT-IREF>
+                              <OUTER-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Estimd</OUTER-PORT-REF>
+                            </DELEGATION-SW-CONNECTOR>
+                            <DELEGATION-SW-CONNECTOR>
+                              <SHORT-NAME>CpbyToCpbyOfDevDrvrActr</SHORT-NAME>
+                              <INNER-PORT-IREF>
+                                <P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevDrvrActr</CONTEXT-COMPONENT-REF>
+                                  <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr/Cpby</TARGET-P-PORT-REF>
+                                </P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </INNER-PORT-IREF>
+                              <OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Cpby</OUTER-PORT-REF>
+                            </DELEGATION-SW-CONNECTOR>
+                            <DELEGATION-SW-CONNECTOR>
+                              <SHORT-NAME>ConsoldToConsoldOfDevSnsrVirt</SHORT-NAME>
+                              <INNER-PORT-IREF>
+                                <P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevSnsrVirt</CONTEXT-COMPONENT-REF>
+                                  <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Consold</TARGET-P-PORT-REF>
+                                </P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </INNER-PORT-IREF>
+                              <OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Consold</OUTER-PORT-REF>
+                            </DELEGATION-SW-CONNECTOR>
+                            <ASSEMBLY-SW-CONNECTOR>
+                              <SHORT-NAME>SpOfDevCoorrVirtToSpOfDevDrvrActr</SHORT-NAME>
+                              <PROVIDER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevCoorrVirt</CONTEXT-COMPONENT-REF>
+                                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevCoorrVirt/Sp</TARGET-P-PORT-REF>
+                              </PROVIDER-IREF>
+                              <REQUESTER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevDrvrActr</CONTEXT-COMPONENT-REF>
+                                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr/Sp</TARGET-R-PORT-REF>
+                              </REQUESTER-IREF>
+                            </ASSEMBLY-SW-CONNECTOR>
+                            <ASSEMBLY-SW-CONNECTOR>
+                              <SHORT-NAME>OutpOfDevDrvrActrToOutpOfDrvrActrElec</SHORT-NAME>
+                              <PROVIDER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevDrvrActr</CONTEXT-COMPONENT-REF>
+                                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr/Outp</TARGET-P-PORT-REF>
+                              </PROVIDER-IREF>
+                              <REQUESTER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DrvrActrElec</CONTEXT-COMPONENT-REF>
+                                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DrvrActrElec/Outp</TARGET-R-PORT-REF>
+                              </REQUESTER-IREF>
+                            </ASSEMBLY-SW-CONNECTOR>
+                            <ASSEMBLY-SW-CONNECTOR>
+                              <SHORT-NAME>ConsoldOfDevSnsrVirtToConsoldOfDevDrvrActr</SHORT-NAME>
+                              <PROVIDER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevSnsrVirt</CONTEXT-COMPONENT-REF>
+                                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Consold</TARGET-P-PORT-REF>
+                              </PROVIDER-IREF>
+                              <REQUESTER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevDrvrActr</CONTEXT-COMPONENT-REF>
+                                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr/Consold</TARGET-R-PORT-REF>
+                              </REQUESTER-IREF>
+                            </ASSEMBLY-SW-CONNECTOR>
+                            <ASSEMBLY-SW-CONNECTOR>
+                              <SHORT-NAME>MeasdOfDevDrvrSnsrToMeasdOfDevSnsrVirt</SHORT-NAME>
+                              <PROVIDER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevDrvrSnsr</CONTEXT-COMPONENT-REF>
+                                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr/Measd</TARGET-P-PORT-REF>
+                              </PROVIDER-IREF>
+                              <REQUESTER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevSnsrVirt</CONTEXT-COMPONENT-REF>
+                                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Measd</TARGET-R-PORT-REF>
+                              </REQUESTER-IREF>
+                            </ASSEMBLY-SW-CONNECTOR>
+                            <ASSEMBLY-SW-CONNECTOR>
+                              <SHORT-NAME>RawOfDevDrvrSnsrToRawOfDevSnsrVirt</SHORT-NAME>
+                              <PROVIDER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevDrvrSnsr</CONTEXT-COMPONENT-REF>
+                                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr/Raw</TARGET-P-PORT-REF>
+                              </PROVIDER-IREF>
+                              <REQUESTER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevSnsrVirt</CONTEXT-COMPONENT-REF>
+                                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Raw</TARGET-R-PORT-REF>
+                              </REQUESTER-IREF>
+                            </ASSEMBLY-SW-CONNECTOR>
+                            <ASSEMBLY-SW-CONNECTOR>
+                              <SHORT-NAME>ElecRawOfDrvrSnsrElecToElecRawOfDevDrvrSnsr</SHORT-NAME>
+                              <PROVIDER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DrvrSnsrElec</CONTEXT-COMPONENT-REF>
+                                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DrvrSnsrElec/ElecRaw</TARGET-P-PORT-REF>
+                              </PROVIDER-IREF>
+                              <REQUESTER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevDrvrSnsr</CONTEXT-COMPONENT-REF>
+                                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr/ElecRaw</TARGET-R-PORT-REF>
+                              </REQUESTER-IREF>
+                            </ASSEMBLY-SW-CONNECTOR>
+                          </CONNECTORS>
+                        </COMPOSITION-SW-COMPONENT-TYPE>
+                        <COMPOSITION-SW-COMPONENT-TYPE>
+                          <SHORT-NAME>DevCoorrVirt</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Virtual Device Coordinator</L-4>
+                          </LONG-NAME>
+                          <DESC>
+                            <L-2 L="EN">Virtual device is an abstraction of the physical representation of the actuator.</L-2>
+                          </DESC>
+                          <PORTS>
+                            <P-PORT-PROTOTYPE>
+                              <SHORT-NAME>Sp</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Setpoint Value&#13;
+</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Final actuator setpoint</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Final actuator setpoint. Typically expressed as percentage.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Sp</PROVIDED-INTERFACE-TREF>
+                            </P-PORT-PROTOTYPE>
+                            <R-PORT-PROTOTYPE>
+                              <SHORT-NAME>Reqd</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requested Setpoint</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Requested physical actuator setpoint</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Requested physical actuator setpoint. Typically expressed as percentage but could also be expressed e.g. as factor.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Reqd</REQUIRED-INTERFACE-TREF>
+                            </R-PORT-PROTOTYPE>
+                          </PORTS>
+                        </COMPOSITION-SW-COMPONENT-TYPE>
+                        <COMPOSITION-SW-COMPONENT-TYPE>
+                          <SHORT-NAME>DevDrvrActr</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Actuator Device Driver</L-4>
+                          </LONG-NAME>
+                          <PORTS>
+                            <P-PORT-PROTOTYPE>
+                              <SHORT-NAME>Outp</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Output Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Final controller output</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Final controller output (closed loop or open loop). It includes the necessary control actions to reach the requested setpoint in the given system conditions. For example for realizing the requested actuator position a pre-control impulse to overcome the static friction is needed. In case of a smart actuator the output value might add a dedicated initialization duty cycle to wakeup the actuator. Typically expressed as percentage.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Outp</PROVIDED-INTERFACE-TREF>
+                            </P-PORT-PROTOTYPE>
+                            <P-PORT-PROTOTYPE>
+                              <SHORT-NAME>Cpby</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Capability</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Dynamic instant capability</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Provides the dynamic instant capability typically based on output limitation but could also contain the limitation on rate of change of the consolidated value. It is expressed as percentage.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Cpby</PROVIDED-INTERFACE-TREF>
+                            </P-PORT-PROTOTYPE>
+                            <R-PORT-PROTOTYPE>
+                              <SHORT-NAME>Sp</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Setpoint Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Final actuator setpoint</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Final actuator setpoint. Typically expressed as percentage.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Sp</REQUIRED-INTERFACE-TREF>
+                            </R-PORT-PROTOTYPE>
+                            <R-PORT-PROTOTYPE>
+                              <SHORT-NAME>Consold</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Consolidated Physical Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Consolidated physical value, either a measured value or a modeled value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Consolidated physical value, either a measured value (Measd) or a modeled value (Estimd). Final filtered and offset corrected consolidated actuator value/physical sensor value. Virtual physical sensor value/fused sensor value that comes as close as possible to the technical signal. In case of inability to provide a physical sensor value (e.g. failure, implausibility or other reasons) a substitute value/default value or a frozen value is provided.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Consold</REQUIRED-INTERFACE-TREF>
+                            </R-PORT-PROTOTYPE>
+                          </PORTS>
+                        </COMPOSITION-SW-COMPONENT-TYPE>
+                        <COMPOSITION-SW-COMPONENT-TYPE>
+                          <SHORT-NAME>DevDrvrSnsr</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Sensor Device Driver</L-4>
+                          </LONG-NAME>
+                          <PORTS>
+                            <R-PORT-PROTOTYPE>
+                              <SHORT-NAME>ElecRaw</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Electrical Raw Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Electrical raw sensor value as provided by the ECU Abstraction</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Electrical raw sensor value as provided by the ECU Abstraction. Typically this value is unfiltered. However, there are for example smart components doing some filtering themselves. This signal can only be represented in voltage, current, (period) time, binary value, frequency, duty cycle.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/ElecRaw1</REQUIRED-INTERFACE-TREF>
+                            </R-PORT-PROTOTYPE>
+                            <P-PORT-PROTOTYPE>
+                              <SHORT-NAME>Measd</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Measured Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Final filtered and offset corrected physical sensor value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Final filtered and offset corrected physical sensor value. Physical sensor value/standard sensor value. The physical sensor value is the linearized/filtered physical raw/base sensor value including offset. At this step a (significant) phase-shift could be possible.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Measd</PROVIDED-INTERFACE-TREF>
+                            </P-PORT-PROTOTYPE>
+                            <P-PORT-PROTOTYPE>
+                              <SHORT-NAME>Raw</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Raw Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Physical raw sensor value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Physical raw/base sensor value. Simple conversion of basic filtered electrical (ElecBascFild) to physical value.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Raw</PROVIDED-INTERFACE-TREF>
+                            </P-PORT-PROTOTYPE>
+                          </PORTS>
+                        </COMPOSITION-SW-COMPONENT-TYPE>
+                        <COMPOSITION-SW-COMPONENT-TYPE>
+                          <SHORT-NAME>DevSnsrVirt</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Virtual Sensor Device Driver</L-4>
+                          </LONG-NAME>
+                          <PORTS>
+                            <R-PORT-PROTOTYPE>
+                              <SHORT-NAME>Estimd</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Estimated Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Modeled physical sensor value or standard sensor value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Modelled value physical sensor value/standard sensor value. Can be used as a replacement for final filtered and offset corrected physical sensor value. The interface is optional.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Estimd</REQUIRED-INTERFACE-TREF>
+                            </R-PORT-PROTOTYPE>
+                            <R-PORT-PROTOTYPE>
+                              <SHORT-NAME>Measd</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Measured Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Final filtered and offset corrected physical sensor value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Final filtered and offset corrected physical sensor value. Physical sensor value/standard sensor value. The physical sensor value is the linearized/filtered physical raw/base sensor value including offset. At this step a (significant) phase-shift could be possible.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Measd</REQUIRED-INTERFACE-TREF>
+                            </R-PORT-PROTOTYPE>
+                            <R-PORT-PROTOTYPE>
+                              <SHORT-NAME>Raw</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Raw Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Physical raw sensor value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Physical raw/base sensor value. Simple conversion of basic filtered electrical (ElecBascFild) to physical value.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Raw</REQUIRED-INTERFACE-TREF>
+                            </R-PORT-PROTOTYPE>
+                            <P-PORT-PROTOTYPE>
+                              <SHORT-NAME>Consold</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Consolidated Physical Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Consolidated physical value, either a measured value or a modeled value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Consolidated physical value, either a measured value (Measd) or a modeled value (Estimd). Final filtered and offset corrected consolidated actuator value/physical sensor value. Virtual physical sensor value/fused sensor value that comes as close as possible to the technical signal. In case of inability to provide a physical sensor value (e.g. failure, implausibility or other reasons) a substitute value/default value or a frozen value is provided.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Consold</PROVIDED-INTERFACE-TREF>
+                            </P-PORT-PROTOTYPE>
+                          </PORTS>
+                        </COMPOSITION-SW-COMPONENT-TYPE>
+                        <COMPOSITION-SW-COMPONENT-TYPE>
+                          <SHORT-NAME>DrvrActrElec</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Electrical Actuator Driver</L-4>
+                          </LONG-NAME>
+                          <PORTS>
+                            <R-PORT-PROTOTYPE>
+                              <SHORT-NAME>Outp</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Output Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Final controller output</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Final controller output (closed loop or open loop). It includes the necessary control actions to reach the requested setpoint in the given system conditions. For example for realizing the requested actuator position a pre-control impulse to overcome the static friction is needed. In case of a smart actuator the output value might add a dedicated initialization duty cycle to wakeup the actuator. Typically expressed as percentage.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Outp</REQUIRED-INTERFACE-TREF>
+                            </R-PORT-PROTOTYPE>
+                          </PORTS>
+                        </COMPOSITION-SW-COMPONENT-TYPE>
+                        <COMPOSITION-SW-COMPONENT-TYPE>
+                          <SHORT-NAME>DrvrSnsrElec</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Electrical Sensor Driver</L-4>
+                          </LONG-NAME>
+                          <PORTS>
+                            <P-PORT-PROTOTYPE>
+                              <SHORT-NAME>ElecRaw</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Electrical Raw Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Electrical raw sensor value as provided by the ECU Abstraction</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Electrical raw sensor value as provided by the ECU Abstraction. Typically this value is unfiltered. However, there are for example smart components doing some filtering themselves. This signal can only be represented in voltage, current, (period) time, binary value, frequency, duty cycle.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/ElecRaw1</PROVIDED-INTERFACE-TREF>
+                            </P-PORT-PROTOTYPE>
+                            <P-PORT-PROTOTYPE>
+                              <SHORT-NAME>ElecBascFild</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Electrical Basic Filtered Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Basic filtered electrical raw sensor value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Basic filtered electrical raw sensor value (e.g. maximum allowed phase shift is one scheduling raster or maximum 360 degree crankshaft rotation if exhaust gas pulsation dependent). Electrical representation of a technical signal. This signal can only be represented in voltage, current, (period) time, binary value, frequency, duty cycle.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/ElecBascFild1</PROVIDED-INTERFACE-TREF>
+                            </P-PORT-PROTOTYPE>
+                          </PORTS>
+                        </COMPOSITION-SW-COMPONENT-TYPE>
+                        <COMPOSITION-SW-COMPONENT-TYPE>
+                          <SHORT-NAME>Snsr</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Sensor</L-4>
+                          </LONG-NAME>
+                          <DESC>
+                            <L-2 L="EN">Design pattern of components for a typical  device</L-2>
+                          </DESC>
+                          <PORTS>
+                            <P-PORT-PROTOTYPE>
+                              <SHORT-NAME>Consold</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Consolidated Physical Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Consolidated physical value, either a measured value or a modeled value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Consolidated physical value, either a measured value (Measd) or a modeled value (Estimd). Final filtered and offset corrected consolidated actuator value/physical sensor value. Virtual physical sensor value/fused sensor value that comes as close as possible to the technical signal. In case of inability to provide a physical sensor value (e.g. failure, implausibility or other reasons) a substitute value/default value or a frozen value is provided.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Consold</PROVIDED-INTERFACE-TREF>
+                            </P-PORT-PROTOTYPE>
+                            <R-PORT-PROTOTYPE>
+                              <SHORT-NAME>Estimd</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Estimated Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Modeled physical sensor value or standard sensor value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Modelled value physical sensor value/standard sensor value. Can be used as a replacement for final filtered and offset corrected physical sensor value. The interface is optional.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Estimd</REQUIRED-INTERFACE-TREF>
+                            </R-PORT-PROTOTYPE>
+                          </PORTS>
+                          <COMPONENTS>
+                            <SW-COMPONENT-PROTOTYPE>
+                              <SHORT-NAME>DevSnsrVirt</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Virtual Sensor Device Driver</L-4>
+                              </LONG-NAME>
+                              <TYPE-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt</TYPE-TREF>
+                            </SW-COMPONENT-PROTOTYPE>
+                            <SW-COMPONENT-PROTOTYPE>
+                              <SHORT-NAME>DevDrvrSnsr</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Sensor Device Driver</L-4>
+                              </LONG-NAME>
+                              <TYPE-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr</TYPE-TREF>
+                            </SW-COMPONENT-PROTOTYPE>
+                            <SW-COMPONENT-PROTOTYPE>
+                              <SHORT-NAME>DrvrSnsrElec</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Electrical Sensor Driver</L-4>
+                              </LONG-NAME>
+                              <TYPE-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DrvrSnsrElec</TYPE-TREF>
+                            </SW-COMPONENT-PROTOTYPE>
+                          </COMPONENTS>
+                          <CONNECTORS>
+                            <DELEGATION-SW-CONNECTOR>
+                              <SHORT-NAME>EstimdToEstimdOfDevSnsrVirt</SHORT-NAME>
+                              <INNER-PORT-IREF>
+                                <R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DevSnsrVirt</CONTEXT-COMPONENT-REF>
+                                  <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Estimd</TARGET-R-PORT-REF>
+                                </R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </INNER-PORT-IREF>
+                              <OUTER-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/Estimd</OUTER-PORT-REF>
+                            </DELEGATION-SW-CONNECTOR>
+                            <DELEGATION-SW-CONNECTOR>
+                              <SHORT-NAME>ConsoldToConsoldOfDevSnsrVirt</SHORT-NAME>
+                              <INNER-PORT-IREF>
+                                <P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DevSnsrVirt</CONTEXT-COMPONENT-REF>
+                                  <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Consold</TARGET-P-PORT-REF>
+                                </P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </INNER-PORT-IREF>
+                              <OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/Consold</OUTER-PORT-REF>
+                            </DELEGATION-SW-CONNECTOR>
+                            <ASSEMBLY-SW-CONNECTOR>
+                              <SHORT-NAME>MeasdOfDevDrvrSnsrToMeasdOfDevSnsrVirt</SHORT-NAME>
+                              <PROVIDER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DevDrvrSnsr</CONTEXT-COMPONENT-REF>
+                                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr/Measd</TARGET-P-PORT-REF>
+                              </PROVIDER-IREF>
+                              <REQUESTER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DevSnsrVirt</CONTEXT-COMPONENT-REF>
+                                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Measd</TARGET-R-PORT-REF>
+                              </REQUESTER-IREF>
+                            </ASSEMBLY-SW-CONNECTOR>
+                            <ASSEMBLY-SW-CONNECTOR>
+                              <SHORT-NAME>RawOfDevDrvrSnsrToRawOfDevSnsrVirt</SHORT-NAME>
+                              <PROVIDER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DevDrvrSnsr</CONTEXT-COMPONENT-REF>
+                                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr/Raw</TARGET-P-PORT-REF>
+                              </PROVIDER-IREF>
+                              <REQUESTER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DevSnsrVirt</CONTEXT-COMPONENT-REF>
+                                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Raw</TARGET-R-PORT-REF>
+                              </REQUESTER-IREF>
+                            </ASSEMBLY-SW-CONNECTOR>
+                            <ASSEMBLY-SW-CONNECTOR>
+                              <SHORT-NAME>ElecRawOfDrvrSnsrElecToElecRawOfDevDrvrSnsr</SHORT-NAME>
+                              <PROVIDER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DrvrSnsrElec</CONTEXT-COMPONENT-REF>
+                                <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DrvrSnsrElec/ElecRaw</TARGET-P-PORT-REF>
+                              </PROVIDER-IREF>
+                              <REQUESTER-IREF>
+                                <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DevDrvrSnsr</CONTEXT-COMPONENT-REF>
+                                <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr/ElecRaw</TARGET-R-PORT-REF>
+                              </REQUESTER-IREF>
+                            </ASSEMBLY-SW-CONNECTOR>
+                          </CONNECTORS>
+                        </COMPOSITION-SW-COMPONENT-TYPE>
+                      </ELEMENTS>
+                      <AR-PACKAGES>
+                        <AR-PACKAGE>
+                          <SHORT-NAME>PortInterfaces_Example</SHORT-NAME>
+                          <CATEGORY>EXAMPLE</CATEGORY>
+                          <ELEMENTS>
+                            <SENDER-RECEIVER-INTERFACE>
+                              <SHORT-NAME NAME-PATTERN="{anyName}">Consold</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Consolidated Physical Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Consolidated physical value, either a measured value or a modeled value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Consolidated physical value, either a measured value (Measd) or a modeled value (Estimd). Final filtered and offset corrected consolidated actuator value/physical sensor value. Virtual physical sensor value/fused sensor value that comes as close as possible to the technical signal. In case of inability to provide a physical sensor value (e.g. failure, implausibility or other reasons) a substitute value/default value or a frozen value is provided.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <IS-SERVICE>false</IS-SERVICE>
+                            </SENDER-RECEIVER-INTERFACE>
+                            <SENDER-RECEIVER-INTERFACE>
+                              <SHORT-NAME NAME-PATTERN="{anyName}">Cpby</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Capability</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">The dynamic instant capability</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Provides the dynamic instant capability typically based on output limitation but could also contain the limitation on rate of change of the consolidated value. It is expressed as percentage.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <IS-SERVICE>false</IS-SERVICE>
+                            </SENDER-RECEIVER-INTERFACE>
+                            <SENDER-RECEIVER-INTERFACE>
+                              <SHORT-NAME>ElecBascFild1</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Electrical Basic Filtered Value 1</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Basic filtered electrical raw sensor value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Basic filtered electrical raw sensor value (e.g. maximum allowed phase shift is one scheduling raster or maximum 360 degree crankshaft rotation if exhaust gas pulsation dependent). Electrical representation of a technical signal. This signal can only be represented in voltage, current, (period) time, binary value, frequency, duty cycle.Basic filtered electrical raw sensor value.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <IS-SERVICE>false</IS-SERVICE>
+                            </SENDER-RECEIVER-INTERFACE>
+                            <SENDER-RECEIVER-INTERFACE>
+                              <SHORT-NAME>ElecRaw1</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Electrical Raw Value 1</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Electrical raw sensor value as provided by the ECU Abstraction</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Electrical raw sensor value as provided by the ECU Abstraction. Typically this value is unfiltered. However, there are for example smart components doing some filtering themselves. This signal can only be represented in voltage, current, (period) time, binary value, frequency, duty cycle.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <IS-SERVICE>false</IS-SERVICE>
+                            </SENDER-RECEIVER-INTERFACE>
+                            <SENDER-RECEIVER-INTERFACE>
+                              <SHORT-NAME NAME-PATTERN="{anyName}">Estimd</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Estimated Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Modelled physical sensor value or standard sensor value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Modelled value physical sensor value/standard sensor value. Can be used as a replacement for final filtered and offset corrected physical sensor value. The interface is optional.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <IS-SERVICE>false</IS-SERVICE>
+                            </SENDER-RECEIVER-INTERFACE>
+                            <SENDER-RECEIVER-INTERFACE>
+                              <SHORT-NAME NAME-PATTERN="{anyName}">Measd</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Measured</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Measured Value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Final filtered and offset corrected physical sensor value. Physical sensor value/standard sensor value. The physical sensor value is the linearized/filtered physical raw/base sensor value including offset. At this step a (significant) phase-shift could be possible.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <IS-SERVICE>false</IS-SERVICE>
+                            </SENDER-RECEIVER-INTERFACE>
+                            <SENDER-RECEIVER-INTERFACE>
+                              <SHORT-NAME NAME-PATTERN="{anyName}">Outp</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Output Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Final controller output</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Final controller output (closed loop or open loop). It includes the necessary control actions to reach the requested setpoint in the given system conditions. For example for realizing the requested actuator position a precontrol impulse to overcome the static friction is needed. In case of a smart actuator the output value might add a dedicated initialization duty cycle to wakeup the actuator. Typically expressed as percentage.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <IS-SERVICE>false</IS-SERVICE>
+                            </SENDER-RECEIVER-INTERFACE>
+                            <SENDER-RECEIVER-INTERFACE>
+                              <SHORT-NAME NAME-PATTERN="{anyName}">Raw</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Raw Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Physical raw sensor value</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Physical raw/base sensor value. Simple conversion of basic filtered electrical (ElecBascFild) to physical value.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <IS-SERVICE>false</IS-SERVICE>
+                            </SENDER-RECEIVER-INTERFACE>
+                            <SENDER-RECEIVER-INTERFACE>
+                              <SHORT-NAME NAME-PATTERN="{anyName}">Reqd</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requested Setpoint</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Requested physical actuator setpointFinal requested physical actuator setpoint</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Requested physical actuator setpoint. Typically expressed as percentage but could also be expressed e.g. as factor.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <IS-SERVICE>false</IS-SERVICE>
+                            </SENDER-RECEIVER-INTERFACE>
+                            <SENDER-RECEIVER-INTERFACE>
+                              <SHORT-NAME NAME-PATTERN="{anyName}">Sp</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Setpoint Value</L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN">Final actuator setpoint</L-2>
+                              </DESC>
+                              <INTRODUCTION>
+                                <P>
+                                  <L-1 L="EN">Final actuator setpoint. Typically expressed as percentage.</L-1>
+                                </P>
+                              </INTRODUCTION>
+                              <IS-SERVICE>false</IS-SERVICE>
+                            </SENDER-RECEIVER-INTERFACE>
+                          </ELEMENTS>
+                        </AR-PACKAGE>
+                      </AR-PACKAGES>
+                    </AR-PACKAGE>
+                  </AR-PACKAGES>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

@@ -12,8 +12,18 @@ from .bsw_service_dependency_ident_subtypes_enum import (
     BswServiceDependencyIdentSubtypesEnum,
 )
 from .category_string import CategoryString
+from .cp_software_cluster_subtypes_enum import CpSoftwareClusterSubtypesEnum
+from .data_prototype_in_client_server_interface_instance_ref import (
+    DataPrototypeInClientServerInterfaceInstanceRef,
+)
 from .diagnostic_data_element_subtypes_enum import (
     DiagnosticDataElementSubtypesEnum,
+)
+from .diagnostic_parameter_element_access import (
+    DiagnosticParameterElementAccess,
+)
+from .diagnostic_parameter_ident_subtypes_enum import (
+    DiagnosticParameterIdentSubtypesEnum,
 )
 from .diagnostic_service_instance_subtypes_enum import (
     DiagnosticServiceInstanceSubtypesEnum,
@@ -21,14 +31,10 @@ from .diagnostic_service_instance_subtypes_enum import (
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
-from .process_design_subtypes_enum import ProcessDesignSubtypesEnum
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 from .swc_service_dependency_in_composition_instance_ref import (
     SwcServiceDependencyInCompositionInstanceRef,
-)
-from .swc_service_dependency_in_executable_instance_ref import (
-    SwcServiceDependencyInExecutableInstanceRef,
 )
 from .swc_service_dependency_in_system_instance_ref import (
     SwcServiceDependencyInSystemInstanceRef,
@@ -75,11 +81,26 @@ class DiagnosticServiceSwMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar provider_software_cluster_ref: This reference can be used in
+        an early design phase to associate an element of a diagnostic
+        extract with an existing provided CPSoftwareCluster.
+    :ivar requester_software_cluster_ref: This reference can be used in
+        an early design phase to associate an element of a diagnostic
+        extract with an existing requested CPSoftwareCluster.
+    :ivar accessed_data_prototype_iref: This instanceRef identifies the
+        DataPrototype that is supposed to be accessed in the context of
+        the operation argument.
     :ivar diagnostic_data_element_ref: This represents a
         DiagnosticDataElement required to execute the respective
         diagnostic service in the context of the diagnostic service
         mapping,
+    :ivar diagnostic_parameter_ref: This represents the applicable
+        payload that corresponds to the referenced DataPrototype in the
+        role mappedData Element.
     :ivar mapped_bsw_service_dependency_ref: This is supposed to
         represent a reference to a BswServiceDependency. the latter is
         not derived from Referrable and therefore this detour needs to
@@ -89,19 +110,15 @@ class DiagnosticServiceSwMapping:
         ability to refer to an AtomicSwComponentType that is available
         without the definition of how it will be embedded into the
         component hierarchy.
-    :ivar mapped_swc_service_dependency_in_executable_iref: This
-        represents the ability to point into the component hiearchy of
-        an adaptive AUTOSAR model (under possible consideration of the
-        rootSoftwareComposition)
     :ivar mapped_swc_service_dependency_in_system_iref: This represents
-        the ability to point into the component hiearchy (under possible
-        consideration of the rootSoftwareComposition)
+        the ability to point into the component hierarchy (under
+        possible consideration of the rootSoftwareComposition)
     :ivar mapped_swc_service_dependency_iref: This represents the
         ability to point into the component hiearchy (under possible
         consideration of the rootSoftwareComposition)
-    :ivar process_ref: Reference to the representation of a Process that
-        is required because the mapping could be different for different
-        Processes referring to a specific Executable.
+    :ivar parameter_element_access: This aggregation represents the
+        single point of access to the reference to one specific
+        DiagnosticParameterElement.
     :ivar service_instance_ref: This represents the service instance
         that needs to be considered in this diagnostics service mapping.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -209,12 +226,52 @@ class DiagnosticServiceSwMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    provider_software_cluster_ref: (
+        DiagnosticServiceSwMapping.ProviderSoftwareClusterRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "PROVIDER-SOFTWARE-CLUSTER-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    requester_software_cluster_ref: (
+        DiagnosticServiceSwMapping.RequesterSoftwareClusterRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "REQUESTER-SOFTWARE-CLUSTER-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    accessed_data_prototype_iref: (
+        DataPrototypeInClientServerInterfaceInstanceRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "ACCESSED-DATA-PROTOTYPE-IREF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     diagnostic_data_element_ref: (
         DiagnosticServiceSwMapping.DiagnosticDataElementRef | None
     ) = field(
         default=None,
         metadata={
             "name": "DIAGNOSTIC-DATA-ELEMENT-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    diagnostic_parameter_ref: (
+        DiagnosticServiceSwMapping.DiagnosticParameterRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "DIAGNOSTIC-PARAMETER-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -239,16 +296,6 @@ class DiagnosticServiceSwMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mapped_swc_service_dependency_in_executable_iref: (
-        SwcServiceDependencyInExecutableInstanceRef | None
-    ) = field(
-        default=None,
-        metadata={
-            "name": "MAPPED-SWC-SERVICE-DEPENDENCY-IN-EXECUTABLE-IREF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
     mapped_swc_service_dependency_in_system_iref: (
         SwcServiceDependencyInSystemInstanceRef | None
     ) = field(
@@ -269,10 +316,10 @@ class DiagnosticServiceSwMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    process_ref: DiagnosticServiceSwMapping.ProcessRef | None = field(
+    parameter_element_access: DiagnosticParameterElementAccess | None = field(
         default=None,
         metadata={
-            "name": "PROCESS-REF",
+            "name": "PARAMETER-ELEMENT-ACCESS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -333,8 +380,35 @@ class DiagnosticServiceSwMapping:
         )
 
     @dataclass(kw_only=True)
+    class ProviderSoftwareClusterRef(Ref):
+        dest: CpSoftwareClusterSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class RequesterSoftwareClusterRef(Ref):
+        dest: CpSoftwareClusterSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
     class DiagnosticDataElementRef(Ref):
         dest: DiagnosticDataElementSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class DiagnosticParameterRef(Ref):
+        dest: DiagnosticParameterIdentSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",
@@ -353,15 +427,6 @@ class DiagnosticServiceSwMapping:
     @dataclass(kw_only=True)
     class MappedFlatSwcServiceDependencyRef(Ref):
         dest: SwcServiceDependencySubtypesEnum = field(
-            metadata={
-                "name": "DEST",
-                "type": "Attribute",
-            }
-        )
-
-    @dataclass(kw_only=True)
-    class ProcessRef(Ref):
-        dest: ProcessDesignSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

@@ -29,8 +29,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class SwcModeManagerErrorEvent:
     """
-    This represents the ability to react on errors occurring during mode
-    handling.
+    This event is raised when an error occurred during the handling of the
+    referenced ModeDeclarationGroupPrototype.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -65,13 +65,15 @@ class SwcModeManagerErrorEvent:
         ExecutableEntityActivationReason.
     :ivar disabled_mode_irefs: Reference to the Modes that disable the
         Event.
-    :ivar start_on_event_ref: RunnableEntity starts when the
-        corresponding RTEEvent occurs.
+    :ivar start_on_event_ref: The referenced
+        [ARMetaClass{RunnableEntity}] starts when the corresponding
+        [ARMetaClass{RTEEvent}] is raised.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SwcInternalBehavior.event
     :ivar mode_group_iref: This represents the
-        ModeDeclarationGroupPrototype for which the error behavior of
-        the mode manager applies.
+        ModeDeclarationGroupPrototype for which this
+        SwcModeManagerErrorEvent is raised in case of an error.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

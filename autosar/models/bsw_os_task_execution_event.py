@@ -77,7 +77,8 @@ class BswOsTaskExecutionEvent:
         disabled.
     :ivar starts_on_event_ref: The entity which is started by the event.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswInternalBehavior.event
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

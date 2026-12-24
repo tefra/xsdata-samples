@@ -54,8 +54,11 @@ class ApApplicationErrorSet:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar ap_application_error_refs: Thi reference represents the
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar ap_application_error_refs: This reference represents the
         collection of ApApplicationError represented by the enclosing
         ApApplicationErrorSet
     :ivar s: Checksum calculated by the user's tool environment for an

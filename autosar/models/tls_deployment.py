@@ -51,7 +51,7 @@ class TlsDeployment:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar psk_identity_to_key_slot_mappings: Mapping of TLS-PSK to a
-        concrety key defined in the CryptoDeployment.
+        concrete key defined in the CryptoDeployment.
     :ivar tls_job_mappings: Mapping of the JobRequirement to a concrete
         crypto job.
     :ivar s: Checksum calculated by the user's tool environment for an

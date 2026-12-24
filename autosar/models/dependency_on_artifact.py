@@ -50,9 +50,13 @@ class DependencyOnArtifact:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar artifact_descriptor: The specified artifact needs to exist.
-    :ivar usages:
+    :ivar usages: Specification for which process step(s) this
+        dependency is required.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        Implementation.generatedArtifact Applicable for:
+        Implementation.requiredArtifact Applicable for:
+        Implementation.requiredGeneratorTool
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -221,11 +225,6 @@ class DependencyOnArtifact:
 
     @dataclass(kw_only=True)
     class Usages:
-        """
-        :ivar usage: Specification for which process step(s) this
-            dependency is required.
-        """
-
         usage: list[DependencyUsageEnum] = field(
             default_factory=list,
             metadata={

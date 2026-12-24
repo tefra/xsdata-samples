@@ -21,8 +21,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class ModeAccessPointIdent:
     """
     This meta-class has been created to introduce the ability to become
-    referenced into the meta-class ModeAccessPoint without breaking
-    backwards compatibility.
+    referenced into the meta-class [ARMetaClass{ModeAccessPoint}] without
+    breaking backwards compatibility.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended

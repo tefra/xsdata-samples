@@ -1,0 +1,723 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00054.xsd">
+  <!--   AUTOSAR General Blueprints   -->
+  <!--  
+    Document Owner:                 AUTOSAR
+    Document Responsibility:        AUTOSAR
+    Document Identification Number: 931
+    Document Status:                published
+    Part of AUTOSAR Standard:       Adaptive Platform
+    Part of Standard Release:       R25-11
+    Date:                           2025-11-27
+  -->
+  <!--Disclaimer
+
+This work (specification and/or software implementation) and the material
+contained in it, as released by AUTOSAR, is for the purpose of information
+only. AUTOSAR and the companies that have contributed to it shall not be liable
+for any use of the work.
+
+The material contained in this work is protected by copyright and other types
+of intellectual property rights. The commercial exploitation of the material
+contained in this work requires a license to such intellectual property rights.
+
+This work may be utilized or reproduced without any modification, in any form
+or by any means, for informational purposes only. For any other purpose, no
+part of the work may be utilized or reproduced, in any form or by any means,
+without permission in writing from the publisher.
+
+The work has been developed for automotive applications only. It has neither
+been developed, nor tested for non-automotive applications.
+
+The word AUTOSAR and the AUTOSAR logo are registered trademarks.
+-->
+  <ADMIN-DATA>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">English</L-10>
+    </USED-LANGUAGES>
+  </ADMIN-DATA>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>CommunicationManagement</SHORT-NAME>
+          <REFERENCE-BASES>
+            <REFERENCE-BASE>
+              <SHORT-LABEL>ArTrace</SHORT-LABEL>
+              <GLOBAL-IN-PACKAGE-REFS>
+                <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/CommunicationManagement</GLOBAL-IN-PACKAGE-REF>
+              </GLOBAL-IN-PACKAGE-REFS>
+              <GLOBAL-ELEMENTS>
+                <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+              </GLOBAL-ELEMENTS>
+            </REFERENCE-BASE>
+          </REFERENCE-BASES>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CompositionSwComponentTypes_Blueprint</SHORT-NAME>
+              <CATEGORY>BLUEPRINT</CATEGORY>
+              <ELEMENTS>
+                <COMPOSITION-SW-COMPONENT-TYPE>
+                  <SHORT-NAME>CM</SHORT-NAME>
+                  <COMPONENTS>
+                    <SW-COMPONENT-PROTOTYPE>
+                      <SHORT-NAME>CM</SHORT-NAME>
+                      <TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/AUTOSAR/CommunicationManagement/AdaptiveApplicationSwComponentTypes_Blueprint/CM</TYPE-TREF>
+                    </SW-COMPONENT-PROTOTYPE>
+                  </COMPONENTS>
+                </COMPOSITION-SW-COMPONENT-TYPE>
+              </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE>
+              <SHORT-NAME>AdaptiveApplicationSwComponentTypes_Blueprint</SHORT-NAME>
+              <CATEGORY>BLUEPRINT</CATEGORY>
+              <ELEMENTS>
+                <ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+                  <SHORT-NAME>CM</SHORT-NAME>
+                  <PORTS>
+                    <!--   DZ   -->
+                    <P-PORT-PROTOTYPE>
+                      <SHORT-NAME BLUEPRINT-VALUE="VerificationStatus">VerificationStatus</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Provide services for VerificationStatus</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CM_11367</SHORT-NAME>
+                          <TRACE-REFS></TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatus</PROVIDED-INTERFACE-TREF>
+                    </P-PORT-PROTOTYPE>
+                    <!--   DZ   -->
+                    <P-PORT-PROTOTYPE>
+                      <SHORT-NAME BLUEPRINT-VALUE="VerificationStatusConfigurationByFreshnessId">VerificationStatusConfigurationByFreshnessId</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Provide services for VerificationStatusConfigurationByFreshnessId</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CM_11368</SHORT-NAME>
+                          <TRACE-REFS></TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByFreshnessId</PROVIDED-INTERFACE-TREF>
+                    </P-PORT-PROTOTYPE>
+                    <!--   DZ   -->
+                    <P-PORT-PROTOTYPE>
+                      <SHORT-NAME BLUEPRINT-VALUE="VerificationStatusConfigurationByDataId">VerificationStatusConfigurationByDataId</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Provide services for VerificationStatusConfigurationByDataId</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CM_11369</SHORT-NAME>
+                          <TRACE-REFS></TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByDataId</PROVIDED-INTERFACE-TREF>
+                    </P-PORT-PROTOTYPE>
+                  </PORTS>
+                </ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+              </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE>
+              <SHORT-NAME>ServiceInterfaces_Blueprint</SHORT-NAME>
+              <CATEGORY>BLUEPRINT</CATEGORY>
+              <ELEMENTS>
+                <!--   /AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatus   -->
+                <SERVICE-INTERFACE>
+                  <SHORT-NAME>VerificationStatus</SHORT-NAME>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_CM_11280</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <IS-SERVICE>true</IS-SERVICE>
+                  <NAMESPACES>
+                    <!--   /AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatus/ara   -->
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <!--   /AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatus/com   -->
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>com</SHORT-NAME>
+                      <SYMBOL>com</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <!--   /AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatus/secoc   -->
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>secoc</SHORT-NAME>
+                      <SYMBOL>secoc</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <MAJOR-VERSION>1</MAJOR-VERSION>
+                  <MINOR-VERSION>0</MINOR-VERSION>
+                  <EVENTS>
+                    <VARIABLE-DATA-PROTOTYPE>
+                      <SHORT-NAME>VerificationStatus</SHORT-NAME>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CM_10048</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/CommunicationManagement/ImplementationDataTypes_Blueprint/VerificationStatusContainer</TYPE-TREF>
+                    </VARIABLE-DATA-PROTOTYPE>
+                  </EVENTS>
+                </SERVICE-INTERFACE>
+                <!--   /AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByFreshnessId   -->
+                <SERVICE-INTERFACE>
+                  <SHORT-NAME>VerificationStatusConfigurationByFreshnessId</SHORT-NAME>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_CM_11281</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <IS-SERVICE>true</IS-SERVICE>
+                  <NAMESPACES>
+                    <!--   /AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByFreshnessId/ara   -->
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <!--   /AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByFreshnessId/com   -->
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>com</SHORT-NAME>
+                      <SYMBOL>com</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <!--   /AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByFreshnessId/secoc   -->
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>secoc</SHORT-NAME>
+                      <SYMBOL>secoc</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <MAJOR-VERSION>1</MAJOR-VERSION>
+                  <MINOR-VERSION>0</MINOR-VERSION>
+                  <METHODS>
+                    <!--   /AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByFreshnessId/VerifyStatusOverride   -->
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>VerifyStatusOverride</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">This service method provides the ability to force specific behavior of SecOc: accept or drop a message with or without performing the verification of authenticator or independent of the authenticator verification result, and to force a specific result for VerificationStatusResult allowing additional fault handling in the application.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CM_10049</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>freshnessID</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Freshness value ID for which the override operation shall happen</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint16_t</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>overrideStatus</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">The override status enum that defines whether verification is executed and whether the message is passed on, and for how long the override is active</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/CommunicationManagement/ImplementationDataTypes_Blueprint/OverrideStatus</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>numberOfMessagesToOverride</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Number of sequential VerifyStatus to override when using a specific counter for authentication verification. This is only considered when OverrideStatus is equal to kSecOcOverrideDropUntilLimit, kSecOcOverrideSkipUntilLimit or kSecOcOverridePassUntilLimit.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                    </CLIENT-SERVER-OPERATION>
+                  </METHODS>
+                </SERVICE-INTERFACE>
+                <SERVICE-INTERFACE>
+                  <SHORT-NAME>VerificationStatusConfigurationByDataId</SHORT-NAME>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_CM_11282</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <IS-SERVICE>true</IS-SERVICE>
+                  <NAMESPACES>
+                    <!--   /AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByDataId/ara   -->
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <!--   /AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByDataId/com   -->
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>com</SHORT-NAME>
+                      <SYMBOL>com</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <!--   /AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByDataId/secoc   -->
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>secoc</SHORT-NAME>
+                      <SYMBOL>secoc</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <MAJOR-VERSION>1</MAJOR-VERSION>
+                  <MINOR-VERSION>0</MINOR-VERSION>
+                  <METHODS>
+                    <!--   /AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByDataId/VerifyStatusOverride   -->
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>VerifyStatusOverride</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">This service method provides the ability to force specific behavior of SecOc: accept or drop a message with or without performing the verification of authenticator or independent of the authenticator verification result, and to force a specific result for VerificationStatusResult allowing additional fault handling in the application.</L-2>
+                      </DESC>
+                      <INTRODUCTION>
+                        <TRACE>
+                          <SHORT-NAME>SWS_CM_10050</SHORT-NAME>
+                          <TRACE-REFS>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</TRACE-REF>
+                            <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</TRACE-REF>
+                          </TRACE-REFS>
+                        </TRACE>
+                      </INTRODUCTION>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>dataID</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Data ID for which the override operation shall happen</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint16_t</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>overrideStatus</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">The override status enum that defines whether verification is executed and whether the message is passed on, and for how long the override is active</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/CommunicationManagement/ImplementationDataTypes_Blueprint/OverrideStatus</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>numberOfMessagesToOverride</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">Number of sequential VerifyStatus to override when using a specific counter for authentication verification. This is only considered when OverrideStatus is equal to kSecOcOverrideDropUntilLimit, kSecOcOverrideSkipUntilLimit or kSecOcOverridePassUntilLimit.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-TREF>
+                          <DIRECTION>IN</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                    </CLIENT-SERVER-OPERATION>
+                  </METHODS>
+                </SERVICE-INTERFACE>
+              </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE>
+              <SHORT-NAME>ImplementationDataTypes_Blueprint</SHORT-NAME>
+              <ELEMENTS>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>VerificationStatusContainer</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Data structure to bundle the status of a verification attempt for a specific Freshness Value and Data ID</L-2>
+                  </DESC>
+                  <CATEGORY>STRUCTURE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_CM_11283</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>com</SHORT-NAME>
+                      <SYMBOL>com</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>secoc</SHORT-NAME>
+                      <SYMBOL>secoc</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <SUB-ELEMENTS>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>freshnessValueID</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Identifier of the Freshness Value which resulted in the Verification Status.</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint16_t</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>verificationStatus</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Result of verification attempt.</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/CommunicationManagement/ImplementationDataTypes_Blueprint/VerificationStatusResult</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <SHORT-NAME>secOCDataId</SHORT-NAME>
+                      <DESC>
+                        <L-2 L="EN">Data ID of SecOCDataId</L-2>
+                      </DESC>
+                      <TYPE-REFERENCE>
+                        <INPLACE>false</INPLACE>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint16_t</TYPE-REFERENCE-REF>
+                      </TYPE-REFERENCE>
+                    </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </SUB-ELEMENTS>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>VerificationStatusResult</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Data structure to bundle the status of a verification attempt for a specific Freshness Value and Data ID</L-2>
+                  </DESC>
+                  <CATEGORY>TYPE_REFERENCE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_CM_11284</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <SW-DATA-DEF-PROPS>
+                    <SW-DATA-DEF-PROPS-VARIANTS>
+                      <SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/CommunicationManagement/CompuMethods_Blueprint/VerificationStatusResult</COMPU-METHOD-REF>
+                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/CommunicationManagement/DataConstrs_Blueprint/VerificationStatusResult</DATA-CONSTR-REF>
+                      </SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </SW-DATA-DEF-PROPS-VARIANTS>
+                  </SW-DATA-DEF-PROPS>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>com</SHORT-NAME>
+                      <SYMBOL>com</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>secoc</SHORT-NAME>
+                      <SYMBOL>secoc</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <!--   /AUTOSAR/CommunicationManagement/ImplementationDataTypes_Blueprint/OverrideStatus   -->
+                <STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <SHORT-NAME>OverrideStatus</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="EN">Override Status enum</L-2>
+                  </DESC>
+                  <CATEGORY>TYPE_REFERENCE</CATEGORY>
+                  <INTRODUCTION>
+                    <TRACE>
+                      <SHORT-NAME>SWS_CM_11285</SHORT-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                  <SW-DATA-DEF-PROPS>
+                    <SW-DATA-DEF-PROPS-VARIANTS>
+                      <SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/CommunicationManagement/CompuMethods_Blueprint/OverrideStatus</COMPU-METHOD-REF>
+                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/CommunicationManagement/DataConstrs_Blueprint/OverrideStatus</DATA-CONSTR-REF>
+                      </SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </SW-DATA-DEF-PROPS-VARIANTS>
+                  </SW-DATA-DEF-PROPS>
+                  <NAMESPACES>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>ara</SHORT-NAME>
+                      <SYMBOL>ara</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>com</SHORT-NAME>
+                      <SYMBOL>com</SYMBOL>
+                    </SYMBOL-PROPS>
+                    <SYMBOL-PROPS>
+                      <SHORT-NAME>secoc</SHORT-NAME>
+                      <SYMBOL>secoc</SYMBOL>
+                    </SYMBOL-PROPS>
+                  </NAMESPACES>
+                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                </STD-CPP-IMPLEMENTATION-DATA-TYPE>
+              </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE>
+              <SHORT-NAME>DataConstrs_Blueprint</SHORT-NAME>
+              <CATEGORY>BLUEPRINT</CATEGORY>
+              <ELEMENTS>
+                <!--   /AUTOSAR/CommunicationManagement/DataConstrs_Blueprint/VerificationStatusResult   -->
+                <DATA-CONSTR>
+                  <SHORT-NAME>VerificationStatusResult</SHORT-NAME>
+                  <DATA-CONSTR-RULES>
+                    <DATA-CONSTR-RULE>
+                      <INTERNAL-CONSTRS>
+                        <LOWER-LIMIT>0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT>0x05</UPPER-LIMIT>
+                      </INTERNAL-CONSTRS>
+                    </DATA-CONSTR-RULE>
+                  </DATA-CONSTR-RULES>
+                </DATA-CONSTR>
+                <!--   /AUTOSAR/CommunicationManagement/DataConstrs_Blueprint/OverrideStatus   -->
+                <DATA-CONSTR>
+                  <SHORT-NAME>OverrideStatus</SHORT-NAME>
+                  <DATA-CONSTR-RULES>
+                    <DATA-CONSTR-RULE>
+                      <INTERNAL-CONSTRS>
+                        <LOWER-LIMIT>0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT>0x43</UPPER-LIMIT>
+                      </INTERNAL-CONSTRS>
+                    </DATA-CONSTR-RULE>
+                  </DATA-CONSTR-RULES>
+                </DATA-CONSTR>
+              </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE>
+              <SHORT-NAME>CompuMethods_Blueprint</SHORT-NAME>
+              <CATEGORY>BLUEPRINT</CATEGORY>
+              <ELEMENTS>
+                <COMPU-METHOD>
+                  <SHORT-NAME>VerificationStatusResult</SHORT-NAME>
+                  <CATEGORY>TEXTTABLE</CATEGORY>
+                  <COMPU-INTERNAL-TO-PHYS>
+                    <COMPU-SCALES>
+                      <COMPU-SCALE>
+                        <SYMBOL>kSecOcVerificationSuccess</SYMBOL>
+                        <DESC>
+                          <L-2 L="EN">Verification successful</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</UPPER-LIMIT>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <SYMBOL>kSecOcVerificationFailure</SYMBOL>
+                        <DESC>
+                          <L-2 L="EN">Verification not successful</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</UPPER-LIMIT>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <SYMBOL>kSecOcFreshnessFailure</SYMBOL>
+                        <DESC>
+                          <L-2 L="EN">Verification not successful because of wrong freshness value.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</UPPER-LIMIT>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <SYMBOL>kSecOcAuthenticationBuildFailure</SYMBOL>
+                        <DESC>
+                          <L-2 L="EN">Verification not successful because of wrong build authentication codes</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x03</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x03</UPPER-LIMIT>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <SYMBOL>kSecOcNoVerification</SYMBOL>
+                        <DESC>
+                          <L-2 L="EN">Verification has been skipped and the data has been provided to the application as is.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x04</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x04</UPPER-LIMIT>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <SYMBOL>kSecOcVerificationFailureOverwritten</SYMBOL>
+                        <DESC>
+                          <L-2 L="EN">Verification failed, but the PDU was passed on to the application due to the override status for this PDU.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x05</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x05</UPPER-LIMIT>
+                      </COMPU-SCALE>
+                    </COMPU-SCALES>
+                  </COMPU-INTERNAL-TO-PHYS>
+                </COMPU-METHOD>
+                <!--   /AUTOSAR/CommunicationManagement/CompuMethods_Blueprint/OverrideStatus   -->
+                <COMPU-METHOD>
+                  <SHORT-NAME>OverrideStatus</SHORT-NAME>
+                  <CATEGORY>TEXTTABLE</CATEGORY>
+                  <COMPU-INTERNAL-TO-PHYS>
+                    <COMPU-SCALES>
+                      <COMPU-SCALE>
+                        <SYMBOL>kSecOcOverrideDropUntilNotice</SYMBOL>
+                        <DESC>
+                          <L-2 L="EN">Until further notice, authenticator verification is not performed, PDU is dropped, verification result is set to kSecOcNoVerification.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</UPPER-LIMIT>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <SYMBOL>kSecOcOverrideDropUntilLimit</SYMBOL>
+                        <DESC>
+                          <L-2 L="EN">Until NumberOfMessagesToOverride is reached, authenticator verification is not performed, PDU is dropped, verification result is set to kSecOcNoVerification.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</UPPER-LIMIT>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <SYMBOL>kSecOcOverrideCancel</SYMBOL>
+                        <DESC>
+                          <L-2 L="EN">Cancel Override of VerifyStatus.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</UPPER-LIMIT>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <SYMBOL>kSecOcOverridePassUntilNotice</SYMBOL>
+                        <DESC>
+                          <L-2 L="EN">Until further notice, authenticator verification is performed, PDU is forwarded to the application independent of verification result, verification result is set to kSecOcVerificationFailureOverwritten in case of failed verification.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x40</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x40</UPPER-LIMIT>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <SYMBOL>kSecOcOverrideSkipUntilLimit</SYMBOL>
+                        <DESC>
+                          <L-2 L="EN">Until NumberOfMessagesToOverride is reached, authenticator verification is not performed, PDU is sent to the application, verification result is set to kSecOcNoVerification.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x41</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x41</UPPER-LIMIT>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <SYMBOL>kSecOcOverridePassUntilLimit</SYMBOL>
+                        <DESC>
+                          <L-2 L="EN">Until NumberOfMessagesToOverride is reached, authenticator verification is performed, PDU is sent to the application independent of verification result, verification result is set to kSecOcVerificationFailureOverwritten in case of failed verification.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x42</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x42</UPPER-LIMIT>
+                      </COMPU-SCALE>
+                      <COMPU-SCALE>
+                        <SYMBOL>kSecOcOverrideSkipUntilNotice</SYMBOL>
+                        <DESC>
+                          <L-2 L="EN">Until further notice, authenticator verification is not performed, PDU is sent to the application, verification result is set to kSecOcNoVerification.</L-2>
+                        </DESC>
+                        <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x43</LOWER-LIMIT>
+                        <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x43</UPPER-LIMIT>
+                      </COMPU-SCALE>
+                    </COMPU-SCALES>
+                  </COMPU-INTERNAL-TO-PHYS>
+                </COMPU-METHOD>
+              </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE>
+              <SHORT-NAME>LifeCycleInfoSets</SHORT-NAME>
+              <ELEMENTS>
+                <LIFE-CYCLE-INFO-SET>
+                  <SHORT-NAME>Requirements</SHORT-NAME>
+                  <DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</DEFAULT-LC-STATE-REF>
+                  <LIFE-CYCLE-INFOS>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_10048</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_10049</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_10050</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11280</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11281</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11282</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11283</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11284</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11285</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11367</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11368</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11369</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                  </LIFE-CYCLE-INFOS>
+                  <USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF DEST="LIFE-CYCLE-STATE-DEFINITION-GROUP">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates</USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF>
+                </LIFE-CYCLE-INFO-SET>
+              </ELEMENTS>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

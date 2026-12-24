@@ -76,7 +76,8 @@ class AnalyzedExecutionTime:
     :ivar software_context: Provides information on the detailed
         SoftwareContext used to provide the ExecutionTime description.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ResourceConsumption.executionTime
     :ivar best_case_execution_time: The best case execution time (BCET)
         defines the minimum amount of time the related executable entity
         requires for its execution.

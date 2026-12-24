@@ -24,7 +24,8 @@ class Table:
     :ivar tgroup: A table can be built of individual segments. Such a
         segment is called tgroup.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: TopicContent.table Not
+        Applicable for: TraceableTable.table
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -58,7 +59,7 @@ class Table:
         generator.
     :ivar orient: Indicate whether a table should be represented as
         landscape or portrait. * land : landscape * port : portrait
-    :ivar pgwide: Used to indicate wether the figure should take the
+    :ivar pgwide: Used to indicate whether the figure should take the
         complete page width (value = "pgwide") or not (value =
         "noPgwide").
     :ivar rowsep: Indicates if by default  a line should be drawn at the

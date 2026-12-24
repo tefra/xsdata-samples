@@ -34,31 +34,27 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class ExecutionOrderConstraint:
     """
     This constraint is used to restrict the order of execution for a set of
-    ExecutableEntities.
+    [ARMetaClass{ExecutableEntity}]s.
 
     The ExecutionOrderConstraint can be used in any timing view. The
     various scopes for ExecutionOrderConstraint are described below.
     Generally, each ExecutionOrderConstraint has a scope of software
-    components and can reference all executable entities available in the
-    corresponding internal behavior (RunnableEntity and BswModuleEntity)
-    either directly or by the events activating respectively starting them
-    (RteEvent and BswEvent). On VFB level an ExecutionOrderConstraint can
-    be specified for RunnableEntities part of the composition hierarchy
-    referenced by the VfbTiming. The ExecutionOrderConstraint is aggregated
-    by the VfbTiming. On SW-C level an ExecutionOrderConstraint can be
-    specified for RunnableEntities part of the InternalBehavior referenced
-    by the SwcTiming. The ExecutionOrderConstraint is aggregated by the
-    SwcTiming. On System level an ExecutionOrderConstraint can be specified
-    for RunnableEntities part of the composition hierarchy of the system
-    referenced by the SystemTiming. The ExecutionOrderConstraint is
-    aggregated by the SystemTiming. On BSW Module level, an
-    ExectionOrderConstraint can be specified for BswModuleEntities part of
-    an BswInternalBehavior referenced by the BswModuleTiming. The
-    ExecutionOrderConstraint is aggregated by the BswModuleTiming. On ECU
-    level an ExecutionOrderConstraint can be specified for all
-    ExecutableEntities and Events available via the EcucValueCollection,
-    covering ECU Extract and BSW Module Configuration, referenced by the
-    EcuTiming. The ExecutionOrderConstraint is aggregated by the EcuTiming.
+    components and can reference all [ARMetaClass{ExecutableEntity}]s
+    available in the corresponding internal behavior (RunnableEntity and
+    BswModuleEntity) either directly or by the events activating
+    respectively starting them (RteEvent and BswEvent). On VFB level an
+    ExecutionOrderConstraint can be specified for RunnableEntities part of
+    the composition hierarchy referenced by the VfbTiming. On SW-C level an
+    ExecutionOrderConstraint can be specified for RunnableEntities part of
+    the InternalBehavior referenced by the SwcTiming. On System level an
+    ExecutionOrderConstraint can be specified for RunnableEntities part of
+    the composition hierarchy of the system referenced by the SystemTiming.
+    On BSW Module level, an ExectionOrderConstraint can be specified for
+    BswModuleEntities part of an BswInternalBehavior referenced by the
+    BswModuleTiming. On ECU level an ExecutionOrderConstraint can be
+    specified for all [ARMetaClass{ExecutableEntity}]s and Events available
+    via the EcucValueCollection, covering ECU Extract and BSW Module
+    Configuration, referenced by the EcuTiming.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -85,15 +81,18 @@ class ExecutionOrderConstraint:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar trace_refs: This assocation represents the ability to trace to
-        upstream requirements / constraints. This supports for example
-        the bottom up tracing ProjectObjectives &lt;- MainRequirements
-        &lt;- Features &lt;- RequirementSpecs &lt;- BSW/AI
+    :ivar trace_refs: This association represents the ability to trace
+        to upstream requirements / constraints. This supports for
+        example  the bottom up tracing ProjectObjectives &lt;-
+        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
+        BSW/AI
     :ivar timing_condition_ref: A timing condition the timing constraint
         depends on. In other words it specifies the condition the timing
         constraint holds.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TimingExtension.timingGuarantee Applicable for:
+        TimingExtension.timingRequirement
     :ivar base_composition_ref: Specifies the composition SW-C type
         playing the role of a SW-C containing further SW-Cs and
         represents the scope of the Execution Order Constraint.
@@ -105,8 +104,10 @@ class ExecutionOrderConstraint:
     :ivar is_event: Indicates whether the ExecutionOrderConstraint is
         only referring to Executable Entities (FALSE) or only to RTE
         and/or BSW Events (TRUE).
-    :ivar ordered_elements: The list of references to ExecutableEntities
-        which shall be ordered.
+    :ivar ordered_elements: This aggregation represents an unordered
+        collection of references to RunnableEntities which shall be
+        considered in the ExecutionOrderConstraint. The role does not
+        imply that the collection of references itself shall be ordered.
     :ivar permit_multiple_references_to_ee: Indicates that the
         ExecutionOrderConstraints permits that an Executable Entity is
         referenced multiple times (TRUE) or only once (FALSE) in the

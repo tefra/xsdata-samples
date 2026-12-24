@@ -29,7 +29,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class PersistencyPortPrototypeToFileStorageMapping:
     """
     This meta-class represents the ability to define a mapping between a
-    collection of files on deployment level to a given PortPrototype.
+    collection of files on deployment level to a given
+    [ARMetaClass{PortPrototype}].
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -57,7 +58,10 @@ class PersistencyPortPrototypeToFileStorageMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar port_prototype_iref: This reference represents the mapped
         PortPrototype.
     :ivar process_ref: This reference represents the process required as

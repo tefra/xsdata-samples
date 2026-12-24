@@ -55,7 +55,8 @@ class RptServicePoint:
         service point. This symbol is used for post-build hooking
         purposes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        RptSupportData.rptServicePoint
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

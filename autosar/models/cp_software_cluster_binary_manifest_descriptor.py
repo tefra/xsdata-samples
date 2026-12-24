@@ -61,12 +61,15 @@ class CpSoftwareClusterBinaryManifestDescriptor:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar cp_software_cluster_ref: This reference identifies the
         CpSoftwareCluster to which the enclosing
         CpSoftwareClusterBinaryManifestDescriptor belongs, The
         CpSoftwareClusterBinaryManifestDescriptor is defined in an
-        integration phase while the refrenced CpSoftwareCluster
+        integration phase while the referenced CpSoftwareCluster
         represents a design element. Therefore, it makes sense to use a
         reference rather than an aggregation in the relation of the two
         meta-classes.
@@ -80,9 +83,9 @@ class CpSoftwareClusterBinaryManifestDescriptor:
         collection of binary manifest resource definitions that belong
         to the enclosing CpSoftwareClusterBinaryManifestDescriptor.
     :ivar software_cluster_id: This attribute represents the value of
-        the id of the corresponding CP software cluster. This id is only
-        assigned by an integrator and can therefore not be part of the
-        description of the CP software cluster itself.
+        the id of the corresponding CP software cluster. This id is
+        assigned by an integrator, but may also be copied from
+        CpSoftwareCluster.softwareClusterId if available.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

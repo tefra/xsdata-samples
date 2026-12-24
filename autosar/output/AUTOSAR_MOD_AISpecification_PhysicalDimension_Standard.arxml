@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:LONG-NAME>
+        <ns0:L-4 L="EN">AUTOSAR</ns0:L-4>
+      </ns0:LONG-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>AISpecification</ns0:SHORT-NAME>
+          <ns0:LONG-NAME>
+            <ns0:L-4 L="EN">AISpecification</ns0:L-4>
+          </ns0:LONG-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>PhysicalDimensions_obsolete</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>Amnt1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Quantity of substance</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:MOLAR-AMOUNT-EXP>1</ns0:MOLAR-AMOUNT-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>I1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Electric current</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CURRENT-EXP>1</ns0:CURRENT-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>Illmn1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Luminous intensity</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:LUMINOUS-INTENSITY-EXP>1</ns0:LUMINOUS-INTENSITY-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>Len1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Length</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:LENGTH-EXP>1</ns0:LENGTH-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>Len1M1TiNeg2</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Force</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:LENGTH-EXP>1</ns0:LENGTH-EXP>
+                  <ns0:MASS-EXP>1</ns0:MASS-EXP>
+                  <ns0:TIME-EXP>-2</ns0:TIME-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>Len1TiNeg1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Velocity</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:LENGTH-EXP>1</ns0:LENGTH-EXP>
+                  <ns0:TIME-EXP>-1</ns0:TIME-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>Len1TiNeg2</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Acceleration</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:LENGTH-EXP>1</ns0:LENGTH-EXP>
+                  <ns0:TIME-EXP>-2</ns0:TIME-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>Len1TiNeg3</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Acceleration Time Gradient</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:LENGTH-EXP>1</ns0:LENGTH-EXP>
+                  <ns0:TIME-EXP>-3</ns0:TIME-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>Len2M1TiNeg2</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Torque</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:LENGTH-EXP>2</ns0:LENGTH-EXP>
+                  <ns0:MASS-EXP>1</ns0:MASS-EXP>
+                  <ns0:TIME-EXP>-2</ns0:TIME-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>Len2M1TiNeg3</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Torque Time Gradient</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:LENGTH-EXP>2</ns0:LENGTH-EXP>
+                  <ns0:MASS-EXP>1</ns0:MASS-EXP>
+                  <ns0:TIME-EXP>-3</ns0:TIME-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>Len2M1TiNeg3INeg1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Voltage</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:LENGTH-EXP>2</ns0:LENGTH-EXP>
+                  <ns0:MASS-EXP>1</ns0:MASS-EXP>
+                  <ns0:TIME-EXP>-3</ns0:TIME-EXP>
+                  <ns0:CURRENT-EXP>-1</ns0:CURRENT-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>LenNeg1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Inverse Length</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:LENGTH-EXP>-1</ns0:LENGTH-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>LenNeg1M1TiNeg2</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Pressure</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:LENGTH-EXP>-1</ns0:LENGTH-EXP>
+                  <ns0:MASS-EXP>1</ns0:MASS-EXP>
+                  <ns0:TIME-EXP>-2</ns0:TIME-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>M1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Mass</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:MASS-EXP>1</ns0:MASS-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>M1TiNeg1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Translational Dumping</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:MASS-EXP>1</ns0:MASS-EXP>
+                  <ns0:TIME-EXP>-1</ns0:TIME-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>M1TiNeg2</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Surface Tension</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:MASS-EXP>1</ns0:MASS-EXP>
+                  <ns0:TIME-EXP>-2</ns0:TIME-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>NoDimension</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Dimensionless</ns0:L-4>
+                  </ns0:LONG-NAME>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>NoDimension_1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Ratio</ns0:L-4>
+                  </ns0:LONG-NAME>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>NoDimension_2</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Angle</ns0:L-4>
+                  </ns0:LONG-NAME>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>T1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Absolute Temperature</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:TEMPERATURE-EXP>1</ns0:TEMPERATURE-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>T1_1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Relative Temperature</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:TEMPERATURE-EXP>1</ns0:TEMPERATURE-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>T1_2</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Absolute Temperature</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:TEMPERATURE-EXP>1</ns0:TEMPERATURE-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>Ti1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Time</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:TIME-EXP>1</ns0:TIME-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>TiNeg1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Frequency</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:TIME-EXP>-1</ns0:TIME-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>TiNeg1_1</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Ratio Gradient</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:TIME-EXP>-1</ns0:TIME-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>TiNeg1_2</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Angular Speed</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:TIME-EXP>-1</ns0:TIME-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+                <ns0:PHYSICAL-DIMENSION>
+                  <ns0:SHORT-NAME>TiNeg2</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Angular Acceleration</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:TIME-EXP>-2</ns0:TIME-EXP>
+                </ns0:PHYSICAL-DIMENSION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

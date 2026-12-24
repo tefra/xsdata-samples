@@ -17,7 +17,8 @@ class CanNmClusterCoupling:
     clusters.
 
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        NmConfig.nmClusterCoupling
     :ivar coupled_cluster_refs: Reference to coupled CAN Clusters.
     :ivar nm_busload_reduction_enabled: Enables busload reduction
         support

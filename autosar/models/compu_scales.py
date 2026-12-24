@@ -15,9 +15,7 @@ class CompuScales:
 
     :ivar compu_scales: This represents one scale within the compu
         method. Note that it contains a Variationpoint in order to
-        support blueprints of enumerations. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        support blueprints of enumerations.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

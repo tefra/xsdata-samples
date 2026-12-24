@@ -13,7 +13,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class DataTransformationStatusForwardingEnum:
     """
     This enumeration defines different ways how a RunnableEntity shall be
-    able to forward status into the transformer chain.
+    able to forward status code into the transformer chain.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

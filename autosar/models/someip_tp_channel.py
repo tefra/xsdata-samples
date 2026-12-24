@@ -11,6 +11,7 @@ from .category_string import CategoryString
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .positive_integer import PositiveInteger
 from .short_name_fragment import ShortNameFragment
 from .time_value import TimeValue
 
@@ -48,6 +49,10 @@ class SomeipTpChannel:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar burst_size: Specifies the number of segments that shall be
+        transmitted in a burst ignoring separationTime. SeparationTime
+        will then only be applied between bursts. If not configured,
+        SeparationTime will be applied between all frames.
     :ivar rx_timeout_time: Timer to monitor the successful reception. It
         is started when the first NPdu is received, restarted after
         reception of intermediate NPdus, and is stopped when the last
@@ -146,6 +151,14 @@ class SomeipTpChannel:
         default=None,
         metadata={
             "name": "ANNOTATIONS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    burst_size: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "BURST-SIZE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

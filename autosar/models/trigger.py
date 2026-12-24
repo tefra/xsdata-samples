@@ -22,8 +22,12 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class Trigger:
     """
-    A trigger which is provided (i.e. released) or required (i.e. used to
-    activate something) in the given context.
+    '''begin restrict to AP''' The Trigger represents a special kind of an
+    event (without data) at which occurrence the Service Consumer shall
+    react in a particular manner. '''end restrict to AP''' '''begin
+    restrict to CP''' A trigger which is provided (i.e. released) or
+    required (i.e. used to activate something) in the given context. '''end
+    restrict to CP'''.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -55,7 +59,11 @@ class Trigger:
     :ivar trigger_period: Optional definition of a period in case of a
         periodically (time or angle) driven external trigger.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswModuleDescription.releasedTrigger Applicable for:
+        BswModuleDescription.requiredTrigger Applicable for:
+        ServiceInterface.trigger Not Applicable for:
+        TriggerInterface.trigger
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

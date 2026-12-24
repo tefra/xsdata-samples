@@ -17,30 +17,47 @@ class SwComponentDocumentation:
     :ivar sw_feature_def: This element contains the definition of the
         physical functionality of this software component. This
         definition is more or less formal and is intended to be
-        delivered from modeling tools.
+        delivered from modeling tools. This aggregation contains a
+        variation point although it is not variant. Therefore, this
+        variation point shall not exist in models. See constr_2638.
     :ivar sw_feature_desc: This element contains the textual description
         of the software functionality of this software component. Expert
-        should write this description.
+        should write this description. This aggregation contains a
+        variation point although it is not variant. Therefore, this
+        variation point shall not exist in models. See constr_2638.
     :ivar sw_test_desc: This element contains suggestions and hints for
         the test of the software functionality of this software
-        component.
+        component. This aggregation contains a variation point although
+        it is not variant. Therefore, this variation point shall not
+        exist in models. See constr_2638.
     :ivar sw_calibration_notes: This element contains calibration
-        instructions and hints for a calibration engineer.
+        instructions and hints for a calibration engineer. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar sw_maintenance_notes: This element contains information
-        regarding the software maintenance of the component.
+        regarding the software maintenance of the component. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar sw_diagnostics_notes: This element contains general
-        information about diagnostics issues within the component.
+        information about diagnostics issues within the component. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar sw_carb_doc: This element records the documentation requested
-        by CARB.
+        by CARB. This aggregation contains a variation point although it
+        is not variant. Therefore, this variation point shall not exist
+        in models. See constr_2638.
     :ivar chapter: These chapters provide additional information about
         the software component that do not fit in the other chapters.
         Note that this is subject to variation because Chapter
         aggregations in the role chapter are variant within the
-        documentation in general. The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        documentation in general.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswModuleDescription.bswModuleDocumentation Applicable for:
+        SwComponentType.swComponentDocumentation
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

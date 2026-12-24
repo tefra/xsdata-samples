@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00054.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <LONG-NAME>
+        <L-4 L="EN">AUTOSAR</L-4>
+      </LONG-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>AISpecification</SHORT-NAME>
+          <LONG-NAME>
+            <L-4 L="EN">AISpecification</L-4>
+          </LONG-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>LifeCycleInfoSets</SHORT-NAME>
+              <CATEGORY>STANDARD</CATEGORY>
+              <REFERENCE-BASES>
+                <REFERENCE-BASE>
+                  <SHORT-LABEL>LifeCycleStateDefinitionGroups</SHORT-LABEL>
+                  <PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups</PACKAGE-REF>
+                </REFERENCE-BASE>
+                <REFERENCE-BASE>
+                  <SHORT-LABEL>PortInterfaces</SHORT-LABEL>
+                  <PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/PortInterfaces_Blueprint</PACKAGE-REF>
+                </REFERENCE-BASE>
+                <REFERENCE-BASE>
+                  <SHORT-LABEL>Units</SHORT-LABEL>
+                  <PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/PhysicalUnits/Units_Blueprint</PACKAGE-REF>
+                </REFERENCE-BASE>
+                <REFERENCE-BASE>
+                  <SHORT-LABEL>Units_obsolete</SHORT-LABEL>
+                  <PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/Units_obsolete</PACKAGE-REF>
+                </REFERENCE-BASE>
+                <REFERENCE-BASE>
+                  <SHORT-LABEL>DataConstrs</SHORT-LABEL>
+                  <PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/DataConstrs_Blueprint</PACKAGE-REF>
+                </REFERENCE-BASE>
+                <REFERENCE-BASE>
+                  <SHORT-LABEL>KeywordSets</SHORT-LABEL>
+                  <PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/KeywordSets_Blueprint</PACKAGE-REF>
+                </REFERENCE-BASE>
+                <REFERENCE-BASE>
+                  <SHORT-LABEL>ApplicationDataTypes</SHORT-LABEL>
+                  <PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/ApplicationDataTypes_Blueprint</PACKAGE-REF>
+                </REFERENCE-BASE>
+                <REFERENCE-BASE>
+                  <SHORT-LABEL>CompuMethods</SHORT-LABEL>
+                  <PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/CompuMethods_Blueprint</PACKAGE-REF>
+                </REFERENCE-BASE>
+                <REFERENCE-BASE>
+                  <SHORT-LABEL>PhysicalDimensions_obsolete</SHORT-LABEL>
+                  <PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/PhysicalDimensions_obsolete</PACKAGE-REF>
+                </REFERENCE-BASE>
+                <REFERENCE-BASE>
+                  <SHORT-LABEL>PhysicalDimensions</SHORT-LABEL>
+                  <PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/PhysicalUnits/PhysicalDimensions_Blueprint</PACKAGE-REF>
+                </REFERENCE-BASE>
+                <REFERENCE-BASE>
+                  <SHORT-LABEL>PortPrototypeBlueprints</SHORT-LABEL>
+                  <PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/PortPrototypeBlueprints_Blueprint</PACKAGE-REF>
+                </REFERENCE-BASE>
+              </REFERENCE-BASES>
+              <ELEMENTS>
+                <LIFE-CYCLE-INFO-SET>
+                  <SHORT-NAME>AISpecificationExamples_LifeCycles</SHORT-NAME>
+                  <LIFE-CYCLE-INFOS>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="APPLICATION-PRIMITIVE-DATA-TYPE">/AUTOSAR/AISpecification/ApplicationDataTypes_Example/TrsmTqReqTyp2</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="APPLICATION-PRIMITIVE-DATA-TYPE">/AUTOSAR/AISpecification/ApplicationDataTypes_Example/EngRunngDir2</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="APPLICATION-PRIMITIVE-DATA-TYPE">/AUTOSAR/AISpecification/ApplicationDataTypes_Example/T7</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="APPLICATION-PRIMITIVE-DATA-TYPE">/AUTOSAR/AISpecification/ApplicationDataTypes_Example/N2</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="APPLICATION-PRIMITIVE-DATA-TYPE">/AUTOSAR/AISpecification/ApplicationDataTypes_Example/EnagSt1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.1</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="APPLICATION-PRIMITIVE-DATA-TYPE">/AUTOSAR/AISpecification/ApplicationDataTypes_Example/TrsmPwrSt1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.1</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="APPLICATION-PRIMITIVE-DATA-TYPE">/AUTOSAR/AISpecification/ApplicationDataTypes_Example/GearSt1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.1</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="COMPU-METHOD">/AUTOSAR/AISpecification/CompuMethods_Example/TrsmTqReqTyp2</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="COMPU-METHOD">/AUTOSAR/AISpecification/CompuMethods_Example/EngRunngDir2</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="COMPU-METHOD">/AUTOSAR/AISpecification/CompuMethods_Example/DegCgrdLnr1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="COMPU-METHOD">/AUTOSAR/AISpecification/CompuMethods_Example/RpmLnr1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="COMPU-METHOD">/AUTOSAR/AISpecification/CompuMethods_Example/TrsmPwrSt1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.1</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="COMPU-METHOD">/AUTOSAR/AISpecification/CompuMethods_Example/EnagSt1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.1</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="COMPU-METHOD">/AUTOSAR/AISpecification/CompuMethods_Example/GearSt1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.1</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="DATA-CONSTR">/AUTOSAR/AISpecification/DataConstrs_Example/TrsmTqReqTyp2</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="DATA-CONSTR">/AUTOSAR/AISpecification/DataConstrs_Example/EngRunngDir2</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="DATA-CONSTR">/AUTOSAR/AISpecification/DataConstrs_Example/T7</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="DATA-CONSTR">/AUTOSAR/AISpecification/DataConstrs_Example/N2</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="DATA-CONSTR">/AUTOSAR/AISpecification/DataConstrs_Example/TrsmPwrSt1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.1</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="DATA-CONSTR">/AUTOSAR/AISpecification/DataConstrs_Example/EnagSt1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.1</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="DATA-CONSTR">/AUTOSAR/AISpecification/DataConstrs_Example/GearSt1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.1</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/PortInterfaces_Example/AccrPedlMeasd1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/PortInterfaces_Example/AccrPedlGrdt1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/PortInterfaces_Example/AccrPedl1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/PortInterfaces_Example/EngTqResvReqPt1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.0</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/PortInterfaces_Example/GbxCoreSt1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.1</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/PortInterfaces_Example/DrvOffElmSt1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.1</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/PortInterfaces_Example/GbxSt1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.1</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/PortInterfaces_Example/RednGbxSt1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.1</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/PortInterfaces_Example/DrvOffElmStTar1</LC-OBJECT-REF>
+                      <LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</LC-STATE-REF>
+                      <PERIOD-BEGIN>
+                        <AR-RELEASE-VERSION>4.3.1</AR-RELEASE-VERSION>
+                      </PERIOD-BEGIN>
+                    </LIFE-CYCLE-INFO>
+                  </LIFE-CYCLE-INFOS>
+                </LIFE-CYCLE-INFO-SET>
+              </ELEMENTS>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

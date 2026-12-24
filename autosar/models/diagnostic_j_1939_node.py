@@ -52,7 +52,10 @@ class DiagnosticJ1939Node:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar nm_node_ref: This represents the reference to the "virtual
         Ecu" to which the enclosing DiagnosticJ1939Node is associated.
     :ivar s: Checksum calculated by the user's tool environment for an

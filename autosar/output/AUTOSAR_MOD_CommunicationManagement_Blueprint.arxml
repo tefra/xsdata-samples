@@ -1,0 +1,672 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:ADMIN-DATA>
+    <ns0:USED-LANGUAGES>
+      <ns0:L-10 L="EN" xml:space="preserve">English</ns0:L-10>
+    </ns0:USED-LANGUAGES>
+  </ns0:ADMIN-DATA>
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>CommunicationManagement</ns0:SHORT-NAME>
+          <ns0:REFERENCE-BASES>
+            <ns0:REFERENCE-BASE>
+              <ns0:SHORT-LABEL>ArTrace</ns0:SHORT-LABEL>
+              <ns0:GLOBAL-IN-PACKAGE-REFS>
+                <ns0:GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/CommunicationManagement</ns0:GLOBAL-IN-PACKAGE-REF>
+              </ns0:GLOBAL-IN-PACKAGE-REFS>
+              <ns0:GLOBAL-ELEMENTS>
+                <ns0:GLOBAL-ELEMENT>CHAPTER</ns0:GLOBAL-ELEMENT>
+                <ns0:GLOBAL-ELEMENT>TOPIC-1</ns0:GLOBAL-ELEMENT>
+                <ns0:GLOBAL-ELEMENT>CAPTION</ns0:GLOBAL-ELEMENT>
+                <ns0:GLOBAL-ELEMENT>XREF-TARGET</ns0:GLOBAL-ELEMENT>
+              </ns0:GLOBAL-ELEMENTS>
+            </ns0:REFERENCE-BASE>
+          </ns0:REFERENCE-BASES>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>CompositionSwComponentTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:COMPOSITION-SW-COMPONENT-TYPE>
+                  <ns0:SHORT-NAME>CM</ns0:SHORT-NAME>
+                  <ns0:COMPONENTS>
+                    <ns0:SW-COMPONENT-PROTOTYPE>
+                      <ns0:SHORT-NAME>CM</ns0:SHORT-NAME>
+                      <ns0:TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/AUTOSAR/CommunicationManagement/AdaptiveApplicationSwComponentTypes_Blueprint/CM</ns0:TYPE-TREF>
+                    </ns0:SW-COMPONENT-PROTOTYPE>
+                  </ns0:COMPONENTS>
+                </ns0:COMPOSITION-SW-COMPONENT-TYPE>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>AdaptiveApplicationSwComponentTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+                  <ns0:SHORT-NAME>CM</ns0:SHORT-NAME>
+                  <ns0:PORTS>
+                    <ns0:P-PORT-PROTOTYPE>
+                      <ns0:SHORT-NAME BLUEPRINT-VALUE="VerificationStatus">VerificationStatus</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Provide services for VerificationStatus</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_CM_11367</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS/>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatus</ns0:PROVIDED-INTERFACE-TREF>
+                    </ns0:P-PORT-PROTOTYPE>
+                    <ns0:P-PORT-PROTOTYPE>
+                      <ns0:SHORT-NAME BLUEPRINT-VALUE="VerificationStatusConfigurationByFreshnessId">VerificationStatusConfigurationByFreshnessId</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Provide services for VerificationStatusConfigurationByFreshnessId</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_CM_11368</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS/>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByFreshnessId</ns0:PROVIDED-INTERFACE-TREF>
+                    </ns0:P-PORT-PROTOTYPE>
+                    <ns0:P-PORT-PROTOTYPE>
+                      <ns0:SHORT-NAME BLUEPRINT-VALUE="VerificationStatusConfigurationByDataId">VerificationStatusConfigurationByDataId</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Provide services for VerificationStatusConfigurationByDataId</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_CM_11369</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS/>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByDataId</ns0:PROVIDED-INTERFACE-TREF>
+                    </ns0:P-PORT-PROTOTYPE>
+                  </ns0:PORTS>
+                </ns0:ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ServiceInterfaces_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:SERVICE-INTERFACE>
+                  <ns0:SHORT-NAME>VerificationStatus</ns0:SHORT-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_CM_11280</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:IS-SERVICE>true</ns0:IS-SERVICE>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>com</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>com</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>secoc</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>secoc</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:MAJOR-VERSION>1</ns0:MAJOR-VERSION>
+                  <ns0:MINOR-VERSION>0</ns0:MINOR-VERSION>
+                  <ns0:EVENTS>
+                    <ns0:VARIABLE-DATA-PROTOTYPE>
+                      <ns0:SHORT-NAME>VerificationStatus</ns0:SHORT-NAME>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_CM_10048</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/CommunicationManagement/ImplementationDataTypes_Blueprint/VerificationStatusContainer</ns0:TYPE-TREF>
+                    </ns0:VARIABLE-DATA-PROTOTYPE>
+                  </ns0:EVENTS>
+                </ns0:SERVICE-INTERFACE>
+                <ns0:SERVICE-INTERFACE>
+                  <ns0:SHORT-NAME>VerificationStatusConfigurationByFreshnessId</ns0:SHORT-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_CM_11281</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:IS-SERVICE>true</ns0:IS-SERVICE>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>com</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>com</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>secoc</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>secoc</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:MAJOR-VERSION>1</ns0:MAJOR-VERSION>
+                  <ns0:MINOR-VERSION>0</ns0:MINOR-VERSION>
+                  <ns0:METHODS>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>VerifyStatusOverride</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This service method provides the ability to force specific behavior of SecOc: accept or drop a message with or without performing the verification of authenticator or independent of the authenticator verification result, and to force a specific result for VerificationStatusResult allowing additional fault handling in the application.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_CM_10049</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>freshnessID</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Freshness value ID for which the override operation shall happen</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint16_t</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>overrideStatus</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">The override status enum that defines whether verification is executed and whether the message is passed on, and for how long the override is active</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/CommunicationManagement/ImplementationDataTypes_Blueprint/OverrideStatus</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>numberOfMessagesToOverride</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Number of sequential VerifyStatus to override when using a specific counter for authentication verification. This is only considered when OverrideStatus is equal to kSecOcOverrideDropUntilLimit, kSecOcOverrideSkipUntilLimit or kSecOcOverridePassUntilLimit.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                  </ns0:METHODS>
+                </ns0:SERVICE-INTERFACE>
+                <ns0:SERVICE-INTERFACE>
+                  <ns0:SHORT-NAME>VerificationStatusConfigurationByDataId</ns0:SHORT-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_CM_11282</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:IS-SERVICE>true</ns0:IS-SERVICE>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>com</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>com</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>secoc</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>secoc</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:MAJOR-VERSION>1</ns0:MAJOR-VERSION>
+                  <ns0:MINOR-VERSION>0</ns0:MINOR-VERSION>
+                  <ns0:METHODS>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>VerifyStatusOverride</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This service method provides the ability to force specific behavior of SecOc: accept or drop a message with or without performing the verification of authenticator or independent of the authenticator verification result, and to force a specific result for VerificationStatusResult allowing additional fault handling in the application.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_CM_10050</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>dataID</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Data ID for which the override operation shall happen</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint16_t</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>overrideStatus</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">The override status enum that defines whether verification is executed and whether the message is passed on, and for how long the override is active</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/CommunicationManagement/ImplementationDataTypes_Blueprint/OverrideStatus</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>numberOfMessagesToOverride</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Number of sequential VerifyStatus to override when using a specific counter for authentication verification. This is only considered when OverrideStatus is equal to kSecOcOverrideDropUntilLimit, kSecOcOverrideSkipUntilLimit or kSecOcOverridePassUntilLimit.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                  </ns0:METHODS>
+                </ns0:SERVICE-INTERFACE>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ImplementationDataTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:ELEMENTS>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>VerificationStatusContainer</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Data structure to bundle the status of a verification attempt for a specific Freshness Value and Data ID</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRUCTURE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_CM_11283</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>com</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>com</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>secoc</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>secoc</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:SUB-ELEMENTS>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>freshnessValueID</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Identifier of the Freshness Value which resulted in the Verification Status.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint16_t</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>verificationStatus</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Result of verification attempt.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/CommunicationManagement/ImplementationDataTypes_Blueprint/VerificationStatusResult</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                    <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                      <ns0:SHORT-NAME>secOCDataId</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Data ID of SecOCDataId</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:TYPE-REFERENCE>
+                        <ns0:INPLACE>false</ns0:INPLACE>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint16_t</ns0:TYPE-REFERENCE-REF>
+                      </ns0:TYPE-REFERENCE>
+                    </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
+                  </ns0:SUB-ELEMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>VerificationStatusResult</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Data structure to bundle the status of a verification attempt for a specific Freshness Value and Data ID</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_CM_11284</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:SW-DATA-DEF-PROPS>
+                    <ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                      <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/CommunicationManagement/CompuMethods_Blueprint/VerificationStatusResult</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/CommunicationManagement/DataConstrs_Blueprint/VerificationStatusResult</ns0:DATA-CONSTR-REF>
+                      </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                  </ns0:SW-DATA-DEF-PROPS>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>com</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>com</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>secoc</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>secoc</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>OverrideStatus</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Override Status enum</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_CM_11285</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:SW-DATA-DEF-PROPS>
+                    <ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                      <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/CommunicationManagement/CompuMethods_Blueprint/OverrideStatus</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/CommunicationManagement/DataConstrs_Blueprint/OverrideStatus</ns0:DATA-CONSTR-REF>
+                      </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                  </ns0:SW-DATA-DEF-PROPS>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>com</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>com</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>secoc</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>secoc</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>VerificationStatusResult</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x05</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>OverrideStatus</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x43</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>CompuMethods_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:COMPU-METHOD>
+                  <ns0:SHORT-NAME>VerificationStatusResult</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>TEXTTABLE</ns0:CATEGORY>
+                  <ns0:COMPU-INTERNAL-TO-PHYS>
+                    <ns0:COMPU-SCALES>
+                      <ns0:COMPU-SCALE>
+                        <ns0:SYMBOL>kSecOcVerificationSuccess</ns0:SYMBOL>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Verification successful</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:UPPER-LIMIT>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:SYMBOL>kSecOcVerificationFailure</ns0:SYMBOL>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Verification not successful</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:UPPER-LIMIT>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:SYMBOL>kSecOcFreshnessFailure</ns0:SYMBOL>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Verification not successful because of wrong freshness value.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:UPPER-LIMIT>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:SYMBOL>kSecOcAuthenticationBuildFailure</ns0:SYMBOL>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Verification not successful because of wrong build authentication codes</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x03</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x03</ns0:UPPER-LIMIT>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:SYMBOL>kSecOcNoVerification</ns0:SYMBOL>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Verification has been skipped and the data has been provided to the application as is.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x04</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x04</ns0:UPPER-LIMIT>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:SYMBOL>kSecOcVerificationFailureOverwritten</ns0:SYMBOL>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Verification failed, but the PDU was passed on to the application due to the override status for this PDU.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x05</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x05</ns0:UPPER-LIMIT>
+                      </ns0:COMPU-SCALE>
+                    </ns0:COMPU-SCALES>
+                  </ns0:COMPU-INTERNAL-TO-PHYS>
+                </ns0:COMPU-METHOD>
+                <ns0:COMPU-METHOD>
+                  <ns0:SHORT-NAME>OverrideStatus</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>TEXTTABLE</ns0:CATEGORY>
+                  <ns0:COMPU-INTERNAL-TO-PHYS>
+                    <ns0:COMPU-SCALES>
+                      <ns0:COMPU-SCALE>
+                        <ns0:SYMBOL>kSecOcOverrideDropUntilNotice</ns0:SYMBOL>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Until further notice, authenticator verification is not performed, PDU is dropped, verification result is set to kSecOcNoVerification.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x00</ns0:UPPER-LIMIT>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:SYMBOL>kSecOcOverrideDropUntilLimit</ns0:SYMBOL>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Until NumberOfMessagesToOverride is reached, authenticator verification is not performed, PDU is dropped, verification result is set to kSecOcNoVerification.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x01</ns0:UPPER-LIMIT>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:SYMBOL>kSecOcOverrideCancel</ns0:SYMBOL>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Cancel Override of VerifyStatus.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x02</ns0:UPPER-LIMIT>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:SYMBOL>kSecOcOverridePassUntilNotice</ns0:SYMBOL>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Until further notice, authenticator verification is performed, PDU is forwarded to the application independent of verification result, verification result is set to kSecOcVerificationFailureOverwritten in case of failed verification.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x40</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x40</ns0:UPPER-LIMIT>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:SYMBOL>kSecOcOverrideSkipUntilLimit</ns0:SYMBOL>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Until NumberOfMessagesToOverride is reached, authenticator verification is not performed, PDU is sent to the application, verification result is set to kSecOcNoVerification.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x41</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x41</ns0:UPPER-LIMIT>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:SYMBOL>kSecOcOverridePassUntilLimit</ns0:SYMBOL>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Until NumberOfMessagesToOverride is reached, authenticator verification is performed, PDU is sent to the application independent of verification result, verification result is set to kSecOcVerificationFailureOverwritten in case of failed verification.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x42</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x42</ns0:UPPER-LIMIT>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:SYMBOL>kSecOcOverrideSkipUntilNotice</ns0:SYMBOL>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">Until further notice, authenticator verification is not performed, PDU is sent to the application, verification result is set to kSecOcNoVerification.</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0x43</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0x43</ns0:UPPER-LIMIT>
+                      </ns0:COMPU-SCALE>
+                    </ns0:COMPU-SCALES>
+                  </ns0:COMPU-INTERNAL-TO-PHYS>
+                </ns0:COMPU-METHOD>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>LifeCycleInfoSets</ns0:SHORT-NAME>
+              <ns0:ELEMENTS>
+                <ns0:LIFE-CYCLE-INFO-SET>
+                  <ns0:SHORT-NAME>Requirements</ns0:SHORT-NAME>
+                  <ns0:DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:DEFAULT-LC-STATE-REF>
+                  <ns0:LIFE-CYCLE-INFOS>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_10048</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_10049</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_10050</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11280</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11281</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11282</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11283</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11284</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11285</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11367</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11368</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CM_11369</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                  </ns0:LIFE-CYCLE-INFOS>
+                  <ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF DEST="LIFE-CYCLE-STATE-DEFINITION-GROUP">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates</ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF>
+                </ns0:LIFE-CYCLE-INFO-SET>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

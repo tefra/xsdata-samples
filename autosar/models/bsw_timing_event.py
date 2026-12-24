@@ -72,7 +72,8 @@ class BswTimingEvent:
         disabled.
     :ivar starts_on_event_ref: The entity which is started by the event.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswInternalBehavior.event
     :ivar period: Requirement for the time period (in seconds) by which
         this event is triggered.
     :ivar s: Checksum calculated by the user's tool environment for an

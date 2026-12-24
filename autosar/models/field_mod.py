@@ -56,7 +56,10 @@ class FieldType:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar sw_data_def_props: This property allows to specify data
-        definition properties which apply on data prototype level.
+        definition properties which apply on data prototype level. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar type_tref: This represents the corresponding data type.
     :ivar has_getter: This attribute controls whether read access is
         foreseen to this field.
@@ -65,7 +68,9 @@ class FieldType:
     :ivar has_setter: This attribute controls whether write access is
         foreseen to this field.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ApplicationInterface.attribute Applicable for:
+        ServiceInterface.field
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

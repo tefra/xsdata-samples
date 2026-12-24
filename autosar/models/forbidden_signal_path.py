@@ -27,7 +27,8 @@ class ForbiddenSignalPath:
     :ivar introduction: This represents introductory documentation about
         the signal path constraint.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.signalPathConstraint
     :ivar operations: Reference to the operation arguments of one
         operation which shall not take the predefined way in the
         topology.

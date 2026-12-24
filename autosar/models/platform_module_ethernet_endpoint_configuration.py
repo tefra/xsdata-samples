@@ -8,6 +8,9 @@ from .admin_data import (
     DocumentationBlock,
     VariationPoint,
 )
+from .ap_application_endpoint_subtypes_enum import (
+    ApApplicationEndpointSubtypesEnum,
+)
 from .category_string import CategoryString
 from .ethernet_communication_connector_subtypes_enum import (
     EthernetCommunicationConnectorSubtypesEnum,
@@ -17,8 +20,9 @@ from .ip4_address_string import Ip4AddressString
 from .ip6_address_string import Ip6AddressString
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
-from .positive_integer import PositiveInteger
 from .ref import Ref
+from .remote_endpoint_configuration import RemoteEndpointConfiguration
+from .secure_com_props_subtypes_enum import SecureComPropsSubtypesEnum
 from .short_name_fragment import ShortNameFragment
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -28,7 +32,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class PlatformModuleEthernetEndpointConfiguration:
     """
     This meta-class defines the attributes for the configuration of a port,
-    protocol type and IP address of the communication on a VLAN.
+    protocol type and IP address (local address) of the communication on a
+    VLAN.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -56,7 +61,10 @@ class PlatformModuleEthernetEndpointConfiguration:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar communication_connector_ref: Reference to the
         CommunicationConnector (VLAN) for which the network
         configuration is defined.
@@ -64,9 +72,18 @@ class PlatformModuleEthernetEndpointConfiguration:
         the message will be transmitted.
     :ivar ipv_6_multicast_ip_address: Multicast IPv6 Address to which
         the message will be transmitted.
-    :ivar tcp_port: This attribute allows to configure a tcp port
+    :ivar remote_configs: Defintion of remote addresses of peers.
+    :ivar secure_com_props_for_tcp_ref: Reference to communication
+        security configuration settings that are valid for the tcp
+        unicast endpoint (Tcp Port + unicast IP Address) defined by the
+        PlatformModuleEthernetEndpointConfiguration.
+    :ivar secure_com_props_for_udp_ref: Reference to communication
+        security configuration settings that are valid for the udp
+        unicast endpoint (Udp Port + unicast IP Address) defined by the
+        PlatformModuleEthernetEndpointConfiguration.
+    :ivar tcp_port_ref: This reference allows to configure a tcp port
         number.
-    :ivar udp_port: This attribute allows to configure a udp port
+    :ivar udp_port_ref: This reference allows to configure a udp port
         number.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
@@ -202,18 +219,54 @@ class PlatformModuleEthernetEndpointConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tcp_port: PositiveInteger | None = field(
+    remote_configs: (
+        PlatformModuleEthernetEndpointConfiguration.RemoteConfigs | None
+    ) = field(
         default=None,
         metadata={
-            "name": "TCP-PORT",
+            "name": "REMOTE-CONFIGS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    udp_port: PositiveInteger | None = field(
+    secure_com_props_for_tcp_ref: (
+        PlatformModuleEthernetEndpointConfiguration.SecureComPropsForTcpRef
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "UDP-PORT",
+            "name": "SECURE-COM-PROPS-FOR-TCP-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    secure_com_props_for_udp_ref: (
+        PlatformModuleEthernetEndpointConfiguration.SecureComPropsForUdpRef
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SECURE-COM-PROPS-FOR-UDP-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    tcp_port_ref: (
+        PlatformModuleEthernetEndpointConfiguration.TcpPortRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "TCP-PORT-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    udp_port_ref: (
+        PlatformModuleEthernetEndpointConfiguration.UdpPortRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "UDP-PORT-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -266,6 +319,55 @@ class PlatformModuleEthernetEndpointConfiguration:
     @dataclass(kw_only=True)
     class CommunicationConnectorRef(Ref):
         dest: EthernetCommunicationConnectorSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class RemoteConfigs:
+        remote_endpoint_configuration: list[RemoteEndpointConfiguration] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "REMOTE-ENDPOINT-CONFIGURATION",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+
+    @dataclass(kw_only=True)
+    class SecureComPropsForTcpRef(Ref):
+        dest: SecureComPropsSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class SecureComPropsForUdpRef(Ref):
+        dest: SecureComPropsSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class TcpPortRef(Ref):
+        dest: ApApplicationEndpointSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class UdpPortRef(Ref):
+        dest: ApApplicationEndpointSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

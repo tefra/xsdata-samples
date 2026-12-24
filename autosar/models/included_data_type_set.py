@@ -23,8 +23,8 @@ class IncludedDataTypeSet:
     prefix on enumeration literals, lowerLimit and upperLimit constants
     created by the RTE.
 
-    :ivar data_type_refs: AutosarDataType belonging to the
-        includedDataTypeSet
+    :ivar data_type_refs: [ARMetaClass{AutosarDataType}] belonging to
+        the [ARTechTerm{includedDataTypeSet}].
     :ivar literal_prefix: LiteralPrefix defines a common prefix for all
         AutosarDataTypes of the includedDataTypeSet to be added on
         enumeration literals, lowerLimit and upperLimit constants

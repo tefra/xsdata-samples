@@ -28,15 +28,23 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class OffsetTimingConstraint:
     """
     Bounds the time offset between the occurrence of two timing events,
-    without requiring a direct functional dependency between the source and
-    the target.
+    without requiring a direct functional dependency between the
+    [ARMetaClassRole{source}{OffsetTimingConstraint}] and the
+    [ARMetaClassRole{target}{OffsetTimingConstraint}].
 
-    If the target event occurs, it is expected to occur earliest with the
-    minimum, and latest with the maximum offset relatively after the
-    occurrence of the source event. Note: not every source event occurrence
-    shall be followed by a target event occurrence. In contrast to
-    LatencyTimingConstraint, there shall not necessarily be a causal
-    dependency between the source and target event.
+    If the [ARMetaClassRole{target}{OffsetTimingConstraint}] event occurs,
+    it is expected to occur earliest with the
+    [ARMetaClassRole{minimum}{OffsetTimingConstraint}], and latest with the
+    [ARMetaClassRole{maximum}{OffsetTimingConstraint}] offset relatively
+    after the occurrence of the
+    [ARMetaClassRole{source}{OffsetTimingConstraint}] event. Note: not
+    every [ARMetaClassRole{source}{OffsetTimingConstraint}] event
+    occurrence shall be followed by a
+    [ARMetaClassRole{target}{OffsetTimingConstraint}] event occurrence. In
+    contrast to [ARMetaClass{LatencyTimingConstraint}], there shall not
+    necessarily be a causal dependency between the
+    [ARMetaClassRole{source}{OffsetTimingConstraint}] and
+    [ARMetaClassRole{target}{OffsetTimingConstraint}] event.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -63,15 +71,18 @@ class OffsetTimingConstraint:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar trace_refs: This assocation represents the ability to trace to
-        upstream requirements / constraints. This supports for example
-        the bottom up tracing ProjectObjectives &lt;- MainRequirements
-        &lt;- Features &lt;- RequirementSpecs &lt;- BSW/AI
+    :ivar trace_refs: This association represents the ability to trace
+        to upstream requirements / constraints. This supports for
+        example  the bottom up tracing ProjectObjectives &lt;-
+        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
+        BSW/AI
     :ivar timing_condition_ref: A timing condition the timing constraint
         depends on. In other words it specifies the condition the timing
         constraint holds.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TimingExtension.timingGuarantee Applicable for:
+        TimingExtension.timingRequirement
     :ivar source_ref: The timing event that the target event is to be
         synchronized with.
     :ivar target_ref: The timing event which is expected to occur timely

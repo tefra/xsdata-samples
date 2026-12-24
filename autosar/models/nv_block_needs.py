@@ -69,7 +69,7 @@ class NvBlockNeeds:
         Blocks are given in a contiguous area.
     :ivar ram_block_status_control: This attribute defines how the
         management of the RAM Block status is controlled.
-    :ivar readonly: True: data of this NVRAM Block are write protected
+    :ivar readonly: true: data of this NVRAM Block are write protected
         for normal operation (but protection can be disabled) false: no
         restriction
     :ivar reliability: Reliability against data loss on the non-volatile
@@ -98,6 +98,10 @@ class NvBlockNeeds:
         Block shall be implicitly stored immediately during or after
         execution of the according SW-C RunnableEntity by the basic
         software.
+    :ivar store_on_change: This attribute defines whether the associated
+        RAM Block shall be stored immediately if the written value is
+        different to the value stored in the associated RAM Block(s)
+        during or after execution of the according SW-C RunnableEntity.
     :ivar use_auto_validation_at_shut_down: If set to true the RAM Block
         shall be auto validated during shutdown phase.
     :ivar use_crc_comp_mechanism: If set to true the CRC of the RAM
@@ -326,6 +330,14 @@ class NvBlockNeeds:
         default=None,
         metadata={
             "name": "STORE-IMMEDIATE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    store_on_change: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "STORE-ON-CHANGE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

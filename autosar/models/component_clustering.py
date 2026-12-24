@@ -24,7 +24,8 @@ class ComponentClustering:
     :ivar introduction: This represents introductory documentation about
         the mapping constraint.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.mappingConstraint
     :ivar clustered_component_irefs: Reference to the components that
         have to be mapped together.
     :ivar mapping_scope: This attribute indicates whether the

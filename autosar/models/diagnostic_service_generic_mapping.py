@@ -9,18 +9,19 @@ from .admin_data import (
     VariationPoint,
 )
 from .category_string import CategoryString
+from .cp_software_cluster_subtypes_enum import CpSoftwareClusterSubtypesEnum
 from .diagnostic_service_instance_subtypes_enum import (
     DiagnosticServiceInstanceSubtypesEnum,
 )
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .p_port_prototype_in_executable_instance_ref import (
+    PPortPrototypeInExecutableInstanceRef,
+)
 from .process_design_subtypes_enum import ProcessDesignSubtypesEnum
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
-from .swc_service_dependency_in_executable_instance_ref import (
-    SwcServiceDependencyInExecutableInstanceRef,
-)
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -57,15 +58,24 @@ class DiagnosticServiceGenericMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar provider_software_cluster_ref: This reference can be used in
+        an early design phase to associate an element of a diagnostic
+        extract with an existing provided CPSoftwareCluster.
+    :ivar requester_software_cluster_ref: This reference can be used in
+        an early design phase to associate an element of a diagnostic
+        extract with an existing requested CPSoftwareCluster.
     :ivar diagnostic_service_instance_ref: Reference to the
         ServiceInstance  mapped to a SWC service port.
+    :ivar p_port_prototype_in_executable_iref: This aggregation allows
+        for the usage of the DiagnosticServiceGenericMapping on the
+        AUTOSAR adaptive platform.
     :ivar process_ref: Reference to the representation of a Process that
         is required because the mapping could be different for different
         Processes referring to a specific Executable.
-    :ivar swc_service_dependency_in_executable_iref: This aggregation
-        allows for the usage of the DiagnosticServiceGenericMapping on
-        the AUTOSAR adaptive platform.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -171,6 +181,26 @@ class DiagnosticServiceGenericMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    provider_software_cluster_ref: (
+        DiagnosticServiceGenericMapping.ProviderSoftwareClusterRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "PROVIDER-SOFTWARE-CLUSTER-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    requester_software_cluster_ref: (
+        DiagnosticServiceGenericMapping.RequesterSoftwareClusterRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "REQUESTER-SOFTWARE-CLUSTER-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     diagnostic_service_instance_ref: (
         DiagnosticServiceGenericMapping.DiagnosticServiceInstanceRef | None
     ) = field(
@@ -181,20 +211,20 @@ class DiagnosticServiceGenericMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    process_ref: DiagnosticServiceGenericMapping.ProcessRef | None = field(
+    p_port_prototype_in_executable_iref: (
+        PPortPrototypeInExecutableInstanceRef | None
+    ) = field(
         default=None,
         metadata={
-            "name": "PROCESS-REF",
+            "name": "P-PORT-PROTOTYPE-IN-EXECUTABLE-IREF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    swc_service_dependency_in_executable_iref: (
-        SwcServiceDependencyInExecutableInstanceRef | None
-    ) = field(
+    process_ref: DiagnosticServiceGenericMapping.ProcessRef | None = field(
         default=None,
         metadata={
-            "name": "SWC-SERVICE-DEPENDENCY-IN-EXECUTABLE-IREF",
+            "name": "PROCESS-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -242,6 +272,24 @@ class DiagnosticServiceGenericMapping:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+
+    @dataclass(kw_only=True)
+    class ProviderSoftwareClusterRef(Ref):
+        dest: CpSoftwareClusterSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class RequesterSoftwareClusterRef(Ref):
+        dest: CpSoftwareClusterSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
 
     @dataclass(kw_only=True)

@@ -57,16 +57,16 @@ class NmConfig:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar nm_clusters: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
-    :ivar nm_cluster_couplings: The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was -1.
-    :ivar nm_if_ecus: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar nm_clusters: Collection of NM Clusters atpVariation: Derived,
+        because cluster can be variable.
+    :ivar nm_cluster_couplings: Collection of NmClusterCouplings
+        atpVariation: Derived, because NmCluster can vary.
+    :ivar nm_if_ecus: Collection of NM ECUs atpVariation: Derived,
+        because EcuInstance can be variable.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

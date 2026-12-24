@@ -51,14 +51,16 @@ class UserDefinedEthernetFrame:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar frame_length: The used length (in bytes) of the referencing
         frame. Should not be confused with a static byte length reserved
         for each frame by some platforms (e.g. FlexRay). The frameLength
         of zero bytes is allowed. Please consider also TPS_SYST_02255.
-    :ivar pdu_to_frame_mappings: The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was -1.
+    :ivar pdu_to_frame_mappings: A frames layout as a sequence of Pdus.
+        atpVariation: The content of a frame can be variable.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

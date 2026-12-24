@@ -10,23 +10,35 @@ from .admin_data import (
     VariationPoint,
 )
 from .can_communication_connector import CanCommunicationConnector
+from .can_communication_controller import CanCommunicationController
 from .category_string import CategoryString
+from .crypto_key_slot_design import CryptoKeySlotDesign
+from .do_ip_functional_cluster_design import DoIpFunctionalClusterDesign
 from .eth_ip_props_subtypes_enum import EthIpPropsSubtypesEnum
 from .eth_tcp_ip_icmp_props_subtypes_enum import EthTcpIpIcmpPropsSubtypesEnum
 from .eth_tcp_ip_props_subtypes_enum import EthTcpIpPropsSubtypesEnum
 from .ethernet_communication_connector import EthernetCommunicationConnector
+from .ethernet_communication_controller import EthernetCommunicationController
 from .flexray_communication_connector import FlexrayCommunicationConnector
+from .flexray_communication_controller import FlexrayCommunicationController
 from .identifier import Identifier
 from .lin_communication_connector import LinCommunicationConnector
+from .lin_master import LinMaster
+from .lin_slave import LinSlave
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .processor import Processor
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 from .someip_service_discovery import SomeipServiceDiscovery
 from .time_value import TimeValue
 from .ttcan_communication_connector import TtcanCommunicationConnector
+from .ttcan_communication_controller import TtcanCommunicationController
 from .user_defined_communication_connector import (
     UserDefinedCommunicationConnector,
+)
+from .user_defined_communication_controller import (
+    UserDefinedCommunicationController,
 )
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -64,22 +76,39 @@ class MachineDesign:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar access_control: This attribute defines how the access
         restriction to the Service Instance is defined.
     :ivar communication_connectors: This aggregation defines the network
-        connection of the machine.
-    :ivar eth_ip_props_ref: Maschine specific IP attributes.
+        connection of the machine. This aggregation contains a variation
+        point although it is not variant. Therefore, this variation
+        point shall not exist in models. See constr_2638.
+    :ivar communication_controllers: CommunicationControllers of the
+        Machine that are used for description of 10-Base-T1S topologies
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
+    :ivar crypto_key_slots: This aggregation represents the key slots
+        for which a key slot design is created in the context of the
+        enclosing machine design.
+    :ivar eth_ip_props_refs: Machine specific IP attributes.
+    :ivar functional_cluster_designs: Configuration settings for
+        Functional Clusters on the machine design level.
     :ivar pn_reset_timer: Specifies the runtime of the reset timer in
         seconds. This reset time is valid for the reset of PN requests.
     :ivar pnc_prepare_sleep_timer: Time in seconds the PNC state machine
         shall wait in PNC_PREPARE_SLEEP.
-    :ivar service_discover_configs: Set of service discovery
+    :ivar processors: This represents the collection of processors owned
+        by the enclosing MachineDesign.
+    :ivar service_discovery_configs: Set of service discovery
         configuration settings that are defined on the machine for
         individual CommunicationConnectors.
-    :ivar tcp_ip_icmp_props_ref: Machine specific ICMP (Internet Control
-        Message Protocol) attributes
-    :ivar tcp_ip_props_ref: Machine specific TcpIp Stack attributes.
+    :ivar tcp_ip_icmp_props_refs: Machine specific ICMP (Internet
+        Control Message Protocol) attributes
+    :ivar tcp_ip_props_refs: Machine specific TcpIp Stack attributes.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -201,10 +230,38 @@ class MachineDesign:
             },
         )
     )
-    eth_ip_props_ref: MachineDesign.EthIpPropsRef | None = field(
+    communication_controllers: (
+        MachineDesign.CommunicationControllers | None
+    ) = field(
         default=None,
         metadata={
-            "name": "ETH-IP-PROPS-REF",
+            "name": "COMMUNICATION-CONTROLLERS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    crypto_key_slots: MachineDesign.CryptoKeySlots | None = field(
+        default=None,
+        metadata={
+            "name": "CRYPTO-KEY-SLOTS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    eth_ip_props_refs: MachineDesign.EthIpPropsRefs | None = field(
+        default=None,
+        metadata={
+            "name": "ETH-IP-PROPS-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    functional_cluster_designs: (
+        MachineDesign.FunctionalClusterDesigns | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "FUNCTIONAL-CLUSTER-DESIGNS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -225,28 +282,36 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_discover_configs: MachineDesign.ServiceDiscoverConfigs | None = (
+    processors: MachineDesign.Processors | None = field(
+        default=None,
+        metadata={
+            "name": "PROCESSORS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    service_discovery_configs: MachineDesign.ServiceDiscoveryConfigs | None = (
         field(
             default=None,
             metadata={
-                "name": "SERVICE-DISCOVER-CONFIGS",
+                "name": "SERVICE-DISCOVERY-CONFIGS",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
     )
-    tcp_ip_icmp_props_ref: MachineDesign.TcpIpIcmpPropsRef | None = field(
+    tcp_ip_icmp_props_refs: MachineDesign.TcpIpIcmpPropsRefs | None = field(
         default=None,
         metadata={
-            "name": "TCP-IP-ICMP-PROPS-REF",
+            "name": "TCP-IP-ICMP-PROPS-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tcp_ip_props_ref: MachineDesign.TcpIpPropsRef | None = field(
+    tcp_ip_props_refs: MachineDesign.TcpIpPropsRefs | None = field(
         default=None,
         metadata={
-            "name": "TCP-IP-PROPS-REF",
+            "name": "TCP-IP-PROPS-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -356,16 +421,131 @@ class MachineDesign:
         )
 
     @dataclass(kw_only=True)
-    class EthIpPropsRef(Ref):
-        dest: EthIpPropsSubtypesEnum = field(
+    class CommunicationControllers:
+        can_communication_controller: list[CanCommunicationController] = field(
+            default_factory=list,
             metadata={
-                "name": "DEST",
-                "type": "Attribute",
-            }
+                "name": "CAN-COMMUNICATION-CONTROLLER",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        ethernet_communication_controller: list[
+            EthernetCommunicationController
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "ETHERNET-COMMUNICATION-CONTROLLER",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        flexray_communication_controller: list[
+            FlexrayCommunicationController
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "FLEXRAY-COMMUNICATION-CONTROLLER",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        lin_master: list[LinMaster] = field(
+            default_factory=list,
+            metadata={
+                "name": "LIN-MASTER",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        lin_slave: list[LinSlave] = field(
+            default_factory=list,
+            metadata={
+                "name": "LIN-SLAVE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        ttcan_communication_controller: list[TtcanCommunicationController] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "TTCAN-COMMUNICATION-CONTROLLER",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+        user_defined_communication_controller: list[
+            UserDefinedCommunicationController
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "USER-DEFINED-COMMUNICATION-CONTROLLER",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
 
     @dataclass(kw_only=True)
-    class ServiceDiscoverConfigs:
+    class CryptoKeySlots:
+        crypto_key_slot_design: list[CryptoKeySlotDesign] = field(
+            default_factory=list,
+            metadata={
+                "name": "CRYPTO-KEY-SLOT-DESIGN",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class EthIpPropsRefs:
+        eth_ip_props_ref: list[MachineDesign.EthIpPropsRefs.EthIpPropsRef] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "ETH-IP-PROPS-REF",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+
+        @dataclass(kw_only=True)
+        class EthIpPropsRef(Ref):
+            dest: EthIpPropsSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
+
+    @dataclass(kw_only=True)
+    class FunctionalClusterDesigns:
+        do_ip_functional_cluster_design: list[DoIpFunctionalClusterDesign] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "DO-IP-FUNCTIONAL-CLUSTER-DESIGN",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+
+    @dataclass(kw_only=True)
+    class Processors:
+        processor: list[Processor] = field(
+            default_factory=list,
+            metadata={
+                "name": "PROCESSOR",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class ServiceDiscoveryConfigs:
         someip_service_discovery: list[SomeipServiceDiscovery] = field(
             default_factory=list,
             metadata={
@@ -376,19 +556,45 @@ class MachineDesign:
         )
 
     @dataclass(kw_only=True)
-    class TcpIpIcmpPropsRef(Ref):
-        dest: EthTcpIpIcmpPropsSubtypesEnum = field(
+    class TcpIpIcmpPropsRefs:
+        tcp_ip_icmp_props_ref: list[
+            MachineDesign.TcpIpIcmpPropsRefs.TcpIpIcmpPropsRef
+        ] = field(
+            default_factory=list,
             metadata={
-                "name": "DEST",
-                "type": "Attribute",
-            }
+                "name": "TCP-IP-ICMP-PROPS-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
 
+        @dataclass(kw_only=True)
+        class TcpIpIcmpPropsRef(Ref):
+            dest: EthTcpIpIcmpPropsSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
+
     @dataclass(kw_only=True)
-    class TcpIpPropsRef(Ref):
-        dest: EthTcpIpPropsSubtypesEnum = field(
-            metadata={
-                "name": "DEST",
-                "type": "Attribute",
-            }
+    class TcpIpPropsRefs:
+        tcp_ip_props_ref: list[MachineDesign.TcpIpPropsRefs.TcpIpPropsRef] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "TCP-IP-PROPS-REF",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
         )
+
+        @dataclass(kw_only=True)
+        class TcpIpPropsRef(Ref):
+            dest: EthTcpIpPropsSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )

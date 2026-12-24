@@ -9,7 +9,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class NormalizedInstruction:
     """
     This meta-class is used to describe runtime budget needs on the target
-    system within DeterministicClient::WaitForNextActivation cycles.
+    system within DeterministicClient::WaitForActivation cycles.
 
     NormalizedInstructions does not reflect the actual number of code
     instructions, but allows the description of comparative resource needs.

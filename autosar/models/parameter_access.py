@@ -23,8 +23,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ParameterAccess:
     """
-    The presence of a ParameterAccess implies that a RunnableEntity needs
-    access to a ParameterDataPrototype.
+    The presence of a [ARTechTerm{ParameterAccess}] implies that a
+    [ARMetaClass{RunnableEntity}] needs access to a
+    [ARMetaClass{ParameterDataPrototype}].
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -54,12 +55,16 @@ class ParameterAccess:
     :ivar return_value_provision: This attribute controls the provision
         of return values for RTE APIs that correspond to the enclosing
         access point.
-    :ivar accessed_parameter: Refernce to the accessed calibration
+    :ivar accessed_parameter: Reference to the accessed calibration
         parameter.
     :ivar sw_data_def_props: This allows denote instance and access
-        specific properties, mainly input values and common axis.
+        specific properties, mainly input values and common axis. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        RunnableEntity.parameterAccess
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

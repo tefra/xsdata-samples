@@ -1,0 +1,2798 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:ADMIN-DATA>
+    <ns0:LANGUAGE>EN</ns0:LANGUAGE>
+    <ns0:USED-LANGUAGES>
+      <ns0:L-10 L="EN" xml:space="default">English</ns0:L-10>
+    </ns0:USED-LANGUAGES>
+  </ns0:ADMIN-DATA>
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>GenDef</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DiagnosticEvents</ns0:SHORT-NAME>
+              <ns0:LONG-NAME>
+                <ns0:L-4 L="EN">Standardized Production Errors</ns0:L-4>
+              </ns0:LONG-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRIF_E_NIT_CH_A</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Error detection in NIT on channel A</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">This production error shall be issued when an error in NIT on channel A was detected.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrIf_05321</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Error detection in NIT on channel A</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRIF_E_NIT_CH_A</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRIF_E_NIT_CH_A</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The channel status information shall be reported to DEM as Dem_SetEvent Status (FRIF_E_NIT_CH_A, DEM_EVENT_STATUS_PREFAILED) when any of the error bits of a single controller (Channel A NIT status data vSS!SyntaxError, vSS!Bviolation) is set <ns0:TT TYPE="ARTraceRefExt">SWS_FrIf_35120</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRIF_E_NIT_CH_A</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRIF_E_NIT_CH_A</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The channel status information shall be reported to DEM as Dem_SetEventStatus (FRIF_E_NIT_CH_A, DEM_EVENT_STATUS_PREPASSED) when none of the error bits of a single controller (Channel A NIT status data vSS!SyntaxError, vSS!Bviolation) is set <ns0:TT TYPE="ARTraceRefExt">SWS_FrIf_35120</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRIF_E_NIT_CH_B</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Error detection in NIT on channel B</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">This production error shall be issued when an error in NIT on channel B was detected.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrIf_05322</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Error detection in NIT on channel B</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRIF_E_NIT_CH_B</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRIF_E_NIT_CH_B</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The channel status information shall be reported to DEM as Dem_SetEvent Status (FRIF_E_NIT_CH_B, DEM_EVENT_STATUS_PREFAILED) when any of the error bits of a single controller (Channel B NIT status data vSS!SyntaxError, vSS!Bviolation) is set <ns0:TT TYPE="ARTraceRefExt">SWS_FrIf_45120</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRIF_E_NIT_CH_B</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRIF_E_NIT_CH_B</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The channel status information shall be reported to DEM as Dem_SetEventStatus (FRIF_E_NIT_CH_B, DEM_EVENT_STATUS_PREPASSED) when none of the error bits of a single controller (Channel B NIT status data vSS!SyntaxError, vSS!Bviolation) is set <ns0:TT TYPE="ARTraceRefExt">SWS_FrIf_45120</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRIF_E_SW_CH_A</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Error detection in SW on channel A</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">This production error shall be issued when an error in SW on channel A was detected.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrIf_05323</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Error detection in SW channel A</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRIF_E_SW_CH_A</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRIF_E_SW_CH_A</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The channel status information shall be reported to DEM as Dem_SetEvent Status (FRIF_E_SW_CH_A, DEM_EVENT_STATUS_PREFAILED) when any of the error bits of a single controller (Channel A synbol window status data vSS!SyntaxError, vSS!Bviolation) is set <ns0:TT TYPE="ARTraceRefExt">SWS_FrIf_55120</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRIF_E_SW_CH_A</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRIF_E_SW_CH_A</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The channel status information shall be reported to DEM as Dem_SetEventStatus (FRIF_E_SW_CH_A, DEM_EVENT_STATUS_PREPASSED) when none of the error bits of a single controller (Channel A symbol window status data vSS!SyntaxError, vSS!Bviolation) is set <ns0:TT TYPE="ARTraceRefExt">SWS_FrIf_55120</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRIF_E_SW_CH_B</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Error detection in SW on channel B</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">This production error shall be issued when an error in SW on channel B was detected.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrIf_05324</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Error detection in SW channel B</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRIF_E_SW_CH_B</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRIF_E_SW_CH_B</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The channel status information shall be reported to DEM as Dem_SetEvent Status (FRIF_E_SW_CH_B, DEM_EVENT_STATUS_PREFAILED) when any of the error bits of a single controller (Channel B synbol window status data vSS!SyntaxError, vSS!Bviolation) is set <ns0:TT TYPE="ARTraceRefExt">SWS_FrIf_65120</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRIF_E_SW_CH_B</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRIF_E_SW_CH_B</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The channel status information shall be reported to DEM as Dem_SetEventStatus (FRIF_E_SW_CH_B, DEM_EVENT_STATUS_PREPASSED) when none of the error bits of a single controller (Channel B symbol window status data vSS!SyntaxError, vSS!Bviolation) is set <ns0:TT TYPE="ARTraceRefExt">SWS_FrIf_65120</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRIF_E_ACS_CH_A</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Error detection in ACS on channel A</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">This production error shall be issued when an error in ACS on channel A was detected.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrIf_05325</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Error detection in ACS on channel A</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRIF_E_ACS_CH_A</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRIF_E_ACS_CH_A</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The channel status information shall be reported to DEM as Dem_SetEvent Status (FRIF_E_ACS_CH_A, DEM_EVENT_STATUS_PREFAILED) when any of the error bits of a single controller (Channel A aggregated channel status data vSS!SyntaxError, vSS!ContentError, vSS!Bviolation, vSS!TxConflict) is set <ns0:TT TYPE="ARTraceRefExt">SWS_FrIf_75120</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRIF_E_ACS_CH_A</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRIF_E_ACS_CH_A</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The channel status information shall be reported to DEM as Dem_SetEventStatus (FRIF_E_ACS_CH_A, DEM_EVENT_STATUS_PREPASSED) when none of the error bits of a single controller (Channel A aggregated channel status data vSS!SyntaxError, vSS!ContentError, vSS!Bviolation, vSS!TxConflict) is set <ns0:TT TYPE="ARTraceRefExt">SWS_FrIf_75120</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRIF_E_ACS_CH_B</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Error detection in ACS on channel B</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">This production error shall be issued when an error in ACS on channel B was detected.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrIf_05326</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Error detection in ACS on channel B</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRIF_E_ACS_CH_B</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRIF_E_ACS_CH_B</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The channel status information shall be reported to DEM as Dem_SetEvent Status (FRIF_E_ACS_CH_B, DEM_EVENT_STATUS_PREFAILED) when any of the error bits of a single controller (Channel B aggregated channel status data vSS!SyntaxError, vSS!ContentError, vSS!Bviolation, vSS!TxConflict) is set <ns0:TT TYPE="ARTraceRefExt">SWS_FrIf_85120</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRIF_E_ACS_CH_B</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRIF_E_ACS_CH_B</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The channel status information shall be reported to DEM as Dem_SetEventStatus (FRIF_E_ACS_CH_B, DEM_EVENT_STATUS_PREPASSED) when none of the error bits of a single controller (Channel B aggregated channel status data vSS!SyntaxError, vSS!ContentError, vSS!Bviolation, vSS!TxConflict) is set <ns0:TT TYPE="ARTraceRefExt">SWS_FrIf_85120</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>CV2X_E_ACCESS</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Cellular V2X controller access failure</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Monitors the access the Cellular V2X controller.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>CP_SWS_CV2x_00502</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Cellular V2X controller access failure</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_CV2X_E_ACCESS</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of CV2X_E_ACCESS</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When access to the Cellular V2X controller fails, the module shall report the production error with event status DEM_EVENT_STATUS_PREFAILED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_CV2X_E_ACCESS</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of CV2X_E_ACCESS</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When access to the Cellular V2X controller succeeds, the module shall report the production error with event status DEM_EVENT_STATUS_PREPASSED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>CANSM_E_BUS_OFF</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Bus-off detection</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">The bus-off recovery state machine of a CAN network has detected a certain amount of sequential bus-offs without successful recovery.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_CanSM_00666</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Bus-off detection</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_CANSM_E_BUS_OFF</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of CANSM_E_BUS_OFF</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">PRE_FAILED when CanSM_ControllerBusOff is called (T_BUS_OFF/E_BUS_OFF), debouncing to be defined by OEM in DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_CANSM_E_BUS_OFF</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of CANSM_E_BUS_OFF</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">After successful transmission of a CAN frame (G_BUS_OFF_PASSIVE/E_BUS_OFF_PASSIVE).</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>CANTRCV_E_BUS_ERROR</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">A CAN bus error occured during communication</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">This Extended Production Error shall be issued when a bus failure is detected by the transceiver during the CAN communication.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_CanTrcv_00228</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">A CAN bus error occured during communication</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00339</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_CANTRCV_E_BUS_ERROR</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of CANTRCV_E_BUS_ERROR</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When the flag corresponding to bus failure is set, Dem_SetEventStatus shall be reported with parameters EventId as CANTRCV_E_BUS_ERROR and EventStatus as DEM_EVENT_STATUS_FAILED.<ns0:TT TYPE="ARTraceRefExt">SWS_CanTrcv_00206</ns0:TT>, <ns0:TT TYPE="ARTraceRefExt">SWS_CanTrcv_00229</ns0:TT>
+                          </ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_CANTRCV_E_BUS_ERROR</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of CANTRCV_E_BUS_ERROR</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When the flag corresponding to bus failure is not set, Dem_SetEventStatus shall be reported with parameters EventId as CANTRCV_E_BUS_ERROR and EventStatus as DEM_EVENT_STATUS_PASSED.<ns0:TT TYPE="ARTraceRefExt">SWS_CanTrcv_00227</ns0:TT>, <ns0:TT TYPE="ARTraceRefExt">SWS_CanTrcv_00229</ns0:TT>
+                          </ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>CORTST_E_CORE_FAILURE</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Core failure during tests</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">This error indicates that the CorTst module detected a failure in a core.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_CorTst_01000</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Core failure during tests</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00339</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00422</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00386</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00466</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00469</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_CORTST_E_CORE_FAILURE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of CORTST_E_CORE_FAILURE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">PREFAILED is reported when CorTst_Start or CorTst_MainFunction detect a core failure. See <ns0:TT TYPE="ARTraceRefExt">SWS_CorTst_00154</ns0:TT> and <ns0:TT TYPE="ARTraceRefExt">SWS_CorTst_00155</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_CORTST_E_CORE_FAILURE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of CORTST_E_CORE_FAILURE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">PREPASSED is reported when CorTst_Start or CorTst_MainFunction could complete a core test without detecting an error. See <ns0:TT TYPE="ARTraceRefExt">SWS_CorTst_01001</ns0:TT> and <ns0:TT TYPE="ARTraceRefExt">SWS_CorTst_01002</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>ETH_E_ACCESS</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Ethernet Controller Access Failure.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Monitors the access to the Ethernet Controller.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_Eth_00173</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Ethernet Controller Access Failure.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_ETH_E_ACCESS</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of ETH_E_ACCESS</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When access to the Ethernet Controller fails the module shall report the extended production error with event status DEM_EVENT_STATUS_PREFAILED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_ETH_E_ACCESS</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of ETH_E_ACCESS</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When access to the Ethernet Controller succeds the module shall report the extended production error with event status DEM_EVENT_STATUS_PREPASSED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>ETH_E_CRC</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">CRC Failure.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Monitors invalid Ethernet frames during reception.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_Eth_00219</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">CRC Failure.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_ETH_E_CRC</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of ETH_E_CRC</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When invalid frames are detected the module shall report the extended production error with event status DEM_EVENT_STATUS_PREFAILED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_ETH_E_CRC</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of ETH_E_CRC</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When Ethernet Controller is successfully initialized the module shall report the extended production error with event status DEM_EVENT_STATUS_PREPASSED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>ETH_E_UNDERSIZEFRAME</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Frame Size Underflow.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Monitors undersize Ethernet frames during reception.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_Eth_00220</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Frame Size Underflow.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_ETH_E_UNDERSIZEFRAME</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of ETH_E_UNDERSIZEFRAME</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When invalid frames are detected the module shall report the extended production error with event status DEM_EVENT_STATUS_PREFAILED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_ETH_E_UNDERSIZEFRAME</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of ETH_E_UNDERSIZEFRAME</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When Ethernet Controller is successfully initialized the module shall report the extended production error with event status DEM_EVENT_STATUS_PREPASSED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>ETH_E_OVERSIZEFRAME</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Frame Size Overflow.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Monitors oversize Ethernet frames during reception.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_Eth_00221</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Frame Size Overflow.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_ETH_E_OVERSIZEFRAME</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of ETH_E_OVERSIZEFRAME</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When invalid frames are detected the module shall report the extended production error with event status DEM_EVENT_STATUS_PREFAILED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_ETH_E_OVERSIZEFRAME</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of ETH_E_OVERSIZEFRAME</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When Ethernet Controller is successfully initialized the module shall report the extended production error with event status DEM_EVENT_STATUS_PREPASSED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>ETH_E_ALIGNMENT</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Frame Alignment Error.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Monitors oversize Ethernet frames during reception.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_Eth_00222</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Frame Alignment Error.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_ETH_E_ALIGNMENT</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of ETH_E_ALIGNMENT</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When invalid frames are detected the module shall report the extended production error with event status DEM_EVENT_STATUS_PREFAILED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_ETH_E_ALIGNMENT</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of ETH_E_ALIGNMENT</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When Ethernet Controller is successfully initialized the module shall report the extended production error with event status DEM_EVENT_STATUS_PREPASSED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>ETH_E_MULTIPLECOLLISION</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Multiple Frame Collision.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Monitors Ethernet multiple frame collision.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_Eth_00224</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Multiple Frame Collision.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_ETH_E_MULTIPLECOLLISION</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of ETH_E_MULTIPLECOLLISION</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When fram collisions are detected the module shall report the extended production error with event status DEM_EVENT_STATUS_PREFAILED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_ETH_E_MULTIPLECOLLISION</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of ETH_E_MULTIPLECOLLISION</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When Ethernet Controller is successfully initialized the module shall report the extended production error with event status DEM_EVENT_STATUS_PREPASSED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>ETHSM_E_LINK_DOWN</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Link down detection</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">It shall be reported when the transceiver switches to "down" while communication has already been established and is requested because of communication request.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_EthSM_00202</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Link down detection</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_ETHSM_E_LINK_DOWN</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of ETHSM_E_LINK_DOWN</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">During transition from ETHSM_STATE_ONLINE to ETHSM_STATE_ONHOLD, which is triggered by EthSM_TrcvLinkStateChg(ETHTRCV_LINK_STATE_DOWN).</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_ETHSM_E_LINK_DOWN</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of ETHSM_E_LINK_DOWN</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">During transition from ETHSM_STATE_ONHOLD to ETHSM_STATE_ONLINE or transition from ETHSM_STATE_WAIT_TRCVLINK to ETHSM_STATE_WAIT_ONLINE, which are triggered by EthSM_TrcvLinkStateChg(ETHTRCV_LINK_STATE_ACTIVE).</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>ETHSWT_E_ACCESS</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Ethernet Switch Access Failure</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">This production error shall be issued when the switch is not accessible.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_EthSwt_00113</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Ethernet Switch Access Failure</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_ETHSWT_E_ACCESS</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of ETHSWT_E_ACCESS</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When access to the Ethernet Switch fails the module shall report the extended production error with event status DEM_EVENT_STATUS_PREFAILED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_ETHSWT_E_ACCESS</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of ETHSWT_E_ACCESS</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When access to the Ethernet Switch succeeds the module shall report the extended production error with event status DEM_EVENT_STATUS_PREPASSED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>ETHSWT_E_SYNCPORT2PHY</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Ethernet switch port and the referenced Ethernet transceiver are in contradicting modes.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">While getting the Ethernet switch port mode, the Ethernet switch driver detected an inconsistent state between Ethernet switch port and the referenced Ethernet transceiver Mode.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_EthSwt_00395</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Ethernet switch port and the referenced Ethernet transceiver are in contradicting modes.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_ETHSWT_E_SYNCPORT2PHY</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of ETHSWT_E_SYNCPORT2PHY</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When getting the Ethernet switch port mode together with the Ethernet transceiver mode and the mode of the two referenced modules was found inconsistent the module shall report the extended production error with event status DEM_EVENT_STATUS_PREFAILED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_ETHSWT_E_SYNCPORT2PHY</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of ETHSWT_E_SYNCPORT2PHY</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When getting the Ethernet switch port mode together with the Ethernet transceiver mode and the mode of the two referenced modules was found consistent the module shall report the extended production error with event status DEM_EVENT_STATUS_PREPASSED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>ETHTRCV_E_ACCESS</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Ethernet Transceiver Access Failure.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Monitors the access to the Ethernet Transceiver.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_EthTrcv_00105</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Ethernet Transceiver Access Failure.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_ETHTRCV_E_ACCESS</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of ETHTRCV_E_ACCESS</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When access to the Ethernet Transceiver fails the module shall report the extended production error with event status DEM_EVENT_STATUS_PREFAILED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_ETHTRCV_E_ACCESS</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of ETHTRCV_E_ACCESS</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When access to the Ethernet Transceiver succeds the module shall report the extended production error with event status DEM_EVENT_STATUS_PREPASSED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FLSTST_E_FLSTST_FAILURE</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Failure detection in background mode.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">This Extended Production Error shall be issued in case a failure is detected in background mode within a test interval.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FlsTst_00168</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Failure detection in background mode.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FLSTST_E_FLSTST_FAILURE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FLSTST_E_FLSTST_FAILURE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">At least one block within a test interval in background mode is NOT OK (see <ns0:TT TYPE="ARTraceRefExt">SWS_FlsTst_00167</ns0:TT>).</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FLSTST_E_FLSTST_FAILURE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FLSTST_E_FLSTST_FAILURE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">All blocks within a test interval in background mode are tested with the result OK.(see <ns0:TT TYPE="ARTraceRefExt">SWS_FlsTst_00161</ns0:TT>).</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRSM_E_CLUSTER_STARTUP</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">FlexRay cluster startup failure.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">FlexRay controller has not reached the state normal active within the configured time after FlexRay startup.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrSM_00300</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">FlexRay cluster startup failure.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00386</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRSM_E_CLUSTER_STARTUP</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRSM_E_CLUSTER_STARTUP</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FlexRay controller has not reached the state normal active within the time t3.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRSM_E_CLUSTER_STARTUP</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRSM_E_CLUSTER_STARTUP</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FlexRay controller has reached the state normal active.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRSM_E_CLUSTER_SYNC_LOSS</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">FlexRay synchronization loss.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">FlexRay controller has lost synchronization after successful startup.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrSM_00301</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">FlexRay synchronization loss.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00386</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRSM_E_CLUSTER_SYNC_LOSS</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRSM_E_CLUSTER_SYNC_LOSS</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FlexRay controller has lost synchronization after it has reached state normal active.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRSM_E_CLUSTER_SYNC_LOSS</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRSM_E_CLUSTER_SYNC_LOSS</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FlexRay controller has reached the state normal active or the request for FlexRay communication has been released.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRTP_E_FRTIMEOUTAS_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">FR TP detects a C_As timeout.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If FR TP detects a C_As timeout, FR TP shall report a FRTP_E_FRTPTIMEOUTAS_OCCURRED Extended Production Error to DEM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrTp_00361</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">FR TP detects a C_As timeout.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRTP_E_FRTIMEOUTAS_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRTP_E_FRTIMEOUTAS_TIMEOUT_OCCURRED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FR TP C_As timeout is expired.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRTP_E_FRTIMEOUTAS_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRTP_E_FRTIMEOUTAS_TIMEOUT_OCCURRED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">
+                            <ns0:TT TYPE="ARApiRef">FrTp_Init</ns0:TT> function call.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRTP_E_FRTPTIMEOUTAR_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">FR TP detects a C_Ar timeout.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If FR TP detects a C_Ar timeout, FR TP shall report a FRTP_E_FRTPTIMEOUTAR_OCCURRED Extended Production Error to DEM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrTp_00362</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">FR TP detects a C_Ar timeout.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRTP_E_FRTPTIMEOUTAR_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRTP_E_FRTPTIMEOUTAR_TIMEOUT_OCCURRED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FR TP C_Ar timeout is expired.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRTP_E_FRTPTIMEOUTAR_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRTP_E_FRTPTIMEOUTAR_TIMEOUT_OCCURRED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">
+                            <ns0:TT TYPE="ARApiRef">FrTp_Init</ns0:TT> function call.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRTP_E_FRTPTIMEOUTBS_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">FR TP detects a C_Bs timeout.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If FR TP detects a C_Bs timeout, FR TP shall report a FRTP_E_FRTPTIMEOUTBS_OCCURRED Extended Production Error to DEM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrTp_00363</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">FR TP detects a C_Bs timeout.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRTP_E_FRTPTIMEOUTBS_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRTP_E_FRTPTIMEOUTBS_TIMEOUT_OCCURRED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FR TP C_Bs timeout is expired.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRTP_E_FRTPTIMEOUTBS_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRTP_E_FRTPTIMEOUTBS_TIMEOUT_OCCURRED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">
+                            <ns0:TT TYPE="ARApiRef">FrTp_Init</ns0:TT> function call.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRTP_E_FRTPTIMEBR_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">FR TP detects a C_Br timeout.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If FR TP detects a C_Br timeout, FR TP shall report a FRTP_E_FRTPTIMEBR_TIMEOUT_OCCURRED Extended Production Error to DEM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrTp_00364</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">FR TP detects a C_Br timeout.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRTP_E_FRTPTIMEBR_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRTP_E_FRTPTIMEBR_TIMEOUT_OCCURRED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FR TP C_Br timeout is expired.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRTP_E_FRTPTIMEBR_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRTP_E_FRTPTIMEBR_TIMEOUT_OCCURRED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">
+                            <ns0:TT TYPE="ARApiRef">FrTp_Init</ns0:TT> function call.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRTP_E_FRTPTIMECS_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">FR TP detects a C_Cs timeout.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If FR TP detects a C_Cs timeout, FR TP shall report a FRTP_E_FRTPTIMECS_TIMEOUT_OCCURRED Extended Production Error to DEM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrTp_00365</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">FR TP detects a C_Cs timeout.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRTP_E_FRTPTIMECS_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRTP_E_FRTPTIMECS_TIMEOUT_OCCURRED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FR TP C_Cs timeout is expired.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRTP_E_FRTPTIMECS_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRTP_E_FRTPTIMECS_TIMEOUT_OCCURRED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">
+                            <ns0:TT TYPE="ARApiRef">FrTp_Init</ns0:TT> function call.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRTP_E_FRTPTIMEOUTCR_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">FR TP detects a C_Cr timeout.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If FR TP detects a C_Cr timeout, FR TP shall report a FRTP_E_FRTPTIMEOUTCR_TIMEOUT_OCCURRED Extended Production Error to DEM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrTp_00366</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">FR TP detects a C_Cr timeout.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRTP_E_FRTPTIMEOUTCR_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRTP_E_FRTPTIMEOUTCR_TIMEOUT_OCCURRED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FR TP C_Cr timeout is expired.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRTP_E_FRTPTIMEOUTCR_TIMEOUT_OCCURRED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRTP_E_FRTPTIMEOUTCR_TIMEOUT_OCCURRED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">
+                            <ns0:TT TYPE="ARApiRef">FrTp_Init</ns0:TT> function call.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRTP_E_SWAPPED_CONSECUTIVE_FRAMES_RECEIVED</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">FR TP receives swapped consecutive frames.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If FR TP receives swapped consecutive frames, FR TP shall report a FRTP_E_SWAPPED_CONSECUTIVE_FRAMES_RECEIVED Extended Production Error to DEM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrTp_00367</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">FR TP receives swapped consecutive frames.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRTP_E_SWAPPED_CONSECUTIVE_FRAMES_RECEIVED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRTP_E_SWAPPED_CONSECUTIVE_FRAMES_RECEIVED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FR TP receives swapped consecutive frames.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRTP_E_SWAPPED_CONSECUTIVE_FRAMES_RECEIVED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRTP_E_SWAPPED_CONSECUTIVE_FRAMES_RECEIVED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FrTp_Init function call.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRTP_E_DROPPED_CONSECUTIVE_FRAMES_DETECTED</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">FR TP detects missing consecutive frames.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If FR TP detects missing consecutive frames, FR TP shall report FRTP_E_DROPPED_CONSECUTIVE_FRAMES_DETECTED Extended Production Error to DEM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrTp_00368</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">FR TP detects missing consecutive frames.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRTP_E_DROPPED_CONSECUTIVE_FRAMES_DETECTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRTP_E_DROPPED_CONSECUTIVE_FRAMES_DETECTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FR TP detects missed consecutive frames.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRTP_E_DROPPED_CONSECUTIVE_FRAMES_DETECTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRTP_E_DROPPED_CONSECUTIVE_FRAMES_DETECTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">
+                            <ns0:TT TYPE="ARApiRef">FrTp_Init</ns0:TT> function call.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FR_E_FC_OVERFLOW_RECEIVED</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">FR TP receives FC.Ovflw frame.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If FR TP receives FC.Ovflw frame, FR TP shall report a FR_E_FC_OVERFLOW_RECEIVED Extended Production Error to DEM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrTp_00369</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">FR TP receives FC.Ovflw frame.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FR_E_FC_OVERFLOW_RECEIVED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FR_E_FC_OVERFLOW_RECEIVED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FR TP receives FC.Ovflw frame.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FR_E_FC_OVERFLOW_RECEIVED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FR_E_FC_OVERFLOW_RECEIVED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">
+                            <ns0:TT TYPE="ARApiRef">FrTp_Init</ns0:TT> function call.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FR_E_FC_OVERFLOW_TRANSMITTED</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">FR TP transmits FC.Ovflw frame.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If FR TP transmits FC.Ovflw frame, FR TP shall report a FR_E_FC_OVERFLOW_TRANSMITTED Extended Production Error to DEM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrTp_00370</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">FR TP transmits FC.Ovflw frame.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FR_E_FC_OVERFLOW_TRANSMITTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FR_E_FC_OVERFLOW_TRANSMITTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FR TP transmits FC.Ovflw frame.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FR_E_FC_OVERFLOW_TRANSMITTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FR_E_FC_OVERFLOW_TRANSMITTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">
+                            <ns0:TT TYPE="ARApiRef">FrTp_Init</ns0:TT> function call.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FR_E_FC_ABORT_RECEIVED</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">FR TP receives FC.Abt frame.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If FR TP receives FC.Abt frame, FR TP shall report a FR_E_FC_ABORT_RECEIVED Extended Production Error to DEM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrTp_00371</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">FR TP receives FC.Abt frame.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FR_E_FC_ABORT_RECEIVED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FR_E_FC_ABORT_RECEIVED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FR TP receives FC.Abt frame.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FR_E_FC_ABORT_RECEIVED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FR_E_FC_ABORT_RECEIVED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">
+                            <ns0:TT TYPE="ARApiRef">FrTp_Init</ns0:TT> function call.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FR_E_FC_ABORT_TRANSMITTED</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">FR TP transmits FC.Abt frame.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If FR TP transmits FC.Abt frame, FR TP shall report a FR_E_FC_ABORT_TRANSMITTED Extended Production Error to DEM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrTp_00372</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">FR TP transmits FC.Abt frame.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FR_E_FC_ABORT_TRANSMITTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FR_E_FC_ABORT_TRANSMITTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">FR TP transmits FC.Abt frame.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FR_E_FC_ABORT_TRANSMITTED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FR_E_FC_ABORT_TRANSMITTED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">
+                            <ns0:TT TYPE="ARApiRef">FrTp_Init</ns0:TT> function call.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRTRCV_E_FR_BUSERROR_TRCV_TrcvIdx</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Error Status of Class B serial peripheral interface controlled transceiver.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Error Status of Class B serial peripheral interface controlled transceiver where <ns0:E TYPE="ITALIC">TrcvIdx</ns0:E> is the transceiver index.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrTrcv_00488</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Error Status of Class B serial peripheral interface controlled transceiver.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRTRCV_E_FR_BUSERROR_TRCV_TrcvIdx</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRTRCV_E_FR_BUSERROR_TRCV_TrcvIdx</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Bus error, i.e. if any of bit 1...9 is set for transceivers according to class B of [1, FlexRay EPL], see also <ns0:TT TYPE="ARTraceRefExt">SWS_FrTrcv_00458</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRTRCV_E_FR_BUSERROR_TRCV_TrcvIdx</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRTRCV_E_FR_BUSERROR_TRCV_TrcvIdx</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">No Bus error, i.e. all of bit 1...9 are cleared for transceivers according to class B of [1, FlexRay EPL], see also <ns0:TT TYPE="ARTraceRefExt">SWS_FrTrcv_00458</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>FRTRCV_E_FR_ERRN_TRCV_TrcvIdx</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Error Status of Class A (GPIO) transceiver where <ns0:E TYPE="ITALIC">TrcvIdx</ns0:E> is the transceiver index.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Error Status of Class A general purpose input ouput port controlled transceiver where <ns0:E TYPE="ITALIC">TrcvIdx</ns0:E> is the transceiver index.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_FrTrcv_00489</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Error Status of Class A (GPIO) transceiver where <ns0:E TYPE="ITALIC">TrcvIdx</ns0:E> is the transceiver index.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_FRTRCV_E_FR_ERRN_TRCV_TrcvIdx</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of FRTRCV_E_FR_ERRN_TRCV_TrcvIdx</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">ERRN pin is active low.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_FRTRCV_E_FR_ERRN_TRCV_TrcvIdx</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of FRTRCV_E_FR_ERRN_TRCV_TrcvIdx</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">ERRN pin is inactive high.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>J1939NM_E_ADDRESS_LOST</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">The desired address could not be claimed.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">During start-up of the ECU, all J1939Nm nodes need to send an address claim to the bus and wait for acceptance of the claimed address. If another ECU claims the same address and has a higher priority, the ECU loses its address and stops communication. This is a critical problem, because J1939Nm was not specified for networks where this can happen.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_J1939Nm_00012</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">The desired address could not be claimed.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_J1939_00032</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00466</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00469</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00470</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00471</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00472</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_J1939NM_E_ADDRESS_LOST</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of J1939NM_E_ADDRESS_LOST</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When address claiming failed, because an AddressClaimed message with higher priority was received (see [<ns0:TT TYPE="ARTraceRefExt">SWS_J1939Nm_00021</ns0:TT>]), the J1939 Network Management module shall report the extended production error J1939NM_E_ADDRESS_LOST with event status DEM_EVENT_STATUS_PREFAILED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_J1939NM_E_ADDRESS_LOST</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of J1939NM_E_ADDRESS_LOST</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When address claiming succeeded, because the J1939 Network Management entered the state ‘NormalOperation’ (see [<ns0:TT TYPE="ARTraceRefExt">SWS_J1939Nm_00011</ns0:TT>] and [<ns0:TT TYPE="ARTraceRefExt">SWS_J1939Nm_00013</ns0:TT>]), the J1939 Network Management module shall report the extended production error J1939NM_E_ADDRESS_LOST with event status DEM_EVENT_STATUS_PREPASSED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>LIN_E_TIMEOUT</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">This error is reported when time out caused by hardware error occurs.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If a change to the LIN hardware control registers results in the need to wait for a status change, this shall be protected by a configurable time out mechanism. If such a time out is detected the LIN_E_TIMEOUT error shall be raised. This situation should only arise in the event of a LIN hardware unit fault and should be communicated to the rest of the system.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_Lin_00290</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">This error is reported when time out caused by hardware error occurs.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_LIN_E_TIMEOUT</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of LIN_E_TIMEOUT</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">A LIN hardware control register has changed and the configured time (see LinTimeoutDuration) has elapsed without a status change of the LIN Hardware.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_LIN_E_TIMEOUT</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of LIN_E_TIMEOUT</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">A LIN hardware control register has changed and the status change is done within the configured time (see LinTimeoutDuration).</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>MCU_E_CLOCK_FAILURE</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Clock source failure.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If clock failure notification is enabled in the configuration set and a clock source failure error occurs, the error code MCU_E_CLOCK_FAILURE shall be reported.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_Mcu_00300</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Clock source failure.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_MCU_E_CLOCK_FAILURE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of MCU_E_CLOCK_FAILURE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Fail criteria for MCU_E_CLOCK_FAILURE: a clock source failure occurs.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_MCU_E_CLOCK_FAILURE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of MCU_E_CLOCK_FAILURE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Pass criteria for MCU_E_CLOCK_FAILURE: no clock source failure occurs.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>MKA_E_ALGO_MISMATCH_INSTANCE</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">MKA negotiation failed due to incompatible cipher suite with remote peer.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Triggered in case the participants in the MKA communication do not support any MACsec cipher suite in common and therefore cannot distribute neither install a valid SAK.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>CP_SWS_Mka_00203</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">MKA negotiation failed due to incompatible cipher suite with remote peer.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00337</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_MKA_E_ALGO_MISMATCH_INSTANCE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of MKA_E_ALGO_MISMATCH_INSTANCE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The KaY participants of a communication (local and remote) do not support a common MACsec cipher suite.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_MKA_E_ALGO_MISMATCH_INSTANCE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of MKA_E_ALGO_MISMATCH_INSTANCE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The KaY participants of a communication (local and remote) support one or more common MACsec cipher suites.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>MKA_E_KEY_MISMATCH_INSTANCE</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">MKA negotiation failed due to key mismatch with remote peer (MKPDUs ICV mismatch).</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Triggered in case MKPDU cannot be validated for received MKPDUs which distribute a matching CKN.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>CP_SWS_Mka_00202</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">MKA negotiation failed due to key mismatch with remote peer (MKPDUs ICV mismatch).</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00337</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_MKA_E_KEY_MISMATCH_INSTANCE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of MKA_E_KEY_MISMATCH_INSTANCE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">A received MKPDU with matching CKN cannot be successfully validated.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_MKA_E_KEY_MISMATCH_INSTANCE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of MKA_E_KEY_MISMATCH_INSTANCE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">All received MKPDUs with matching CKN are successfully validated.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>MKA_E_KEY_NOT_PRESENT_INSTANCE</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Necessary keys not present to initiate MKA negotiation.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Pre-shared keys (i.e. CAK, ICK or KEK) to start the MKA sequence are not present in at least one of the active configured Kay Participants.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>CP_SWS_Mka_00201</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Necessary keys not present to initiate MKA negotiation.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00337</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_MKA_E_KEY_NOT_PRESENT_INSTANCE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of MKA_E_KEY_NOT_PRESENT_INSTANCE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The pre-shared keys of an active MkaKayParticipant are not present.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_MKA_E_KEY_NOT_PRESENT_INSTANCE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of MKA_E_KEY_NOT_PRESENT_INSTANCE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">All Kay participants have the needed pre-shared keys present.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>MKA_E_TIMEOUT_INSTANCE</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">MKA timeout while negotiating with remote peer.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">In case MkaOnFailPermissiveMode == MKA_PERMISSIVE_MODE_TIMEOUT and MkaOnFailPermissiveModeTimeout is overflowed, the error will be set.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>CP_SWS_Mka_00200</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">MKA timeout while negotiating with remote peer.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00337</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_MKA_E_TIMEOUT_INSTANCE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of MKA_E_TIMEOUT_INSTANCE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">If the PAE instance’s MkaOnFailPermissiveMode == TIMEOUT and MkaOnFailPermissiveModeTimeout is overflowed, the error will be set.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_MKA_E_TIMEOUT_INSTANCE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of MKA_E_TIMEOUT_INSTANCE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">If the PAE instance’s MkaOnFailPermissiveMode == NEVER or If the PAE instance’s MkaOnFailPermissiveMode == TIMEOUT, and the MkaKay could establish a transmission and reception SC with a peer before MkaOnFailPermissiveModeTimeout is reached, the error is not set.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>ETH_E_SINGLECOLLISION</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Single Frame Collision.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Monitors Ethernet single frame collision.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_Eth_00223</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Single Frame Collision.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_ETH_E_SINGLECOLLISION</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of ETH_E_SINGLECOLLISION</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When frame collisions are detected the module shall report the extended production error with event status DEM_EVENT_STATUS_PREFAILED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_ETH_E_SINGLECOLLISION</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of ETH_E_SINGLECOLLISION</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When Ethernet Controller is successfully initialized the module shall report the extended production error with event status DEM_EVENT_STATUS_PREPASSED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>ETH_E_LATECOLLISION</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Late Frame Collision.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Monitors Ethernet late frame collision.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_Eth_00225</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Late Frame Collision.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_ETH_E_LATECOLLISION</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of ETH_E_LATECOLLISION</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When frame collisions are detected the module shall report the extended production error with event status DEM_EVENT_STATUS_PREFAILED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_ETH_E_LATECOLLISION</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of ETH_E_LATECOLLISION</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When Ethernet Controller is successfully initialized the module shall report the extended production error with event status DEM_EVENT_STATUS_PREPASSED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>NVM_E_HARDWARE</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Reading from or writing to non volatile memory failed.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If read job (multi job or single job read) fails either because the MemIf reports MEMIF_JOB_FAILED, MEMIF_BLOCK_INCONSISTENT or a CRC mismatch occurs or if a write/invalidate/erase job fails because the MemIf reports MEMIF_JOB_FAILED, NvM shall report NVM_E_HARDWARE to the DEM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_NvM_00835</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Reading from or writing to non volatile memory failed.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_NVM_E_HARDWARE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of NVM_E_HARDWARE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">MemIf reports MEMIF_JOB_FAILED, MEMIF_BLOCK_INCONSISTENT or a CRC mismatch occurs during read / write / invalidate / erase operation.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_NVM_E_HARDWARE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of NVM_E_HARDWARE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Read / write / invalidate / erase is successfull. (MemIf does not report MEMIF_JOB_FAILED , MEMIF_BLOCK_INCONSISTENT and no CRC mismatch occurs).</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>NVM_E_INTEGRITY_FAILED</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Processin of the read service detects an inconsistency.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If the read for a block detects that the data and/or CRC are corrupted based on the CRC check performed after the read was finished successfully (JobEndNotification from underlyinh memory module). This only applies for blocks configured with CRC.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_NvM_00986</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Processin of the read service detects an inconsistency.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_NVM_E_INTEGRITY_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of NVM_E_INTEGRITY_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Fail condition: NVM_E_INTEGRITY_FAILED is reported by the NvM module if the processing of a read request will detect, via the CRC checking, corruption of the data and/or CRC of the block that was subject to the read operation.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_NVM_E_INTEGRITY_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of NVM_E_INTEGRITY_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Pass condition: when requirement SWS_NvM_00864 does not apply, meaning the data of the block is not corrupted in terms of CRC checking.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>NVM_E_REQ_FAILED</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Processin of the read service failed at a lower layer in the MemStack architecture, including all retries.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If the underlying layer reports JobErrorNotification, indicating that the request failed, either after it was accepted by the underlying memory module or because the module refused the request. This is done after all retries also failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_NvM_00987</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Processin of the read service failed at a lower layer in the MemStack architecture, including all retries.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_NVM_E_REQ_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of NVM_E_REQ_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Fail condition: NVM_E_REQ_FAILED is reported by the NvM module if a user request is either rejected and the number of configured retries expired or if it was accepted and then failed, while being processed by the underlying memory stack module.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_NVM_E_REQ_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of NVM_E_REQ_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Pass condition: when requirement SWS_NvM_00865 does not apply, meaning that the user request was accepted by the undelying layer, either from the first attempt or from one of the retries, and that it finished successfully, from the point of view of the underlying layer (request result is MEMIF_JOB_OK).</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>NVM_E_VERIFY_FAILED</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">The write verification failed.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If, after a successfully finished write, the verification for the written data fails.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_NvM_00988</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">The write verification failed.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_NVM_E_VERIFY_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of NVM_E_VERIFY_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Fail condition: NVM_E_VERIFY_FAILED is reported by the NvM module if, after a successful write, the write verification indicates failure and the configured number of retries has expired.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_NVM_E_VERIFY_FAILED</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of NVM_E_VERIFY_FAILED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Pass condition: when requirement SWS_NvM_00867 does not apply, meaning that the write verification indicates success, the latest for the last retry attempt.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>NVM_E_WRONG_BLOCK_ID</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Static block ID check, during read, indicates failure.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">If the read was successfully finished by the underlying memory module but the Static ID check failed (meaning the block ID that was read is not the same as the block ID for which the read was requested).</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_NvM_00989</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Static block ID check, during read, indicates failure.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_NVM_E_WRONG_BLOCK_ID</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of NVM_E_WRONG_BLOCK_ID</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Fail condition: NVM_E_WRONG_BLOCK_ID is reported by the NvM module if, after the block data is successfully read from the non-volatile memory, the Static ID that was retrieved is not the same as the current one, for the block the read was requested for.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_NVM_E_WRONG_BLOCK_ID</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of NVM_E_WRONG_BLOCK_ID</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Pass condition: when requirement SWS_NvM_00866 does not apply, meaning that the block ID that was read from the non-volatile memory is the same as the block ID for which the read was requested.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>PDUR_ROUTING_PATH_BUFFER_OVERFLOW</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">PDU Router shall report a PDUR_ROUTING_PATH_BUFFER_OVERFLOW.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">PDU Router shall report a PDUR_ROUTING_PATH_BUFFER_OVERFLOW Production Error to Dem when there is a change in the overall PduRBuffer occupancy.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_PduR_00921</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">PDU Router shall report a PDUR_ROUTING_PATH_BUFFER_OVERFLOW.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00469</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00471</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00472</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_PDUR_ROUTING_PATH_BUFFER_OVERFLOW</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of PDUR_ROUTING_PATH_BUFFER_OVERFLOW</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Every PduRTxBuffer becomes occupied.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_PDUR_ROUTING_PATH_BUFFER_OVERFLOW</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of PDUR_ROUTING_PATH_BUFFER_OVERFLOW</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">At least one PduRTxBuffer available.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>RAMTST_MAIN_RAM_FAILURE</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">RAM failure during test.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">The function RamTst_MainFunction shall update the overall test result status and error is updated based on the current status of RamTstAlgParams.See: <ns0:TT TYPE="ARTraceRefExt">SWS_RamTst_00011</ns0:TT>.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_RamTst_01002</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">RAM failure during test.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00339</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_RAMTST_MAIN_RAM_FAILURE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of RAMTST_MAIN_RAM_FAILURE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">If test result of at least one block is RAMTST_RESULT_NOT_OK. See <ns0:TT TYPE="ARTraceRefExt">SWS_RamTst_01003</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_RAMTST_MAIN_RAM_FAILURE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of RAMTST_MAIN_RAM_FAILURE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">If test result of all the blocks is RAMTST_RESULT_OK. See <ns0:TT TYPE="ARTraceRefExt">SWS_RamTst_01004</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>RAMTST_PART_RAM_FAILURE</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">RAM failure during test.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">The function RamTst_RunPartialTest shall update the test result status of the tested block and error is updated based on the current status of RamTstAlgParams. See: <ns0:TT TYPE="ARTraceRefExt">SWS_RamTst_00216</ns0:TT>.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_RamTst_01008</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">RAM failure during test.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00339</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_RAMTST_PART_RAM_FAILURE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of RAMTST_PART_RAM_FAILURE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">If test result of at least one block is RAMTST_RESULT_NOT_OK. See <ns0:TT TYPE="ARTraceRefExt">SWS_RamTst_01009</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_RAMTST_PART_RAM_FAILURE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of RAMTST_PART_RAM_FAILURE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">If test result of all the blocks is RAMTST_RESULT_OK. See <ns0:TT TYPE="ARTraceRefExt">SWS_RamTst_01010</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>RAMTST_RUNFL_RAM_FAILURE</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">RAM failure during test.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">The function RamTst_RunFullTest shall update the overall test result status and error is updated based on the current status of RamTstAlgParams. See: <ns0:TT TYPE="ARTraceRefExt">SWS_RamTst_00213</ns0:TT>.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_RamTst_01005</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">RAM failure during test.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00339</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_RAMTST_RUNFL_RAM_FAILURE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of RAMTST_RUNFL_RAM_FAILURE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">If test result of at least one block is RAMTST_RESULT_NOT_OK. See <ns0:TT TYPE="ARTraceRefExt">SWS_RamTst_01006</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_RAMTST_RUNFL_RAM_FAILURE</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of RAMTST_RUNFL_RAM_FAILURE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">If test result of all the blocks is RAMTST_RESULT_OK. See <ns0:TT TYPE="ARTraceRefExt">SWS_RamTst_01007</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>SPI_E_HARDWARE_ERROR</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">A hardware error occurred during asynchronous or synchronous SPI transmit.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">This Extended Production Error shall be issued when any error bit inside the SPI hardware transmit status register is raised.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_Spi_00383</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">A hardware error occurred during asynchronous or synchronous SPI transmit.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_SPI_E_HARDWARE_ERROR</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of SPI_E_HARDWARE_ERROR</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The SPI transmit status register information shall be reported to DEM as Dem_SetEventStatus (SPI_E_HARDWARE_ERROR, DEM_EVENT_STATUS_FAILED) when any error bit inside the SPI transmit status register is set.(<ns0:TT TYPE="ARTraceRefExt">SWS_Spi_00385</ns0:TT>).</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_SPI_E_HARDWARE_ERROR</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of SPI_E_HARDWARE_ERROR</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The SPI transmit status register information shall be reported to DEM as Dem_SetEventStatus (SPI_E_HARDWARE_ERROR, DEM_EVENT_STATUS_PASSED) when no error bit inside the SPI transmit status register is set.(<ns0:TT TYPE="ARTraceRefExt">SWS_Spi_00386</ns0:TT>).</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>WETH_E_ACCESS</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Wireless Ethernet Controller Access Failure.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Monitors the access to the Wireless Ethernet Controller in the context of the WEth_MainFunction.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_WEth_00173</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Wireless Ethernet Controller Access Failure.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00339</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_WETH_E_ACCESS</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of WETH_E_ACCESS</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When polling for state changes of the Wireless Ethernet Controller fails the module shall report the extended production error with event status DEM_EVENT_STATUS_PREFAILED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_WETH_E_ACCESS</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of WETH_E_ACCESS</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When polling for state changes of the Wireless Ethernet Controller succeeds the module shall report the extended production error with event status DEM_EVENT_STATUS_PREPASSED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>WETHTRCV_E_ACCESS</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Wireless Ethernet Transceiver Access Failure.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Monitors the access to the Wireless Ethernet Transceiver if a transceiver hardware is seperate from the baseband modem hardware.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_WEthTrcv_00105</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Wireless Ethernet Transceiver Access Failure.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00339</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_WETHTRCV_E_ACCESS</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of WETHTRCV_E_ACCESS</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When access to the Wireless Ethernet Transceiver fails the module shall report the extended production error with event status DEM_EVENT_STATUS_PREFAILED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_WETHTRCV_E_ACCESS</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of WETHTRCV_E_ACCESS</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">When access to the Wireless Ethernet Transceiver succeds the module shall report the extended production error with event status DEM_EVENT_STATUS_PREPASSED to DEM.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+                <ns0:DIAGNOSTIC-EVENT>
+                  <ns0:SHORT-NAME>WDGM_E_SUPERVISION</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Supervision has failed and a watchdog reset will occur.</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="FOR-ALL">Supervision has failed (Global Supervision Status has reached WDGM_GLOBAL_STATUS_STOPPED) and a watchdog reset will occur.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_WdgM_00375</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Supervision has failed and a watchdog reset will occur.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00327</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00337</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Fail_WDGM_E_SUPERVISION</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Fail of WDGM_E_SUPERVISION</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">WDGM_GLOBAL_STATUS_STOPPED has been reached, the reset will occur.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                    <ns0:STRUCTURED-REQ>
+                      <ns0:SHORT-NAME>Pass_WDGM_E_SUPERVISION</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Pass of WDGM_E_SUPERVISION</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESCRIPTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">After a start up.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:DESCRIPTION>
+                    </ns0:STRUCTURED-REQ>
+                  </ns0:INTRODUCTION>
+                </ns0:DIAGNOSTIC-EVENT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>LifeCycleInfoSets</ns0:SHORT-NAME>
+              <ns0:ELEMENTS>
+                <ns0:LIFE-CYCLE-INFO-SET>
+                  <ns0:SHORT-NAME>Requirements_DiagnosticEvents_CP</ns0:SHORT-NAME>
+                  <ns0:DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:DEFAULT-LC-STATE-REF>
+                  <ns0:LIFE-CYCLE-INFOS>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrIf_05321</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrIf_05322</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrIf_05323</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrIf_05324</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrIf_05325</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrIf_05326</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_CV2x_00502</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CanSM_00666</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CanTrcv_00228</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_CorTst_01000</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_Eth_00173</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_Eth_00219</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_Eth_00220</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_Eth_00221</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_Eth_00222</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_Eth_00223</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_Eth_00224</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_Eth_00225</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_EthSM_00202</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_EthSwt_00113</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_EthSwt_00395</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_EthTrcv_00105</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FlsTst_00168</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrSM_00300</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrSM_00301</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrTp_00361</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrTp_00362</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrTp_00363</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrTp_00364</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrTp_00365</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrTp_00366</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrTp_00367</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrTp_00368</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrTp_00369</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrTp_00370</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrTp_00371</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrTp_00372</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrTrcv_00488</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_FrTrcv_00489</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_J1939Nm_00012</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_Lin_00290</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_Mcu_00300</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Mka_00203</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Mka_00202</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Mka_00201</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Mka_00200</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_NvM_00835</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_NvM_00986</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_NvM_00987</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_NvM_00988</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_NvM_00989</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_PduR_00921</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_RamTst_01002</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_RamTst_01008</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_RamTst_01005</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_Spi_00383</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_WEth_00173</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_WEthTrcv_00105</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_WdgM_00375</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                  </ns0:LIFE-CYCLE-INFOS>
+                  <ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF DEST="LIFE-CYCLE-STATE-DEFINITION-GROUP">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates</ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF>
+                </ns0:LIFE-CYCLE-INFO-SET>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

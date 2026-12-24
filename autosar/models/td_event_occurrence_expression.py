@@ -18,29 +18,38 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class TdEventOccurrenceExpression:
     """
     This is used to specify a filter on the occurrences of
-    TimingDescriptionEvents by means of a
+    [ARMetaClass{TimingDescriptionEvent}]s by means of a
     TDEventOccurrenceExpressionFormula.
 
-    Filter criteria can be variable and argument values, i.e. the timing
-    event only occurs for specific values, as well as the temporal
-    characteristics of the occurrences of arbitrary timing events.
+    Filter criteria can be
+    [ARMetaClassRole{variable}{TDEventOccurrenceExpression}] and
+    [ARMetaClassRole{argument}{TDEventOccurrenceExpression}] values, i.e.
+    the timing event only occurs for specific values, as well as the
+    temporal characteristics of the occurrences of arbitrary timing events.
 
     :ivar arguments: An occurrence expression can reference an arbitrary
         number of OperationArgumentPrototypes in its expression. This
         association aggregates instance references to
         OperationArgumentPrototypes which can be referenced in the
-        expression.
+        expression. This aggregation contains a variation point although
+        it is not variant. Therefore, this variation point shall not
+        exist in models. See constr_2638.
     :ivar formula: This is the expression formula which is used to
         describe the occurrence expression.
     :ivar modes: An occurrence expression can reference an arbitrary
         number of TimingModeInstances in its expression. This
         association aggregates instance references to ModeDeclaration
-        which can be referenced in the expression.
+        which can be referenced in the expression. This aggregation
+        contains a variation point although it is not variant.
+        Therefore, this variation point shall not exist in models. See
+        constr_2638.
     :ivar variables: An occurrence expression can reference an arbitrary
-        number of VariableDataPrototpyes in its expression. This
+        number of VariableDataPrototypes in its expression. This
         association aggregates instance references to
         VariableDataPrototypes which can be referenced in the
-        expression.
+        expression. This aggregation contains a variation point although
+        it is not variant. Therefore, this variation point shall not
+        exist in models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

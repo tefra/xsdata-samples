@@ -27,9 +27,10 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class SynchronizationPointConstraint:
     """
-    This constraint is used to specify a synchronization point either
-    between groups of executable entities or individual executable entities
-    referenced via their corresponding RTE or BSW events.
+    Specifies a synchronization point either between groups of
+    [ARMetaClass{ExecutableEntity}]s or individual
+    [ARMetaClass{ExecutableEntity}]s referenced via their corresponding RTE
+    or BSW events.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -56,15 +57,18 @@ class SynchronizationPointConstraint:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar trace_refs: This assocation represents the ability to trace to
-        upstream requirements / constraints. This supports for example
-        the bottom up tracing ProjectObjectives &lt;- MainRequirements
-        &lt;- Features &lt;- RequirementSpecs &lt;- BSW/AI
+    :ivar trace_refs: This association represents the ability to trace
+        to upstream requirements / constraints. This supports for
+        example  the bottom up tracing ProjectObjectives &lt;-
+        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
+        BSW/AI
     :ivar timing_condition_ref: A timing condition the timing constraint
         depends on. In other words it specifies the condition the timing
         constraint holds.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TimingExtension.timingGuarantee Applicable for:
+        TimingExtension.timingRequirement
     :ivar source_eec_refs: The source executable entities cluster
         containing the executable entities that shall finish execution
         before the synchronization point.

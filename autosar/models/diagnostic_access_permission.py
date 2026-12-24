@@ -9,6 +9,8 @@ from .admin_data import (
     VariationPoint,
 )
 from .category_string import CategoryString
+from .diagnostic_auth_role_proxy import DiagnosticAuthRoleProxy
+from .diagnostic_auth_role_subtypes_enum import DiagnosticAuthRoleSubtypesEnum
 from .diagnostic_environmental_condition_subtypes_enum import (
     DiagnosticEnvironmentalConditionSubtypesEnum,
 )
@@ -16,6 +18,7 @@ from .diagnostic_security_level_subtypes_enum import (
     DiagnosticSecurityLevelSubtypesEnum,
 )
 from .diagnostic_session_subtypes_enum import DiagnosticSessionSubtypesEnum
+from .diagnostic_sovd_lock_subtypes_enum import DiagnosticSovdLockSubtypesEnum
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
@@ -62,13 +65,23 @@ class DiagnosticAccessPermission:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar authentication_enabled: The existence of this aggregation
+        indicates that an authentication is foreseen. The details are
+        clarified by the aggregated class.
+    :ivar authentication_role_refs: This reference identifies the
+        authenticationRole applicable for the enclosing
+        DiagnosticMemoryDestinationUserDefined.
     :ivar diagnostic_session_refs: This represents the associated
         DiagnosticSessions
     :ivar environmental_condition_ref: This represents the environmental
         conditions associated with the access permission.
     :ivar security_level_refs: This represents the associated
         DiagnosticSecurityLevels
+    :ivar sovd_lock_ref: This represents the associated SOVD lock.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -174,6 +187,24 @@ class DiagnosticAccessPermission:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    authentication_enabled: DiagnosticAuthRoleProxy | None = field(
+        default=None,
+        metadata={
+            "name": "AUTHENTICATION-ENABLED",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    authentication_role_refs: (
+        DiagnosticAccessPermission.AuthenticationRoleRefs | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "AUTHENTICATION-ROLE-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     diagnostic_session_refs: (
         DiagnosticAccessPermission.DiagnosticSessionRefs | None
     ) = field(
@@ -200,6 +231,14 @@ class DiagnosticAccessPermission:
         default=None,
         metadata={
             "name": "SECURITY-LEVEL-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    sovd_lock_ref: DiagnosticAccessPermission.SovdLockRef | None = field(
+        default=None,
+        metadata={
+            "name": "SOVD-LOCK-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -248,6 +287,28 @@ class DiagnosticAccessPermission:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+
+    @dataclass(kw_only=True)
+    class AuthenticationRoleRefs:
+        authentication_role_ref: list[
+            DiagnosticAccessPermission.AuthenticationRoleRefs.AuthenticationRoleRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "AUTHENTICATION-ROLE-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class AuthenticationRoleRef(Ref):
+            dest: DiagnosticAuthRoleSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
 
     @dataclass(kw_only=True)
     class DiagnosticSessionRefs:
@@ -301,3 +362,12 @@ class DiagnosticAccessPermission:
                     "type": "Attribute",
                 }
             )
+
+    @dataclass(kw_only=True)
+    class SovdLockRef(Ref):
+        dest: DiagnosticSovdLockSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )

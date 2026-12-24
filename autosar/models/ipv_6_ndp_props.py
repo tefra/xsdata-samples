@@ -30,6 +30,8 @@ class Ipv6NdpProps:
         and Solicitations shall be processed as specified in RFC4861.
     :ivar tcp_ip_ndp_delay_first_probe_time: Delay before sending the
         first NUD probe in (s).
+    :ivar tcp_ip_ndp_delay_first_probe_time_value: Delay before sending
+        the first NUD probe in (s).
     :ivar tcp_ip_ndp_destination_cache_size: Maximum number of entries
         in the destination cache.
     :ivar tcp_ip_ndp_dynamic_hop_limit_enabled: If enabled the default
@@ -140,6 +142,14 @@ class Ipv6NdpProps:
         default=None,
         metadata={
             "name": "TCP-IP-NDP-DELAY-FIRST-PROBE-TIME",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    tcp_ip_ndp_delay_first_probe_time_value: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "TCP-IP-NDP-DELAY-FIRST-PROBE-TIME-VALUE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

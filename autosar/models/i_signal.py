@@ -24,13 +24,13 @@ from .data_transformation_ref_conditional import (
     DataTransformationRefConditional,
 )
 from .data_type_policy_enum import DataTypePolicyEnum
+from .dds_transformation_i_signal_props import DdsTransformationISignalProps
 from .end_to_end_transformation_i_signal_props import (
     EndToEndTransformationISignalProps,
 )
 from .i_signal_props import ISignalProps
 from .i_signal_type_enum import ISignalTypeEnum
 from .identifier import Identifier
-from .integer import Integer
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .not_available_value_specification import NotAvailableValueSpecification
@@ -47,6 +47,7 @@ from .someip_transformation_i_signal_props import (
 from .sw_data_def_props import SwDataDefProps
 from .system_signal_subtypes_enum import SystemSignalSubtypesEnum
 from .text_value_specification import TextValueSpecification
+from .unlimited_integer import UnlimitedInteger
 from .user_defined_transformation_i_signal_props import (
     UserDefinedTransformationISignalProps,
 )
@@ -95,7 +96,10 @@ class ISignal:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar data_transformations: This property was modified due to
         atpVariation (DirectedAssociationPattern).
     :ivar data_type_policy: With the aggregation of SwDataDefProps an
@@ -126,7 +130,9 @@ class ISignal:
         SenderComSpec and ReceiverComSpec. In this case the initvalues
         in SenderComSpec and/or ReceiverComSpec override this optional
         value specification. Further restrictions apply from the RTE
-        specification.
+        specification. This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar length: Size of the signal in bits. The size needs to be
         derived from the mapped VariableDataPrototype according to the
         mapping of primitive DataTypes to BaseTypes as used in the RTE.
@@ -146,11 +152,22 @@ class ISignal:
         ComSpec. In case that the System Description doesn't use a
         complete Software Component Description (VFB View) this element
         is used to configure "ComSignalDataInvalidValue" and the Data
-        Semantics.
+        Semantics. This aggregation contains a variation point although
+        it is not variant. Therefore, this variation point shall not
+        exist in models. See constr_2638.
+    :ivar reception_default_values: Value used to fill data on the
+        receiver side, if less then expected data is received. The value
+        is expected to cover the entire expected ISignal network
+        payload. This aggregation contains a variation point although it
+        is not variant. Therefore, this variation point shall not exist
+        in models. See constr_2638.
     :ivar system_signal_ref: Reference to the System Signal that is
         supposed to be transmitted in the ISignal.
     :ivar timeout_substitution_value: Defines and enables the
-        ComTimeoutSubstituition for this ISignal.
+        ComTimeoutSubstituition for this ISignal. This aggregation
+        contains a variation point although it is not variant.
+        Therefore, this variation point shall not exist in models. See
+        constr_2638.
     :ivar transformation_i_signal_propss: A transformer chain consists
         of an ordered list of transformers. The ISignal specific
         configuration properties for each transformer are defined in the
@@ -300,7 +317,7 @@ class ISignal:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    length: Integer | None = field(
+    length: UnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "LENGTH",
@@ -312,6 +329,14 @@ class ISignal:
         default=None,
         metadata={
             "name": "NETWORK-REPRESENTATION-PROPS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    reception_default_values: ISignal.ReceptionDefaultValues | None = field(
+        default=None,
+        metadata={
+            "name": "RECEPTION-DEFAULT-VALUES",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -518,6 +543,121 @@ class ISignal:
         )
 
     @dataclass(kw_only=True)
+    class ReceptionDefaultValues:
+        application_assoc_map_value_specification: list[
+            ApplicationAssocMapValueSpecification
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "APPLICATION-ASSOC-MAP-VALUE-SPECIFICATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        application_rule_based_value_specification: list[
+            ApplicationRuleBasedValueSpecification
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "APPLICATION-RULE-BASED-VALUE-SPECIFICATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        application_value_specification: list[
+            ApplicationValueSpecification
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "APPLICATION-VALUE-SPECIFICATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        array_value_specification: list[ArrayValueSpecification] = field(
+            default_factory=list,
+            metadata={
+                "name": "ARRAY-VALUE-SPECIFICATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        composite_rule_based_value_specification: list[
+            CompositeRuleBasedValueSpecification
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "COMPOSITE-RULE-BASED-VALUE-SPECIFICATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        constant_reference: list[ConstantReference] = field(
+            default_factory=list,
+            metadata={
+                "name": "CONSTANT-REFERENCE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        not_available_value_specification: list[
+            NotAvailableValueSpecification
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "NOT-AVAILABLE-VALUE-SPECIFICATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        numerical_rule_based_value_specification: list[
+            NumericalRuleBasedValueSpecification
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "NUMERICAL-RULE-BASED-VALUE-SPECIFICATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        numerical_value_specification: list[NumericalValueSpecification] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "NUMERICAL-VALUE-SPECIFICATION",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+        record_value_specification: list[RecordValueSpecification] = field(
+            default_factory=list,
+            metadata={
+                "name": "RECORD-VALUE-SPECIFICATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        reference_value_specification: list[ReferenceValueSpecification] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "REFERENCE-VALUE-SPECIFICATION",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+        text_value_specification: list[TextValueSpecification] = field(
+            default_factory=list,
+            metadata={
+                "name": "TEXT-VALUE-SPECIFICATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
     class SystemSignalRef(Ref):
         dest: SystemSignalSubtypesEnum = field(
             metadata={
@@ -643,6 +783,16 @@ class ISignal:
 
     @dataclass(kw_only=True)
     class TransformationISignalPropss:
+        dds_transformation_i_signal_props: list[
+            DdsTransformationISignalProps
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DDS-TRANSFORMATION-I-SIGNAL-PROPS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         end_to_end_transformation_i_signal_props: list[
             EndToEndTransformationISignalProps
         ] = field(

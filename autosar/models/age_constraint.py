@@ -27,10 +27,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class AgeConstraint:
     """
-    The AgeConstraint is used to impose a constraint on an Timing
-    Description Event referenced by the scope.
-
-    A minimum and a maximum age can be specified.
+    Constrains the [ARMetaClassRole{scope}{AgeConstraint}] by a
+    [ARMetaClassRole{minimum}{AgeConstraint}] and
+    [ARMetaClassRole{maximum}{AgeConstraint}] time boundary.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -57,19 +56,26 @@ class AgeConstraint:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar trace_refs: This assocation represents the ability to trace to
-        upstream requirements / constraints. This supports for example
-        the bottom up tracing ProjectObjectives &lt;- MainRequirements
-        &lt;- Features &lt;- RequirementSpecs &lt;- BSW/AI
+    :ivar trace_refs: This association represents the ability to trace
+        to upstream requirements / constraints. This supports for
+        example  the bottom up tracing ProjectObjectives &lt;-
+        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
+        BSW/AI
     :ivar timing_condition_ref: A timing condition the timing constraint
         depends on. In other words it specifies the condition the timing
         constraint holds.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar maximum: The maximum age.
-    :ivar minimum: The minimum age.
-    :ivar scope_ref: The scope of an AgeConstraint is any
-        TimingDescriptionEvent that indicates any receipt of data.
+        atpVariation stereotype. Applicable for:
+        TimingExtension.timingGuarantee Applicable for:
+        TimingExtension.timingRequirement
+    :ivar maximum: The received event referenced by
+        [ARMetaClassRole{scope}{AgeConstraint}] should not exceed this
+        upper bound.
+    :ivar minimum: The received event referenced by
+        [ARMetaClassRole{scope}{AgeConstraint}] should not precede this
+        lower bound.
+    :ivar scope_ref: [ARMetaClass{TimingDescriptionEvent}] to be
+        constrained.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

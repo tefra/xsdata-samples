@@ -9,11 +9,14 @@ from .admin_data import (
     VariationPoint,
 )
 from .category_string import CategoryString
-from .cp_software_cluster_subtypes_enum import CpSoftwareClusterSubtypesEnum
+from .cp_software_cluster_ref_conditional import (
+    CpSoftwareClusterRefConditional,
+)
 from .ecu_instance_subtypes_enum import EcuInstanceSubtypesEnum
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .positive_integer import PositiveInteger
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 
@@ -52,9 +55,13 @@ class CpSoftwareClusterToEcuInstanceMapping:
         design notes.
     :ivar ecu_instance_ref: Reference to a specific ECU Instance
         description.
-    :ivar sw_cluster_refs: The mapped CP Software Cluster
+    :ivar machine_id: Unique number of the (virtual or physical) machine
+        to which the Software Cluster is mapped.
+    :ivar sw_clusters: The mapped CP Software Cluster This property was
+        modified due to atpVariation (DirectedAssociationPattern).
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.swClusterMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -164,15 +171,23 @@ class CpSoftwareClusterToEcuInstanceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_cluster_refs: (
-        CpSoftwareClusterToEcuInstanceMapping.SwClusterRefs | None
-    ) = field(
+    machine_id: PositiveInteger | None = field(
         default=None,
         metadata={
-            "name": "SW-CLUSTER-REFS",
+            "name": "MACHINE-ID",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
+    )
+    sw_clusters: CpSoftwareClusterToEcuInstanceMapping.SwClusters | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "SW-CLUSTERS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
     )
     variation_point: VariationPoint | None = field(
         default=None,
@@ -237,23 +252,14 @@ class CpSoftwareClusterToEcuInstanceMapping:
         )
 
     @dataclass(kw_only=True)
-    class SwClusterRefs:
-        sw_cluster_ref: list[
-            CpSoftwareClusterToEcuInstanceMapping.SwClusterRefs.SwClusterRef
+    class SwClusters:
+        cp_software_cluster_ref_conditional: list[
+            CpSoftwareClusterRefConditional
         ] = field(
             default_factory=list,
             metadata={
-                "name": "SW-CLUSTER-REF",
+                "name": "CP-SOFTWARE-CLUSTER-REF-CONDITIONAL",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-
-        @dataclass(kw_only=True)
-        class SwClusterRef(Ref):
-            dest: CpSoftwareClusterSubtypesEnum = field(
-                metadata={
-                    "name": "DEST",
-                    "type": "Attribute",
-                }
-            )

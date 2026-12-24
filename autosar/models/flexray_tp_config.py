@@ -61,27 +61,23 @@ class FlexrayTpConfig:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar communication_cluster_ref: A TpConfig is existing always in
         the context of exactly one CommunicationCluster.
-    :ivar pdu_pools: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
-    :ivar tp_addresss: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
-    :ivar tp_connections: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
-    :ivar tp_connection_controls: The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
-    :ivar tp_ecus: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
-    :ivar tp_nodes: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+    :ivar pdu_pools: Configuration of FlexRay TP Pdu Pools.
+    :ivar tp_addresss: Collection of TpAddresses. atpVariation: Derived,
+        because EcuInstance can vary.
+    :ivar tp_connections: Configuration of FlexRay TP Connections.
+        atpVariation: Derived, because TpNode can vary.
+    :ivar tp_connection_controls: Configuration of FlexRay TP Connection
+        Controls.
+    :ivar tp_ecus: Collection of TP Ecus atpVariation: Derived, because
+        EcuInstance can vary.
+    :ivar tp_nodes: Senders and receivers of FlexRay TP messages.
+        atpVariation: Derived, because EcuInstance can vary.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

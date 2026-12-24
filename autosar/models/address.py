@@ -28,7 +28,7 @@ class Address:
 
     value: str = field(
         metadata={
-            "pattern": r"0x[0-9a-z]*",
+            "pattern": r"0[xX][0-9a-fA-F]+",
         }
     )
     s: str | None = field(

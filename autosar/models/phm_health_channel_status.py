@@ -53,12 +53,12 @@ class PhmHealthChannelStatus:
         the indication of this status the Phm.
     :ivar triggers_recovery_notification: Defines whether this
         PhmHealthChannelStatus shall cause the Phm to trigger the Health
-        Channel recovery notification. True: Indicates unhealthy state.
-        Phm to trigger the Health Channel recovery notification when the
-        Health channel status changes to this state. False: Indicates
-        healthy state. Phm not to trigger the Health Channel recovery
-        notification when the Health channel status changes to this
-        state.
+        Channel recovery notification. * true: Indicates unhealthy
+        state. Phm to trigger the Health Channel recovery notification
+        when the Health channel status changes to this state. * false:
+        Indicates healthy state. Phm not to trigger the Health Channel
+        recovery notification when the Health channel status changes to
+        this state.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

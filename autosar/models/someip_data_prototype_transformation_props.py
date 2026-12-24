@@ -58,7 +58,10 @@ class SomeipDataPrototypeTransformationProps:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar data_prototypes: Collection of DataPrototypes for which the
         settings in SomeipDataPrototypeTransformationProps are valid.
         For reuse reasons the SomeipDataPrototypeTransformationProps is
@@ -70,7 +73,9 @@ class SomeipDataPrototypeTransformationProps:
         for the serialization/deserialization. If the
         networkRepresentation is not provided then the baseType of the
         AbstractImplementationDataType shall be used for the
-        serialization/deserialization.
+        serialization/deserialization. This aggregation contains a
+        variation point although it is not variant. Therefore, this
+        variation point shall not exist in models. See constr_2638.
     :ivar someip_transformation_props_ref: This reference represents the
         ability to define data transformation props specifically for a
         SOME/IP serialization.

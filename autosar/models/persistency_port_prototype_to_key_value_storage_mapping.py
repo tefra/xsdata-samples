@@ -57,7 +57,10 @@ class PersistencyPortPrototypeToKeyValueStorageMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar port_prototype_iref: This reference represents the mapped
         PortPrototype.
     :ivar process_ref: This reference represents the process required as

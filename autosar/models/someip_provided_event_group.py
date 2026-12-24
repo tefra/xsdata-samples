@@ -74,7 +74,7 @@ class SomeipProvidedEventGroup:
         events to multicast. Example: If configured to 0 only unicast
         will be used. If configured to 1 the first client will be
         already served by multicast. If configured to 2 the first client
-        will be server with unicast and as soon as the 2nd client
+        will be served with unicast and as soon as the 2nd client
         arrives both will be served by multicast. This does not
         influence the handling of initial events, which are served using
         unicast only.

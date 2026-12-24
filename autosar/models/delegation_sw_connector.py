@@ -27,10 +27,10 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DelegationSwConnector:
     """
-    A delegation connector delegates one inner PortPrototype (a port of a
-    component that is used inside the composition) to a outer PortPrototype
-    of compatible type that belongs directly to the composition (a port
-    that is owned by the composition).
+    A delegation connector delegates one inner [ARMetaClass{PortPrototype}]
+    (a port of a component that is used inside the composition) to a outer
+    [ARMetaClass{PortPrototype}] of compatible type that belongs directly
+    to the composition (a port that is owned by the composition).
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -57,12 +57,15 @@ class DelegationSwConnector:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar mapping_ref: Reference to a PortInterfaceMapping specifying
-        the mapping of unequal named PortInterface elements of the two
-        different PortInterfaces typing the two PortPrototypes which are
-        referenced by the ConnectorPrototype.
+    :ivar mapping_ref: Reference to a
+        [ARMetaClass{PortInterfaceMapping}] specifying the mapping of
+        unequal named [ARMetaClass{PortInterface}] elements of the two
+        different [ARMetaClass{PortInterface}]s typing the two
+        [ARMetaClass{PortPrototype}]s which are referenced by the
+        [ARTechTerm{SwConnector}].
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        CompositionSwComponentType.connector
     :ivar inner_port_iref: The port that belongs to the
         ComponentPrototype in the composition
     :ivar outer_port_ref: The port that is located on the outside of the

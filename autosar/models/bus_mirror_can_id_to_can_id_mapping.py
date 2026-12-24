@@ -18,6 +18,8 @@ class BusMirrorCanIdToCanIdMapping:
         targetChannel.
     :ivar souce_can_id_ref: This reference points to the sourceFrame
         with sourceCanId on the sourceChannel.
+    :ivar source_can_id_ref: This reference points to the sourceFrame
+        with sourceCanId on the sourceChannel.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -51,6 +53,16 @@ class BusMirrorCanIdToCanIdMapping:
             },
         )
     )
+    source_can_id_ref: BusMirrorCanIdToCanIdMapping.SourceCanIdRef | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "SOURCE-CAN-ID-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+    )
     s: str | None = field(
         default=None,
         metadata={
@@ -69,6 +81,15 @@ class BusMirrorCanIdToCanIdMapping:
 
     @dataclass(kw_only=True)
     class SouceCanIdRef(Ref):
+        dest: CanFrameTriggeringSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class SourceCanIdRef(Ref):
         dest: CanFrameTriggeringSubtypesEnum = field(
             metadata={
                 "name": "DEST",

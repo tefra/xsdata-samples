@@ -64,21 +64,18 @@ class SwcBswMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar bsw_behavior_ref: The mapped BswInternalBehavior
     :ivar runnable_mappings: A mapping between a pair of SWC and BSW
-        runnables. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        runnables.
     :ivar swc_behavior_ref: The mapped SwcInternalBehavior.
     :ivar synchronized_mode_groups: A pair of SWC and BSW mode group
-        prototypes to be synchronized by the scheduler. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        prototypes to be synchronized by the scheduler.
     :ivar synchronized_triggers: A pair of SWC and BSW Triggers to be
-        synchronized by the scheduler. The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        synchronized by the scheduler.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

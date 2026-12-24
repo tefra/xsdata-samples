@@ -15,9 +15,12 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class TextTableMapping:
     """
-    Defines the mapping of two DataPrototypes typed by AutosarDataTypes
-    that refer to CompuMethods of category TEXTTABLE,
-    SCALE_LINEAR_AND_TEXTTABLE or BITFIELD_TEXTTABLE.
+    Defines the mapping of two [ARMetaClass{DataPrototype}]s typed by
+    [ARMetaClass{AutosarDataType}]s that refer to
+    [ARMetaClass{CompuMethod}]s of
+    [ARMetaClassRole{category}{Identifiable}] [ARTechTermRef{TEXTTABLE}],
+    [ARTechTermRef{SCALE_LINEAR_AND_TEXTTABLE}] or
+    [ARTechTermRef{BITFIELD_TEXTTABLE}].
 
     :ivar bitfield_text_table_mask_first: This attribute can be used to
         support the mapping of bit field to bit field, boolean values to

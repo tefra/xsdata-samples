@@ -28,11 +28,10 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ClientServerOperation:
     """
-    @RESTRICT_TO_STANDARD:CP:AP!
-
-    An operation declared within the scope of a client/server interface.
-    @RESTRICT_TO_STANDARD:FO! A remote procedure call declared within the
-    scope of the current interface. @END_RESTRICT_TO_STANDARD!
+    '''begin restrict to CP AP''' An operation declared within the scope of
+    a client/server interface. '''begin restrict to FO''' A remote
+    procedure call declared within the scope of the current interface.
+    '''end restrict to FO'''.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -59,9 +58,8 @@ class ClientServerOperation:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar arguments: An argument of this ClientServerOperation The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+    :ivar arguments: An argument of this
+        [ARTechTerm{ClientServerOperation}].
     :ivar diag_arg_integrity: This attribute shall only be used in the
         implementation of diagnostic routines to support the case where
         input and output arguments are allocated in a shared buffer and
@@ -69,11 +67,11 @@ class ClientServerOperation:
         write operations to output arguments. This situation can happen
         during sliced execution or while output parameters are arrays
         (call by reference). The value true means that the
-        ClientServerOperation is aware of the usage of a shared buffer
-        and takes precautions to avoid unintentional overwrite of input
-        arguments. If the attribute does not exist or is set to false
-        the ClientServerOperation does not have to consider the usage of
-        a shared buffer.
+        [ARTechTerm{ClientServerOperation}] is aware of the usage of a
+        shared buffer and takes precautions to avoid unintentional
+        overwrite of input arguments. If the attribute does not exist or
+        is set to false the [ARTechTerm{ClientServerOperation}] does not
+        have to consider the usage of a shared buffer.
     :ivar fire_and_forget: This attribute defines whether this method is
         a fire&amp;forget method (true) or not (false).
     :ivar possible_ap_error_refs: This reference identifies
@@ -86,7 +84,18 @@ class ClientServerOperation:
     :ivar possible_error_refs: Possible errors that may by raised by the
         referring operation.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ApplicationInterface.command Applicable for:
+        ClientServerInterface.operation Applicable for:
+        ServiceInterface.method Not Applicable for:
+        DiagnosticDataElementInterface.read Not Applicable for:
+        DiagnosticDataIdentifierInterface.read Not Applicable for:
+        DiagnosticDataIdentifierInterface.write Not Applicable for:
+        DiagnosticExtendedDataRecordInterface.provide Not Applicable
+        for: DiagnosticRoutineInterface.requestResult Not Applicable
+        for: DiagnosticRoutineInterface.start Not Applicable for:
+        DiagnosticRoutineInterface.stop Not Applicable for:
+        PhmRecoveryActionInterface.recovery
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

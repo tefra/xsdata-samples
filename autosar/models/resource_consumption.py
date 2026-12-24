@@ -15,6 +15,7 @@ from .measured_execution_time import MeasuredExecutionTime
 from .measured_heap_usage import MeasuredHeapUsage
 from .measured_stack_usage import MeasuredStackUsage
 from .memory_section import MemorySection
+from .memory_usage import MemoryUsage
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .rough_estimate_heap_usage import RoughEstimateHeapUsage
@@ -23,7 +24,6 @@ from .rough_estimate_stack_usage import RoughEstimateStackUsage
 from .section_name_prefix import SectionNamePrefix
 from .short_name_fragment import ShortNameFragment
 from .simulated_execution_time import SimulatedExecutionTime
-from .system_memory_usage import SystemMemoryUsage
 from .worst_case_heap_usage import WorstCaseHeapUsage
 from .worst_case_stack_usage import WorstCaseStackUsage
 
@@ -60,35 +60,23 @@ class ResourceConsumption:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar access_count_sets: Set of access count values The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+    :ivar access_count_sets: Set of access count values
     :ivar execution_times: Collection of the execution time descriptions
         for this implementation. The aggregation of executionTime is
         subject to variability with the purpose to support the
-        conditional existence of runnable entities. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        conditional existence of runnable entities.
     :ivar heap_usages: Collection of the heap memory allocated by this
-        implementation. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        implementation.
     :ivar memory_sections: An abstract memory section required by this
-        Implementation. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        Implementation.
+    :ivar memory_usages: Collection of the memory allocated by the
+        owner.
     :ivar section_name_prefixs: A prefix to be used for the memory
-        section symbol in the code. The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        section symbol in the code.
     :ivar stack_usages: Collection of the stack memory usage for each
         runnable entity of this implementation. The aggregation of
         StackUsage is subject to variability with the purpose to support
-        the conditional existence of runnable entities. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
-    :ivar system_memory_usages: Collection of the system memory
-        allocated by the owner.
+        the conditional existence of runnable entities.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -218,6 +206,14 @@ class ResourceConsumption:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    memory_usages: ResourceConsumption.MemoryUsages | None = field(
+        default=None,
+        metadata={
+            "name": "MEMORY-USAGES",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     section_name_prefixs: ResourceConsumption.SectionNamePrefixs | None = (
         field(
             default=None,
@@ -235,16 +231,6 @@ class ResourceConsumption:
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
-    )
-    system_memory_usages: ResourceConsumption.SystemMemoryUsages | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "SYSTEM-MEMORY-USAGES",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
     )
     s: str | None = field(
         default=None,
@@ -378,6 +364,17 @@ class ResourceConsumption:
         )
 
     @dataclass(kw_only=True)
+    class MemoryUsages:
+        memory_usage: list[MemoryUsage] = field(
+            default_factory=list,
+            metadata={
+                "name": "MEMORY-USAGE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
     class SectionNamePrefixs:
         section_name_prefix: list[SectionNamePrefix] = field(
             default_factory=list,
@@ -410,17 +407,6 @@ class ResourceConsumption:
             default_factory=list,
             metadata={
                 "name": "WORST-CASE-STACK-USAGE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class SystemMemoryUsages:
-        system_memory_usage: list[SystemMemoryUsage] = field(
-            default_factory=list,
-            metadata={
-                "name": "SYSTEM-MEMORY-USAGE",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

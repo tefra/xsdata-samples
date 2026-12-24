@@ -27,8 +27,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ConcretePatternEventTriggering:
     """
-    The ConcretePatternEventTriggering describes the behavior of an event,
-    which occurs following a precisely known pattern.
+    Describes the behavior of an event that occurs according to a precisely
+    known pattern.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -55,26 +55,32 @@ class ConcretePatternEventTriggering:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar trace_refs: This assocation represents the ability to trace to
-        upstream requirements / constraints. This supports for example
-        the bottom up tracing ProjectObjectives &lt;- MainRequirements
-        &lt;- Features &lt;- RequirementSpecs &lt;- BSW/AI
+    :ivar trace_refs: This association represents the ability to trace
+        to upstream requirements / constraints. This supports for
+        example  the bottom up tracing ProjectObjectives &lt;-
+        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
+        BSW/AI
     :ivar timing_condition_ref: A timing condition the timing constraint
         depends on. In other words it specifies the condition the timing
         constraint holds.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TimingExtension.timingGuarantee Applicable for:
+        TimingExtension.timingRequirement
     :ivar event_ref: The referenced timing event
-    :ivar pattern_jitter: The optional parameter "Pattern Jitter"
-        specifies the deviation of the time interval's starting point
-        from the beginning of the given period. This parameter is only
-        applicable in conjunction with the parameter "Pattern Period".
-    :ivar pattern_period: The optional parameter "Pattern Period"
-        specifies the time distance between the beginnings of subsequent
-        repetitions of the given concrete pattern.
+    :ivar pattern_jitter: The maximum deviation of the time interval's
+        starting point from the beginning of the given period. This
+        parameter is only applicable in conjunction with the parameter
+        [ARMetaClassRole{patternPeriod}{ConcretePatternEventTriggering}].
+    :ivar pattern_period: The time distance between the beginnings of
+        subsequent repetitions of the given concrete pattern.
     :ivar offsets: The offset for each occurrence of the event in the
-        specified time interval.
-    :ivar pattern_length: The length of the observed time interval.
+        specified time interval.  A list of point-in-times in the time
+        interval given by the parameter patternLength at which the event
+        occurs.
+    :ivar pattern_length: The duration of the time interval within which
+        the event repeatedly occurs. The event occurs at concrete points
+        in time within the given time interval.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

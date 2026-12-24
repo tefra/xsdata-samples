@@ -53,11 +53,20 @@ class SomeipSdServerServiceInstanceConfig:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar initial_offer_behavior: Controls offer behavior of the server.
     :ivar offer_cyclic_delay: Optional attribute to define cyclic
-        offers. Cyclic offer is active, if the delay is set (in
-        seconds).
+        offers. Cyclic offer is active, if the delay is set (in seconds)
+        and greater then 0.
+    :ivar priority: This attribute defines the VLAN frame priority for
+        Service Discovery messages that result from
+        ProvidedSomeipServiceInstances that are referencing the
+        SomeipSdServerServiceInstanceConfig (OfferService,
+        StopOfferService, SubscribeEventGroupAck). Values from 0 (best
+        effort) to 7 (highest) are allowed.
     :ivar request_response_delay: Maximum/Minimum allowable response
         delay to entries received by multicast in seconds. The Service
         Discovery shall delay answers to entries that were transported
@@ -183,6 +192,14 @@ class SomeipSdServerServiceInstanceConfig:
         default=None,
         metadata={
             "name": "OFFER-CYCLIC-DELAY",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    priority: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "PRIORITY",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

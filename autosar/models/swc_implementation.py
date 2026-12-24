@@ -70,7 +70,10 @@ class SwcImplementation:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar build_action_manifests: A manifest specifying the intended
         build actions for the software delivered with this
         implementation. This property was modified due to atpVariation
@@ -82,33 +85,29 @@ class SwcImplementation:
         generated during the integration of this Implementation by an
         associated generator tool. Note that this is an optional
         information since it might  not always be in the scope of a
-        single module or component  to provide this information. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        single module or component  to provide this information.
     :ivar hw_element_refs: The hardware elements (e.g. the processor)
         required for this implementation.
     :ivar linkers: Specifies the linker for which this implementation
         has been released.
     :ivar mc_support: The measurement &amp; calibration support data
-        belonging to this implementation. The aggregtion is
-        &lt;&lt;atpSplitable&gt;&gt; because in case of an already
-        exisiting BSW Implementation model, this description will be
-        added later in the process, namely at code generation time.
+        belonging to this implementation. The measurement &amp;
+        calibration support data belonging to this implementation. The
+        aggregation is &lt;&lt;atpSplitable&gt;&gt; because in case of
+        an already existing BSW Implementation model, this description
+        will be added later in the process, namely at code generation
+        time.
     :ivar programming_language: Programming language the implementation
         was created in.
     :ivar required_artifacts: Specifies that this Implementation depends
-        on the existance of another artifact (e.g. a library). This
+        on the existence of another artifact (e.g. a library). This
         aggregation of DependencyOnArtifact is subject to variability
         with the purpose to support variability in the implementations.
         Different algorithms in the implementation might cause different
-        dependencies, e.g. the number of used libraries. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        dependencies, e.g. the number of used libraries.
     :ivar required_generator_tools: Relates this Implementation to a
         generator tool in order to generate additional artifacts during
-        integration. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        integration.
     :ivar resource_consumption: All static and dynamic resources for
         each implementation are described  within the
         ResourceConsumption class.
@@ -132,9 +131,7 @@ class SwcImplementation:
         purpose to support variability in the software components
         implementations. Typically different algorithms in the
         implementation are requiring different number of memory objects,
-        in this case PerInstanceMemory. The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        in this case PerInstanceMemory.
     :ivar required_rte_vendor: Identify a specific RTE vendor. This
         information is potentially important at the time of integrating
         (in particular: linking) the application code with the RTE. The

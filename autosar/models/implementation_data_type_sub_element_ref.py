@@ -16,11 +16,14 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ImplementationDataTypeSubElementRef:
     """
-    This meta-class represents the specialization of SubElementMapping with
-    respect to ImplementationDataTypes.
+    This meta-class represents the specialization of
+    [ARMetaClass{SubElementMapping}] with respect to
+    [ARMetaClass{ImplementationDataType}}s.
 
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SubElementMapping.firstElement Applicable for:
+        SubElementMapping.secondElement
     :ivar implementation_data_type_element: This represents the
         referenced implementationDataTypeElement.
     :ivar parameter_implementation_data_type_element: This represents

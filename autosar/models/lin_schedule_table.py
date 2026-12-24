@@ -71,7 +71,8 @@ class LinScheduleTable:
     :ivar table_entrys: The scheduling table consists of table entries,
         which contain Frame slots.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        LinPhysicalChannel.scheduleTable
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

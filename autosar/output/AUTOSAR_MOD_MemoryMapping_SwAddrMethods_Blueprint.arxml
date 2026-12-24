@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:ADMIN-DATA>
+    <ns0:LANGUAGE>EN</ns0:LANGUAGE>
+    <ns0:USED-LANGUAGES>
+      <ns0:L-10 L="EN" xml:space="preserve">EN</ns0:L-10>
+    </ns0:USED-LANGUAGES>
+  </ns0:ADMIN-DATA>
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>MemMap</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>SwAddrMethods_Blueprint</ns0:SHORT-NAME>
+              <ns0:DESC>
+                <ns0:L-2 L="EN">This ARPackage defines the blueprints for SwAddrMethods which are the basis for the standardized Memory Allocation Keywords in the document SWS_MemoryMapping</ns0:L-2>
+              </ns0:DESC>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:INTRODUCTION>
+                <ns0:P>
+                  <ns0:L-1 L="EN">The derived SwAddrmethods shall reside at the qualified path /AUTOSAR_MemMap/SwAddrMethods/</ns0:L-1>
+                </ns0:P>
+              </ns0:INTRODUCTION>
+              <ns0:ELEMENTS>
+                <ns0:SW-ADDR-METHOD>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}_{initPolicy}(_{refinement})?(_{safety})?(_{coreScope})?">VAR</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">To be used for all global or static variables.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-LIST>
+                      <ns0:ATTRIBUTE-NAME>OPTIONS/*</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the safety integrity level with the possible values {safetyQM, safetyAsilA, safetyAsilB, safetyAsilC, safetyAsilD}. In case of safetyQM the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the core scope qualification with at most one of the possible values {coreGlobal, coreLocal}. In case of coreGlobal the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-LIST>
+                    <ns0:BLUEPRINT-POLICY-SINGLE>
+                      <ns0:ATTRIBUTE-NAME>SHORT-NAME</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{refinement} shall be used to refine the allocation or initialization behavior.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{safety} shall contain the safety integrity level with at most one of the strings QM, ASIL_A, ASIL_B, ASIL_C, ASIL_D. In case of QM the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{coreScope} shall contain the core scope qualification with at most one of the strings GLOBAL, LOCAL. In case of GLOBAL the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-SINGLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>ADDR-METHOD-SHORT-NAME-AND-ALIGNMENT</ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>
+                  <ns0:SECTION-TYPE>VAR</ns0:SECTION-TYPE>
+                </ns0:SW-ADDR-METHOD>
+                <ns0:SW-ADDR-METHOD>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}_{initPolicy}(_{refinement})?(_{safety})?(_{coreScope})?">VAR_FAST</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">To be used for all global or static variables.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">To be used for all global or static variables that have at least one of the following properties:</ns0:L-1>
+                    </ns0:P>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">Some platforms allow the use of bit instructions for variables located in this specific RAM area as well as shorter addressing instructions. This saves code and runtime.</ns0:L-1>
+                    </ns0:P>
+                    <ns0:LIST TYPE="UNNUMBER">
+                      <ns0:ITEM>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">accessed bitwise</ns0:L-1>
+                        </ns0:P>
+                      </ns0:ITEM>
+                      <ns0:ITEM>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">frequently used</ns0:L-1>
+                        </ns0:P>
+                      </ns0:ITEM>
+                      <ns0:ITEM>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">high number of accesses in source code</ns0:L-1>
+                        </ns0:P>
+                      </ns0:ITEM>
+                    </ns0:LIST>
+                  </ns0:INTRODUCTION>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-LIST>
+                      <ns0:ATTRIBUTE-NAME>OPTIONS/*</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the safety integrity level with the possible values {safetyQM, safetyAsilA, safetyAsilB, safetyAsilC, safetyAsilD}. In case of safetyQM the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the core scope qualification with at most one of the possible values {coreGlobal, coreLocal}. In case of coreGlobal the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-LIST>
+                    <ns0:BLUEPRINT-POLICY-SINGLE>
+                      <ns0:ATTRIBUTE-NAME>SHORT-NAME</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{refinement} shall be used to refine the allocation or initialization behavior.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{safety} shall contain the safety integrity level with at most one of the strings QM, ASIL_A, ASIL_B, ASIL_C, ASIL_D. In case of QM the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{coreScope} shall contain the core scope qualification with at most one of the strings GLOBAL, LOCAL. In case of GLOBAL the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-SINGLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>ADDR-METHOD-SHORT-NAME-AND-ALIGNMENT</ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>
+                  <ns0:SECTION-TYPE>VAR</ns0:SECTION-TYPE>
+                </ns0:SW-ADDR-METHOD>
+                <ns0:SW-ADDR-METHOD>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}_{initPolicy}(_{refinement})?(_{safety})?(_{coreScope})?">VAR_SLOW</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">To be used for all infrequently accessed global or static variables.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-LIST>
+                      <ns0:ATTRIBUTE-NAME>OPTIONS/*</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the safety integrity level with the possible values {safetyQM, safetyAsilA, safetyAsilB, safetyAsilC, safetyAsilD}. In case of safetyQM the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the core scope qualification with at most one of the possible values {coreGlobal, coreLocal}. In case of coreGlobal the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-LIST>
+                    <ns0:BLUEPRINT-POLICY-SINGLE>
+                      <ns0:ATTRIBUTE-NAME>SHORT-NAME</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{refinement} shall be used to refine the allocation or initialization behavior.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{safety} shall contain the safety integrity level with at most one of the strings QM, ASIL_A, ASIL_B, ASIL_C, ASIL_D. In case of QM the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{coreScope} shall contain the core scope qualification with at most one of the strings GLOBAL, LOCAL. In case of GLOBAL the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-SINGLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>ADDR-METHOD-SHORT-NAME-AND-ALIGNMENT</ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>
+                  <ns0:SECTION-TYPE>VAR</ns0:SECTION-TYPE>
+                </ns0:SW-ADDR-METHOD>
+                <ns0:SW-ADDR-METHOD>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}_{initPolicy}(_{refinement})?(_{safety})?(_{coreScope})?">INTERNAL_VAR</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">To be used for global or static variables those are accessible from a calibration tool.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-LIST>
+                      <ns0:ATTRIBUTE-NAME>OPTIONS/*</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the safety integrity level with the possible values {safetyQM, safetyAsilA, safetyAsilB, safetyAsilC, safetyAsilD}. In case of safetyQM the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the core scope qualification with at most one of the possible values {coreGlobal, coreLocal}. In case of coreGlobal the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-LIST>
+                    <ns0:BLUEPRINT-POLICY-SINGLE>
+                      <ns0:ATTRIBUTE-NAME>SHORT-NAME</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{refinement} shall be used to refine the allocation or initialization behavior.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{safety} shall contain the safety integrity level with at most one of the strings QM, ASIL_A, ASIL_B, ASIL_C, ASIL_D. In case of QM the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{coreScope} shall contain the core scope qualification with at most one of the strings GLOBAL, LOCAL. In case of GLOBAL the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-SINGLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>ADDR-METHOD-SHORT-NAME-AND-ALIGNMENT</ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>
+                  <ns0:SECTION-TYPE>VAR</ns0:SECTION-TYPE>
+                </ns0:SW-ADDR-METHOD>
+                <ns0:SW-ADDR-METHOD>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}_{refinementM}(_{safety})?">VAR_SAVED_ZONE</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">To be used for RAM buffers of variables saved in non volatile memory.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">The name part _{refinement} shall denote at least the specific content of the saved zone.</ns0:L-1>
+                    </ns0:P>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">In the related SwAddrMethod the sectionInitializationPolicy attribute shall be set to POWER-ON-CLEARED.</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-LIST>
+                      <ns0:ATTRIBUTE-NAME>OPTIONS/*</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the safety integrity level with the possible values {safetyQM, safetyAsilA, safetyAsilB, safetyAsilC, safetyAsilD}. In case of safetyQM the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Note: As the SectionType is considered coreGlobal, the attribute {coreScope} does not need to be specified and is not part of the MAKW syntax.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-LIST>
+                    <ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ns0:ATTRIBUTE-NAME>SECTION-INITIALIZATION-POLICY</ns0:ATTRIBUTE-NAME>
+                    </ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                    <ns0:BLUEPRINT-POLICY-SINGLE>
+                      <ns0:ATTRIBUTE-NAME>SHORT-NAME</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{safety} shall contain the safety integrity level with at most one of the strings QM, ASIL_A, ASIL_B, ASIL_C, ASIL_D. In case of QM the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-SINGLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>ADDR-METHOD-SHORT-NAME-AND-ALIGNMENT</ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>
+                  <ns0:SECTION-INITIALIZATION-POLICY>POWER-ON-CLEARED</ns0:SECTION-INITIALIZATION-POLICY>
+                  <ns0:SECTION-TYPE>VAR</ns0:SECTION-TYPE>
+                </ns0:SW-ADDR-METHOD>
+                <ns0:SW-ADDR-METHOD>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}_{refinementM}(_{safety})?">CONST_SAVED_RECOVERY_ZONE</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">To be used for ROM buffers of variables saved in non volatile memory.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">The name part _{refinement} shall denote at least the specific content of the recovery zone.</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-LIST>
+                      <ns0:ATTRIBUTE-NAME>OPTIONS/*</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the safety integrity level with the possible values {safetyQM, safetyAsilA, safetyAsilB, safetyAsilC, safetyAsilD}. In case of safetyQM the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Note: As the SectionType is considered coreGlobal, the attribute {coreScope} does not need to be specified and is not part of the MAKW syntax.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-LIST>
+                    <ns0:BLUEPRINT-POLICY-SINGLE>
+                      <ns0:ATTRIBUTE-NAME>SHORT-NAME</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{safety} shall contain the safety integrity level with at most one of the strings QM, ASIL_A, ASIL_B, ASIL_C, ASIL_D. In case of QM the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-SINGLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>ADDR-METHOD-SHORT-NAME-AND-ALIGNMENT</ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>
+                  <ns0:SECTION-TYPE>CONST</ns0:SECTION-TYPE>
+                </ns0:SW-ADDR-METHOD>
+                <ns0:SW-ADDR-METHOD>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}(_{refinement})?(_{safety})?(_{coreScope})?">CONST</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">To be used for global or static constants.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-LIST>
+                      <ns0:ATTRIBUTE-NAME>OPTIONS/*</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the safety integrity level with the possible values {safetyQM, safetyAsilA, safetyAsilB, safetyAsilC, safetyAsilD}. In case of safetyQM the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the core scope qualification with at most one of the possible values {coreGlobal, coreLocal}. In case of coreGlobal the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-LIST>
+                    <ns0:BLUEPRINT-POLICY-SINGLE>
+                      <ns0:ATTRIBUTE-NAME>SHORT-NAME</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{refinement} is the typical period time value and unit of the ExecutableEntitys in this MemorySection. The name part _{refinement} is optional. Units are:</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">For example: 100US, 400US, 1MS, 5MS, 10MS, 20MS, 100MS, 1S</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Please note that deviations from this typical period time are possible due to integration decisions (e.g. RTEEvent To Task Mapping). Further on in special modes of the ECU the code may be scheduled with a higher or lower period.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{safety} shall contain the safety integrity level with at most one of the strings QM, ASIL_A, ASIL_B, ASIL_C, ASIL_D. In case of QM the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{coreScope} shall contain the core scope qualification with at most one of the strings GLOBAL, LOCAL. In case of GLOBAL the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:LIST TYPE="UNNUMBER">
+                          <ns0:ITEM>
+                            <ns0:P>
+                              <ns0:L-1 L="EN">US microseconds</ns0:L-1>
+                            </ns0:P>
+                          </ns0:ITEM>
+                          <ns0:ITEM>
+                            <ns0:P>
+                              <ns0:L-1 L="EN">MS milli second</ns0:L-1>
+                            </ns0:P>
+                          </ns0:ITEM>
+                          <ns0:ITEM>
+                            <ns0:P>
+                              <ns0:L-1 L="EN">S second</ns0:L-1>
+                            </ns0:P>
+                          </ns0:ITEM>
+                        </ns0:LIST>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-SINGLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>ADDR-METHOD-SHORT-NAME-AND-ALIGNMENT</ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>
+                  <ns0:SECTION-TYPE>CONST</ns0:SECTION-TYPE>
+                </ns0:SW-ADDR-METHOD>
+                <ns0:SW-ADDR-METHOD>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}(_{refinement})?(_{safety})?">CALIB</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">To be used for calibration constants.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-LIST>
+                      <ns0:ATTRIBUTE-NAME>OPTIONS/*</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the safety integrity level with the possible values {safetyQM, safetyAsilA, safetyAsilB, safetyAsilC, safetyAsilD}. In case of safetyQM the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Note: As the SectionType is considered coreGlobal, the attribute {coreScope} does not need to be specified and is not part of the MAKW syntax.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-LIST>
+                    <ns0:BLUEPRINT-POLICY-SINGLE>
+                      <ns0:ATTRIBUTE-NAME>SHORT-NAME</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{refinement} shall be used to refine the memory allocation keyword to allow individual allocation.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{safety} shall contain the safety integrity level with at most one of the strings QM, ASIL_A, ASIL_B, ASIL_C, ASIL_D. In case of QM the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-SINGLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>ADDR-METHOD-SHORT-NAME-AND-ALIGNMENT</ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>
+                  <ns0:SECTION-TYPE>CALPRM</ns0:SECTION-TYPE>
+                </ns0:SW-ADDR-METHOD>
+                <ns0:SW-ADDR-METHOD>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}(_{refinement})?(_{safety})?(_{coreScope})?">CODE</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">To be used for mapping code to application block, boot block, external flash etc.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">The name part _{refinement} is the typical period time value and unit of the ExecutableEntitys in this MemorySection. The name part _{refinement} is optional. Units are:</ns0:L-1>
+                    </ns0:P>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">For example: 100US, 400US, 1MS, 5MS, 10MS, 20MS, 100MS, 1S</ns0:L-1>
+                    </ns0:P>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">Please note that deviations from this typical period time are possible due to integration decisions (e.g. RTEEvent To Task Mapping). Further on in special modes of the ECU the code may be scheduled with a higher or lower period.</ns0:L-1>
+                    </ns0:P>
+                    <ns0:LIST TYPE="UNNUMBER">
+                      <ns0:ITEM>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">US microseconds</ns0:L-1>
+                        </ns0:P>
+                      </ns0:ITEM>
+                      <ns0:ITEM>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">MS milli second</ns0:L-1>
+                        </ns0:P>
+                      </ns0:ITEM>
+                      <ns0:ITEM>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">S second</ns0:L-1>
+                        </ns0:P>
+                      </ns0:ITEM>
+                    </ns0:LIST>
+                  </ns0:INTRODUCTION>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-LIST>
+                      <ns0:ATTRIBUTE-NAME>OPTIONS/*</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the safety integrity level with the possible values {safetyQM, safetyAsilA, safetyAsilB, safetyAsilC, safetyAsilD}. In case of safetyQM the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the core scope qualification with at most one of the possible values {coreGlobal, coreLocal}. In case of coreGlobal the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-LIST>
+                    <ns0:BLUEPRINT-POLICY-SINGLE>
+                      <ns0:ATTRIBUTE-NAME>SHORT-NAME</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{safety} shall contain the safety integrity level with at most one of the strings QM, ASIL_A, ASIL_B, ASIL_C, ASIL_D. In case of QM the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{coreScope} shall contain the core scope qualification with at most one of the strings GLOBAL, LOCAL. In case of GLOBAL the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-SINGLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:SECTION-TYPE>CODE</ns0:SECTION-TYPE>
+                </ns0:SW-ADDR-METHOD>
+                <ns0:SW-ADDR-METHOD>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}_{configClass}(_{refinement})?(_{safety})?">CONFIG_DATA</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Constants with attributes that show that they reside in one segment for module configuration.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-LIST>
+                      <ns0:ATTRIBUTE-NAME>OPTIONS/*</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the safety integrity level with the possible values {safetyQM, safetyAsilA, safetyAsilB, safetyAsilC, safetyAsilD}. In case of safetyQM the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the configClass with the possible values {configClassPreBuild, configClassPostBuild}.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Note: As the SectionType is considered coreGlobal, the attribute {coreScope} does not need to be specified and is not part of the MAKW syntax.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-LIST>
+                    <ns0:BLUEPRINT-POLICY-SINGLE>
+                      <ns0:ATTRIBUTE-NAME>SHORT-NAME</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{configClass} shall contain the configClass with one of the strings PREBUILD or POSTBUILD.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{refinement} shall be used to refine the memory allocation keyword to allow individual allocation.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{safety} shall contain the safety integrity level with at most one of the strings QM, ASIL_A, ASIL_B, ASIL_C, ASIL_D. In case of QM the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-SINGLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>ADDR-METHOD-SHORT-NAME-AND-ALIGNMENT</ns0:MEMORY-ALLOCATION-KEYWORD-POLICY>
+                  <ns0:SECTION-TYPE>CONFIG-DATA</ns0:SECTION-TYPE>
+                </ns0:SW-ADDR-METHOD>
+                <ns0:SW-ADDR-METHOD>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}(_{refinement})?(_{safety})?(_{coreScope})?">CALLOUT_CODE</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">To be used for mapping callouts of the BSW Modules which shall typically use the global linker settings for callouts.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-LIST>
+                      <ns0:ATTRIBUTE-NAME>OPTIONS/*</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the safety integrity level with the possible values {safetyQM, safetyAsilA, safetyAsilB, safetyAsilC, safetyAsilD}. In case of safetyQM the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the core scope qualification with at most one of the possible values {coreGlobal, coreLocal}. In case of coreGlobal the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-LIST>
+                    <ns0:BLUEPRINT-POLICY-SINGLE>
+                      <ns0:ATTRIBUTE-NAME>SHORT-NAME</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{refinement} shall be used to refine the memory allocation keyword to allow individual allocation.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{safety} shall contain the safety integrity level with at most one of the strings QM, ASIL_A, ASIL_B, ASIL_C, ASIL_D. In case of QM the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{coreScope} shall contain the core scope qualification with at most one of the strings GLOBAL, LOCAL. In case of GLOBAL the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-SINGLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:SECTION-TYPE>CODE</ns0:SECTION-TYPE>
+                </ns0:SW-ADDR-METHOD>
+                <ns0:SW-ADDR-METHOD>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}(_{refinement})?(_{safety})?(_{coreScope})?">CODE_FAST</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">To be used for code that shall go into fast code memory segments.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">The FAST sections should be used when the execution does not happen in a well defined period times but with the knowledge of high frequent access and /or high execution time. For example, a callback for a frequent notification.</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-LIST>
+                      <ns0:ATTRIBUTE-NAME>OPTIONS/*</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the safety integrity level with the possible values {safetyQM, safetyAsilA, safetyAsilB, safetyAsilC, safetyAsilD}. In case of safetyQM the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the core scope qualification with at most one of the possible values {coreGlobal, coreLocal}. In case of coreGlobal the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-LIST>
+                    <ns0:BLUEPRINT-POLICY-SINGLE>
+                      <ns0:ATTRIBUTE-NAME>SHORT-NAME</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{refinement} shall be used to refine the memory allocation keyword to allow individual allocation.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{safety} shall contain the safety integrity level with at most one of the strings QM, ASIL_A, ASIL_B, ASIL_C, ASIL_D. In case of QM the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{coreScope} shall contain the core scope qualification with at most one of the strings GLOBAL, LOCAL. In case of GLOBAL the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-SINGLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:SECTION-TYPE>CODE</ns0:SECTION-TYPE>
+                </ns0:SW-ADDR-METHOD>
+                <ns0:SW-ADDR-METHOD>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}(_{refinement})?(_{safety})?(_{coreScope})?">CODE_SLOW</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">To be used for code that shall go into slow code memory segments.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">The SLOW sections should be used when the execution does not happen in a well defined period times but with the knowledge of low frequent access. For example, a callback in case of seldom error.</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-LIST>
+                      <ns0:ATTRIBUTE-NAME>OPTIONS/*</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the safety integrity level with the possible values {safetyQM, safetyAsilA, safetyAsilB, safetyAsilC, safetyAsilD}. In case of safetyQM the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">In the related SwAddrMethod one option attribute shall describe the core scope qualification with at most one of the possible values {coreGlobal, coreLocal}. In case of coreGlobal the attribute may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-LIST>
+                    <ns0:BLUEPRINT-POLICY-SINGLE>
+                      <ns0:ATTRIBUTE-NAME>SHORT-NAME</ns0:ATTRIBUTE-NAME>
+                      <ns0:BLUEPRINT-DERIVATION-GUIDE>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{refinement} shall be used to refine the memory allocation keyword to allow individual allocation.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{safety} shall contain the safety integrity level with at most one of the strings QM, ASIL_A, ASIL_B, ASIL_C, ASIL_D. In case of QM the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">The name part _{coreScope} shall contain the core scope qualification with at most one of the strings GLOBAL, LOCAL. In case of GLOBAL the name part may be omitted.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:BLUEPRINT-DERIVATION-GUIDE>
+                    </ns0:BLUEPRINT-POLICY-SINGLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:SECTION-TYPE>CODE</ns0:SECTION-TYPE>
+                </ns0:SW-ADDR-METHOD>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

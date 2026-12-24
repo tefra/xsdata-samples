@@ -1,0 +1,872 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:ADMIN-DATA>
+    <ns0:USED-LANGUAGES>
+      <ns0:L-10 L="EN" xml:space="preserve">English</ns0:L-10>
+    </ns0:USED-LANGUAGES>
+  </ns0:ADMIN-DATA>
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>StateManagement</ns0:SHORT-NAME>
+          <ns0:REFERENCE-BASES>
+            <ns0:REFERENCE-BASE>
+              <ns0:SHORT-LABEL>ArTrace</ns0:SHORT-LABEL>
+              <ns0:GLOBAL-IN-PACKAGE-REFS>
+                <ns0:GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/StateManagement</ns0:GLOBAL-IN-PACKAGE-REF>
+              </ns0:GLOBAL-IN-PACKAGE-REFS>
+              <ns0:GLOBAL-ELEMENTS>
+                <ns0:GLOBAL-ELEMENT>CHAPTER</ns0:GLOBAL-ELEMENT>
+                <ns0:GLOBAL-ELEMENT>TOPIC-1</ns0:GLOBAL-ELEMENT>
+                <ns0:GLOBAL-ELEMENT>CAPTION</ns0:GLOBAL-ELEMENT>
+                <ns0:GLOBAL-ELEMENT>XREF-TARGET</ns0:GLOBAL-ELEMENT>
+              </ns0:GLOBAL-ELEMENTS>
+            </ns0:REFERENCE-BASE>
+          </ns0:REFERENCE-BASES>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>CompositionSwComponentTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:COMPOSITION-SW-COMPONENT-TYPE>
+                  <ns0:SHORT-NAME>SM</ns0:SHORT-NAME>
+                  <ns0:COMPONENTS>
+                    <ns0:SW-COMPONENT-PROTOTYPE>
+                      <ns0:SHORT-NAME>SM</ns0:SHORT-NAME>
+                      <ns0:TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/AUTOSAR/StateManagement/AdaptiveApplicationSwComponentTypes_Blueprint/SM</ns0:TYPE-TREF>
+                    </ns0:SW-COMPONENT-PROTOTYPE>
+                  </ns0:COMPONENTS>
+                </ns0:COMPOSITION-SW-COMPONENT-TYPE>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>AdaptiveApplicationSwComponentTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+                  <ns0:SHORT-NAME>SM</ns0:SHORT-NAME>
+                  <ns0:PORTS>
+                    <ns0:P-PORT-PROTOTYPE>
+                      <ns0:SHORT-NAME>UpdateRequest</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">To be used by Update And Configuration Management to request State Management to perform steps for updating SoftwareClusters.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_SM_91016</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00150</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/StateManagement/ServiceInterfaces_Blueprint/UpdateRequest</ns0:PROVIDED-INTERFACE-TREF>
+                    </ns0:P-PORT-PROTOTYPE>
+                    <ns0:P-PORT-PROTOTYPE>
+                      <ns0:SHORT-NAME>StateMachineService</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">To be used by SMControlApplications to request a change in the referenced StateMachine.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_SM_91021</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00150</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/StateManagement/ServiceInterfaces_Blueprint/StateMachineService</ns0:PROVIDED-INTERFACE-TREF>
+                    </ns0:P-PORT-PROTOTYPE>
+                    <ns0:P-PORT-PROTOTYPE>
+                      <ns0:SHORT-NAME>UpdateAllowedService</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">To be used by SMControlApplications to allow or deny update session.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_SM_91024</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00150</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/StateManagement/ServiceInterfaces_Blueprint/UpdateAllowedService</ns0:PROVIDED-INTERFACE-TREF>
+                    </ns0:P-PORT-PROTOTYPE>
+                  </ns0:PORTS>
+                </ns0:ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ServiceInterfaces_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:SERVICE-INTERFACE>
+                  <ns0:SHORT-NAME>UpdateRequest</ns0:SHORT-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_SM_91017</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00150</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00115</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00120</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00119</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00121</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:IS-SERVICE>true</ns0:IS-SERVICE>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>sm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:MAJOR-VERSION>1</ns0:MAJOR-VERSION>
+                  <ns0:MINOR-VERSION>0</ns0:MINOR-VERSION>
+                  <ns0:FIELDS>
+                    <ns0:FIELD>
+                      <ns0:SHORT-NAME>ResetMachineNotifier</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">To be set by State Management to inform UCM about changes during and after processing the method ResetMachine().</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_SM_91106</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/UpdateStatusType</ns0:TYPE-TREF>
+                      <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
+                      <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
+                      <ns0:HAS-SETTER>false</ns0:HAS-SETTER>
+                    </ns0:FIELD>
+                  </ns0:FIELDS>
+                  <ns0:METHODS>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>ResetMachine</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Requests a reset of the machine. Before the reset is performed all information within the machine shall be persisted. Request will be rejected when RequestUpdateSession was not called successfully before.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_SM_91100</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS/>
+                      <ns0:FIRE-AND-FORGET>true</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>StopUpdateSession</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Has to be called by Update And Configuration Management once the update is finished to let State Management know that the update is done and the Machine is in a stable state. Request will be rejected when RequestUpdateSession was not called successfully before.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_SM_91101</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS/>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>RequestUpdateSession</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Has to be called by Update And Configuration Management once it has to start interaction with State Management. State Management might decline this request when machine is not in a state to be updated.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_SM_91102</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS/>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kNotAllowedMultipleUpdateSessions</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>PrepareUpdate</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Has to be called by Update And Configuration Management after State Management allowed to update. State Management will decline this request when RequestUpdateSession was not called before successfully.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_SM_91103</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>functionGroupList</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">The list of FunctionGroups within the SoftwareCluster to be prepared to be updated.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/FunctionGroupListType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>VerifyUpdate</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Has to be called by Update And Configuration Management after State Management allowed to update and the update preparation has been done. State Management will decline this request when PrepareUpdate was not called before successfully.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_SM_91104</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>functionGroupList</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">The list of FunctionGroups within the SoftwareCluster to be verified.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/FunctionGroupListType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>PrepareRollback</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Has to be called by Update And Configuration Management after State Management allowed to update.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_SM_91105</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>functionGroupList</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">The list of FunctionGroups within the SoftwareCluster to be prepared to roll back.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/FunctionGroupListType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                  </ns0:METHODS>
+                </ns0:SERVICE-INTERFACE>
+                <ns0:SERVICE-INTERFACE>
+                  <ns0:SHORT-NAME>StateMachineNotification</ns0:SHORT-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_SM_91028</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00150</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00115</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00120</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00119</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00121</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:IS-SERVICE>true</ns0:IS-SERVICE>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>sm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:MAJOR-VERSION>1</ns0:MAJOR-VERSION>
+                  <ns0:MINOR-VERSION>0</ns0:MINOR-VERSION>
+                  <ns0:FIELDS>
+                    <ns0:FIELD>
+                      <ns0:SHORT-NAME>CurrentState</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This field represents the current state of StateMachine. If StateMachine is currently in transition between two different states, then the value of this field is set to "InTransition". Adaptive Applications can use this field for notifications if they are interested in state changes of a particular StateMachine.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_SM_91109</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/StateMachineStateNameType</ns0:TYPE-TREF>
+                      <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
+                      <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
+                      <ns0:HAS-SETTER>false</ns0:HAS-SETTER>
+                    </ns0:FIELD>
+                  </ns0:FIELDS>
+                </ns0:SERVICE-INTERFACE>
+                <ns0:SERVICE-INTERFACE>
+                  <ns0:SHORT-NAME BLUEPRINT-VALUE="StateMachineService">StateMachineService</ns0:SHORT-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_SM_91022</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:IS-SERVICE>true</ns0:IS-SERVICE>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>sm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:MAJOR-VERSION>1</ns0:MAJOR-VERSION>
+                  <ns0:MINOR-VERSION>0</ns0:MINOR-VERSION>
+                  <ns0:METHODS>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>RequestTransition</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">Has to be called by a SMControlApplication to request a change in the referenced StateMachine.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_SM_91107</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>TransitionRequest</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">Represents the value to be used as TransitionRequest value in the TransitionRequestTable.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/TransitionRequestType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>IN</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kInvalidValue</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kTransitionNotAllowed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kRecoveryTransitionOngoing</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kTransitionFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationCanceled</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kUpdateInProgress</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                  </ns0:METHODS>
+                </ns0:SERVICE-INTERFACE>
+                <ns0:SERVICE-INTERFACE>
+                  <ns0:SHORT-NAME BLUEPRINT-VALUE="UpdateAllowedService">UpdateAllowedService</ns0:SHORT-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_SM_91025</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:IS-SERVICE>true</ns0:IS-SERVICE>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>sm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:MAJOR-VERSION>1</ns0:MAJOR-VERSION>
+                  <ns0:MINOR-VERSION>0</ns0:MINOR-VERSION>
+                  <ns0:FIELDS>
+                    <ns0:FIELD>
+                      <ns0:SHORT-NAME>UpdateAllowed</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">to be set by SMControlApplication to signal if update is allowed or not</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:TRACE>
+                          <ns0:SHORT-NAME>SWS_SM_91108</ns0:SHORT-NAME>
+                          <ns0:TRACE-REFS>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                          </ns0:TRACE-REFS>
+                        </ns0:TRACE>
+                      </ns0:INTRODUCTION>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/UpdateAllowedType</ns0:TYPE-TREF>
+                      <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
+                      <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
+                      <ns0:HAS-SETTER>true</ns0:HAS-SETTER>
+                    </ns0:FIELD>
+                  </ns0:FIELDS>
+                </ns0:SERVICE-INTERFACE>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ImplementationDataTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:ELEMENTS>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>UpdateAllowedType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">UpdateAllowedType</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_SM_91026</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:SW-DATA-DEF-PROPS>
+                    <ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                      <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/StateManagement/CompuMethods_Blueprint/UpdateAllowedType</ns0:COMPU-METHOD-REF>
+                      </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                  </ns0:SW-DATA-DEF-PROPS>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>sm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</ns0:TYPE-REFERENCE-REF>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>UpdateStatusType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Defines the current state of the operation requested through the UpdateRequest service.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_SM_91027</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:SW-DATA-DEF-PROPS>
+                    <ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                      <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/StateManagement/CompuMethods_Blueprint/UpdateStatusType</ns0:COMPU-METHOD-REF>
+                      </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
+                    </ns0:SW-DATA-DEF-PROPS-VARIANTS>
+                  </ns0:SW-DATA-DEF-PROPS>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>sm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</ns0:TYPE-REFERENCE-REF>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>TransitionRequestType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">A value which represents the TransitionRequest value to be used in the TransitionRequestTable.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_SM_91023</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00150</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>sm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</ns0:TYPE-REFERENCE-REF>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>FunctionGroupListType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">A list of FunctionGroups.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>VECTOR</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_SM_91018</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00150</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00122</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>sm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                  <ns0:TEMPLATE-ARGUMENTS>
+                    <ns0:CPP-TEMPLATE-ARGUMENT>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/FunctionGroupNameType</ns0:TEMPLATE-TYPE-REF>
+                    </ns0:CPP-TEMPLATE-ARGUMENT>
+                  </ns0:TEMPLATE-ARGUMENTS>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>FunctionGroupNameType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">full qualified FunctionGroup shortName.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRING</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_SM_91019</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00150</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00122</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>sm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME>StateMachineStateNameType</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">A data type used to represent the name of the StateMachine State. For more details see [SWS_SM_91019].</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRING</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_SM_91020</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00150</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00122</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:NAMESPACES>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>ara</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                    <ns0:SYMBOL-PROPS>
+                      <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
+                      <ns0:SYMBOL>sm</ns0:SYMBOL>
+                    </ns0:SYMBOL-PROPS>
+                  </ns0:NAMESPACES>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+                  <ns0:SHORT-NAME BLUEPRINT-VALUE="project_specific">project_specific</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">This type will be derived in project.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:CATEGORY>STRING</ns0:CATEGORY>
+                </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ApApplicationErrors_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kInvalidValue</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The provided value is not mapped to any transition.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>10</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kTransitionNotAllowed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Requested transition is not possible from current StateMachine state.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>11</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kRecoveryTransitionOngoing</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Request will not be carried out, because currently recovery is ongoing.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>12</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kTransitionFailed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">During transition to the requested state an error occurred.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>13</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kOperationCanceled</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The request was replaced by a newer one and therefore it was cancelled</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>14</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kUpdateInProgress</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Requested operation is not allowed as update session is in progress.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>15</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kOperationRejected</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Requested operation was rejected due to State Managements/machines internal state.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>5</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kOperationFailed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Requested operation failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>6</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kNotAllowedMultipleUpdateSessions</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Request for new session was rejected as only single active (update) session is allowed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>9</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR-DOMAIN>
+                  <ns0:SHORT-NAME>SMErrorDomain</ns0:SHORT-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:TRACE>
+                      <ns0:SHORT-NAME>SWS_SM_91010</ns0:SHORT-NAME>
+                      <ns0:TRACE-REFS>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00150</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00125</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00142</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00119</ns0:TRACE-REF>
+                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00149</ns0:TRACE-REF>
+                      </ns0:TRACE-REFS>
+                    </ns0:TRACE>
+                  </ns0:INTRODUCTION>
+                  <ns0:VALUE>0x80000000000000301</ns0:VALUE>
+                </ns0:AP-APPLICATION-ERROR-DOMAIN>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>CompuMethods_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:COMPU-METHOD>
+                  <ns0:SHORT-NAME>UpdateAllowedType</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>TEXTTABLE</ns0:CATEGORY>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ns0:ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ns0:ATTRIBUTE-NAME>
+                    </ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:COMPU-INTERNAL-TO-PHYS>
+                    <ns0:COMPU-SCALES>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">kUpdateAllowed</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED"/>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED"/>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kUpdateAllowed</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">kUpdateNotAllowed</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED"/>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED"/>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kUpdateNotAllowed</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                    </ns0:COMPU-SCALES>
+                  </ns0:COMPU-INTERNAL-TO-PHYS>
+                </ns0:COMPU-METHOD>
+                <ns0:COMPU-METHOD>
+                  <ns0:SHORT-NAME>UpdateStatusType</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>TEXTTABLE</ns0:CATEGORY>
+                  <ns0:BLUEPRINT-POLICYS>
+                    <ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                      <ns0:ATTRIBUTE-NAME>COMPU-INTERNAL-TO-PHYS</ns0:ATTRIBUTE-NAME>
+                    </ns0:BLUEPRINT-POLICY-NOT-MODIFIABLE>
+                  </ns0:BLUEPRINT-POLICYS>
+                  <ns0:COMPU-INTERNAL-TO-PHYS>
+                    <ns0:COMPU-SCALES>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">no request was performed</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED"/>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED"/>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kIdle</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">operation was requested outside of the update session</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED"/>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED"/>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kRejected</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">the processing associated with the request successfully finished</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED"/>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED"/>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kSuccessful</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                      <ns0:COMPU-SCALE>
+                        <ns0:DESC>
+                          <ns0:L-2 L="EN">the processing associated with the request failed</ns0:L-2>
+                        </ns0:DESC>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED"/>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED"/>
+                        <ns0:COMPU-CONST>
+                          <ns0:VT>kFailed</ns0:VT>
+                        </ns0:COMPU-CONST>
+                      </ns0:COMPU-SCALE>
+                    </ns0:COMPU-SCALES>
+                  </ns0:COMPU-INTERNAL-TO-PHYS>
+                </ns0:COMPU-METHOD>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>LifeCycleInfoSets</ns0:SHORT-NAME>
+              <ns0:ELEMENTS>
+                <ns0:LIFE-CYCLE-INFO-SET>
+                  <ns0:SHORT-NAME>Requirements</ns0:SHORT-NAME>
+                  <ns0:DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:DEFAULT-LC-STATE-REF>
+                  <ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF DEST="LIFE-CYCLE-STATE-DEFINITION-GROUP">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates</ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF>
+                </ns0:LIFE-CYCLE-INFO-SET>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

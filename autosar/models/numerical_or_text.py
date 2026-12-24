@@ -26,7 +26,8 @@ class NumericalOrText:
     :ivar vt: This attribute represents the ability to provide a textual
         value.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: RuleArguments.vtf
+        Applicable for: SwValues.vtf
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

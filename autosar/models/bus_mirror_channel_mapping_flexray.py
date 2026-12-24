@@ -10,7 +10,10 @@ from .admin_data import (
 )
 from .bus_mirror_channel import BusMirrorChannel
 from .category_string import CategoryString
+from .ecu_instance_ref_conditional import EcuInstanceRefConditional
+from .global_time_domain_ref_conditional import GlobalTimeDomainRefConditional
 from .identifier import Identifier
+from .mirroring_protocol_enum import MirroringProtocolEnum
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .pdu_triggering_ref_conditional import PduTriggeringRefConditional
@@ -52,7 +55,18 @@ class BusMirrorChannelMappingFlexray:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar ecu_instances: Ecu on which the BusMirroring is performed This
+        property was modified due to atpVariation
+        (DirectedAssociationPattern).
+    :ivar global_time_domains: Reference to the GlobalTimeDomain this
+        BusMirrorChannelMapping shall be synchonized with. This property
+        was modified due to atpVariation (DirectedAssociationPattern).
+    :ivar mirroring_protocol: This attribute defines the bus mirroring
+        protocol that is used in the BusMirrorChannelMapping
     :ivar source_channel: Defines the sourceChannel from which frames
         are received.
     :ivar target_channel: Defines the targetChannel to which frames are
@@ -60,13 +74,13 @@ class BusMirrorChannelMappingFlexray:
     :ivar target_pdu_triggerings: Reference to the PduTriggering that is
         used for transmission of the mirrored frames on the
         targetChannel. Please note that on FlexRay several
-        targetPduTriggerings may be used. For all other communcation
+        targetPduTriggerings may be used. For all other communication
         channels only a single targetPduTriggering is supported. This
         property was modified due to atpVariation
         (DirectedAssociationPattern).
     :ivar transmission_deadline: Time in seconds after which the
         collection of source frames into the destination frame is
-        stopped and  the frame is sent at the latest. If omitted,
+        stopped and the frame is sent at the latest. If omitted,
         destination frames are only sent when full or when the time
         stamp overflows.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -174,6 +188,32 @@ class BusMirrorChannelMappingFlexray:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    ecu_instances: BusMirrorChannelMappingFlexray.EcuInstances | None = field(
+        default=None,
+        metadata={
+            "name": "ECU-INSTANCES",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    global_time_domains: (
+        BusMirrorChannelMappingFlexray.GlobalTimeDomains | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "GLOBAL-TIME-DOMAINS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    mirroring_protocol: MirroringProtocolEnum | None = field(
+        default=None,
+        metadata={
+            "name": "MIRRORING-PROTOCOL",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     source_channel: BusMirrorChannel | None = field(
         default=None,
         metadata={
@@ -248,6 +288,30 @@ class BusMirrorChannelMappingFlexray:
             default_factory=list,
             metadata={
                 "name": "ANNOTATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class EcuInstances:
+        ecu_instance_ref_conditional: list[EcuInstanceRefConditional] = field(
+            default_factory=list,
+            metadata={
+                "name": "ECU-INSTANCE-REF-CONDITIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class GlobalTimeDomains:
+        global_time_domain_ref_conditional: list[
+            GlobalTimeDomainRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "GLOBAL-TIME-DOMAIN-REF-CONDITIONAL",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

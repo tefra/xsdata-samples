@@ -9,6 +9,9 @@ from .admin_data import (
 )
 from .boolean import Boolean
 from .category_string import CategoryString
+from .do_ip_functional_cluster_design_subtypes_enum import (
+    DoIpFunctionalClusterDesignSubtypesEnum,
+)
 from .do_ip_network_configuration import DoIpNetworkConfiguration
 from .do_ip_request_configuration import DoIpRequestConfiguration
 from .identifier import Identifier
@@ -16,6 +19,7 @@ from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .positive_integer import PositiveInteger
 from .positive_unlimited_integer import PositiveUnlimitedInteger
+from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -52,9 +56,10 @@ class DoIpInstantiation:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar eid: Configured EID (Entity ID) used for
-        VehicleIdentificationRequest. If configured, take this value, if
-        not configured use MAC address.
+    :ivar do_ip_design_ref: Reference to the DoIP Design that this
+        DoIpInstantiation implements.
+    :ivar eid: Configured EID (Entity ID) used for VehicleIdentification
+        Request.
     :ivar entity_status_max_byte_field_use: This attribute is used to
         distinguish the optional support of the Max data size element of
         a diagnostic entity status response.
@@ -177,6 +182,14 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    do_ip_design_ref: DoIpInstantiation.DoIpDesignRef | None = field(
+        default=None,
+        metadata={
+            "name": "DO-IP-DESIGN-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     eid: PositiveUnlimitedInteger | None = field(
         default=None,
         metadata={
@@ -294,6 +307,15 @@ class DoIpInstantiation:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+
+    @dataclass(kw_only=True)
+    class DoIpDesignRef(Ref):
+        dest: DoIpFunctionalClusterDesignSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
 
     @dataclass(kw_only=True)

@@ -97,6 +97,9 @@ class NonqueuedReceiverComSpec:
         approach.
     :ivar network_representation: A networkRepresentation is used to
         define how the dataElement is mapped to a communication bus.
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar receiver_intent: This attribute represents the expressed
         intent of the receiver. The receiver may decide to claim that
         existing resources of a ServiceInterface are expressly not used
@@ -107,7 +110,10 @@ class NonqueuedReceiverComSpec:
         ReceiverComSpec.
     :ivar replace_with: This aggregation is used to identify the
         AutosarDataPrototype to be taken for sourcing an external
-        replacement in the out-of-range handling.
+        replacement in the out-of-range and invalidValue handling. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar sync_counter_init: Number of Data required for validating the
         consistency of the counter that shall be received with a valid
         counter (i.e. counter within the allowed lock-in range) after
@@ -130,7 +136,7 @@ class NonqueuedReceiverComSpec:
         legacy constraints due to carry-over parts) shall use the fully
         standardized E2E transformer approach.
     :ivar alive_timeout: Specify the amount of time (in seconds) after
-        which the software component (via the RTE)  needs to be notified
+        which the software component (via the RTE) needs to be notified
         if the corresponding data item have not been received according
         to the specified timing description. If the aliveTimeout
         attribute is 0 no timeout monitoring shall be performed.
@@ -139,9 +145,9 @@ class NonqueuedReceiverComSpec:
         VariableDataPrototype has been updated.
     :ivar filter: The applicable filter algorithm for filtering the
         value of the corresponding dataElement.
-    :ivar handle_data_status: If this attribute is set to true than the
+    :ivar handle_data_status: If this attribute is set to true, then the
         Rte_IStatus API shall exist. If the attribute does not exist or
-        is set to false then the Rte_IStatus API may still exist in
+        is set to false, then the Rte_IStatus API may still exist in
         response to the existence of further conditions.
     :ivar handle_never_received: This attribute specifies whether for
         the corresponding VariableDataPrototype the "never received"
@@ -156,9 +162,26 @@ class NonqueuedReceiverComSpec:
         respect to the handling of timeouts.
     :ivar init_value: Initial value to be used in case the sending
         component is not yet initialized. If the sender also specifies
-        an initial value the receiver's value will be used.
+        an initial value, then the receiver's value will be used. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
+    :ivar return_no_new_data_enabled: This attribute defines whether the
+        RTE API functions related to the RPortPrototype shall return No
+        New Data Error if no new data is received from COM.
     :ivar timeout_substitution_value: This attribute represents the
-        substitution value applicable in the case of a timeout.
+        substitution value applicable in the case of a timeout. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
+    :ivar transport_error_count_enabled: This attribute defines whether
+        the RTE API functions related to the RPortPrototype shall return
+        the number of transport errors (i.e. COM, SecOC errors) that
+        happened since the last call of the respective API.
+    :ivar value_error_count_enabled: This attribute defines whether the
+        RTE API functions related to the RPortPrototype shall return the
+        number of value errors (i.e. out of range, invalid value) that
+        happened since the last call of the respective API.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -356,12 +379,36 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    return_no_new_data_enabled: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "RETURN-NO-NEW-DATA-ENABLED",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     timeout_substitution_value: (
         NonqueuedReceiverComSpec.TimeoutSubstitutionValue | None
     ) = field(
         default=None,
         metadata={
             "name": "TIMEOUT-SUBSTITUTION-VALUE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    transport_error_count_enabled: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "TRANSPORT-ERROR-COUNT-ENABLED",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    value_error_count_enabled: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "VALUE-ERROR-COUNT-ENABLED",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

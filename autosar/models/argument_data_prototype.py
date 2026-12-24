@@ -26,9 +26,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ArgumentDataPrototype:
     """
-    An argument of an operation, much like a data element, but also carries
-    direction information and is owned by a particular
-    ClientServerOperation.
+    An argument of an operation, carries direction and implementation
+    information.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -56,22 +55,27 @@ class ArgumentDataPrototype:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar sw_data_def_props: This property allows to specify data
-        definition properties which apply on data prototype level.
+        definition properties which apply on data prototype level. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar type_tref: This represents the corresponding data type.
     :ivar direction: This attribute specifies the direction of the
-        argument prototype.
+        argument.
     :ivar server_argument_impl_policy: This defines how the argument
-        type of the servers RunnableEntity is implemented. If the
-        attribute is not defined this has the same semantics as if the
-        attribute is set to the value useArgumentType for primitive
-        arguments and structures.
+        type of the servers [ARMetaClass{RunnableEntity}] is
+        implemented. If the attribute is not defined this has the same
+        semantics as if the attribute is set to the value
+        [ARMetaClassRole{useArgumentType}{ServerArgumentImplPolicyEnum}]
+        for primitive arguments and structures.
     :ivar type_blueprints: This allows to denote the intended type
         within blueprints. It shall be replaced by a proper type when
         deriving Interfaces from the Blueprint. Use instead
         BluePrintPolicySingle. This property was modified due to
         atpVariation (DirectedAssociationPattern).
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ClientServerOperation.argument
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

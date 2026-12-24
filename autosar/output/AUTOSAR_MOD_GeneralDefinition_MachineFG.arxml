@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:ADMIN-DATA>
+    <ns0:LANGUAGE>EN</ns0:LANGUAGE>
+    <ns0:USED-LANGUAGES>
+      <ns0:L-10 L="EN" xml:space="default">English</ns0:L-10>
+    </ns0:USED-LANGUAGES>
+  </ns0:ADMIN-DATA>
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>GenDef</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>MachineFunctionGroupStates</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:MODE-DECLARATION-GROUP>
+                  <ns0:SHORT-NAME>MachineFG_States</ns0:SHORT-NAME>
+                  <ns0:MODE-DECLARATIONS>
+                    <ns0:MODE-DECLARATION>
+                      <ns0:SHORT-NAME>Off</ns0:SHORT-NAME>
+                    </ns0:MODE-DECLARATION>
+                    <ns0:MODE-DECLARATION>
+                      <ns0:SHORT-NAME>Restart</ns0:SHORT-NAME>
+                    </ns0:MODE-DECLARATION>
+                    <ns0:MODE-DECLARATION>
+                      <ns0:SHORT-NAME>Shutdown</ns0:SHORT-NAME>
+                    </ns0:MODE-DECLARATION>
+                    <ns0:MODE-DECLARATION>
+                      <ns0:SHORT-NAME>Startup</ns0:SHORT-NAME>
+                    </ns0:MODE-DECLARATION>
+                    <ns0:MODE-DECLARATION>
+                      <ns0:SHORT-NAME>Verify</ns0:SHORT-NAME>
+                    </ns0:MODE-DECLARATION>
+                  </ns0:MODE-DECLARATIONS>
+                </ns0:MODE-DECLARATION-GROUP>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

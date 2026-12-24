@@ -52,7 +52,8 @@ class TransientFault:
     :ivar id: ID of detected failure used in reporting API as error or
         fault id.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ErrorTracerNeeds.tracedFailure
     :ivar possible_error_reactions: Describes a possible error reactions
         for the transient fault handler.
     :ivar s: Checksum calculated by the user's tool environment for an

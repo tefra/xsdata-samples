@@ -55,7 +55,10 @@ class DiagnosticFreezeFrame:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar custom_trigger: This attribute shall be taken to verbally
         describe the nature of the custom trigger.
     :ivar record_number: This attribute defines a record number for a
@@ -63,8 +66,8 @@ class DiagnosticFreezeFrame:
     :ivar trigger: This attribute defines the primary trigger to
         allocate an event memory entry.
     :ivar update: This attribute defines the approach when the freeze
-        frame record is stored/updated. True: FreezeFrame record is
-        captured every time. False: FreezeFrame record is only captured
+        frame record is stored/updated. true: FreezeFrame record is
+        captured every time. false: FreezeFrame record is only captured
         for new event memory entries.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

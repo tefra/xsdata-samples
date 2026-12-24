@@ -13,7 +13,7 @@ class AxisIndexType:
     The index satisfies the following convention: * 0 output "axis" * 1
     input axis 1 (X input axis e.g. of a CURVE) * 2 input axis 2 (Y input
     axis e.g. of a MAP) * 3 input axis 3 (Z input axis e.g. of a CUBOID) *
-    4 input axis 3 (Z4 input axis e.g. of a CUBE_4) * 5 input axis 3 (Z5
+    4 input axis 4 (Z4 input axis e.g. of a CUBE_4) * 5 input axis 5 (Z5
     input axis e.g. of a CUBE_5) * 6..9 etc. The output "axis" provides
     access to the output value of the parameter. Note that this access is
     usually performed via an index according to the input axis. In addition

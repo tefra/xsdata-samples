@@ -29,7 +29,7 @@ class HwElementConnector:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particlar
+        object in question. More elaborate documentation, (in particular
         how the object is built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Describable. It affects the expected existence
@@ -42,18 +42,15 @@ class HwElementConnector:
     :ivar hw_element_refs: This association connects two hardware
         elements.
     :ivar hw_pin_group_connections: This represents one particular
-        connection between two hardware pin groups. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        connection between two hardware pin groups.
     :ivar hw_pin_connections: This represents one particular connection
         between two hardware pins. This connection shall be used if pin-
         to-pin-connection is to be described but no description of the
         connection between the hierarchical composition of HwPinGroups
-        (using HwPinGroupConnector) is required. The upper multiplicity
-        of this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        (using HwPinGroupConnector) is required.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        HwElement.hwElementConnection
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -160,7 +157,6 @@ class HwElementConnector:
                     "name": "HW-ELEMENT-REF",
                     "type": "Element",
                     "namespace": "http://autosar.org/schema/r4.0",
-                    "max_occurs": 2,
                 },
             )
         )

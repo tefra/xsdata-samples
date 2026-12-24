@@ -22,6 +22,7 @@ from .multilanguage_long_name import MultilanguageLongName
 from .positive_integer import PositiveInteger
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
+from .string import String
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -58,16 +59,25 @@ class CryptoServiceCertificate:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar algorithm_family: This attribute represents a description of
         the family of crypto algorithm used to generate public key and
         signature of the cryptographic certificate.
     :ivar format: This attribute can be used to provide information
         about the format used to create the certificate
     :ivar maximum_length: This attribute represents the ability to
-        define the maximum length of the certificate.
+        define the maximum length of the certificate in bytes.
     :ivar next_higher_certificate_ref: The reference identifies the next
         higher certificate in the certificate chain.
+    :ivar server_name_identification: Server Name Indication (SNI) is
+        needed if the IP address hosts multiple servers (on the same
+        port), each of them using a different certificate. If the client
+        sends the SNI to the Server in the client hello, the server
+        looks the SNI up in its certificate list and uses the
+        certificate identified by the SNI.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -203,6 +213,14 @@ class CryptoServiceCertificate:
         default=None,
         metadata={
             "name": "NEXT-HIGHER-CERTIFICATE-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    server_name_identification: String | None = field(
+        default=None,
+        metadata={
+            "name": "SERVER-NAME-IDENTIFICATION",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

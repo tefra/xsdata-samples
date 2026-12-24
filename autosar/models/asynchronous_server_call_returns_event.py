@@ -64,13 +64,16 @@ class AsynchronousServerCallReturnsEvent:
         ExecutableEntityActivationReason.
     :ivar disabled_mode_irefs: Reference to the Modes that disable the
         Event.
-    :ivar start_on_event_ref: RunnableEntity starts when the
-        corresponding RTEEvent occurs.
+    :ivar start_on_event_ref: The referenced
+        [ARMetaClass{RunnableEntity}] starts when the corresponding
+        [ARMetaClass{RTEEvent}] is raised.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SwcInternalBehavior.event
     :ivar event_source_ref: The referenced
-        AsynchronousServerCallResultPoint which is raises the RTEEvent
-        in case of returning asynchronous server call.
+        AsynchronousServerCallResultPoint raises this
+        AsynchronousServerCallReturnsEvent when the asynchronous server
+        call returns.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

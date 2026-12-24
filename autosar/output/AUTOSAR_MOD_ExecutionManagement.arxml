@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ExecutionManagement</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ModeDeclarationGroups</ns0:SHORT-NAME>
+              <ns0:ELEMENTS>
+                <ns0:MODE-DECLARATION-GROUP>
+                  <ns0:SHORT-NAME>ProcessStates</ns0:SHORT-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">Mode declaration group for process states.</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:INITIAL-MODE-REF DEST="MODE-DECLARATION">/AUTOSAR/ExecutionManagement/ModeDeclarationGroups/ProcessStates/Idle</ns0:INITIAL-MODE-REF>
+                  <ns0:MODE-DECLARATIONS>
+                    <ns0:MODE-DECLARATION>
+                      <ns0:SHORT-NAME>Idle</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">The Idle Process State shall be the Process State prior to creation of the Process and to resource allocation.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:MODE-DECLARATION>
+                    <ns0:MODE-DECLARATION>
+                      <ns0:SHORT-NAME>Starting</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">The Starting Process State shall apply when the Process has been created and resources have been allocated.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:MODE-DECLARATION>
+                    <ns0:MODE-DECLARATION>
+                      <ns0:SHORT-NAME>Running</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">The Running Process State shall apply to a Reporting Process after it has reported kRunning Execution State to Execution Management.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:MODE-DECLARATION>
+                    <ns0:MODE-DECLARATION>
+                      <ns0:SHORT-NAME>Terminating</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">The Terminating Process State shall apply when Execution Management sent SIGTERM signal to the Process.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:MODE-DECLARATION>
+                    <ns0:MODE-DECLARATION>
+                      <ns0:SHORT-NAME>Terminated</ns0:SHORT-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">The Terminated Process State shall apply after the Process has terminated and the Process resources have been freed.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:MODE-DECLARATION>
+                  </ns0:MODE-DECLARATIONS>
+                </ns0:MODE-DECLARATION-GROUP>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>LifeCycleInfoSets</ns0:SHORT-NAME>
+              <ns0:ELEMENTS>
+                <ns0:LIFE-CYCLE-INFO-SET>
+                  <ns0:SHORT-NAME>ProcessStates</ns0:SHORT-NAME>
+                  <ns0:DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:DEFAULT-LC-STATE-REF>
+                  <ns0:LIFE-CYCLE-INFOS>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="MODE-DECLARATION">/AUTOSAR/ExecutionManagement/ModeDeclarationGroups/ProcessStates/Idle</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="MODE-DECLARATION">/AUTOSAR/ExecutionManagement/ModeDeclarationGroups/ProcessStates/Starting</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="MODE-DECLARATION">/AUTOSAR/ExecutionManagement/ModeDeclarationGroups/ProcessStates/Running</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="MODE-DECLARATION">/AUTOSAR/ExecutionManagement/ModeDeclarationGroups/ProcessStates/Terminating</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="MODE-DECLARATION">/AUTOSAR/ExecutionManagement/ModeDeclarationGroups/ProcessStates/Terminated</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                  </ns0:LIFE-CYCLE-INFOS>
+                </ns0:LIFE-CYCLE-INFO-SET>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

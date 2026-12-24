@@ -34,7 +34,7 @@ class DiagnosticValueNeeds:
     receiver communicated value, the related value shall be taken via
     assignedData in the role "signalBasedDiagnostics". In case of using a
     client/server communicated value, the related value shall be
-    communicated via the port referenced by asssignedPort. The details of
+    communicated via the port referenced by assignedPort. The details of
     this communication (e.g. appropriate naming conventions) are specified
     in the related software specifications (SWS).
 
@@ -63,7 +63,10 @@ class DiagnosticValueNeeds:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar audiences:
+    :ivar audiences: This specifies the intended audience for the
+        diagnostic object. Note that this is not only for the
+        documentation but also subsequent audience specific
+        implementation.
     :ivar diag_requirement: This denotes the requirement identifier to
         which the object can be linked to. Note that with the
         implementation of a generic tracing concept in AUTOSAR this
@@ -73,18 +76,22 @@ class DiagnosticValueNeeds:
         the level the more relevance for the security exists. This level
         shall be mapped to the security level in the ECU.
     :ivar data_length: This attribute is applicable only if the
-        ServiceNeed is aggregated within BswModuleDependency. This
-        attribute represents the length of data (in bytes) provided for
-        this particular PID signal.
-    :ivar diagnostic_value_access: This attribute controls whether the
-        data can be read and written or whether it is to be handled
-        read-only.
+        DiagnosticValueNeeds is aggregated within a BswModuleDependency.
+        This attribute represents the length of data (in bytes) provided
+        for this particular PID signal.
+    :ivar diagnostic_value_access: This attribute is applicable only if
+        the DiagnosticValueNeeds is aggregated within a
+        BswModuleDependency. This attribute controls whether the data
+        can be read and written or whether it is to be handled read-
+        only.
     :ivar did_number: This represents a Data identifier for the
         diagnostic value. This allows to predefine the DID number if the
         responsible function developer has received a particular
         requirement from the OEM or from a standardization body.
-    :ivar fixed_length: This attribute controls whether the data length
-        of the data is fixed.
+    :ivar fixed_length: This attribute is applicable only if the
+        DiagnosticValueNeeds is aggregated within a BswModuleDependency.
+        This attribute controls whether the data length of the data is
+        fixed.
     :ivar processing_style: This attribute controls whether interaction
         requires the software-component to react synchronously on a
         request or whether it processes the request in background but
@@ -298,13 +305,6 @@ class DiagnosticValueNeeds:
 
     @dataclass(kw_only=True)
     class Audiences:
-        """
-        :ivar audience: This specifies the intended audience for the
-            diagnostic object. Note that this is not only for the
-            documentation but also subsequent audience specific
-            implementation.
-        """
-
         audience: list[DiagnosticAudienceEnum] = field(
             default_factory=list,
             metadata={

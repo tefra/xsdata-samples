@@ -41,7 +41,10 @@ class DiagnosticEnvDataCondition:
     :ivar compare_type: This attributes represents the concrete type of
         the comparison.
     :ivar compare_value: This attribute represents a fixed compare value
-        taken to evaluate the compare condition.
+        taken to evaluate the compare condition. This aggregation
+        contains a variation point although it is not variant.
+        Therefore, this variation point shall not exist in models. See
+        constr_2638.
     :ivar data_element_ref: This reference represents the related
         diagnostic data element.
     :ivar s: Checksum calculated by the user's tool environment for an

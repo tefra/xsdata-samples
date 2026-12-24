@@ -44,7 +44,8 @@ class SenderReceiverToSignalGroupMapping:
     :ivar service_instance_refs: Via this reference a connection between
         the VFB View and the Ethernet Services can be created.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.dataMapping
     :ivar data_element_iref: Reference to a data element with a
         composite datatype which is mapped to a signal group.
     :ivar signal_group_ref: Reference to the signal group, which contain

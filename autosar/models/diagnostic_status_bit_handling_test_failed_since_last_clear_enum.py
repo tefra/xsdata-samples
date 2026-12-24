@@ -12,8 +12,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DiagnosticStatusBitHandlingTestFailedSinceLastClearEnum:
     """
-    Aging and displacement has no impact on the "TestFailedSinceLastClear"
-    status bits.
+    This enumeration controls whether the aging and displacement mechanism
+    shall be applied to the 'TestFailedSinceLastClear' status bits.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

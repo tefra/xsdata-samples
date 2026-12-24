@@ -79,7 +79,9 @@ class PortElementToCommunicationResourceMapping:
     :ivar variable_data_prototype_iref: VariableDataPrototype instance
         qualifying the communication resource
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        CpSoftwareClusterMappingSet.portElementToComResourceMapping
+        Applicable for: SystemMapping.portElementToComResourceMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

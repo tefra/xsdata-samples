@@ -16,7 +16,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class RptHook:
     """
-    This meta class provide the ability to describe a rapid prototyping
+    This meta-class provide the ability to describe a rapid prototyping
     hook.
 
     This can either be described by an other AUTOSAR system with the
@@ -28,12 +28,16 @@ class RptHook:
     :ivar mcd_identifier: This attribute provides an identifier which
         shall be used in a MCD System to display the Rpt Hook.
     :ivar rpt_ar_hook_iref: This describes the hook with the means of
-        another AUTOSAR system.
+        another AUTOSAR system. This aggregation contains a variation
+        point although it is not variant. Therefore, this variation
+        point shall not exist in models. See constr_2638.
     :ivar sdgs: This property allows to keep special data which is not
         represented by the standard model. It can be utilized to keep
-        e.g. tool specific data.
+        e.g. tool specific data. This aggregation contains a variation
+        point although it is not variant. Therefore, this variation
+        point shall not exist in models. See constr_2638.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: RptContainer.rptHook
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

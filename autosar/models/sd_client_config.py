@@ -19,7 +19,10 @@ class SdClientConfig:
         name/value pairs conveying additional information about the
         named service. Capability records shall only be existing if the
         respective SdClientConfig is composed by a
-        ConsumedServiceInstance (see constr_3260).
+        ConsumedServiceInstance (see constr_3260). This aggregation
+        contains a variation point although it is not variant.
+        Therefore, this variation point shall not exist in models. See
+        constr_2638.
     :ivar client_service_major_version: Major version number of the
         Service.
     :ivar client_service_minor_version: Minor version number of the

@@ -10,8 +10,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class SynchronizationTypeEnum:
     """
-    This is used to describe the type of the synchronization timing
-    constraint.
+    Specifies the
+    [ARMetaClassRole{synchronizationConstraintType}{SynchronizationTimingConstraint}]
+    for a [ARMetaClass{SynchronizationTimingConstraint}].
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

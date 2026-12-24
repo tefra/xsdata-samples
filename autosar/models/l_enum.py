@@ -11,7 +11,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class LEnum:
     """
     This denotes the possible language designators according to the two
-    letter code of ISO 693.
+    letter code of ISO 639.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

@@ -51,12 +51,12 @@ class DeadlineSupervision:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar checkpoint_transition_ref: Reference to the transition in the
-        context of a DeadlineSupervision.
     :ivar max_deadline: Defines the longest time span before which the
         deadline is considered to be met for transition.
     :ivar min_deadline: Defines the shortest time span after which the
         deadline is considered to be met for transition.
+    :ivar transition_ref: Reference to the transition in the context of
+        a DeadlineSupervision.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -154,16 +154,6 @@ class DeadlineSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    checkpoint_transition_ref: (
-        DeadlineSupervision.CheckpointTransitionRef | None
-    ) = field(
-        default=None,
-        metadata={
-            "name": "CHECKPOINT-TRANSITION-REF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
     max_deadline: TimeValue | None = field(
         default=None,
         metadata={
@@ -176,6 +166,14 @@ class DeadlineSupervision:
         default=None,
         metadata={
             "name": "MIN-DEADLINE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    transition_ref: DeadlineSupervision.TransitionRef | None = field(
+        default=None,
+        metadata={
+            "name": "TRANSITION-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -226,7 +224,7 @@ class DeadlineSupervision:
         )
 
     @dataclass(kw_only=True)
-    class CheckpointTransitionRef(Ref):
+    class TransitionRef(Ref):
         dest: CheckpointTransitionSubtypesEnum = field(
             metadata={
                 "name": "DEST",

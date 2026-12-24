@@ -10,6 +10,9 @@ from .admin_data import (
 from .category_string import CategoryString
 from .diag_requirement_id_string import DiagRequirementIdString
 from .diagnostic_audience_enum import DiagnosticAudienceEnum
+from .diagnostic_clear_dtc_notification_enum import (
+    DiagnosticClearDtcNotificationEnum,
+)
 from .dtc_format_type_enum import DtcFormatTypeEnum
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
@@ -51,7 +54,10 @@ class DtcStatusChangeNotificationNeeds:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar audiences:
+    :ivar audiences: This specifies the intended audience for the
+        diagnostic object. Note that this is not only for the
+        documentation but also subsequent audience specific
+        implementation.
     :ivar diag_requirement: This denotes the requirement identifier to
         which the object can be linked to. Note that with the
         implementation of a generic tracing concept in AUTOSAR this
@@ -61,6 +67,10 @@ class DtcStatusChangeNotificationNeeds:
         the level the more relevance for the security exists. This level
         shall be mapped to the security level in the ECU.
     :ivar dtc_format_type: This attribute specifies the DTC format.
+    :ivar notification_time: This attribute determines the time when the
+        notification about the DTC operation shall be executed. This
+        attribute is only relevant for the configuration of the
+        ClearDtcNotification.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -190,6 +200,14 @@ class DtcStatusChangeNotificationNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    notification_time: DiagnosticClearDtcNotificationEnum | None = field(
+        default=None,
+        metadata={
+            "name": "NOTIFICATION-TIME",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     s: str | None = field(
         default=None,
         metadata={
@@ -237,13 +255,6 @@ class DtcStatusChangeNotificationNeeds:
 
     @dataclass(kw_only=True)
     class Audiences:
-        """
-        :ivar audience: This specifies the intended audience for the
-            diagnostic object. Note that this is not only for the
-            documentation but also subsequent audience specific
-            implementation.
-        """
-
         audience: list[DiagnosticAudienceEnum] = field(
             default_factory=list,
             metadata={

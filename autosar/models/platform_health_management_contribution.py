@@ -13,11 +13,11 @@ from .global_supervision import GlobalSupervision
 from .health_channel_external_status import HealthChannelExternalStatus
 from .health_channel_supervision import HealthChannelSupervision
 from .identifier import Identifier
-from .local_supervision import LocalSupervision
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .short_name_fragment import ShortNameFragment
 from .supervision_checkpoint import SupervisionCheckpoint
+from .supervision_mode_condition import SupervisionModeCondition
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -53,11 +53,15 @@ class PlatformHealthManagementContribution:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar checkpoints: Collection of checkpoints in the context of a
         PlatformHealthManagementContribution.
-    :ivar local_supervisions: Collection of LocalSupervisions in the
-        context of a PlatformHealthManagementContribution.
+    :ivar supervision_mode_conditions: Collection of
+        SupervisionModeConditions in the context of a
+        PlatformHealthManagementContribution.
     :ivar global_supervisions: Collection of GlobalSupervisions in the
         context of a PlatformHealthManagementContribution.
     :ivar health_channels: Collection of HealthChannels in the context
@@ -179,12 +183,12 @@ class PlatformHealthManagementContribution:
             },
         )
     )
-    local_supervisions: (
-        PlatformHealthManagementContribution.LocalSupervisions | None
+    supervision_mode_conditions: (
+        PlatformHealthManagementContribution.SupervisionModeConditions | None
     ) = field(
         default=None,
         metadata={
-            "name": "LOCAL-SUPERVISIONS",
+            "name": "SUPERVISION-MODE-CONDITIONS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -266,11 +270,11 @@ class PlatformHealthManagementContribution:
         )
 
     @dataclass(kw_only=True)
-    class LocalSupervisions:
-        local_supervision: list[LocalSupervision] = field(
+    class SupervisionModeConditions:
+        supervision_mode_condition: list[SupervisionModeCondition] = field(
             default_factory=list,
             metadata={
-                "name": "LOCAL-SUPERVISION",
+                "name": "SUPERVISION-MODE-CONDITION",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

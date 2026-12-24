@@ -15,13 +15,12 @@ class AccessCountSet:
     This meta-class provides a set of count values evaluated according to
     the rules of a specific countProfile.
 
-    :ivar access_counts: Count value for a AbstractAccessPoint. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+    :ivar access_counts: Count value for a AbstractAccessPoint.
     :ivar count_profile: This attribute defines the name of the count
         profile used to determine the AccessCount.value numbers.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ResourceConsumption.accessCountSet
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

@@ -50,7 +50,10 @@ class DiagnosticResponseOnEventNeeds:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar audiences:
+    :ivar audiences: This specifies the intended audience for the
+        diagnostic object. Note that this is not only for the
+        documentation but also subsequent audience specific
+        implementation.
     :ivar diag_requirement: This denotes the requirement identifier to
         which the object can be linked to. Note that with the
         implementation of a generic tracing concept in AUTOSAR this
@@ -227,13 +230,6 @@ class DiagnosticResponseOnEventNeeds:
 
     @dataclass(kw_only=True)
     class Audiences:
-        """
-        :ivar audience: This specifies the intended audience for the
-            diagnostic object. Note that this is not only for the
-            documentation but also subsequent audience specific
-            implementation.
-        """
-
         audience: list[DiagnosticAudienceEnum] = field(
             default_factory=list,
             metadata={

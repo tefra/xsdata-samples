@@ -25,7 +25,8 @@ class SeparateSignalPath:
     :ivar introduction: This represents introductory documentation about
         the signal path constraint.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.signalPathConstraint
     :ivar operations: The SwcToSwcOperationArguments that shall not take
         the same way (Signal Path) in the topology.
     :ivar signals: The SwcToSwcSignals that shall not take the same way

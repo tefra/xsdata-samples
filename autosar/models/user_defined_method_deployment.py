@@ -6,6 +6,7 @@ from .admin_data import (
     AdminData,
     Annotation,
     DocumentationBlock,
+    VariationPoint,
 )
 from .category_string import CategoryString
 from .client_server_operation_subtypes_enum import (
@@ -16,6 +17,7 @@ from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
+from .time_value import TimeValue
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -50,8 +52,18 @@ class UserDefinedMethodDeployment:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar minimum_send_interval: Minimum time between two consecutive
+        transmissions of a service instance element (event, field,
+        trigger or method call). Unit: seconds
     :ivar method_ref: Reference to a method that is deployed to a
         middleware transport layer.
+    :ivar variation_point: This element was generated/modified due to an
+        atpVariation stereotype. Applicable for:
+        ServiceInterfaceDeployment.methodDeployment Not Applicable for:
+        SomeipFieldDeployment.get Not Applicable for:
+        SomeipFieldDeployment.set Not Applicable for:
+        UserDefinedFieldDeployment.get Not Applicable for:
+        UserDefinedFieldDeployment.set
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -149,10 +161,26 @@ class UserDefinedMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    minimum_send_interval: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "MINIMUM-SEND-INTERVAL",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     method_ref: UserDefinedMethodDeployment.MethodRef | None = field(
         default=None,
         metadata={
             "name": "METHOD-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    variation_point: VariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "VARIATION-POINT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

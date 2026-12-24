@@ -23,12 +23,10 @@ class Autosar:
     :ivar admin_data: This represents the administrative data of an
         Autosar file.
     :ivar introduction: This represents an introduction on the Autosar
-        file. It is intended for example to rpresent disclaimers and
+        file. It is intended for example to represent disclaimers and
         legal notes.
     :ivar ar_packages: This is the top level package in an AUTOSAR
-        model. The upper multiplicity of this role has been increased to
-        * due to resolving an atpVariation stereotype. The previous
-        value was -1.
+        model.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

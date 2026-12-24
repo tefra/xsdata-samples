@@ -94,9 +94,13 @@ class SocketAddress:
     :ivar multicast_connector_refs: Association to a
         CommunicationConnector in the topology description. This
         reference shall be used if the SocketAddress describes an IP
-        multicast address. This multicast SocketAddress  contains
-        references to those ECUs in the model that want to receive the
-        multicast messages.
+        multicast address, i.e. if the aggregated ApplicationEndpoint
+        references a NetworkEndpoint that describes an IP Address in the
+        IP multicast range. Such a SocketAddress contains references to
+        those Ecus (via the multicastConnector reference) in the model
+        that will receive multicast messages via the SocketAddress that
+        is defined by the aggregated ApplicationEndpoint and
+        NetworkEndpoint, i.e. IP Address and UDP Port combination.
     :ivar path_mtu_discovery_enabled: Defines whether the Path MTU
         Discovery shall be performed for the related socket.
     :ivar pdu_collection_max_buffer_size: Defines the maximum buffer
@@ -109,14 +113,18 @@ class SocketAddress:
     :ivar port_address: This attribute is deprecated and will be removed
         in future. It is replaced by the aggregated ApplicationEndpoint.
     :ivar static_socket_connections: Definition of a static
-        SocketConnection. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        SocketConnection.
+    :ivar ttl: This attribute defines a value set in the header of an
+        Internet Protocol (IP) packet that tells network devices the
+        maximum number of router hops the packet can make before it is
+        discarded. The TTL value is a counter that is decremented by 1
+        every time the packet passes through a router.
     :ivar udp_checksum_handling: Specifies if UDP checksum handling
         shall be enabled (udpChecksumEnabled) or skipped
         (udpChecksumDisabled) on the related socket connection.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SoAdConfig.socketAddress
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -321,6 +329,14 @@ class SocketAddress:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+    )
+    ttl: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "TTL",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
     )
     udp_checksum_handling: UdpChecksumCalculationEnum | None = field(
         default=None,

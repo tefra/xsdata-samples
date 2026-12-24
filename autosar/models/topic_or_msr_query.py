@@ -14,9 +14,9 @@ class TopicOrMsrQuery:
     This class provides the alternative of a Topic with an MsrQuery which
     delivers a topic.
 
-    :ivar topic_1: This is used to create particcular topics within a
+    :ivar topic_1: This is used to create particular topics within a
         chapter. A topic is similar to a subchapter, but cannot be
-        nesxted and will not appear in the table of contents of the
+        nested and will not appear in the table of contents of the
         document. The upper multiplicity of this role has been increased
         to * due to resolving an atpVariation stereotype. The previous
         value was 1.

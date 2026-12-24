@@ -65,11 +65,11 @@ class SdgForeignReferenceWithVariation:
         'upperMultiplicityInfinite' and 'upperMultiplicity' is mutual
         exclusive.
     :ivar gid: Specifies the name that identifies the element.
-    :ivar dest_meta_class: specifies the destination meta class of the
+    :ivar dest_meta_class: specifies the destination meta-class of the
         reference.
     :ivar variation: Defines if the AUTOSAR model may define a
         VariationPoint at this location.
-    :ivar valid_binding_times:
+    :ivar valid_binding_times: List of valid binding times.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -272,10 +272,6 @@ class SdgForeignReferenceWithVariation:
 
     @dataclass(kw_only=True)
     class ValidBindingTimes:
-        """
-        :ivar valid_binding_time: List of valid binding times.
-        """
-
         valid_binding_time: list[FullBindingTimeEnum] = field(
             default_factory=list,
             metadata={

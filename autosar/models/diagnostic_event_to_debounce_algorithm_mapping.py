@@ -9,6 +9,7 @@ from .admin_data import (
     VariationPoint,
 )
 from .category_string import CategoryString
+from .cp_software_cluster_subtypes_enum import CpSoftwareClusterSubtypesEnum
 from .diagnostic_debounce_algorithm_props_subtypes_enum import (
     DiagnosticDebounceAlgorithmPropsSubtypesEnum,
 )
@@ -53,7 +54,16 @@ class DiagnosticEventToDebounceAlgorithmMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar provider_software_cluster_ref: This reference can be used in
+        an early design phase to associate an element of a diagnostic
+        extract with an existing provided CPSoftwareCluster.
+    :ivar requester_software_cluster_ref: This reference can be used in
+        an early design phase to associate an element of a diagnostic
+        extract with an existing requested CPSoftwareCluster.
     :ivar debounce_algorithm_ref: Reference to a DebounceAlgorithm
         assigned to a DiagnosticEvent.
     :ivar diagnostic_event_ref: Reference to a DiagnosticEvent to which
@@ -165,6 +175,28 @@ class DiagnosticEventToDebounceAlgorithmMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    provider_software_cluster_ref: (
+        DiagnosticEventToDebounceAlgorithmMapping.ProviderSoftwareClusterRef
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "PROVIDER-SOFTWARE-CLUSTER-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    requester_software_cluster_ref: (
+        DiagnosticEventToDebounceAlgorithmMapping.RequesterSoftwareClusterRef
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "REQUESTER-SOFTWARE-CLUSTER-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     debounce_algorithm_ref: (
         DiagnosticEventToDebounceAlgorithmMapping.DebounceAlgorithmRef | None
     ) = field(
@@ -228,6 +260,24 @@ class DiagnosticEventToDebounceAlgorithmMapping:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+
+    @dataclass(kw_only=True)
+    class ProviderSoftwareClusterRef(Ref):
+        dest: CpSoftwareClusterSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class RequesterSoftwareClusterRef(Ref):
+        dest: CpSoftwareClusterSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
 
     @dataclass(kw_only=True)

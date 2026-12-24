@@ -11,6 +11,9 @@ from .category_string import CategoryString
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .os_arti_adapter_launch_behavior_enum import (
+    OsArtiAdapterLaunchBehaviorEnum,
+)
 from .resource_group import ResourceGroup
 from .short_name_fragment import ShortNameFragment
 from .time_value import TimeValue
@@ -49,6 +52,8 @@ class OsModuleInstantiation:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar os_arti_adapter_launch_behavior: This attribute controls the
+        startup behavior of the OS/ARTI Adapter.
     :ivar resource_groups: This represents the collection of
         ResourceGroups owned by the enclosing OsModuleImplementation.
     :ivar supported_timer_granularity: This attribute describes the
@@ -149,6 +154,16 @@ class OsModuleInstantiation:
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
+    )
+    os_arti_adapter_launch_behavior: OsArtiAdapterLaunchBehaviorEnum | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "OS-ARTI-ADAPTER-LAUNCH-BEHAVIOR",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
     )
     resource_groups: OsModuleInstantiation.ResourceGroups | None = field(
         default=None,

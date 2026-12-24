@@ -20,7 +20,7 @@ class FreeFormat:
         the successor in the schedule table in seconds.
     :ivar position_in_table: Relative position in the schedule table.
         The first entry index in the schedule table is 0.
-    :ivar byte_values:
+    :ivar byte_values: The integer Value of a freely defined data byte.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -86,17 +86,11 @@ class FreeFormat:
 
     @dataclass(kw_only=True)
     class ByteValues:
-        """
-        :ivar byte_value: The integer Value of a freely defined data
-            byte.
-        """
-
         byte_value: list[Integer] = field(
             default_factory=list,
             metadata={
                 "name": "BYTE-VALUE",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
-                "max_occurs": 8,
             },
         )

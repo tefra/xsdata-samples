@@ -9,11 +9,15 @@ from .admin_data import (
 )
 from .boolean import Boolean
 from .category_string import CategoryString
+from .crypto_algorithm_description import CryptoAlgorithmDescription
 from .crypto_key_slot_allowed_modification import (
     CryptoKeySlotAllowedModification,
 )
 from .crypto_key_slot_content_allowed_usage import (
     CryptoKeySlotContentAllowedUsage,
+)
+from .crypto_key_slot_design_subtypes_enum import (
+    CryptoKeySlotDesignSubtypesEnum,
 )
 from .crypto_key_slot_type_enum import CryptoKeySlotTypeEnum
 from .crypto_object_type_enum import CryptoObjectTypeEnum
@@ -21,6 +25,7 @@ from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .positive_integer import PositiveInteger
+from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 from .string import String
 
@@ -58,6 +63,9 @@ class CryptoKeySlot:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar algorithm_descriptions: This aggregation contains the
+        collection of crypto algorithm descriptions that can be used in
+        the context of the enclosing crypto key slot.
     :ivar allocate_shadow_copy: This attribute defines whether a shadow
         copy of this Key Slot shall be allocated to enable rollback of a
         failed Key Slot update campaign (see interface
@@ -73,6 +81,9 @@ class CryptoKeySlot:
         of supported algorithms in accompanying documentation. The name
         of a crypto algorithm shall follow the rules defined in the
         specification of cryptography for Adaptive Platform.
+    :ivar crypto_key_slot_design_ref: This reference identifies the
+        CryptoKeySlotDesign from which the referencing CryptoKeySlot was
+        derived.
     :ivar crypto_object_type: Object type that can be stored in the
         slot. If this field contains "Undefined" then mSlotCapacity must
         be provided and larger then 0.
@@ -183,6 +194,14 @@ class CryptoKeySlot:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    algorithm_descriptions: CryptoKeySlot.AlgorithmDescriptions | None = field(
+        default=None,
+        metadata={
+            "name": "ALGORITHM-DESCRIPTIONS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     allocate_shadow_copy: Boolean | None = field(
         default=None,
         metadata={
@@ -198,6 +217,16 @@ class CryptoKeySlot:
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
+    )
+    crypto_key_slot_design_ref: CryptoKeySlot.CryptoKeySlotDesignRef | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "CRYPTO-KEY-SLOT-DESIGN-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
     )
     crypto_object_type: CryptoObjectTypeEnum | None = field(
         default=None,
@@ -286,6 +315,26 @@ class CryptoKeySlot:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+
+    @dataclass(kw_only=True)
+    class AlgorithmDescriptions:
+        crypto_algorithm_description: list[CryptoAlgorithmDescription] = field(
+            default_factory=list,
+            metadata={
+                "name": "CRYPTO-ALGORITHM-DESCRIPTION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class CryptoKeySlotDesignRef(Ref):
+        dest: CryptoKeySlotDesignSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
 
     @dataclass(kw_only=True)

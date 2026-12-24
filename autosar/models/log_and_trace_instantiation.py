@@ -9,14 +9,13 @@ from .admin_data import (
 )
 from .boolean import Boolean
 from .category_string import CategoryString
-from .dlt_log_channel import DltLogChannel
+from .dlt_ecu_subtypes_enum import DltEcuSubtypesEnum
+from .dlt_log_sink_subtypes_enum import DltLogSinkSubtypesEnum
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
-from .positive_integer import PositiveInteger
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
-from .string import String
 from .time_base_resource_subtypes_enum import TimeBaseResourceSubtypesEnum
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -53,15 +52,13 @@ class LogAndTraceInstantiation:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar dlt_ecu_id: This attribute defines the name of the ECU for use
-        within the Dlt protocol.
-    :ivar dlt_log_channels: DltLogChannels that are configured for the
-        log/trace message output
-    :ivar queue_size: Length of the queue (in which messages can be
-        stored before processing) in the unit "Log message".
+    :ivar dlt_ecu_ref: Reference to the Ecu representation in the Log
+        And Trace Extract.
+    :ivar log_sink_refs: Reference to output sinks for log or trace
+        messages that are produced on the Machine.
     :ivar session_id_support: This attribute defines whether the
         sessionId is used or not.
-    :ivar time_base_resource_ref: This reference is used to describe to
+    :ivar time_base_resource_refs: This reference is used to describe to
         which time base the Log and Trace module has access. From the
         Time Base Resource the Log and Trace module gets the needed
         information to generate the time stamp.
@@ -162,26 +159,18 @@ class LogAndTraceInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dlt_ecu_id: String | None = field(
+    dlt_ecu_ref: LogAndTraceInstantiation.DltEcuRef | None = field(
         default=None,
         metadata={
-            "name": "DLT-ECU-ID",
+            "name": "DLT-ECU-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dlt_log_channels: LogAndTraceInstantiation.DltLogChannels | None = field(
+    log_sink_refs: LogAndTraceInstantiation.LogSinkRefs | None = field(
         default=None,
         metadata={
-            "name": "DLT-LOG-CHANNELS",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    queue_size: PositiveInteger | None = field(
-        default=None,
-        metadata={
-            "name": "QUEUE-SIZE",
+            "name": "LOG-SINK-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -194,12 +183,12 @@ class LogAndTraceInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_base_resource_ref: (
-        LogAndTraceInstantiation.TimeBaseResourceRef | None
+    time_base_resource_refs: (
+        LogAndTraceInstantiation.TimeBaseResourceRefs | None
     ) = field(
         default=None,
         metadata={
-            "name": "TIME-BASE-RESOURCE-REF",
+            "name": "TIME-BASE-RESOURCE-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -250,21 +239,54 @@ class LogAndTraceInstantiation:
         )
 
     @dataclass(kw_only=True)
-    class DltLogChannels:
-        dlt_log_channel: list[DltLogChannel] = field(
-            default_factory=list,
-            metadata={
-                "name": "DLT-LOG-CHANNEL",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class TimeBaseResourceRef(Ref):
-        dest: TimeBaseResourceSubtypesEnum = field(
+    class DltEcuRef(Ref):
+        dest: DltEcuSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",
             }
         )
+
+    @dataclass(kw_only=True)
+    class LogSinkRefs:
+        log_sink_ref: list[LogAndTraceInstantiation.LogSinkRefs.LogSinkRef] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "LOG-SINK-REF",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+
+        @dataclass(kw_only=True)
+        class LogSinkRef(Ref):
+            dest: DltLogSinkSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
+
+    @dataclass(kw_only=True)
+    class TimeBaseResourceRefs:
+        time_base_resource_ref: list[
+            LogAndTraceInstantiation.TimeBaseResourceRefs.TimeBaseResourceRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "TIME-BASE-RESOURCE-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class TimeBaseResourceRef(Ref):
+            dest: TimeBaseResourceSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )

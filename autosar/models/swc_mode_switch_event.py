@@ -27,7 +27,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class SwcModeSwitchEvent:
     """
-    This event is raised upon a received mode change.
+    This event is raised when the specified mode change occurs.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -62,14 +62,17 @@ class SwcModeSwitchEvent:
         ExecutableEntityActivationReason.
     :ivar disabled_mode_irefs: Reference to the Modes that disable the
         Event.
-    :ivar start_on_event_ref: RunnableEntity starts when the
-        corresponding RTEEvent occurs.
+    :ivar start_on_event_ref: The referenced
+        [ARMetaClass{RunnableEntity}] starts when the corresponding
+        [ARMetaClass{RTEEvent}] is raised.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar activation: Specifies if the event is activated on entering or
-        exiting the referenced Mode.
-    :ivar mode_irefs: Reference to one or two Modes that initiate the
-        SwcModeSwitchEvent.
+        atpVariation stereotype. Applicable for:
+        SwcInternalBehavior.event
+    :ivar activation: Specifies if the event is raised on entering or
+        exiting a specific mode or is raised on the transition between
+        two modes.
+    :ivar mode_irefs: The referenced mode or the transition between two
+        modes raises this SwcModeSwitchEvent.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

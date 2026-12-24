@@ -6,7 +6,10 @@ from .admin_data import (
     AdminData,
     Annotation,
     DocumentationBlock,
+    VariationPoint,
 )
+from .ap_application_error_subtypes_enum import ApApplicationErrorSubtypesEnum
+from .boolean import Boolean
 from .category_string import CategoryString
 from .enter_exit_timeout import EnterExitTimeout
 from .identifier import Identifier
@@ -57,14 +60,31 @@ class StartupConfig:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar variation_point: This element was generated/modified due to an
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar environment_variables: This aggregation represents the
         collection of environment variables that shall be added to the
-        respective Process's environment prior to launch.
+        respective Process's environment prior to launch. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar execution_error_ref: this reference is used to identify the
         applicable execution error
+    :ivar permission_to_create_child_process: This attribute defines if
+        Process is permitted to create child Processes. When setting
+        this parameter to true two things should be kept in mind: 1)
+        safety and security implication of this configuration, 2) the
+        fact that Process will assume management responsibilities for
+        child Processes (i.e. it will be responsible for terminating
+        Processes that it creates).
     :ivar process_arguments: This aggregation represents the collection
         of command-line arguments applicable to the enclosing
         StartupConfig.
+    :ivar process_execution_error_ref: this reference is used to
+        identify the applicable execution error.
     :ivar scheduling_policy: This attribute represents the ability to
         define the scheduling policy for the initial thread of the
         application.
@@ -170,6 +190,14 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    variation_point: VariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "VARIATION-POINT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     environment_variables: StartupConfig.EnvironmentVariables | None = field(
         default=None,
         metadata={
@@ -186,10 +214,28 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    permission_to_create_child_process: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "PERMISSION-TO-CREATE-CHILD-PROCESS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     process_arguments: StartupConfig.ProcessArguments | None = field(
         default=None,
         metadata={
             "name": "PROCESS-ARGUMENTS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    process_execution_error_ref: (
+        StartupConfig.ProcessExecutionErrorRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "PROCESS-EXECUTION-ERROR-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -300,4 +346,13 @@ class StartupConfig:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+
+    @dataclass(kw_only=True)
+    class ProcessExecutionErrorRef(Ref):
+        dest: ApApplicationErrorSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )

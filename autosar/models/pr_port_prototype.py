@@ -11,7 +11,6 @@ from .admin_data import (
 from .category_string import CategoryString
 from .client_com_spec import ClientComSpec
 from .client_server_annotation import ClientServerAnnotation
-from .crypto_r_port_com_spec import CryptoRPortComSpec
 from .delegated_port_annotation import DelegatedPortAnnotation
 from .field_sender_com_spec import FieldSenderComSpec
 from .identifier import Identifier
@@ -32,6 +31,7 @@ from .parameter_port_annotation import ParameterPortAnnotation
 from .parameter_provide_com_spec import ParameterProvideComSpec
 from .parameter_require_com_spec import ParameterRequireComSpec
 from .persistency_data_required_com_spec import PersistencyDataRequiredComSpec
+from .persistency_file_required_com_spec import PersistencyFileRequiredComSpec
 from .port_interface_subtypes_enum import PortInterfaceSubtypesEnum
 from .queued_receiver_com_spec import QueuedReceiverComSpec
 from .queued_sender_com_spec import QueuedSenderComSpec
@@ -77,8 +77,9 @@ class PrPortPrototype:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar client_server_annotations: Annotation of this PortPrototype
-        with respect to client/server communication.
+    :ivar client_server_annotations: Annotation of this
+        [ARTechTerm{PortPrototype}] with respect to client/server
+        communication.
     :ivar delegated_port_annotation: Annotations on this delegated port.
     :ivar io_hw_abstraction_server_annotations: Annotations on this IO
         Hardware Abstraction port.
@@ -93,13 +94,14 @@ class PrPortPrototype:
         ports sender/receiver communication.
     :ivar trigger_port_annotations: Annotations on this trigger port.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: SwComponentType.port
     :ivar provided_com_specs: Provided communication attributes per
         interface element (data element or operation).
     :ivar required_com_specs: Required communication attributes, one for
         each interface element.
     :ivar provided_required_interface_tref: This represents the
-        PortInterface used to type the PRPortPrototype
+        [ARMetaClass{PortInterface}] used to type the
+        [ARTechTerm{PRPortPrototype}].
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -251,7 +253,7 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_prototype_props: RPortPrototypeProps | None = field(
+    port_prototype_props: PrPortPrototype.PortPrototypeProps | None = field(
         default=None,
         metadata={
             "name": "PORT-PROTOTYPE-PROPS",
@@ -416,6 +418,17 @@ class PrPortPrototype:
         )
 
     @dataclass(kw_only=True)
+    class PortPrototypeProps:
+        r_port_prototype_props: RPortPrototypeProps | None = field(
+            default=None,
+            metadata={
+                "name": "R-PORT-PROTOTYPE-PROPS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
     class SenderReceiverAnnotations:
         receiver_annotation: list[ReceiverAnnotation] = field(
             default_factory=list,
@@ -514,14 +527,6 @@ class PrPortPrototype:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        crypto_r_port_com_spec: list[CryptoRPortComSpec] = field(
-            default_factory=list,
-            metadata={
-                "name": "CRYPTO-R-PORT-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
         mode_switch_receiver_com_spec: list[ModeSwitchReceiverComSpec] = field(
             default_factory=list,
             metadata={
@@ -560,6 +565,16 @@ class PrPortPrototype:
             default_factory=list,
             metadata={
                 "name": "PERSISTENCY-DATA-REQUIRED-COM-SPEC",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        persistency_file_required_com_spec: list[
+            PersistencyFileRequiredComSpec
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "PERSISTENCY-FILE-REQUIRED-COM-SPEC",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

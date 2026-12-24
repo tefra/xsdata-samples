@@ -58,10 +58,13 @@ class DiagnosticTroubleCodeObd:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar consider_pto_status: This attribute describes the affection of
-        the event by the Dem PTO handling. True: the event is affected
-        by the Dem PTO handling. False: the event is not affected by the
+        the event by the Dem PTO handling. true: the event is affected
+        by the Dem PTO handling. false: the event is not affected by the
         Dem PTO handling.
     :ivar dtc_props_ref: Defined properties associated with the DemDTC.
     :ivar event_obd_readiness_group: This attribute specifies the Event
@@ -72,6 +75,11 @@ class DiagnosticTroubleCodeObd:
         upper multiplicity of this role has been increased to * due to
         resolving an atpVariation stereotype. The previous value was 1.
     :ivar obd_dtc_value: Unique Diagnostic Trouble Code value for OBD.
+    :ivar obd_dtc_value_3_byte: 3 Byte OBD DTC value based on the
+        definition from SAE J2012. The existence of this attribute is
+        only required if separated UDS and OBD DTC values are used for
+        SAE J1979-2. If this attribute does not exist, then UDS DTC
+        values are used with J1979-2.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -215,6 +223,14 @@ class DiagnosticTroubleCodeObd:
         default=None,
         metadata={
             "name": "OBD-DTC-VALUE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    obd_dtc_value_3_byte: PositiveIntegerValueVariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "OBD-DTC-VALUE-3-BYTE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

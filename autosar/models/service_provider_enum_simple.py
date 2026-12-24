@@ -10,10 +10,12 @@ class ServiceProviderEnumSimple(StrEnum):
     :cvar ANY_STANDARDIZED: This value means that the specific nature is
         either unknown or it is not important for the given purpose.
         This is also the default value for any attribute of type
-        ServiceProviderEnum
+        [ARTechTerm{ServiceProviderEnum}].
     :cvar BASIC_SOFTWARE_MODE_MANAGER: The service relates to the Basic
         Software Mode Manager (BswM)
     :cvar COM_MANAGER: The service relates to the COM Manager (ComM).
+    :cvar CRYPTO_KEY_MANAGEMENT: The service relates to the Key Manager
+        (KeyM).
     :cvar CRYPTO_SERVICE_MANAGER: The service relates to the Crypto
         Service Manager (CsM).
     :cvar DEFAULT_ERROR_TRACER: The service relates to the Default Error
@@ -32,7 +34,9 @@ class ServiceProviderEnumSimple(StrEnum):
         Function Inhibition Manager (FIM).
     :cvar HARDWARE_TEST_MANAGER: This service relates to the hardware
         test manager.
-    :cvar J_1939_DCM:
+    :cvar INTRUSION_DETECTION_SECURITY_MANAGEMENT: The service relates
+        to the intrusion detection security management (IdsM).
+    :cvar J_1939_DCM: This service relates to the J1939 Dcm.
     :cvar J_1939_REQUEST_MANAGER: The service relates to the J1939Rm.
     :cvar NON_VOLATILE_RAM_MANAGER: The service relates to the Non-
         Volatile RAM Manager (NvM).
@@ -54,6 +58,7 @@ class ServiceProviderEnumSimple(StrEnum):
     ANY_STANDARDIZED = "ANY-STANDARDIZED"
     BASIC_SOFTWARE_MODE_MANAGER = "BASIC-SOFTWARE-MODE-MANAGER"
     COM_MANAGER = "COM-MANAGER"
+    CRYPTO_KEY_MANAGEMENT = "CRYPTO-KEY-MANAGEMENT"
     CRYPTO_SERVICE_MANAGER = "CRYPTO-SERVICE-MANAGER"
     DEFAULT_ERROR_TRACER = "DEFAULT-ERROR-TRACER"
     DEVELOPMENT_ERROR_TRACER = "DEVELOPMENT-ERROR-TRACER"
@@ -64,6 +69,9 @@ class ServiceProviderEnumSimple(StrEnum):
     ERROR_TRACER = "ERROR-TRACER"
     FUNCTION_INHIBITION_MANAGER = "FUNCTION-INHIBITION-MANAGER"
     HARDWARE_TEST_MANAGER = "HARDWARE-TEST-MANAGER"
+    INTRUSION_DETECTION_SECURITY_MANAGEMENT = (
+        "INTRUSION-DETECTION-SECURITY-MANAGEMENT"
+    )
     J_1939_DCM = "J-1939-DCM"
     J_1939_REQUEST_MANAGER = "J-1939-REQUEST-MANAGER"
     NON_VOLATILE_RAM_MANAGER = "NON-VOLATILE-RAM-MANAGER"

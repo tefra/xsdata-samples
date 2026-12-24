@@ -22,8 +22,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class InternalTriggeringPoint:
     """
-    If a RunnableEntity owns an InternalTriggeringPoint it is entitled to
-    trigger the execution of RunnableEntities of the corresponding
+    If a [ARMetaClass{RunnableEntity}] owns an
+    [ARTechTerm{InternalTriggeringPoint}] it is entitled to trigger the
+    execution of [ARMetaClass{RunnableEntity}]s of the corresponding
     software-component.
 
     :ivar short_name: This specifies an identifying shortName for the
@@ -57,7 +58,8 @@ class InternalTriggeringPoint:
     :ivar sw_impl_policy: This attribute, when set to value queued,
         allows for a queued processing of Triggers.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        RunnableEntity.internalTriggeringPoint
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

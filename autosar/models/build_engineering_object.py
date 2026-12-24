@@ -23,7 +23,8 @@ class BuildEngineeringObject:
         the development cycle. Categories are such as * SWSRC for source
         code * SWOBJ for object code * SWHDR for a C-header file Further
         roles need to be defined via Methodology.
-    :ivar revision_labels:
+    :ivar revision_labels: This is a revision label denoting a
+        particular version of the engineering object.
     :ivar domain: This denotes the domain in which the engineering
         object is stored. This allows to indicate various segments in
         the repository keeping the engineering objects. The domain may
@@ -45,10 +46,10 @@ class BuildEngineeringObject:
         object.
     :ivar parent_short_label: This represents the shortLabel of the
         parent object. This allows to specify the output position in a
-        hierarchically organized sysyetm
+        hierarchically organized system.
     :ivar short_label_pattern: This attribute allows to define a set of
         engineering objects as pattern based search applied to the
-        shortLabel of the individual Enginering objects.
+        shortLabel of the individual Engineering objects.
     :ivar file_type_pattern: This attribute allows to define a set of
         engineering objects as pattern based search applied to the
         filetype of the individual Engineering objects.
@@ -165,11 +166,6 @@ class BuildEngineeringObject:
 
     @dataclass(kw_only=True)
     class RevisionLabels:
-        """
-        :ivar revision_label: This is a revision label denoting a
-            particular version of the engineering object.
-        """
-
         revision_label: list[RevisionLabelString] = field(
             default_factory=list,
             metadata={

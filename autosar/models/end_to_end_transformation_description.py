@@ -32,7 +32,7 @@ class EndToEndTransformationDescription:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particlar
+        object in question. More elaborate documentation, (in particular
         how the object is built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Describable. It affects the expected existence
@@ -43,7 +43,8 @@ class EndToEndTransformationDescription:
     :ivar admin_data: This represents the administrative data for the
         describable object.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TransformationTechnology.transformationDescription
     :ivar clear_from_valid_to_invalid: Clear monitoring window on
         transition from state Valid to state Invalid.
     :ivar counter_offset: Offset of the counter in the Data[] array in

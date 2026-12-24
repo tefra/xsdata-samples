@@ -12,6 +12,7 @@ from .category_string import CategoryString
 from .communication_connector_subtypes_enum import (
     CommunicationConnectorSubtypesEnum,
 )
+from .global_time_icv_verification_enum import GlobalTimeIcvVerificationEnum
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
@@ -57,6 +58,8 @@ class UserDefinedGlobalTimeSlave:
     :ivar communication_connector_ref: The GlobalTimeSlave is bound to
         the CommunicationConnector.
     :ivar follow_up_timeout_value: Rx timeout for the follow-up message.
+    :ivar icv_verification: Defines how an Integrity Check Value (ICV)
+        shall be handled at the receiver.
     :ivar time_leap_future_threshold: Defines the maximum allowed
         positive difference between the current Local Time Base value
         and a newly received Global Time Base value.
@@ -69,7 +72,7 @@ class UserDefinedGlobalTimeSlave:
         difference between the current Local Time Base value and a newly
         received Global Time Base value.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: GlobalTimeDomain.slave
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -181,6 +184,14 @@ class UserDefinedGlobalTimeSlave:
         default=None,
         metadata={
             "name": "FOLLOW-UP-TIMEOUT-VALUE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    icv_verification: GlobalTimeIcvVerificationEnum | None = field(
+        default=None,
+        metadata={
+            "name": "ICV-VERIFICATION",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

@@ -49,10 +49,13 @@ class IPv6ExtHeaderFilterSet:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar ext_header_filter_lists: In order to permit or deny certain
-        types of IPv6 extension headers a white list of IPv6 extension
-        headers can be configured.
+        types of IPv6 extension headers a permitted list of IPv6
+        extension headers can be configured.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

@@ -12,6 +12,9 @@ from .category_string import CategoryString
 from .diagnostic_connection_ref_conditional import (
     DiagnosticConnectionRefConditional,
 )
+from .diagnostic_service_instance_ref_conditional import (
+    DiagnosticServiceInstanceRefConditional,
+)
 from .diagnostic_service_instance_subtypes_enum import (
     DiagnosticServiceInstanceSubtypesEnum,
 )
@@ -58,13 +61,20 @@ class DiagnosticServiceTable:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar diagnostic_connections: This represents the
         DiagnosticConnection that is taken for handling the data
         transmission for the enclosing DiagnosticServiceTable. It is
         possible to refer to more than one diagnosticConnections in
         order to support more than one diagnostic tester. This property
         was modified due to atpVariation (DirectedAssociationPattern).
+    :ivar diagnostic_service_instances: This represents the collection
+        of DiagnosticServiceInstances to be considered in the scope of
+        this DiagnosticServiceTable. This property was modified due to
+        atpVariation (DirectedAssociationPattern).
     :ivar ecu_instance_ref: This represents the applicable EcuInstance
         for this DiagnosticServiceTable.
     :ivar protocol_kind: This identifies the applicable protocol.
@@ -186,6 +196,16 @@ class DiagnosticServiceTable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    diagnostic_service_instances: (
+        DiagnosticServiceTable.DiagnosticServiceInstances | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "DIAGNOSTIC-SERVICE-INSTANCES",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     ecu_instance_ref: DiagnosticServiceTable.EcuInstanceRef | None = field(
         default=None,
         metadata={
@@ -265,6 +285,19 @@ class DiagnosticServiceTable:
             default_factory=list,
             metadata={
                 "name": "DIAGNOSTIC-CONNECTION-REF-CONDITIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class DiagnosticServiceInstances:
+        diagnostic_service_instance_ref_conditional: list[
+            DiagnosticServiceInstanceRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-SERVICE-INSTANCE-REF-CONDITIONAL",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

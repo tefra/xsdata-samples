@@ -22,7 +22,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class WaitPoint:
     """
-    This defines a wait-point for which the RunnableEntity can wait.
+    This defines a wait-point for which the [ARMetaClass{RunnableEntity}]
+    can wait.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -52,8 +53,8 @@ class WaitPoint:
     :ivar timeout: Time in seconds before the WaitPoint times out and
         the blocking wait call returns with an error indicating the
         timeout.
-    :ivar trigger_ref: This is the RTEEvent this WaitPoint is waiting
-        for.
+    :ivar trigger_ref: This is the [ARMetaClass{RTEEvent}] this
+        [ARTechTerm{WaitPoint}] is waiting for.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

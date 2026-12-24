@@ -8,6 +8,7 @@ from .admin_data import (
     DocumentationBlock,
     VariationPoint,
 )
+from .boolean import Boolean
 from .category_string import CategoryString
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
@@ -61,7 +62,13 @@ class TimingDescriptionEventChain:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TimingExtension.timingDescription
+    :ivar is_pipelining_permitted: States whether the scheduled entities
+        in an LET interval shall use pipelined execution or not i.e.
+        "permitted pipelining property" If TRUE, then the scheduled
+        entities must implement pipelining. If FALSE or undefined, no
+        pipelining applies.
     :ivar stimulus_ref: The stimulus event representing the point in
         time where the event chain is activated.
     :ivar response_ref: The response event representing the point in
@@ -169,6 +176,14 @@ class TimingDescriptionEventChain:
         default=None,
         metadata={
             "name": "VARIATION-POINT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    is_pipelining_permitted: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "IS-PIPELINING-PERMITTED",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

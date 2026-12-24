@@ -53,8 +53,12 @@ class IpSecConfigProps:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar ah_cipher_suite_names:
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar ah_cipher_suite_names: AH (Authentication Header) algorithm to
+        be used for the connection, e.g. HMAC/SHA2-256
     :ivar dpd_action: This attribute defines what to do if the peer is
         considered dead. If not configured "restart" shall be assumed.
     :ivar dpd_delay: This attribute describes the interval to check the
@@ -62,7 +66,9 @@ class IpSecConfigProps:
         Active DPD checking is only enforced if no IKE or ESP/AH packet
         has been received for the configured DPD delay. In not
         configured the value "5 minutes" shall be assumed.
-    :ivar esp_cipher_suite_names:
+    :ivar esp_cipher_suite_names: ESP (Encapsulating Security Payload)
+        algorithm that provides encryption and optional authentication
+        for the connection, e.g. AES-128+SHA2-256.
     :ivar ike_cipher_suite_name: IKE encryption/authentication
         algorithms to be used for the connection.
     :ivar ike_over_time: This attribute describes the hard deadline when
@@ -331,11 +337,6 @@ class IpSecConfigProps:
 
     @dataclass(kw_only=True)
     class AhCipherSuiteNames:
-        """
-        :ivar ah_cipher_suite_name: AH (Authentication Header) algorithm
-            to be used for the connection, e.g. HMAC/SHA2-256
-        """
-
         ah_cipher_suite_name: list[String] = field(
             default_factory=list,
             metadata={
@@ -347,12 +348,6 @@ class IpSecConfigProps:
 
     @dataclass(kw_only=True)
     class EspCipherSuiteNames:
-        """
-        :ivar esp_cipher_suite_name: ESP (Encapsulating Security
-            Payload) algorithm that provides encryption and optional
-            authentication for the connection, e.g. AES-128+SHA2-256.
-        """
-
         esp_cipher_suite_name: list[String] = field(
             default_factory=list,
             metadata={

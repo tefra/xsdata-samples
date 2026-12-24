@@ -21,7 +21,8 @@ class ModeSwitchEventTriggeredActivity:
     :ivar swc_mode_switch_event_ref: This reference identifies the
         SwcModeSwitchEvent that triggers the activity.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        NvBlockDescriptor.modeSwitchEventTriggeredActivity
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

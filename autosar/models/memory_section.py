@@ -82,8 +82,8 @@ class MemorySection:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar alignment: The attribute describes the alignment of objects
-        within this memory section.
+    :ivar alignment: The attribute describes the typical alignment of
+        objects within this memory section.
     :ivar executable_entity_refs: Reference to the ExecutableEntitites
         located in this section. This allows to locate different
         ExecutableEntitities in different sections even if the
@@ -97,7 +97,18 @@ class MemorySection:
         &lt;prefix&gt;_&lt;memClassSymbol&gt; where prefix is defined in
         the same way as for the enclosing MemorySection. See also
         AUTOSAR_SWS_CompilerAbstraction SWS_COMPILER_00040.
-    :ivar options:
+    :ivar options: The service (in AUTOSAR: BswModuleEntry) is
+        implemented in a way that it either resolves to aninline
+        function or to a standard function depending on conditions set
+        at a later point in time. The following two values are
+        standardized (to be used for code sections only and exclusively
+        to each other): * INLINE - The code section is declared with the
+        keyword "inline". * LOCAL_INLINE  - The code section is declared
+        with the keyword "static inline". In both cases (INLINE and
+        LOCAL_INLINE) the inline expansion depends on the compiler.
+        Depending on this, the code section either corresponds to an
+        actual section in memory or is put into the section of the
+        caller.
     :ivar prefix_ref: The prefix used to set the memory section's
         namespace in the code. The existence of a prefix element
         supersedes rules for a default prefix (such as the
@@ -124,7 +135,8 @@ class MemorySection:
         different MemorySections having the same name - e.g. symbol =
         CODE - but using different sectionNamePrefixes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ResourceConsumption.memorySection
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -361,22 +373,6 @@ class MemorySection:
 
     @dataclass(kw_only=True)
     class Options:
-        """
-        :ivar option: This attribute introduces the ability to specify
-            further intended properties of this MemorySection. The
-            following two values are standardized (to be used for code
-            sections only and exclusively to each other): * INLINE - The
-            code section is declared with the compiler abstraction macro
-            INLINE. * LOCAL_INLINE  - The code section is declared with
-            the compiler abstraction macro LOCAL_INLINE In both cases
-            (INLINE and LOCAL_INLINE) the inline expansion depends on
-            the compiler specific implementation of these macros.
-            Depending on this, the code section either corresponds to an
-            actual section in memory or is put into the section of the
-            caller. See AUTOSAR_SWS_CompilerAbstraction for more
-            details.
-        """
-
         option: list[Identifier] = field(
             default_factory=list,
             metadata={

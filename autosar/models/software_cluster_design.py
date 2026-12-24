@@ -13,6 +13,7 @@ from .category_string import CategoryString
 from .diagnostic_contribution_set_subtypes_enum import (
     DiagnosticContributionSetSubtypesEnum,
 )
+from .do_ip_logical_address_subtypes_enum import DoIpLogicalAddressSubtypesEnum
 from .fibex_element_subtypes_enum import FibexElementSubtypesEnum
 from .identifier import Identifier
 from .machine_design_subtypes_enum import MachineDesignSubtypesEnum
@@ -24,11 +25,15 @@ from .root_sw_cluster_design_component_prototype import (
     RootSwClusterDesignComponentPrototype,
 )
 from .short_name_fragment import ShortNameFragment
-from .software_cluster_design_subtypes_enum import (
-    SoftwareClusterDesignSubtypesEnum,
+from .software_cluster_dependency_formula import (
+    SoftwareClusterDependencyFormula,
 )
-from .software_cluster_doip_diagnostic_address import (
-    SoftwareClusterDoipDiagnosticAddress,
+from .software_cluster_installation_behavior_enum import (
+    SoftwareClusterInstallationBehaviorEnum,
+)
+from .strong_revision_label_string import StrongRevisionLabelString
+from .uploadable_design_element_subtypes_enum import (
+    UploadableDesignElementSubtypesEnum,
 )
 from .uploadable_package_element_subtypes_enum import (
     UploadablePackageElementSubtypesEnum,
@@ -69,21 +74,33 @@ class SoftwareClusterDesign:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar conflicts_to: This aggregation handles conflicts. If it yields
+        true then the SoftwareClusterDesign shall not be installed.
     :ivar contained_process_refs: This reference represent the
         ProcessDesigns contained in the enclosing SoftwareCluster.
-    :ivar depends_on_refs: The owner SoftwareClusterDesign dependes on
-        the referenced SoftwareClusterDesign
-    :ivar diagnostic_addresss: This aggregaton is used to specify the
-        diagnsotic address.
-    :ivar diagnostic_contribution_refs: This reference identifes the
+    :ivar depends_on: This aggregation can be taken to identify a
+        dependency for the enclosing SoftwareClusterDesign.
+    :ivar diagnostic_contribution_refs: This reference identifies the
         corresponding collection of DiagnosticContributionSet.
-    :ivar intended_target_machine_ref: This reference can be taken to
+    :ivar do_ip_logical_address_ref: This reference identifies the DoIp
+        logical address that shall be used to contact the diagnostic
+        management in the SoftwareCluster derived from the enclosing
+        SoftwareClusterDesign.
+    :ivar installation_behavior: This attribute controls the behavior of
+        the SoftwareCluster in terms of installation.
+    :ivar intended_target_machine_refs: This reference can be taken to
         identify the MachineDesign for which the final SoftwareCluster
         shall be developed.
     :ivar required_ar_element_refs: This reference represents the
         collection of ARElements that are required for the completeness
         of the definition of the SoftwareCluster.
+    :ivar required_design_element_refs: This reference points to
+        uploadable design elements that have been identified as relevant
+        in the context of the enclosing SoftwareClusterDesign.
     :ivar required_fibex_element_refs: This reference represents the
         collection of fibexElements that are required for the
         completeness of the definition of the SoftwareCluster.
@@ -93,9 +110,8 @@ class SoftwareClusterDesign:
     :ivar root_composition: This aggregation represents the design of
         the software inside the SwClusterDesign terms of the
         communication endpoints.
-    :ivar sub_software_cluster_refs: This reference is used to identify
-        the sub-SoftwareClusterDesigns of an "umbrella"
-        SoftwareClusterDesign.
+    :ivar version: This attribute can be used to describe a version
+        information for the enclosing SoftwareClusterDesign.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -201,6 +217,14 @@ class SoftwareClusterDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    conflicts_to: SoftwareClusterDependencyFormula | None = field(
+        default=None,
+        metadata={
+            "name": "CONFLICTS-TO",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     contained_process_refs: (
         SoftwareClusterDesign.ContainedProcessRefs | None
     ) = field(
@@ -211,23 +235,13 @@ class SoftwareClusterDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    depends_on_refs: SoftwareClusterDesign.DependsOnRefs | None = field(
+    depends_on: SoftwareClusterDependencyFormula | None = field(
         default=None,
         metadata={
-            "name": "DEPENDS-ON-REFS",
+            "name": "DEPENDS-ON",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
-    )
-    diagnostic_addresss: SoftwareClusterDesign.DiagnosticAddresss | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "DIAGNOSTIC-ADDRESSS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
     )
     diagnostic_contribution_refs: (
         SoftwareClusterDesign.DiagnosticContributionRefs | None
@@ -239,12 +253,32 @@ class SoftwareClusterDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    intended_target_machine_ref: (
-        SoftwareClusterDesign.IntendedTargetMachineRef | None
+    do_ip_logical_address_ref: (
+        SoftwareClusterDesign.DoIpLogicalAddressRef | None
     ) = field(
         default=None,
         metadata={
-            "name": "INTENDED-TARGET-MACHINE-REF",
+            "name": "DO-IP-LOGICAL-ADDRESS-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    installation_behavior: SoftwareClusterInstallationBehaviorEnum | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "INSTALLATION-BEHAVIOR",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+    )
+    intended_target_machine_refs: (
+        SoftwareClusterDesign.IntendedTargetMachineRefs | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "INTENDED-TARGET-MACHINE-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -255,6 +289,16 @@ class SoftwareClusterDesign:
         default=None,
         metadata={
             "name": "REQUIRED-AR-ELEMENT-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    required_design_element_refs: (
+        SoftwareClusterDesign.RequiredDesignElementRefs | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "REQUIRED-DESIGN-ELEMENT-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -287,12 +331,10 @@ class SoftwareClusterDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sub_software_cluster_refs: (
-        SoftwareClusterDesign.SubSoftwareClusterRefs | None
-    ) = field(
+    version: StrongRevisionLabelString | None = field(
         default=None,
         metadata={
-            "name": "SUB-SOFTWARE-CLUSTER-REFS",
+            "name": "VERSION",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -365,41 +407,6 @@ class SoftwareClusterDesign:
             )
 
     @dataclass(kw_only=True)
-    class DependsOnRefs:
-        depends_on_ref: list[
-            SoftwareClusterDesign.DependsOnRefs.DependsOnRef
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DEPENDS-ON-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-
-        @dataclass(kw_only=True)
-        class DependsOnRef(Ref):
-            dest: SoftwareClusterDesignSubtypesEnum = field(
-                metadata={
-                    "name": "DEST",
-                    "type": "Attribute",
-                }
-            )
-
-    @dataclass(kw_only=True)
-    class DiagnosticAddresss:
-        software_cluster_doip_diagnostic_address: list[
-            SoftwareClusterDoipDiagnosticAddress
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SOFTWARE-CLUSTER-DOIP-DIAGNOSTIC-ADDRESS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-
-    @dataclass(kw_only=True)
     class DiagnosticContributionRefs:
         diagnostic_contribution_ref: list[
             SoftwareClusterDesign.DiagnosticContributionRefs.DiagnosticContributionRef
@@ -422,13 +429,35 @@ class SoftwareClusterDesign:
             )
 
     @dataclass(kw_only=True)
-    class IntendedTargetMachineRef(Ref):
-        dest: MachineDesignSubtypesEnum = field(
+    class DoIpLogicalAddressRef(Ref):
+        dest: DoIpLogicalAddressSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",
             }
         )
+
+    @dataclass(kw_only=True)
+    class IntendedTargetMachineRefs:
+        intended_target_machine_ref: list[
+            SoftwareClusterDesign.IntendedTargetMachineRefs.IntendedTargetMachineRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "INTENDED-TARGET-MACHINE-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class IntendedTargetMachineRef(Ref):
+            dest: MachineDesignSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
 
     @dataclass(kw_only=True)
     class RequiredArElementRefs:
@@ -446,6 +475,28 @@ class SoftwareClusterDesign:
         @dataclass(kw_only=True)
         class RequiredArElementRef(Ref):
             dest: ArElementSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
+
+    @dataclass(kw_only=True)
+    class RequiredDesignElementRefs:
+        required_design_element_ref: list[
+            SoftwareClusterDesign.RequiredDesignElementRefs.RequiredDesignElementRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "REQUIRED-DESIGN-ELEMENT-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class RequiredDesignElementRef(Ref):
+            dest: UploadableDesignElementSubtypesEnum = field(
                 metadata={
                     "name": "DEST",
                     "type": "Attribute",
@@ -490,28 +541,6 @@ class SoftwareClusterDesign:
         @dataclass(kw_only=True)
         class RequiredPackageElementRef(Ref):
             dest: UploadablePackageElementSubtypesEnum = field(
-                metadata={
-                    "name": "DEST",
-                    "type": "Attribute",
-                }
-            )
-
-    @dataclass(kw_only=True)
-    class SubSoftwareClusterRefs:
-        sub_software_cluster_ref: list[
-            SoftwareClusterDesign.SubSoftwareClusterRefs.SubSoftwareClusterRef
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SUB-SOFTWARE-CLUSTER-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-
-        @dataclass(kw_only=True)
-        class SubSoftwareClusterRef(Ref):
-            dest: SoftwareClusterDesignSubtypesEnum = field(
                 metadata={
                     "name": "DEST",
                     "type": "Attribute",

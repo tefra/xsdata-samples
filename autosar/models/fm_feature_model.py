@@ -53,7 +53,10 @@ class FmFeatureModel:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar feature_refs: "feature" holds the list of features of the
         feature model. No FMFeature may be contained twice in this list.
         Also, each FMFeature may be contained on only one feature model.

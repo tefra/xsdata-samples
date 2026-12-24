@@ -12,8 +12,17 @@ from .diagnostic_data_capture_enum import DiagnosticDataCaptureEnum
 from .diagnostic_debounce_algorithm_props import (
     DiagnosticDebounceAlgorithmProps,
 )
+from .diagnostic_event_combination_behavior_enum import (
+    DiagnosticEventCombinationBehaviorEnum,
+)
+from .diagnostic_event_combination_reporting_behavior_enum import (
+    DiagnosticEventCombinationReportingBehaviorEnum,
+)
 from .diagnostic_event_displacement_strategy_enum import (
     DiagnosticEventDisplacementStrategyEnum,
+)
+from .diagnostic_external_authentication_identification import (
+    DiagnosticExternalAuthenticationIdentification,
 )
 from .diagnostic_memory_entry_storage_trigger_enum import (
     DiagnosticMemoryEntryStorageTriggerEnum,
@@ -21,6 +30,7 @@ from .diagnostic_memory_entry_storage_trigger_enum import (
 from .diagnostic_occurrence_counter_processing_enum import (
     DiagnosticOccurrenceCounterProcessingEnum,
 )
+from .diagnostic_sovd_props import DiagnosticSovdProps
 from .diagnostic_status_bit_handling_test_failed_since_last_clear_enum import (
     DiagnosticStatusBitHandlingTestFailedSinceLastClearEnum,
 )
@@ -31,6 +41,13 @@ from .diagnostic_type_of_freeze_frame_record_numeration_enum import (
     DiagnosticTypeOfFreezeFrameRecordNumerationEnum,
 )
 from .positive_integer import PositiveInteger
+from .software_cluster_doip_diagnostic_address import (
+    SoftwareClusterDoipDiagnosticAddress,
+)
+from .software_cluster_sovd_address import SoftwareClusterSovdAddress
+from .software_cluster_uds_diagnostic_address import (
+    SoftwareClusterUdsDiagnosticAddress,
+)
 from .time_value import TimeValue
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -47,6 +64,10 @@ class DiagnosticCommonPropsConditional:
         only tested aging cycle are considered for aging cycle counter.
         If the attribute is set to FALSE: aging cycle counter is
         processed every aging cycle.
+    :ivar authentication_timeout: This attribute defines the time (in
+        seconds) that the authentication state is maintained in default-
+        session if there is no communication from the authenticated
+        client.
     :ivar clear_dtc_limitation: Defines the scope of the DEM_ClearDTC
         Api.
     :ivar debounce_algorithm_propss: Defines the used debounce
@@ -58,6 +79,9 @@ class DiagnosticCommonPropsConditional:
         belonging to a DID or RID which is applicable if the
         DiagnosticDataElement does not define the endianness via the
         swDataDefProps.baseType attribute.
+    :ivar diagnostic_addresses: "This aggregation represents the
+        collection of diagnostic addresses that apply for the
+        SoftwareClusterDesign.
     :ivar dtc_status_availability_mask: Mask for the supported DTC
         status bits by the Dem.
     :ivar environment_data_capture: This attribute determines whether
@@ -65,9 +89,14 @@ class DiagnosticCommonPropsConditional:
         the report API function or whether the capturing shall be done
         asynchronously, i.e. after the report API function already
         terminated.
+    :ivar event_combination_reporting_behavior: In case of
+        EventCombination on Retrieval, this attribute specifies if a
+        specific order of reporting is to be maintained.
     :ivar event_displacement_strategy: This attribute defines, whether
         support for event displacement is enabled or not, and which
         displacement strategy is followed.
+    :ivar external_authentications: This aggregation supports the
+        configuration of the authentication of diagnostic clients.
     :ivar max_number_of_event_entries: This attribute fixes the maximum
         number of event entries in the fault memory.
     :ivar max_number_of_request_correctly_received_response_pending:
@@ -84,6 +113,10 @@ class DiagnosticCommonPropsConditional:
     :ivar reset_confirmed_bit_on_overflow: This attribute defines,
         whether the confirmed bit is reset or not while an event memory
         entry will be displaced.
+    :ivar reset_pending_bit_on_overflow: This attribute defines, whether
+        the pending bit is reset or not while an event memory entry will
+        be displaced. In order to be compliant to ISO 14229-1 [1], this
+        parameter needs to be set to "false".
     :ivar response_on_all_request_sids: If set to FALSE the DCM will not
         respond to diagnostic request that contains a service ID which
         is in the range from 0x40 to 0x7F or in the  range from 0xC0 to
@@ -98,6 +131,8 @@ class DiagnosticCommonPropsConditional:
         seconds. This delay indicates the time at ECU boot power-on time
         where the Dcm remains in the default session and does not accept
         a security access.
+    :ivar sovd_properties: This aggregation contains the definition of
+        common properties that are specific for SOVD.
     :ivar status_bit_handling_test_failed_since_last_clear: This
         attribute defines, whether the aging and displacement mechanism
         shall be applied to the "TestFailedSinceLastClear" status bits.
@@ -107,6 +142,8 @@ class DiagnosticCommonPropsConditional:
     :ivar type_of_dtc_supported: This attribute defines the format
         returned by Dem_DcmGetTranslationType and does not relate
         to/influence the supported Dem functionality.
+    :ivar type_of_event_combination_supported: Select type of Event
+        Combination support.
     :ivar type_of_freeze_frame_record_numeration: This attribute defines
         the type of assigning freeze frame record numbers for event-
         specific freeze frame records.
@@ -131,6 +168,14 @@ class DiagnosticCommonPropsConditional:
         default=None,
         metadata={
             "name": "AGING-REQUIRES-TESTED-CYCLE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    authentication_timeout: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "AUTHENTICATION-TIMEOUT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -161,6 +206,16 @@ class DiagnosticCommonPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    diagnostic_addresses: (
+        DiagnosticCommonPropsConditional.DiagnosticAddresses | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "DIAGNOSTIC-ADDRESSES",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     dtc_status_availability_mask: PositiveInteger | None = field(
         default=None,
         metadata={
@@ -177,12 +232,32 @@ class DiagnosticCommonPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    event_combination_reporting_behavior: (
+        DiagnosticEventCombinationReportingBehaviorEnum | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "EVENT-COMBINATION-REPORTING-BEHAVIOR",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     event_displacement_strategy: (
         DiagnosticEventDisplacementStrategyEnum | None
     ) = field(
         default=None,
         metadata={
             "name": "EVENT-DISPLACEMENT-STRATEGY",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    external_authentications: (
+        DiagnosticCommonPropsConditional.ExternalAuthentications | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "EXTERNAL-AUTHENTICATIONS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -233,6 +308,14 @@ class DiagnosticCommonPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    reset_pending_bit_on_overflow: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "RESET-PENDING-BIT-ON-OVERFLOW",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     response_on_all_request_sids: Boolean | None = field(
         default=None,
         metadata={
@@ -253,6 +336,14 @@ class DiagnosticCommonPropsConditional:
         default=None,
         metadata={
             "name": "SECURITY-DELAY-TIME-ON-BOOT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    sovd_properties: DiagnosticSovdProps | None = field(
+        default=None,
+        metadata={
+            "name": "SOVD-PROPERTIES",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -279,6 +370,16 @@ class DiagnosticCommonPropsConditional:
         default=None,
         metadata={
             "name": "TYPE-OF-DTC-SUPPORTED",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    type_of_event_combination_supported: (
+        DiagnosticEventCombinationBehaviorEnum | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "TYPE-OF-EVENT-COMBINATION-SUPPORTED",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -325,6 +426,52 @@ class DiagnosticCommonPropsConditional:
             default_factory=list,
             metadata={
                 "name": "DIAGNOSTIC-DEBOUNCE-ALGORITHM-PROPS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class DiagnosticAddresses:
+        software_cluster_doip_diagnostic_address: list[
+            SoftwareClusterDoipDiagnosticAddress
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SOFTWARE-CLUSTER-DOIP-DIAGNOSTIC-ADDRESS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        software_cluster_sovd_address: list[SoftwareClusterSovdAddress] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "SOFTWARE-CLUSTER-SOVD-ADDRESS",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+        software_cluster_uds_diagnostic_address: list[
+            SoftwareClusterUdsDiagnosticAddress
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SOFTWARE-CLUSTER-UDS-DIAGNOSTIC-ADDRESS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class ExternalAuthentications:
+        diagnostic_external_authentication_identification: list[
+            DiagnosticExternalAuthenticationIdentification
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-EXTERNAL-AUTHENTICATION-IDENTIFICATION",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

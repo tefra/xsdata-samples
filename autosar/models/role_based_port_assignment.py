@@ -30,7 +30,9 @@ class RoleBasedPortAssignment:
         PortInterface as standardized in the Software Specification of
         the related AUTOSAR Service.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        NvBlockDescriptor.clientServerPort Applicable for:
+        SwcServiceDependency.assignedPort
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

@@ -116,9 +116,9 @@ class Chapter:
     :ivar traceable_table: This represents a traceable table within a
         topic.
     :ivar prms: This is a parameter table within a chapter.
-    :ivar topic_1: This is used to create particcular topics within a
+    :ivar topic_1: This is used to create particular topics within a
         chapter. A topic is similar to a subchapter, but cannot be
-        nesxted and will not appear in the table of contents of the
+        nested and will not appear in the table of contents of the
         document. The upper multiplicity of this role has been increased
         to * due to resolving an atpVariation stereotype. The previous
         value was 1.
@@ -130,7 +130,18 @@ class Chapter:
     :ivar msr_query_chapter: This represents automatically contributed
         chapters provided by an msrquery.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ChapterOrMsrQuery.chapter Applicable for:
+        SwComponentDocumentation.chapter Applicable for:
+        System.systemDocumentation Not Applicable for:
+        MsrQueryResultChapter.chapter Not Applicable for:
+        SwComponentDocumentation.swCalibrationNotes Not Applicable for:
+        SwComponentDocumentation.swCarbDoc Not Applicable for:
+        SwComponentDocumentation.swDiagnosticsNotes Not Applicable for:
+        SwComponentDocumentation.swFeatureDef Not Applicable for:
+        SwComponentDocumentation.swFeatureDesc Not Applicable for:
+        SwComponentDocumentation.swMaintenanceNotes Not Applicable for:
+        SwComponentDocumentation.swTestDesc
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -493,6 +504,9 @@ class MsrQueryResultChapter:
     chapters.
 
     :ivar chapter: This is one particular chapter in the query result.
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

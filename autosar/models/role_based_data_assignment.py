@@ -16,29 +16,24 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class RoleBasedDataAssignment:
     """
     This class specifies an assignment of a role to a particular data
-    object in the SwcInternalBehavior of a software component (or in the
-    BswModuleBehavior of a module or cluster) in the context of an AUTOSAR
-    Service.
+    object in either * the SwcInternalBehavior of a software component (or
+    in the BswInternalBehavior of a BSW module or BSW cluster) in the
+    context of an AUTOSAR Service or * an NvBlockDescriptor to sort out the
+    assignment of event-based writing strategies to data elements in a
+    PortPrototype.
 
-    With this assignment, the role of the data can be mapped to a specific
-    ServiceNeeds element, so that a tool is able to create the correct
-    access.
+    With this assignment, the role of the data can be mapped to a
+    DataPrototype that is used in the context of the definition of a
+    specific ServiceNeeds or NvBlockDescriptor, so that a tool is able to
+    create the correct access or writing strategy.
 
     :ivar role: This is the role of the assigned data in the given
-        context, for example for an NVRAM Block it is used to
-        distinguish between an mirror block and a ROM default block.
-        Possible values need to be specified on M1 level. This also is
-        intended to support the so called "Signal based Approach" of the
-        DCM. In this use case the name of the involved data element is
-        required. This name shall be taken from the DataElement
-        referenced by the property usedDataElement. The following values
-        are standardized: * '''ramBlock''' indicates data to be used as
-        a mirror for an NVRAM Block. * '''defaultValue''' indicates
-        constant data to be used as default in the context of this
-        ServiceNeeds, e.g. for an NVRAM Block. *
-        '''signalBasedDiagnostics''' indicates the
-        RoleBasedDataAssignment shall be used for signal based
-        diagnostics.
+        context. Possible values need to be specified on M1 level.
+        Additionally the TPS Software Component Template provides a list
+        of applicable roles for various service dependencies and service
+        use cases in chapter 13 "Service Dependencies and Service Use
+        Cases" (e.g., ramBlock in case of the needs for a permanent RAM
+        block).
     :ivar used_data_element: The VariableDataPrototype used in this
         role, e.g. * Permanent RAM Block of an NVRAM Block which shall
         belong to the same SwcInternalBehavior or BswInternalBehavior. *
@@ -53,7 +48,11 @@ class RoleBasedDataAssignment:
     :ivar used_pim_ref: The (untyped) PerInstanceMemory used in this
         role (e.g. as a Permanent RAM Block for an NVRAM Block).
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswServiceDependency.assignedData Applicable for:
+        SwcServiceDependency.assignedData Not Applicable for:
+        NvBlockDescriptor.writingStrategy Not Applicable for:
+        NvBlockDescriptor.writingStrategyRole
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

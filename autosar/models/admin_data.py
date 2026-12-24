@@ -50,14 +50,16 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class AdminData:
     """
     AdminData represents the ability to express administrative information
-    for an element.
+    and custom extensions for an element.
 
     This administration information is to be treated as meta-data such as
-    revision id or state of the file. There are basically four kinds of
-    meta-data * The language and/or used languages. * Revision information
-    covering e.g. revision number, state, release date, changes. Note that
-    this information can be given in general as well as related to a
-    particular company. * Document meta-data specific for a company.
+    revision id or state of the file. There are basically the following
+    kinds of meta-data * The language and/or used languages. * Revision
+    information covering e.g. revision number, state, release date,
+    changes. Note that this information can be given in general as well as
+    related to a particular company. * Document meta-data specific for a
+    company Beside that a custom extension of model-data is possible by *
+    Special data.
 
     :ivar language: This attribute  specifies the master language of the
         document or the document fragment. The master language is the
@@ -80,7 +82,9 @@ class AdminData:
         is denoted first.
     :ivar sdgs: This property allows to keep special data which is not
         represented by the standard model. It can be utilized to keep
-        e.g. tool specific data.
+        e.g. tool specific data. This aggregation contains a variation
+        point although it is not variant. Therefore, this variation
+        point shall not exist in models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -354,7 +358,7 @@ class BlueprintGenerator:
         the blueprint generator shall be resolved when deriving objects
         from blueprints.
     :ivar expression: This represents a formal term in the expression
-        based on the extented language.
+        based on the extended language.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -419,7 +423,7 @@ class DefItem:
         name is targeted to human readers and acts like a headline.
     :ivar def_value: This represents the definition part of the DefItem.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: DefList.defItem
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -629,11 +633,10 @@ class DefList:
     Note that a definition list might be rendered similar to a labeled list
     but has a particular semantics to denote definitions.
 
-    :ivar def_item: This is one entry in the definition list. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+    :ivar def_item: This is one entry in the definition list.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        DocumentationBlock.defList
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -755,7 +758,13 @@ class Sdg:
         previous value was 1.
     :ivar sdf: This is one particular special data element.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: SdgContents.sdg Not
+        Applicable for: AdminData.sdg Not Applicable for:
+        BuildActionEnvironment.sdg Not Applicable for:
+        BuildActionInvocator.sdg Not Applicable for:
+        BuildActionIoElement.sdg Not Applicable for: FileInfoComment.sdg
+        Not Applicable for: RptHook.sdg Not Applicable for:
+        VariationPoint.sdg
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -1137,7 +1146,7 @@ class VariationPoint:
         variationPoints are not allowed within a
         formalBlueprintGenerator.
     :ivar sw_syscond: This condition acts as Binding Function for the
-        VariationPoint. Note that the mulitplicity is 0..1 in order to
+        VariationPoint. Note that the multiplicity is 0..1 in order to
         support pure postBuild variants.
     :ivar post_build_variant_conditions: This is the set of post build
         variant conditions which all  shall be fulfilled in order to
@@ -1146,7 +1155,9 @@ class VariationPoint:
         variation point. These data can be used by external software
         systems to attach application specific data. For example, a
         variant management system might add an identifier, an URL or a
-        specific classifier.
+        specific classifier. This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -1265,7 +1276,7 @@ class MultiLanguageParagraph:
     :ivar l_1: This is the paragraph content in one partiucular
         language.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: DocumentationBlock.p
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -1378,7 +1389,10 @@ class MultiLanguageVerbatim:
 
     :ivar l_5: This the text in one particular language.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        DocumentationBlock.verbatim Not Applicable for:
+        BlueprintFormula.verbatim Not Applicable for: MlFigure.verbatim
+        Not Applicable for: MlFormula.verbatim
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -1541,10 +1555,11 @@ class StructuredReq:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar trace_refs: This assocation represents the ability to trace to
-        upstream requirements / constraints. This supports for example
-        the bottom up tracing ProjectObjectives &lt;- MainRequirements
-        &lt;- Features &lt;- RequirementSpecs &lt;- BSW/AI
+    :ivar trace_refs: This association represents the ability to trace
+        to upstream requirements / constraints. This supports for
+        example  the bottom up tracing ProjectObjectives &lt;-
+        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
+        BSW/AI
     :ivar date: This represents the date when the requirement was
         initiated.
     :ivar issued_by: This represents the person, organization or
@@ -1554,11 +1569,12 @@ class StructuredReq:
         feature" etc.
     :ivar importance: This allows to represent the importance of the
         requirement.
-    :ivar description: Ths represents the general description of the
+    :ivar description: This represents the general description of the
         requirement.
     :ivar rationale: This represents the rationale of the requirement.
-    :ivar applies_to_dependencies:
-    :ivar dependencies: This represents an informal specifiaction of
+    :ivar applies_to_dependencies: This attribute represents the
+        platform the requirement is assigned to.
+    :ivar dependencies: This represents an informal specification of
         dependencies. Note that upstream tracing should be formalized in
         the property trace provided by the superclass Traceable.
     :ivar use_case: This describes the relevant use cases. Note that
@@ -1566,16 +1582,17 @@ class StructuredReq:
         relation.
     :ivar conflicts: This represents an informal specification of
         conflicts.
-    :ivar supporting_material: This represents an informal specifiaction
+    :ivar supporting_material: This represents an informal specification
         of the supporting material.
     :ivar remark: This represents an informal remark. Note that this is
         not modeled as annotation, since these remark is still essential
         part of the requirement.
-    :ivar tested_item_refs: This assocation represents the ability to
+    :ivar tested_item_refs: This association represents the ability to
         trace on the same specification level. This supports for example
         the of acceptance tests.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        DocumentationBlock.structuredReq
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -1902,11 +1919,6 @@ class StructuredReq:
 
     @dataclass(kw_only=True)
     class AppliesToDependencies:
-        """
-        :ivar applies_to: This attribute represents the platform the
-            requirement is assigned to.
-        """
-
         applies_to: list[StandardNameEnum] = field(
             default_factory=list,
             metadata={
@@ -1951,9 +1963,12 @@ class MlFigure:
         (in particular blanks and line feeds) is obeyed. This enables
         basic preformatting to be carried out, which can even be
         displayed on simple devices. Behavior is the same as PRE in HTML
-        .
+        . This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        DocumentationBlock.figure
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -2109,13 +2124,18 @@ class MlFormula:
     :ivar l_graphic:
     :ivar verbatim: this represents a formula using only text and white-
         space. It can be used to denote the formula in a kind of pseudo
-        code or whatever appears approprate.
+        code or whatever appears approprate. This aggregation contains a
+        variation point although it is not variant. Therefore, this
+        variation point shall not exist in models. See constr_2638.
     :ivar tex_math: this is the TeX representation of TeX formula. A TeX
         formula can be processed by a TeX or a LaTeX processor.
     :ivar generic_math: this rpresents the semantic and mathematical
         descriptions which are processed by a math-processor.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        DocumentationBlock.formula Not Applicable for:
+        EcucConditionSpecification.informalFormula Not Applicable for:
+        EcucDerivationSpecification.informalFormula
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -2283,7 +2303,7 @@ class Item:
         multiplicity of this role has been increased to * due to
         resolving an atpVariation stereotype. The previous value was 1.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: List.item
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -2464,11 +2484,9 @@ class List:
     :ivar item: this represents a particular list item. Note that this
         is again a documentation block.Therefore lists can be
         arbitrarily nested. It is discouraged to have a very deep
-        nesting. The upper multiplicity of this role has been increased
-        to * due to resolving an atpVariation stereotype. The previous
-        value was -1.
+        nesting.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: DocumentationBlock.list
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -2613,7 +2631,7 @@ class LabeledItem:
         multiplicity of this role has been increased to * due to
         resolving an atpVariation stereotype. The previous value was 1.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: LabeledList.labeledItem
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -2816,11 +2834,10 @@ class LabeledList:
         this depends on the particular fontsize etc. the indentation
         cannot be specified e.g. in mm.
     :ivar labeled_item: This represents one particular item in the
-        labeled list. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        labeled list.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        DocumentationBlock.labeledList
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -2972,7 +2989,7 @@ class Note:
         multiplicity of this role has been increased to * due to
         resolving an atpVariation stereotype. The previous value was 1.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: DocumentationBlock.note
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -3162,11 +3179,14 @@ class Note:
 @dataclass(kw_only=True)
 class TraceableText:
     """
-    This meta-class represents the ability to denote a traceable text item
-    such as requirements etc.
+    Represents a paragraph level text which can be referenced in order to
+    establish tracing.
 
-    The following approach applies: * '''shortName''' represents the tag
-    for tracing * '''longName''' represents the head line * '''category'''
+    It supports specific tracing of document items as specified in
+    [TPS_STDT_00098]. The following approach applies: *
+    [ARMetaClassRole{shortName}{Referrable}]: represents the tag for
+    tracing * [ARMetaClassRole{longName}{MultilanguageReferrable}]:
+    represents the headline * [ARMetaClassRole{category}{Identifiable}]:
     represents the kind of the tagged text.
 
     :ivar short_name: This specifies an identifying shortName for the
@@ -3194,10 +3214,11 @@ class TraceableText:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar trace_refs: This assocation represents the ability to trace to
-        upstream requirements / constraints. This supports for example
-        the bottom up tracing ProjectObjectives &lt;- MainRequirements
-        &lt;- Features &lt;- RequirementSpecs &lt;- BSW/AI
+    :ivar trace_refs: This association represents the ability to trace
+        to upstream requirements / constraints. This supports for
+        example  the bottom up tracing ProjectObjectives &lt;-
+        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
+        BSW/AI
     :ivar msr_query_p_2: This represents automatically contributed
         contents provided by an msrquery in the context of
         DocumentationBlock.
@@ -3238,7 +3259,8 @@ class TraceableText:
         multiplicity of this role has been increased to * due to
         resolving an atpVariation stereotype. The previous value was 1.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        DocumentationBlock.trace
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

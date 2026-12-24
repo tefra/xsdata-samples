@@ -8,7 +8,9 @@ from .admin_data import (
     DocumentationBlock,
     VariationPoint,
 )
+from .ap_application_endpoint import ApApplicationEndpoint
 from .boolean import Boolean
+from .can_xl_props_subtypes_enum import CanXlPropsSubtypesEnum
 from .category_string import CategoryString
 from .communication_controller_subtypes_enum import (
     CommunicationControllerSubtypesEnum,
@@ -21,7 +23,9 @@ from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .network_endpoint_subtypes_enum import NetworkEndpointSubtypesEnum
+from .physical_channel_ref_conditional import PhysicalChannelRefConditional
 from .pnc_gateway_type_enum import PncGatewayTypeEnum
+from .pnc_mapping_ident_ref_conditional import PncMappingIdentRefConditional
 from .positive_integer import PositiveInteger
 from .positive_unlimited_integer import PositiveUnlimitedInteger
 from .ref import Ref
@@ -77,16 +81,35 @@ class EthernetCommunicationConnector:
         EcuInstance shall implement the dynamic PNC-to-channel-mapping
         functionality on this CommunicationConnector and its respective
         PhysicalChannel.
-    :ivar ecu_comm_port_instances: The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+    :ivar ecu_comm_port_instances: An ECUs reception or send ports.
+        atpVariation: If signals/PDUs/frames are variable, the
+        corresponding ports shall be variable, too.
+    :ivar explicit_wakeup_channels: Defines a restriction which
+        PhysicalChannels shall be woken up if this
+        CommunicationConnector is the wakeup source. If not defined,
+        then no restriction applies. This property was modified due to
+        atpVariation (DirectedAssociationPattern).
+    :ivar explicit_wakeup_pncs: Defines a restriction which PNCs shall
+        be woken up if this CommunicationConnector is the wakeup source.
+        If not defined, then no restriction applies. This property was
+        modified due to atpVariation (DirectedAssociationPattern).
+    :ivar pnc_filter_array_masks: Bit mask for NM-Pdu Payload used to
+        configure the NM filter mask for the Network Management.
     :ivar pnc_gateway_type: Defines if this EcuInstance shall implement
         the PncGateway functionality on this CommunicationConnector and
         its respective PhysicalChannel. Several EcuInstances on the same
         PhysicalChannel can have the PncGateway functionality enabled,
         but only one of them shall have the pncGatewayType "active".
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: EcuInstance.connector
+        Not Applicable for: MachineDesign.communicationConnector
+    :ivar ap_application_endpoints: Collection of Application Addresses
+        that are used on the CommunicationConnector.
+    :ivar can_xl_props_refs: If the Ethernet frames handled by this
+        EthernetCommunicationConnector are tunneled through CAN XL, then
+        this reference shall refer the CanXlProps which contains the
+        specific configuration parameters of the CAN XL controller of
+        the physical CAN XL connection to be used for tunneling.
     :ivar eth_ip_props_ref: EcuInstance specific IP attributes.
     :ivar ip_v_6_path_mtu_enabled: If enabled the IPv6 processes
         incoming ICMPv6 "Packet Too Big" messages and stores a MTU value
@@ -105,7 +128,7 @@ class EthernetCommunicationConnector:
         reset the MTU value stored for each destination after n seconds.
     :ivar pnc_filter_data_mask: Bit mask for Ethernet Payload used to
         configure the NM filter mask for the Network Management.
-    :ivar unicast_network_endpoint_ref: Network Endpoint that defines
+    :ivar unicast_network_endpoint_refs: Network Endpoint that defines
         the IPAddress of the machine.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
@@ -240,6 +263,36 @@ class EthernetCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    explicit_wakeup_channels: (
+        EthernetCommunicationConnector.ExplicitWakeupChannels | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "EXPLICIT-WAKEUP-CHANNELS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    explicit_wakeup_pncs: (
+        EthernetCommunicationConnector.ExplicitWakeupPncs | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "EXPLICIT-WAKEUP-PNCS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    pnc_filter_array_masks: (
+        EthernetCommunicationConnector.PncFilterArrayMasks | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "PNC-FILTER-ARRAY-MASKS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     pnc_gateway_type: PncGatewayTypeEnum | None = field(
         default=None,
         metadata={
@@ -255,6 +308,26 @@ class EthernetCommunicationConnector:
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
+    )
+    ap_application_endpoints: (
+        EthernetCommunicationConnector.ApApplicationEndpoints | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "AP-APPLICATION-ENDPOINTS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    can_xl_props_refs: EthernetCommunicationConnector.CanXlPropsRefs | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "CAN-XL-PROPS-REFS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
     )
     eth_ip_props_ref: EthernetCommunicationConnector.EthIpPropsRef | None = (
         field(
@@ -332,12 +405,12 @@ class EthernetCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    unicast_network_endpoint_ref: (
-        EthernetCommunicationConnector.UnicastNetworkEndpointRef | None
+    unicast_network_endpoint_refs: (
+        EthernetCommunicationConnector.UnicastNetworkEndpointRefs | None
     ) = field(
         default=None,
         metadata={
-            "name": "UNICAST-NETWORK-ENDPOINT-REF",
+            "name": "UNICAST-NETWORK-ENDPOINT-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -424,6 +497,76 @@ class EthernetCommunicationConnector:
         )
 
     @dataclass(kw_only=True)
+    class ExplicitWakeupChannels:
+        physical_channel_ref_conditional: list[
+            PhysicalChannelRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "PHYSICAL-CHANNEL-REF-CONDITIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class ExplicitWakeupPncs:
+        pnc_mapping_ident_ref_conditional: list[
+            PncMappingIdentRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "PNC-MAPPING-IDENT-REF-CONDITIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class PncFilterArrayMasks:
+        pnc_filter_array_mask: list[PositiveInteger] = field(
+            default_factory=list,
+            metadata={
+                "name": "PNC-FILTER-ARRAY-MASK",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class ApApplicationEndpoints:
+        ap_application_endpoint: list[ApApplicationEndpoint] = field(
+            default_factory=list,
+            metadata={
+                "name": "AP-APPLICATION-ENDPOINT",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class CanXlPropsRefs:
+        can_xl_props_ref: list[
+            EthernetCommunicationConnector.CanXlPropsRefs.CanXlPropsRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "CAN-XL-PROPS-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class CanXlPropsRef(Ref):
+            dest: CanXlPropsSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
+
+    @dataclass(kw_only=True)
     class EthIpPropsRef(Ref):
         dest: EthIpPropsSubtypesEnum = field(
             metadata={
@@ -455,10 +598,23 @@ class EthernetCommunicationConnector:
             )
 
     @dataclass(kw_only=True)
-    class UnicastNetworkEndpointRef(Ref):
-        dest: NetworkEndpointSubtypesEnum = field(
+    class UnicastNetworkEndpointRefs:
+        unicast_network_endpoint_ref: list[
+            EthernetCommunicationConnector.UnicastNetworkEndpointRefs.UnicastNetworkEndpointRef
+        ] = field(
+            default_factory=list,
             metadata={
-                "name": "DEST",
-                "type": "Attribute",
-            }
+                "name": "UNICAST-NETWORK-ENDPOINT-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
+
+        @dataclass(kw_only=True)
+        class UnicastNetworkEndpointRef(Ref):
+            dest: NetworkEndpointSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )

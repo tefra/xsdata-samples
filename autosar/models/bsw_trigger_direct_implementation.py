@@ -35,7 +35,8 @@ class BswTriggerDirectImplementation:
         generator resp. BswScheduler to raise the appropriate events in
         components or modules receiving the trigger.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswInternalBehavior.triggerDirectImplementation
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

@@ -1,0 +1,841 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:LONG-NAME>
+        <ns0:L-4 L="EN">AUTOSAR</ns0:L-4>
+      </ns0:LONG-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>AISpecification</ns0:SHORT-NAME>
+          <ns0:LONG-NAME>
+            <ns0:L-4 L="EN">AISpecification</ns0:L-4>
+          </ns0:LONG-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>LifeCycleInfoSets</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:REFERENCE-BASES>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>PhysicalDimensions_obsolete</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/PhysicalDimensions_obsolete</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>PhysicalDimensions</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/PhysicalUnits/PhysicalDimensions_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+              </ns0:REFERENCE-BASES>
+              <ns0:ELEMENTS>
+                <ns0:LIFE-CYCLE-INFO-SET>
+                  <ns0:SHORT-NAME>PhysicalDimensionLifeCycles</ns0:SHORT-NAME>
+                  <ns0:LIFE-CYCLE-INFOS>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg4M1TiNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg3MNeg1Ti2I2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg3MNeg1Ti3I2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg3TiNeg1Amnt1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg3Amnt1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg3Ti1I1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg3Ti1I1_1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg3M1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg2MNeg1Ti3I2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg2MNeg1Ti4I2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg2Illmn1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg3</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg2_1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_3</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1Amnt1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1T1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1I1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_5</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_6</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Illmn1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Amnt1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">T1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">T1_1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">I1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Ti1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">T1I1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg3TNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg2INeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg1_1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1AmntNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1TiNeg3</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1TiNeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1TiNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1M1TiNeg3INeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1M1TiNeg3TNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1M1TiNeg2INeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1M1TiNeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1M1TiNeg2_1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2TiNeg2TNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2TiNeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2Ti1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2_1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg4INeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg4</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3INeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3INeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3_1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2INeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2INeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2TNeg1AmntNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2TNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2AmntNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2_1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len3MNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len3TiNeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len3TiNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len3</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">Amnt1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Amnt1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">I1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">I1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">Illmn1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Illmn1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">Len1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">Len1M1TiNeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1M1TiNeg2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">Len1TiNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1TiNeg1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">Len1TiNeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1TiNeg2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">Len1TiNeg3</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1TiNeg3</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3INeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3INeg1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">LenNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">M1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">M1TiNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">M1TiNeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">NoDimension</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">NoDimension_1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">NoDimension_2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">T1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">T1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">T1_1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">T1_1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">T1_2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">Ti1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Ti1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">TiNeg1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">TiNeg1_1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_1</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">TiNeg1_2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="PhysicalDimensions_obsolete" DEST="PHYSICAL-DIMENSION">TiNeg2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.4.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg2</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                  </ns0:LIFE-CYCLE-INFOS>
+                </ns0:LIFE-CYCLE-INFO-SET>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

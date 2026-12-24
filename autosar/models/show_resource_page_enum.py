@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ShowResourcePageEnum:
     """
-    This enumerator specifies if the page numer of the reference target
+    This enumerator specifies if the page number of the reference target
     shall be rendered with the xref.
 
     :ivar value:

@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:LONG-NAME>
+        <ns0:L-4 L="EN">AUTOSAR</ns0:L-4>
+      </ns0:LONG-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>AISpecification</ns0:SHORT-NAME>
+          <ns0:LONG-NAME>
+            <ns0:L-4 L="EN">AISpecification</ns0:L-4>
+          </ns0:LONG-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Units_obsolete</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:REFERENCE-BASES>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>PhysicalDimensions</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/PhysicalDimensions_obsolete</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>PhysicalDimensions_Blueprint</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/PhysicalUnits/PhysicalDimensions_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+              </ns0:REFERENCE-BASES>
+              <ns0:ELEMENTS>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Bar</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Bar</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">pressure, no SI unit; 1 bar = 100,000 Pascal (Pa)</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>bar</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1E-05</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>DegCgrd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Degree Centigrade</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">temperature, no SI unit, (degC = K - 273.15)</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>degC</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>-273.15</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">T1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>HectoPa</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Hecto Pascal</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI derived unit of pressure with prefix</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">It is equivalent to one Newton per square meter. In everyday life, the Pascal is perhaps best known from meteorological air-pressure reports, where it occurs in the form of hecto Pascal (1 hPa = 100 Pa).</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:DISPLAY-NAME>hPa</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.01</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Hz</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Hertz</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI derived unit of frequency</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>Hz</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Kelvin</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kelvin</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI base unit of thermodynamic temperature (absolute temperature)</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>K</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">T1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KelvinRel</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kelvin Relative</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI base Unit for temperature differences (relative temperature)</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>K</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">T1_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloGr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilo Gram</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI base unit of mass</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>kg</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloHz</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilo Hertz</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI derived unit of frequency with prefix</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>kHz</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.001</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilo Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI base unit of length with prefix</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>km</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.001</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Mtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI base unit of length</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>m</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MtrPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Meter per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI derived unit of velocity</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>m/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MtrPerSecCubd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Meter per Second Cubed</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">jerk (derived from SI units), also called jolt (esp. in British English), surge or lurch, is the rate of change of acceleration; more precisely, the derivative of acceleration with respect to time, the second derivative of velocity, or the third derivative of displacement.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>m/s^3</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1TiNeg3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MtrPerSecSqd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Meter per Second Squared</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI derived unit of acceleration</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>m/s^2</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MtrRecpr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Meter Reciprocal</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI derived unit of wave number for electromagnetic fields or curvature as reciprocal of curve radius</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>1/m</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NoUnit</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">No Unit</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Unit for dimensionless continuous value data types like numbers, factors and coefficients</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>-</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Nwt</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Newton</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI derived unit of force</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>N</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1M1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NwtMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Newton Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI derived unit of moment of force (torque = kg m^2/s^2)</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>Nm</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NwtMtrPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Newton Meter per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI derived unit of time-derivative of torque</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>Nm/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NwtPerMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Newton per Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">surface tension (derived from SI units)</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>N/m</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NwtSecPerMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Newton Second per Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">damping factor or coefficient (derived from SI units)</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>Ns/m</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Pa</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Pascal</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI derived unit of pressure</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">The Pascal (symbol: Pa) is the SI derived unit of pressure or stress (also: Young's modulus and tensile strength). It is equivalent to one Newton per square meter. In everyday life, the Pascal is perhaps best known from meteorological air-pressure reports.</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:DISPLAY-NAME>Pa</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Perc</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Percent</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">a percentage is a way of expressing a number as a fraction of 100 (no SI unit).</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>%</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>100.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>PercPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Percent per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">time-derivative of percent</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>%/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>100.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Rad</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Radian</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI derived unit of plane angle (dimensionless)</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>rad</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>RadPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Radian per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI derived unit of angular velocity</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>rad/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>RadPerSecSqd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Radian per Second Squared</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI derived unit of angular acceleration</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>rad/s^2</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Rpm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Rpm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">revolutions per minute - no SI unit</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>rpm</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>60.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>RpmPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Revolutions per minute per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">time-derivative of revolutions per minute - no SI unit</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>rpm/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>60.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Sec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI base unit of time</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Ti1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Volt</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Volt</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">SI derived unit of electric potential difference</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:DISPLAY-NAME>V</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3INeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

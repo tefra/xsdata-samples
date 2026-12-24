@@ -51,11 +51,24 @@ class SomeipSdClientServiceInstanceConfig:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar initial_find_behavior: Controls initial find behavior of
         clients.
+    :ivar priority: This attribute defines the VLAN frame priority for
+        Service Discovery messages that result  from
+        RequiredSomeipServiceInstances that are referncing this
+        SomeipSdClientServiceInstanceConfig (Find, SubscribeEventGroup,
+        StopSubscribeEventgroup). Values from 0 (best effort) to 7
+        (highest) are allowed.
     :ivar service_find_time_to_live: This attribute represents the
         ability to define the time in seconds the service find is valid.
+        Note! The TTL value for FindService entries is not used and
+        shall be ignored by the server service.  This configuration is
+        only kept for backward compatibility. Default value if not
+        specified shall be 0xFFFFFF.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -167,6 +180,14 @@ class SomeipSdClientServiceInstanceConfig:
         default=None,
         metadata={
             "name": "INITIAL-FIND-BEHAVIOR",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    priority: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "PRIORITY",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

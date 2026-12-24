@@ -20,7 +20,8 @@ class Ipv4Configuration:
         is available, it overwrites the IP address previously assigned
         by an assignment method with a lower priority.
     :ivar default_gateway: IP address of the default gateway.
-    :ivar dns_server_addresses:
+    :ivar dns_server_addresses: IP addresses of preconfigured DNS
+        servers.
     :ivar ip_address_keep_behavior: Defines the lifetime of a
         dynamically fetched IP address.
     :ivar ipv_4_address: IPv4 Address. Notation: 255.255.255.255. The IP
@@ -129,11 +130,6 @@ class Ipv4Configuration:
 
     @dataclass(kw_only=True)
     class DnsServerAddresses:
-        """
-        :ivar dns_server_address: IP addresses of preconfigured DNS
-            servers.
-        """
-
         dns_server_address: list[Ip4AddressString] = field(
             default_factory=list,
             metadata={

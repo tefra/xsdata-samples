@@ -56,10 +56,11 @@ class TdCpSoftwareClusterMapping:
         temporal and dynamic resource.
     :ivar requestor_refs: This is the software cluster that requests the
         temporal and dynamic resource.
-    :ivar timing_description_ref: The timing description respresenting
+    :ivar timing_description_ref: The timing description representing
         the temporal and dynamic resource.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TDCpSoftwareClusterMappingSet.tdCpSoftwareClusterToTdMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

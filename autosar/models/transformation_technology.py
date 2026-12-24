@@ -11,6 +11,7 @@ from .admin_data import (
 from .boolean import Boolean
 from .buffer_properties import BufferProperties
 from .category_string import CategoryString
+from .dds_transformation_description import DdsTransformationDescription
 from .end_to_end_transformation_description import (
     EndToEndTransformationDescription,
 )
@@ -66,14 +67,17 @@ class TransformationTechnology:
         access to the SWC's original data.
     :ivar protocol: Specifies the protocol that is implemented by this
         transformer.
-    :ivar transformation_descriptions: The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
+    :ivar transformation_descriptions: A transformer can be configured
+        with transformer specific parameters which are represented by
+        the TransformerDescription. The upper multiplicity of this role
+        has been increased to * due to resolving an atpVariation
         stereotype. The previous value was 1.
     :ivar transformer_class: Specifies to which transformer class this
         transformer belongs.
     :ivar version: Version of the implemented protocol.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        DataTransformationSet.transformationTechnology
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -284,6 +288,16 @@ class TransformationTechnology:
 
     @dataclass(kw_only=True)
     class TransformationDescriptions:
+        dds_transformation_description: list[DdsTransformationDescription] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "DDS-TRANSFORMATION-DESCRIPTION",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
         end_to_end_transformation_description: list[
             EndToEndTransformationDescription
         ] = field(

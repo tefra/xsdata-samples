@@ -11,8 +11,9 @@ class AlignmentType:
     This primitive represents the alignment of objects within a memory
     section.
 
-    The value is in number of bits or UNKNOWN (deprecated), 8 , 16, 32
-    UNSPECIFIED, BOOLEAN, or PTR. Typical values for numbers are 8, 16, 32.
+    The value is in number of bits or UNKNOWN (deprecated), 8 , 16, 32, 64
+    UNSPECIFIED, BOOLEAN, or PTR. Typical values for numbers are 8, 16, 32,
+    64.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

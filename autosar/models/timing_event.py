@@ -27,8 +27,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class TimingEvent:
     """
-    TimingEvent references the RunnableEntity that need to be started in
-    response to the TimingEvent.
+    This event is used to start [ARMetaClass{RunnableEntity}]s that shall
+    be executed periodically.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -63,14 +63,17 @@ class TimingEvent:
         ExecutableEntityActivationReason.
     :ivar disabled_mode_irefs: Reference to the Modes that disable the
         Event.
-    :ivar start_on_event_ref: RunnableEntity starts when the
-        corresponding RTEEvent occurs.
+    :ivar start_on_event_ref: The referenced
+        [ARMetaClass{RunnableEntity}] starts when the corresponding
+        [ARMetaClass{RTEEvent}] is raised.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SwcInternalBehavior.event
     :ivar offset: The value makes an assumption about the time offset of
-        the first activation of the RunnableEntity triggered by the
-        mapped TimingEvent relative to the periodic activation of the
-        time base of this TimingEvent. Unit: second.
+        the first activation of the [ARMetaClass{RunnableEntity}]
+        triggered by the mapped [ARTechTerm{TimingEvent}] relative to
+        the periodic activation of the time base of this
+        [ARTechTerm{TimingEvent}]. Unit: second.
     :ivar period: Period of timing event in seconds. The value of this
         attribute shall be greater than zero.
     :ivar s: Checksum calculated by the user's tool environment for an

@@ -19,6 +19,7 @@ from .consumed_event_group import ConsumedEventGroup
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .network_endpoint_ref_conditional import NetworkEndpointRefConditional
 from .pdu_activation_routing_group import PduActivationRoutingGroup
 from .positive_integer import PositiveInteger
 from .provided_service_instance_subtypes_enum import (
@@ -73,9 +74,7 @@ class ConsumedServiceInstance:
         design notes.
     :ivar capability_records: A sequence of records to store arbitrary
         name/value pairs conveying additional information about the
-        named service. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        named service.
     :ivar major_version: Major Version of the ServiceInterface. Value
         can be set to a number that represents the Major Version of the
         service.
@@ -88,14 +87,27 @@ class ConsumedServiceInstance:
         activate and deactivate the PDU routing from and to TCP/IP-
         sockets.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ServiceInstanceCollectionSet.serviceInstance Not Applicable for:
+        ApplicationEndpoint.consumedServiceInstance Not Applicable for:
+        ApplicationEndpoint.providedServiceInstance
+    :ivar allowed_service_providers: NetworkEndpoint on which the
+        ProvidedServiceInstance that is communicating with this
+        ConsumedServiceInstance is allowed to be located so that the ACL
+        check in the ServiceDiscovery is successful and the connection
+        is allowed to be established. This property was modified due to
+        atpVariation (DirectedAssociationPattern).
     :ivar auto_require: Defines that this ConsumedServiceInstance shall
         be required (searched for) by the service discovery at ECU
         start.
     :ivar blacklisted_versions: Collection of blacklisted versions.
-    :ivar consumed_event_groups: The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was -1.
+    :ivar blocklisted_versions: Collection of blocklisted versions
+    :ivar consumed_event_groups: Selection of event-groups the consumer
+        wants to subscribe for.
+    :ivar event_multicast_subscription_addresss: Multicast Address that
+        is used by the client to subscribe to the server: This enables
+        the multicast subscription feature. This property was modified
+        due to atpVariation (DirectedAssociationPattern).
     :ivar instance_identifier: This attribute represents the ability to
         describe the required service instance ID.
     :ivar local_unicast_addresss: The local address over which the CSI
@@ -265,6 +277,16 @@ class ConsumedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    allowed_service_providers: (
+        ConsumedServiceInstance.AllowedServiceProviders | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "ALLOWED-SERVICE-PROVIDERS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     auto_require: Boolean | None = field(
         default=None,
         metadata={
@@ -283,12 +305,32 @@ class ConsumedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    blocklisted_versions: (
+        ConsumedServiceInstance.BlocklistedVersions | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "BLOCKLISTED-VERSIONS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     consumed_event_groups: (
         ConsumedServiceInstance.ConsumedEventGroups | None
     ) = field(
         default=None,
         metadata={
             "name": "CONSUMED-EVENT-GROUPS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    event_multicast_subscription_addresss: (
+        ConsumedServiceInstance.EventMulticastSubscriptionAddresss | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "EVENT-MULTICAST-SUBSCRIPTION-ADDRESSS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -465,7 +507,31 @@ class ConsumedServiceInstance:
             )
 
     @dataclass(kw_only=True)
+    class AllowedServiceProviders:
+        network_endpoint_ref_conditional: list[
+            NetworkEndpointRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "NETWORK-ENDPOINT-REF-CONDITIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
     class BlacklistedVersions:
+        someip_service_version: list[SomeipServiceVersion] = field(
+            default_factory=list,
+            metadata={
+                "name": "SOMEIP-SERVICE-VERSION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class BlocklistedVersions:
         someip_service_version: list[SomeipServiceVersion] = field(
             default_factory=list,
             metadata={
@@ -481,6 +547,19 @@ class ConsumedServiceInstance:
             default_factory=list,
             metadata={
                 "name": "CONSUMED-EVENT-GROUP",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class EventMulticastSubscriptionAddresss:
+        application_endpoint_ref_conditional: list[
+            ApplicationEndpointRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "APPLICATION-ENDPOINT-REF-CONDITIONAL",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

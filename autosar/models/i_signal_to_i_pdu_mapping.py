@@ -13,12 +13,12 @@ from .category_string import CategoryString
 from .i_signal_group_subtypes_enum import ISignalGroupSubtypesEnum
 from .i_signal_subtypes_enum import ISignalSubtypesEnum
 from .identifier import Identifier
-from .integer import Integer
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 from .transfer_property_enum import TransferPropertyEnum
+from .unlimited_integer import UnlimitedInteger
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -115,7 +115,9 @@ class ISignalToIPduMapping:
         with bit 0 (least significant bit). The most significant bit in
         byte 0 is bit 7.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ISignalIPdu.iSignalToPduMapping Not Applicable for:
+        NmPdu.iSignalToIPduMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -237,7 +239,7 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    start_position: Integer | None = field(
+    start_position: UnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "START-POSITION",
@@ -253,7 +255,7 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    update_indication_bit_position: Integer | None = field(
+    update_indication_bit_position: UnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "UPDATE-INDICATION-BIT-POSITION",

@@ -61,12 +61,21 @@ class AliveSupervision:
     :ivar expected_alive_indications: Defines the amount of expected
         Alive Indications of the SupervisionCheckpoint within the
         aliveReferenceCycle.
+    :ivar failed_reference_cycles_tolerance: This attribute defines the
+        acceptable amount of aliveReferenceCycles with incorrect/failed
+        AliveSupervision.
     :ivar max_margin: Defines the amount of Alive Indications of the
         SupervisionCheckpoint that are acceptable to be additional to
         the expectedAliveIndications within the aliveReferenceCycle.
     :ivar min_margin: Defines the amount of Alive Indications of the
         SupervisionCheckpoint that are acceptable to be missing to the
         expectedAliveIndications within the aliveReferenceCycle.
+    :ivar terminating_checkpoint_ref: Reference to the
+        SupervisionCheckpoint which is defined as the terminating
+        checkpoint of this AliveSupervision.
+    :ivar terminating_checkpoint_timeout_until_termination: Defines the
+        time a process shall terminate after it has announced its start
+        of  termination by reporting terminatingCheckpoint.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -186,6 +195,14 @@ class AliveSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    failed_reference_cycles_tolerance: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "FAILED-REFERENCE-CYCLES-TOLERANCE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     max_margin: PositiveInteger | None = field(
         default=None,
         metadata={
@@ -198,6 +215,24 @@ class AliveSupervision:
         default=None,
         metadata={
             "name": "MIN-MARGIN",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    terminating_checkpoint_ref: (
+        AliveSupervision.TerminatingCheckpointRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "TERMINATING-CHECKPOINT-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    terminating_checkpoint_timeout_until_termination: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "TERMINATING-CHECKPOINT-TIMEOUT-UNTIL-TERMINATION",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -249,6 +284,15 @@ class AliveSupervision:
 
     @dataclass(kw_only=True)
     class CheckpointRef(Ref):
+        dest: SupervisionCheckpointSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class TerminatingCheckpointRef(Ref):
         dest: SupervisionCheckpointSubtypesEnum = field(
             metadata={
                 "name": "DEST",

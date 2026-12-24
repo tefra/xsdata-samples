@@ -14,6 +14,7 @@ from .bsw_module_description_ref_conditional import (
 )
 from .bsw_module_entry_ref_conditional import BswModuleEntryRefConditional
 from .category_string import CategoryString
+from .charge_manager_needs import ChargeManagerNeeds
 from .com_mgr_user_needs import ComMgrUserNeeds
 from .crypto_certificate_key_slot_needs import CryptoCertificateKeySlotNeeds
 from .crypto_key_management_needs import CryptoKeyManagementNeeds
@@ -29,6 +30,9 @@ from .diagnostic_enable_condition_needs import DiagnosticEnableConditionNeeds
 from .diagnostic_event_info_needs import DiagnosticEventInfoNeeds
 from .diagnostic_event_manager_needs import DiagnosticEventManagerNeeds
 from .diagnostic_event_needs import DiagnosticEventNeeds
+from .diagnostic_extended_data_record_needs import (
+    DiagnosticExtendedDataRecordNeeds,
+)
 from .diagnostic_generic_uds_needs import DiagnosticGenericUdsNeeds
 from .diagnostic_indicator_needs import DiagnosticIndicatorNeeds
 from .diagnostic_io_control_needs import DiagnosticIoControlNeeds
@@ -65,6 +69,9 @@ from .function_inhibition_availability_needs import (
 )
 from .function_inhibition_needs import FunctionInhibitionNeeds
 from .further_action_byte_needs import FurtherActionByteNeeds
+from .general_purpose_timer_service_needs import (
+    GeneralPurposeTimerServiceNeeds,
+)
 from .global_supervision_needs import GlobalSupervisionNeeds
 from .hardware_test_needs import HardwareTestNeeds
 from .identifier import Identifier
@@ -95,6 +102,7 @@ from .short_name_fragment import ShortNameFragment
 from .supervised_entity_checkpoint_needs import SupervisedEntityCheckpointNeeds
 from .supervised_entity_needs import SupervisedEntityNeeds
 from .sync_time_base_mgr_user_needs import SyncTimeBaseMgrUserNeeds
+from .v_2_x_data_manager_needs import V2XDataManagerNeeds
 from .v_2_x_fac_user_needs import V2XFacUserNeeds
 from .v_2_x_m_user_needs import V2XMUserNeeds
 from .vendor_specific_service_needs import VendorSpecificServiceNeeds
@@ -159,7 +167,8 @@ class BswModuleDependency:
         R4.0.3, since ServiceNeeds shall be associated with the new
         element BswServiceDependency within the BswInternalBehavior.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswModuleDescription.bswModuleDependency
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -399,6 +408,14 @@ class BswModuleDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        charge_manager_needs: list[ChargeManagerNeeds] = field(
+            default_factory=list,
+            metadata={
+                "name": "CHARGE-MANAGER-NEEDS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         com_mgr_user_needs: list[ComMgrUserNeeds] = field(
             default_factory=list,
             metadata={
@@ -509,6 +526,16 @@ class BswModuleDependency:
             default_factory=list,
             metadata={
                 "name": "DIAGNOSTIC-EVENT-NEEDS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_extended_data_record_needs: list[
+            DiagnosticExtendedDataRecordNeeds
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-EXTENDED-DATA-RECORD-NEEDS",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -727,6 +754,16 @@ class BswModuleDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        general_purpose_timer_service_needs: list[
+            GeneralPurposeTimerServiceNeeds
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "GENERAL-PURPOSE-TIMER-SERVICE-NEEDS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         global_supervision_needs: list[GlobalSupervisionNeeds] = field(
             default_factory=list,
             metadata={
@@ -885,6 +922,14 @@ class BswModuleDependency:
             default_factory=list,
             metadata={
                 "name": "SYNC-TIME-BASE-MGR-USER-NEEDS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        v_2_x_data_manager_needs: list[V2XDataManagerNeeds] = field(
+            default_factory=list,
+            metadata={
+                "name": "V-2-X-DATA-MANAGER-NEEDS",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

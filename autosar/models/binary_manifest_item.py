@@ -12,6 +12,7 @@ from .binary_manifest_item_numerical_value import (
     BinaryManifestItemNumericalValue,
 )
 from .binary_manifest_item_pointer_value import BinaryManifestItemPointerValue
+from .boolean import Boolean
 from .category_string import CategoryString
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
@@ -57,6 +58,9 @@ class BinaryManifestItem:
         addressable object.
     :ivar symbol: This attribute specifies the symbol of the addressable
         object.
+    :ivar is_unused: If true, the handle or auxiliary field in the
+        context of binary manifest resource relates to an optional
+        BinaryManifestItemDefinition and is not used.
     :ivar value: This aggregation represents the definition of a value
         for a binary manifest handle or an auxiliaryField. This value
         shall be taken to establish a connection.
@@ -173,6 +177,14 @@ class BinaryManifestItem:
         default=None,
         metadata={
             "name": "SYMBOL",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    is_unused: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "IS-UNUSED",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

@@ -37,7 +37,8 @@ class EndToEndProtectionISignalIPdu:
     :ivar i_signal_i_pdu_ref: Reference to the ISignalIPdu that
         transmits the protected ISignalGroup.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        EndToEndProtection.endToEndProtectionISignalIPdu
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

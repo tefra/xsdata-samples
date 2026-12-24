@@ -7,6 +7,7 @@ from .admin_data import (
     Annotation,
     DocumentationBlock,
 )
+from .boolean import Boolean
 from .category_string import CategoryString
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
@@ -74,6 +75,9 @@ class ServiceInterfaceElementSecureComConfig:
         protected by a security protocol.
     :ivar method_return_ref: Reference to a method return message that
         is protected by a security protocol.
+    :ivar secured_rx_verification: This attribute defines whether the
+        ServiceInterface element shall verify its security credentials
+        during reception.
     :ivar setter_call_ref: Reference to a field setter call message that
         is protected by a security protocol.
     :ivar setter_return_ref: Reference to a field setter return message
@@ -247,6 +251,14 @@ class ServiceInterfaceElementSecureComConfig:
         default=None,
         metadata={
             "name": "METHOD-RETURN-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    secured_rx_verification: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "SECURED-RX-VERIFICATION",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

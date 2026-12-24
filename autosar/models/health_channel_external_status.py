@@ -14,11 +14,13 @@ from .health_channel_external_reported_status import (
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
-from .phm_health_channel_in_executable_instance_ref import (
-    PhmHealthChannelInExecutableInstanceRef,
-)
 from .process_subtypes_enum import ProcessSubtypesEnum
-from .recovery_notification import RecoveryNotification
+from .r_port_prototype_in_executable_instance_ref import (
+    RPortPrototypeInExecutableInstanceRef,
+)
+from .recovery_notification_subtypes_enum import (
+    RecoveryNotificationSubtypesEnum,
+)
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 
@@ -56,7 +58,8 @@ class HealthChannelExternalStatus:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar recovery_notification: Defines the RecoveryNotification.
+    :ivar recovery_notification_refs: Defines the RecoveryNotification
+        for this HealthChannel.
     :ivar health_channel_iref: Refers to the HealthChannel.
     :ivar notified_statuss: This is a list of statuses which shall
         trigger the RecoveryNotification of this
@@ -160,23 +163,23 @@ class HealthChannelExternalStatus:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    recovery_notification: RecoveryNotification | None = field(
+    recovery_notification_refs: (
+        HealthChannelExternalStatus.RecoveryNotificationRefs | None
+    ) = field(
         default=None,
         metadata={
-            "name": "RECOVERY-NOTIFICATION",
+            "name": "RECOVERY-NOTIFICATION-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    health_channel_iref: PhmHealthChannelInExecutableInstanceRef | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "HEALTH-CHANNEL-IREF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
+    health_channel_iref: RPortPrototypeInExecutableInstanceRef | None = field(
+        default=None,
+        metadata={
+            "name": "HEALTH-CHANNEL-IREF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
     )
     notified_statuss: HealthChannelExternalStatus.NotifiedStatuss | None = (
         field(
@@ -240,6 +243,28 @@ class HealthChannelExternalStatus:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+
+    @dataclass(kw_only=True)
+    class RecoveryNotificationRefs:
+        recovery_notification_ref: list[
+            HealthChannelExternalStatus.RecoveryNotificationRefs.RecoveryNotificationRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "RECOVERY-NOTIFICATION-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class RecoveryNotificationRef(Ref):
+            dest: RecoveryNotificationSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
 
     @dataclass(kw_only=True)
     class NotifiedStatuss:

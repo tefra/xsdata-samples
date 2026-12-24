@@ -28,7 +28,7 @@ class ObdPidServiceNeeds:
     (parameter identifier) which is supported by this component or module.
 
     In case of using a client/server communicated value, the related value
-    shall be communicated via the port referenced by asssignedPort. The
+    shall be communicated via the port referenced by assignedPort. The
     details of this communication (e.g. appropriate naming conventions) are
     specified in the related software specifications (SWS).
 
@@ -57,7 +57,10 @@ class ObdPidServiceNeeds:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar audiences:
+    :ivar audiences: This specifies the intended audience for the
+        diagnostic object. Note that this is not only for the
+        documentation but also subsequent audience specific
+        implementation.
     :ivar diag_requirement: This denotes the requirement identifier to
         which the object can be linked to. Note that with the
         implementation of a generic tracing concept in AUTOSAR this
@@ -264,13 +267,6 @@ class ObdPidServiceNeeds:
 
     @dataclass(kw_only=True)
     class Audiences:
-        """
-        :ivar audience: This specifies the intended audience for the
-            diagnostic object. Note that this is not only for the
-            documentation but also subsequent audience specific
-            implementation.
-        """
-
         audience: list[DiagnosticAudienceEnum] = field(
             default_factory=list,
             metadata={

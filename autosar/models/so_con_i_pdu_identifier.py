@@ -29,7 +29,8 @@ class SoConIPduIdentifier:
         Referrable.shortName is composed of several shortNameFragments.
     :ivar header_id: If multiple Pdus are transmitted over the same
         connection this headerId can be used to distinguish between the
-        different Pdus.
+        different Pdus. For the constraints on constructing the headerId
+        for SOME/IP also see PRS_SOMEIP_00245.
     :ivar pdu_collection_pdu_timeout: Defines the timeout in seconds the
         PDU collection shall be transmitted at the latest after this PDU
         has been put into the buffer.

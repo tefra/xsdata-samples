@@ -19,7 +19,9 @@ class EcucConditionSpecification:
         existence dependencies.
     :ivar ecuc_querys: Query to the ECU Configuration Description.
     :ivar informal_formula: Informal description of the condition used
-        to to define existence dependencies.
+        to to define existence dependencies. This aggregation contains a
+        variation point although it is not variant. Therefore, this
+        variation point shall not exist in models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

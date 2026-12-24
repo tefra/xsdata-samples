@@ -12,8 +12,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ServerArgumentImplPolicyEnum:
     """
-    This defines how the argument type of the servers RunnableEntity is
-    implemented.
+    This defines how the argument type of the server's
+    [ARMetaClass{RunnableEntity}] is implemented.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

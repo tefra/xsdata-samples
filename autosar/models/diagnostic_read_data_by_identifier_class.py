@@ -57,7 +57,10 @@ class DiagnosticReadDataByIdentifierClass:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar access_permission_ref: This represents the collection of
         DiagnosticAccessPermissions that allow for the execution of the
         referencing DiagnosticServiceClass.
@@ -65,7 +68,8 @@ class DiagnosticReadDataByIdentifierClass:
         clarifying the validity of the accessPermission reference.
     :ivar max_did_to_read: This attribute represents the maximum number
         of allowed DIDs in a single instance of
-        DiagnosticReadDataByIdentifier.
+        DiagnosticReadDataByIdentifier for non-OBD DID requests (at
+        least one DID outside the OBD range of 0xF400-0xF8FF).
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

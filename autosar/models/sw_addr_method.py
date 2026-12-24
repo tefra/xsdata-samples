@@ -60,9 +60,12 @@ class SwAddrMethod:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -74,7 +77,12 @@ class SwAddrMethod:
         etc.)
     :ivar memory_allocation_keyword_policy: Enumeration to specify the
         name pattern of the Memory Allocation Keyword.
-    :ivar options:
+    :ivar options: This attribute introduces the ability to specify
+        further intended properties of the MemorySection in with the
+        related objects shall be placed. These properties are handled as
+        to be selected. The intended options are mentioned in the list.
+        In the Memory Mapping configuration, this option list is used to
+        determine an appropriate MemMapAddressingModeSet.
     :ivar section_initialization_policy: Specifies the expected
         initialization of the variables (inclusive those which are
         implementing VariableDataPrototypes). Therefore this is an
@@ -85,7 +93,7 @@ class SwAddrMethod:
         not defined it has the identical semantic as the attribute value
         "INIT"
     :ivar section_type: Defines the type of memory sections which can be
-        associated with this addresssing method.
+        associated with this addressing method.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -317,16 +325,6 @@ class SwAddrMethod:
 
     @dataclass(kw_only=True)
     class Options:
-        """
-        :ivar option: This attribute introduces the ability to specify
-            further intended properties of the MemorySection in with the
-            related objects shall be placed. These properties are
-            handled as to be selected. The intended options are
-            mentioned in the list. In the Memory Mapping configuration,
-            this option list is used to determine an appropriate
-            MemMapAddressingModeSet.
-        """
-
         option: list[Identifier] = field(
             default_factory=list,
             metadata={

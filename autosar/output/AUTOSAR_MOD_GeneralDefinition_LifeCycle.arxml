@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:ADMIN-DATA>
+    <ns0:LANGUAGE>EN</ns0:LANGUAGE>
+    <ns0:USED-LANGUAGES>
+      <ns0:L-10 L="EN" xml:space="default">English</ns0:L-10>
+    </ns0:USED-LANGUAGES>
+  </ns0:ADMIN-DATA>
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>GenDef</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>LifeCycleStateDefinitionGroups</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:LIFE-CYCLE-STATE-DEFINITION-GROUP>
+                  <ns0:SHORT-NAME>AutosarLifeCycleStates</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Life Cycle Definitions used in AUTOSAR Standards</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">This set represents the life cycle definitions used by AUTOSAR on M1 and M2 level. See also [TPS_GST_00051] respectively [TPS_GST_00064].</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:LC-STATES>
+                    <ns0:LIFE-CYCLE-STATE>
+                      <ns0:SHORT-NAME>valid</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">VALID</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This indicates that the related entity is a valid part of the document. This is the default.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:LIFE-CYCLE-STATE>
+                    <ns0:LIFE-CYCLE-STATE>
+                      <ns0:SHORT-NAME>draft</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">DRAFT</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This indicates that the related entity is introduced newly in the (meta) model but still experimental. This information is published but is subject to be changed without backward compatibility management.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:LIFE-CYCLE-STATE>
+                    <ns0:LIFE-CYCLE-STATE>
+                      <ns0:SHORT-NAME>candidate</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">CANDIDATE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This indicates that the entity was introduced by a concept result and is still not validated.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:LIFE-CYCLE-STATE>
+                    <ns0:LIFE-CYCLE-STATE>
+                      <ns0:SHORT-NAME>obsolete</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">OBSOLETE</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This indicates that the related entity is obsolete and kept in the (meta) model for compatibility reasons.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">If this life cycle state is set, the <ns0:TT TYPE="ARMetaClassRole">LifeCycleInfo.remark</ns0:TT> shall express the recommended alternative solution.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                    </ns0:LIFE-CYCLE-STATE>
+                    <ns0:LIFE-CYCLE-STATE>
+                      <ns0:SHORT-NAME>removed</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">REMOVED</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This indicates that the related entity is still in the (meta) model for whatever reason. It shall not be used and should not even appear in documents.</ns0:L-2>
+                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">An AUTOSAR release does not contain such elements. It is intended for AUTOSAR internal development. <ns0:BR/> Removed elements are not included in an .arxml delivery but can be referenced in a LifeCycleInformationSet by using the <ns0:TT TYPE="ARStereotype">atpUriDef</ns0:TT> attributes of type <ns0:TT TYPE="ARMetaClass">Referrable</ns0:TT>: <ns0:TT TYPE="ARMetaClassRole">LifeCycleInfo.lcObject</ns0:TT>, respectively <ns0:TT TYPE="ARMetaClassRole">LifeCycleInfo.useInstead</ns0:TT>.</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
+                    </ns0:LIFE-CYCLE-STATE>
+                  </ns0:LC-STATES>
+                </ns0:LIFE-CYCLE-STATE-DEFINITION-GROUP>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

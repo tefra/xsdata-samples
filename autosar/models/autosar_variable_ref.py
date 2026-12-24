@@ -25,14 +25,16 @@ class AutosarVariableRef:
 
     InterRunnableVariable, inputValue for curve) autosarVariable: * a
     variable provided via Port which is used as whole (e.g.
-    dataAccesspoints) * an element inside of a composite local variable
-    typed by ApplicationDatatype (e.g. inputValue for a curve) * an element
-    inside of a composite variable provided via Port and typed by
-    ApplicationDatatype (e.g. inputValue for a curve)
+    dataAccessPoints) * an element inside of a composite local variable
+    typed by [ARMetaClass{ApplicationDataType}] (e.g. inputValue for a
+    curve) * an element inside of a composite variable provided via
+    [ARMetaClass{PortPrototype}] and typed by
+    [ARMetaClass{ApplicationDataType}] (e.g. inputValue for a curve)
     autosarVariableInImplDatatype: * an element inside of a composite local
-    variable typed by ImplementationDatatype (e.g. nvramData mapping) * an
-    element inside of a composite variable provided via Port and typed by
-    ImplementationDatatype (e.g. inputValue for a curve).
+    variable typed by [ARMetaClass{ImplementationDataType}] (e.g. nvramData
+    mapping) * an element inside of a composite variable provided via Port
+    and typed by [ARMetaClass{ImplementationDataType}] (e.g. inputValue for
+    a curve).
 
     :ivar autosar_variable_in_impl_datatype: This is used if the target
         variable is inside of variableDataPrototype typed by an
@@ -44,7 +46,7 @@ class AutosarVariableRef:
         the instance refence here. Such an instance ref would not have a
         contextElement, since the current instance is the context. But
         the local instance is a special case which may provide further
-        optimization. Therefore an expclicit reference is provided for
+        optimization. Therefore an explicit reference is provided for
         this case.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

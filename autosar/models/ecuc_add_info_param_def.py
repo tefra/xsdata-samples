@@ -77,16 +77,15 @@ class EcucAddInfoParamDef:
         parameter definition shall be ignored.
     :ivar lower_multiplicity: The lower multiplicity of the specified
         element. 0: optional 1: at least one occurrence n: at least n
-        occurrences atpVariation: [RS_ECUC_00082]
+        occurrences
     :ivar upper_multiplicity: The upper multiplicity of the specified
         element. 0: no occurrence (used for VSMD) 1: at most one
         occurrence m: at most m occurrences If upperMultiplicity is set
-        than upperMultiplicityInfinite shall not be used. atpVariation:
-        [RS_ECUC_00082]
+        than upperMultiplicityInfinite shall not be used.
     :ivar upper_multiplicity_infinite: To express an infinite number of
         occurrences of this element this attribute has to be set to
         true. If upperMultiplicityInfinite is set than upperMultiplicity
-        shall not be used. atpVariation: [RS_ECUC_00082]
+        shall not be used.
     :ivar scope: Specifies the scope of this configuration element.
     :ivar configuration_class_affection: Specifies whether changes on
         this parameter have some affection on other parameters.

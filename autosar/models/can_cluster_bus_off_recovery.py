@@ -15,8 +15,8 @@ class CanClusterBusOffRecovery:
     bus off monitoring / recovery at system level.
 
     :ivar bor_counter_l_1_to_l_2: This threshold defines the count of
-        bus-offs until the bus-off recovery switches from level 1 (short
-        recovery time) to level 2 (long recovery time).
+        bus-offs after which the bus-off recovery switches from level 1
+        (short recovery time) to level 2 (long recovery time).
     :ivar bor_time_l_1: This attribute defines the duration of the bus-
         off recovery time in level 1 (short recovery time) in seconds.
     :ivar bor_time_l_2: This attribute defines the duration of the bus-

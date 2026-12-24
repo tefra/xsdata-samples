@@ -20,7 +20,7 @@ class BlueprintPolicySingle:
         BlueprintPolicy. For navigation over the model a subset of xpath
         expressions is used.
     :ivar blueprint_derivation_guide: This role offers the possibility
-        to give addtional information to the policy.
+        to give additional information to the policy.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

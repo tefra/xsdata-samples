@@ -11,6 +11,7 @@ from .admin_data import (
 from .category_string import CategoryString
 from .dds_event_deployment import DdsEventDeployment
 from .dds_field_deployment import DdsFieldDeployment
+from .dds_topic_access_rule_subtypes_enum import DdsTopicAccessRuleSubtypesEnum
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
@@ -59,7 +60,10 @@ class DdsServiceInterfaceDeployment:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar event_deployments: Middleware transport layer specific
         configuration settings for an Event that is defined in the
         ServiceInterface.
@@ -75,16 +79,22 @@ class DdsServiceInterfaceDeployment:
         with the Field.
     :ivar field_request_topic_name: Name of the DDS Request Topic
         associated with the Field.
+    :ivar field_topics_access_rule_ref: DDS Security access rule
+        applicable to the DDS Topics used for service interface field
+        access methods (Get, Set).
     :ivar method_reply_topic_name: Name of the DDS Reply Topic
         associated with the Method.
     :ivar method_request_topic_name: Name of the DDS Request Topic
         associated with the Method.
+    :ivar method_topics_access_rule_ref: DDS Security access rule
+        applicable to the DDS Topics used for service interface methods.
     :ivar service_interface_id: Unique Identifier that identifies the
         ServiceInterface in DDS. This Identifier is encoded in the
         USER_DATA QoS of the DomainParticipant associated with the
         Service Instance and its value is propagated by DDS Discovery
         messages.
-    :ivar transport_protocols:
+    :ivar transport_protocols: This attribute defines over which
+        Transport Layer Protocol(s) this Method is intended to be sent.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -246,6 +256,16 @@ class DdsServiceInterfaceDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    field_topics_access_rule_ref: (
+        DdsServiceInterfaceDeployment.FieldTopicsAccessRuleRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "FIELD-TOPICS-ACCESS-RULE-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     method_reply_topic_name: String | None = field(
         default=None,
         metadata={
@@ -258,6 +278,16 @@ class DdsServiceInterfaceDeployment:
         default=None,
         metadata={
             "name": "METHOD-REQUEST-TOPIC-NAME",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    method_topics_access_rule_ref: (
+        DdsServiceInterfaceDeployment.MethodTopicsAccessRuleRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "METHOD-TOPICS-ACCESS-RULE-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -414,13 +444,25 @@ class DdsServiceInterfaceDeployment:
         )
 
     @dataclass(kw_only=True)
-    class TransportProtocols:
-        """
-        :ivar transport_protocol: This attribute defines over which
-            Transport Layer Protocol(s) this Method is intended to be
-            sent.
-        """
+    class FieldTopicsAccessRuleRef(Ref):
+        dest: DdsTopicAccessRuleSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
 
+    @dataclass(kw_only=True)
+    class MethodTopicsAccessRuleRef(Ref):
+        dest: DdsTopicAccessRuleSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class TransportProtocols:
         transport_protocol: list[String] = field(
             default_factory=list,
             metadata={

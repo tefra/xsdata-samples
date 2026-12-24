@@ -21,7 +21,8 @@ class Ipv6Configuration:
         is available, it overwrites the IP address previously assigned
         by an assignment method with a lower priority.
     :ivar default_router: IP address of the default router.
-    :ivar dns_server_addresses:
+    :ivar dns_server_addresses: IP addresses of pre configured DNS
+        servers.
     :ivar enable_anycast: This attribute is used to enable anycast
         addressing (i.e. to one of multiple receivers).
     :ivar hop_count: The distance between two hosts. The hop count n
@@ -141,11 +142,6 @@ class Ipv6Configuration:
 
     @dataclass(kw_only=True)
     class DnsServerAddresses:
-        """
-        :ivar dns_server_address: IP addresses of pre configured DNS
-            servers.
-        """
-
         dns_server_address: list[Ip6AddressString] = field(
             default_factory=list,
             metadata={

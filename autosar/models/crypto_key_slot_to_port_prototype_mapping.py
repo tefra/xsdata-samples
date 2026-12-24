@@ -8,15 +8,16 @@ from .admin_data import (
     DocumentationBlock,
     VariationPoint,
 )
+from .boolean import Boolean
 from .category_string import CategoryString
 from .crypto_key_slot_subtypes_enum import CryptoKeySlotSubtypesEnum
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
-from .port_prototype_in_executable_instance_ref import (
-    PortPrototypeInExecutableInstanceRef,
-)
 from .process_subtypes_enum import ProcessSubtypesEnum
+from .r_port_prototype_in_executable_instance_ref import (
+    RPortPrototypeInExecutableInstanceRef,
+)
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 
@@ -27,8 +28,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class CryptoKeySlotToPortPrototypeMapping:
     """
     This meta-class represents the ability to define a mapping between a
-    CryptoKeySlot on deployment level to a given PortPrototype that is
-    typed by a CryptoKeySlotInterface.
+    CryptoKeySlot on target-configuration level to a given PortPrototype
+    that is typed by a CryptoKeySlotInterface.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -56,7 +57,23 @@ class CryptoKeySlotToPortPrototypeMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar allow_plain_text_export: This attribute describes whether the
+        key slot content is allowed to be exported in plaintext format
+        or not by the application referenced in the role process.
+        Plaintext export is only possible if supported by the
+        cryptographic module and by the CryptoProvider implementation
+        and if the key has been generated/imported with the
+        keySlot.keySlotContentAllowedUsage.allowedKeyslotUsage set to
+        exportable.
+    :ivar allow_plain_text_import: This attribute describes whether the
+        key slot content is allowed to be imported in plaintext format
+        or not by the application referenced in the role process.
+        Plaintext import is only possible if supported by the
+        cryptographic module and by the CryptoProvider implementation.
     :ivar key_slot_ref: This reference represents the mapped
         CryptoKeySlot.
     :ivar port_prototype_iref: This reference represents the mapped
@@ -170,6 +187,22 @@ class CryptoKeySlotToPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    allow_plain_text_export: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "ALLOW-PLAIN-TEXT-EXPORT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    allow_plain_text_import: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "ALLOW-PLAIN-TEXT-IMPORT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     key_slot_ref: CryptoKeySlotToPortPrototypeMapping.KeySlotRef | None = (
         field(
             default=None,
@@ -180,7 +213,7 @@ class CryptoKeySlotToPortPrototypeMapping:
             },
         )
     )
-    port_prototype_iref: PortPrototypeInExecutableInstanceRef | None = field(
+    port_prototype_iref: RPortPrototypeInExecutableInstanceRef | None = field(
         default=None,
         metadata={
             "name": "PORT-PROTOTYPE-IREF",

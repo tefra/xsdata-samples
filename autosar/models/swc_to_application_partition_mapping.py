@@ -65,7 +65,11 @@ class SwcToApplicationPartitionMapping:
         INSIDE the Composition to another ApplicationPartition the inner
         mapping overrides the outer mapping.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        CpSoftwareClusterMappingSet.swcToApplicationPartitionMapping
+        Applicable for: SystemMapping.swcToApplicationPartitionMapping
+        Not Applicable for:
+        SwComponentMappingConstraints.swcToApplicationPartitionMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

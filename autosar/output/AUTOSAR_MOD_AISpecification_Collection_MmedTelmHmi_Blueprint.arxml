@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:LONG-NAME>
+        <ns0:L-4 L="EN">AUTOSAR</ns0:L-4>
+      </ns0:LONG-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>AISpecification</ns0:SHORT-NAME>
+          <ns0:LONG-NAME>
+            <ns0:L-4 L="EN">AISpecification</ns0:L-4>
+          </ns0:LONG-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Collections_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:REFERENCE-BASES>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>PortPrototypeBlueprints</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/PortPrototypeBlueprints_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>ApplicationDataTypes</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/ApplicationDataTypes_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>ARKeywordSet</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/KeywordSets_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>Collections_Blueprint</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/Collections_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>PortInterfaces_Blueprint</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/PortInterfaces_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+              </ns0:REFERENCE-BASES>
+              <ns0:ELEMENTS>
+                <ns0:COLLECTION>
+                  <ns0:SHORT-NAME>MmedTelmHmiRefAll</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>SET</ns0:CATEGORY>
+                  <ns0:AUTO-COLLECT>REF-ALL</ns0:AUTO-COLLECT>
+                  <ns0:ELEMENT-ROLE>PART_OF_SUBSET</ns0:ELEMENT-ROLE>
+                  <ns0:ELEMENT-REFS>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TankFlapHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">BackliteWinHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">LidReFromHmiInt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">LidReFromHmiExt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">GlvBoxHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">EmgyLockg</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TintgAutReq</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfDrvrSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfSeatRowFirstMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfPassSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfSeatRowSecLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfSeatRowSecMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfSeatRowSecRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfSeatRowThrdLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfSeatRowThrdMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfSeatRowThrdRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReByDrvrSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReBySeatRowFirstMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReByPassSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReBySeatRowSecLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReBySeatRowSecMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReBySeatRowSecRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReBySeatRowThrdLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReBySeatRowThrdMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReBySeatRowThrdRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfDrvrSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfSeatRowFirstMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfPassSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfSeatRowSecLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfSeatRowSecMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfSeatRowSecRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfSeatRowThrdLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfSeatRowThrdMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfSeatRowThrdRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfDrvrSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfSeatRowFirstMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfPassSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfSeatRowSecLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfSeatRowSecMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfSeatRowSecRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfSeatRowThrdLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfSeatRowThrdMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfSeatRowThrdRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrMovmtManFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToStoreProf0FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToRestoreProf0FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToStoreProf1FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToRestoreProf1FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToStoreProf2FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToRestoreProf2FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToStoreProf3FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToRestoreProf3FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DshbBri</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">NightPanActv</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">ActvtWipgAutFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WshngFrntFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WipgFrntFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">HdlampWshngFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WipgSpdIntlFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WshngReFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WipgReFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WiprPosnReqFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">HtlModSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TintgAutSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfDrvrSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfSeatRowFirstMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfPassSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfSeatRowSecLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfSeatRowSecMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfSeatRowSecRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfSeatRowThrdLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfSeatRowThrdMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfSeatRowThrdRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SteerTqSuppsnBascSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SteerAgSuppsnBascSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WhlSteerReBascSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">ActvSuspSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SwilSprgSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DamprSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">StabrSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">BodyLvlMod</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">ActrBodyLvlSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">BodyLvlCtrl</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispRainSnsrActv</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">BtnSimple</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">BtnMplSt4</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">BtnMplSt8</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">BtnMplSt256</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TogSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">OutpMplSt4</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">OutpMplSt8</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">OutpMplSt256</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">KnobRotyBndlsStep7</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">KnobRotyBndlsStep15</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SprgCtrlTunActvReq</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockAck</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockReq</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfDrvr</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfRowFirstMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfPass</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfRowSecLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfRowSecMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfRowSecRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfRowThrdLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfRowThrdMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfRowThrdRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SeatBltRmnAcoustWarnReq</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfDrvr</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfOccptAtRowFirstMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfPass</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfOccptAtRowSecLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfOccptAtRowSecMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfOccptAtRowSecRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfOccptAtRowThrdLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfOccptAtRowThrdMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfOccptAtRowThrdRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SeatBltRmnOpticWarnReq</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SetSpdInc</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SetSpdDec</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">VehSpdDispd</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AccVehDetdIndcn</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">CrsCtrlCtrlActv</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AccCtrlActv</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">CrsCtrlActv</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AccActv</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonRstReq</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePThdPerAxle</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonAcptOfWhlNewReq</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MonrPReqForTirePMon</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MonrPTarReqForTirePMon</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonWarnIndcn</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonWarnIndcnPerWhl</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonRstAckd</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonCalStIndcnPerWhl</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonIndcnOfWhlNewRcnd</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WhlSpdWarnIndcn</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMeasdPerWhl</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TireTMeasdPerWhl</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePThdPerAxleIndcn</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SeatBltRmnLdnCtrlAcoustWarn</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SeatBltRmnFrqCtrlAcoustWarn</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">CrsCtrlAndAccSetTiGapInc</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">CrsCtrlAndAccSetTiGapDec</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">CrsCtrlAndAccSwtStEngd</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SetSpdIndcn</ns0:ELEMENT-REF>
+                  </ns0:ELEMENT-REFS>
+                </ns0:COLLECTION>
+                <ns0:COLLECTION>
+                  <ns0:SHORT-NAME>MmedTelmHmi</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>SET</ns0:CATEGORY>
+                  <ns0:AUTO-COLLECT>REF-NONE</ns0:AUTO-COLLECT>
+                  <ns0:ELEMENT-ROLE>PART_OF_SUBSET</ns0:ELEMENT-ROLE>
+                  <ns0:ELEMENT-REFS>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AccActv</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AccCtrlActv</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">AccCtrlActv1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">AccVehDetd1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AccVehDetdIndcn</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReByDrvrSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReByPassSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReBySeatRowFirstMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReBySeatRowSecLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReBySeatRowSecMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReBySeatRowSecRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReBySeatRowThrdLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReBySeatRowThrdMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">AcsOfSeatReBySeatRowThrdRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">ActrBodyLvlSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">ActrBodyLvlSt1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">ActvSuspSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">ActvSuspSt1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">ActvtWipgAutFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">ActvtWipgAutReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">BackliteWinHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">BodyLvlCtrl</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">BodyLvlCtrl1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">BodyLvlMod</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">BodyLvlMod1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">BriReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">BtnMplSt256</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">BtnMplSt256</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">BtnMplSt4</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">BtnMplSt4</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">BtnMplSt8</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">BtnMplSt8</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">BtnSimple</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">BtnSimple1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">CrsCtrlActv</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">CrsCtrlActv1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">CrsCtrlAndAccSetTiGapDec</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">CrsCtrlAndAccSetTiGapInc</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">CrsCtrlAndAccSwtStEngd</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">CrsCtrlAndAccSwtStEngd1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">CrsCtrlCtrlActv</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">CrsCtrlCtrlActv1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DamprSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">DamprSt1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockAck</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">DispBltLockAck1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockReq</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">DispBltLockReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">DispBltLockSt1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfDrvr</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfPass</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfRowFirstMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfRowSecLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfRowSecMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfRowSecRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfRowThrdLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfRowThrdMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBltLockStOfRowThrdRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfDrvr</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">DispBucdStOfOccpt1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfOccptAtRowFirstMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfOccptAtRowSecLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfOccptAtRowSecMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfOccptAtRowSecRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfOccptAtRowThrdLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfOccptAtRowThrdMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfOccptAtRowThrdRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispBucdStOfPass</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">DispRainSnsr1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DispRainSnsrActv</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">DshbBri</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">EmgyLockg</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">EntryReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">GlvBoxHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">HdlampWshngFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">HtlModSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">HtlModSt1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">KnobRotyBndlsStep15</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">KnobRotyBndlsStep15</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">KnobRotyBndlsStep7</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">KnobRotyBndlsStep7</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">LidReFromHmiExt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">LidReFromHmiInt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">LockUnlckReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">LtchRelsReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfDrvrSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfPassSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfSeatRowFirstMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfSeatRowSecLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfSeatRowSecMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfSeatRowSecRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfSeatRowThrdLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfSeatRowThrdMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgAdjOfSeatRowThrdRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">MassgAdjReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">MassgAdjSt1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfDrvrSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfPassSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfSeatRowFirstMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfSeatRowSecLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfSeatRowSecMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfSeatRowSecRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfSeatRowThrdLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfSeatRowThrdMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MassgStOfSeatRowThrdRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToRestoreProf0FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToRestoreProf1FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToRestoreProf2FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToRestoreProf3FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToStoreProf0FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToStoreProf1FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToStoreProf2FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrAdjAutToStoreProf3FromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MirrMovmtManFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">MirrPanAdjAutReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MonrPReqForTirePMon</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">MonrPReqForTirePMon1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">MonrPTarReqForTirePMon</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">MonrPTarReqForTirePMon1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">NightPanActv</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">NightPanReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">OutpMplSt256</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">OutpMplSt256</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">OutpMplSt4</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">OutpMplSt4</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">OutpMplSt8</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">OutpMplSt8</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfDrvrSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfPassSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfSeatRowFirstMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfSeatRowSecLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfSeatRowSecMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfSeatRowSecRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfSeatRowThrdLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfSeatRowThrdMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjAutOfSeatRowThrdRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfDrvrSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfPassSeat</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfSeatRowFirstMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfSeatRowSecLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfSeatRowSecMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfSeatRowSecRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfSeatRowThrdLe</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfSeatRowThrdMid</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">PanAdjManOfSeatRowThrdRi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">PanAdjmtManReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">SeatAdjAut1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">SeatAdjMan1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SeatBltRmnAcoustWarnReq</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">SeatBltRmnAcoustWarnReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SeatBltRmnFrqCtrlAcoustWarn</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">SeatBltRmnFrqCtrlAcoustWarn1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SeatBltRmnLdnCtrlAcoustWarn</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">SeatBltRmnLdnCtrlAcoustWarn1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SeatBltRmnOpticWarnReq</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">SeatBltRmnOpticWarnReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SetSpdDec</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">SetSpdDec1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SetSpdInc</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">SetSpdInc1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SetSpdIndcn</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">SetSpdIndcn1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SprgCtrlTunActvReq</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">SprgCtrlTunActvReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">StabrSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">StabrSt1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SteerAgSuppsnBascSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">SteerSt1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SteerTqSuppsnBascSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">SwilSprgSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">SwilSprgSt1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TankFlapHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TiGapDec1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TiGapInc1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TintgAutReq</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TintgAutReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TintgAutSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TintgAutSt1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMeasdPerWhl</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TirePMeasdPerWhl1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonAcptOfWhlNewReq</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TirePMonAcptOfWhlNewReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonCalStIndcnPerWhl</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TirePMonCalStIndcnPerWhl1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonIndcnOfWhlNewRcnd</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TirePMonIndcnOfWhlNewRcnd1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonRstAckd</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TirePMonRstAckd1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonRstReq</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TirePMonRstReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TirePMonSt1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonWarnIndcn</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TirePMonWarnIndcn1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePMonWarnIndcnPerWhl</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TirePMonWarnIndcnPerWhl1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePThdPerAxle</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TirePThdPerAxle1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TirePThdPerAxleIndcn</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TireTMeasdPerWhl</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TireTMeasdPerWhl1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TogReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">TogSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">TogSt1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">VehSpdDispd</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">VehSpdDispd1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WhlSpdWarnIndcn</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">WhlSpdWarnIndcn1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WhlSteerReBascSt</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WipgFrntFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WipgReFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">WipgReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WipgSpdIntlFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">WipgSpdIntlReq1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">WiprPosnCmd1</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WiprPosnReqFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WshngFrntFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortPrototypeBlueprints" DEST="PORT-PROTOTYPE-BLUEPRINT">WshngReFromHmi</ns0:ELEMENT-REF>
+                    <ns0:ELEMENT-REF BASE="PortInterfaces_Blueprint" DEST="SENDER-RECEIVER-INTERFACE">WshngReq1</ns0:ELEMENT-REF>
+                  </ns0:ELEMENT-REFS>
+                </ns0:COLLECTION>
+                <ns0:COLLECTION>
+                  <ns0:SHORT-NAME>MmedTelmHmiRefAllToMmedTelmHmi</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>RELATION</ns0:CATEGORY>
+                  <ns0:ELEMENT-ROLE>AUTO_COLLECTED_FROM</ns0:ELEMENT-ROLE>
+                  <ns0:ELEMENT-REFS>
+                    <ns0:ELEMENT-REF BASE="Collections_Blueprint" DEST="COLLECTION">MmedTelmHmi</ns0:ELEMENT-REF>
+                  </ns0:ELEMENT-REFS>
+                  <ns0:SOURCE-ELEMENT-REFS>
+                    <ns0:SOURCE-ELEMENT-REF BASE="Collections_Blueprint" DEST="COLLECTION">MmedTelmHmiRefAll</ns0:SOURCE-ELEMENT-REF>
+                  </ns0:SOURCE-ELEMENT-REFS>
+                </ns0:COLLECTION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

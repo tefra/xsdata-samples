@@ -6,15 +6,19 @@ from .admin_data import (
     AdminData,
     Annotation,
     DocumentationBlock,
+    VariationPoint,
 )
 from .category_string import CategoryString
+from .crypto_service_primitive_subtypes_enum import (
+    CryptoServicePrimitiveSubtypesEnum,
+)
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .positive_integer import PositiveInteger
+from .ref import Ref
 from .sec_oc_job_requirement import SecOcJobRequirement
 from .short_name_fragment import ShortNameFragment
-from .string import String
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -49,17 +53,31 @@ class SecOcSecureComProps:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar auth_algorithm: This attribute defines the authentication
-        algorithm used for MAC generation and verification.
+    :ivar variation_point: This element was generated/modified due to an
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar auth_info_tx_length: This attribute defines the length in bits
         of the authentication code to be included in the payload of the
         authenticated Message.
+    :ivar authentication_build_attempts: This attribute defines the
+        additional number of authentication build attempts that are to
+        be carried out when the generation of the authentication
+        information failed for a given message. If zero is set then only
+        one authentication attempt is done.
+    :ivar authentication_ref: This reference defines the authentication
+        algorithm used for MAC generation and verification.
+    :ivar authentication_verify_attempts: This attribute defines the
+        additional number of authentication attempts that are to be
+        carried out when the generation of the authentication
+        information failed for a given message. If zero is set than only
+        one authentication attempt is done.
     :ivar freshness_value_length: This attribute defines the complete
         length in bits of the Freshness Value.
     :ivar freshness_value_tx_length: This attribute defines the length
         in bits of the Freshness Value to be included in the payload of
-        the secured message. In other words this attribute defines the
-        length of the authenticated Message.
+        the secured message.
     :ivar job_requirements: Collection of cryptographic job
         requirements.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -159,10 +177,10 @@ class SecOcSecureComProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    auth_algorithm: String | None = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
-            "name": "AUTH-ALGORITHM",
+            "name": "VARIATION-POINT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -171,6 +189,30 @@ class SecOcSecureComProps:
         default=None,
         metadata={
             "name": "AUTH-INFO-TX-LENGTH",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    authentication_build_attempts: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "AUTHENTICATION-BUILD-ATTEMPTS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    authentication_ref: SecOcSecureComProps.AuthenticationRef | None = field(
+        default=None,
+        metadata={
+            "name": "AUTHENTICATION-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    authentication_verify_attempts: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "AUTHENTICATION-VERIFY-ATTEMPTS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -242,6 +284,15 @@ class SecOcSecureComProps:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+
+    @dataclass(kw_only=True)
+    class AuthenticationRef(Ref):
+        dest: CryptoServicePrimitiveSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
 
     @dataclass(kw_only=True)

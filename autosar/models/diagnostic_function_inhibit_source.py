@@ -56,7 +56,7 @@ class DiagnosticFunctionInhibitSource:
         design notes.
     :ivar event_group_ref: This represents the event group applicable
         for the referencing inhibition source.
-    :ivar event_ref: This represents the alias event appllicable for the
+    :ivar event_ref: This represents the alias event applicable for the
         referencing inhibition source.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

@@ -72,7 +72,8 @@ class BswModeSwitchEvent:
         disabled.
     :ivar starts_on_event_ref: The entity which is started by the event.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswInternalBehavior.event
     :ivar activation: Kind of activation w.r.t. to the referred mode.
     :ivar mode_irefs: Reference to one or two Modes that initiate the
         Mode Switch Event.

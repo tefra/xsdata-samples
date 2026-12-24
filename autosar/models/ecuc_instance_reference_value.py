@@ -7,6 +7,7 @@ from .admin_data import (
     VariationPoint,
 )
 from .any_instance_ref import AnyInstanceRef
+from .boolean import Boolean
 from .ecuc_abstract_reference_def_subtypes_enum import (
     EcucAbstractReferenceDefSubtypesEnum,
 )
@@ -21,8 +22,8 @@ class EcucInstanceReferenceValue:
     """
     InstanceReference representation in the ECU Configuration.
 
-    :ivar index: Used to support the specification of ordering of
-        parameter values.
+    :ivar index: Used to support the creation of collections where the
+        order has a semantic relevance.
     :ivar definition_ref: Reference to the definition of this
         EcucAbstractReferenceValue subclasses in the ECU Configuration
         Parameter Definition.
@@ -30,10 +31,21 @@ class EcucInstanceReferenceValue:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar is_auto_value: If withAuto is set to "true" for this parameter
+        definition the isAutoValue can be set to "true". If isAutoValue
+        is set to "true" the actual value will not be considered during
+        ECU Configuration but will be (re-)calculated by the code
+        generator and stored in the value attribute afterwards. These
+        implicit updated values might require a re-generation of other
+        modules which reference these values. If isAutoValue is not
+        present the default is "false".
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        EcucContainerValue.referenceValue
     :ivar value_iref: InstanceReference representation in the ECU
-        Configuration.
+        Configuration. This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -69,6 +81,14 @@ class EcucInstanceReferenceValue:
         default=None,
         metadata={
             "name": "ANNOTATIONS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    is_auto_value: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "IS-AUTO-VALUE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

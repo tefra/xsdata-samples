@@ -9,27 +9,18 @@ from .admin_data import (
 )
 from .boolean import Boolean
 from .category_string import CategoryString
-from .dlt_log_channel_design_subtypes_enum import (
-    DltLogChannelDesignSubtypesEnum,
-)
+from .dlt_context_subtypes_enum import DltContextSubtypesEnum
+from .dlt_default_trace_state_enum import DltDefaultTraceStateEnum
 from .dlt_message_subtypes_enum import DltMessageSubtypesEnum
 from .identifier import Identifier
 from .log_trace_default_log_level_enum import LogTraceDefaultLogLevelEnum
-from .log_trace_log_mode_enum import LogTraceLogModeEnum
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .pdu_triggering_subtypes_enum import PduTriggeringSubtypesEnum
-from .platform_module_ethernet_endpoint_configuration_subtypes_enum import (
-    PlatformModuleEthernetEndpointConfigurationSubtypesEnum,
-)
 from .positive_integer import PositiveInteger
 from .ref import Ref
-from .service_instance_to_port_prototype_mapping_subtypes_enum import (
-    ServiceInstanceToPortPrototypeMappingSubtypesEnum,
-)
 from .short_name_fragment import ShortNameFragment
 from .string import String
-from .uri_string import UriString
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -66,6 +57,10 @@ class DltLogChannel:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar application_context_refs: Reference to the Swc that produces
+        the log or trace message. Please note that this reference shall
+        not be set in case that the Bsw module produces the associated
+        log or trace messages.
     :ivar application_description: This attribute can be used to
         describe the applicationId that is used in the log and trace
         message in more detail.
@@ -78,29 +73,22 @@ class DltLogChannel:
         messages produced by a SW-C/BSW modules to distinguish
         functionality (representing e.g. a library of the adaptive
         foundation linked into the application).
-    :ivar dlt_log_channel_design_ref: This reference represents the
-        identification of the design-time representation for the
-        DltLogChannel that owns the reference.
+    :ivar default_trace_state: This attributes defines the default trace
+        status.
     :ivar dlt_message_refs: Reference to DltMessages that can be
         transported over the DltLogChannel in the DltPdu.
-    :ivar endpoint_configuration_ref: Network configuration (Protocol,
-        Port, IP Address) for transmission of  dlt messages on a
-        specific VLAN.
-    :ivar log_trace_default_log_level: This attribute allows to set the
-        initial log reporting level for a logTraceProcessId
-        (ApplicationId).
-    :ivar log_trace_file_path: This attribute defines the destination
-        file to which the logging information is passed.
-    :ivar log_trace_log_modes:
+    :ivar log_channel_id: This attribute identifies the Channel for
+        usage within the Log And Trace protocol.
+    :ivar log_trace_default_log_threshold: This attribute allows to set
+        a log level Threshold for Log Level filtering.
     :ivar non_verbose_mode: This attribute defines whether this channel
         supports non-Verbose Dlt messages. If disabled only verbose mode
         messages  shall be used.
     :ivar rx_pdu_triggering_ref: Reference to DltPdu that is received by
         the DltLogChannel
-    :ivar service_instance_to_port_prototype_mapping_ref: Optional
-        reference to a PortPrototype of the monitored Application in
-        case that the communication over this port is monitored and
-        defines the ContextId.
+    :ivar segmentation_supported: If enabled, segmentation will be used
+        if a DLT message is larger than Pdu.length referenced via
+        DltLogChannel.txPduTriggering.
     :ivar session_id: This attribute allows distinguishing log/trace
         messages from different instances of the same SW-C. It is
         required if sessionIdSupport of the aggregating DltConfig is
@@ -202,6 +190,16 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    application_context_refs: DltLogChannel.ApplicationContextRefs | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "APPLICATION-CONTEXT-REFS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+    )
     application_description: String | None = field(
         default=None,
         metadata={
@@ -234,15 +232,13 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dlt_log_channel_design_ref: DltLogChannel.DltLogChannelDesignRef | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "DLT-LOG-CHANNEL-DESIGN-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
+    default_trace_state: DltDefaultTraceStateEnum | None = field(
+        default=None,
+        metadata={
+            "name": "DEFAULT-TRACE-STATE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
     )
     dlt_message_refs: DltLogChannel.DltMessageRefs | None = field(
         default=None,
@@ -252,39 +248,23 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    endpoint_configuration_ref: (
-        DltLogChannel.EndpointConfigurationRef | None
-    ) = field(
+    log_channel_id: String | None = field(
         default=None,
         metadata={
-            "name": "ENDPOINT-CONFIGURATION-REF",
+            "name": "LOG-CHANNEL-ID",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    log_trace_default_log_level: LogTraceDefaultLogLevelEnum | None = field(
-        default=None,
-        metadata={
-            "name": "LOG-TRACE-DEFAULT-LOG-LEVEL",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    log_trace_file_path: UriString | None = field(
-        default=None,
-        metadata={
-            "name": "LOG-TRACE-FILE-PATH",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    log_trace_log_modes: DltLogChannel.LogTraceLogModes | None = field(
-        default=None,
-        metadata={
-            "name": "LOG-TRACE-LOG-MODES",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
+    log_trace_default_log_threshold: LogTraceDefaultLogLevelEnum | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "LOG-TRACE-DEFAULT-LOG-THRESHOLD",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
     )
     non_verbose_mode: Boolean | None = field(
         default=None,
@@ -302,12 +282,10 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_instance_to_port_prototype_mapping_ref: (
-        DltLogChannel.ServiceInstanceToPortPrototypeMappingRef | None
-    ) = field(
+    segmentation_supported: Boolean | None = field(
         default=None,
         metadata={
-            "name": "SERVICE-INSTANCE-TO-PORT-PROTOTYPE-MAPPING-REF",
+            "name": "SEGMENTATION-SUPPORTED",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -374,13 +352,26 @@ class DltLogChannel:
         )
 
     @dataclass(kw_only=True)
-    class DltLogChannelDesignRef(Ref):
-        dest: DltLogChannelDesignSubtypesEnum = field(
+    class ApplicationContextRefs:
+        application_context_ref: list[
+            DltLogChannel.ApplicationContextRefs.ApplicationContextRef
+        ] = field(
+            default_factory=list,
             metadata={
-                "name": "DEST",
-                "type": "Attribute",
-            }
+                "name": "APPLICATION-CONTEXT-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
         )
+
+        @dataclass(kw_only=True)
+        class ApplicationContextRef(Ref):
+            dest: DltContextSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
 
     @dataclass(kw_only=True)
     class DltMessageRefs:
@@ -405,42 +396,8 @@ class DltLogChannel:
             )
 
     @dataclass(kw_only=True)
-    class EndpointConfigurationRef(Ref):
-        dest: PlatformModuleEthernetEndpointConfigurationSubtypesEnum = field(
-            metadata={
-                "name": "DEST",
-                "type": "Attribute",
-            }
-        )
-
-    @dataclass(kw_only=True)
-    class LogTraceLogModes:
-        """
-        :ivar log_trace_log_mode: This attribute defines the destination
-            of log messages provided by the process.
-        """
-
-        log_trace_log_mode: list[LogTraceLogModeEnum] = field(
-            default_factory=list,
-            metadata={
-                "name": "LOG-TRACE-LOG-MODE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-
-    @dataclass(kw_only=True)
     class RxPduTriggeringRef(Ref):
         dest: PduTriggeringSubtypesEnum = field(
-            metadata={
-                "name": "DEST",
-                "type": "Attribute",
-            }
-        )
-
-    @dataclass(kw_only=True)
-    class ServiceInstanceToPortPrototypeMappingRef(Ref):
-        dest: ServiceInstanceToPortPrototypeMappingSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

@@ -9,6 +9,7 @@ from .admin_data import (
 )
 from .category_string import CategoryString
 from .crypto_certificate import CryptoCertificate
+from .crypto_certificate_group import CryptoCertificateGroup
 from .crypto_certificate_to_crypto_key_slot_mapping import (
     CryptoCertificateToCryptoKeySlotMapping,
 )
@@ -57,6 +58,8 @@ class CryptoModuleInstantiation:
         CryptoStack.
     :ivar crypto_certificates: List of CryptoCertificates managed in the
         CryptoStack
+    :ivar crypto_certificate_groups: List of CryptoCertificateGroups
+        managed in the CryptoStack.
     :ivar crypto_providers: List of CryptoProviders provided by the
         CryptoStack
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -176,6 +179,16 @@ class CryptoModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    crypto_certificate_groups: (
+        CryptoModuleInstantiation.CryptoCertificateGroups | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "CRYPTO-CERTIFICATE-GROUPS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     crypto_providers: CryptoModuleInstantiation.CryptoProviders | None = field(
         default=None,
         metadata={
@@ -248,6 +261,17 @@ class CryptoModuleInstantiation:
             default_factory=list,
             metadata={
                 "name": "CRYPTO-CERTIFICATE",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class CryptoCertificateGroups:
+        crypto_certificate_group: list[CryptoCertificateGroup] = field(
+            default_factory=list,
+            metadata={
+                "name": "CRYPTO-CERTIFICATE-GROUP",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

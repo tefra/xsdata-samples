@@ -54,15 +54,16 @@ class RptComponent:
     :ivar mc_data_assignments: Reference to related McDataElement
         describing the implementation of "RP global buffer", "RP global
         measurement buffer", "RP enabler flag" and the "RP runnable
-        disabler flag".
+        disabler flag". This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar rp_impl_policy: Describes the implemented code preparation for
         rapid prototyping at data accesses.
     :ivar rpt_executable_entitys: ExecutableEntity instance which can be
-        bypassed. The upper multiplicity of this role has been increased
-        to * due to resolving an atpVariation stereotype. The previous
-        value was -1.
+        bypassed.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        RptSupportData.rptComponent
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

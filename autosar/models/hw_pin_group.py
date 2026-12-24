@@ -64,13 +64,12 @@ class HwPinGroup:
     :ivar hw_category_refs: One of the associations representing one
         particular category of the hardware entity.
     :ivar hw_attribute_values: This aggregation represents a particular
-        hardware attribute value. The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        hardware attribute value.
     :ivar hw_pin_group_content: This aggregation describes the contained
         pins/pin groups.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: HwElement.hwPinGroup
+        Applicable for: HwPinGroupContent.hwPinGroup
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

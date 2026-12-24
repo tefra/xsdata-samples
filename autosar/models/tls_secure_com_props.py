@@ -6,6 +6,7 @@ from .admin_data import (
     AdminData,
     Annotation,
     DocumentationBlock,
+    VariationPoint,
 )
 from .category_string import CategoryString
 from .crypto_service_primitive_subtypes_enum import (
@@ -51,8 +52,13 @@ class TlsSecureComProps:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar variation_point: This element was generated/modified due to an
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar key_exchange_refs: This reference identifies the shared (i.e.
-        applicable for each of the aggreated cipher suites) crypto
+        applicable for each of the aggregated cipher suites) crypto
         service primitive for the execution of key exchange during the
         handshake phase.
     :ivar tls_cipher_suites: Collection of  supported cipher suites that
@@ -149,6 +155,14 @@ class TlsSecureComProps:
         default=None,
         metadata={
             "name": "ANNOTATIONS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    variation_point: VariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "VARIATION-POINT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

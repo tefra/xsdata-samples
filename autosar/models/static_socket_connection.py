@@ -18,6 +18,7 @@ from .so_con_i_pdu_identifier_ref_conditional import (
 )
 from .socket_address_ref_conditional import SocketAddressRefConditional
 from .tcp_role_enum import TcpRoleEnum
+from .time_value import TimeValue
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -59,11 +60,16 @@ class StaticSocketConnection:
     :ivar remote_addresss: RemoteAddress of the static SocketConnection.
         This property was modified due to atpVariation
         (DirectedAssociationPattern).
+    :ivar tcp_connect_timeout: Specifies the time in seconds how long
+        TCP connect attempts are repeated to reach SOAD_SOCON_ONLINE.
+        This attribute is restricted to socket connection groups which
+        are initiating a TCP connection and are under control of SoAd.
     :ivar tcp_role: Defines whether the local Address (that is
         aggregating the StaticSocketConnection) does a listen or a
         connect.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SocketAddress.staticSocketConnection
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -173,6 +179,14 @@ class StaticSocketConnection:
         default=None,
         metadata={
             "name": "REMOTE-ADDRESSS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    tcp_connect_timeout: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "TCP-CONNECT-TIMEOUT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

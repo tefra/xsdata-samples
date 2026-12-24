@@ -78,16 +78,15 @@ class EcucBooleanParamDef:
         parameter definition shall be ignored.
     :ivar lower_multiplicity: The lower multiplicity of the specified
         element. 0: optional 1: at least one occurrence n: at least n
-        occurrences atpVariation: [RS_ECUC_00082]
+        occurrences
     :ivar upper_multiplicity: The upper multiplicity of the specified
         element. 0: no occurrence (used for VSMD) 1: at most one
         occurrence m: at most m occurrences If upperMultiplicity is set
-        than upperMultiplicityInfinite shall not be used. atpVariation:
-        [RS_ECUC_00082]
+        than upperMultiplicityInfinite shall not be used.
     :ivar upper_multiplicity_infinite: To express an infinite number of
         occurrences of this element this attribute has to be set to
         true. If upperMultiplicityInfinite is set than upperMultiplicity
-        shall not be used. atpVariation: [RS_ECUC_00082]
+        shall not be used.
     :ivar scope: Specifies the scope of this configuration element.
     :ivar configuration_class_affection: Specifies whether changes on
         this parameter have some affection on other parameters.
@@ -145,7 +144,7 @@ class EcucBooleanParamDef:
         the "isAutoValue" attribute of the respective parameter to
         "true". If withAuto is not present the default is "false".
     :ivar default_value: Default value of the boolean configuration
-        parameter. atpVariation: [RS_ECUC_00083]
+        parameter.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

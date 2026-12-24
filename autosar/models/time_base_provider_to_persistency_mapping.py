@@ -20,6 +20,7 @@ from .short_name_fragment import ShortNameFragment
 from .synchronized_time_base_provider_subtypes_enum import (
     SynchronizedTimeBaseProviderSubtypesEnum,
 )
+from .time_value import TimeValue
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -57,7 +58,12 @@ class TimeBaseProviderToPersistencyMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar cyclic_backup_interval: Time interval in seconds to store the
+        time base value periodically to persistence.
     :ivar persistency_deployment_element_ref: This reference represents
         the PersistencyDeploymentElement where the time value shall be
         stored in and retrieved from.
@@ -166,6 +172,14 @@ class TimeBaseProviderToPersistencyMapping:
         default=None,
         metadata={
             "name": "VARIATION-POINT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    cyclic_backup_interval: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "CYCLIC-BACKUP-INTERVAL",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

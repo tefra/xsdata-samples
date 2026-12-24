@@ -6,6 +6,7 @@ from .admin_data import (
     AdminData,
     Annotation,
     DocumentationBlock,
+    VariationPoint,
 )
 from .category_string import CategoryString
 from .identifier import Identifier
@@ -13,6 +14,7 @@ from .machine_design_subtypes_enum import MachineDesignSubtypesEnum
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .process_design_subtypes_enum import ProcessDesignSubtypesEnum
+from .processor_core_subtypes_enum import ProcessorCoreSubtypesEnum
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 
@@ -25,7 +27,7 @@ class ProcessDesignToMachineDesignMapping:
     This element is used in the design phase to predefine a mapping of a
     process to a machine.
 
-    Such a mapping may be overruled in the deployment phase.
+    Such a mapping may be overruled in the target-configuration phase.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -52,12 +54,21 @@ class ProcessDesignToMachineDesignMapping:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar variation_point: This element was generated/modified due to an
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar machine_design_ref: This reference identifies the
         MachineDesign in the context of the
         ProcessDesignToMachineDesignMapping.
     :ivar process_design_ref: This reference identifies the
         ProcessDesign in the context of the
         ProcessDesignToMachineDesignMapping.
+    :ivar shall_not_run_on_refs: This reference indicates a collection
+        of cores onto which the mapped process shall not be executing.
+    :ivar shall_run_on_refs: This reference indicates a collection of
+        cores onto which the mapped process shall be executing.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -157,6 +168,14 @@ class ProcessDesignToMachineDesignMapping:
             },
         )
     )
+    variation_point: VariationPoint | None = field(
+        default=None,
+        metadata={
+            "name": "VARIATION-POINT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     machine_design_ref: (
         ProcessDesignToMachineDesignMapping.MachineDesignRef | None
     ) = field(
@@ -173,6 +192,26 @@ class ProcessDesignToMachineDesignMapping:
         default=None,
         metadata={
             "name": "PROCESS-DESIGN-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    shall_not_run_on_refs: (
+        ProcessDesignToMachineDesignMapping.ShallNotRunOnRefs | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SHALL-NOT-RUN-ON-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    shall_run_on_refs: (
+        ProcessDesignToMachineDesignMapping.ShallRunOnRefs | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SHALL-RUN-ON-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -239,3 +278,47 @@ class ProcessDesignToMachineDesignMapping:
                 "type": "Attribute",
             }
         )
+
+    @dataclass(kw_only=True)
+    class ShallNotRunOnRefs:
+        shall_not_run_on_ref: list[
+            ProcessDesignToMachineDesignMapping.ShallNotRunOnRefs.ShallNotRunOnRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SHALL-NOT-RUN-ON-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class ShallNotRunOnRef(Ref):
+            dest: ProcessorCoreSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )
+
+    @dataclass(kw_only=True)
+    class ShallRunOnRefs:
+        shall_run_on_ref: list[
+            ProcessDesignToMachineDesignMapping.ShallRunOnRefs.ShallRunOnRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SHALL-RUN-ON-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class ShallRunOnRef(Ref):
+            dest: ProcessorCoreSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )

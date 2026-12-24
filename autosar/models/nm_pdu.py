@@ -17,6 +17,7 @@ from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .positive_integer import PositiveInteger
 from .short_name_fragment import ShortNameFragment
+from .unlimited_integer import UnlimitedInteger
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -52,7 +53,10 @@ class NmPdu:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar has_dynamic_length: This attribute defines whether the Pdu has
         dynamic length (true) or not (false). Please note that the usage
         of this attribute is restricted by [constr_3448].
@@ -68,7 +72,10 @@ class NmPdu:
     :ivar i_signal_to_i_pdu_mappings: This optional aggregation is used
         to describe NmUserData that is transmitted in the NmPdu.  The
         counting of the startPosition starts at the beginning of the
-        NmPdu regardless whether Cbv or Nid are used.
+        NmPdu regardless whether Cbv or Nid are used. This aggregation
+        contains a variation point although it is not variant.
+        Therefore, this variation point shall not exist in models. See
+        constr_2638.
     :ivar nm_data_information: Defines if the Pdu contains NM Data. If
         the NmPdu does not aggregate any ISignalToIPduMappings it still
         may contain UserData that is set via Nm_SetUserData(). If the
@@ -190,7 +197,7 @@ class NmPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    length: Integer | None = field(
+    length: UnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "LENGTH",

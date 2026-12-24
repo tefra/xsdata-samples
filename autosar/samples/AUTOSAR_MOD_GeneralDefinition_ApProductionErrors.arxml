@@ -1,0 +1,1048 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00054.xsd">
+  <!-- AUTOSAR General Definitions -->
+  <!--
+    Document Owner:                 AUTOSAR
+    Document Responsibility:        AUTOSAR
+    Document Identification Number: 636
+    Document Status:                published
+    Part of AUTOSAR Standard:       Foundation
+    Part of AUTOSAR Release:        R25-11
+    -->
+  <!--Disclaimer
+
+This work (specification and/or software implementation) and the material
+contained in it, as released by AUTOSAR, is for the purpose of information
+only. AUTOSAR and the companies that have contributed to it shall not be liable
+for any use of the work.
+
+The material contained in this work is protected by copyright and other types
+of intellectual property rights. The commercial exploitation of the material
+contained in this work requires a license to such intellectual property rights.
+
+This work may be utilized or reproduced without any modification, in any form
+or by any means, for informational purposes only. For any other purpose, no
+part of the work may be utilized or reproduced, in any form or by any means,
+without permission in writing from the publisher.
+
+The work has been developed for automotive applications only. It has neither
+been developed, nor tested for non-automotive applications.
+
+The word AUTOSAR and the AUTOSAR logo are registered trademarks.
+-->
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="default">English</L-10>
+    </USED-LANGUAGES>
+  </ADMIN-DATA>
+  <AR-PACKAGES>
+    <!-- AR-Package: AUTOSAR -->
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <!-- AR-Package: GenDef -->
+          <SHORT-NAME>GenDef</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>DiagnosticEvents</SHORT-NAME>
+              <LONG-NAME>
+                <L-4 L="EN">Standardized Production Errors</L-4>
+              </LONG-NAME>
+              <ELEMENTS>
+                <!-- Standardized_DiagnosticEvents_UCM -->
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>UCM_HISTORY_RECORD_FAILED</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">UCM failed to record history entry</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>MC_UCM_HISTORY_RECORD_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Monitoring Condition (MC) of UCM_HISTORY_RECORD_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">This DTC is set during an Updating context</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_UCM_HISTORY_RECORD_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of UCM_HISTORY_RECORD_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">UCM fails to record history</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_UCM_00320</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: History recording failed</L-4>
+                      </LONG-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>UCM_UPDATE_SESSION_FAILED</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">UCM failed to start an update session</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>MC_UCM_UPDATE_SESSION_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Monitoring Condition (MC) of UCM_UPDATE_SESSION_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">This DTC is set during an Updating context</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_UCM_UPDATE_SESSION_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of UCM_UPDATE_SESSION_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">SM returns kFailed on RequestUpdateSession</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_UCM_UPDATE_SESSION_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of UCM_UPDATE_SESSION_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Subsequent call of RequestUpdateSession succeeds</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_UCM_00321</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: Update session with SM rejected</L-4>
+                      </LONG-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>UCM_UPDATE_SESSION_REJECTED</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">UCM failed to start an update session</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>MC_UCM_UPDATE_SESSION_REJECTED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Monitoring Condition (MC) of UCM_UPDATE_SESSION_REJECTED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">This DTC is set during an Updating context</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_UCM_UPDATE_SESSION_REJECTED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of UCM_UPDATE_SESSION_REJECTED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">SM returns kRejected on RequestUpdateSession</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_UCM_UPDATE_SESSION_REJECTED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of UCM_UPDATE_SESSION_REJECTED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Subsequent call of RequestUpdateSession succeeds</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_UCM_00375</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: Update session with SM rejected</L-4>
+                      </LONG-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>UCM_PREPAREUPDATE_FAILED</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">SM returned a negative result on call of PrepareUpdate()</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>MC_UCM_PREPAREUPDATE_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Monitoring Condition (MC) of UCM_PREPAREUPDATE_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">This DTC is set during an Updating context</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_UCM_PREPAREUPDATE_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of UCM_PREPAREUPDATE_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">UCM fails to call PrepareUpdate</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_UCM_PREPAREUPDATE_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of UCM_PREPAREUPDATE_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Subsequent call of PrepareUpdate succeeds</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_UCM_00322</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: PrepareUpdate call to SM failed</L-4>
+                      </LONG-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>UCM_PREPAREUPDATE_REJECTED</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">SM returned a negative result on call of PrepareUpdate()</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>MC_UCM_PREPAREUPDATE_REJECTED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Monitoring Condition (MC) of UCM_PREPAREUPDATE_REJECTED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">This DTC is set during an Updating context</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_UCM_PREPAREUPDATE_REJECTED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of UCM_PREPAREUPDATE_REJECTED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">UCM fails to call PrepareUpdate</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_UCM_PREPAREUPDATE_REJECTED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of UCM_PREPAREUPDATE_REJECTED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Subsequent call of PrepareUpdate succeeds</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_UCM_00262</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: Update preparation rejected</L-4>
+                      </LONG-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00026</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>UCM_PREPAREROLLBACK_FAILED</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">SM returned a negative result on the PrepareRollback call</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>MC_UCM_PREPAREROLLBACK_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Monitoring Condition (MC) of UCM_PREPAREROLLBACK_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">This DTC is set during an Updating context</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_UCM_PREPAREROLLBACK_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of UCM_PREPAREROLLBACK_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">UCM receives a negative result on calling PrepareRollback</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_UCM_PREPAREROLLBACK_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of UCM_PREPAREROLLBACK_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Prepare rollback sequence is completed with Finish()</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_UCM_00366</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: for UCM</L-4>
+                      </LONG-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>UCM_PREPAREROLLBACK_REJECTED</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">SM returned a negative result on the PrepareRollback call</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>MC_UCM_PREPAREROLLBACK_REJECTED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Monitoring Condition (MC) of UCM_PREPAREROLLBACK_REJECTED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">This DTC is set during an Updating context</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_UCM_PREPAREROLLBACK_REJECTED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of UCM_PREPAREROLLBACK_REJECTED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">UCM receives a negative result on calling PrepareRollback</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_UCM_PREPAREROLLBACK_REJECTED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of UCM_PREPAREROLLBACK_REJECTED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Prepare rollback sequence is completed with Finish()</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_UCM_00367</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: for UCM</L-4>
+                      </LONG-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>UCM_ROLLBACK_FAILED</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">UCM failed to rollback one or several Software Clusters</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>MC_UCM_ROLLBACK_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Monitoring Condition (MC) of UCM_ROLLBACK_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">This DTC is set during an Updating context</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_UCM_ROLLBACK_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of UCM_ROLLBACK_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">UCM fails to rollback one or several Software Clusters</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_UCM_ROLLBACK_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of UCM_ROLLBACK_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">UCM succeeds in retrying Rollback</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_UCM_00323</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: RollBack failed</L-4>
+                      </LONG-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>UCM_VERIFICATION_FAILED</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">SM returned a negative result on the VerifyUpdate call</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>MC_UCM_VERIFICATION_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Monitoring Condition (MC) of UCM_VERIFICATION_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">This DTC is set during an Updating context</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_UCM_VERIFICATION_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of UCM_VERIFICATION_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">UCM receives a negative result on calling VerifyUpdate</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_UCM_VERIFICATION_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of UCM_VERIFICATION_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Update sequence is completed with Finish()</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_UCM_00324</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: Verification with SM at activation failed</L-4>
+                      </LONG-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>UCM_UPDATE_VERIFICATION_REJECTED</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">SM returned a negative result on the VerifyUpdate call</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>MC_UCM_UPDATE_VERIFICATION_REJECTED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Monitoring Condition (MC) of UCM_UPDATE_VERIFICATION_REJECTED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">This DTC is set during an Updating context</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_UCM_UPDATE_VERIFICATION_REJECTED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of UCM_UPDATE_VERIFICATION_REJECTED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">UCM receives a negative result on calling VerifyUpdate</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_UCM_UPDATE_VERIFICATION_REJECTED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of UCM_UPDATE_VERIFICATION_REJECTED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Update sequence is completed with Finish()</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_UCM_00374</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: Update verification rejected</L-4>
+                      </LONG-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00030</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00008</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>UCM_CANCEL_FAILED</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">UCM failed to stop the ongoing Processing after a call of Cancel method was received</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>MC_UCM_CANCEL_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Monitoring Condition (MC) of UCM_CANCEL_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">This DTC is set during an Updating context</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_UCM_CANCEL_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of UCM_CANCEL_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">UCM fails to stop the processing of a software package on call of Cancel</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_UCM_CANCEL_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of UCM_CANCEL_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Update sequence is completed with Finish()</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_UCM_00325</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: Campaign cancelling failed</L-4>
+                      </LONG-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>UCM_MISSING_DEPENDENCIES</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">Software Cluster dependencies are not fulfilled with the set of currently processed Software Clusters</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>MC_UCM_MISSING_DEPENDENCIES</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Monitoring Condition (MC) of UCM_MISSING_DEPENDENCIES</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">This DTC is set during an Updating context</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_UCM_MISSING_DEPENDENCIES</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of UCM_MISSING_DEPENDENCIES</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">UCM detects an unmet dependency among the new Software Cluster set</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_UCM_MISSING_DEPENDENCIES</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of UCM_MISSING_DEPENDENCIES</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">UCM detects all dependencies are fulfilled</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_UCM_00326</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: Activation not possible because of missing dependencies</L-4>
+                      </LONG-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>UCM_OLD_VERSION_PACKAGE</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">Attempt to update to older Software Cluster version than currently present and than previously removed</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_UCM_OLD_VERSION_PACKAGE</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of UCM_OLD_VERSION_PACKAGE</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">If there has been an attempt to update a Software Cluster to older version than currently present and than previously removed, UCM shall report this failure as diagnostic error</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_UCM_OLD_VERSION_PACKAGE</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of UCM_OLD_VERSION_PACKAGE</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">If UCM succeeded to update, UCM shall report the Prepassed status</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_UCM_00327</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: Installing old software is not allowed</L-4>
+                      </LONG-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>UCM_CLEANUP_FAILED</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">UCM Failed to clean up after an update cycle</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>MC_UCM_CLEANUP_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Monitoring Condition (MC) of UCM_CLEANUP_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">This DTC is set during a clean-up context</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_UCM_CLEANUP_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of UCM_CLEANUP_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">UCM fails to clean up after an update cycle</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_UCM_CLEANUP_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of UCM_CLEANUP_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">UCM succeeds to perform clean up after update cycle</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_UCM_00410</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: Cleanup failing is triggering production error</L-4>
+                      </LONG-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00015</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_UCM_00045</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <!-- Standardized_DiagnosticEvents_PER -->
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>PER_E_HARDWARE</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">Reading from or writing to the Storage failed</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_PER_E_HARDWARE</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of PER_E_HARDWARE</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Persistency returns kPhysicalStorageFailure from any executed function or method, or a daemon has problems accessing the stored data.</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_PER_E_HARDWARE</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of PER_E_HARDWARE</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Persistency executes a function or method successfully that can report kPhysicalStorageFailure, or a daemon accessed the stored data successfully.</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_PER_10001</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: Reading from or writing to the Storage failed</L-4>
+                      </LONG-NAME>
+                      <!-- The TRACE-REF is switched off in R24-11 and will be fixed later. 
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE"></TRACE-REF>
+                      </TRACE-REFS> -->
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>PER_E_INTEGRITY_FAILED</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">The structure of the Storage was destroyed</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_PER_E_INTEGRITY_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of PER_E_INTEGRITY_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Persistency returns kIntegrityCorrupted from any executed function or method, or a daemon detects a structural corruption in the stored data.</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_PER_E_INTEGRITY_FAILED</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of PER_E_INTEGRITY_FAILED</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Persistency executes a function or method successfully that can report kIntegrityCorrupted, or a daemon accessed the stored data successfully.</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_PER_10002</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: The structure of the Storage was destroyed</L-4>
+                      </LONG-NAME>
+                      <!-- The TRACE-REF is switched off in R24-11 and will be fixed later.
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE"></TRACE-REF>
+                      </TRACE-REFS> -->
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>PER_E_LOSS_OF_REDUNDANCY</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">Redundancy of the Storage was lost</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_PER_E_LOSS_OF_REDUNDANCY</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of PER_E_LOSS_OF_REDUNDANCY</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Persistency returns kValidationFailed from any executed function or method, or a daemon detects loss of redundancy of the stored data.</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_PER_E_LOSS_OF_REDUNDANCY</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of PER_E_LOSS_OF_REDUNDANCY</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Persistency executes a function or method successfully that can report kValidationFailed, or a daemon accessed the stored data successfully.</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_PER_10003</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic Event: Redundancy of the Storage was lost</L-4>
+                      </LONG-NAME>
+                      <!-- The TRACE-REF is switched off in R24-11 and will be fixed later.
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE"></TRACE-REF>
+                      </TRACE-REFS> -->
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+                <!-- Standardized_DiagnosticEvents_PHM -->
+                <DIAGNOSTIC-EVENT>
+                  <SHORT-NAME>PHM_E_WATCHDOG_RESET</SHORT-NAME>
+                  <DESC>
+                    <L-2 L="FOR-ALL">PHM has triggered a watchdog reset.</L-2>
+                  </DESC>
+                  <INTRODUCTION>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>MC_PHM_E_WATCHDOG_RESET</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Monitoring Condition (MC) of MC_PHM_E_WATCHDOG_RESET</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MON_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">Continuously</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Fail_PHM_E_WATCHDOG_RESET</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Fail of PHM_E_WATCHDOG_RESET</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_MAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">A supervision failure happened which actively triggered a watchdog reset.</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <STRUCTURED-REQ>
+                      <SHORT-NAME>Pass_PHM_E_WATCHDOG_RESET</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Pass of PHM_E_WATCHDOG_RESET</L-4>
+                      </LONG-NAME>
+                      <CATEGORY>DIAG_EVENT_DEMAT_COND</CATEGORY>
+                      <DESCRIPTION>
+                        <P>
+                          <L-1 L="EN">A clean machine start which is not caused by a watchdog reset.</L-1>
+                        </P>
+                      </DESCRIPTION>
+                    </STRUCTURED-REQ>
+                    <TRACE>
+                      <SHORT-NAME>SWS_PHM_01362</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Diagnostic events for Platform Health Management</L-4>
+                      </LONG-NAME>
+                      <TRACE-REFS>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_PHM_00115</TRACE-REF>
+                        <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_HM_09244</TRACE-REF>
+                      </TRACE-REFS>
+                    </TRACE>
+                  </INTRODUCTION>
+                </DIAGNOSTIC-EVENT>
+              </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE>
+              <SHORT-NAME>LifeCycleInfoSets</SHORT-NAME>
+              <ELEMENTS>
+                <LIFE-CYCLE-INFO-SET>
+                  <SHORT-NAME>Requirements_DiagnosticEvents_AP</SHORT-NAME>
+                  <DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</DEFAULT-LC-STATE-REF>
+                  <LIFE-CYCLE-INFOS>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00320</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00321</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00375</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00322</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00262</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00366</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00367</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00323</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00324</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00374</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00325</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00326</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00327</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_UCM_00410</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_PER_10001</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_PER_10002</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_PER_10003</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                    <LIFE-CYCLE-INFO>
+                      <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">SWS_PHM_01362</LC-OBJECT-REF>
+                      <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                    </LIFE-CYCLE-INFO>
+                  </LIFE-CYCLE-INFOS>
+                  <USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF DEST="LIFE-CYCLE-STATE-DEFINITION-GROUP">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates</USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF>
+                </LIFE-CYCLE-INFO-SET>
+              </ELEMENTS>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

@@ -60,18 +60,21 @@ class UserDefinedServiceInstanceToMachineMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar communication_connector_ref: Reference to the Machine to which
         the ServiceInstance is mapped.
     :ivar sec_oc_com_props_for_multicast_refs: Reference to
         communication security configuration settings that are valid for
         the udp multicast endpoint (Port + Multicast IP Address) defined
         by the ServiceInstanceToMachineMapping.
-    :ivar secure_com_props_for_tcp_refs: Reference to communication
+    :ivar secure_com_props_for_tcp_ref: Reference to communication
         security configuration settings that are valid for the tcp
         unicast endpoint (Tcp Port + Unicast IP Address) defined by the
         ServiceInstanceToMachineMapping.
-    :ivar secure_com_props_for_udp_refs: Reference to communication
+    :ivar secure_com_props_for_udp_ref: Reference to communication
         security configuration settings that are valid for the udp
         unicast endpoint (Udp Port + Unicast IP Address) defined by the
         ServiceInstanceToMachineMapping.
@@ -206,24 +209,24 @@ class UserDefinedServiceInstanceToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    secure_com_props_for_tcp_refs: (
-        UserDefinedServiceInstanceToMachineMapping.SecureComPropsForTcpRefs
+    secure_com_props_for_tcp_ref: (
+        UserDefinedServiceInstanceToMachineMapping.SecureComPropsForTcpRef
         | None
     ) = field(
         default=None,
         metadata={
-            "name": "SECURE-COM-PROPS-FOR-TCP-REFS",
+            "name": "SECURE-COM-PROPS-FOR-TCP-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    secure_com_props_for_udp_refs: (
-        UserDefinedServiceInstanceToMachineMapping.SecureComPropsForUdpRefs
+    secure_com_props_for_udp_ref: (
+        UserDefinedServiceInstanceToMachineMapping.SecureComPropsForUdpRef
         | None
     ) = field(
         default=None,
         metadata={
-            "name": "SECURE-COM-PROPS-FOR-UDP-REFS",
+            "name": "SECURE-COM-PROPS-FOR-UDP-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -315,48 +318,22 @@ class UserDefinedServiceInstanceToMachineMapping:
             )
 
     @dataclass(kw_only=True)
-    class SecureComPropsForTcpRefs:
-        secure_com_props_for_tcp_ref: list[
-            UserDefinedServiceInstanceToMachineMapping.SecureComPropsForTcpRefs.SecureComPropsForTcpRef
-        ] = field(
-            default_factory=list,
+    class SecureComPropsForTcpRef(Ref):
+        dest: SecureComPropsSubtypesEnum = field(
             metadata={
-                "name": "SECURE-COM-PROPS-FOR-TCP-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
-
-        @dataclass(kw_only=True)
-        class SecureComPropsForTcpRef(Ref):
-            dest: SecureComPropsSubtypesEnum = field(
-                metadata={
-                    "name": "DEST",
-                    "type": "Attribute",
-                }
-            )
 
     @dataclass(kw_only=True)
-    class SecureComPropsForUdpRefs:
-        secure_com_props_for_udp_ref: list[
-            UserDefinedServiceInstanceToMachineMapping.SecureComPropsForUdpRefs.SecureComPropsForUdpRef
-        ] = field(
-            default_factory=list,
+    class SecureComPropsForUdpRef(Ref):
+        dest: SecureComPropsSubtypesEnum = field(
             metadata={
-                "name": "SECURE-COM-PROPS-FOR-UDP-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
-
-        @dataclass(kw_only=True)
-        class SecureComPropsForUdpRef(Ref):
-            dest: SecureComPropsSubtypesEnum = field(
-                metadata={
-                    "name": "DEST",
-                    "type": "Attribute",
-                }
-            )
 
     @dataclass(kw_only=True)
     class ServiceInstanceRefs:

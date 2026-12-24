@@ -2,17 +2,14 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from .abstract_implementation_data_type_element_subtypes_enum import (
+    AbstractImplementationDataTypeElementSubtypesEnum,
+)
 from .application_record_element_subtypes_enum import (
     ApplicationRecordElementSubtypesEnum,
 )
 from .argument_data_prototype_subtypes_enum import (
     ArgumentDataPrototypeSubtypesEnum,
-)
-from .cpp_implementation_data_type_element_subtypes_enum import (
-    CppImplementationDataTypeElementSubtypesEnum,
-)
-from .implementation_data_type_element_subtypes_enum import (
-    ImplementationDataTypeElementSubtypesEnum,
 )
 from .positive_integer import PositiveInteger
 from .ref import Ref
@@ -31,12 +28,10 @@ class TlvDataIdDefinition:
         given argument of a ClientServerOperation.
     :ivar tlv_implementation_data_type_element_ref: This reference
         associates the definition of a TLV data id with a given
-        ImplementationDataTypeElement.
+        AbstractImplementationDataTypeElement.
     :ivar tlv_record_element_ref: This reference associates the
         definition of a TLV data id with a given
         ApplicationRecordElement.
-    :ivar tlv_sub_element_ref: This reference associates the definition
-        of a TLV data id with a given CppImplementationDataTypeElement.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -88,14 +83,6 @@ class TlvDataIdDefinition:
             },
         )
     )
-    tlv_sub_element_ref: TlvDataIdDefinition.TlvSubElementRef | None = field(
-        default=None,
-        metadata={
-            "name": "TLV-SUB-ELEMENT-REF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
     s: str | None = field(
         default=None,
         metadata={
@@ -123,7 +110,7 @@ class TlvDataIdDefinition:
 
     @dataclass(kw_only=True)
     class TlvImplementationDataTypeElementRef(Ref):
-        dest: ImplementationDataTypeElementSubtypesEnum = field(
+        dest: AbstractImplementationDataTypeElementSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",
@@ -133,15 +120,6 @@ class TlvDataIdDefinition:
     @dataclass(kw_only=True)
     class TlvRecordElementRef(Ref):
         dest: ApplicationRecordElementSubtypesEnum = field(
-            metadata={
-                "name": "DEST",
-                "type": "Attribute",
-            }
-        )
-
-    @dataclass(kw_only=True)
-    class TlvSubElementRef(Ref):
-        dest: CppImplementationDataTypeElementSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

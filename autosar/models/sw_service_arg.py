@@ -67,9 +67,13 @@ class SwServiceArg:
         shall be "in".
     :ivar sw_arraysize: This turns the argument of the service to an
         array.
-    :ivar sw_data_def_props: Data properties of this SwServiceArg.
+    :ivar sw_data_def_props: Data properties of this SwServiceArg. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: BswModuleEntry.argument
+        Not Applicable for: BswModuleEntry.returnType
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

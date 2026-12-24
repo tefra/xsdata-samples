@@ -8,6 +8,16 @@ from .admin_data import (
     DocumentationBlock,
 )
 from .category_string import CategoryString
+from .coupling_port_asynchronous_traffic_shaper import (
+    CouplingPortAsynchronousTrafficShaper,
+)
+from .coupling_port_credit_based_shaper import CouplingPortCreditBasedShaper
+from .coupling_port_enhanced_traffic_shaper import (
+    CouplingPortEnhancedTrafficShaper,
+)
+from .ethernet_coupling_port_preemption_enum import (
+    EthernetCouplingPortPreemptionEnum,
+)
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
@@ -20,7 +30,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class CouplingPortFifo:
     """
-    Defines a Fifo for the CouplingPort egress structure.
+    Defines a FIFO for the CouplingPort egress structure.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -47,9 +57,15 @@ class CouplingPortFifo:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar assigned_traffic_classs:
+    :ivar assigned_traffic_classs: Defines a set of Traffic Classes
+        which shall be handled by this FIFO.
     :ivar minimum_fifo_length: FIFO minimum length in Byte. An actual
         configuration/hardware may use a bigger value.
+    :ivar shaper: Definition of the shaper to be used for the processing
+        of this FIFO.
+    :ivar traffic_class_preemption_support: Defines whether frames
+        assigned to the traffic class associated with this
+        CouplingPortFifo may be preempted or not.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -163,6 +179,24 @@ class CouplingPortFifo:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    shaper: CouplingPortFifo.Shaper | None = field(
+        default=None,
+        metadata={
+            "name": "SHAPER",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    traffic_class_preemption_support: (
+        EthernetCouplingPortPreemptionEnum | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "TRAFFIC-CLASS-PREEMPTION-SUPPORT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     s: str | None = field(
         default=None,
         metadata={
@@ -210,17 +244,44 @@ class CouplingPortFifo:
 
     @dataclass(kw_only=True)
     class AssignedTrafficClasss:
-        """
-        :ivar assigned_traffic_class: Defines a set of Traffic Classes
-            which shall be handled by this Fifo. range: 0-7
-        """
-
         assigned_traffic_class: list[PositiveInteger] = field(
             default_factory=list,
             metadata={
                 "name": "ASSIGNED-TRAFFIC-CLASS",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
-                "max_occurs": 8,
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class Shaper:
+        coupling_port_asynchronous_traffic_shaper: (
+            CouplingPortAsynchronousTrafficShaper | None
+        ) = field(
+            default=None,
+            metadata={
+                "name": "COUPLING-PORT-ASYNCHRONOUS-TRAFFIC-SHAPER",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        coupling_port_credit_based_shaper: (
+            CouplingPortCreditBasedShaper | None
+        ) = field(
+            default=None,
+            metadata={
+                "name": "COUPLING-PORT-CREDIT-BASED-SHAPER",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        coupling_port_enhanced_traffic_shaper: (
+            CouplingPortEnhancedTrafficShaper | None
+        ) = field(
+            default=None,
+            metadata={
+                "name": "COUPLING-PORT-ENHANCED-TRAFFIC-SHAPER",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
             },
         )

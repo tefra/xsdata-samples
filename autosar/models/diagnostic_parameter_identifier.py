@@ -53,11 +53,12 @@ class DiagnosticParameterIdentifier:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar data_elements: This represents the data carried by the
-        DiagnosticParameterIdentifier. The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        DiagnosticParameterIdentifier.
     :ivar id: This is the numerical identifier used to identify the
         DiagnosticParameterIdentifier in the scope of diagnostic
         workflow (see SAE J1979-DA).

@@ -29,18 +29,16 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ExecutionTimeConstraint:
     """
-    An ExecutionTimeConstraint is used to specify the execution time of the
-    referenced ExecutableEntity in the referenced component.
+    Constrains the execution time of the referenced
+    [ARMetaClassRole{executable}{ExecutionTimeConstraint}] in
+    [ARMetaClassRole{component}{ExecutionTimeConstraint}] between a
+    [ARMetaClassRole{minimum}{ExecutionTimeConstraint}] and
+    [ARMetaClassRole{maximum}{ExecutionTimeConstraint}] interval.
 
-    A minimum and maximum execution time can be defined. Two types of
-    execution time semantics can be used. The desired semantics can be set
-    by the attribute executionTimeType: * The "net" execution time is the
-    time used to execute the ExecutableEntity without interruption and
-    without external calls. * The "gross" execution time is the time used
-    to execute the ExecutableEntity without interruption including external
-    calls to other entities. The time to execute the ExecutableEntity
-    including interruptions by other entities and including external calls
-    is commonly called "response time". The TimingExtensions provide the
+    The time to execute the
+    [ARMetaClassRole{executable}{ExecutionTimeConstraint}] including
+    interruptions by other entities and including external calls is
+    commonly called "response time". The TimingExtensions provide the
     concept of event chains and latency constraints for that purpose. An
     event chain from the start of the entity to the termination of the
     entity with according latency constraint represents a response time
@@ -71,15 +69,18 @@ class ExecutionTimeConstraint:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar trace_refs: This assocation represents the ability to trace to
-        upstream requirements / constraints. This supports for example
-        the bottom up tracing ProjectObjectives &lt;- MainRequirements
-        &lt;- Features &lt;- RequirementSpecs &lt;- BSW/AI
+    :ivar trace_refs: This association represents the ability to trace
+        to upstream requirements / constraints. This supports for
+        example  the bottom up tracing ProjectObjectives &lt;-
+        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
+        BSW/AI
     :ivar timing_condition_ref: A timing condition the timing constraint
         depends on. In other words it specifies the condition the timing
         constraint holds.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TimingExtension.timingGuarantee Applicable for:
+        TimingExtension.timingRequirement
     :ivar component_iref: The component that containts the referenced
         ExecutableEntity for the ExecutionTimeConstraint. If the entity
         is in a basic software module no component shall be provided.

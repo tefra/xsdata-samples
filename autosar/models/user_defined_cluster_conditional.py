@@ -25,9 +25,7 @@ class UserDefinedClusterConditional:
     :ivar physical_channels: This relationship defines which channel
         element belongs to which cluster. A channel shall be assigned to
         exactly one cluster, whereas a cluster may have one or more
-        channels. The upper multiplicity of this role has been increased
-        to * due to resolving an atpVariation stereotype. The previous
-        value was -1.
+        channels.
     :ivar protocol_name: The name of the protocol used.
     :ivar protocol_version: The version of the protocol used.
     :ivar speed: This attribute is deprecated and is replaced by the

@@ -53,8 +53,14 @@ class DiagnosticStopRoutine:
         design notes.
     :ivar access_permission_ref: This reference represents the access
         permission of the owning routine subfunction.
-    :ivar requests: This represents the request parameters.
-    :ivar responses: This represents the response parameters.
+    :ivar requests: This represents the request parameters. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
+    :ivar responses: This represents the response parameters. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

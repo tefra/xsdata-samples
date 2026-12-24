@@ -12,7 +12,7 @@ class AnyServiceInstanceId:
     technically supported but deprecated) which can be denoted in decimal,
     octal and hexadecimal.
 
-    The value is between 0 and 4294967295.
+    The value is between 0 and 65535.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

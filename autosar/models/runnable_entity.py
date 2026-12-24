@@ -18,6 +18,7 @@ from .category_string import CategoryString
 from .exclusive_area_nesting_order_subtypes_enum import (
     ExclusiveAreaNestingOrderSubtypesEnum,
 )
+from .exclusive_area_ref_conditional import ExclusiveAreaRefConditional
 from .exclusive_area_subtypes_enum import ExclusiveAreaSubtypesEnum
 from .executable_entity_activation_reason import (
     ExecutableEntityActivationReason,
@@ -46,11 +47,11 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class RunnableEntity:
     """
-    A RunnableEntity represents the smallest code-fragment that is provided
-    by an AtomicSwComponentType and are executed under control of the RTE.
-
-    RunnableEntities are for instance set up to respond to data reception
-    or operation invocation on a server.
+    A [ARTechTerm{RunnableEntity}] represents the smallest code-fragment
+    that is provided by an [ARMetaClass{AtomicSwComponentType}] and are
+    executed under control of the RTE. [ARTechTerm{RunnableEntity}]s are
+    for instance set up to respond to data reception or operation
+    invocation on a server.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -77,12 +78,17 @@ class RunnableEntity:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar activation_reasons: If the ExecutableEntity provides at least
-        one activationReason element the RTE resp. BSW Scheduler shall
-        provide means to read the activation vector of this executable
-        entity execution. If no activationReason element is provided the
-        feature of being able to determine the activating RTEEvent is
-        disabled for this ExecutableEntity.
+    :ivar activation_reasons: If the [ARMetaClass{ExecutableEntity}]
+        provides at least one [ARTechTerm{activationReason}] element the
+        RTE resp. BSW Scheduler shall provide means to read the
+        activation vector of this executable entity execution. If no
+        [ARTechTerm{activationReason}] element is provided the feature
+        of being able to determine the activating RTEEvent is disabled
+        for this [ARMetaClass{ExecutableEntity}].
+    :ivar can_enters: This means that the executable entity can
+        enter/leave the referenced exclusive area through explicit API
+        calls. This property was modified due to atpVariation
+        (DirectedAssociationPattern).
     :ivar can_enter_exclusive_area_refs: This means that the executable
         entity can enter/leave the referenced exclusive area through
         explicit API calls.
@@ -97,6 +103,9 @@ class RunnableEntity:
         interfaces can have also reentrant or multicoreReentrant
         implementations, and reentrant interfaces can also have
         multicoreReentrant implementations.
+    :ivar runs_insides: The executable entity runs completely inside the
+        referenced exclusive area. This property was modified due to
+        atpVariation (DirectedAssociationPattern).
     :ivar runs_inside_exclusive_area_refs: The executable entity runs
         completely inside the referenced exclusive area.
     :ivar sw_addr_method_ref: Addressing method related to this code
@@ -112,24 +121,20 @@ class RunnableEntity:
         AsynchronousServerCallResultPoint is subject to variability with
         the purpose to support the conditional existence of client
         server PortPrototypes and the variant existence of server call
-        result points in the implementation. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        result points in the implementation.
     :ivar can_be_invoked_concurrently: If the value of this attribute is
-        set to "true" the enclosing RunnableEntity can be invoked
-        concurrently (even for one instance of the corresponding
-        AtomicSwComponentType). This implies that it is the
-        responsibility of the implementation of the RunnableEntity to
-        take care of this form of concurrency. Note that the default
-        value of this attribute is set to "false".
+        set to "true" the enclosing [ARTechTerm{RunnableEntity}] can be
+        invoked concurrently (even for one instance of the corresponding
+        [ARMetaClass{AtomicSwComponentType}]). This implies that it is
+        the responsibility of the implementation of the
+        [ARTechTerm{RunnableEntity}] to take care of this form of
+        concurrency.
     :ivar data_read_accesss: RunnableEntity has implicit read access to
         dataElement of a sender-receiver PortPrototype or nv data of a
         nv data PortPrototype. The aggregation of dataReadAccess is
         subject to variability with the purpose to support the
         conditional existence of sender receiver ports or the variant
-        existence of dataReadAccess in the implementation. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        existence of dataReadAccess in the implementation.
     :ivar data_receive_point_by_arguments: RunnableEntity has explicit
         read access to dataElement of a sender-receiver PortPrototype or
         nv data of a nv data PortPrototype. The result is passed back to
@@ -138,9 +143,6 @@ class RunnableEntity:
         subject to variability with the purpose to support the
         conditional existence of sender receiver PortPrototype or the
         variant existence of data receive points in the implementation.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        -1.
     :ivar data_receive_point_by_values: RunnableEntity has explicit read
         access to dataElement of a sender-receiver PortPrototype or nv
         data of a nv data PortPrototype. The result is passed back to
@@ -148,52 +150,38 @@ class RunnableEntity:
         dataReceivePointByValue is subject to variability with the
         purpose to support the conditional existence of sender receiver
         ports or the variant existence of data receive points in the
-        implementation. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        implementation.
     :ivar data_send_points: RunnableEntity has explicit write access to
         dataElement of a sender-receiver PortPrototype or nv data of a
         nv data PortPrototype. The aggregation of dataSendPoint is
         subject to variability with the purpose to support the
         conditional existence of sender receiver PortPrototype or the
-        variant existence of data send points in the implementation. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        variant existence of data send points in the implementation.
     :ivar data_write_accesss: RunnableEntity has implicit write access
         to dataElement of a sender-receiver PortPrototype or nv data of
         a nv data PortPrototype. The aggregation of dataWriteAccess is
         subject to variability with the purpose to support the
         conditional existence of sender receiver ports or the variant
-        existence of dataWriteAccess in the implementation. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        existence of dataWriteAccess in the implementation.
     :ivar external_triggering_points: The aggregation of
         ExternalTriggeringPoint is subject to variability with the
         purpose to support the conditional existence of trigger ports or
         the variant existence of external triggering points in the
-        implementation. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        implementation.
     :ivar internal_triggering_points: The aggregation of
         InternalTriggeringPoint is subject to variability with the
         purpose to support the variant existence of internal triggering
-        points in the implementation. The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        points in the implementation.
     :ivar mode_access_points: The runnable has a mode access point. The
         aggregation of ModeAccessPoint is subject to variability with
         the purpose to support the conditional existence of mode ports
         or the variant existence of mode access points in the
-        implementation. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        implementation.
     :ivar mode_switch_points: The runnable has a mode switch point. The
         aggregation of ModeSwitchPoint is subject to variability with
         the purpose to support the conditional existence of mode ports
         or the variant existence of mode switch points in the
-        implementation. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        implementation.
     :ivar parameter_accesss: The presence of a ParameterAccess implies
         that a RunnableEntity needs read only access to a
         ParameterDataPrototype which may either be local or within a
@@ -201,9 +189,7 @@ class RunnableEntity:
         variability with the purpose to support the conditional
         existence of parameter ports and component local parameters as
         well as the variant existence of ParameterAccess (points) in the
-        implementation. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        implementation.
     :ivar read_local_variables: The presence of a readLocalVariable
         implies that a RunnableEntity needs read access to a
         VariableDataPrototype in the role of
@@ -212,20 +198,18 @@ class RunnableEntity:
         with the purpose to support the conditional existence of
         implicitInterRunnableVariable and explicitInterRunnableVariable
         or the variant existence of readLocalVariable (points) in the
-        implementation. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        implementation.
     :ivar server_call_points: The RunnableEntity has a ServerCallPoint.
         The aggregation of ServerCallPoint is subject to variability
         with the purpose to support the conditional existence of client
         server PortPrototypes or the variant existence of server call
-        points in the implementation. The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
-    :ivar symbol: The symbol describing this RunnableEntity's entry
-        point. This is considered the API of the RunnableEntity and is
-        required during the RTE contract phase.
-    :ivar wait_points: The WaitPoint associated with the RunnableEntity.
+        points in the implementation.
+    :ivar symbol: The symbol describing this
+        [ARTechTerm{RunnableEntity}]'s entry point. This is considered
+        the API of the [ARTechTerm{RunnableEntity}] and is required
+        during the RTE contract phase.
+    :ivar wait_points: The [ARMetaClass{WaitPoint}] associated with the
+        [ARTechTerm{RunnableEntity}].
     :ivar written_local_variables: The presence of a
         writtenLocalVariable implies that a RunnableEntity needs write
         access to a VariableDataPrototype in the role of
@@ -234,11 +218,10 @@ class RunnableEntity:
         variability with the purpose to support the conditional
         existence of implicitInterRunnableVariable and
         explicitInterRunnableVariable or the variant existence of
-        writtenLocalVariable (points) in the implementation. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        writtenLocalVariable (points) in the implementation.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SwcInternalBehavior.runnable
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -342,6 +325,14 @@ class RunnableEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    can_enters: RunnableEntity.CanEnters | None = field(
+        default=None,
+        metadata={
+            "name": "CAN-ENTERS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     can_enter_exclusive_area_refs: (
         RunnableEntity.CanEnterExclusiveAreaRefs | None
     ) = field(
@@ -374,6 +365,14 @@ class RunnableEntity:
         default=None,
         metadata={
             "name": "REENTRANCY-LEVEL",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    runs_insides: RunnableEntity.RunsInsides | None = field(
+        default=None,
+        metadata={
+            "name": "RUNS-INSIDES",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -619,6 +618,19 @@ class RunnableEntity:
         )
 
     @dataclass(kw_only=True)
+    class CanEnters:
+        exclusive_area_ref_conditional: list[ExclusiveAreaRefConditional] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "EXCLUSIVE-AREA-REF-CONDITIONAL",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+
+    @dataclass(kw_only=True)
     class CanEnterExclusiveAreaRefs:
         can_enter_exclusive_area_ref: list[
             RunnableEntity.CanEnterExclusiveAreaRefs.CanEnterExclusiveAreaRef
@@ -661,6 +673,19 @@ class RunnableEntity:
                     "type": "Attribute",
                 }
             )
+
+    @dataclass(kw_only=True)
+    class RunsInsides:
+        exclusive_area_ref_conditional: list[ExclusiveAreaRefConditional] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "EXCLUSIVE-AREA-REF-CONDITIONAL",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
 
     @dataclass(kw_only=True)
     class RunsInsideExclusiveAreaRefs:

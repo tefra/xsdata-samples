@@ -22,7 +22,9 @@ class BuildActionInvocator:
         other hand the properties of an invocator can be complex and not
         standardized.
     :ivar sdgs: This represents a general data structure  intended to
-        denote parameters for the BuildAction.
+        denote parameters for the BuildAction. This aggregation contains
+        a variation point although it is not variant. Therefore, this
+        variation point shall not exist in models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

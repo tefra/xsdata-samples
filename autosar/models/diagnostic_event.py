@@ -64,7 +64,10 @@ class DiagnosticEvent:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar aging_allowed: This represents the decision whether aging is
         allowed for this DiagnosticEvent.
     :ivar associated_event_identification: This attribute represents the
@@ -76,13 +79,14 @@ class DiagnosticEvent:
     :ivar clear_event_allowed_behavior: This attribute defines the
         resulting UDS status byte for the related event, which shall not
         be cleared according to the ClearEventAllowed callback
-    :ivar clear_event_behavior: @RESTRICT_TO_STANDARD:AP! This attribute
-        defines the resulting UDS DTC status byte for the related event,
-        which shall not be cleared according to the ClearEventAllowed
-        callback. @END_RESTRICT_TO_STANDARD! @RESTRICT_TO_STANDARD:CP!
-        This attribute defines the resulting UDS status byte for the
+    :ivar clear_event_behavior: '''begin restrict to AP''' This
+        attribute defines the resulting UDS DTC status byte for the
         related event, which shall not be cleared according to the
-        ClearEventAllowed callback. @END_RESTRICT_TO_STANDARD!
+        ClearEventAllowed callback. '''end restrict to AP''' '''begin
+        restrict to CP''' This attribute defines the resulting UDS
+        status byte for the related event, which shall not be cleared
+        according to the ClearEventAllowed callback. '''end restrict to
+        CP'''
     :ivar confirmation_threshold: This attribute defines the number of
         operation cycles with a failed result before a confirmed DTC is
         set to 1. The semantic of this attribute is a by "1" increased
@@ -94,9 +98,7 @@ class DiagnosticEvent:
         cycle after the first occurred failed. A value of "2" is
         typically used in the US for OBD DTC confirmation.
     :ivar connected_indicators: Event specific description of
-        Indicators. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        Indicators.
     :ivar event_clear_allowed: This attribute defines whether the Dem
         has access to a "ClearEventAllowed" callback.
     :ivar event_failure_cycle_counter_threshold: This attribute defines
@@ -106,7 +108,7 @@ class DiagnosticEvent:
         and BSW events.
     :ivar prestorage_freeze_frame: This attribute describes whether the
         Prestorage of FreezeFrames is supported by the assigned event or
-        not. True: Prestorage of FreezeFrames is supported False:
+        not. true: Prestorage of FreezeFrames is supported fFalse:
         Prestorage of FreezeFrames is not supported
     :ivar prestored_freezeframe_stored_in_nvm: If the Event uses a
         prestored freeze-frame (using the operations PrestoreFreezeFrame

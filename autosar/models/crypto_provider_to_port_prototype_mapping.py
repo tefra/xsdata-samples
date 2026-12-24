@@ -13,10 +13,10 @@ from .crypto_provider_subtypes_enum import CryptoProviderSubtypesEnum
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
-from .port_prototype_in_executable_instance_ref import (
-    PortPrototypeInExecutableInstanceRef,
-)
 from .process_subtypes_enum import ProcessSubtypesEnum
+from .r_port_prototype_in_executable_instance_ref import (
+    RPortPrototypeInExecutableInstanceRef,
+)
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 
@@ -56,7 +56,10 @@ class CryptoProviderToPortPrototypeMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar crypto_provider_ref: This reference represents the mapped
         cryptoProvider.
     :ivar port_prototype_iref: This reference represents the mapped
@@ -180,7 +183,7 @@ class CryptoProviderToPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_prototype_iref: PortPrototypeInExecutableInstanceRef | None = field(
+    port_prototype_iref: RPortPrototypeInExecutableInstanceRef | None = field(
         default=None,
         metadata={
             "name": "PORT-PROTOTYPE-IREF",

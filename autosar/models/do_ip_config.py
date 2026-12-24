@@ -4,6 +4,7 @@ from dataclasses import dataclass, field
 
 from .do_ip_interface import DoIpInterface
 from .do_ip_logic_address import DoIpLogicAddress
+from .positive_integer import PositiveInteger
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -13,6 +14,11 @@ class DoIpConfig:
     """
     This element defines the DoIp configuration for a specific Ecu.
 
+    :ivar do_ip_protocol_version: Configures the DoIP protocol version
+        used in the generic DoIP header. The valid range of this
+        parameter is defined by the always latest release of ISO 13400-2
+        and can be extended with every new release of the ISO document.
+        As example a value of 0x03 defines the ISO 13400-2:2019 release.
     :ivar doip_interfaces: DoIP node consists of one or several
         DoIPInterfaces over which the ECU is able to communicate via
         DoIP independently. I.e. DoIP functionalities on each IP
@@ -35,6 +41,14 @@ class DoIpConfig:
     class Meta:
         name = "DO-IP-CONFIG"
 
+    do_ip_protocol_version: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "DO-IP-PROTOCOL-VERSION",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     doip_interfaces: DoIpConfig.DoipInterfaces | None = field(
         default=None,
         metadata={

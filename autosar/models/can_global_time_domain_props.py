@@ -14,11 +14,17 @@ class CanGlobalTimeDomainProps:
     Enables the definition of Can Global Time specific properties.
 
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar fup_data_id_lists:
-    :ivar ofns_data_id_lists:
-    :ivar ofs_data_id_lists:
-    :ivar sync_data_id_lists:
+        atpVariation stereotype. Applicable for:
+        GlobalTimeDomain.globalTimeDomainProperty Not Applicable for:
+        GlobalTimeDomain.globalTimeDomainProps
+    :ivar fup_data_id_lists: The DataIDList for FUP messages to
+        calculate CRC.
+    :ivar ofns_data_id_lists: The DataIDList for OFNS messages to
+        calculate CRC.
+    :ivar ofs_data_id_lists: The DataIDList for OFS messages to
+        calculate CRC.
+    :ivar sync_data_id_lists: The DataIDList for SYNC messages to
+        calculate CRC.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -96,11 +102,6 @@ class CanGlobalTimeDomainProps:
 
     @dataclass(kw_only=True)
     class FupDataIdLists:
-        """
-        :ivar fup_data_id_list: The DataIDList for FUP messages to
-            calculate CRC.
-        """
-
         fup_data_id_list: list[PositiveInteger] = field(
             default_factory=list,
             metadata={
@@ -113,11 +114,6 @@ class CanGlobalTimeDomainProps:
 
     @dataclass(kw_only=True)
     class OfnsDataIdLists:
-        """
-        :ivar ofns_data_id_list: The DataIDList for OFNS messages to
-            calculate CRC.
-        """
-
         ofns_data_id_list: list[PositiveInteger] = field(
             default_factory=list,
             metadata={
@@ -130,11 +126,6 @@ class CanGlobalTimeDomainProps:
 
     @dataclass(kw_only=True)
     class OfsDataIdLists:
-        """
-        :ivar ofs_data_id_list: The DataIDList for OFS messages to
-            calculate CRC.
-        """
-
         ofs_data_id_list: list[PositiveInteger] = field(
             default_factory=list,
             metadata={
@@ -147,11 +138,6 @@ class CanGlobalTimeDomainProps:
 
     @dataclass(kw_only=True)
     class SyncDataIdLists:
-        """
-        :ivar sync_data_id_list: The DataIDList for SYNC messages to
-            calculate CRC.
-        """
-
         sync_data_id_list: list[PositiveInteger] = field(
             default_factory=list,
             metadata={

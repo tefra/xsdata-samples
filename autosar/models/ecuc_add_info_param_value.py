@@ -20,8 +20,8 @@ class EcucAddInfoParamValue:
     """
     This parameter corresponds to EcucAddInfoParamDef.
 
-    :ivar index: Used to support the specification of ordering of
-        parameter values.
+    :ivar index: Used to support the creation of collections where the
+        order has a semantic relevance.
     :ivar definition_ref: Reference to the definition of this
         EcucParameterValue subclasses in the ECU Configuration Parameter
         Definition.
@@ -37,7 +37,8 @@ class EcucAddInfoParamValue:
         modules which reference these values. If isAutoValue is not
         present the default is "false".
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        EcucContainerValue.parameterValue
     :ivar value: Holds the content of the formated text.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

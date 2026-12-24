@@ -17,6 +17,9 @@ class BufferProperties:
     :ivar buffer_computation: If the transformer changes the size of the
         data, the CompuScale can be used to specify a rule to derive the
         size of the output data based on the size of the input data.
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar header_length: Defines the length of the header (in bits) this
         transformer will add in front of the data.
     :ivar in_place: If set, the transformer uses the input buffer as

@@ -36,7 +36,7 @@ class DataDumpEntry:
         LinMaster the LinSlave Ecus shall not be available. The
         information that is described here is necessary in the ECU
         Extract for the configuration of the LinMaster.
-    :ivar byte_values:
+    :ivar byte_values: Supplier specific format.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -140,16 +140,11 @@ class DataDumpEntry:
 
     @dataclass(kw_only=True)
     class ByteValues:
-        """
-        :ivar byte_value: Supplier specific format.
-        """
-
         byte_value: list[Integer] = field(
             default_factory=list,
             metadata={
                 "name": "BYTE-VALUE",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
-                "max_occurs": 5,
             },
         )

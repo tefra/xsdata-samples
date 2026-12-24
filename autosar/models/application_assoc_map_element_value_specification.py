@@ -28,9 +28,15 @@ class ApplicationAssocMapElementValueSpecification:
     the elements of an ApplicationAssocMapDataType.
 
     :ivar key: This aggregation represents the initialization of the key
-        part of an AssociativeElementValueSpecification.
+        part of an AssociativeElementValueSpecification. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar value: This aggregation represents the initialization of the
-        value part of an AssociativeElementValueSpecification.
+        value part of an AssociativeElementValueSpecification. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -319,7 +325,42 @@ class ApplicationAssocMapValueSpecification:
         specifications for human readers, for example elements of a
         record type.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ArrayValueSpecification.element Applicable for:
+        RecordValueSpecification.field Not Applicable for:
+        ApplicationAssocMapElementValueSpecification.key Not Applicable
+        for: ApplicationAssocMapElementValueSpecification.value Not
+        Applicable for: CalibrationParameterValue.applInitValue Not
+        Applicable for: CalibrationParameterValue.implInitValue Not
+        Applicable for: CompositeRuleBasedValueSpecification.argument
+        Not Applicable for: ConstantSpecification.valueSpec Not
+        Applicable for: CryptoServiceKey.developmentValue Not Applicable
+        for: DiagnosticEnvDataCondition.compareValue Not Applicable for:
+        DiagnosticEnvDataElementCondition.compareValue Not Applicable
+        for: DiagnosticEnvSovdDataCondition.compareValue Not Applicable
+        for: FieldSenderComSpec.initValue Not Applicable for:
+        ISignal.initValue Not Applicable for:
+        ISignal.receptionDefaultValue Not Applicable for:
+        ISignal.timeoutSubstitutionValue Not Applicable for:
+        MetaDataItem.metaDataItemType Not Applicable for:
+        NonqueuedReceiverComSpec.initValue Not Applicable for:
+        NonqueuedReceiverComSpec.timeoutSubstitutionValue Not Applicable
+        for: NonqueuedSenderComSpec.initValue Not Applicable for:
+        NvProvideComSpec.ramBlockInitValue Not Applicable for:
+        NvProvideComSpec.romBlockInitValue Not Applicable for:
+        NvRequireComSpec.initValue Not Applicable for:
+        ParameterDataPrototype.initValue Not Applicable for:
+        ParameterProvideComSpec.initValue Not Applicable for:
+        ParameterRequireComSpec.initValue Not Applicable for:
+        PersistencyDataRequiredComSpec.initValue Not Applicable for:
+        PersistencyKeyValuePair.initValue Not Applicable for:
+        PortDefinedArgumentValue.value Not Applicable for:
+        PortPrototypeBlueprintInitValue.value Not Applicable for:
+        SomeipEventDeployment.eventReceptionDefaultValue Not Applicable
+        for: StateManagementCompareCondition.compareValue Not Applicable
+        for: SwDataDefPropsContent.invalidValue Not Applicable for:
+        UserDefinedEventDeployment.eventReceptionDefaultValue Not
+        Applicable for: VariableDataPrototype.initValue
     :ivar map_element_tuples: This aggregation represents the initial
         values for the elements of the
         ApplicationAssocMapValueSpecification.
@@ -403,12 +444,45 @@ class ArrayValueSpecification:
         specifications for human readers, for example elements of a
         record type.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ArrayValueSpecification.element Applicable for:
+        RecordValueSpecification.field Not Applicable for:
+        ApplicationAssocMapElementValueSpecification.key Not Applicable
+        for: ApplicationAssocMapElementValueSpecification.value Not
+        Applicable for: CalibrationParameterValue.applInitValue Not
+        Applicable for: CalibrationParameterValue.implInitValue Not
+        Applicable for: CompositeRuleBasedValueSpecification.argument
+        Not Applicable for: ConstantSpecification.valueSpec Not
+        Applicable for: CryptoServiceKey.developmentValue Not Applicable
+        for: DiagnosticEnvDataCondition.compareValue Not Applicable for:
+        DiagnosticEnvDataElementCondition.compareValue Not Applicable
+        for: DiagnosticEnvSovdDataCondition.compareValue Not Applicable
+        for: FieldSenderComSpec.initValue Not Applicable for:
+        ISignal.initValue Not Applicable for:
+        ISignal.receptionDefaultValue Not Applicable for:
+        ISignal.timeoutSubstitutionValue Not Applicable for:
+        MetaDataItem.metaDataItemType Not Applicable for:
+        NonqueuedReceiverComSpec.initValue Not Applicable for:
+        NonqueuedReceiverComSpec.timeoutSubstitutionValue Not Applicable
+        for: NonqueuedSenderComSpec.initValue Not Applicable for:
+        NvProvideComSpec.ramBlockInitValue Not Applicable for:
+        NvProvideComSpec.romBlockInitValue Not Applicable for:
+        NvRequireComSpec.initValue Not Applicable for:
+        ParameterDataPrototype.initValue Not Applicable for:
+        ParameterProvideComSpec.initValue Not Applicable for:
+        ParameterRequireComSpec.initValue Not Applicable for:
+        PersistencyDataRequiredComSpec.initValue Not Applicable for:
+        PersistencyKeyValuePair.initValue Not Applicable for:
+        PortDefinedArgumentValue.value Not Applicable for:
+        PortPrototypeBlueprintInitValue.value Not Applicable for:
+        SomeipEventDeployment.eventReceptionDefaultValue Not Applicable
+        for: StateManagementCompareCondition.compareValue Not Applicable
+        for: SwDataDefPropsContent.invalidValue Not Applicable for:
+        UserDefinedEventDeployment.eventReceptionDefaultValue Not
+        Applicable for: VariableDataPrototype.initValue
     :ivar elements: The value for a single array element. All
         ValueSpecifications aggregated by ArrayValueSpecification shall
-        have the same structure. The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was -1.
+        have the same structure.
     :ivar intended_partial_initialization_count: This attribute shall
         only have a meaning for dynamic arrays and shall be taken as a
         sanity check: the number filled in the attribute shall be
@@ -597,21 +671,63 @@ class ArrayValueSpecification:
 @dataclass(kw_only=True)
 class CompositeRuleBasedValueSpecification:
     """
-    This meta-class represents rule based values for DataPrototypes typed
-    by composite ApplicationDataTypes.
+    This meta-class represents rule-based values for DataPrototypes typed
+    by composite AutosarDataTypes.
 
     :ivar short_label: This can be used to identify particular value
         specifications for human readers, for example elements of a
         record type.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ArrayValueSpecification.element Applicable for:
+        RecordValueSpecification.field Not Applicable for:
+        ApplicationAssocMapElementValueSpecification.key Not Applicable
+        for: ApplicationAssocMapElementValueSpecification.value Not
+        Applicable for: CalibrationParameterValue.applInitValue Not
+        Applicable for: CalibrationParameterValue.implInitValue Not
+        Applicable for: CompositeRuleBasedValueSpecification.argument
+        Not Applicable for: ConstantSpecification.valueSpec Not
+        Applicable for: CryptoServiceKey.developmentValue Not Applicable
+        for: DiagnosticEnvDataCondition.compareValue Not Applicable for:
+        DiagnosticEnvDataElementCondition.compareValue Not Applicable
+        for: DiagnosticEnvSovdDataCondition.compareValue Not Applicable
+        for: FieldSenderComSpec.initValue Not Applicable for:
+        ISignal.initValue Not Applicable for:
+        ISignal.receptionDefaultValue Not Applicable for:
+        ISignal.timeoutSubstitutionValue Not Applicable for:
+        MetaDataItem.metaDataItemType Not Applicable for:
+        NonqueuedReceiverComSpec.initValue Not Applicable for:
+        NonqueuedReceiverComSpec.timeoutSubstitutionValue Not Applicable
+        for: NonqueuedSenderComSpec.initValue Not Applicable for:
+        NvProvideComSpec.ramBlockInitValue Not Applicable for:
+        NvProvideComSpec.romBlockInitValue Not Applicable for:
+        NvRequireComSpec.initValue Not Applicable for:
+        ParameterDataPrototype.initValue Not Applicable for:
+        ParameterProvideComSpec.initValue Not Applicable for:
+        ParameterRequireComSpec.initValue Not Applicable for:
+        PersistencyDataRequiredComSpec.initValue Not Applicable for:
+        PersistencyKeyValuePair.initValue Not Applicable for:
+        PortDefinedArgumentValue.value Not Applicable for:
+        PortPrototypeBlueprintInitValue.value Not Applicable for:
+        SomeipEventDeployment.eventReceptionDefaultValue Not Applicable
+        for: StateManagementCompareCondition.compareValue Not Applicable
+        for: SwDataDefPropsContent.invalidValue Not Applicable for:
+        UserDefinedEventDeployment.eventReceptionDefaultValue Not
+        Applicable for: VariableDataPrototype.initValue
     :ivar rule: This denotes the name of the rule of the
         RuleBasedValueSpecification. The rule determines the calculation
         specification according which the arguments are used to
         calculated the values.
     :ivar arguments: This represents the collection of aggregated
         ValueSpecifications. The last ValueSpecification in the
-        collection shall be taken to execute the filling rule.
+        collection shall be taken to execute the filling rule. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
+    :ivar compound_primitive_arguments: This represents the collection
+        of aggregated ValueSpecifications for compound primitive data
+        type. The last ValueSpecification in the collection shall be
+        taken to execute the filling rule.
     :ivar max_size_to_fill: If a rule is chosen which does not fill
         until the end, this determines until which size the rule shall
         fill the values.
@@ -658,6 +774,16 @@ class CompositeRuleBasedValueSpecification:
         default=None,
         metadata={
             "name": "ARGUMENTS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    compound_primitive_arguments: (
+        CompositeRuleBasedValueSpecification.CompoundPrimitiveArguments | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "COMPOUND-PRIMITIVE-ARGUMENTS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -715,6 +841,29 @@ class CompositeRuleBasedValueSpecification:
             },
         )
 
+    @dataclass(kw_only=True)
+    class CompoundPrimitiveArguments:
+        application_rule_based_value_specification: list[
+            ApplicationRuleBasedValueSpecification
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "APPLICATION-RULE-BASED-VALUE-SPECIFICATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        application_value_specification: list[
+            ApplicationValueSpecification
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "APPLICATION-VALUE-SPECIFICATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class RecordValueSpecification:
@@ -725,16 +874,49 @@ class RecordValueSpecification:
         specifications for human readers, for example elements of a
         record type.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ArrayValueSpecification.element Applicable for:
+        RecordValueSpecification.field Not Applicable for:
+        ApplicationAssocMapElementValueSpecification.key Not Applicable
+        for: ApplicationAssocMapElementValueSpecification.value Not
+        Applicable for: CalibrationParameterValue.applInitValue Not
+        Applicable for: CalibrationParameterValue.implInitValue Not
+        Applicable for: CompositeRuleBasedValueSpecification.argument
+        Not Applicable for: ConstantSpecification.valueSpec Not
+        Applicable for: CryptoServiceKey.developmentValue Not Applicable
+        for: DiagnosticEnvDataCondition.compareValue Not Applicable for:
+        DiagnosticEnvDataElementCondition.compareValue Not Applicable
+        for: DiagnosticEnvSovdDataCondition.compareValue Not Applicable
+        for: FieldSenderComSpec.initValue Not Applicable for:
+        ISignal.initValue Not Applicable for:
+        ISignal.receptionDefaultValue Not Applicable for:
+        ISignal.timeoutSubstitutionValue Not Applicable for:
+        MetaDataItem.metaDataItemType Not Applicable for:
+        NonqueuedReceiverComSpec.initValue Not Applicable for:
+        NonqueuedReceiverComSpec.timeoutSubstitutionValue Not Applicable
+        for: NonqueuedSenderComSpec.initValue Not Applicable for:
+        NvProvideComSpec.ramBlockInitValue Not Applicable for:
+        NvProvideComSpec.romBlockInitValue Not Applicable for:
+        NvRequireComSpec.initValue Not Applicable for:
+        ParameterDataPrototype.initValue Not Applicable for:
+        ParameterProvideComSpec.initValue Not Applicable for:
+        ParameterRequireComSpec.initValue Not Applicable for:
+        PersistencyDataRequiredComSpec.initValue Not Applicable for:
+        PersistencyKeyValuePair.initValue Not Applicable for:
+        PortDefinedArgumentValue.value Not Applicable for:
+        PortPrototypeBlueprintInitValue.value Not Applicable for:
+        SomeipEventDeployment.eventReceptionDefaultValue Not Applicable
+        for: StateManagementCompareCondition.compareValue Not Applicable
+        for: SwDataDefPropsContent.invalidValue Not Applicable for:
+        UserDefinedEventDeployment.eventReceptionDefaultValue Not
+        Applicable for: VariableDataPrototype.initValue
     :ivar fields: The value for a single record field. This could also
         be mapped explicitly to a record element of the data type using
         the shortName of the ValueSpecification. But this would
         introduce a relationship to the data type that is too strong. As
         of now, it is only important that the structure of the data type
-        matches the structure of the ValueSpecification indepenently of
-        the shortNames. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        matches the structure of the ValueSpecification independently of
+        the shortNames.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

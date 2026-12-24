@@ -22,12 +22,10 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class EthTcpIpProps:
     """
-    @RESTRICT_TO_STANDARD:CP!
-
-    This meta-class is used to configure the EcuInstance specific TcpIp
-    Stack attributes. @END_RESTRICT_TO_STANDARD! @RESTRICT_TO_STANDARD:AP!
-    This meta-class is used to configure the Machine specific TcpIp Stack
-    attributes. @END_RESTRICT_TO_STANDARD!
+    '''begin restrict to CP''' This meta-class is used to configure the
+    EcuInstance specific TcpIp Stack attributes. '''end restrict to CP'''
+    '''begin restrict to AP''' This meta-class is used to configure the
+    Machine specific TcpIp Stack attributes. '''end restrict to AP'''.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -55,7 +53,10 @@ class EthTcpIpProps:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar tcp_props: TCP configuration properties
     :ivar udp_props: UDP configuration properties
     :ivar s: Checksum calculated by the user's tool environment for an

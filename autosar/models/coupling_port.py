@@ -26,7 +26,9 @@ from .ethernet_wakeup_sleep_on_dataline_config_subtypes_enum import (
     EthernetWakeupSleepOnDatalineConfigSubtypesEnum,
 )
 from .identifier import Identifier
+from .mac_address_vlan_membership import MacAddressVlanMembership
 from .mac_multicast_group_subtypes_enum import MacMulticastGroupSubtypesEnum
+from .mac_sec_props import MacSecProps
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .plca_props import PlcaProps
@@ -91,12 +93,18 @@ class CouplingPort:
         For outgoing messages with this identifier, the tag is removed
         at the port (egress untagging, depending on the
         VlanMembership.sendActivity).
+    :ivar mac_address_vlan_assignments: Statically defines the
+        assignment of MAC-Multicast-Addresses, optionally together with
+        VLANs, to this CouplingPort.
     :ivar mac_layer_type: Specifies the mac layer type of the
         CouplingPort.
     :ivar mac_multicast_address_refs: Assigns a set of MAC-Multicast-
         Addresses which are addressable via this CouplingPort. This is a
         static pre-configuration and further addresses may be learned
         during runtime.
+    :ivar mac_sec_propss: Properties to configure MACsec (Media access
+        control security) and the MKA (MACsec Key Agreement) for the
+        CouplingPort (PHY).
     :ivar physical_layer_type: Specifies the physical layer type of the
         CouplingPort.
     :ivar plca_props: Optional properties for configuration of PLCA
@@ -116,7 +124,9 @@ class CouplingPort:
     :ivar wakeup_sleep_on_dataline_config_ref: Optional reference to
         EthernetWakeupSleepOnDatalineConfig.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        CouplingElement.couplingPort Not Applicable for:
+        EthernetCommunicationControllerContent.couplingPort
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -254,6 +264,16 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    mac_address_vlan_assignments: (
+        CouplingPort.MacAddressVlanAssignments | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "MAC-ADDRESS-VLAN-ASSIGNMENTS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     mac_layer_type: EthernetMacLayerTypeEnum | None = field(
         default=None,
         metadata={
@@ -271,6 +291,14 @@ class CouplingPort:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+    )
+    mac_sec_propss: CouplingPort.MacSecPropss | None = field(
+        default=None,
+        metadata={
+            "name": "MAC-SEC-PROPSS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
     )
     physical_layer_type: EthernetPhysicalLayerTypeEnum | None = field(
         default=None,
@@ -393,6 +421,17 @@ class CouplingPort:
         )
 
     @dataclass(kw_only=True)
+    class MacAddressVlanAssignments:
+        mac_address_vlan_membership: list[MacAddressVlanMembership] = field(
+            default_factory=list,
+            metadata={
+                "name": "MAC-ADDRESS-VLAN-MEMBERSHIP",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
     class MacMulticastAddressRefs:
         mac_multicast_address_ref: list[
             CouplingPort.MacMulticastAddressRefs.MacMulticastAddressRef
@@ -413,6 +452,17 @@ class CouplingPort:
                     "type": "Attribute",
                 }
             )
+
+    @dataclass(kw_only=True)
+    class MacSecPropss:
+        mac_sec_props: list[MacSecProps] = field(
+            default_factory=list,
+            metadata={
+                "name": "MAC-SEC-PROPS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
 
     @dataclass(kw_only=True)
     class PncMappingRefs:

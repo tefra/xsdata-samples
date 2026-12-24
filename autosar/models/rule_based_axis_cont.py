@@ -27,8 +27,8 @@ class RuleBasedAxisCont:
         STD_AXIS * COM_AXIS * RES_AXIS  (swArraysize necessary)
     :ivar unit_ref: This represents the physical unit of the provided
         values.
-    :ivar sw_arraysize: For multidimensional compound primitivies
-        (curve, map ...) it is necessary to know the dimensions.They are
+    :ivar sw_arraysize: For multidimensional compound primitives (curve,
+        map ...) it is necessary to know the dimensions.They are
         specified using swArraySize.
     :ivar sw_axis_index: This property allows to explicitly assign the
         axis contents to a particular axis. It is specified by numbers

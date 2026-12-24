@@ -33,22 +33,22 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class PncMapping:
     """
-    @RESTRICT_TO_STANDARD:CP!
+    '''begin restrict to CP''' Describes a mapping between one or several
+    Virtual Function Clusters onto Partial Network Clusters.
 
-    Describes a mapping between one or several Virtual Function Clusters
-    onto Partial Network Clusters. A Virtual Function Cluster is realized
-    by a PortGroup. A Partial Network Cluster is realized by one or more
-    IPduGroups. @END_RESTRICT_TO_STANDARD! @RESTRICT_TO_STANDARD:AP!
-    Describes a mapping between one or several Virtual Function Clusters
-    onto Partial Network Clusters. A Virtual Function Cluster is realized
-    by a PortGroup. A Partial Network Cluster is realized by one or more
-    ServiceInstances. @END_RESTRICT_TO_STANDARD!
+    A Virtual Function Cluster is realized by a PortGroup. A Partial
+    Network Cluster is realized by one or more IPduGroups. '''end restrict
+    to CP''' '''begin restrict to AP''' Describes a mapping between one or
+    several Virtual Function Clusters onto Partial Network Clusters. A
+    Virtual Function Cluster is realized by a PortGroup. A Partial Network
+    Cluster is realized by one or more ServiceInstances. '''end restrict to
+    AP'''.
 
     :ivar desc: This represents a general but brief (one paragraph)
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particlar
+        object in question. More elaborate documentation, (in particular
         how the object is built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Describable. It affects the expected existence
@@ -108,7 +108,8 @@ class PncMapping:
         ECU is directly connected to a network which supports partial
         network.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.pncMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

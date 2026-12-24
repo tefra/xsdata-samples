@@ -19,7 +19,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DiagEventDebounceMonitorInternal:
     """
-    "This meta-class represents the ability to indicate that no Dem
+    This meta-class represents the ability to indicate that no Dem
     pre-debounce algorithm shall be used for this diagnostic monitor.
 
     The SWC might implement an internal debouncing algorithm and report

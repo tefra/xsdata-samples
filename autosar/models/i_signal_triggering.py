@@ -64,7 +64,8 @@ class ISignalTriggering:
         transported on the PhysicalChannel. This reference forms an XOR
         relationship with the ISignalTriggering-ISignalGroup reference.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        PhysicalChannel.iSignalTriggering
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

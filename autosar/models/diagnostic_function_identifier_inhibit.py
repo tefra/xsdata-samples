@@ -55,7 +55,10 @@ class DiagnosticFunctionIdentifierInhibit:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar function_identifier_ref: This represents the corresponding
         function identifier.
     :ivar inhibit_sources: This represents a collection of

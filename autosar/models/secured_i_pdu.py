@@ -12,7 +12,6 @@ from .boolean import Boolean
 from .category_string import CategoryString
 from .contained_i_pdu_props import ContainedIPduProps
 from .identifier import Identifier
-from .integer import Integer
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .pdu_triggering_subtypes_enum import PduTriggeringSubtypesEnum
@@ -27,6 +26,7 @@ from .secure_communication_freshness_props_subtypes_enum import (
 from .secure_communication_props import SecureCommunicationProps
 from .secured_pdu_header_enum import SecuredPduHeaderEnum
 from .short_name_fragment import ShortNameFragment
+from .unlimited_integer import UnlimitedInteger
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -69,7 +69,10 @@ class SecuredIPdu:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar has_dynamic_length: This attribute defines whether the Pdu has
         dynamic length (true) or not (false). Please note that the usage
         of this attribute is restricted by [constr_3448].
@@ -86,6 +89,14 @@ class SecuredIPdu:
         collected inside a ContainerIPdu.
     :ivar authentication_props_ref: Reference to authentication
         properties that are valid for this SecuredIPdu.
+    :ivar dynamic_runtime_length_handling: Defines whether the length
+        information for handling this SecuredIPdu with
+        SecuredIPdu.useSecuredPduHeader=noHeader is taken from the
+        configuration or from the actually provided length information
+        during runtime. true: SecuredIPdu length information is taken
+        from the actually provided length information during runtime.
+        false: SecuredIPdu length information is taken from the
+        configuration.
     :ivar freshness_props_ref: Reference to freshness properties that
         are valid for this SecuredIPdu.
     :ivar payload_ref: Reference to a Pdu that will be protected against
@@ -216,7 +227,7 @@ class SecuredIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    length: Integer | None = field(
+    length: UnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "LENGTH",
@@ -249,6 +260,14 @@ class SecuredIPdu:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+    )
+    dynamic_runtime_length_handling: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "DYNAMIC-RUNTIME-LENGTH-HANDLING",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
     )
     freshness_props_ref: SecuredIPdu.FreshnessPropsRef | None = field(
         default=None,

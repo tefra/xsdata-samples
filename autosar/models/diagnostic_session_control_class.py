@@ -20,6 +20,7 @@ from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
+from .time_value import TimeValue
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -56,12 +57,18 @@ class DiagnosticSessionControlClass:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar access_permission_ref: This represents the collection of
         DiagnosticAccessPermissions that allow for the execution of the
         referencing DiagnosticServiceClass.
     :ivar access_permission_validity: This attribute is responsible for
         clarifying the validity of the accessPermission reference.
+    :ivar s_3_server_timeout: Time for the server to keep a diagnostic
+        session other than the default session active while not
+        receiving any diagnostic request message.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -183,6 +190,14 @@ class DiagnosticSessionControlClass:
         default=None,
         metadata={
             "name": "ACCESS-PERMISSION-VALIDITY",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    s_3_server_timeout: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "S-3-SERVER-TIMEOUT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

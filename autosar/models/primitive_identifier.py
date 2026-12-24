@@ -12,7 +12,7 @@ class PrimitiveIdentifier:
 
     Please note that this meta-class has only been introduced to fix an
     issue with the generation of attributes on primitives in context with
-    [TR_APRXML_00024].
+    [TPS_XMLSPR_00024].
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

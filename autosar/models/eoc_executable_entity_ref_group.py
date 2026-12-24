@@ -13,8 +13,10 @@ from .eoc_executable_entity_ref_abstract_subtypes_enum import (
 )
 from .identifier import Identifier
 from .integer import Integer
+from .let_data_exchange_paradigm_enum import LetDataExchangeParadigmEnum
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .positive_integer import PositiveInteger
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 from .timing_description_event_chain_subtypes_enum import (
@@ -62,15 +64,26 @@ class EocExecutableEntityRefGroup:
         design notes.
     :ivar direct_successor_refs: The direct successor of an executable
         entity or a group of executable entities.
+    :ivar let_data_exchange_paradigm: Specifies the data exchange
+        paradigm between [ARMetaClass{ExecutableEntity}]s within a LET
+        interval.
     :ivar let_interval_refs: This association references the
         TimingDescriptionEventChain that plays the role of a LET
         interval the executable entities in the group are assigned to.
+        [ARTraceRefExt{constr_4554}] applies.
+    :ivar max_cycle_repetitions: '''Repetitive Execution Order
+        Constraint only:''' The number of repetitions (cycles) of the
+        event in the Repetitive Execution Order Constraint.
     :ivar max_cycles: In case of a Repetitive Execution Order Constraint
         this attribute specifies the number of cycles the Execution
         Order Constraint is considering.
     :ivar max_slots: In case of a Repetitive Execution Order Constraint
         this attribute specifies the number of slots every cycle of the
         Execution Order Constraint is consisting of.
+    :ivar max_slots_per_cycle: '''Repetitive Execution Order Constraint
+        only:''' The number of [ARMetaClass{ExecutableEntity}]s (slots)
+        that are executed in a given order within a cycle, for the
+        Repetitive Execution Order Constraint.
     :ivar nested_element_refs: This association is used to establish
         hierarchies of EOCEER Groups and References.
     :ivar successor_refs: The logical successor of an executable entity
@@ -185,6 +198,14 @@ class EocExecutableEntityRefGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    let_data_exchange_paradigm: LetDataExchangeParadigmEnum | None = field(
+        default=None,
+        metadata={
+            "name": "LET-DATA-EXCHANGE-PARADIGM",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     let_interval_refs: EocExecutableEntityRefGroup.LetIntervalRefs | None = (
         field(
             default=None,
@@ -194,6 +215,14 @@ class EocExecutableEntityRefGroup:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+    )
+    max_cycle_repetitions: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "MAX-CYCLE-REPETITIONS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
     )
     max_cycles: Integer | None = field(
         default=None,
@@ -207,6 +236,14 @@ class EocExecutableEntityRefGroup:
         default=None,
         metadata={
             "name": "MAX-SLOTS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    max_slots_per_cycle: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "MAX-SLOTS-PER-CYCLE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

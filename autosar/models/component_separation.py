@@ -28,7 +28,8 @@ class ComponentSeparation:
     :ivar introduction: This represents introductory documentation about
         the mapping constraint.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SystemMapping.mappingConstraint
     :ivar mapping_scope: This attribute indicates whether the
         ComponentSeparation mapping constraint applies to different
         ECUs, partitions or cores. If this attribute is not specified

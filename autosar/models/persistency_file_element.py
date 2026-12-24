@@ -57,9 +57,8 @@ class PersistencyFileElement:
         update strategy of the respective PersistencyInterfaceElement.
     :ivar content_uri: This attribute represents the URI that identifies
         the initial content of the PersistencyFile.
-    :ivar file_name: This attribute holds filename part of the storage
-        location for the PersistencyFileProxy, e.g. file on the file
-        system.
+    :ivar file_name: This attribute holds the filename part of the
+        storage location, e.g. file on the file system.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

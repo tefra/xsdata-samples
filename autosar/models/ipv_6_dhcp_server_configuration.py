@@ -24,7 +24,7 @@ class Ipv6DhcpServerConfiguration:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particlar
+        object in question. More elaborate documentation, (in particular
         how the object is built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Describable. It affects the expected existence
@@ -42,7 +42,8 @@ class Ipv6DhcpServerConfiguration:
         255.255.255.255
     :ivar default_lease_time: Amount of time in seconds that a client
         may keep the IP address.
-    :ivar dns_server_addresses:
+    :ivar dns_server_addresses: IP addresses of preconfigured DNS
+        servers. Notation: FFFF:...:FFFF.
     :ivar network_mask: Default network mask to be used by DHCP clients.
         Notation 255.255.255.255
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -160,11 +161,6 @@ class Ipv6DhcpServerConfiguration:
 
     @dataclass(kw_only=True)
     class DnsServerAddresses:
-        """
-        :ivar dns_server_address: IP addresses of preconfigured DNS
-            servers. Notation: FFFF:...:FFFF.
-        """
-
         dns_server_address: list[Ip6AddressString] = field(
             default_factory=list,
             metadata={

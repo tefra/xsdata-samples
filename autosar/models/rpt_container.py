@@ -27,11 +27,11 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class RptContainer:
     """
-    This meta class defines a byPassPoint and the relation to a rptHook.
+    This meta-class defines a byPassPoint and the relation to a rptHook.
 
     Additionally it may contain further rptContainers if the byPassPoint is
-    not atomic. For example a byPassPoint refereing to a RunnableEntity may
-    contain rptContainers referring to the data access points of the
+    not atomic. For example a byPassPoint referencing to a RunnableEntity
+    may contain rptContainers referring to the data access points of the
     RunnableEntity. The RptContainer structure on M1 shall follow the M1
     structure of the Software Component Descriptions. The category
     attribute denotes which level of the Software Component Description is
@@ -62,24 +62,20 @@ class RptContainer:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar by_pass_point_irefs: byPassPoint desribes the required
+    :ivar by_pass_point_irefs: byPassPoint describes the required
         preparation of the host ECU. At a byPassPoint  the host ECU
         shall be capable to communicate with a RPT System in order to
         support the execution of the rapid prototyping algorithms with
         the original data calculated by the host system and to replace
         dedicated results of  the host system by the results of the
-        rapid prototyping algorithm. The upper multiplicity of this role
-        has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was -1.
+        rapid prototyping algorithm.
     :ivar explicit_rpt_profile_selection_refs: This attribute defines
         the applicable RptProfiles for the specific RptContainer. If not
         any references to a specific RptProfile is defined, all
         RptProfiles defined in the RapidPrototypingScenario are
         applicable.
     :ivar rpt_containers: Sub-level rptContainer definitions of this
-        specific rapid prototyping scenario. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        specific rapid prototyping scenario.
     :ivar rpt_executable_entity_properties: Describes the required code
         preparation for rapid prototyping at ExecutableEntity
         invocation.
@@ -93,7 +89,9 @@ class RptContainer:
         accessibility of data and modes by the rapid prototyping
         tooling.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        RapidPrototypingScenario.rptContainer Applicable for:
+        RptContainer.rptContainer
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

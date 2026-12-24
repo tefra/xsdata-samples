@@ -14,9 +14,13 @@ class MetaDataItem:
     This meta-class represents a single meta-data item.
 
     :ivar length: This attribute determines the length of the
-        MetaDataItem at run-time.
+        [ARTechTerm{MetaDataItem}] at run-time. The length is given in
+        bytes.
     :ivar meta_data_item_type: This aggregation contributes the
-        specification of the concrete meta-data item type.
+        specification of the concrete meta-data item type. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

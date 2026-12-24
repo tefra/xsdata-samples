@@ -1,0 +1,1670 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:LONG-NAME>
+        <ns0:L-4 L="EN">AUTOSAR</ns0:L-4>
+      </ns0:LONG-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>PhysicalUnits</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Units_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:REFERENCE-BASES>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>PhysicalDimensions</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/PhysicalUnits/PhysicalDimensions_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+              </ns0:REFERENCE-BASES>
+              <ns0:ELEMENTS>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Ampr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Ampere</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>A</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">I1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>AmprPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Ampere Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>A/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1I1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>AmprSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Amperesecond</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>As</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">T1I1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Bar</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Bar</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>bar</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1E-05</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>BarPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Bar Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>bar/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1E-05</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Bel</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Bel</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>B</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_5</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Bit</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Bit</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>bit</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_6</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>BitPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Bit Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>bit/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>BytPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Byte Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Byte/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.125</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Byte</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Byte</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Byte</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.125</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_6</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Cd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Candela</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>cd</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Illmn1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>CentiMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Centimeter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>cm</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>100.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>CentiMtrSqd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Square Centimeter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>cm^2</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>10000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Coulomb</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Coulomb</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>C</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">T1I1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Day</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Day</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>d</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.15740740740741E-05</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Ti1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>DeciBel</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Decibel</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>dB</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>10.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_5</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Deg</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Degree</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>°</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>360.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>DegCgrd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Degree Celsius (Absolute Temperature)</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>°C</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>-273.15</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">T1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>DegPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Degree Per Sec</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>°/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>360.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Frd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Farad</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>F</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg2MNeg1Ti4I2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Gr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Gram</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>g</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>GrPerLtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Gram Per Liter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>g/l</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg3M1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>GrPerMol</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Gram Per Mole</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>g/mol</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1AmntNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>GrPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Gram Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>g/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>HectoPa</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Hectopascal</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>hPa</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.01</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>HectoPaPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Hectopascal Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>hPa/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.01</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>HectoPaPerVolt</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Hectopascal Per Volt</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>hPa/V</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.01</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg3Ti1I1_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>HectoPaSecPerMtrCubd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Hectopascal Per Cubic Meter Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>hPa/((m^3)/s)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.01</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg4M1TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Henry</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Henry</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>H</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2INeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>HenryPerMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Henry Per Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>H/m</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1M1TiNeg2INeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Hr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Hour</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>h</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.000277777777777778</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Ti1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Hz</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Hertz</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Hz</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Jou</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Joule</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>J</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>JouPerKelvin</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Joule Per Kelvin</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>J/K</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2TNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>JouPerKiloGr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Joule Per Kilogram</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>J/kg</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>JouPerKiloGrPerKelvin</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Joule Per Kilogram Per Kelvin</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>J/(kg*K)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2TiNeg2TNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>JouPerMol</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Joule Per Mole</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>J/mol</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2AmntNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>JouPerMolPerKelvin</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Joule Per Mole Per Kelvin</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>J/(mol*K)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2TNeg1AmntNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Kat</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Katal</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>kat</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1Amnt1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KelvinAbslt</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kelvin (Absolute Temperature)</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>K</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">T1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KelvinPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kelvin Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>K/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1T1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KelvinRel</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kelvin (Relative Temperature, Temperature Difference)</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>K</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">T1_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloBitPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilobit Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>kbit/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.001</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloGr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilogram</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>kg</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloGrPerHr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilogram Per Hour</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>kg/h</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>3600.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloGrPerMtrCubd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilogram Per Cubic Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>kg/(m^3)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg3M1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloGrPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilogram Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>kg/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloGrSqrMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilogram Square Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>kg*(m^2)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloHz</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilohertz</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>kHz</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.001</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloJou</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilojoule</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>kJ</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.001</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilometer</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>km</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.001</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloMtrPerHr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilometer Per Hour</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>km/h</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>3.6</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloMtrPerHrPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilometer Per Hour Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>(km/h)/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>3.6</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloNwt</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilonewton</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>kN</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.001</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1M1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloNwtMtrPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilonewtonmeter Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>(kN*m)/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.001</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloOhm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kiloohm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>kΩ</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.001</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3INeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloVolt</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilovolt</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>kV</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.001</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3INeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloWatt</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilowatt</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>kW</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.001</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloWattHr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilowatthour</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>kWh</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>2.77777777777778E-07</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>KiloWattHrPer100KiloMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Kilowatthour Per 100 Kilometer</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>kWh/(100*km)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.0277777777777778</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1M1TiNeg2_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Ltr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Liter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>l</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>LtrPer100KiloMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Liter Per 100 Kilometer</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>l/(100km)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>100000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>LtrPerHr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Liter Per Hour</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>l/h</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>3600000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len3TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>LtrPerKiloMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Liter Per Kilometer</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>l/km</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MegaBitPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Megabit Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Mbit/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1E-06</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MegaHz</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Megahertz</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>MHz</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1E-06</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MegaJou</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Megajoule</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>MJ</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1E-06</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MegaOhm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Megaohm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>MΩ</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1E-06</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3INeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MegaPa</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Megapascal</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>MPa</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1E-06</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MegaWatt</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Megawatt</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>MW</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1E-06</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MicroAmpr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Microampere</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>µA</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">I1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MicroFrd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Microfarad</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>µF</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg2MNeg1Ti4I2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MicroGr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Microgram</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>µg</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MicroJou</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Microjoule</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>µJ</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MicroLtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Microliter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>µl</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MicroLtrPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Microliter Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>µl/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len3TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MicroMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Micrometer</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>µm</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MicroSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Microsecond</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>µs</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Ti1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MicroTesla</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Microtesla</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>µT</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg2INeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliAmpr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Milliampere</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mA/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">I1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliAmprPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Milliampere Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mA/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1I1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliBar</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Millibar</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mbar</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.01</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliFrd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Millifarad</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mF</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg2MNeg1Ti4I2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliGr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Milligram</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mg</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliGrPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Milligram Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mg/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliJou</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Millijoule</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mJ</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliLtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Milliliter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>ml</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Millimeter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mm</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliMtrCubd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Cubic Millimeter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mm^3</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliMtrCubdPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Cubic Millimeter Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>(mm^3)/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len3TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliOhm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Milliohm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mΩ</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3INeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Millisecond</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>ms</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Ti1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliTesla</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Millitesla</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mT</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg2INeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliVolt</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Millivolt</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mV</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3INeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliVoltPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Millivolt Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mV/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg4INeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MilliWatt</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Milliwatt</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mW</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Mins</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Minute</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>min</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.0166666666666667</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Ti1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Ml</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Mile</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mile</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.000621371192237333</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MlPerHr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Miles Per Hour</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mph</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>2.2369362920544</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Mol</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Mole</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mol</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Amnt1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MolPerLtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Mole Per Liter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mol/l</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.001</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg3Amnt1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MolPerLtrPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Mol Per Liter Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>(mol/l)/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.001</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg3TiNeg1Amnt1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MolPerMtrCubd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Mole Per Cubic Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mol/(m^3)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg3Amnt1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MolPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Mole Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>mol/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1Amnt1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Mtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>m</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MtrCubd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Cubic Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>m^3</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MtrCubdPerHr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Cubic Meter Per Hour</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>(m^3)/h</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>3600.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len3TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MtrCubdPerHrPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Cubic Meter Per Hour Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>(m^3)/(h*s)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>3600.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len3TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MtrCubdPerKiloGr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Cubic Meter Per Kilogram</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>(m^3)/kg</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len3MNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MtrPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Meter Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>m/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MtrPerSecCubd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Meter Per Cubic Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>m/(s^3)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1TiNeg3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MtrPerSecSqd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Meter Per Square Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>m/(s^2)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MtrSqd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Square Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>m^2</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>MtrSqdPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Square Meter Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>(m^2)/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2Ti1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NanoFrd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Nanofarad</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>nF</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg2MNeg1Ti4I2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NanoSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Nanosecond</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>ns</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Ti1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NoUnit</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Neither Physical nor Mathematical Unit</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>-</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Nwt</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Newton</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>N</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1M1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NwtMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Newtonmeter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Nm</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NwtMtrPerRpm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Newtonmeter Per Rpm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Nm/rpm</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.0166666666666667</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NwtMtrPerRpmPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Newtonmeter Per Rpm Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Nm/(rpm/s)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.0166666666666667</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NwtMtrPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Newtonmeter Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>(N*m)/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NwtMtrSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Newtonmeter Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Nm*s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NwtMtrSqrSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Newtonmeter Square Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Nm*(s^2)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NwtPerMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Newton Per Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>N/m</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>NwtSecPerMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Newtonsecond Per Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Ns/m</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg1_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Ohm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Ohm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Ω</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3INeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Pa</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Pascal</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Pa</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>PaPerMtrCubdPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Pascal Per Cubic Meter Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Pa/((m^3)/s)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg4M1TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>PaPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Pascal Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Pa/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg3</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>PaSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Pascal Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Pa*s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1M1TiNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>PerMille</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Permille</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>‰</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>PerMin</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Per Minute</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>1/min</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>60.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>PerMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Per Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>1/m</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>PerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>1/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>PerSecSqd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Per Square Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>1/(s^2)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Perc</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Percent</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>%</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>100.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>PercPerMilliSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Percent Per Millisecond</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>%/ms</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.1</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>PercPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Percent Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>%/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>100.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>PicoFrd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Picofarad</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>pF</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg2MNeg1Ti4I2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>PicoSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Picosecond</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>ps</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Ti1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Ppm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Parts Per Million</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>ppm</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1000000.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Rad</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Radian</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>rad</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>6.28318530717958</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">NoDimension_2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>RadPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Radian Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>rad/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>6.28318530717958</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>RadPerSecSqd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Radian Per Square Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>rad/(s^2)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>6.28318530717958</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Rpm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Revolutions Per Minute</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>rpm</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>60.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg1_2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>RpmPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Revolutions Per Minute Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>rpm/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>60.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">TiNeg2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>S</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Siemens</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>S</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg2MNeg1Ti3I2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>SPerMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Siemens Per Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>S/m</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg3MNeg1Ti3I2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>SPerMtrPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Siemens Per Meter Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>S/(m*s)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">LenNeg3MNeg1Ti2I2</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Sec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Ti1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Tesla</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Tesla</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>T</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg2INeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Tonne</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Tonne</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>t</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.001</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Volt</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Volt</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>V</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3INeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>VoltPerMilliSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Volt Per Millisecond</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>V/ms</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>0.001</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg4INeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>VoltPerMtr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Volt Per Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>V/m</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1M1TiNeg3INeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>VoltPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Volt Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>V/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg4INeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Watt</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Watt</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>W</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg3_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>WattPerKelvinPerMtrSqd</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Watt Per Kelvin Per Square Meter</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>W/(K*m^2)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">M1TiNeg3TNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>WattPerMtrPerKelvin</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Watt Per Meter Per Kelvin</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>W/(m*K)</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len1M1TiNeg3TNeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>WattPerSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Watt Per Second</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>W/s</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg4</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>WattSec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Wattsecond</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Ws</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2_1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Wb</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Weber</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>Wb</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>1.0</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Len2M1TiNeg2INeg1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+                <ns0:UNIT>
+                  <ns0:SHORT-NAME>Yr</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">Year</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DISPLAY-NAME>a</ns0:DISPLAY-NAME>
+                  <ns0:FACTOR-SI-TO-UNIT>3.16880878140289E-08</ns0:FACTOR-SI-TO-UNIT>
+                  <ns0:OFFSET-SI-TO-UNIT>0.0</ns0:OFFSET-SI-TO-UNIT>
+                  <ns0:PHYSICAL-DIMENSION-REF BASE="PhysicalDimensions" DEST="PHYSICAL-DIMENSION">Ti1</ns0:PHYSICAL-DIMENSION-REF>
+                </ns0:UNIT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

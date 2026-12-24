@@ -30,6 +30,9 @@ from .ref import Ref
 from .revision_label_string import RevisionLabelString
 from .root_sw_composition_prototype import RootSwCompositionPrototype
 from .short_name_fragment import ShortNameFragment
+from .system_com_spec_definition_set_subtypes_enum import (
+    SystemComSpecDefinitionSetSubtypesEnum,
+)
 from .system_mapping import SystemMapping
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -38,18 +41,18 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class System:
     """
-    @RESTRICT_TO_STANDARD:CP!
+    '''begin restrict to CP''' The top level element of the System
+    Description.
 
-    The top level element of the System Description. The System description
-    defines five major elements: Topology, Software, Communication, Mapping
-    and Mapping Constraints. The System element directly aggregates the
-    elements describing the Software, Mapping and Mapping Constraints; it
-    contains a reference to an ASAM FIBEX description specifying
-    Communication and Topology. @END_RESTRICT_TO_STANDARD!
-    @RESTRICT_TO_STANDARD:AP! The top level element of the System
-    Description. @END_RESTRICT_TO_STANDARD! @RESTRICT_TO_STANDARD:FO! The
-    top level element of the Abstract Platform System Description.
-    @END_RESTRICT_TO_STANDARD!
+    The System description defines five major elements: Topology, Software,
+    Communication, Mapping and Mapping Constraints. The System element
+    directly aggregates the elements describing the Software, Mapping and
+    Mapping Constraints; it contains a reference to an ASAM FIBEX
+    description specifying Communication and Topology. '''end restrict to
+    CP''' '''begin restrict to AP''' The top level element of the System
+    Description. '''end restrict to AP''' '''begin restrict to FO''' The
+    top level element of the Abstract Platform System Description. '''end
+    restrict to FO'''.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -77,12 +80,13 @@ class System:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar system_documentations: Possibility to provide additional
         documentation while defining the System. The System
-        documentation can be composed of several chapters. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        documentation can be composed of several chapters.
     :ivar client_id_definition_set_refs: Set of Client Identifiers that
         are used for inter-ECU client-server communication in the
         System.
@@ -96,22 +100,38 @@ class System:
         in the context of the enclosing System.
     :ivar j_1939_shared_address_clusters: Collection of J1939Clusters
         that share a common address space for the routing of messages.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        -1.
-    :ivar mappings: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+    :ivar mappings: '''begin restrict to CP''' Aggregation of all
+        mapping aspects (mapping of SW components to ECUs, mapping of
+        data elements to signals, and mapping constraints). In order to
+        support OEM / Tier 1 interaction and shared development for one
+        common System this aggregation is atpSplitable and atpVariation.
+        The content of SystemMapping can be provided by several parties
+        using different names for the SystemMapping. This element is not
+        required when the System description is used for a network-only
+        use-case. '''end restrict to CP''' '''begin restrict to AP'''
+        Aggregation of all mapping aspects relevant in the System
+        Description. '''end restrict to AP'''
     :ivar pnc_vector_length: Length of the partial networking request
         release information vector (in bytes).
     :ivar pnc_vector_offset: Absolute offset (with respect to the NM-
         PDU) of the partial networking request release information
         vector that is defined in bytes as an index starting with 0.
-    :ivar root_software_compositions: The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was 1.
+    :ivar root_software_compositions: '''begin restrict to CP AP'''
+        Aggregation of the root software composition, containing all
+        software components in the System in a hierarchical structure.
+        This element is not required when the System description is used
+        for a network-only use-case. atpVariation: The
+        RootSwCompositionPrototype can vary. '''end restrict to CP AP'''
+        '''begin restrict to FO''' Aggregation of the root software
+        composition, containing all software components in the System in
+        a hierarchical structure. '''end restrict to FO''' The upper
+        multiplicity of this role has been increased to * due to
+        resolving an atpVariation stereotype. The previous value was 1.
     :ivar sw_clusters: CP Software Clusters of this System This property
         was modified due to atpVariation (DirectedAssociationPattern).
+    :ivar system_com_spec_definition_refs: Reference to the set of
+        ComSpec definitions that are used for inter-ECU communication in
+        the System.
     :ivar system_version: Version number of the System Description.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
@@ -318,6 +338,16 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    system_com_spec_definition_refs: (
+        System.SystemComSpecDefinitionRefs | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SYSTEM-COM-SPEC-DEFINITION-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     system_version: RevisionLabelString | None = field(
         default=None,
         metadata={
@@ -486,3 +516,25 @@ class System:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+
+    @dataclass(kw_only=True)
+    class SystemComSpecDefinitionRefs:
+        system_com_spec_definition_ref: list[
+            System.SystemComSpecDefinitionRefs.SystemComSpecDefinitionRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SYSTEM-COM-SPEC-DEFINITION-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class SystemComSpecDefinitionRef(Ref):
+            dest: SystemComSpecDefinitionSetSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )

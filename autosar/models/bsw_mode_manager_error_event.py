@@ -75,7 +75,8 @@ class BswModeManagerErrorEvent:
         disabled.
     :ivar starts_on_event_ref: The entity which is started by the event.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswInternalBehavior.event
     :ivar mode_group_ref: This represents the
         ModeDeclarationGroupPrototype for which the error behavior of
         the mode manager applies.

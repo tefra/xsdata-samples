@@ -13,11 +13,14 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ApplicationCompositeDataTypeSubElementRef:
     """
-    This meta-class represents the specialization of SubElementMapping with
-    respect to ApplicationCompositeDataTypes.
+    This meta-class represents the specialization of
+    [ARMetaClass{SubElementMapping}] with respect to
+    [ARMetaClass{ApplicationCompositeDataType}]s.
 
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SubElementMapping.firstElement Applicable for:
+        SubElementMapping.secondElement
     :ivar application_composite_element_iref: This represents the
         referenced ApplicationCompositeDataPrototype.
     :ivar s: Checksum calculated by the user's tool environment for an

@@ -24,7 +24,8 @@ class SwcBswRunnableMapping:
     :ivar bsw_entity_ref: The mapped BswModuleEntity
     :ivar swc_runnable_ref: The mapped SWC runnable.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        SwcBswMapping.runnableMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

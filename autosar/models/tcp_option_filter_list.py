@@ -20,7 +20,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class TcpOptionFilterList:
     """
-    White list for the filtering of TCP options.
+    Permitted list for the filtering of TCP options.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -47,7 +47,7 @@ class TcpOptionFilterList:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar allowed_tcp_options:
+    :ivar allowed_tcp_options: TCP option kind allowed by this filter.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -200,11 +200,6 @@ class TcpOptionFilterList:
 
     @dataclass(kw_only=True)
     class AllowedTcpOptions:
-        """
-        :ivar allowed_tcp_option: TCP option kind allowed by this
-            filter.
-        """
-
         allowed_tcp_option: list[PositiveInteger] = field(
             default_factory=list,
             metadata={

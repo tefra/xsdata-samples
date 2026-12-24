@@ -22,9 +22,13 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class Allocator:
     """
-    This meta-class represents the ability to take influence on the way
-    objects are allocated in memory, for example it can be controlled
-    whether an objects is allocated on the heap or on the stack.
+    This meta-class represents the ability to specify an optional custom
+    C++ allocator for a C++ type which may dynamically grow beyond it's
+    initial allocated size during it's lifetime.
+
+    Any storage principles are defined in the implementation of the
+    allocator itself, which should implement the ISO C++
+    std::allocator_traits interface.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -52,7 +56,10 @@ class Allocator:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar header_file: Configuration of the Header File with the custom
         class declaration
     :ivar namespaces: This aggregation allows for the definition of a

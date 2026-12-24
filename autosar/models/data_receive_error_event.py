@@ -29,8 +29,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DataReceiveErrorEvent:
     """
-    This event is raised by the RTE when the Com layer detects and notifies
-    an error concerning the reception of the referenced data element.
+    This event is raised when the Com layer detects and notifies an error
+    concerning the reception of the referenced
+    [ARMetaClass{VariableDataPrototype}].
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -65,11 +66,15 @@ class DataReceiveErrorEvent:
         ExecutableEntityActivationReason.
     :ivar disabled_mode_irefs: Reference to the Modes that disable the
         Event.
-    :ivar start_on_event_ref: RunnableEntity starts when the
-        corresponding RTEEvent occurs.
+    :ivar start_on_event_ref: The referenced
+        [ARMetaClass{RunnableEntity}] starts when the corresponding
+        [ARMetaClass{RTEEvent}] is raised.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar data_iref: Data element referenced by event
+        atpVariation stereotype. Applicable for:
+        SwcInternalBehavior.event
+    :ivar data_iref: The referenced VariableDataPrototype raises this
+        DataReceiveErrorEvent when there was an error during the
+        reception.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

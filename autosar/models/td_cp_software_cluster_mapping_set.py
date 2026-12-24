@@ -52,16 +52,15 @@ class TdCpSoftwareClusterMappingSet:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar td_cp_software_cluster_resource_to_td_mappings: Maps a CP
-        software cluster resource to a temporal resource. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        software cluster resource to a temporal resource.
     :ivar td_cp_software_cluster_to_td_mappings: Maps a temporal
         resource to a mapping between a providing CP software cluster
-        and requesting CP software clusters. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        and requesting CP software clusters.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

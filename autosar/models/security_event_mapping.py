@@ -18,6 +18,9 @@ from .r_port_prototype_in_executable_instance_ref import (
     RPortPrototypeInExecutableInstanceRef,
 )
 from .ref import Ref
+from .security_event_definition_subtypes_enum import (
+    SecurityEventDefinitionSubtypesEnum,
+)
 from .short_name_fragment import ShortNameFragment
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -54,13 +57,18 @@ class SecurityEventMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar id: This attribute defines the numerical identification of the
-        security event subject to deployment.
+        security event subject to target-configuration.
     :ivar process_ref: This reference identifies the process in which
-        context the seurity event is reported.
+        context the security event is reported.
     :ivar reporting_port_prototype_iref: This instanceRef identifies the
-        portPrototype over which the security event is reported.
+        PortPrototype over which the security event is reported.
+    :ivar security_event_ref: This reference identifies the
+        corresponding SecurityEventDefinition.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -192,6 +200,14 @@ class SecurityEventMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    security_event_ref: SecurityEventMapping.SecurityEventRef | None = field(
+        default=None,
+        metadata={
+            "name": "SECURITY-EVENT-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     s: str | None = field(
         default=None,
         metadata={
@@ -240,6 +256,15 @@ class SecurityEventMapping:
     @dataclass(kw_only=True)
     class ProcessRef(Ref):
         dest: ProcessSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class SecurityEventRef(Ref):
+        dest: SecurityEventDefinitionSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

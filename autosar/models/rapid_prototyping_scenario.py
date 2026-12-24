@@ -24,7 +24,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class RapidPrototypingScenario:
     """
-    This meta class provides the ability to describe a Rapid Prototyping
+    This meta-class provides the ability to describe a Rapid Prototyping
     Scenario.
 
     Such a Rapid Prototyping Scenario consist out of two main aspects, the
@@ -56,13 +56,14 @@ class RapidPrototypingScenario:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar host_system_ref: System which describes the software
         components of the host ECU.
     :ivar rpt_containers: Top-level rptContainer definitions of this
-        specific rapid prototyping scenario. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        specific rapid prototyping scenario.
     :ivar rpt_profiles: Defiens the applicable Rapid Prototyping profils
         which are especially defining the smbol of the service functions
         and the valid id range. The order of the RptProfiles determines

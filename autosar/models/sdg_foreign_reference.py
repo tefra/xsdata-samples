@@ -64,7 +64,7 @@ class SdgForeignReference:
         'upperMultiplicityInfinite' and 'upperMultiplicity' is mutual
         exclusive.
     :ivar gid: Specifies the name that identifies the element.
-    :ivar dest_meta_class: specifies the destination meta class of the
+    :ivar dest_meta_class: specifies the destination meta-class of the
         reference.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

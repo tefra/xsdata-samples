@@ -3,7 +3,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import ForwardRef
 
-from .binding_time_enum_simple import BindingTimeEnumSimple
+from .full_binding_time_enum_simple import FullBindingTimeEnumSimple
 from .ref import Ref
 from .sw_systemconst_subtypes_enum import SwSystemconstSubtypesEnum
 
@@ -65,7 +65,7 @@ class DiagnosticIndicatorTypeEnumValueVariationPoint:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    binding_time: BindingTimeEnumSimple | None = field(
+    binding_time: FullBindingTimeEnumSimple | None = field(
         default=None,
         metadata={
             "name": "BINDING-TIME",

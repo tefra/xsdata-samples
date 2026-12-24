@@ -22,6 +22,9 @@ from .port_interface_mapping_subtypes_enum import (
     PortInterfaceMappingSubtypesEnum,
 )
 from .ref import Ref
+from .service_interface_element_mapping_subtypes_enum import (
+    ServiceInterfaceElementMappingSubtypesEnum,
+)
 from .short_name_fragment import ShortNameFragment
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -30,8 +33,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class PassThroughSwConnector:
     """
-    This kind of SwConnector can be used inside a
-    CompositionSwComponentType to connect two delegation PortPrototypes.
+    This kind of [ARMetaClass{SwConnector}] can be used inside a
+    [ARMetaClass{CompositionSwComponentType}] to connect two delegation
+    [ARMetaClass{PortPrototypes}].
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -58,16 +62,24 @@ class PassThroughSwConnector:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar mapping_ref: Reference to a PortInterfaceMapping specifying
-        the mapping of unequal named PortInterface elements of the two
-        different PortInterfaces typing the two PortPrototypes which are
-        referenced by the ConnectorPrototype.
+    :ivar mapping_ref: Reference to a
+        [ARMetaClass{PortInterfaceMapping}] specifying the mapping of
+        unequal named [ARMetaClass{PortInterface}] elements of the two
+        different [ARMetaClass{PortInterface}]s typing the two
+        [ARMetaClass{PortPrototype}]s which are referenced by the
+        [ARTechTerm{SwConnector}].
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        CompositionSwComponentType.connector
     :ivar provided_outer_port_ref: This represents the provided outer
         delegation PortPrototype of the PassThroughSwConnector.
     :ivar required_outer_port_ref: This represents the required outer
         delegation PortPrototype of the PassThroughSwConnector.
+    :ivar service_interface_element_mapping_refs: Reference to a
+        ServiceInterfaceElementMapping specifying the mapping of unequal
+        named ServiceInterface elements of the two different
+        ServiceInterfaces typing the two PortPrototypes which are
+        referenced by the PassThroughSwConnector.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -201,6 +213,16 @@ class PassThroughSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    service_interface_element_mapping_refs: (
+        PassThroughSwConnector.ServiceInterfaceElementMappingRefs | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SERVICE-INTERFACE-ELEMENT-MAPPING-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     s: str | None = field(
         default=None,
         metadata={
@@ -272,3 +294,25 @@ class PassThroughSwConnector:
                 "type": "Attribute",
             }
         )
+
+    @dataclass(kw_only=True)
+    class ServiceInterfaceElementMappingRefs:
+        service_interface_element_mapping_ref: list[
+            PassThroughSwConnector.ServiceInterfaceElementMappingRefs.ServiceInterfaceElementMappingRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SERVICE-INTERFACE-ELEMENT-MAPPING-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class ServiceInterfaceElementMappingRef(Ref):
+            dest: ServiceInterfaceElementMappingSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )

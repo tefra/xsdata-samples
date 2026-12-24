@@ -14,7 +14,7 @@ class RptImplPolicy:
     Describes the code preparation for rapid prototyping at data accesses.
 
     :ivar rpt_enabler_impl_type: For Level 2 or Level3 this property
-        determines how the RTE implements the additional „RP enabler"
+        determines how the RTE implements the additional "RP enabler"
         flag.
     :ivar rpt_preparation_level: Mandates RP preparation level for
         access to VariableDataPrototype within generated RTE

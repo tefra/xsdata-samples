@@ -64,9 +64,12 @@ class BswModuleDescription:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -101,71 +104,53 @@ class BswModuleDescription:
         from this module if required by another module. This property
         was modified due to atpVariation (DirectedAssociationPattern).
     :ivar bsw_module_dependencys: Describes the dependency to another
-        BSW module. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        BSW module.
     :ivar provided_mode_groups: A set of modes which is owned and
         provided by this module or cluster. It can be connected to the
         requiredModeGroups of other modules or clusters via the
         configuration of the BswScheduler. It can also be synchronized
         with modes provided via ports by an associated
         ServiceSwComponentType, EcuAbstractionSwComponentType or
-        ComplexDeviceDriverSwComponentType. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        ComplexDeviceDriverSwComponentType.
     :ivar required_mode_groups: Specifies that this module or cluster
         depends on a certain mode group. The requiredModeGroup is local
         to  this context and will be connected to the providedModeGroup
         of another module or cluster via the configuration of the
-        BswScheduler. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        BswScheduler.
     :ivar released_triggers: A Trigger released by this module or
         cluster. It can be connected to the requiredTriggers of other
         modules or clusters via the configuration of the BswScheduler.
         It can also be synchronized with Triggers provided via ports by
         an associated ServiceSwComponentType,
         EcuAbstractionSwComponentType or
-        ComplexDeviceDriverSwComponentType. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        ComplexDeviceDriverSwComponentType.
     :ivar required_triggers: Specifies that this module or cluster
         reacts upon an external trigger.This requiredTrigger is declared
         locally to this context and will be connected to the
         providedTrigger of another module or cluster via the
-        configuration of the BswScheduler. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        configuration of the BswScheduler.
     :ivar provided_client_server_entrys: Specifies that this module
         provides a client server entry which can be called from another
-        parition or core.This entry is declared locally to this context
+        partition or core.This entry is declared locally to this context
         and will be connected to the requiredClientServerEntry of
         another or the same module via the configuration of the BSW
-        Scheduler. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        Scheduler.
     :ivar required_client_server_entrys: Specifies that this module
         requires a client server entry which can be implemented on
-        another parition or core.This entry is declared locally to this
+        another partition or core.This entry is declared locally to this
         context and will be connected to the providedClientServerEntry
         of another or the same module via the configuration of the BSW
-        Scheduler. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was -1.
+        Scheduler.
     :ivar provided_datas: Specifies a data prototype provided by this
         module in order to be read  from another partition or core.The
         providedData is declared locally to this context and will be
         connected to the requiredData of another or the same module via
-        the configuration of the BSW Scheduler. The upper multiplicity
-        of this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        the configuration of the BSW Scheduler.
     :ivar required_datas: Specifies a data prototype required by this
         module in oder to be provided from another partition or core.The
         requiredData is declared locally to this context and will be
         connected to the providedData of another or the same module via
-        the configuration of the BswScheduler. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was -1.
+        the configuration of the BswScheduler.
     :ivar internal_behaviors: The various BswInternalBehaviors
         associated with a BswModuleDescription can be distributed over
         several physical files. Therefore the aggregation is

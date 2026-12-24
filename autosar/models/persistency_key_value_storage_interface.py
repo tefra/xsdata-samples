@@ -14,7 +14,7 @@ from .admin_data import (
 from .blueprint_policy_list import BlueprintPolicyList
 from .blueprint_policy_not_modifiable import BlueprintPolicyNotModifiable
 from .blueprint_policy_single import BlueprintPolicySingle
-from .boolean import Boolean
+from .boolean_value_variation_point import BooleanValueVariationPoint
 from .category_string import CategoryString
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
@@ -23,6 +23,9 @@ from .persistency_collection_level_update_strategy_enum import (
     PersistencyCollectionLevelUpdateStrategyEnum,
 )
 from .persistency_data_element import PersistencyDataElement
+from .persistency_key_value_data_type_mapping import (
+    PersistencyKeyValueDataTypeMapping,
+)
 from .persistency_redundancy_crc import PersistencyRedundancyCrc
 from .persistency_redundancy_enum import PersistencyRedundancyEnum
 from .persistency_redundancy_hash import PersistencyRedundancyHash
@@ -32,6 +35,7 @@ from .ref import Ref
 from .service_provider_enum import ServiceProviderEnum
 from .short_name_fragment import ShortNameFragment
 from .string import String
+from .strong_revision_label_string import StrongRevisionLabelString
 from .symbol_props import SymbolProps
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -40,8 +44,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class PersistencyKeyValueStorageInterface:
     """
-    This meta-class provides the ability to implement a PortInterface for
-    supporting persistency use cases for data.
+    This meta-class provides the ability to implement a
+    [ARMetaClass{PortInterface}] for supporting persistency use cases for
+    data.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -69,9 +74,12 @@ class PersistencyKeyValueStorageInterface:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -81,23 +89,29 @@ class PersistencyKeyValueStorageInterface:
         is marked as obsolete. Use the xml attribute namePattern instead
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
-    :ivar is_service: This flag is set if the PortInterface is to be
-        used for communication between an * ApplicationSwComponentType
-        or * ServiceProxySwComponentType or *
-        SensorActuatorSwComponentType or *
-        ComplexDeviceDriverSwComponentType * ServiceSwComponentType *
-        EcuAbstractionSwComponentType and a ServiceSwComponentType
-        (namely an AUTOSAR Service) located on the same ECU. Otherwise
-        the flag is not set.
+    :ivar is_service: This flag is set if the
+        [ARTechTerm{PortInterface}] is to be used for communication
+        between an * [ARMetaClass{ApplicationSwComponentType}] or *
+        [ARMetaClass{ServiceProxySwComponentType}] or *
+        [ARMetaClass{SensorActuatorSwComponentType}] or *
+        [ARMetaClass{ComplexDeviceDriverSwComponentType}] *
+        [ARMetaClass{ServiceSwComponentType}] *
+        [ARMetaClass{EcuAbstractionSwComponentType}] and a
+        [ARMetaClass{ServiceSwComponentType}] (namely an AUTOSAR
+        Service) located on the same ECU. Otherwise the flag is not set.
     :ivar namespaces: This represents the SymbolProps used for the
         definition of a hierarchical namespace applicable for the
         generation of code artifacts out of the definition of a
         ServiceInterface.
     :ivar service_kind: This attribute provides further details about
         the nature of the applied service.
+    :ivar contract_version: This attribute represents the contract
+        version that is used to determine whether the Persistency
+        configuration experienced structural changes and is also used
+        for the check for data type compatibility.
     :ivar minimum_sustained_size: The value of this attribute represents
-        the minimum size required at design time for the enclosing
-        PersistencyInterface.
+        the minimum size (unit: bytes) required at design time for the
+        enclosing PersistencyInterface.
     :ivar redundancy: This attribute represents a requirement towards
         the redundancy of storage.
     :ivar redundancy_handlings: This aggregation represents the chosen
@@ -113,6 +127,9 @@ class PersistencyKeyValueStorageInterface:
         the AbstractImplementationData Types that shall be supported for
         storing in a key-value storage in addition to the types already
         determined from tha aggregation of PersistencyDataElement.
+    :ivar data_type_mapping: This aggregation provides a collection of
+        replacement rules for data types used in the context of the
+        enclosing PersistencyKeyValueStorageInterface.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -238,7 +255,7 @@ class PersistencyKeyValueStorageInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_service: Boolean | None = field(
+    is_service: BooleanValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "IS-SERVICE",
@@ -258,6 +275,14 @@ class PersistencyKeyValueStorageInterface:
         default=None,
         metadata={
             "name": "SERVICE-KIND",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    contract_version: StrongRevisionLabelString | None = field(
+        default=None,
+        metadata={
+            "name": "CONTRACT-VERSION",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -314,6 +339,14 @@ class PersistencyKeyValueStorageInterface:
         default=None,
         metadata={
             "name": "DATA-TYPE-FOR-SERIALIZATION-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    data_type_mapping: PersistencyKeyValueDataTypeMapping | None = field(
+        default=None,
+        metadata={
+            "name": "DATA-TYPE-MAPPING",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

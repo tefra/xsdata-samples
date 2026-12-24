@@ -31,7 +31,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class SignalServiceTranslationEventProps:
     """
     This element allows to define the properties which are applicable for
-    the signal-service-translation event.
+    the signal/service translation event.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -68,7 +68,7 @@ class SignalServiceTranslationEventProps:
         SignalBased to ISignalTriggerung mappings the properties apply
         to.
     :ivar translation_target_iref: Reference to a VariableDataPrototype
-        respresenting the target of signal-service-translation.
+        representing the target of signal/service translation.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

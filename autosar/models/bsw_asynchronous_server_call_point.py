@@ -30,7 +30,8 @@ class BswAsynchronousServerCallPoint:
         indicates that the call point is used only in the context of the
         referred BswDistinguishedPartitions.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswModuleEntity.callPoint
     :ivar called_entry_ref: The entry to be called.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

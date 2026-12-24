@@ -26,8 +26,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class AssemblySwConnector:
     """
-    AssemblySwConnectors are exclusively used to connect
-    SwComponentPrototypes in the context of a CompositionSwComponentType.
+    [ARTechTerm{AssemblySwConnector}]s are exclusively used to connect
+    [ARMetaClass{SwComponentPrototype}]s in the context of a
+    [ARMetaClass{CompositionSwComponentType}].
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -54,12 +55,15 @@ class AssemblySwConnector:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar mapping_ref: Reference to a PortInterfaceMapping specifying
-        the mapping of unequal named PortInterface elements of the two
-        different PortInterfaces typing the two PortPrototypes which are
-        referenced by the ConnectorPrototype.
+    :ivar mapping_ref: Reference to a
+        [ARMetaClass{PortInterfaceMapping}] specifying the mapping of
+        unequal named [ARMetaClass{PortInterface}] elements of the two
+        different [ARMetaClass{PortInterface}]s typing the two
+        [ARMetaClass{PortPrototype}]s which are referenced by the
+        [ARTechTerm{SwConnector}].
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        CompositionSwComponentType.connector
     :ivar provider_iref: Instance of providing port.
     :ivar requester_iref: Instance of requiring port.
     :ivar s: Checksum calculated by the user's tool environment for an

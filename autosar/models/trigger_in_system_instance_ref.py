@@ -18,7 +18,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class TriggerInSystemInstanceRef:
     """
-    :ivar context_composition_ref: This represents tha reference to the
+    :ivar context_composition_ref: This represents the reference to the
         RootSwCompositiontype representing a context of the InstanceRef.
     :ivar context_component_ref: This represents the set of context
         components. The association is ordered because it needs to

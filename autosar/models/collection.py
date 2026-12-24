@@ -15,6 +15,7 @@ from .identifiable_subtypes_enum import IdentifiableSubtypesEnum
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .nmtoken_string import NmtokenString
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 
@@ -61,9 +62,16 @@ class Collection:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar auto_collect: This attribute reflects how far the referenced
         objects are part of the collection.
+    :ivar collection_semantics: Provides the ability to express the
+        semantics of a Collection depending on the intended use case.
+        The collectionSemantics is specified as a NameToken which must
+        be agreed by all stakeholders.
     :ivar element_role: This attribute allows to denote a particular
         role of the collection. Note that the applicable semantics shall
         be mutually agreed between the two parties. In particular it
@@ -75,9 +83,15 @@ class Collection:
     :ivar source_element_refs: Only if Category = "RELATION". This
         represents the source of a relation.
     :ivar collected_instance_irefs: This instance ref supports the use
-        case that a particular instance is part of the collection.
+        case that a particular instance is part of the collection. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar source_instance_irefs: Only if Category = "RELATION". This
-        represents the source instance of a relation.
+        represents the source instance of a relation. This aggregation
+        contains a variation point although it is not variant.
+        Therefore, this variation point shall not exist in models. See
+        constr_2638.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -185,6 +199,14 @@ class Collection:
         default=None,
         metadata={
             "name": "AUTO-COLLECT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    collection_semantics: NmtokenString | None = field(
+        default=None,
+        metadata={
+            "name": "COLLECTION-SEMANTICS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

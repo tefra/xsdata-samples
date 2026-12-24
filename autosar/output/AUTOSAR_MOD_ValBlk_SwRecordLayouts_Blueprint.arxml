@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:ADMIN-DATA>
+    <ns0:LANGUAGE>EN</ns0:LANGUAGE>
+    <ns0:USED-LANGUAGES>
+      <ns0:L-10 L="EN" xml:space="preserve">EN</ns0:L-10>
+    </ns0:USED-LANGUAGES>
+  </ns0:ADMIN-DATA>
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>GenDef</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>SwRecordLayouts_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Val_b</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/boolean</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Val_s8</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/sint8</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Val_u8</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint8</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Val_s16</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/sint16</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Val_u16</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint16</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Val_s32</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/sint32</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Val_u32</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint32</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Val_s64</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/sint64</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Val_u64</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint64</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Val_f32</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Val_f64</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float64</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk_s8</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/sint8</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk_u8</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint8</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk_s16</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/sint16</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk_u16</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint16</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk_s32</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/sint32</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk_u32</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint32</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk_s64</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/sint64</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk_u64</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint64</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk_f32</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk_f64</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float64</ns0:BASE-TYPE-REF>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk2Dim_s8</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>i</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>j</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/sint8</ns0:BASE-TYPE-REF>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                        <ns0:SW-RECORD-LAYOUT-V-INDEX>i j</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk2Dim_u8</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>i</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>j</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint8</ns0:BASE-TYPE-REF>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                        <ns0:SW-RECORD-LAYOUT-V-INDEX>i j</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk2Dim_s16</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>i</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>j</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/sint16</ns0:BASE-TYPE-REF>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                        <ns0:SW-RECORD-LAYOUT-V-INDEX>i j</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk2Dim_u16</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>i</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>j</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint16</ns0:BASE-TYPE-REF>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                        <ns0:SW-RECORD-LAYOUT-V-INDEX>i j</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk2Dim_s32</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>i</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>j</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/sint32</ns0:BASE-TYPE-REF>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                        <ns0:SW-RECORD-LAYOUT-V-INDEX>i j</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk2Dim_u32</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>i</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>j</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint32</ns0:BASE-TYPE-REF>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                        <ns0:SW-RECORD-LAYOUT-V-INDEX>i j</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk2Dim_s64</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>i</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>j</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/sint64</ns0:BASE-TYPE-REF>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                        <ns0:SW-RECORD-LAYOUT-V-INDEX>i j</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk2Dim_u64</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>i</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>j</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint64</ns0:BASE-TYPE-REF>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                        <ns0:SW-RECORD-LAYOUT-V-INDEX>i j</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk2Dim_f32</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>i</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>j</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</ns0:BASE-TYPE-REF>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                        <ns0:SW-RECORD-LAYOUT-V-INDEX>i j</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">ValBlk2Dim_f64</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>i</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>j</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float64</ns0:BASE-TYPE-REF>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                        <ns0:SW-RECORD-LAYOUT-V-INDEX>i j</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

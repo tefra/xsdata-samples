@@ -53,12 +53,12 @@ class SupervisedEntityNeeds:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar activate_at_start: True/false: supervision activation status
+    :ivar activate_at_start: true/false: supervision activation status
         of SupervisedEntity shall be enabled/disabled at start.
     :ivar checkpointss: This reference indicates the checkpoints
         belonging to the Supervised Entity. This property was modified
         due to atpVariation (DirectedAssociationPattern).
-    :ivar enable_deactivation: True: software-component shall be allowed
+    :ivar enable_deactivation: true: software-component shall be allowed
         to deactivate supervision of this SupervisedEntity false:
         software-component shall be not allowed to deactivate
         supervision of this SupervisedEntity

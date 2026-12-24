@@ -76,6 +76,9 @@ class QueuedReceiverComSpec:
         approach.
     :ivar network_representation: A networkRepresentation is used to
         define how the dataElement is mapped to a communication bus.
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar receiver_intent: This attribute represents the expressed
         intent of the receiver. The receiver may decide to claim that
         existing resources of a ServiceInterface are expressly not used
@@ -86,7 +89,10 @@ class QueuedReceiverComSpec:
         ReceiverComSpec.
     :ivar replace_with: This aggregation is used to identify the
         AutosarDataPrototype to be taken for sourcing an external
-        replacement in the out-of-range handling.
+        replacement in the out-of-range and invalidValue handling. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar sync_counter_init: Number of Data required for validating the
         consistency of the counter that shall be received with a valid
         counter (i.e. counter within the allowed lock-in range) after

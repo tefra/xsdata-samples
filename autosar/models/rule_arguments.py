@@ -30,7 +30,8 @@ class RuleArguments:
         been increased to * due to resolving an atpVariation stereotype.
         The previous value was 1.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        RuleBasedValueSpecification.arguments
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

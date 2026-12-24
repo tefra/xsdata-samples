@@ -65,7 +65,8 @@ class SynchronousServerCallPoint:
         returns with an error message. It depends on the call type
         (synchronous or asynchronous) how this is reported.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        RunnableEntity.serverCallPoint
     :ivar called_from_within_exclusive_area_ref: This indicates that the
         call point is located at the deepest level inside one or more
         ExclusiveAreas that are nested in the given order.

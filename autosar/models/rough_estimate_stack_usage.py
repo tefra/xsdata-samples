@@ -62,7 +62,8 @@ class RoughEstimateStackUsage:
     :ivar software_context: Contains details about the software context
         this stack usage is provided for.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ResourceConsumption.stackUsage
     :ivar memory_consumption: Rough estimate of the stack usage. Unit:
         byte.
     :ivar s: Checksum calculated by the user's tool environment for an

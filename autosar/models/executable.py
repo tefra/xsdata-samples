@@ -10,16 +10,19 @@ from .admin_data import (
 )
 from .build_type_enum import BuildTypeEnum
 from .category_string import CategoryString
+from .executable_logging_implementation_props import (
+    ExecutableLoggingImplementationProps,
+)
 from .execution_state_reporting_behavior_enum import (
     ExecutionStateReportingBehaviorEnum,
 )
 from .identifier import Identifier
-from .logging_behavior_enum import LoggingBehaviorEnum
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .root_sw_component_prototype import RootSwComponentPrototype
 from .short_name_fragment import ShortNameFragment
 from .strong_revision_label_string import StrongRevisionLabelString
+from .suspend_to_ram_awareness_enum import SuspendToRamAwarenessEnum
 from .time_value import TimeValue
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -56,11 +59,15 @@ class Executable:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar build_type: This attribute describes the buildType of a module
         and/or platform implementation.
-    :ivar logging_behavior: This attribute indicates the intended
-        logging behavior of the enclosing Executable.
+    :ivar implementation_propss: This aggregation contains the
+        collection of implementation-specific properties necessary to
+        properly build the enclosing Executable.
     :ivar minimum_timer_granularity: This attribute describes the
         minimum timer resolution (TimeValue of one tick) that is
         required by the Executable.
@@ -71,6 +78,9 @@ class Executable:
         required (in contrast  to a direct reference of a
         SwComponentType) in order to support the definition of
         instanceRefs in Executable context.
+    :ivar suspend_to_ram_awareness: This attribute describes the type of
+        awareness of the enclosing Executable to suspend-to-RAM
+        functionality.
     :ivar version: Version of the executable.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
@@ -183,10 +193,10 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    logging_behavior: LoggingBehaviorEnum | None = field(
+    implementation_propss: Executable.ImplementationPropss | None = field(
         default=None,
         metadata={
-            "name": "LOGGING-BEHAVIOR",
+            "name": "IMPLEMENTATION-PROPSS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -211,6 +221,14 @@ class Executable:
         default=None,
         metadata={
             "name": "ROOT-SW-COMPONENT-PROTOTYPE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    suspend_to_ram_awareness: SuspendToRamAwarenessEnum | None = field(
+        default=None,
+        metadata={
+            "name": "SUSPEND-TO-RAM-AWARENESS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -263,6 +281,19 @@ class Executable:
             default_factory=list,
             metadata={
                 "name": "ANNOTATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class ImplementationPropss:
+        executable_logging_implementation_props: list[
+            ExecutableLoggingImplementationProps
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "EXECUTABLE-LOGGING-IMPLEMENTATION-PROPS",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

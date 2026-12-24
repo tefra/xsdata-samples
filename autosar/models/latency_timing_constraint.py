@@ -28,15 +28,17 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class LatencyTimingConstraint:
     """
-    This constraint type restricts the time duration between the occurrence
-    of the stimulus and the occurrence of the corresponding response of
-    that chain.
+    Constrains the time duration between the occurrence of the
+    [ARMetaClassRole{stimulus}{TimingDescriptionEventChain}] and the
+    occurrence of the corresponding
+    [ARMetaClassRole{response}{TimingDescriptionEventChain}] of that
+    [ARMetaClassRole{scope}{LatencyTimingConstraint}].
 
-    Two latency constraint types are of interest for automotive systems.
-    These are the age of a certain response and the reaction to a certain
-    stimulus. In contrast to OffsetTimingConstraint, a causal dependency
-    between the stimulus and response event of the associated event chain
-    is required.
+    In contrast to [ARMetaClassRole{scope}{OffsetTimingConstraint}], a
+    causal dependency between the
+    [ARMetaClassRole{stimulus}{TimingDescriptionEventChain}] and the
+    corresponding [ARMetaClassRole{response}{TimingDescriptionEventChain}]
+    of the [ARMetaClassRole{scope}{LatencyTimingConstraint}] is required.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -63,28 +65,31 @@ class LatencyTimingConstraint:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar trace_refs: This assocation represents the ability to trace to
-        upstream requirements / constraints. This supports for example
-        the bottom up tracing ProjectObjectives &lt;- MainRequirements
-        &lt;- Features &lt;- RequirementSpecs &lt;- BSW/AI
+    :ivar trace_refs: This association represents the ability to trace
+        to upstream requirements / constraints. This supports for
+        example  the bottom up tracing ProjectObjectives &lt;-
+        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
+        BSW/AI
     :ivar timing_condition_ref: A timing condition the timing constraint
         depends on. In other words it specifies the condition the timing
         constraint holds.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TimingExtension.timingGuarantee Applicable for:
+        TimingExtension.timingRequirement
     :ivar latency_constraint_type: The specific type of this latency
         constraint.
     :ivar scope_ref: The event chain that defines the scope of the
         constraint.
     :ivar minimum: The minimum latency between the occurrence of the
         stimulus and the occurrence of the corresponding response of the
-        associatied event chain.
+        associated event chain.
     :ivar maximum: The maximum latency between the occurrence of the
         stimulus and the occurrence of the corresponding response of the
-        associatied event chain.
+        associated event chain.
     :ivar nominal: The nominal latency between the occurrence of the
         stimulus and the occurrence of the corresponding response of the
-        associatied event chain.
+        associated event chain.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

@@ -64,7 +64,8 @@ class LinFrameTriggering:
     :ivar pdu_triggerings: This property was modified due to
         atpVariation (DirectedAssociationPattern).
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        PhysicalChannel.frameTriggering
     :ivar identifier: To describe a frames identifier on the
         communication system, usually with a fixed identifierValue. For
         LinSporadicFrames the attribute shall be ignored.

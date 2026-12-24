@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:LONG-NAME>
+        <ns0:L-4 L="EN">AUTOSAR</ns0:L-4>
+      </ns0:LONG-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>AISpecification</ns0:SHORT-NAME>
+          <ns0:LONG-NAME>
+            <ns0:L-4 L="EN">AISpecification</ns0:L-4>
+          </ns0:LONG-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>LifeCycleInfoSets</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:REFERENCE-BASES>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>LifeCycleStateDefinitionGroups</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>PortInterfaces</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/PortInterfaces_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>Units</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/PhysicalUnits/Units_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>Units_obsolete</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/Units_obsolete</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>DataConstrs</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/DataConstrs_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>KeywordSets</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/KeywordSets_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>ApplicationDataTypes</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/ApplicationDataTypes_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>CompuMethods</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/CompuMethods_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>PhysicalDimensions_obsolete</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/PhysicalDimensions_obsolete</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>PhysicalDimensions</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/PhysicalUnits/PhysicalDimensions_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+                <ns0:REFERENCE-BASE>
+                  <ns0:SHORT-LABEL>PortPrototypeBlueprints</ns0:SHORT-LABEL>
+                  <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/AISpecification/PortPrototypeBlueprints_Blueprint</ns0:PACKAGE-REF>
+                </ns0:REFERENCE-BASE>
+              </ns0:REFERENCE-BASES>
+              <ns0:ELEMENTS>
+                <ns0:LIFE-CYCLE-INFO-SET>
+                  <ns0:SHORT-NAME>SwDesignPatternLifeCycles</ns0:SHORT-NAME>
+                  <ns0:LIFE-CYCLE-INFOS>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Consold</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Cpby</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Estimd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Measd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Outp</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Raw</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Reqd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Sp</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Consold</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Cpby</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Estimd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Reqd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevCoorrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevDrvrActr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevSnsrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DrvrActrElec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DrvrSnsrElec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevCoorrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevCoorrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevCoorrVirt/Sp</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DrvrActrElec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DrvrSnsrElec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevCoorrVirt/Reqd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr/Cpby</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr/Outp</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr/Consold</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr/Sp</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr/Measd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr/Raw</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr/ElecRaw</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Consold</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Estimd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Measd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Raw</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DrvrActrElec/Outp</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DrvrSnsrElec/ElecBascFild</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DrvrSnsrElec/ElecRaw</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/Consold</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/Estimd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DevDrvrSnsr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DevSnsrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DrvrSnsrElec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevDrvrActr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevSnsrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DrvrActrElec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/Consold</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/Cpby</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/Reqd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="DELEGATION-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/CpbyToCpbyOfDevDrvrActr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="DELEGATION-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/ConsoldToConsoldOfDevSnsrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="ASSEMBLY-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/OutpOfDevDrvrActrToOutpOfDrvrActrElec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="DELEGATION-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/ReqdToReqdOfDevCoorrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="ASSEMBLY-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/SpOfDevCoorrVirtToMeasdOfDevSnsrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="ASSEMBLY-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/SpOfDevCoorrVirtToSpOfDevDrvrActr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="COMPOSITION-SW-COMPONENT-TYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="ASSEMBLY-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/ConsoldOfDevSnsrVirtToConsoldOfDevDrvrActr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="DELEGATION-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/ConsoldToConsoldOfDevSnsrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="DELEGATION-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/CpbyToCpbyOfDevDrvrActr</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="ASSEMBLY-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/ElecRawOfDrvrSnsrElecToElecRawOfDevDrvrSnsr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="ASSEMBLY-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/MeasdOfDevDrvrSnsrToMeasdOfDevSnsrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="ASSEMBLY-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/OutpOfDevDrvrActrToOutpOfDrvrActrElec</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="ASSEMBLY-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/RawOfDevDrvrSnsrToRawOfDevSnsrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="DELEGATION-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/EstimdToEstimdOfDevSnsrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="DELEGATION-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/ReqdToReqdOfDevCoorrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="ASSEMBLY-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/ElecRawOfDrvrSnsrElecToElecRawOfDevDrvrSnsr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="ASSEMBLY-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/MeasdOfDevDrvrSnsrToMeasdOfDevSnsrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="DELEGATION-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/ConsoldToConsoldOfDevSnsrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="ASSEMBLY-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/RawOfDevDrvrSnsrToRawOfDevSnsrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="DELEGATION-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/EstimdToEstimdOfDevSnsrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="ASSEMBLY-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/SpOfDevCoorrVirtToSpOfDevDrvrActr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/ElecBascFild1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/ElecRaw1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                  </ns0:LIFE-CYCLE-INFOS>
+                </ns0:LIFE-CYCLE-INFO-SET>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

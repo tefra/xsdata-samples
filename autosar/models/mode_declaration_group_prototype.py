@@ -60,7 +60,14 @@ class ModeDeclarationGroupPrototype:
     :ivar type_tref: The "collection of ModeDeclarations" ( =
         ModeDeclarationGroup) supported by a component
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswModuleDescription.providedModeGroup Applicable for:
+        BswModuleDescription.requiredModeGroup Not Applicable for:
+        FirewallStateSwitchInterface.firewallStateMachine Not Applicable
+        for: FunctionGroupSet.functionGroup Not Applicable for:
+        ModeSwitchInterface.modeGroup Not Applicable for:
+        Process.processStateMachine Not Applicable for:
+        StateManagementStateNotification.stateMachine
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

@@ -26,7 +26,8 @@ class PortDefinedArgumentBlueprint:
     :ivar value_type_ref: The implementation type of this argument
         value.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        ClientServerInterfaceToBswModuleEntryBlueprintMapping.portDefinedArgumentBlueprint
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

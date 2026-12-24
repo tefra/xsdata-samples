@@ -58,7 +58,9 @@ class AutosarVariableInstance:
     :ivar variable_instance_iref: This is the reference to the
         instanceRef definition.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        TimingExtensionResource.timingVariable Not Applicable for:
+        TDEventOccurrenceExpression.variable
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

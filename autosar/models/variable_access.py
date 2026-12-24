@@ -23,8 +23,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class VariableAccess:
     """
-    The presence of a VariableAccess implies that a RunnableEntity needs
-    access to a VariableDataPrototype.
+    The presence of a [ARTechTerm{VariableAccess}] implies that a
+    [ARMetaClass{RunnableEntity}] needs access to a
+    [ARMetaClass{VariableDataPrototype}].
 
     The kind of access is specified by the role in which the class is used.
 
@@ -63,7 +64,15 @@ class VariableAccess:
         an ECU or whether it is intended not to cross the boundary of a
         single partition.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        RunnableEntity.dataReadAccess Applicable for:
+        RunnableEntity.dataReceivePointByArgument Applicable for:
+        RunnableEntity.dataReceivePointByValue Applicable for:
+        RunnableEntity.dataSendPoint Applicable for:
+        RunnableEntity.dataWriteAccess Applicable for:
+        RunnableEntity.readLocalVariable Applicable for:
+        RunnableEntity.writtenLocalVariable Not Applicable for:
+        ReceiverComSpec.replaceWith
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

@@ -30,11 +30,11 @@ class Unit:
     convert one unit into another factor and offset are defined. For the
     calculation from SI-unit to the defined unit the factor (factorSiToUnit
     ) and the offset (offsetSiToUnit ) are applied as follows: x [{unit}]
-    := y * [{siUnit}] * factorSiToUnit [[unit]/{siUnit}] + offsetSiToUnit
+    := y * {siUnit} * factorSiToUnit [{unit}/{siUnit}] + offsetSiToUnit
     [{unit}] For the calculation from a unit to SI-unit the reciprocal of
     the factor (factorSiToUnit ) and the negation of the offset
-    (offsetSiToUnit ) are applied. y {siUnit} := (x*{unit} - offsetSiToUnit
-    [{unit}]) / (factorSiToUnit [[unit]/{siUnit}].
+    (offsetSiToUnit ) are applied. y [{siUnit}] := (x*{unit} -
+    offsetSiToUnit [{unit}]) / factorSiToUnit [{unit}/{siUnit}].
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -62,7 +62,10 @@ class Unit:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar display_name: This specifies how the unit shall be displayed
         in documents or in user interfaces of tools.The displayName
         corresponds to the Unit.Display in an ASAM MCD-2MC file.

@@ -38,7 +38,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class AbstractClassTailoring:
     """
-    Tailoring of abststract classes in the AUTOSAR meta-model.
+    Tailoring of abstract classes in the AUTOSAR meta-model.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -304,7 +304,7 @@ class AggregationTailoring:
     :ivar variation_restriction: Restrictions on the usage of variant
         handling.
     :ivar type_tailorings: Local class tailoring which is applied if the
-        content is contained by this aggegation.
+        content is contained by this aggregation.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

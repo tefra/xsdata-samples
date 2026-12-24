@@ -62,9 +62,13 @@ class DiagnosticDataElement:
         DiagnosticReadScalingDataByIdentifier
     :ivar sw_data_def_props: This property allows to specify data
         definition properties in order to support the definition of e.g.
-        computation formulae and data constraints.
+        computation formulae and data constraints. This aggregation
+        contains a variation point although it is not variant.
+        Therefore, this variation point shall not exist in models. See
+        constr_2638.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        DiagnosticAbstractParameter.dataElement
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

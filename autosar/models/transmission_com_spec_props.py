@@ -2,6 +2,12 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from .data_prototype_in_port_interface_ref import (
+    DataPrototypeInPortInterfaceRef,
+)
+from .implementation_data_type_element_in_port_interface_ref import (
+    ImplementationDataTypeElementInPortInterfaceRef,
+)
 from .time_value import TimeValue
 from .transmission_mode_definition_enum import TransmissionModeDefinitionEnum
 
@@ -19,6 +25,8 @@ class TransmissionComSpecProps:
     :ivar minimum_send_interval: This attribute defines the minimum
         interval between two consecutive transmissions of the respective
         data the application is assumed to ensure.
+    :ivar on_change_data_prototypes: This reference defines which
+        DataPrototypes trigger the onChange transmission of the data.
     :ivar transmission_mode: The attribute defines the mode in which the
         application is assumed to transmit the respective data.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -52,6 +60,16 @@ class TransmissionComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    on_change_data_prototypes: (
+        TransmissionComSpecProps.OnChangeDataPrototypes | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "ON-CHANGE-DATA-PROTOTYPES",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     transmission_mode: TransmissionModeDefinitionEnum | None = field(
         default=None,
         metadata={
@@ -75,3 +93,26 @@ class TransmissionComSpecProps:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
+
+    @dataclass(kw_only=True)
+    class OnChangeDataPrototypes:
+        data_prototype_in_port_interface_ref: list[
+            DataPrototypeInPortInterfaceRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DATA-PROTOTYPE-IN-PORT-INTERFACE-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        implementation_data_type_element_in_port_interface_ref: list[
+            ImplementationDataTypeElementInPortInterfaceRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "IMPLEMENTATION-DATA-TYPE-ELEMENT-IN-PORT-INTERFACE-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )

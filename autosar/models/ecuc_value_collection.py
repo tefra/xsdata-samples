@@ -53,14 +53,16 @@ class EcucValueCollection:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar ecu_extract_ref: Represents the extract of the System
         Configuration that is relevant for the ECU configured with that
         ECU Configuration Description.
     :ivar ecuc_values: References to the configuration of individual
-        software modules that are present on this ECU. atpVariation:
-        [RS_ECUC_00079] This property was modified due to atpVariation
-        (DirectedAssociationPattern).
+        software modules that are present on this ECU. This property was
+        modified due to atpVariation (DirectedAssociationPattern).
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

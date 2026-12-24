@@ -14,6 +14,7 @@ from .communication_connector_subtypes_enum import (
     CommunicationConnectorSubtypesEnum,
 )
 from .global_time_crc_support_enum import GlobalTimeCrcSupportEnum
+from .global_time_icv_support_enum import GlobalTimeIcvSupportEnum
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
@@ -57,6 +58,8 @@ class GlobalTimeFrMaster:
         design notes.
     :ivar communication_connector_ref: The GlobalTimeMaster is bound to
         the CommunicationConnector.
+    :ivar icv_secured: Defines whether an Integrity Check Value (ICV)
+        shall be added to the sent time sync messages.
     :ivar immediate_resume_time: Defines the minimum time between an
         "immediate" message and the next periodic message.
     :ivar is_system_wide_global_time_master: If set to TRUE, the
@@ -64,7 +67,9 @@ class GlobalTimeFrMaster:
         information.
     :ivar sync_period: This represents the period. Unit: seconds
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        GlobalTimeDomain.globalTimeMaster Not Applicable for:
+        GlobalTimeDomain.master
     :ivar crc_secured: Definition of whether or not CRC is supported.
         This is only relevant for selected bus systems.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -168,6 +173,14 @@ class GlobalTimeFrMaster:
         default=None,
         metadata={
             "name": "COMMUNICATION-CONNECTOR-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    icv_secured: GlobalTimeIcvSupportEnum | None = field(
+        default=None,
+        metadata={
+            "name": "ICV-SECURED",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

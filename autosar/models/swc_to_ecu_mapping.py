@@ -25,12 +25,14 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class SwcToEcuMapping:
     """
-    Map software components to a specific ECU Instance and optionally to a
-    processing unit and to an EcuPartition.
+    This meta-class is used: * to map SwComponentPrototypes to a specific
+    ECU Instance unit, * optionally to map SwComponentPrototypes to a
+    HwElement with category ProcessingUnit, * optionally to map
+    SwComponentPrototypes typed by SensorActuatorSwComponentType to a
+    HwElement with category SensorActuator.
 
     For each combination of ECUInstance and the optional ProcessingUnit and
-    the optional EcuPartition and the optional SensorActuator only one
-    SwcToEcuMapping shall be used.
+    the optional SensorActuator only one SwcToEcuMapping shall be used.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -82,7 +84,7 @@ class SwcToEcuMapping:
         microcontroller core is described in the ECU Resource Template
         by the HwElement of HwCategory ProcessingUnit.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: SystemMapping.swMapping
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

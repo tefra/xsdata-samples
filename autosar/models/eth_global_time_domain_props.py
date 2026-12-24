@@ -20,12 +20,15 @@ class EthGlobalTimeDomainProps:
     Enables the definition of Ethernet Global Time specific properties.
 
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        GlobalTimeDomain.globalTimeDomainProperty Not Applicable for:
+        GlobalTimeDomain.globalTimeDomainProps
     :ivar crc_flags: Defines the fields of the message which shall be
         taken into account for CRC calculation and verification.
     :ivar destination_physical_address: Defines the MAC multicast
         address the Ethernet time sync messages are communicated on.
-    :ivar fup_data_id_lists:
+    :ivar fup_data_id_lists: The DataIDList for FUP messages to
+        calculate CRC.
     :ivar managed_coupling_ports: Collection of CouplingPorts which are
         managed in the scope of this Ethernet GlobalTimeDomain.
     :ivar message_compliance: Defines the compliance of the Ethernet
@@ -124,11 +127,6 @@ class EthGlobalTimeDomainProps:
 
     @dataclass(kw_only=True)
     class FupDataIdLists:
-        """
-        :ivar fup_data_id_list: The DataIDList for FUP messages to
-            calculate CRC.
-        """
-
         fup_data_id_list: list[PositiveInteger] = field(
             default_factory=list,
             metadata={

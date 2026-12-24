@@ -21,6 +21,7 @@ from .positive_integer import PositiveInteger
 from .short_name_fragment import ShortNameFragment
 from .static_part import StaticPart
 from .trigger_mode import TriggerMode
+from .unlimited_integer import UnlimitedInteger
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -64,7 +65,10 @@ class MultiplexedIPdu:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar has_dynamic_length: This attribute defines whether the Pdu has
         dynamic length (true) or not (false). Please note that the usage
         of this attribute is restricted by [constr_3448].
@@ -79,9 +83,20 @@ class MultiplexedIPdu:
         for the PDU, e.g. the CAN ID.
     :ivar contained_i_pdu_props: Defines whether this IPdu may be
         collected inside a ContainerIPdu.
-    :ivar dynamic_parts: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was 1.
+    :ivar dynamic_parts: According to the value of the selector field
+        some parts of the IPdu have a different layout. In a complete
+        System Description a MultiplexedIPdu shall contain a
+        DynamicPart. The following use cases support the multiplicity to
+        be 0..1: * If a MultiplexedIPdu is received by a Pdu Gateway and
+        is not delivered to the IPduM but routed directly to a bus
+        interface then the content of the MulitplexedIPdu doesn't need
+        to be described in the System Extract/Ecu Extract. * If a
+        MultiplexedIPdu is received by an ECU which is only interested
+        in the static part of the MultiplexedIPdu then the dynamicPart
+        does not need to be described in the System Extract/Ecu Extract.
+        atpVariation: Content of a multiplexed PDU can vary. The upper
+        multiplicity of this role has been increased to * due to
+        resolving an atpVariation stereotype. The previous value was 1.
     :ivar selector_field_byte_order: This attribute defines the order of
         the bytes of the selectorField and the packing into the
         MultiplexedIPdu. Please consider that [constr_3247] and
@@ -118,9 +133,12 @@ class MultiplexedIPdu:
         interface then the content of the MulitplexedPdu doesn't need to
         be described in the System Extract/Ecu Extract. To support this
         use case the multiplicity is set to 0..1.
-    :ivar static_parts: The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was 1.
+    :ivar static_parts: The static part of the multiplexed IPdu is the
+        same regardless of the selector field. The static part is
+        optional. atpVariation: Content of a multiplexed PDU can vary.
+        The upper multiplicity of this role has been increased to * due
+        to resolving an atpVariation stereotype. The previous value was
+        1.
     :ivar trigger_mode: IPduM can be configured to send a transmission
         request for the new multiplexed IPdu to the PDU-Router because
         of the trigger conditions/ modes that are described in the
@@ -251,7 +269,7 @@ class MultiplexedIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    length: Integer | None = field(
+    length: UnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "LENGTH",

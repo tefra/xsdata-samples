@@ -49,13 +49,20 @@ class CalibrationParameterValue:
     calibration phase.
 
     :ivar appl_init_value: This is the initial value specification
-        structured according to the ApplicationDataType
+        structured according to the ApplicationDataType This aggregation
+        contains a variation point although it is not variant.
+        Therefore, this variation point shall not exist in models. See
+        constr_2638.
     :ivar impl_init_value: This is the initial value specification
-        structured according to the ImplementationDataType
+        structured according to the ImplementationDataType This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar initialized_parameter_ref: This represents the parameter that
         is initialized by the CalibrationParameterValue.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        CalibrationParameterValueSet.calibrationParameterValue
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

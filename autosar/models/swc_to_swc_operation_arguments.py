@@ -84,6 +84,5 @@ class SwcToSwcOperationArguments:
                 "name": "OPERATION-IREF",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
-                "max_occurs": 2,
             },
         )

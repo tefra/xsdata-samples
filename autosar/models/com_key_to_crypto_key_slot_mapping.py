@@ -23,8 +23,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ComKeyToCryptoKeySlotMapping:
     """
-    This meta-class maps the CryptoServiceKey defined in the COM deployment
-    to the CryptoKeySlot defined in the Crypto Stack.
+    This meta-class maps the CryptoServiceKey defined in eligible
+    AdaptiveModuleInstantiation (see [ARTraceRefExt{TPS_MANI_01459}]) to
+    the CryptoKeySlot defined in the Crypto Stack.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -52,9 +53,13 @@ class ComKeyToCryptoKeySlotMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar crypto_service_key_ref: Reference to the cryptoServiceKey in
-        the Com deployment
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar crypto_service_key_ref: Reference to the CryptoServiceKey in
+        eligible AdaptiveModuleInstantiation (see
+        [ARTraceRefExt{TPS_MANI_01459}])
     :ivar key_slot_ref: Reference to the CryptoKeySlot in the Crypto
         Stack.
     :ivar s: Checksum calculated by the user's tool environment for an

@@ -5,6 +5,7 @@ from dataclasses import dataclass, field
 from .admin_data import VariationPoint
 from .bsw_mgr_needs import BswMgrNeeds
 from .bsw_service_dependency_ident import BswServiceDependencyIdent
+from .charge_manager_needs import ChargeManagerNeeds
 from .com_mgr_user_needs import ComMgrUserNeeds
 from .crypto_certificate_key_slot_needs import CryptoCertificateKeySlotNeeds
 from .crypto_key_management_needs import CryptoKeyManagementNeeds
@@ -20,6 +21,9 @@ from .diagnostic_enable_condition_needs import DiagnosticEnableConditionNeeds
 from .diagnostic_event_info_needs import DiagnosticEventInfoNeeds
 from .diagnostic_event_manager_needs import DiagnosticEventManagerNeeds
 from .diagnostic_event_needs import DiagnosticEventNeeds
+from .diagnostic_extended_data_record_needs import (
+    DiagnosticExtendedDataRecordNeeds,
+)
 from .diagnostic_generic_uds_needs import DiagnosticGenericUdsNeeds
 from .diagnostic_indicator_needs import DiagnosticIndicatorNeeds
 from .diagnostic_io_control_needs import DiagnosticIoControlNeeds
@@ -56,6 +60,9 @@ from .function_inhibition_availability_needs import (
 )
 from .function_inhibition_needs import FunctionInhibitionNeeds
 from .further_action_byte_needs import FurtherActionByteNeeds
+from .general_purpose_timer_service_needs import (
+    GeneralPurposeTimerServiceNeeds,
+)
 from .global_supervision_needs import GlobalSupervisionNeeds
 from .hardware_test_needs import HardwareTestNeeds
 from .ids_mgr_custom_timestamp_needs import IdsMgrCustomTimestampNeeds
@@ -83,10 +90,12 @@ from .role_based_data_type_assignment import RoleBasedDataTypeAssignment
 from .secure_on_board_communication_needs import (
     SecureOnBoardCommunicationNeeds,
 )
+from .service_diagnostic_relevance_enum import ServiceDiagnosticRelevanceEnum
 from .supervised_entity_checkpoint_needs import SupervisedEntityCheckpointNeeds
 from .supervised_entity_needs import SupervisedEntityNeeds
 from .symbolic_name_props import SymbolicNameProps
 from .sync_time_base_mgr_user_needs import SyncTimeBaseMgrUserNeeds
+from .v_2_x_data_manager_needs import V2XDataManagerNeeds
 from .v_2_x_fac_user_needs import V2XFacUserNeeds
 from .v_2_x_m_user_needs import V2XMUserNeeds
 from .vendor_specific_service_needs import VendorSpecificServiceNeeds
@@ -110,22 +119,25 @@ class BswServiceDependency:
         type in the given context. The upper multiplicity of this role
         has been increased to * due to resolving an atpVariation
         stereotype. The previous value was 1.
+    :ivar diagnostic_relevance: If this attribute indicates a relevance
+        for diagnostics then the integrator has a much easier time
+        identifying the candidates for the configuration of the
+        diagnostic stack. Example: identification of mode conditions
+        (e.g. communication between application and BswM) relevant for
+        the Dcm.
     :ivar symbolic_name_props: This attribute can be taken to contribute
         to the creation of symbolic name values.
     :ivar ident: This adds the ability to become referrable to
         BswServiceDependency.
     :ivar assigned_datas: Defines the role of an associated data object
         (owned by this module or cluster) in the context of the
-        ServiceNeeds element. The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was -1.
+        ServiceNeeds element.
     :ivar assigned_entry_roles: Defines the role of an associated
-        BswModuleEntry in the context of the ServiceNeeds element. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was -1.
+        BswModuleEntry in the context of the ServiceNeeds element.
     :ivar service_needs: The associated ServiceNeeds.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        BswInternalBehavior.serviceDependency
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -145,6 +157,14 @@ class BswServiceDependency:
         default=None,
         metadata={
             "name": "ASSIGNED-DATA-TYPES",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    diagnostic_relevance: ServiceDiagnosticRelevanceEnum | None = field(
+        default=None,
+        metadata={
+            "name": "DIAGNOSTIC-RELEVANCE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -262,6 +282,14 @@ class BswServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        charge_manager_needs: ChargeManagerNeeds | None = field(
+            default=None,
+            metadata={
+                "name": "CHARGE-MANAGER-NEEDS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         com_mgr_user_needs: ComMgrUserNeeds | None = field(
             default=None,
             metadata={
@@ -372,6 +400,16 @@ class BswServiceDependency:
             default=None,
             metadata={
                 "name": "DIAGNOSTIC-EVENT-NEEDS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        diagnostic_extended_data_record_needs: (
+            DiagnosticExtendedDataRecordNeeds | None
+        ) = field(
+            default=None,
+            metadata={
+                "name": "DIAGNOSTIC-EXTENDED-DATA-RECORD-NEEDS",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
@@ -590,6 +628,16 @@ class BswServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+        general_purpose_timer_service_needs: (
+            GeneralPurposeTimerServiceNeeds | None
+        ) = field(
+            default=None,
+            metadata={
+                "name": "GENERAL-PURPOSE-TIMER-SERVICE-NEEDS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
         global_supervision_needs: GlobalSupervisionNeeds | None = field(
             default=None,
             metadata={
@@ -748,6 +796,14 @@ class BswServiceDependency:
             default=None,
             metadata={
                 "name": "SYNC-TIME-BASE-MGR-USER-NEEDS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+        v_2_x_data_manager_needs: V2XDataManagerNeeds | None = field(
+            default=None,
+            metadata={
+                "name": "V-2-X-DATA-MANAGER-NEEDS",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

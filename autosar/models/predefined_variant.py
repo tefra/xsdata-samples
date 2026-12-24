@@ -61,7 +61,10 @@ class PredefinedVariant:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar included_variant_refs: The associated variants are considered
         part of this PredefinedVariant. This means the settings of the
         included variants are included in the settings of the

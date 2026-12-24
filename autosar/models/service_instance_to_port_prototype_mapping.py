@@ -11,7 +11,6 @@ from .admin_data import (
     DocumentationBlock,
     VariationPoint,
 )
-from .boolean import Boolean
 from .category_string import CategoryString
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
@@ -62,11 +61,10 @@ class ServiceInstanceToPortPrototypeMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar enables_log_trace: This attribute enables/disables
-        Log&amp;Trace for the communication on the referenced Port of
-        the referenced process. True: Log&amp;Trace is enabled. False:
-        Log&amp;Trace is disabled.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar port_prototype_iref: Reference to a specific PortPrototype
         that represents the ServiceInstance.
     :ivar process_design_ref: Reference to the ProcessDesign in which
@@ -180,14 +178,6 @@ class ServiceInstanceToPortPrototypeMapping:
         default=None,
         metadata={
             "name": "VARIATION-POINT",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    enables_log_trace: Boolean | None = field(
-        default=None,
-        metadata={
-            "name": "ENABLES-LOG-TRACE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

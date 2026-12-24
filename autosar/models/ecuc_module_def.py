@@ -70,9 +70,12 @@ class EcucModuleDef:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar blueprint_policys: This role indicates whether the
-        blueprintable element will be modifiable or not motifiable.
+        blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
         elements. As of now it is modeled as a String.  In general it
@@ -92,21 +95,20 @@ class EcucModuleDef:
         parameter definition shall be ignored.
     :ivar lower_multiplicity: The lower multiplicity of the specified
         element. 0: optional 1: at least one occurrence n: at least n
-        occurrences atpVariation: [RS_ECUC_00082]
+        occurrences
     :ivar upper_multiplicity: The upper multiplicity of the specified
         element. 0: no occurrence (used for VSMD) 1: at most one
         occurrence m: at most m occurrences If upperMultiplicity is set
-        than upperMultiplicityInfinite shall not be used. atpVariation:
-        [RS_ECUC_00082]
+        than upperMultiplicityInfinite shall not be used.
     :ivar upper_multiplicity_infinite: To express an infinite number of
         occurrences of this element this attribute has to be set to
         true. If upperMultiplicityInfinite is set than upperMultiplicity
-        shall not be used. atpVariation: [RS_ECUC_00082]
+        shall not be used.
     :ivar scope: Specifies the scope of this configuration element.
-    :ivar api_service_prefix: For CDD modules this attribute holds the
-        apiServicePrefix. The shortName of the module definition of a
-        Complex Driver is always "Cdd". Therefore for CDD modules the
-        module apiServicePrefix is described with this attribute.
+    :ivar api_service_prefix: For modules where several instances of the
+        VSMD can be defined the apiServicePrefix defines the API
+        namespace of the derived instances, e.g. Cdd, Xfrm (ComXf,
+        SomeIpXf, E2EXf).
     :ivar post_build_variant_support: Indicates if a module supports
         different post-build variants (previously known as post-build
         selectable configuration sets). TRUE means yes, FALSE means no.
@@ -116,7 +118,12 @@ class EcucModuleDef:
         STANDARDIZED_MODULE_DEFINITION this reference shall not be
         provided. In case this EcucModuleDef has the category
         VENDOR_SPECIFIC_MODULE_DEFINITION this reference is mandatory.
-    :ivar supported_config_variants:
+    :ivar supported_config_variants: Specifies which
+        ConfigurationVariants are supported by this software module.
+        This attribute is optional if the EcucModuleDef has the category
+        STANDARDIZED_MODULE_DEFINITION. If the category attribute of the
+        EcucModuleDef is set to VENDOR_SPECIFIC_MODULE_DEFINITION then
+        this attribute is mandatory.
     :ivar containers: Aggregates the top-level container definitions of
         this specific module definition.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -441,16 +448,6 @@ class EcucModuleDef:
 
     @dataclass(kw_only=True)
     class SupportedConfigVariants:
-        """
-        :ivar supported_config_variant: Specifies which
-            ConfigurationVariants are supported by this software module.
-            This attribute is optional if the EcucModuleDef has the
-            category STANDARDIZED_MODULE_DEFINITION. If the category
-            attribute of the EcucModuleDef is set to
-            VENDOR_SPECIFIC_MODULE_DEFINITION then this attribute is
-            mandatory.
-        """
-
         supported_config_variant: list[EcucConfigurationVariantEnum] = field(
             default_factory=list,
             metadata={

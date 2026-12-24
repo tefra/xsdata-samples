@@ -27,8 +27,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DataSendCompletedEvent:
     """
-    The event is raised when the referenced data elements have been sent or
-    an error occurs.
+    This event is raised when the referenced explicit data element has been
+    sent or an error occurred.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -63,11 +63,15 @@ class DataSendCompletedEvent:
         ExecutableEntityActivationReason.
     :ivar disabled_mode_irefs: Reference to the Modes that disable the
         Event.
-    :ivar start_on_event_ref: RunnableEntity starts when the
-        corresponding RTEEvent occurs.
+    :ivar start_on_event_ref: The referenced
+        [ARMetaClass{RunnableEntity}] starts when the corresponding
+        [ARMetaClass{RTEEvent}] is raised.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
-    :ivar event_source_ref: The variable access that triggers the event.
+        atpVariation stereotype. Applicable for:
+        SwcInternalBehavior.event
+    :ivar event_source_ref: The referenced [ARMetaClass{VariableAccess}]
+        raises this [ARTechTerm{DataSendCompletedEvent}] when the
+        explicit write access was successful or an error occurred.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

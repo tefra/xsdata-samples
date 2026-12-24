@@ -10,6 +10,9 @@ from .admin_data import (
 )
 from .boolean import Boolean
 from .category_string import CategoryString
+from .diagnostic_extended_data_record_element import (
+    DiagnosticExtendedDataRecordElement,
+)
 from .diagnostic_parameter import DiagnosticParameter
 from .diagnostic_record_trigger_enum import DiagnosticRecordTriggerEnum
 from .identifier import Identifier
@@ -53,18 +56,25 @@ class DiagnosticExtendedDataRecord:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for: ARPackage.element Not
+        Applicable for:
+        DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
+        Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar custom_trigger: This attribute shall be taken to verbally
         describe the nature of the custom trigger.
+    :ivar elements: This aggregation represents the collection of
+        elements of the enclosing Extentded Data Record.
     :ivar record_elements: Defined DataElements in the extended record
-        element.
+        element. This aggregation contains a variation point although it
+        is not variant. Therefore, this variation point shall not exist
+        in models. See constr_2638.
     :ivar record_number: This attribute specifies an unique identifier
         for an extended data record.
     :ivar trigger: This attribute specifies the primary trigger to
         allocate an event memory entry.
     :ivar update: This attribute defines when an extended data record is
-        captured. True: This extended data record is captured every
-        time. False: This extended data record is only captured for new
+        captured. true: This extended data record is captured every
+        time. false: This extended data record is only captured for new
         event memory entries.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
@@ -179,6 +189,14 @@ class DiagnosticExtendedDataRecord:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    elements: DiagnosticExtendedDataRecord.Elements | None = field(
+        default=None,
+        metadata={
+            "name": "ELEMENTS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     record_elements: DiagnosticExtendedDataRecord.RecordElements | None = (
         field(
             default=None,
@@ -253,6 +271,19 @@ class DiagnosticExtendedDataRecord:
             default_factory=list,
             metadata={
                 "name": "ANNOTATION",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class Elements:
+        diagnostic_extended_data_record_element: list[
+            DiagnosticExtendedDataRecordElement
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "DIAGNOSTIC-EXTENDED-DATA-RECORD-ELEMENT",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },

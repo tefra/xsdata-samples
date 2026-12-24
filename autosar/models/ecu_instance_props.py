@@ -17,7 +17,8 @@ class EcuInstanceProps:
     :ivar diagnostic_address: An ECU specific ID for responses of
         diagnostic routines.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        EcuInstance.ecuInstanceProps
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

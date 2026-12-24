@@ -53,7 +53,10 @@ class TpAddress:
     :ivar tp_address: An ECUs TP address on the referenced channel. This
         represents the diagnostic Address.
     :ivar variation_point: This element was generated/modified due to an
-        atpVariation stereotype.
+        atpVariation stereotype. Applicable for:
+        FlexrayArTpConfig.tpAddress Applicable for:
+        FlexrayTpConfig.tpAddress Applicable for:
+        J1939TpConfig.tpAddress Applicable for: LinTpConfig.tpAddress
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
