@@ -27,7 +27,7 @@ SUITES = {
     "common_types": "common_types/Common-Types/src/main/resources/schemas/nhinc/hl7",
     "crossref": "crossref/schema/schemas/crossref5.5.0.xsd",
     "databinding": "databinding/schemas/examples.wsdl",
-    "datexii": "datexii/schemas",
+    "datexii": "datexii/schemas/DATEXII_3_D2Payload.xsd",
     "ewp": "ewp/schemas/ewp-specs-api-discovery/stable-v5/manifest.xsd",
     "generali": "generali/schemas -r --extensions xsd,wsdl",
     "ipxact": "ipxact/schemas/index.xsd",

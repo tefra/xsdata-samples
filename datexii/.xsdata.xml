@@ -3,7 +3,7 @@
   <Output maxLineLength="79" genericCollections="false">
     <Package>datexii.models</Package>
     <Format repr="true" eq="true" order="false" unsafeHash="false" frozen="false" slots="false">dataclasses</Format>
-    <Structure>namespace-clusters</Structure>
+    <Structure>clusters</Structure>
     <DocstringStyle>reStructuredText</DocstringStyle>
     <RelativeImports>false</RelativeImports>
     <CompoundFields defaultName="choice" useSubstitutionGroups="false" forceDefaultName="false" maxNameParts="3">false</CompoundFields>
@@ -20,7 +20,6 @@
     <PackageName case="snakeCase" safePrefix="pkg"/>
   </Conventions>
   <Substitutions>
-    <Substitution type="package" search="http://datex2.eu/schema/2/2_0" replace="eu.datexii.v2"/>
   </Substitutions>
   <Extensions/>
 </Config>

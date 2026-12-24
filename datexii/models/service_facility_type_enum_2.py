@@ -1,0 +1,42 @@
+from __future__ import annotations
+
+from enum import StrEnum
+
+__NAMESPACE__ = "http://datex2.eu/schema/3/afirFacilities"
+
+
+class ServiceFacilityTypeEnum2(StrEnum):
+    BIKE_GARAGE = "bikeGarage"
+    BIKE_SHARING = "bikeSharing"
+    CAFE = "cafe"
+    CAR_WASH = "carWash"
+    CATERING_SERVICE = "cateringService"
+    DOCSTOP = "docstop"
+    FOOD_SHOPPING = "foodShopping"
+    HOTEL = "hotel"
+    KIOSK = "kiosk"
+    LAUNDRY = "laundry"
+    LEISURE_ACTIVITIES = "leisureActivities"
+    MEDICAL_FACILITY = "medicalFacility"
+    MOTEL = "motel"
+    MOTORCYCLE_GARAGE = "motorcycleGarage"
+    MOTORWAY_RESTAURANT = "motorwayRestaurant"
+    MOTORWAY_RESTAURANT_SMALL = "motorwayRestaurantSmall"
+    OVERNIGHT_ACCOMMODATION = "overnightAccommodation"
+    PETROL_STATION = "petrolStation"
+    PHARMACY = "pharmacy"
+    PAY_DESK = "payDesk"
+    POLICE = "police"
+    RESTAURANT = "restaurant"
+    RESTAURANT_SELF_SERVICE = "restaurantSelfService"
+    SHOP = "shop"
+    SNACK_BAR = "snackBar"
+    SPARE_PARTS_SHOPPING = "sparePartsShopping"
+    TOURIST_INFORMATION = "touristInformation"
+    TRUCK_REPAIR = "truckRepair"
+    TRUCK_WASH = "truckWash"
+    TYRE_REPAIR = "tyreRepair"
+    VEHICLE_MAINTENANCE = "vehicleMaintenance"
+    UNKNOWN = "unknown"
+    OTHER = "other"
+    EXTENDED = "_extended"

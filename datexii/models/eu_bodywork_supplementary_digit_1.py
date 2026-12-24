@@ -1,0 +1,41 @@
+from __future__ import annotations
+
+from enum import StrEnum
+
+__NAMESPACE__ = "http://datex2.eu/schema/3/commonExtension"
+
+
+class EuBodyworkSupplementaryDigit1(StrEnum):
+    DIGIT01 = "digit01"
+    DIGIT02 = "digit02"
+    DIGIT03 = "digit03"
+    DIGIT04 = "digit04"
+    DIGIT05 = "digit05"
+    DIGIT06 = "digit06"
+    DIGIT07 = "digit07"
+    DIGIT08 = "digit08"
+    DIGIT09 = "digit09"
+    DIGIT10 = "digit10"
+    DIGIT11 = "digit11"
+    DIGIT12 = "digit12"
+    DIGIT13 = "digit13"
+    DIGIT14 = "digit14"
+    DIGIT15 = "digit15"
+    DIGIT16 = "digit16"
+    DIGIT17 = "digit17"
+    DIGIT18 = "digit18"
+    DIGIT19 = "digit19"
+    DIGIT20 = "digit20"
+    DIGIT21 = "digit21"
+    DIGIT22 = "digit22"
+    DIGIT23 = "digit23"
+    DIGIT24 = "digit24"
+    DIGIT25 = "digit25"
+    DIGIT26 = "digit26"
+    DIGIT27 = "digit27"
+    DIGIT28 = "digit28"
+    DIGIT29 = "digit29"
+    DIGIT30 = "digit30"
+    DIGIT31 = "digit31"
+    DIGIT99 = "digit99"
+    EXTENDED = "_extended"

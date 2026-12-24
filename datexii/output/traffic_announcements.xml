@@ -1,0 +1,869 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<d2:payload xmlns:com="http://datex2.eu/schema/3/common" xmlns:sit="http://datex2.eu/schema/3/situation" xmlns:comx="http://datex2.eu/schema/3/commonExtension" xmlns:ubx="http://datex2.eu/schema/3/urbanExtensions" xmlns:locx="http://datex2.eu/schema/3/locationExtension" xmlns:loc="http://datex2.eu/schema/3/locationReferencing" xmlns:d2="http://datex2.eu/schema/3/d2Payload" xmlns:fst="http://datex2.eu/schema/3/faultAndStatus" xmlns:afac="http://datex2.eu/schema/3/afirFacilities" xmlns:prk="http://datex2.eu/schema/3/parking" xmlns:vms="http://datex2.eu/schema/3/vms" xmlns:fac="http://datex2.eu/schema/3/facilities" xmlns:roa="http://datex2.eu/schema/3/roadTrafficData" xmlns:rer="http://datex2.eu/schema/3/reroutingManagementEnhanced" xmlns:egi="http://datex2.eu/schema/3/energyInfrastructure" xmlns:tmp="http://datex2.eu/schema/3/trafficManagementPlan" xmlns:tro="http://datex2.eu/schema/3/trafficRegulation" xmlns:cz="http://datex2.eu/schema/3/controlledZone" xmlns:aegi="http://datex2.eu/schema/3/afirEnergyInfrastructure" xmlns:olrb="http://datex2.eu/schema/3/openLrBinary" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" lang="fi" modelBaseVersion="3" xsi:type="sit:SituationPublication">
+  <com:publicationTime>2026-12-11T13:21:56.347Z</com:publicationTime>
+  <com:publicationCreator>
+    <com:country>FI</com:country>
+    <com:nationalIdentifier>Fintraffic</com:nationalIdentifier>
+  </com:publicationCreator>
+  <sit:situation id="GUID50465931">
+    <sit:headerInformation>
+      <com:confidentiality>noRestriction</com:confidentiality>
+      <com:informationStatus>real</com:informationStatus>
+    </sit:headerInformation>
+    <sit:situationRecord id="GUID5046868501" version="18" xsi:type="sit:TransitInformation">
+      <sit:situationRecordCreationTime>2026-06-15T10:27:26.930Z</sit:situationRecordCreationTime>
+      <sit:situationRecordVersionTime>2026-12-11T13:21:55.618Z</sit:situationRecordVersionTime>
+      <sit:situationRecordFirstSupplierVersionTime>2026-06-15T10:27:26.930Z</sit:situationRecordFirstSupplierVersionTime>
+      <sit:probabilityOfOccurrence>certain</sit:probabilityOfOccurrence>
+      <sit:severity>high</sit:severity>
+      <sit:validity>
+        <com:validityStatus>active</com:validityStatus>
+        <com:validityTimeSpecification>
+          <com:overallStartTime>2026-12-11T11:30:00Z</com:overallStartTime>
+        </com:validityTimeSpecification>
+      </sit:validity>
+      <sit:generalPublicComment>
+        <sit:comment>
+          <com:values>
+            <com:value lang="fi">Tie 15147, eli Hirvensalon tie, Mikkeli. Liikennetiedote. Tilanne muuttunut. 
+
+Tie 15147, eli Hirvensalon tie, Mikkeli.
+Tarkempi paikka: Kuparovirran lossi. 
+
+Lautan kantavuus on muuttunut. 
+
+Lisätieto: Käytössä 44 tonnin lossi. Ajoneuvon max pituus 25 m. 
+Lautta ei voi kuljettaa raskasta liikennettä kovan tuulen vuoksi.
+
+Ajankohta: 11.12.2026 klo 13:30 alkaen toistaiseksi.
+
+Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/
+
+Fintraffic Tieliikennekeskus
+Puh: 02002100
+Sähköposti: tampere.liikennekeskus@fintraffic.fi</com:value>
+          </com:values>
+        </sit:comment>
+      </sit:generalPublicComment>
+      <sit:locationReference xsi:type="loc:PointLocation">
+        <loc:supplementaryPositionalDescription>
+          <loc:roadInformation>
+            <loc:roadName>Hirvensalon tie</loc:roadName>
+            <loc:roadNumber>15147</loc:roadNumber>
+          </loc:roadInformation>
+        </loc:supplementaryPositionalDescription>
+        <loc:alertCPoint xsi:type="loc:AlertCMethod2Point">
+          <loc:alertCLocationCountryCode>6</loc:alertCLocationCountryCode>
+          <loc:alertCLocationTableNumber>17</loc:alertCLocationTableNumber>
+          <loc:alertCLocationTableVersion>1.11.45</loc:alertCLocationTableVersion>
+          <loc:alertCDirection>
+            <loc:alertCDirectionCoded>positive</loc:alertCDirectionCoded>
+            <loc:alertCAffectedDirection>unknown</loc:alertCAffectedDirection>
+          </loc:alertCDirection>
+          <loc:alertCMethod2PrimaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>28355</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2PrimaryPointLocation>
+        </loc:alertCPoint>
+        <loc:_pointLocationExtension>
+          <olrb:PointLocationExtended>
+            <OpenlrBinaryLocation>
+              <openLrBinary>IxPN6yvFug==</openLrBinary>
+            </OpenlrBinaryLocation>
+          </olrb:PointLocationExtended>
+        </loc:_pointLocationExtension>
+      </sit:locationReference>
+      <sit:transitServiceInformation>loadCapacityChanged</sit:transitServiceInformation>
+      <sit:transitServiceType>ferry</sit:transitServiceType>
+    </sit:situationRecord>
+  </sit:situation>
+  <sit:situation id="GUID50474674">
+    <sit:headerInformation>
+      <com:confidentiality>noRestriction</com:confidentiality>
+      <com:informationStatus>real</com:informationStatus>
+    </sit:headerInformation>
+    <sit:situationRecord id="GUID5047752001" version="1" xsi:type="sit:RoadOrCarriagewayOrLaneManagement">
+      <sit:situationRecordCreationTime>2026-12-11T06:45:09.727Z</sit:situationRecordCreationTime>
+      <sit:situationRecordVersionTime>2026-12-11T06:45:09.711Z</sit:situationRecordVersionTime>
+      <sit:situationRecordFirstSupplierVersionTime>2026-12-11T06:45:09.727Z</sit:situationRecordFirstSupplierVersionTime>
+      <sit:probabilityOfOccurrence>certain</sit:probabilityOfOccurrence>
+      <sit:severity>high</sit:severity>
+      <sit:validity>
+        <com:validityStatus>active</com:validityStatus>
+        <com:validityTimeSpecification>
+          <com:overallStartTime>2026-12-13T22:00:00Z</com:overallStartTime>
+        </com:validityTimeSpecification>
+      </sit:validity>
+      <sit:generalPublicComment>
+        <sit:comment>
+          <com:values>
+            <com:value lang="fi">Tie 1, eli Helsingintie, Turku. Liikennetiedote. 
+
+Tie 1, eli Helsingintie, Turku.
+Tarkempi paikka: Välillä Kupittaa - Jaanin liittymä. Kalevanrampista noin 40 metriä suuntaan Helsinki. Haittaa molempiin suuntiin. 
+
+Ajokaistoja suljettu liikenteeltä. 
+Ajoneuvon suurin sallittu korkeus: 4,10 m. 
+
+Lisätieto: Poikkeavat liikennejärjestelyt
+
+Ajankohta: 14.12.2026 klo 00:00 alkaen toistaiseksi.
+
+Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/
+
+Fintraffic Tieliikennekeskus
+Puh: 02002100
+Sähköposti: turku.liikennekeskus@fintraffic.fi</com:value>
+          </com:values>
+        </sit:comment>
+      </sit:generalPublicComment>
+      <sit:locationReference xsi:type="loc:LocationGroupByList">
+        <loc:locationContainedInGroup xsi:type="loc:SingleRoadLinearLocation">
+          <loc:supplementaryPositionalDescription>
+            <loc:roadInformation>
+              <loc:roadName>Helsingintie</loc:roadName>
+              <loc:roadNumber>1</loc:roadNumber>
+            </loc:roadInformation>
+          </loc:supplementaryPositionalDescription>
+          <loc:secondarySupplementaryDescription>
+            <loc:roadInformation>
+              <loc:roadName>Helsingintie</loc:roadName>
+              <loc:roadNumber>1</loc:roadNumber>
+            </loc:roadInformation>
+          </loc:secondarySupplementaryDescription>
+          <loc:_linearLocationExtension>
+            <olrb:LinearLocationExtended>
+              <OpenlrBinaryLocation>
+                <openLrBinary>Cw/a1ir85wINKgox+NsBfQQr</openLrBinary>
+              </OpenlrBinaryLocation>
+            </olrb:LinearLocationExtended>
+          </loc:_linearLocationExtension>
+          <loc:alertCLinear xsi:type="loc:AlertCMethod2Linear">
+            <loc:alertCLocationCountryCode>6</loc:alertCLocationCountryCode>
+            <loc:alertCLocationTableNumber>17</loc:alertCLocationTableNumber>
+            <loc:alertCLocationTableVersion>1.11.45</loc:alertCLocationTableVersion>
+            <loc:alertCDirection>
+              <loc:alertCDirectionCoded>positive</loc:alertCDirectionCoded>
+              <loc:alertCAffectedDirection>aligned</loc:alertCAffectedDirection>
+            </loc:alertCDirection>
+            <loc:alertCMethod2PrimaryPointLocation>
+              <loc:alertCLocation>
+                <loc:specificLocation>870</loc:specificLocation>
+              </loc:alertCLocation>
+            </loc:alertCMethod2PrimaryPointLocation>
+            <loc:alertCMethod2SecondaryPointLocation>
+              <loc:alertCLocation>
+                <loc:specificLocation>868</loc:specificLocation>
+              </loc:alertCLocation>
+            </loc:alertCMethod2SecondaryPointLocation>
+          </loc:alertCLinear>
+        </loc:locationContainedInGroup>
+        <loc:locationContainedInGroup xsi:type="loc:SingleRoadLinearLocation">
+          <loc:supplementaryPositionalDescription>
+            <loc:roadInformation>
+              <loc:roadName>Helsingintie</loc:roadName>
+              <loc:roadNumber>1</loc:roadNumber>
+            </loc:roadInformation>
+          </loc:supplementaryPositionalDescription>
+          <loc:secondarySupplementaryDescription>
+            <loc:roadInformation>
+              <loc:roadName>Helsingintie</loc:roadName>
+              <loc:roadNumber>1</loc:roadNumber>
+            </loc:roadInformation>
+          </loc:secondarySupplementaryDescription>
+          <loc:_linearLocationExtension>
+            <olrb:LinearLocationExtended>
+              <OpenlrBinaryLocation>
+                <openLrBinary>Cw/ffir5vgEdGvnBBIwjnhb6tgOoAm01Yw==</openLrBinary>
+              </OpenlrBinaryLocation>
+            </olrb:LinearLocationExtended>
+          </loc:_linearLocationExtension>
+          <loc:alertCLinear xsi:type="loc:AlertCMethod2Linear">
+            <loc:alertCLocationCountryCode>6</loc:alertCLocationCountryCode>
+            <loc:alertCLocationTableNumber>17</loc:alertCLocationTableNumber>
+            <loc:alertCLocationTableVersion>1.11.45</loc:alertCLocationTableVersion>
+            <loc:alertCDirection>
+              <loc:alertCDirectionCoded>positive</loc:alertCDirectionCoded>
+              <loc:alertCAffectedDirection>opposite</loc:alertCAffectedDirection>
+            </loc:alertCDirection>
+            <loc:alertCMethod2PrimaryPointLocation>
+              <loc:alertCLocation>
+                <loc:specificLocation>870</loc:specificLocation>
+              </loc:alertCLocation>
+            </loc:alertCMethod2PrimaryPointLocation>
+            <loc:alertCMethod2SecondaryPointLocation>
+              <loc:alertCLocation>
+                <loc:specificLocation>868</loc:specificLocation>
+              </loc:alertCLocation>
+            </loc:alertCMethod2SecondaryPointLocation>
+          </loc:alertCLinear>
+        </loc:locationContainedInGroup>
+      </sit:locationReference>
+      <sit:complianceOption>mandatory</sit:complianceOption>
+      <sit:forVehiclesWithCharacteristicsOf>
+        <com:heightCharacteristic>
+          <com:comparisonOperator>lessThanOrEqualTo</com:comparisonOperator>
+          <com:vehicleHeight>4.1</com:vehicleHeight>
+        </com:heightCharacteristic>
+      </sit:forVehiclesWithCharacteristicsOf>
+      <sit:roadOrCarriagewayOrLaneManagementType>laneClosures</sit:roadOrCarriagewayOrLaneManagementType>
+    </sit:situationRecord>
+  </sit:situation>
+  <sit:situation id="GUID50474640">
+    <sit:headerInformation>
+      <com:confidentiality>noRestriction</com:confidentiality>
+      <com:informationStatus>real</com:informationStatus>
+    </sit:headerInformation>
+    <sit:situationRecord id="GUID5047748601" version="1" xsi:type="sit:TransitInformation">
+      <sit:situationRecordCreationTime>2026-12-10T14:00:23.341Z</sit:situationRecordCreationTime>
+      <sit:situationRecordVersionTime>2026-12-10T14:00:23.319Z</sit:situationRecordVersionTime>
+      <sit:situationRecordFirstSupplierVersionTime>2026-12-10T14:00:23.341Z</sit:situationRecordFirstSupplierVersionTime>
+      <sit:probabilityOfOccurrence>certain</sit:probabilityOfOccurrence>
+      <sit:severity>high</sit:severity>
+      <sit:validity>
+        <com:validityStatus>active</com:validityStatus>
+        <com:validityTimeSpecification>
+          <com:overallStartTime>2026-12-10T14:00:00Z</com:overallStartTime>
+        </com:validityTimeSpecification>
+      </sit:validity>
+      <sit:generalPublicComment>
+        <sit:comment>
+          <com:values>
+            <com:value lang="fi">Tie 9452, Kemijärvi. Liikennetiedote. 
+
+Tie 9452 välillä Kervinen - Räisälä, Kemijärvi.
+Tarkempi paikka: Räisälä lossilaituri. 
+
+Lauttaliikenne on keskeytetty. 
+
+Lisätieto:  Liikennöinti on keskeytetty talvikauden ajaksi.
+
+Ajankohta: 10.12.2026 klo 16:00 alkaen toistaiseksi.
+
+Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/
+
+Fintraffic Tieliikennekeskus
+Puh: 02002100
+Sähköposti: tampere.liikennekeskus@fintraffic.fi</com:value>
+          </com:values>
+        </sit:comment>
+      </sit:generalPublicComment>
+      <sit:locationReference xsi:type="loc:PointLocation">
+        <loc:supplementaryPositionalDescription>
+          <loc:roadInformation>
+            <loc:roadNumber>9452</loc:roadNumber>
+          </loc:roadInformation>
+        </loc:supplementaryPositionalDescription>
+        <loc:alertCPoint xsi:type="loc:AlertCMethod2Point">
+          <loc:alertCLocationCountryCode>6</loc:alertCLocationCountryCode>
+          <loc:alertCLocationTableNumber>17</loc:alertCLocationTableNumber>
+          <loc:alertCLocationTableVersion>1.11.45</loc:alertCLocationTableVersion>
+          <loc:alertCDirection>
+            <loc:alertCDirectionCoded>positive</loc:alertCDirectionCoded>
+            <loc:alertCAffectedDirection>unknown</loc:alertCAffectedDirection>
+          </loc:alertCDirection>
+          <loc:alertCMethod2PrimaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>5872</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2PrimaryPointLocation>
+        </loc:alertCPoint>
+        <loc:_pointLocationExtension>
+          <olrb:PointLocationExtended>
+            <OpenlrBinaryLocation>
+              <openLrBinary>IxPbUC9YRA==</openLrBinary>
+            </OpenlrBinaryLocation>
+          </olrb:PointLocationExtended>
+        </loc:_pointLocationExtension>
+      </sit:locationReference>
+      <sit:transitServiceInformation>serviceNotOperating</sit:transitServiceInformation>
+      <sit:transitServiceType>ferry</sit:transitServiceType>
+    </sit:situationRecord>
+  </sit:situation>
+  <sit:situation id="GUID50473659">
+    <sit:headerInformation>
+      <com:confidentiality>noRestriction</com:confidentiality>
+      <com:informationStatus>real</com:informationStatus>
+    </sit:headerInformation>
+    <sit:situationRecord id="GUID5047650201" version="1" xsi:type="sit:RoadOrCarriagewayOrLaneManagement">
+      <sit:situationRecordCreationTime>2026-11-16T06:03:43.782Z</sit:situationRecordCreationTime>
+      <sit:situationRecordVersionTime>2026-11-16T06:03:43.692Z</sit:situationRecordVersionTime>
+      <sit:situationRecordFirstSupplierVersionTime>2026-11-16T06:03:43.782Z</sit:situationRecordFirstSupplierVersionTime>
+      <sit:probabilityOfOccurrence>certain</sit:probabilityOfOccurrence>
+      <sit:severity>high</sit:severity>
+      <sit:validity>
+        <com:validityStatus>definedByValidityTimeSpec</com:validityStatus>
+        <com:validityTimeSpecification>
+          <com:overallStartTime>2026-11-16T06:01:00Z</com:overallStartTime>
+          <com:overallEndTime>2026-12-30T22:00:00Z</com:overallEndTime>
+        </com:validityTimeSpecification>
+      </sit:validity>
+      <sit:generalPublicComment>
+        <sit:comment>
+          <com:values>
+            <com:value lang="fi">Tie 2250, Pöytyä. Liikennetiedote. 
+
+Tie 2250 välillä Tarvasjoki - Pöytyä, Pöytyä.
+Tarkempi paikka: Paikasta Karhunoja, vaikutusalue 100 m, suuntaan Karhunojantie. Karhunojan silta. Haittaa molempiin suuntiin. 
+
+Tie on suljettu liikenteeltä. 
+Tapahtumapaikalla on käytössä kiertotie. 
+Kiertotie teiden VT 9 ja MT 2254 kautta 
+
+
+Lisätieto: Siltatyö
+Silta on suljettu liikenteeltä 16.11.-31.12.
+
+
+Ajankohta: 16.11. klo 08:01 - 31.12.2026 klo 00:00.
+
+Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/
+
+Fintraffic Tieliikennekeskus
+Puh: 02002100
+Sähköposti: turku.liikennekeskus@fintraffic.fi</com:value>
+          </com:values>
+        </sit:comment>
+      </sit:generalPublicComment>
+      <sit:locationReference xsi:type="loc:LocationGroupByList">
+        <loc:locationContainedInGroup xsi:type="loc:SingleRoadLinearLocation">
+          <loc:supplementaryPositionalDescription>
+            <loc:roadInformation>
+              <loc:roadNumber>2250</loc:roadNumber>
+            </loc:roadInformation>
+          </loc:supplementaryPositionalDescription>
+          <loc:secondarySupplementaryDescription>
+            <loc:roadInformation>
+              <loc:roadNumber>2250</loc:roadNumber>
+            </loc:roadInformation>
+          </loc:secondarySupplementaryDescription>
+          <loc:_linearLocationExtension>
+            <olrb:LinearLocationExtended>
+              <OpenlrBinaryLocation>
+                <openLrBinary>CxAoKysubhtwBv95/rUbPbE=</openLrBinary>
+              </OpenlrBinaryLocation>
+            </olrb:LinearLocationExtended>
+          </loc:_linearLocationExtension>
+          <loc:alertCLinear xsi:type="loc:AlertCMethod4Linear">
+            <loc:alertCLocationCountryCode>6</loc:alertCLocationCountryCode>
+            <loc:alertCLocationTableNumber>17</loc:alertCLocationTableNumber>
+            <loc:alertCLocationTableVersion>1.11.45</loc:alertCLocationTableVersion>
+            <loc:alertCDirection>
+              <loc:alertCDirectionCoded>positive</loc:alertCDirectionCoded>
+              <loc:alertCAffectedDirection>aligned</loc:alertCAffectedDirection>
+            </loc:alertCDirection>
+            <loc:alertCMethod4PrimaryPointLocation>
+              <loc:alertCLocation>
+                <loc:specificLocation>42333</loc:specificLocation>
+              </loc:alertCLocation>
+              <loc:offsetDistance>
+                <loc:offsetDistance>0</loc:offsetDistance>
+              </loc:offsetDistance>
+            </loc:alertCMethod4PrimaryPointLocation>
+            <loc:alertCMethod4SecondaryPointLocation>
+              <loc:alertCLocation>
+                <loc:specificLocation>42332</loc:specificLocation>
+              </loc:alertCLocation>
+              <loc:offsetDistance>
+                <loc:offsetDistance>2306</loc:offsetDistance>
+              </loc:offsetDistance>
+            </loc:alertCMethod4SecondaryPointLocation>
+          </loc:alertCLinear>
+        </loc:locationContainedInGroup>
+        <loc:locationContainedInGroup xsi:type="loc:SingleRoadLinearLocation">
+          <loc:supplementaryPositionalDescription>
+            <loc:roadInformation>
+              <loc:roadNumber>2250</loc:roadNumber>
+            </loc:roadInformation>
+          </loc:supplementaryPositionalDescription>
+          <loc:secondarySupplementaryDescription>
+            <loc:roadInformation>
+              <loc:roadNumber>2250</loc:roadNumber>
+            </loc:roadInformation>
+          </loc:secondarySupplementaryDescription>
+          <loc:_linearLocationExtension>
+            <olrb:LinearLocationExtended>
+              <OpenlrBinaryLocation>
+                <openLrBinary>CxAn7Cst0xt9BgCHAUsbcLEB</openLrBinary>
+              </OpenlrBinaryLocation>
+            </olrb:LinearLocationExtended>
+          </loc:_linearLocationExtension>
+          <loc:alertCLinear xsi:type="loc:AlertCMethod4Linear">
+            <loc:alertCLocationCountryCode>6</loc:alertCLocationCountryCode>
+            <loc:alertCLocationTableNumber>17</loc:alertCLocationTableNumber>
+            <loc:alertCLocationTableVersion>1.11.45</loc:alertCLocationTableVersion>
+            <loc:alertCDirection>
+              <loc:alertCDirectionCoded>positive</loc:alertCDirectionCoded>
+              <loc:alertCAffectedDirection>opposite</loc:alertCAffectedDirection>
+            </loc:alertCDirection>
+            <loc:alertCMethod4PrimaryPointLocation>
+              <loc:alertCLocation>
+                <loc:specificLocation>42333</loc:specificLocation>
+              </loc:alertCLocation>
+              <loc:offsetDistance>
+                <loc:offsetDistance>0</loc:offsetDistance>
+              </loc:offsetDistance>
+            </loc:alertCMethod4PrimaryPointLocation>
+            <loc:alertCMethod4SecondaryPointLocation>
+              <loc:alertCLocation>
+                <loc:specificLocation>42332</loc:specificLocation>
+              </loc:alertCLocation>
+              <loc:offsetDistance>
+                <loc:offsetDistance>2306</loc:offsetDistance>
+              </loc:offsetDistance>
+            </loc:alertCMethod4SecondaryPointLocation>
+          </loc:alertCLinear>
+        </loc:locationContainedInGroup>
+      </sit:locationReference>
+      <sit:complianceOption>mandatory</sit:complianceOption>
+      <sit:roadOrCarriagewayOrLaneManagementType>roadClosed</sit:roadOrCarriagewayOrLaneManagementType>
+    </sit:situationRecord>
+    <sit:situationRecord id="GUID5047650202" version="1" xsi:type="sit:ReroutingManagement">
+      <sit:situationRecordCreationTime>2026-11-16T06:03:43.782Z</sit:situationRecordCreationTime>
+      <sit:situationRecordVersionTime>2026-11-16T06:03:43.692Z</sit:situationRecordVersionTime>
+      <sit:situationRecordFirstSupplierVersionTime>2026-11-16T06:03:43.782Z</sit:situationRecordFirstSupplierVersionTime>
+      <sit:probabilityOfOccurrence>certain</sit:probabilityOfOccurrence>
+      <sit:severity>high</sit:severity>
+      <sit:validity>
+        <com:validityStatus>definedByValidityTimeSpec</com:validityStatus>
+        <com:validityTimeSpecification>
+          <com:overallStartTime>2026-11-16T06:01:00Z</com:overallStartTime>
+          <com:overallEndTime>2026-12-30T22:00:00Z</com:overallEndTime>
+        </com:validityTimeSpecification>
+      </sit:validity>
+      <sit:locationReference xsi:type="loc:LocationGroupByList">
+        <loc:locationContainedInGroup xsi:type="loc:SingleRoadLinearLocation">
+          <loc:supplementaryPositionalDescription>
+            <loc:roadInformation>
+              <loc:roadNumber>2250</loc:roadNumber>
+            </loc:roadInformation>
+          </loc:supplementaryPositionalDescription>
+          <loc:secondarySupplementaryDescription>
+            <loc:roadInformation>
+              <loc:roadNumber>2250</loc:roadNumber>
+            </loc:roadInformation>
+          </loc:secondarySupplementaryDescription>
+          <loc:_linearLocationExtension>
+            <olrb:LinearLocationExtended>
+              <OpenlrBinaryLocation>
+                <openLrBinary>CxAoKysubhtwBv95/rUbPbE=</openLrBinary>
+              </OpenlrBinaryLocation>
+            </olrb:LinearLocationExtended>
+          </loc:_linearLocationExtension>
+          <loc:alertCLinear xsi:type="loc:AlertCMethod4Linear">
+            <loc:alertCLocationCountryCode>6</loc:alertCLocationCountryCode>
+            <loc:alertCLocationTableNumber>17</loc:alertCLocationTableNumber>
+            <loc:alertCLocationTableVersion>1.11.45</loc:alertCLocationTableVersion>
+            <loc:alertCDirection>
+              <loc:alertCDirectionCoded>positive</loc:alertCDirectionCoded>
+              <loc:alertCAffectedDirection>aligned</loc:alertCAffectedDirection>
+            </loc:alertCDirection>
+            <loc:alertCMethod4PrimaryPointLocation>
+              <loc:alertCLocation>
+                <loc:specificLocation>42333</loc:specificLocation>
+              </loc:alertCLocation>
+              <loc:offsetDistance>
+                <loc:offsetDistance>0</loc:offsetDistance>
+              </loc:offsetDistance>
+            </loc:alertCMethod4PrimaryPointLocation>
+            <loc:alertCMethod4SecondaryPointLocation>
+              <loc:alertCLocation>
+                <loc:specificLocation>42332</loc:specificLocation>
+              </loc:alertCLocation>
+              <loc:offsetDistance>
+                <loc:offsetDistance>2306</loc:offsetDistance>
+              </loc:offsetDistance>
+            </loc:alertCMethod4SecondaryPointLocation>
+          </loc:alertCLinear>
+        </loc:locationContainedInGroup>
+        <loc:locationContainedInGroup xsi:type="loc:SingleRoadLinearLocation">
+          <loc:supplementaryPositionalDescription>
+            <loc:roadInformation>
+              <loc:roadNumber>2250</loc:roadNumber>
+            </loc:roadInformation>
+          </loc:supplementaryPositionalDescription>
+          <loc:secondarySupplementaryDescription>
+            <loc:roadInformation>
+              <loc:roadNumber>2250</loc:roadNumber>
+            </loc:roadInformation>
+          </loc:secondarySupplementaryDescription>
+          <loc:_linearLocationExtension>
+            <olrb:LinearLocationExtended>
+              <OpenlrBinaryLocation>
+                <openLrBinary>CxAn7Cst0xt9BgCHAUsbcLEB</openLrBinary>
+              </OpenlrBinaryLocation>
+            </olrb:LinearLocationExtended>
+          </loc:_linearLocationExtension>
+          <loc:alertCLinear xsi:type="loc:AlertCMethod4Linear">
+            <loc:alertCLocationCountryCode>6</loc:alertCLocationCountryCode>
+            <loc:alertCLocationTableNumber>17</loc:alertCLocationTableNumber>
+            <loc:alertCLocationTableVersion>1.11.45</loc:alertCLocationTableVersion>
+            <loc:alertCDirection>
+              <loc:alertCDirectionCoded>positive</loc:alertCDirectionCoded>
+              <loc:alertCAffectedDirection>opposite</loc:alertCAffectedDirection>
+            </loc:alertCDirection>
+            <loc:alertCMethod4PrimaryPointLocation>
+              <loc:alertCLocation>
+                <loc:specificLocation>42333</loc:specificLocation>
+              </loc:alertCLocation>
+              <loc:offsetDistance>
+                <loc:offsetDistance>0</loc:offsetDistance>
+              </loc:offsetDistance>
+            </loc:alertCMethod4PrimaryPointLocation>
+            <loc:alertCMethod4SecondaryPointLocation>
+              <loc:alertCLocation>
+                <loc:specificLocation>42332</loc:specificLocation>
+              </loc:alertCLocation>
+              <loc:offsetDistance>
+                <loc:offsetDistance>2306</loc:offsetDistance>
+              </loc:offsetDistance>
+            </loc:alertCMethod4SecondaryPointLocation>
+          </loc:alertCLinear>
+        </loc:locationContainedInGroup>
+      </sit:locationReference>
+      <sit:complianceOption>mandatory</sit:complianceOption>
+      <sit:reroutingManagementType>followLocalDiversion</sit:reroutingManagementType>
+      <sit:reroutingItineraryDescription>
+        <com:values>
+          <com:value lang="fi">Kiertotie teiden VT 9 ja MT 2254 kautta</com:value>
+        </com:values>
+      </sit:reroutingItineraryDescription>
+    </sit:situationRecord>
+  </sit:situation>
+  <sit:situation id="GUID50465150">
+    <sit:headerInformation>
+      <com:confidentiality>noRestriction</com:confidentiality>
+      <com:informationStatus>real</com:informationStatus>
+    </sit:headerInformation>
+    <sit:situationRecord id="GUID5046789901" version="1" xsi:type="sit:RoadOrCarriagewayOrLaneManagement">
+      <sit:situationRecordCreationTime>2026-06-01T04:15:05.563Z</sit:situationRecordCreationTime>
+      <sit:situationRecordVersionTime>2026-06-01T04:15:05.504Z</sit:situationRecordVersionTime>
+      <sit:situationRecordFirstSupplierVersionTime>2026-06-01T04:15:05.563Z</sit:situationRecordFirstSupplierVersionTime>
+      <sit:probabilityOfOccurrence>certain</sit:probabilityOfOccurrence>
+      <sit:severity>high</sit:severity>
+      <sit:validity>
+        <com:validityStatus>active</com:validityStatus>
+        <com:validityTimeSpecification>
+          <com:overallStartTime>2026-06-01T04:00:00Z</com:overallStartTime>
+        </com:validityTimeSpecification>
+      </sit:validity>
+      <sit:generalPublicComment>
+        <sit:comment>
+          <com:values>
+            <com:value lang="fi">Rautatienkatu, Tampere. Liikennetiedote. 
+
+Rautatienkatu, Tampere.
+Tarkempi paikka: Välillä Vuolteenkatu - Itsenäisyydenkatu. 
+
+Liikennejärjestelyt ovat muuttuneet. 
+
+Lisätieto: Ajokaistoja on suljettu liikenteeltä. 
+
+Liikenne ohjataan Verkatehtaankadun risteyksen kohdalla vastakkaisen ajosuunnan kaistojen kautta kaksisuuntaisena.
+
+Jalankulun ja pyöräilyn kulkuyhteyksiä on siirretty korvaaville reiteille. 
+
+Ajankohta: 01.06.2026 klo 07:00 alkaen toistaiseksi.
+
+Tampereen kaupunki
+</com:value>
+          </com:values>
+        </sit:comment>
+      </sit:generalPublicComment>
+      <sit:locationReference xsi:type="loc:SingleRoadLinearLocation">
+        <loc:alertCLinear xsi:type="loc:AlertCMethod2Linear">
+          <loc:alertCLocationCountryCode>6</loc:alertCLocationCountryCode>
+          <loc:alertCLocationTableNumber>17</loc:alertCLocationTableNumber>
+          <loc:alertCLocationTableVersion>1.11.45</loc:alertCLocationTableVersion>
+          <loc:alertCDirection>
+            <loc:alertCDirectionCoded>positive</loc:alertCDirectionCoded>
+            <loc:alertCAffectedDirection>unknown</loc:alertCAffectedDirection>
+          </loc:alertCDirection>
+          <loc:alertCMethod2PrimaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>11797</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2PrimaryPointLocation>
+          <loc:alertCMethod2SecondaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>38639</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2SecondaryPointLocation>
+        </loc:alertCLinear>
+      </sit:locationReference>
+      <sit:complianceOption>mandatory</sit:complianceOption>
+      <sit:roadOrCarriagewayOrLaneManagementType>newRoadworksLayout</sit:roadOrCarriagewayOrLaneManagementType>
+    </sit:situationRecord>
+  </sit:situation>
+  <sit:situation id="GUID50465148">
+    <sit:headerInformation>
+      <com:confidentiality>noRestriction</com:confidentiality>
+      <com:informationStatus>real</com:informationStatus>
+    </sit:headerInformation>
+    <sit:situationRecord id="GUID5046789701" version="1" xsi:type="sit:RoadOrCarriagewayOrLaneManagement">
+      <sit:situationRecordCreationTime>2026-06-01T03:55:14.264Z</sit:situationRecordCreationTime>
+      <sit:situationRecordVersionTime>2026-06-01T03:55:14.246Z</sit:situationRecordVersionTime>
+      <sit:situationRecordFirstSupplierVersionTime>2026-06-01T03:55:14.264Z</sit:situationRecordFirstSupplierVersionTime>
+      <sit:probabilityOfOccurrence>certain</sit:probabilityOfOccurrence>
+      <sit:severity>high</sit:severity>
+      <sit:validity>
+        <com:validityStatus>active</com:validityStatus>
+        <com:validityTimeSpecification>
+          <com:overallStartTime>2026-06-01T03:00:00Z</com:overallStartTime>
+        </com:validityTimeSpecification>
+      </sit:validity>
+      <sit:generalPublicComment>
+        <sit:comment>
+          <com:values>
+            <com:value lang="fi">Itsenäisyydenkatu, Tampere. Liikennetiedote. 
+
+Itsenäisyydenkatu, Tampere.
+Tarkempi paikka: Välillä Murtokatu - Yliopistonkatu. 
+
+Liikennejärjestelyt ovat muuttuneet. 
+
+Lisätieto: Itsenäisyydenkatu on muutettu yksisuuntaiseksi ajosuunnassa itä (Kaleva) välillä Murtokatu - Yliopistonkatu/Tammelan puistokatu. 
+
+Ajoyhteys Murtokadulle Tammelan puistokadun ja Vellamonkadun kautta.
+
+Tammelan puistokadulla oikealle kääntyvä kaista on suljettu.
+
+
+Ajankohta: 01.06.2026 klo 06:00 alkaen toistaiseksi.
+
+Tampereen kaupunki
+</com:value>
+          </com:values>
+        </sit:comment>
+      </sit:generalPublicComment>
+      <sit:locationReference xsi:type="loc:SingleRoadLinearLocation">
+        <loc:alertCLinear xsi:type="loc:AlertCMethod2Linear">
+          <loc:alertCLocationCountryCode>6</loc:alertCLocationCountryCode>
+          <loc:alertCLocationTableNumber>17</loc:alertCLocationTableNumber>
+          <loc:alertCLocationTableVersion>1.11.45</loc:alertCLocationTableVersion>
+          <loc:alertCDirection>
+            <loc:alertCDirectionCoded>positive</loc:alertCDirectionCoded>
+            <loc:alertCAffectedDirection>unknown</loc:alertCAffectedDirection>
+          </loc:alertCDirection>
+          <loc:alertCMethod2PrimaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>38625</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2PrimaryPointLocation>
+          <loc:alertCMethod2SecondaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>38626</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2SecondaryPointLocation>
+        </loc:alertCLinear>
+      </sit:locationReference>
+      <sit:complianceOption>mandatory</sit:complianceOption>
+      <sit:roadOrCarriagewayOrLaneManagementType>newRoadworksLayout</sit:roadOrCarriagewayOrLaneManagementType>
+    </sit:situationRecord>
+  </sit:situation>
+  <sit:situation id="GUID50465147">
+    <sit:headerInformation>
+      <com:confidentiality>noRestriction</com:confidentiality>
+      <com:informationStatus>real</com:informationStatus>
+    </sit:headerInformation>
+    <sit:situationRecord id="GUID5046789601" version="1" xsi:type="sit:RoadOrCarriagewayOrLaneManagement">
+      <sit:situationRecordCreationTime>2026-06-01T03:38:38.104Z</sit:situationRecordCreationTime>
+      <sit:situationRecordVersionTime>2026-06-01T03:38:38.089Z</sit:situationRecordVersionTime>
+      <sit:situationRecordFirstSupplierVersionTime>2026-06-01T03:38:38.104Z</sit:situationRecordFirstSupplierVersionTime>
+      <sit:probabilityOfOccurrence>certain</sit:probabilityOfOccurrence>
+      <sit:severity>high</sit:severity>
+      <sit:validity>
+        <com:validityStatus>active</com:validityStatus>
+        <com:validityTimeSpecification>
+          <com:overallStartTime>2026-06-01T03:00:00Z</com:overallStartTime>
+        </com:validityTimeSpecification>
+      </sit:validity>
+      <sit:generalPublicComment>
+        <sit:comment>
+          <com:values>
+            <com:value lang="fi">Itsenäisyydenkatu, Tampere. Liikennetiedote. 
+
+Itsenäisyydenkatu, Tampere.
+Tarkempi paikka: Välillä Rautatienkatu - Murtokatu. 
+
+Tie on suljettu liikenteeltä. 
+Liikenne saattaa ruuhkautua. 
+
+Lisätieto: Itsenäisyydenkadun alikulku on suljettu liikenteeltä. Raitiotieliikenne kulkee normaalisti. Rautatienkadulla vasemmalle kääntyvä kaista on suljettu.
+
+Ajankohta: 01.06.2026 klo 06:00 alkaen toistaiseksi.
+
+Tampereen kaupunki
+</com:value>
+          </com:values>
+        </sit:comment>
+      </sit:generalPublicComment>
+      <sit:locationReference xsi:type="loc:SingleRoadLinearLocation">
+        <loc:alertCLinear xsi:type="loc:AlertCMethod2Linear">
+          <loc:alertCLocationCountryCode>6</loc:alertCLocationCountryCode>
+          <loc:alertCLocationTableNumber>17</loc:alertCLocationTableNumber>
+          <loc:alertCLocationTableVersion>1.11.45</loc:alertCLocationTableVersion>
+          <loc:alertCDirection>
+            <loc:alertCDirectionCoded>positive</loc:alertCDirectionCoded>
+            <loc:alertCAffectedDirection>unknown</loc:alertCAffectedDirection>
+          </loc:alertCDirection>
+          <loc:alertCMethod2PrimaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>38624</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2PrimaryPointLocation>
+          <loc:alertCMethod2SecondaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>38625</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2SecondaryPointLocation>
+        </loc:alertCLinear>
+      </sit:locationReference>
+      <sit:complianceOption>mandatory</sit:complianceOption>
+      <sit:roadOrCarriagewayOrLaneManagementType>roadClosed</sit:roadOrCarriagewayOrLaneManagementType>
+    </sit:situationRecord>
+    <sit:situationRecord id="GUID5046789602" version="1" xsi:type="sit:AbnormalTraffic">
+      <sit:situationRecordCreationTime>2026-06-01T03:38:38.104Z</sit:situationRecordCreationTime>
+      <sit:situationRecordVersionTime>2026-06-01T03:38:38.089Z</sit:situationRecordVersionTime>
+      <sit:situationRecordFirstSupplierVersionTime>2026-06-01T03:38:38.104Z</sit:situationRecordFirstSupplierVersionTime>
+      <sit:probabilityOfOccurrence>riskOf</sit:probabilityOfOccurrence>
+      <sit:severity>high</sit:severity>
+      <sit:validity>
+        <com:validityStatus>active</com:validityStatus>
+        <com:validityTimeSpecification>
+          <com:overallStartTime>2026-06-01T03:00:00Z</com:overallStartTime>
+        </com:validityTimeSpecification>
+      </sit:validity>
+      <sit:locationReference xsi:type="loc:SingleRoadLinearLocation">
+        <loc:alertCLinear xsi:type="loc:AlertCMethod2Linear">
+          <loc:alertCLocationCountryCode>6</loc:alertCLocationCountryCode>
+          <loc:alertCLocationTableNumber>17</loc:alertCLocationTableNumber>
+          <loc:alertCLocationTableVersion>1.11.45</loc:alertCLocationTableVersion>
+          <loc:alertCDirection>
+            <loc:alertCDirectionCoded>positive</loc:alertCDirectionCoded>
+            <loc:alertCAffectedDirection>unknown</loc:alertCAffectedDirection>
+          </loc:alertCDirection>
+          <loc:alertCMethod2PrimaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>38624</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2PrimaryPointLocation>
+          <loc:alertCMethod2SecondaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>38625</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2SecondaryPointLocation>
+        </loc:alertCLinear>
+      </sit:locationReference>
+      <sit:trafficTrendType>trafficBuildingUp</sit:trafficTrendType>
+    </sit:situationRecord>
+  </sit:situation>
+  <sit:situation id="GUID50459844">
+    <sit:headerInformation>
+      <com:confidentiality>restrictedToAuthoritiesAndTrafficOperators</com:confidentiality>
+      <com:informationStatus>real</com:informationStatus>
+    </sit:headerInformation>
+    <sit:situationRecord id="GUID5046255301" version="222" xsi:type="sit:RoadOrCarriagewayOrLaneManagement">
+      <sit:situationRecordCreationTime>2026-01-05T15:12:43.389Z</sit:situationRecordCreationTime>
+      <sit:situationRecordVersionTime>2026-01-14T13:55:04.140Z</sit:situationRecordVersionTime>
+      <sit:situationRecordFirstSupplierVersionTime>2026-01-05T15:12:43.389Z</sit:situationRecordFirstSupplierVersionTime>
+      <sit:probabilityOfOccurrence>certain</sit:probabilityOfOccurrence>
+      <sit:severity>high</sit:severity>
+      <sit:validity>
+        <com:validityStatus>definedByValidityTimeSpec</com:validityStatus>
+        <com:validityTimeSpecification>
+          <com:overallStartTime>2026-01-06T04:00:00Z</com:overallStartTime>
+          <com:overallEndTime>2026-12-31T22:00:00Z</com:overallEndTime>
+        </com:validityTimeSpecification>
+      </sit:validity>
+      <sit:generalPublicComment>
+        <sit:comment>
+          <com:values>
+            <com:value lang="fi">Tie 103, eli Vuosaaren satamatie, Helsinki. Liikennetiedote. Tilanne jatkuu. 
+
+Tie 103, eli Vuosaaren satamatie, Helsinki.
+Tarkempi paikka: Välillä Itäväylän liittymä - Vuosaaren tunnelin eteläpää. 
+
+Vuosaaren maantietunneli. Haittaa molempiin suuntiin. 
+
+Tie on suljettu liikenteeltä. 
+Paikalla on kiertotieopastus. 
+
+Lisätieto: Tunneli suljetaan 6.1.2026 noin vuoden kestävän remontin ajaksi.
+
+Kiertotie: Itäväylä - Kallvikintie - Niinisaarentie - Vuosaaren satama
+
+Ajankohta: 06.01.2026 klo 06:00.
+
+Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/
+
+Fintraffic Tieliikennekeskus Helsinki
+Puh: 02002100
+Sähköposti: helsinki.liikennekeskus@fintraffic.fi</com:value>
+          </com:values>
+        </sit:comment>
+      </sit:generalPublicComment>
+      <sit:locationReference xsi:type="loc:SingleRoadLinearLocation">
+        <loc:alertCLinear xsi:type="loc:AlertCMethod2Linear">
+          <loc:alertCLocationCountryCode>6</loc:alertCLocationCountryCode>
+          <loc:alertCLocationTableNumber>17</loc:alertCLocationTableNumber>
+          <loc:alertCLocationTableVersion>1.11.44</loc:alertCLocationTableVersion>
+          <loc:alertCDirection>
+            <loc:alertCDirectionCoded>negative</loc:alertCDirectionCoded>
+            <loc:alertCAffectedDirection>both</loc:alertCAffectedDirection>
+          </loc:alertCDirection>
+          <loc:alertCMethod2PrimaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>118</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2PrimaryPointLocation>
+          <loc:alertCMethod2SecondaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>1777</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2SecondaryPointLocation>
+        </loc:alertCLinear>
+      </sit:locationReference>
+      <sit:complianceOption>mandatory</sit:complianceOption>
+      <sit:roadOrCarriagewayOrLaneManagementType>roadClosed</sit:roadOrCarriagewayOrLaneManagementType>
+    </sit:situationRecord>
+    <sit:situationRecord id="GUID5046255302" version="222" xsi:type="sit:ReroutingManagement">
+      <sit:situationRecordCreationTime>2026-01-05T15:12:43.389Z</sit:situationRecordCreationTime>
+      <sit:situationRecordVersionTime>2026-01-14T13:55:04.140Z</sit:situationRecordVersionTime>
+      <sit:situationRecordFirstSupplierVersionTime>2026-01-05T15:12:43.389Z</sit:situationRecordFirstSupplierVersionTime>
+      <sit:probabilityOfOccurrence>certain</sit:probabilityOfOccurrence>
+      <sit:severity>high</sit:severity>
+      <sit:validity>
+        <com:validityStatus>definedByValidityTimeSpec</com:validityStatus>
+        <com:validityTimeSpecification>
+          <com:overallStartTime>2026-01-06T04:00:00Z</com:overallStartTime>
+          <com:overallEndTime>2026-12-31T22:00:00Z</com:overallEndTime>
+        </com:validityTimeSpecification>
+      </sit:validity>
+      <sit:locationReference xsi:type="loc:SingleRoadLinearLocation">
+        <loc:alertCLinear xsi:type="loc:AlertCMethod2Linear">
+          <loc:alertCLocationCountryCode>6</loc:alertCLocationCountryCode>
+          <loc:alertCLocationTableNumber>17</loc:alertCLocationTableNumber>
+          <loc:alertCLocationTableVersion>1.11.44</loc:alertCLocationTableVersion>
+          <loc:alertCDirection>
+            <loc:alertCDirectionCoded>negative</loc:alertCDirectionCoded>
+            <loc:alertCAffectedDirection>both</loc:alertCAffectedDirection>
+          </loc:alertCDirection>
+          <loc:alertCMethod2PrimaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>118</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2PrimaryPointLocation>
+          <loc:alertCMethod2SecondaryPointLocation>
+            <loc:alertCLocation>
+              <loc:specificLocation>1777</loc:specificLocation>
+            </loc:alertCLocation>
+          </loc:alertCMethod2SecondaryPointLocation>
+        </loc:alertCLinear>
+      </sit:locationReference>
+      <sit:complianceOption>mandatory</sit:complianceOption>
+      <sit:reroutingManagementType>followDiversionSigns</sit:reroutingManagementType>
+    </sit:situationRecord>
+  </sit:situation>
+</d2:payload>
