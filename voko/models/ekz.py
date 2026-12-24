@@ -15,6 +15,7 @@ from voko.models.mll_tip import MllTip
 from voko.models.nac import Nac
 from voko.models.nom import Nom
 from voko.models.ofc import Ofc
+from voko.models.pr import Pr
 from voko.models.ref_tip import RefTip
 from voko.models.refgrp_tip import RefgrpTip
 from voko.models.sncref import Sncref
@@ -226,6 +227,10 @@ class Refgrp:
             "mixed": True,
             "choices": (
                 {
+                    "name": "ke",
+                    "type": ForwardRef("Ke"),
+                },
+                {
                     "name": "ref",
                     "type": ForwardRef("Ref"),
                 },
@@ -240,6 +245,12 @@ class Trd:
         name = "trd"
 
     lng: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    kod: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -267,6 +278,10 @@ class Trd:
                     "type": ForwardRef("Ind"),
                 },
                 {
+                    "name": "pr",
+                    "type": Pr,
+                },
+                {
                     "name": "mll",
                     "type": ForwardRef("Mll"),
                 },
@@ -277,6 +292,27 @@ class Trd:
                 {
                     "name": "baz",
                     "type": Baz,
+                },
+            ),
+        },
+    )
+
+
+@dataclass(kw_only=True)
+class Ke:
+    class Meta:
+        name = "ke"
+
+    content: list[object] = field(
+        default_factory=list,
+        metadata={
+            "type": "Wildcard",
+            "namespace": "##any",
+            "mixed": True,
+            "choices": (
+                {
+                    "name": "ref",
+                    "type": Ref,
                 },
             ),
         },

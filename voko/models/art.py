@@ -4,6 +4,7 @@ from dataclasses import dataclass, field
 
 from voko.models.adm import Adm
 from voko.models.bld import Bld
+from voko.models.dif import Dif
 from voko.models.drv import Drv
 from voko.models.ekz import (
     Ekz,
@@ -17,10 +18,7 @@ from voko.models.gra import Gra
 from voko.models.lstref import Lstref
 from voko.models.mlg import Mlg
 from voko.models.rim import Rim
-from voko.models.snc import (
-    Dif,
-    Snc,
-)
+from voko.models.snc import Snc
 from voko.models.subart import Subart
 from voko.models.tezrad import Tezrad
 from voko.models.url import Url

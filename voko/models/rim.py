@@ -6,6 +6,7 @@ from voko.models.aut import Aut
 from voko.models.ctl import Ctl
 from voko.models.ekz import (
     Ekz,
+    Ke,
     Klr,
     Ref,
     Refgrp,
@@ -55,6 +56,10 @@ class Rim:
                 {
                     "name": "refgrp",
                     "type": Refgrp,
+                },
+                {
+                    "name": "ke",
+                    "type": Ke,
                 },
                 {
                     "name": "ekz",

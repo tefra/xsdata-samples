@@ -10,6 +10,7 @@ from voko.models.ekz import (
     Trdgrp,
 )
 from voko.models.fnt import Fnt
+from voko.models.mrk import Mrk
 from voko.models.tld import Tld
 
 
@@ -72,6 +73,10 @@ class Bld:
                 {
                     "name": "fnt",
                     "type": Fnt,
+                },
+                {
+                    "name": "mrk",
+                    "type": Mrk,
                 },
                 {
                     "name": "ind",
