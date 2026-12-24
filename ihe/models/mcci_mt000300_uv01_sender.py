@@ -1,0 +1,69 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from ihe.models.communication_function_type import CommunicationFunctionType
+from ihe.models.cs import Cs
+from ihe.models.ii import Ii
+from ihe.models.mcci_mt000300_uv01_device import McciMt000300Uv01Device
+from ihe.models.null_flavor import NullFlavor
+from ihe.models.tel import Tel
+
+__NAMESPACE__ = "urn:hl7-org:v3"
+
+
+@dataclass(kw_only=True)
+class McciMt000300Uv01Sender:
+    class Meta:
+        name = "MCCI_MT000300UV01.Sender"
+
+    realm_code: list[Cs] = field(
+        default_factory=list,
+        metadata={
+            "name": "realmCode",
+            "type": "Element",
+            "namespace": "urn:hl7-org:v3",
+        },
+    )
+    type_id: Ii | None = field(
+        default=None,
+        metadata={
+            "name": "typeId",
+            "type": "Element",
+            "namespace": "urn:hl7-org:v3",
+        },
+    )
+    template_id: list[Ii] = field(
+        default_factory=list,
+        metadata={
+            "name": "templateId",
+            "type": "Element",
+            "namespace": "urn:hl7-org:v3",
+        },
+    )
+    telecom: Tel | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "urn:hl7-org:v3",
+        },
+    )
+    device: McciMt000300Uv01Device = field(
+        metadata={
+            "type": "Element",
+            "namespace": "urn:hl7-org:v3",
+        }
+    )
+    null_flavor: NullFlavor | None = field(
+        default=None,
+        metadata={
+            "name": "nullFlavor",
+            "type": "Attribute",
+        },
+    )
+    type_code: CommunicationFunctionType = field(
+        metadata={
+            "name": "typeCode",
+            "type": "Attribute",
+        }
+    )
