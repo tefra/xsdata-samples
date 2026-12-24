@@ -1,0 +1,187 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from crossref.models.gov.nih.nlm.ncbi.jats1.abbrev import Abstract
+from crossref.models.org.crossref.access_indicators.program import (
+    Program as AccessIndicatorsProgram,
+)
+from crossref.models.org.crossref.clinicaltrials.program import (
+    Program as ClinicaltrialsProgram,
+)
+from crossref.models.org.crossref.fundref.program import (
+    Program as FundrefProgram,
+)
+from crossref.models.org.crossref.relations.program import (
+    Program as RelationsProgram,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.acceptance_date import (
+    AcceptanceDate,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.archive_locations import (
+    ArchiveLocations,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.book_metadata_language import (
+    BookMetadataLanguage,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.citation_list import (
+    CitationList,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.contributors import (
+    Contributors,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.crossmark import Crossmark
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.doi_data import DoiData
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.edition_number import (
+    EditionNumber,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.isbn import Isbn
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.noisbn import Noisbn
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.publication_date import (
+    PublicationDate,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.publisher import Publisher
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.publisher_item import (
+    PublisherItem,
+)
+from crossref.models.org.crossref.schema.pkg_5.pkg_5.titles import Titles
+
+__NAMESPACE__ = "http://www.crossref.org/schema/5.5.0"
+
+
+@dataclass(kw_only=True)
+class BookMetadata:
+    """
+    A container for all title-level metadata for a single book that is not
+    part of a series or set.
+    """
+
+    class Meta:
+        name = "book_metadata"
+        namespace = "http://www.crossref.org/schema/5.5.0"
+
+    contributors: Contributors | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    titles: Titles = field(
+        metadata={
+            "type": "Element",
+        }
+    )
+    abstract: list[Abstract] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "namespace": "http://www.ncbi.nlm.nih.gov/JATS1",
+        },
+    )
+    edition_number: EditionNumber | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    publication_date: list[PublicationDate] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "min_occurs": 1,
+            "max_occurs": 10,
+        },
+    )
+    acceptance_date: AcceptanceDate | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    isbn: list[Isbn] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 100,
+        },
+    )
+    noisbn: Noisbn | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    publisher: list[Publisher] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "min_occurs": 1,
+        },
+    )
+    publisher_item: PublisherItem | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    crossmark: Crossmark | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    program: FundrefProgram | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "http://www.crossref.org/fundref.xsd",
+        },
+    )
+    program_1: AccessIndicatorsProgram | None = field(
+        default=None,
+        metadata={
+            "name": "program",
+            "type": "Element",
+            "namespace": "http://www.crossref.org/AccessIndicators.xsd",
+        },
+    )
+    program_2: ClinicaltrialsProgram | None = field(
+        default=None,
+        metadata={
+            "name": "program",
+            "type": "Element",
+            "namespace": "http://www.crossref.org/clinicaltrials.xsd",
+        },
+    )
+    program_3: RelationsProgram | None = field(
+        default=None,
+        metadata={
+            "name": "program",
+            "type": "Element",
+            "namespace": "http://www.crossref.org/relations.xsd",
+        },
+    )
+    archive_locations: ArchiveLocations | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    doi_data: DoiData | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    citation_list: CitationList | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    language: BookMetadataLanguage | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )

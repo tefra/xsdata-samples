@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch xmlns="http://www.crossref.org/schema/5.5.0" xmlns:ai="http://www.crossref.org/AccessIndicators.xsd" xmlns:fr="http://www.crossref.org/fundref.xsd">
+  <head>
+    <doi_batch_id>test.x</doi_batch_id>
+    <timestamp>2025110100000003</timestamp>
+    <depositor>
+      <depositor_name>Crossref</depositor_name>
+      <email_address>pfeeney@crossref.org</email_address>
+    </depositor>
+    <registrant>Society of Metadata Idealists</registrant>
+  </head>
+  <body>
+    <journal>
+      <journal_metadata language="eng">
+        <full_title>Journal of Schema Testing</full_title>
+        <abbrev_title>JOST</abbrev_title>
+        <doi_data>
+          <doi>10.32013/U4NS-59YA</doi>
+          <resource mime_type="multipart/digest" content_version="vor">https://www.crossref.org//documentation/</resource>
+        </doi_data>
+      </journal_metadata>
+      <journal_issue>
+        <publication_date media_type="online">
+          <month>2</month>
+          <day>4</day>
+          <year>2025</year>
+        </publication_date>
+        <issue>5.5.0</issue>
+      </journal_issue>
+      <journal_article language="en">
+        <titles>
+          <title>Updated archive locations</title>
+        </titles>
+        <contributors>
+          <person_name sequence="first">
+            <given_name>Minerva</given_name>
+            <surname>Surname</surname>
+            <role type="author" vocab="crossref"/>
+            <role type="software" vocab="credit"/>
+            <affiliations>
+              <institution>
+                <institution_id type="ror">https://ror.org/05gq02987</institution_id>
+              </institution>
+            </affiliations>
+            <ORCID authenticated="true">https://orcid.org/0000-0002-4011-3590</ORCID>
+          </person_name>
+        </contributors>
+        <publication_date media_type="online">
+          <month>2</month>
+          <day>1</day>
+          <year>2025</year>
+        </publication_date>
+        <acceptance_date media_type="online">
+          <month>1</month>
+          <day>15</day>
+          <year>2025</year>
+        </acceptance_date>
+        <publisher_item>
+          <item_number item_number_type="article_number">ABC-123</item_number>
+        </publisher_item>
+        <fr:program>
+          <fr:assertion name="ror">https://ror.org/03cwgd676</fr:assertion>
+          <fr:assertion name="award_number">XXXX-1111</fr:assertion>
+        </fr:program>
+        <archive_locations>
+          <archive name="CINES"/>
+        </archive_locations>
+        <doi_data>
+          <doi>10.32013/SEEJ-L9SY</doi>
+          <resource mime_type="text/html" content_version="vor">https://www.crossref.org/xml-samples</resource>
+        </doi_data>
+      </journal_article>
+    </journal>
+  </body>
+</doi_batch>

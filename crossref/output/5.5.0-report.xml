@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch xmlns="http://www.crossref.org/schema/5.5.0" xmlns:ai="http://www.crossref.org/AccessIndicators.xsd" xmlns:fr="http://www.crossref.org/fundref.xsd">
+  <head>
+    <doi_batch_id>test.x</doi_batch_id>
+    <timestamp>2025110100000000</timestamp>
+    <depositor>
+      <depositor_name>Crossref</depositor_name>
+      <email_address>pfeeney@crossref.org</email_address>
+    </depositor>
+    <registrant>Society of Metadata Idealists</registrant>
+  </head>
+  <body>
+    <report-paper>
+      <report-paper_metadata language="en">
+        <contributors>
+          <person_name sequence="first">
+            <given_name>Minerva</given_name>
+            <surname>Housecat</surname>
+            <role type="author" vocab="crossref"/>
+            <affiliations>
+              <institution>
+                <institution_id type="ror">https://ror.org/02twcfp32</institution_id>
+                <institution_department>Feline Outreach</institution_department>
+              </institution>
+            </affiliations>
+            <ORCID authenticated="true">https://orcid.org/0000-0002-4011-3590</ORCID>
+          </person_name>
+        </contributors>
+        <titles>
+          <title>Title Sludge Handling System Conceptual Design Document</title>
+        </titles>
+        <edition_number>0</edition_number>
+        <publication_date media_type="online">
+          <month>3</month>
+          <day>3</day>
+          <year>2001</year>
+        </publication_date>
+        <publisher>
+          <publisher_name>Office of Scientific and Technical Information</publisher_name>
+          <publisher_place>Washington, DC</publisher_place>
+        </publisher>
+        <institution>
+          <institution_id type="ror">https://ror.org/02twcfp32</institution_id>
+        </institution>
+        <publisher_item>
+          <identifier id_type="report-number">abc123</identifier>
+        </publisher_item>
+        <contract_number>AC06-96RL13200</contract_number>
+        <ns3:program xmlns:ns3="http://www.crossref.org/clinicaltrials.xsd">
+          <ns3:clinical-trial-number registry="10.18810/isrctn" type="results">ISRCTN1234</ns3:clinical-trial-number>
+          <ns3:clinical-trial-number registry="10.18810/isrctn" type="results">ISRCTN9999</ns3:clinical-trial-number>
+        </ns3:program>
+        <version_info>
+          <version>1</version>
+        </version_info>
+        <doi_data>
+          <doi>10.32013/tkQ96E0</doi>
+          <resource>https://www.crossref.org/xml-samples</resource>
+        </doi_data>
+        <citation_list>
+          <citation type="journal_article" key="ref1">
+            <doi>10.32013/12345678</doi>
+            <unstructured_citation>Housecat, M., &amp; Carberry, J. (2018). When your
+							best metadata isn’t good enough: working with an imperfect
+							specification. Journal of Metadata Perfection, 5(11), 1–3.
+							https://doi.org/10.32013/12345678 </unstructured_citation>
+          </citation>
+          <citation type="book" key="ref2">
+            <doi>10.32013/ptdhshx</doi>
+            <unstructured_citation>Housecat, M., &amp; Carberry, J. (2018). Eighth in a
+							series. In Awesome Book Series. Crossref Publishing.
+							https://doi.org/10.32013/ptdhshx</unstructured_citation>
+          </citation>
+          <citation type="dataset" key="ref3">
+            <doi>10.32013/woygbn8</doi>
+            <unstructured_citation>Feeney, P. (2019). Really bad metadata [Dataset]. In
+							Metadata Quality Analysis. Society of Psychoceramics.
+							https://doi.org/10.32013/woygbn8</unstructured_citation>
+          </citation>
+          <citation type="conference_paper" key="ref4">
+            <doi>10.32013/aubxxagie</doi>
+            <unstructured_citation>Carberry, J. (2018). The importance of good examples.
+							In Crossref LIVE Example Proceedings (Vol. 1). Crossref LIVE18.
+							Crossref. https://doi.org/10.32013/aubxxagie</unstructured_citation>
+          </citation>
+          <citation type="report" key="ref5">
+            <doi>10.32013/tkq96e0</doi>
+            <unstructured_citation>Housecat, M. (2001). Title Sludge Handling System
+							Conceptual Design Document. Office of Scientific and Technical
+							Information. https://doi.org/10.32013/tkq96e0 </unstructured_citation>
+          </citation>
+          <citation type="preprint" key="ref6">
+            <doi>10.32013/gruklja</doi>
+            <unstructured_citation>Housecat, M., &amp; Carberry, J. (2018). When your
+							best metadata isn’t good enough: working with an imperfect
+							specification. Society of Psychoceramics.
+							https://doi.org/10.32013/gruklja </unstructured_citation>
+          </citation>
+          <citation type="other" key="ref7">
+            <doi>10.32013/tm9b6mw</doi>
+            <unstructured_citation>Figure 1: Best practices by industry. (n.d.). Society
+							of Psychoceramics.
+							https://doi.org/10.32013/tm9b6mw</unstructured_citation>
+          </citation>
+        </citation_list>
+      </report-paper_metadata>
+    </report-paper>
+  </body>
+</doi_batch>

@@ -2,30 +2,24 @@ from pathlib import Path
 
 import pytest
 
-from crossref.models.org.crossref.schema.pkg_5.pkg_3 import DoiBatch
+from crossref.models.org.crossref.schema.pkg_5.pkg_5 import DoiBatch
 
 here = Path(__file__).parent
-examples = [
-    "schema/examples/515151.xml",
-    "schema/examples/525252.xml",
-    "schema/test-examples/5.3.1-stm-asf.xml",
-    "schema/test-examples/journal.article5.3.1.xml",
-]
+examples = sorted(here.glob("schema/best-practice-examples/*5.5.0*.xml"))
 
 
-@pytest.mark.parametrize("example", examples)
+@pytest.mark.parametrize("example", examples, ids=lambda path: path.name)
 def test_bindings(example, xml_parser, xml_serializer):
-    example_path = here.joinpath(example)
-    obj = xml_parser.from_path(example_path, DoiBatch)
+    obj = xml_parser.from_path(example, DoiBatch)
 
     ns_map = {
-        None: "http://www.crossref.org/schema/5.3.1",
+        None: "http://www.crossref.org/schema/5.5.0",
         "ai": "http://www.crossref.org/AccessIndicators.xsd",
         "fr": "http://www.crossref.org/fundref.xsd",
     }
     result = xml_serializer.render(obj, ns_map=ns_map)
 
-    output = here.joinpath("output").joinpath(example_path.name)
+    output = here.joinpath("output").joinpath(example.name)
     if output.exists():
         assert output.read_text() == result
     else:

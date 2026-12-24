@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch xmlns="http://www.crossref.org/schema/5.5.0" xmlns:ai="http://www.crossref.org/AccessIndicators.xsd" xmlns:fr="http://www.crossref.org/fundref.xsd">
+  <head>
+    <doi_batch_id>test.x</doi_batch_id>
+    <timestamp>2025010100000002</timestamp>
+    <depositor>
+      <depositor_name>Crossref</depositor_name>
+      <email_address>pfeeney@crossref.org</email_address>
+    </depositor>
+    <registrant>Society of Metadata Idealists</registrant>
+  </head>
+  <body>
+    <posted_content type="blog">
+      <group_title>Cheese Appreciation Blog</group_title>
+      <contributors>
+        <person_name sequence="first">
+          <given_name>Minerva</given_name>
+          <surname>Housecat</surname>
+          <role type="author" vocab="crossref"/>
+          <role type="conceptualization" vocab="credit"/>
+          <affiliations>
+            <institution>
+              <institution_id type="ror">https://ror.org/02twcfp32</institution_id>
+            </institution>
+            <institution>
+              <institution_name>Secret Society of Non-registered Societies</institution_name>
+              <institution_acronym>SSocNoRegS</institution_acronym>
+              <institution_place>Roswell, NM, USA</institution_place>
+            </institution>
+          </affiliations>
+          <ORCID authenticated="true">https://orcid.org/0000-0002-4011-3590</ORCID>
+        </person_name>
+        <person_name sequence="additional">
+          <given_name>Josiah</given_name>
+          <surname>Carberry</surname>
+          <role type="author" vocab="crossref"/>
+          <affiliations>
+            <institution>
+              <institution_id type="ror">https://ror.org/05gq02987</institution_id>
+            </institution>
+          </affiliations>
+          <ORCID authenticated="true">https://orcid.org/0000-0002-1825-0097</ORCID>
+        </person_name>
+      </contributors>
+      <titles>
+        <title>Every day is a great day for cheese</title>
+      </titles>
+      <posted_date>
+        <month>1</month>
+        <day>13</day>
+        <year>2025</year>
+      </posted_date>
+      <acceptance_date>
+        <month>2</month>
+        <day>13</day>
+        <year>2025</year>
+      </acceptance_date>
+      <institution>
+        <institution_name>Crossref</institution_name>
+        <institution_id type="ror">https://ror.org/02twcfp32</institution_id>
+        <institution_id type="isni">https://www.isni.org/0000000405062673</institution_id>
+        <institution_id type="wikidata">https://www.wikidata.org/entity/Q5188229</institution_id>
+      </institution>
+      <ai:program>
+        <ai:free_to_read start_date="2025-01-01"/>
+        <ai:license_ref>http://example.org/license_page.html</ai:license_ref>
+      </ai:program>
+      <ns3:program xmlns:ns3="http://www.crossref.org/relations.xsd">
+        <ns3:related_item>
+          <ns3:intra_work_relation relationship-type="isPreprintOf" identifier-type="doi">10.32013/12345678</ns3:intra_work_relation>
+        </ns3:related_item>
+      </ns3:program>
+      <version_info>
+        <version>1</version>
+      </version_info>
+      <doi_data>
+        <doi>10.32013/76BL-JDVJ</doi>
+        <resource>https://www.crossref.org/xml-samples/</resource>
+      </doi_data>
+      <citation_list>
+        <citation type="journal_article" key="ref1">
+          <doi>10.32013/12345678</doi>
+          <unstructured_citation>Housecat, M., &amp; Carberry, J. (2018). When your best metadata isn’t good enough: working with an imperfect specification. Journal of Metadata Perfection, 5(11), 1–3. https://doi.org/10.32013/12345678 </unstructured_citation>
+        </citation>
+        <citation key="ref2">
+          <doi>10.32013/4859104</doi>
+          <unstructured_citation>Housecat, M., &amp; Carberry, J. (2018). Quand vos meilleures métadonnées ne suffisent pas: travailler avec une spécification imparfaite. Journal of Metadata Perfection, 5(11), 1–3. https://doi.org/10.32013/4859104 </unstructured_citation>
+        </citation>
+        <citation type="journal_article" key="ref3">
+          <doi>10.32013/s4947892</doi>
+        </citation>
+        <citation type="journal_article" key="ref4">
+          <doi>10.32013/9min5ys</doi>
+          <unstructured_citation>Surname, B. (2009). Obese Cat Care. Crossref. https://doi.org/10.32013/9min5ys </unstructured_citation>
+        </citation>
+      </citation_list>
+    </posted_content>
+  </body>
+</doi_batch>

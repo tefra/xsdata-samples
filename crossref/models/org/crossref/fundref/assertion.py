@@ -14,14 +14,14 @@ __NAMESPACE__ = "http://www.crossref.org/fundref.xsd"
 @dataclass(kw_only=True)
 class Assertion:
     """
-    FundRef attributes included in assertion are: fundgroup: used to group
-    funding info for items with multiple funding sources.
+    Funding data attributes included in assertion are: * fundgroup: used to
+    group funding metadata for items with multiple funding sources.
 
     Required for items with multiple award_number assertions, optional for
-    items with a single award_number funder_identifier: funding agency
-    identifier, must be nested within the funder_name assertion
-    funder_name: name of the funding agency (required) award_number: grant
-    number or other fund identifier.
+    items with a single award_number * funder_identifier: funding agency
+    identifier * ror: ROR ID of a funder * funder_name: name of the funding
+    agency * award_number: grant number or other fund identifier *
+    grant_doi: awards or grants registered as grant IDs (DOIs).
     """
 
     class Meta:
