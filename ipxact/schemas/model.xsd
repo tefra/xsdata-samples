@@ -330,14 +330,6 @@
 			<xs:selector xpath="./ipxact:views/ipxact:view/ipxact:designConfigurationInstantiationRef"/>
 			<xs:field xpath="."/>
 		</xs:keyref>
-		<xs:key name="constraintSetKey">
-			<xs:selector xpath=".//ipxact:constraintSet"/>
-			<xs:field xpath="@constraintSetId"/>
-		</xs:key>
-		<xs:keyref name="constraintSetRef" refer="ipxact:constraintSetKey">
-			<xs:selector xpath=".//ipxact:constraintSetRef/ipxact:localName"/>
-			<xs:field xpath="."/>
-		</xs:keyref>
 	</xs:element>
 	<xs:complexType name="clearboxElementRefType">
 		<xs:annotation>
