@@ -10,8 +10,6 @@ repos:
     rev: v2.4.0
     hooks:
       - id: mypy
-        additional_dependencies:
-          - types-requests
         args: [ "--check-untyped-defs", "--ignore-missing-imports" ]
   - repo: https://github.com/PyCQA/doc8
     rev: v2.0.0
