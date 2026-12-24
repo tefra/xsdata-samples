@@ -1,0 +1,19 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from aixm.models.abstract_aixmproperty_type import AbstractAixmpropertyType
+from aixm.models.obstacle_placement import ObstaclePlacement
+
+__NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
+
+
+@dataclass(kw_only=True)
+class ObstaclePlacementPropertyType(AbstractAixmpropertyType):
+    obstacle_placement: ObstaclePlacement = field(
+        metadata={
+            "name": "ObstaclePlacement",
+            "type": "Element",
+            "namespace": "http://www.aixm.aero/schema/5.1.1",
+        }
+    )

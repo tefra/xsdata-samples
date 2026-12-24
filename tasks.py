@@ -21,6 +21,7 @@ COLORS = [
 RESET = "\033[0m"
 
 SUITES = {
+    "aixm": "aixm/schemas/www.aixm.aero/schema/5.1.1/message/AIXM_BasicMessage.xsd",
     "amadeus": "amadeus/schemas",
     "autosar": "autosar/schemas/AUTOSAR_00054_COMPACT.xsd",
     "bpmn": "bpmn/schemas/BPMN20.xsd",
