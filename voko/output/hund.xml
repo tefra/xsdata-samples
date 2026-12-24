@@ -1,0 +1,1244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vortaro>
+  <art mrk="$Id: hund.xml,v 1.173 2026/09/11 11:15:33 revo Exp $">
+    <kap>
+      <ofc>*</ofc>
+      <rad>hund</rad>/o <fnt>
+        <bib>UV</bib>
+      </fnt>
+    </kap>
+    <drv mrk="hund.0o">
+      <kap>
+        <ofc>*</ofc>
+        <tld/>o</kap>
+      <snc mrk="hund.0o.genro">
+        <dif>
+          <ref tip="lst" lst="voko:rabobestoj" cel="best.rabo0o">Rabobesto</ref>,
+      <ref tip="lst" lst="voko:zoologiaj_genroj" cel="genr.0o.BIO">genro</ref>
+      el familio <ref tip="malprt" cel="hunded.0oj">
+            <tld/>edoj</ref>
+      (<trd lng="la">Canis</trd>),
+      kies sovaĝaj specioj havas relative longajn krurojn kaj cilindran,
+      hirtharan voston,
+      kaj kies multformaj malsovaĝaj rasoj uziĝas por gardo kaj ĉaso
+      k.a.
+    </dif>
+        <refgrp tip="prt">
+          <ref cel="lup.0o">lupo</ref>,
+       <ref cel="sxakal.0o">ŝakalo</ref>,
+       <ref cel="kojot.0o">kojoto</ref>,
+       <ref cel="hund.0o.dombesto">hundo<sncref/>
+          </ref>
+        </refgrp>
+        <trd lng="tr">tazı</trd>
+      </snc>
+      <snc mrk="hund.0o.dombesto">
+        <dif>
+      Dombesto apartenanta al tiu genro, devenanta de lupo, kun multaj
+      rasoj, uzata precipe por gardado kaj ĉasado:
+      <ekz>
+        li promenas kun tri <tld/>oj
+        <fnt>
+              <bib>F</bib>, <lok>Ekzercaro, § 12</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ŝi aŭdis de malproksime bojadon de <tld/>oj
+        <fnt>
+              <bib>Mizero</bib>
+              <lok>IV</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la <tld/>oj de la buĉistoj certe persekutos min
+        <fnt>
+              <bib>ElektFab</bib>
+              <lok>Du fratoj</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        al <tld/>aĉ' ne plaĉis tia, ĝi kaptis vin je l' pantalon'
+        <fnt>
+              <aut>Raymond Schwartz</aut>
+              <vrk>La Stranga Butiko</vrk>
+              <lok>Nigra Tago</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ne la edzino <klr>[…]</klr> estas la plej bona amiko de la viro, sed la <tld/>o
+        <fnt>
+              <bib>FK</bib>
+              <lok>Fundamenta Krestomatio de la lingvo Esperanto</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <ind>Novtera <tld/>o</ind>, Novterhundo
+        <fnt>
+              <bib>KPr</bib>
+              <lok>Ĉapitro Tria</lok>
+            </fnt>;
+        <trd lng="de">Neufundländer</trd>
+          </ekz>
+          <ekz>
+        miksrasa <tld/>o
+        <fnt>
+              <bib>KrB</bib>
+              <lok>Ŝlosilo uzata ruston ne konas</lok>
+            </fnt>;
+        <trd lng="de">Mischling <klr>(Hund)</klr>
+            </trd>
+          </ekz>
+          <ekz>
+        fritiĝanta kokido, saŭco ruĝavina tiklis mian flarilon, mi sekvis ĝin, salivanta
+        kiel <ind>pavlova <tld/>o</ind>
+            <fnt>
+              <bib>ChC</bib>
+              <lok>20</lok>
+            </fnt>;
+        <trd lng="de">Pawlowscher Hund</trd>
+          </ekz>
+          <ekz>
+            <tld/>o gardanta du pordojn restos malsata
+        <klr>(oni ne povas servi du mastrojn samtempe)</klr>;
+        <fnt>
+              <bib>PV</bib>
+            </fnt>
+          </ekz>
+          <ekz>
+        bojas <tld/>o sen puno eĉ kontraŭ la suno
+        <klr>(tion oni diras al iu, kiu miras, ke oni lin kritikas)
+        </klr>
+            <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <ind>oni lin konas kiel makulharan <tld/>on</ind>
+            <klr>(li estas de ĉiuj konata)</klr>
+            <trd lng="de">er ist bekannt wie ein bunter
+        <ind>Hund</ind>
+            </trd>
+            <trd lng="fr">il est <ind>connu</ind> comme le loup blanc</trd>
+            <fnt>
+              <bib>Prv</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <tld/>o bonrasa estas bona por ĉaso
+        <klr>(li havas la kvalitojn aŭ la mankojn de siaj
+        parencoj aŭ avoj)</klr>
+            <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        mordantaj <tld/>oj kuras ĉiam kun vundoj
+        <klr>(malpaculon ĉiu batas)</klr>
+            <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <ind>ne ĉiu <tld/>o bojanta estas <tld/>o mordanta</ind>
+            <klr>(kiu multe minacas, ofte ne estas la plej danĝera)</klr>
+            <trd lng="de">
+              <ind>Hund</ind>e die bellen, beißen nicht</trd>
+            <trd lng="fr">chien qui aboie ne mord pas</trd>
+            <fnt>
+              <bib>Prv</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ne timu <tld/>on bojantan, timu <tld/>on silentan
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <ind>por <tld/>on dronigi oni nomas ĝin rabia</ind>
+            <klr>(oni ĉiam trovas pretekston por malutili malamaton)
+        </klr>
+            <trd lng="fr">pour noyer son chien on lui trouve la
+        rage</trd>
+            <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <ref tip="sin" cel="hund.dom0o">dom<tld/>o</ref>
+      </snc>
+      <snc mrk="hund.0o.FIG">
+        <dif>
+      Insultvorto por atakema viro:
+      <ekz>
+        ha, tiu <tld/>o! de malantaŭe li volas malhonore mortigi homojn
+        <fnt>
+              <bib>Rabistoj</bib>
+              <lok>Akto Kvara</lok>
+            </fnt>?
+      </ekz>
+          <ekz>
+        diru al mi, malbone konsilita <tld/>o, kiu instigis vin, mortigi miajn soldatojn
+        <fnt>
+              <bib>DKM</bib>
+              <lok>Ĉapitro LXIII</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <uzo tip="fak">ZOO</uzo>
+      <trd lng="af">hond</trd>
+      <trd lng="am">ውሻ</trd>
+      <trd lng="ar">كَلْبٌ ج
+  كِلَابٌ</trd>
+      <trd lng="be">сабака</trd>
+      <trd lng="bg">куче</trd>
+      <trd lng="bn">কুকুর</trd>
+      <trd lng="bo">ཁྱི་</trd>
+      <trd lng="br">ki</trd>
+      <trd lng="bs">pas</trd>
+      <trd lng="co">ghjacaru</trd>
+      <trd lng="cs">pes</trd>
+      <trd lng="cv">йытӑ</trd>
+      <trd lng="cy">ci</trd>
+      <trd lng="da">hund</trd>
+      <trd lng="de">Hund</trd>
+      <trd lng="el">σκύλος</trd>
+      <trd lng="en">dog</trd>
+      <trd lng="es">perro</trd>
+      <trd lng="et">koer</trd>
+      <trd lng="eu">txakur</trd>
+      <trd lng="fa">سگ</trd>
+      <trd lng="fr">chien</trd>
+      <trd lng="fy">hûn</trd>
+      <trd lng="ga">madra</trd>
+      <trd lng="gd">chù</trd>
+      <trd lng="gl">can</trd>
+      <trd lng="gu">કૂતરો</trd>
+      <trd lng="ha">kare</trd>
+      <trd lng="hi">कुत्ते</trd>
+      <trd lng="hmn">aub</trd>
+      <trd lng="hr">pas</trd>
+      <trd lng="ht">chen</trd>
+      <trd lng="hu">kutya</trd>
+      <trd lng="hy">շուն</trd>
+      <trd lng="ig">nkịta</trd>
+      <trd lng="io">hundo</trd>
+      <trd lng="is">hundur</trd>
+      <trd lng="it">cane</trd>
+      <trd lng="ja">犬 <pr>いぬ</pr>
+      </trd>
+      <trd lng="jv">asu</trd>
+      <trd lng="ka">ძაღლი</trd>
+      <trd lng="kk">ит</trd>
+      <trd lng="km">ឆ្កែ</trd>
+      <trd lng="kn">ನಾಯಿ</trd>
+      <trd lng="ko">개</trd>
+      <trd lng="ku">seh</trd>
+      <trd lng="ky">ит</trd>
+      <trd lng="lat">canem</trd>
+      <trd lng="lo">ຫມາ</trd>
+      <trd lng="lt">šuo</trd>
+      <trd lng="lv">suns</trd>
+      <trd lng="mg">amboa</trd>
+      <trd lng="mi">kuri</trd>
+      <trd lng="mk">куче</trd>
+      <trd lng="ml">നായ്</trd>
+      <trd lng="mn">нохой</trd>
+      <trd lng="mr">कुत्रा</trd>
+      <trd lng="ms">anjing</trd>
+      <trd lng="mt">klieb</trd>
+      <trd lng="my">ခှေး</trd>
+      <trd lng="ne">कुकुर</trd>
+      <trd lng="nl">hond</trd>
+      <trd lng="ny">galu</trd>
+      <trd lng="oc">can</trd>
+      <trd lng="pa">ਕੁੱਤੇ</trd>
+      <trd lng="pl">pies</trd>
+      <trd lng="ps">سپی</trd>
+      <trd lng="ro">câine</trd>
+      <trd lng="rw">imbwa</trd>
+      <trd lng="sd">ڪتو</trd>
+      <trd lng="si">බල්ලා</trd>
+      <trd lng="sk">pes</trd>
+      <trd lng="sl">pes</trd>
+      <trd lng="sm">maile</trd>
+      <trd lng="sn">imbwa</trd>
+      <trd lng="so">eyga</trd>
+      <trd lng="sq">qen</trd>
+      <trd lng="st">ntja</trd>
+      <trd lng="su">anjing</trd>
+      <trd lng="sv">hund</trd>
+      <trd lng="sw">mbwa</trd>
+      <trd lng="ta">நாய்</trd>
+      <trd lng="te">కుక్క</trd>
+      <trd lng="tg">саг</trd>
+      <trd lng="th">สุนัข</trd>
+      <trd lng="tl">aso</trd>
+      <trd lng="tr">köpek</trd>
+      <trd lng="tt">эт</trd>
+      <trd lng="uk">собака</trd>
+      <trd lng="ur">کتا</trd>
+      <trd lng="uz">it</trd>
+      <trd lng="vi">con chó</trd>
+      <trd lng="vo">dog</trd>
+      <trd lng="xh">inja</trd>
+      <trd lng="yi">הונט</trd>
+      <trd lng="yo">aja</trd>
+      <trd lng="zu">inja</trd>
+      <trdgrp lng="ca">
+        <trd>gos</trd>,
+    <trd>ca</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>anjing</trd>,
+    <trd>kanina</trd>
+      </trdgrp>
+      <trdgrp lng="pt">
+        <trd>cachorro</trd>,
+    <trd>cão</trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>собака</trd>,
+    <trd>пёс</trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>犬 <pr>quǎn</pr>
+        </trd>,
+    <trd>狗 <pr>gǒu</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="hund.0a">
+      <kap>
+        <tld/>a</kap>
+      <snc mrk="hund.0a.ZOO">
+        <dif>
+      De <tld/>o, rilata al <tld/>o:
+      <ekz>
+            <tld/>a mordo;
+      </ekz>
+          <ekz>
+        mi havas <tld/>an flarsenton
+        <fnt>
+              <bib>Far2</bib>
+              <lok>Ĉapitro XI</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="ca">caní</trd>
+        <trd lng="cs">psí</trd>
+        <trd lng="en">canine</trd>
+        <trd lng="hu">kutya-</trd>
+        <trd lng="it">canino<klr> (agg.)</klr>
+        </trd>
+        <trdgrp lng="id">
+          <trd>... <ind>anjing</ind>
+          </trd>,
+      <trd>kanin</trd>
+        </trdgrp>
+      </snc>
+      <snc mrk="hund.0a.FIG">
+        <uzo tip="stl">FIG</uzo>
+        <dif>
+      Mizera; konvena por besto, ne por homo:
+      <ekz>
+            <ind>
+              <tld/>a vivo</ind>
+            <trdgrp lng="fa">
+              <trd>زندگی سگی</trd>,
+          <trd>زندگی
+          نکبت‌بار</trd>
+            </trdgrp>
+            <trd lng="fr">une <ind>vie</ind> de chien</trd>
+            <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+        <trd lng="pl">pieskie życie</trd>
+            <trd lng="ro">viață de  <ind>câine</ind>
+            </trd>
+            <trd lng="ru">собачья
+        жизнь</trd>
+          </ekz>
+        </dif>
+        <trd lng="hu">kutya<klr tip="ind"> (átv.)</klr>
+        </trd>
+        <trd lng="it">da <ind>cane</ind>
+        </trd>
+        <trd lng="pl">pieski</trd>
+        <trd lng="ro">câinelui </trd>
+        <trdgrp lng="id">
+          <trd>seperti anjing</trd>,
+      <trd>layaknya anjing</trd>
+        </trdgrp>
+      </snc>
+      <trd lng="be">сабачы</trd>
+      <trd lng="br">-<ind>ki</ind>
+      </trd>
+      <trd lng="de">hündisch</trd>
+      <trd lng="el">σκυλίσιος</trd>
+      <trd lng="io">hundala</trd>
+      <trd lng="nl">honds</trd>
+      <trd lng="pl">psi</trd>
+      <trd lng="pt">canino</trd>
+      <trd lng="ro">canin</trd>
+      <trd lng="ru">собачий</trd>
+      <trd lng="sk">psí</trd>
+      <trd lng="vo">dogik</trd>
+      <trdgrp lng="es">
+        <trd>perro</trd>,
+    <trd>perra</trd>,
+    <trd>perruno</trd>,
+    <trd>perruna</trd>
+      </trdgrp>
+      <trdgrp lng="fa">
+        <trd>
+          <klr tip="amb">(مربوط به)
+    </klr>سگ</trd>,
+    <trd>سگی</trd>,
+    <trd>سگ‌سان</trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>canin</trd>,
+    <trd>de <ind>chien</ind>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="ja">
+        <trd>犬の  <pr>いぬの</pr>
+        </trd>,
+    <trd>みじめな</trd>
+      </trdgrp>
+      <trdgrp lng="uk">
+        <trd>собачий</trd>,
+    <trd>песячий</trd>,
+    <trd>псячий</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="hund.0aro">
+      <kap>
+        <tld/>aro
+  </kap>
+      <snc>
+        <dif>
+      Grupo de <tld/>oj, komune ĉasanta, tiranta glitveturilon ks:
+      <ekz>
+        anstataŭ ĉasadi dekkornan cervon, apron la <tld/>aro persekutis
+        <fnt>
+              <bib>KPr</bib>
+              <lok>Ĉapitro Unua</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        sonas trumpetoj, oni ellasas <tld/>aron
+        <fnt>
+              <bib>SrT</bib>
+              <lok>Libro II.</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="de">Meute</trd>
+      <trd lng="en">pack <klr>(of dogs)</klr>
+      </trd>
+      <trd lng="fr">meute</trd>
+      <trd lng="ru">шайка</trd>
+    </drv>
+    <drv mrk="hund.0ido">
+      <kap>
+        <tld/>ido</kap>
+      <snc>
+        <dif>
+          <ref tip="super" cel="id.0o.BIO">Ido<sncref/>
+          </ref> de <tld/>o:
+      <ekz>
+        mi prenas subaĉetojn, sed <klr>[…]</klr> en formo de ĉasaj <tld/>idoj
+        <fnt>
+              <bib>Revizoro</bib>
+              <lok>Akto unua</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la buboj de la korto kuris <klr>[…]</klr> kiel <tld/>idoj
+        <fnt>
+              <bib>PatrojFiloj</bib>
+              <lok>X</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        bojas <tld/>ido, ĉar tiel faras la <tld/>o
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="de">Welpe</trd>
+      <trd lng="fr">chiot</trd>
+      <trd lng="hu">kutyakölyök</trd>
+      <trd lng="id">anak anjing</trd>
+      <trd lng="ja">子犬  <pr>こいぬ</pr>
+      </trd>
+      <trd lng="ro">cățel</trd>
+      <trd lng="ru">щенок</trd>
+      <trd lng="sv">valp</trd>
+      <trd lng="zh">小狗 <pr>xiǎogǒu</pr>
+      </trd>
+      <trdgrp lng="be">
+        <trd>шчаня</trd>,
+    <trd>шчанё</trd>,
+    <trd>шчанюк</trd>
+      </trdgrp>
+      <trdgrp lng="nl">
+        <trd>pup</trd>,
+    <trd>puppy</trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>szczenię</trd>,
+    <trd>szczeniak</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="hund.0ino">
+      <kap>
+        <tld/>ino</kap>
+      <snc>
+        <dif>
+      Inseksa <tld/>o:
+      <ekz>
+            <klr>[se]</klr> servisto piedbatus <tld/>inon, kiu nutras la idojn, mi forpelus
+        lin
+        <fnt>
+              <bib>Far2</bib>
+              <lok>Ĉapitro XIV</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        li flaras ŝian parfumon adore, kvazaŭ <tld/>o <tld/>inon
+        <fnt>
+              <bib>CKv</bib>
+              <lok>7</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <uzo tip="stl">FIG</uzo>
+        „vi trudema <tld/>ino!“ – li levis sian glavon
+        <fnt>
+              <bib>MJA</bib>
+              <lok>Parto Oka</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">сука <klr tip="amb">(сабачая)</klr>
+      </trd>
+      <trd lng="es">perra</trd>
+      <trd lng="id">anjing betina</trd>
+      <trd lng="io">hundino</trd>
+      <trd lng="ja">雌犬  <pr>メスいぬ</pr>
+      </trd>
+      <trd lng="pl">suka</trd>
+      <trd lng="ro">cățea</trd>
+      <trd lng="uk">сука</trd>
+      <trd lng="vo">jidog</trd>
+      <trdgrp lng="de">
+        <trd>Hündin</trd>,
+    <trd>Fähe</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="hund.0ejo">
+      <kap>
+        <tld/>ejo</kap>
+      <snc mrk="hund.0ejo.KOMUNE">
+        <dif>
+      Loko speciale aranĝita por ke vivu eksterdome kaj
+      malliberece la hundoj:
+     <ekz>
+       ĉi-nokte mi sidis sur la ŝtiparo apud la <tld/>ejo
+       kaj amuzis min inciteti la alligitan <tld/>on
+       <fnt>
+              <aut>H. C. Andersen, trad. K. Knopf</aut>,
+         <vrk>
+                <url ref="http://donh.best.vwh.net/Esperanto/Literaturo/Noveloj/Fabeloj_de_Andersen/KoboldetoH.html">
+         Koboldeto kaj sinjorino</url>
+              </vrk>,
+       </fnt>;
+     </ekz>
+          <ekz>
+            <uzo tip="stl">FIG</uzo>
+        dando el reĝa <tld/>ejo
+        <fnt>
+              <bib>Prv</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="cs">psí bouda</trd>
+      <trd lng="en">kennel</trd>
+      <trd lng="es">caseta del perro</trd>
+      <trd lng="fa">لانهٔ
+  <ind>سگ</ind>
+      </trd>
+      <trd lng="fr">chenil</trd>
+      <trd lng="id">kandang anjing</trd>
+      <trd lng="it">canile</trd>
+      <trd lng="ja">犬小屋  <pr>いぬごや</pr>
+      </trd>
+      <trd lng="sk">psia búda</trd>
+      <trd lng="tr">köpek kulübesi</trd>
+      <trd lng="uk">псарня</trd>
+      <trd lng="zh">狗屋 <pr>gǒuwū</pr>
+      </trd>
+      <trdgrp lng="be">
+        <trd>псярня</trd>,
+    <trd>сабакарня</trd>
+      </trdgrp>
+      <trdgrp lng="ca">
+        <trd>gossera</trd>,
+    <trd>canera</trd>
+      </trdgrp>
+      <trdgrp lng="de">
+        <trd>Hundezwinger</trd>,
+    <trd>Zwinger <klr>(Hunde)</klr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>buda dla <ind>psa</ind>
+        </trd>,
+    <trd>psia buda</trd>,
+    <trd>psiarnia</trd>
+      </trdgrp>
+      <trdgrp lng="ro">
+        <trd>cubă pentru câini</trd>,
+    <trd>casa de câine</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="hund.cxas0o">
+      <kap>ĉas<tld/>o</kap>
+      <snc mrk="hund.cxas0o.ZOO">
+        <dif>
+          <ref tip="super" cel="hund.0o.dombesto">
+            <tld lit="H"/>o</ref>
+      uzata en ĉaso por trovo, persekuto, mortigo aŭ alporto de bestoj:
+      <ekz>
+        li baldaŭ renkontis kuŝantan ĉas<tld/>on, kiu
+        spiregis kiel iu, kiu laciĝis de la kurado
+        <fnt>
+              <bib>ElektFab</bib>, <lok>la bremenaj muzikistoj</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">паляўнічы
+  <ind>сабака</ind>
+      </trd>
+      <trd lng="ca">gos de caça</trd>
+      <trd lng="de">Jagdhund</trd>
+      <trd lng="es">perro de caza</trd>
+      <trd lng="fa">سگ شکاری</trd>
+      <trd lng="fr">chien de chasse</trd>
+      <trd lng="hu">vadászkutya</trd>
+      <trd lng="id">anjing pemburu</trd>
+      <trd lng="it">
+        <ind>cane</ind> da caccia</trd>
+      <trd lng="ja">猟犬  <pr>りょうけん</pr>
+      </trd>
+      <trd lng="nl">jachthond</trd>
+      <trd lng="pt">cão de caça</trd>
+      <trd lng="ro">câine de vânătoare</trd>
+      <trd lng="ru">охотничья
+  собака</trd>
+      <trd lng="sv">jakthund</trd>
+      <trd lng="uk">мисливський
+  собака</trd>
+      <trdgrp lng="br">
+        <trd>ki-chase</trd>,
+    <trd>ki-hemolc'h</trd>
+      </trdgrp>
+      <trdgrp lng="en">
+        <trd>hunting dog</trd>,
+    <trd>hunting hound</trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>pies gończy</trd>,
+    <trd>pies <ind>myśliwski</ind>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="tr">
+        <trd>av köpeği</trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>猎犬 <pr>lièquǎn</pr>
+        </trd>,
+    <trd>猎狗 <pr>liègǒu</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="hund.Cxas0oj">
+      <kap>Ĉas<tld/>oj
+    <fnt>
+          <aut>Galadí-Enríquez, David; Wandel, Amri</aut>:
+      <vrk>La kosmo kaj ni. Galaksioj, planedoj kaj vivo en la
+      universo</vrk>.
+      <lok>FEL, Antverpeno, 2005</lok>
+        </fnt>
+      </kap>
+      <snc mrk="hund.Cxas0oj.AST">
+        <uzo tip="fak">AST</uzo>
+        <dif>
+      Nord-hemisfera <ref tip="lst" lst="voko:stelfiguroj" cel="stel.0figuro">stelfiguro</ref> (<trd lng="la">Canes
+      Venatici</trd>):
+      <ekz>
+        NGC 4143 estas galaksio en konstelacio Ĉas<tld/>oj
+        <fnt>
+              <bib>Viki</bib>
+              <lok>
+                <url ref="https://eo.wikipedia.org/?curid=116895">NGC
+          4143</url>
+              </lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">Ганчакі
+  <klr>(сузор’е)</klr>
+      </trd>
+      <trd lng="ca">constel·lació dels Llebrers</trd>
+      <trd lng="de">Jagdhunde</trd>
+      <trd lng="en">Canes Venatici</trd>
+      <trd lng="fa">تازیان<klr tip="ind">
+  (صورت
+  فلکی)</klr>
+      </trd>
+      <trd lng="fr">Chiens de chasse<klr tip="ind">
+  (constellation)</klr>
+      </trd>
+      <trd lng="id">Canes Venatici<klr tip="amb"> (konstelasi)</klr>
+      </trd>
+      <trd lng="ja">りょうけん座  <pr>りょうけんざ</pr>
+      </trd>
+      <trd lng="pl">Psy Gończe  <klr>(gwiazdozbiór)</klr>
+      </trd>
+      <trd lng="ro">Câinii de Vânătoare  <klr>(constelație)</klr>
+      </trd>
+      <trd lng="ru">
+  Гончие Псы<klr tip="amb">
+  (созвездие)</klr>
+      </trd>
+      <trd lng="zh">猎犬座 <pr>Lièquǎnzuò</pr>
+      </trd>
+      <trdgrp lng="es">
+        <trd>Los <ind>Perros</ind> de Caza</trd>,
+    <trd>Lebreles</trd>
+      </trdgrp>
+      <trdgrp lng="it">
+        <trd>
+          <ind>Cani</ind> da caccia</trd>,
+   <trd>Levrieri</trd>
+      </trdgrp>
+      <mlg>CVn</mlg>
+    </drv>
+    <drv mrk="hund.cxen0o">
+      <kap>ĉen<tld/>o</kap>
+      <snc mrk="hund.cxen0o.ZOO">
+        <dif>
+          <ref tip="super" cel="hund.0o.dombesto">
+            <tld lit="H"/>o</ref> kiu
+      gardas domon aŭ pasejon, tenate per ĉeno:
+      <ekz>
+        krom tio troviĝas ankaŭ ĉen<tld/>o, kiu bojas
+        kontraŭ ĉio kaj ĉiu
+        <fnt>
+              <bib>Fab4</bib>, <lok>kion la patro faras, estas ĉiam
+        ĝusta</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la ĉen<tld/>o en palaco sidas en sunlumo fiere sur sia budo
+        kaj bojas kontraŭ ĉiu pasanto, en pluva vetero ĝi
+        enrampas internen kaj kuŝas seke kaj varme
+        <fnt>
+              <bib>Fab4</bib>
+              <lok>Anneto</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">ланцужны
+  <ind>сабака</ind>
+      </trd>
+      <trd lng="br">ki-porzh</trd>
+      <trd lng="es">perro guardián</trd>
+      <trd lng="fr">chien de garde<klr tip="amb"> (à l'attache)</klr>
+      </trd>
+      <trd lng="id">anjing penjaga</trd>
+      <trd lng="it">
+        <ind>cane</ind> da guardia</trd>
+      <trd lng="pl">pies podwórzowy</trd>
+      <trd lng="pt">cão de guarda</trd>
+      <trd lng="ro">câine de pază</trd>
+      <trd lng="zh">看家狗 <pr>kānjiāgǒu</pr>
+      </trd>
+      <trdgrp lng="de">
+        <trd>Kettenhund</trd>,
+    <trd>Wachhund</trd>
+      </trdgrp>
+      <trdgrp lng="fa">
+        <trd>سگ نگهبان</trd>,
+    <trd>سگ پاسبان</trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>цепная собака
+    </trd>,
+    <trd>цепной пёс</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="hund.vir0o">
+      <kap>vir<tld/>o</kap>
+      <snc>
+        <dif>
+      Virseksa <tld/>o:
+      <ekz>
+            <ind>eksvir<tld/>o</ind>
+            <klr>(kastrita <tld/>o)</klr>.
+        <trd lng="vo">hodog</trd>
+          </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">сабака <klr>(самец)</klr>
+      </trd>
+      <trd lng="de">Rüde</trd>
+      <trd lng="es">
+        <ind>perro</ind> macho</trd>
+      <trd lng="id">anjing jantan</trd>
+      <trd lng="io">hundulo</trd>
+      <trd lng="ja">雄犬  <pr>おすいぬ</pr>
+      </trd>
+      <trd lng="pl">samiec  <ind>psa</ind>
+      </trd>
+      <trd lng="ro">câine mascul</trd>
+      <trd lng="vo">hidog</trd>
+      <trdgrp lng="uk">
+        <trd>пес</trd>,
+    <trd>собака (самець)</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="hund.dom0o">
+      <kap>dom<tld/>o</kap>
+      <snc mrk="hund.dom0o.ZOO">
+        <uzo tip="fak">ZOO</uzo>
+        <dif>
+          <ref tip="dif" cel="hund.0o.dombesto">
+            <tld lit="H"/>o<sncref ref="hund.0o.dombesto"/>
+          </ref>:
+       <ekz>Por ŝi, <klr>[...]</klr> la kristanoj ŝajnas kiel malsovaĝaj
+       dom<tld/>oj
+       por griza lupo.
+         <fnt>
+              <aut>Selma Lagerlöf, trad. Stellan Engholm</aut>
+              <vrk>Gösta Berling</vrk>
+              <lok>ĉapitro 19a</lok>
+            </fnt>;
+       </ekz>
+          <ekz>sur la supra ŝtupo sidis ankaŭ granda dom<tld/>o
+         <fnt>
+              <aut>Božena Němcová, trad. Vl. Tobek kaj K. Procházka</aut>
+              <vrk>Avinjo</vrk>
+              <lok>ĉapitro 4a</lok>
+            </fnt>.
+       </ekz>
+        </dif>
+        <ref tip="super" cel="hund.0o.genro">hundo <sncref ref="hund.0o.genro"/>
+        </ref>
+      </snc>
+      <trd lng="be">свойскі <ind>сабака</ind>
+      </trd>
+      <trd lng="ca">gos <ind>domèstic</ind>
+      </trd>
+      <trd lng="de">Haushund</trd>
+      <trd lng="es">
+        <ind>perro</ind> doméstico</trd>
+      <trd lng="it">
+        <ind>cane</ind> domestico</trd>
+      <trd lng="pl">pies domowy</trd>
+      <trd lng="ro">câine domestic</trd>
+      <trdgrp lng="id">
+        <trd>anjing rumah</trd>,
+    <trd>anjing peliharaan</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="hund.gard0o">
+      <kap>gard<tld/>o</kap>
+      <snc mrk="hund.gard0o.HEJM">
+        <dif>
+          <tld lit="H"/>o kiu gardas domon, alarmas kaj defendas
+      kontraŭ fremduloj:
+      <ekz>
+        niaj gard<tld/>oj ĉirkaŭis ŝin kaj aljelpis
+        ŝin
+        <fnt>
+              <aut>Chun-Chan Yeh, trad. W. Auld</aut>,
+          <vrk>Montara Vilaĝo</vrk>,
+          <lok>1984</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">вартавы <ind>сабака</ind>
+      </trd>
+      <trd lng="cs">hlídací pes</trd>
+      <trd lng="de">Wachhund</trd>
+      <trd lng="es">perro guardián</trd>
+      <trd lng="fr">chien de garde</trd>
+      <trd lng="id">anjing penjaga</trd>
+      <trd lng="pl">brytan</trd>
+      <trd lng="ro">dog</trd>
+      <trd lng="sk">strážny pes</trd>
+    </drv>
+    <drv mrk="hund.lepor0o">
+      <kap>lepor<tld/>o</kap>
+      <snc mrk="hund.lepor0o.ZOO">
+        <dif>
+          <ref tip="super" cel="hund.0o.dombesto">
+            <tld lit="H"/>o</ref> el
+      raso rapidkura, gracie maldika, kapabla kurkapti leporon:
+     <ekz>se ĝi konkurus kun lepor<tld/>oj, ili ŝajnus kvazaŭ ili
+     endormiĝis sur mato
+       <fnt>
+              <aut>Edgar Rice Borroughs, trad. K. R. C. Sturmer</aut>
+              <vrk>Princino de Marso</vrk>
+              <lok>ĉapitro 5a</lok>
+            </fnt>;
+     </ekz>
+          <ekz>li kuris kaj saltadis, kiel lepor<tld/>o
+       <fnt>
+              <aut>Carlo Collodi, trad. Giuseppe Croatini</aut>
+              <vrk>La Aventuroj de Pinokjo</vrk>
+              <lok>ĉapitro 20a</lok>
+            </fnt>.
+     </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">ганчак</trd>
+      <trd lng="br">levran</trd>
+      <trd lng="ca">llebrer</trd>
+      <trd lng="de">Windhund</trd>
+      <trd lng="el">λαγωνικό</trd>
+      <trd lng="fr">lévrier</trd>
+      <trd lng="hu">agár</trd>
+      <trd lng="id">anjing pemburu</trd>
+      <trd lng="it">levriero</trd>
+      <trd lng="ja">グレーハウンド</trd>
+      <trd lng="nl">hazewindhond</trd>
+      <trd lng="pl">chart</trd>
+      <trd lng="pt">galgo</trd>
+      <trd lng="ro">ogar</trd>
+      <trd lng="ru">гончая <klr tip="amb">(собака)</klr>
+      </trd>
+      <trd lng="sk">chrt</trd>
+      <trd lng="uk">хорт</trd>
+      <trd lng="zh">灰猎犬 <pr>huīlièquǎn</pr>
+      </trd>
+      <trdgrp lng="cs">
+        <trd>chrt</trd>,
+    <trd>lovecký pes</trd>,
+    <trd>ohař</trd>
+      </trdgrp>
+      <trdgrp lng="en">
+        <trd>harehound</trd>,
+    <trd>harrier <klr tip="amb">(dog)</klr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="es">
+        <trd>lebrel</trd>,
+    <trd>galgo</trd>
+      </trdgrp>
+      <trdgrp lng="fa">
+        <trd>تازی</trd>,
+    <trd>سگ تازی</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="hund.mel0o">
+      <kap>mel<tld/>o</kap>
+      <snc mrk="hund.mel0o.ZOO">
+        <dif>
+          <ref tip="super" cel="hund.0o.dombesto">
+            <tld lit="H"/>o</ref>
+      el raso mallongkrura, aparte taŭga por ĉasi bestojn
+      loĝantajn en tertruoj:
+      <ekz>ŝi intencis fari promenon kun la du mel<tld/>oj
+        <fnt>
+              <aut>Willy Wood, trad. Willy van Zoest</aut>
+              <vrk>Blua Sango</vrk>
+              <lok>ĉapitro 3a</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <ref tip="vid" cel="vertag.0o">vertago</ref>
+      </snc>
+      <trd lng="be">такса <klr tip="ind">(сабака)</klr>
+      </trd>
+      <trd lng="bg">дакел</trd>
+      <trd lng="br">ki-douar</trd>
+      <trd lng="ca">gos salsitxa</trd>
+      <trd lng="cs">jezevčík</trd>
+      <trd lng="de">Dackel</trd>
+      <trd lng="en">dachshund</trd>
+      <trd lng="es">teckel</trd>
+      <trd lng="it">bassotto<klr> (cane)</klr>
+      </trd>
+      <trd lng="ja">ダックスフント</trd>
+      <trd lng="nl">dashond</trd>
+      <trd lng="pl">jamnik</trd>
+      <trd lng="pt">bassê</trd>
+      <trd lng="ro">dachshund</trd>
+      <trd lng="ru">такса <klr tip="amb">
+  (порода собак)</klr>
+      </trd>
+      <trd lng="sk">jazvečík</trd>
+      <trd lng="uk">такса</trd>
+      <trdgrp lng="fa">
+        <trd>سگ پاکوتاه</trd>,
+    <trd>داکسوند</trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>basset</trd>,
+    <trd>teckel</trd>
+      </trdgrp>
+      <trdgrp lng="hu">
+        <trd>tacskó</trd>,
+    <trd>dakszli</trd>,
+    <trd>borzeb</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>anjing tekel</trd>,
+    <trd>dachshund</trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>猈 <pr>bà</pr>
+        </trd>,
+    <trd>短腿猎犬 <pr>duǎntuǐlièquǎn</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="hund.sxaf0o">
+      <kap>ŝaf<tld/>o</kap>
+      <snc mrk="hund.sxaf0o.ZOO">
+        <dif>
+          <ref tip="super" cel="hund.0o.dombesto">
+            <tld lit="H"/>o</ref> el
+      grupo de rasoj uzataj origine de paŝtistoj por gardi
+      brutaron kaj nun ankaŭ por diversaj gardaj kaj
+      serĉaj celoj; ordinare
+      altaj kaj kun densa hararo:
+      <ekz>la potenca ŝaf<tld/>o ĉenita apenaŭ nur ekatentas
+        <fnt>
+              <aut>Janos Dorosmai</aut>
+              <vrk>Fabloj kaj Aforismoj</vrk>
+              <lok>La Regulo</lok>
+            </fnt>;
+      </ekz>
+          <ekz>la ŝaf<tld/>o vekiĝis kaj tuj komencis furioze kaj brue
+      interbatali kun la pudelo
+        <fnt>
+              <aut>Jerome K. Jerome, trad. G. Badash</aut>
+              <vrk>Tri Viroj en Boato</vrk>
+              <lok>ĉapitro 13a</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">аўчарка</trd>
+      <trd lng="br">ki-deñved</trd>
+      <trd lng="ca">gos d'<ind>atura</ind>
+      </trd>
+      <trd lng="cs">ovčácký pes</trd>
+      <trd lng="de">Schäferhund</trd>
+      <trd lng="en">sheep dog</trd>
+      <trd lng="fa">سگ گله</trd>
+      <trd lng="fr">chien de berger</trd>
+      <trd lng="hu">juhászkutya</trd>
+      <trd lng="id">anjing gembala</trd>
+      <trd lng="it">
+        <ind>cane</ind> pastore</trd>
+      <trd lng="nl">herdershond</trd>
+      <trd lng="pl">owczarek</trd>
+      <trd lng="pt">cão pastor</trd>
+      <trd lng="ro">câine de stână</trd>
+      <trd lng="ru">овчарка</trd>
+      <trd lng="uk">вівчарка</trd>
+      <trdgrp lng="es">
+        <trd>perro pastor</trd>,
+    <trd>perro ovejero</trd>
+      </trdgrp>
+      <trdgrp lng="ja">
+        <trd>牧羊犬  <pr>ぼくようけん</pr>
+        </trd>,
+    <trd>シェパード</trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>牧羊犬 <pr>mùyángquǎn</pr>
+        </trd>,
+    <trd>牧犬 <pr>mùquǎn</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="hund.ter0o">
+      <kap>ter<tld/>o</kap>
+      <snc mrk="hund.ter0o.ZOO">
+        <dif>
+          <ref tip="super" cel="hund.0o.dombesto">
+            <tld lit="H"/>o</ref>
+      el raso malgranda, vigla, kun rekta hararo blanka kun makuloj:
+      <ekz>
+        ĝi ne estis pli granda ol, ni diru, pudelo aŭ
+        ter<tld/>o
+        <fnt>
+              <aut>Karel Čapek, trad. Josef Vondroušek</aut>,
+        <vrk>
+                <url ref="http://mujweb.cz/Kultura/malovec/naufabel.htm">
+        Naŭ fabeloj</url>
+              </vrk>,
+        <lok>Granda polica fabelo, [2002?]</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        Miluo estas tute blanka <ind>vulpa ter<tld/>o</ind>, kaj ĉiam
+        fidelega al Tinĉjo
+        <fnt>
+              <bib>Viki</bib>
+              <lok>
+                <url ref="https://eo.wikipedia.org/?curid=13175">Tinĉjo</url>
+              </lok>
+            </fnt>.
+        <trd lng="de">Foxterrier</trd>
+          </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">тэр’ер</trd>
+      <trd lng="ca">terrier</trd>
+      <trd lng="cs">norník</trd>
+      <trd lng="de">Terrier</trd>
+      <trd lng="en">terrier</trd>
+      <trd lng="es">terrier</trd>
+      <trd lng="fa">تری‌یر<klr tip="ind">
+  (سگ)</klr>
+      </trd>
+      <trd lng="fr">fox-terrier</trd>
+      <trd lng="id">terrier</trd>
+      <trd lng="ja">テリア</trd>
+      <trd lng="pl">terier</trd>
+      <trd lng="ro">terrier</trd>
+      <trd lng="ru">фокстерьер
+  </trd>
+      <trd lng="sk">norník</trd>
+      <trd lng="uk">пінчер</trd>
+      <trdgrp lng="it">
+        <trd>fox terrier</trd>, <trd>terrier</trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>梗犬 <pr>gěngquǎn</pr>
+        </trd>,
+    <trd>鐵利亞 <pr>tiělìyà</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="hund.GrandaH0o">
+      <kap>Granda <tld lit="H"/>o
+    <fnt>
+          <aut>Galadí-Enríquez, David; Wandel, Amri</aut>:
+      <vrk>La kosmo kaj ni. Galaksioj, planedoj kaj vivo en la
+      universo</vrk>.
+      <lok>FEL, Antverpeno, 2005</lok>
+        </fnt>
+      </kap>
+      <snc mrk="hund.GrandaH0o.AST">
+        <uzo tip="fak">AST</uzo>
+        <dif>
+      Sud-hemisfera <ref tip="lst" lst="voko:stelfiguroj" cel="stel.0figuro">stelfiguro</ref>
+      (<trd lng="la">Canis Major</trd>):
+      <ekz>
+        NGC 2211 estas galaksio en konstelacio Granda <tld lit="H"/>o
+        <fnt>
+              <bib>Viki</bib>
+              <lok>
+                <url ref="https://eo.wikipedia.org/?curid=112075">NGC
+          2211</url>
+              </lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">Вялікі Пёс
+  <klr>(сузор’е)</klr>
+      </trd>
+      <trd lng="de">Großer Hund</trd>
+      <trd lng="en">Canis Major</trd>
+      <trd lng="fr">Grand Chien<klr tip="ind"> (constellation)</klr>
+      </trd>
+      <trd lng="id">Canis Major<klr tip="amb"> (konstelasi)</klr>
+      </trd>
+      <trd lng="pl">Wielki Pies <klr>(gwiazdozbiór)</klr>
+      </trd>
+      <trd lng="ro">Câinele Mare  <klr>(constelație)</klr>
+      </trd>
+      <trd lng="zh">大犬座 <pr>Dàquǎnzuò</pr>
+      </trd>
+      <trdgrp lng="es">
+        <trd>Canis Maior<klr> (constelación)</klr>
+        </trd>,
+    <trd>Can Mayor<klr> (constelación)</klr>
+        </trd>
+      </trdgrp>
+      <mlg>CMa</mlg>
+    </drv>
+    <drv mrk="hund.MalgrandaH0o">
+      <kap>Malgranda <tld lit="H"/>o
+    <fnt>
+          <aut>Galadí-Enríquez, David; Wandel, Amri</aut>:
+      <vrk>La kosmo kaj ni. Galaksioj, planedoj kaj vivo en la
+      universo</vrk>.
+      <lok>FEL, Antverpeno, 2005</lok>
+        </fnt>
+      </kap>
+      <snc mrk="hund.MalgrandaH0o.AST">
+        <uzo tip="fak">AST</uzo>
+        <dif>
+      Ekvatora <ref tip="lst" lst="voko:stelfiguroj" cel="stel.0figuro">stelfiguro</ref>
+      (<trd lng="la">Canis Minor</trd>):
+      <ekz>
+        NGC 2412 estas stelo en konstelacio Malgranda <tld lit="H"/>o
+        <fnt>
+              <bib>Viki</bib>
+              <lok>
+                <url ref="https://eo.wikipedia.org/?curid=112297">NGC
+          2412</url>
+              </lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">Малы Пёс
+  <klr>(сузор’е)</klr>
+      </trd>
+      <trd lng="de">Kleiner Hund</trd>
+      <trd lng="en">Canis Minor</trd>
+      <trd lng="fr">Petit Chien<klr tip="ind"> (constellation)</klr>
+      </trd>
+      <trd lng="id">Canis Minor<klr tip="amb"> (konstelasi)</klr>
+      </trd>
+      <trd lng="pl">Mały Pies  <klr>(gwiazdozbiór)</klr>
+      </trd>
+      <trd lng="ro">Câinele Mic  <klr>(constelație)</klr>
+      </trd>
+      <trd lng="zh">小犬座 <pr>Xiǎoquǎnzuò</pr>
+      </trd>
+      <trdgrp lng="es">
+        <trd>Canis Minor<klr> (constelación)</klr>
+        </trd>,
+    <trd>Can Menor<klr> (constelación)</klr>
+        </trd>
+      </trdgrp>
+      <mlg>CMi</mlg>
+    </drv>
+  </art>
+</vortaro>
+

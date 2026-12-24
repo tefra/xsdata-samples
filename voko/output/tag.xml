@@ -1,0 +1,1305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vortaro>
+  <art mrk="$Id: tag.xml,v 1.156 2026/10/30 12:46:44 revo Exp $">
+    <kap>
+      <ofc>*</ofc>
+      <rad>tag</rad>/o
+  <fnt>
+        <bib>UV</bib>
+      </fnt>
+    </kap>
+    <drv mrk="tag.0o">
+      <kap>
+        <ofc>*</ofc>
+        <tld/>o</kap>
+      <snc mrk="tag.0o.luma">
+        <dif>
+      La hela parto de <ref tip="malprt" cel="diurn.0o">diurno</ref>,
+      la <ref tip="lst" lst="voko:daŭroj" cel="temp.0o.KAL">tempo</ref>
+      dum kiu la suno, de sia leviĝo ĝis sia
+      subiro, prilumas la koncernan parton de la tero:
+      <ekz>
+        mi veturis du <tld/>ojn kaj unu nokton
+        <fnt>
+              <bib>F</bib>
+              <lok>Ekzercaro, § 29</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        en la <tld/>o ni vidas la helan sunon
+        <fnt>
+              <bib>F</bib>
+              <lok>Ekzercaro, § 10</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        du fojojn en ĉiu <tld/>o iri ĉerpi akvon
+        <fnt>
+              <bib>F</bib>
+              <lok>Ekzercaro, § 13, la feino (daŭrigo)</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        Dio nomis la lumon <tld lit="T"/>o, kaj la mallumon Li nomis
+        Nokto
+        <fnt>
+              <bib>MT</bib>
+              <lok>Genezo 1:5</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        eĉ por plej terura <tld/>o venas vespero
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        en krepusko, en vespero de <tld/>o, kiam fariĝis nokto kaj
+        mallumo
+        <fnt>
+              <bib>MT</bib>
+              <lok>Sentencoj 7:9</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="be">дзень</trd>
+        <trd lng="id">siang</trd>
+        <trd lng="io">jorno</trd>
+      </snc>
+      <snc mrk="tag.0o.diurn">
+        <dif>
+          <ref tip="dif" cel="diurn.0o">Diurno</ref>,
+      <tld/>nokto, terturno:
+      <ekz>
+        antaŭ tri <tld/>oj mi vizitis vian kuzon
+        <fnt>
+              <bib>F</bib>, <lok>Ekzercaro, § 20</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        tago tagon sekvas, sed ne similas
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        plimultiĝos viaj <tld/>oj
+        <fnt>
+              <bib>MT</bib>
+              <lok>Sentencoj 9:11</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la sep <tld/>oj de semajno
+        <fnt>
+              <bib>FK</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        plenumita antaŭ kelkaj <tld/>oj
+        <fnt>
+              <bib>FK</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la komuna vizo validas 60 <tld/>ojn
+        <fnt>
+              <aut>Christian Fabossou</aut>
+              <vrk>
+                <url ref="https://www.monato.be/2003/007931.html">Komuna
+          vizo</url>
+              </vrk>
+              <bib>Monato</bib>
+              <lok>2003/12, p. 21</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="be">суткі</trd>
+        <trd lng="he">יממה</trd>
+        <trd lng="io">dio</trd>
+        <trd lng="pl">doba</trd>
+      </snc>
+      <snc mrk="tag.0o.dato">
+        <uzo tip="fak">KAL</uzo>
+        <dif>
+      Kalendara tempopunkto, <ref tip="malprt" cel="dat.0o">dato</ref>:
+      <ekz>
+        tiu ĉi grava <tld/>o restos por mi ĉiam
+        memorinda
+        <fnt>
+              <bib>F</bib>
+              <lok>Ekzercaro, § 41</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        en <tld/>o de mizero
+        <fnt>
+              <bib>MT</bib>
+              <lok>Psalmaro 20:1</lok>
+            </fnt>
+            <fnt>
+              <bib>MT</bib>
+              <lok>Sentencoj 25:19</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        jam estas difinita la <tld/>o de edziniĝo kun la barono
+        <fnt>
+              <bib>FK</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        preparata por la <tld/>o de milito
+        <fnt>
+              <bib>MT</bib>
+              <lok>Sentencoj 21:31</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="id">hari</trd>
+        <trdgrp lng="be">
+          <trd>дзень</trd>,
+       <trd>дата</trd>
+        </trdgrp>
+      </snc>
+      <trd lng="af">dag</trd>
+      <trd lng="am">ቀን</trd>
+      <trd lng="ar">يوم</trd>
+      <trd lng="az">gün</trd>
+      <trd lng="bg">ден</trd>
+      <trd lng="bn">দিন</trd>
+      <trd lng="bo">ཉི་མ་</trd>
+      <trd lng="bs">dan</trd>
+      <trd lng="ca">dia</trd>
+      <trd lng="co">ghjornu</trd>
+      <trd lng="cs">den</trd>
+      <trd lng="cv">кун</trd>
+      <trd lng="cy">diwrnod</trd>
+      <trd lng="da">dag</trd>
+      <trd lng="de">Tag</trd>
+      <trd lng="en">day</trd>
+      <trd lng="es">día</trd>
+      <trd lng="et">päev</trd>
+      <trd lng="eu">egun</trd>
+      <trd lng="fr">jour</trd>
+      <trd lng="fy">dei</trd>
+      <trd lng="ga">lá</trd>
+      <trd lng="gd">latha</trd>
+      <trd lng="gl">día</trd>
+      <trd lng="gu">દિવસ</trd>
+      <trd lng="ha">rana</trd>
+      <trd lng="he">יום</trd>
+      <trd lng="hi">दिन</trd>
+      <trd lng="hmn">hnub</trd>
+      <trd lng="hr">dan</trd>
+      <trd lng="ht">jou</trd>
+      <trd lng="hu">nap</trd>
+      <trd lng="hy">օր</trd>
+      <trd lng="ig">ụbọchị</trd>
+      <trd lng="is">dagur</trd>
+      <trd lng="ja">日 <pr>んち</pr>
+      </trd>
+      <trd lng="jv">dina</trd>
+      <trd lng="ka">დღეს</trd>
+      <trd lng="kk">күн</trd>
+      <trd lng="km">ថ្ងៃ</trd>
+      <trd lng="kn">ದಿನ</trd>
+      <trd lng="ko">일</trd>
+      <trd lng="ku">roj</trd>
+      <trd lng="ky">күн</trd>
+      <trd lng="lat">die</trd>
+      <trd lng="lo">ມື້</trd>
+      <trd lng="lt">dieną</trd>
+      <trd lng="lv">diena</trd>
+      <trd lng="mg">andro</trd>
+      <trd lng="mi">ra</trd>
+      <trd lng="mk">ден</trd>
+      <trd lng="ml">ദിവസം</trd>
+      <trd lng="mn">өдөр</trd>
+      <trd lng="mr">दिवस</trd>
+      <trd lng="ms">hari</trd>
+      <trd lng="mt">jum</trd>
+      <trd lng="my">နေ့</trd>
+      <trd lng="ne">दिन</trd>
+      <trd lng="nl">dag</trd>
+      <trd lng="ny">tsiku</trd>
+      <trd lng="pa">ਦਿਨ ਦੇ</trd>
+      <trd lng="pl">dzień</trd>
+      <trd lng="ps">ورځ</trd>
+      <trd lng="ro">zi<klr>(uă)</klr>
+      </trd>
+      <trd lng="ru">день</trd>
+      <trd lng="rw">umunsi</trd>
+      <trd lng="sd">ڏينهن</trd>
+      <trd lng="si">දින</trd>
+      <trd lng="sk">deň</trd>
+      <trd lng="sl">dan</trd>
+      <trd lng="sm">aso</trd>
+      <trd lng="sn">zuva</trd>
+      <trd lng="so">maalin</trd>
+      <trd lng="sq">ditë</trd>
+      <trd lng="st">letsatsi</trd>
+      <trd lng="su">poe</trd>
+      <trd lng="sv">dag</trd>
+      <trd lng="sw">siku</trd>
+      <trd lng="ta">நாள்</trd>
+      <trd lng="te">రోజు</trd>
+      <trd lng="tg">рӯз</trd>
+      <trd lng="th">วัน</trd>
+      <trd lng="tl">araw</trd>
+      <trd lng="tr">gün</trd>
+      <trd lng="tt">көн</trd>
+      <trd lng="uk">день</trd>
+      <trd lng="ur">دن</trd>
+      <trd lng="uz">kun</trd>
+      <trd lng="vi">ngày</trd>
+      <trd lng="vo">del</trd>
+      <trd lng="xh">usuku</trd>
+      <trd lng="yi">טאָℷ</trd>
+      <trd lng="yo">ọjọ</trd>
+      <trd lng="zu">usuku</trd>
+      <trdgrp lng="pt">
+        <trd>dia</trd>,
+  </trdgrp>
+      <trdgrp lng="zh">
+        <trd>天 <pr>tiān</pr>
+        </trd>,
+    <trd>日 <pr>rì</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="tag.0a">
+      <kap>
+        <tld/>a</kap>
+      <snc>
+        <dif>
+      Okazanta aŭ farata dum la <tld/>lumo:
+      <ekz>
+            <klr>[ili]</klr> opinias en<tld/>an diboĉon plezuro
+        <fnt>
+              <bib>NT</bib>
+              <lok>II. Petro 2:13</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <klr>[li]</klr> ŝtopis la truon, tra kiu penetris la <tld/>a
+        lumo
+        <fnt>
+              <bib>Fab1</bib>
+              <lok>Elinjo-fingreto</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        li povis ekvidi la <tld/>an lumon
+        <fnt>
+              <bib>Fab1</bib>
+              <lok>Persista stana soldato</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        kiam oni rigardas ĝin ĉe la <tld/>a lumo, tio estas nur ŝtonoj
+        kaj velkintaj folioj
+        <fnt>
+              <bib>Fab1</bib>
+              <lok>Galoŝoj de feliĉo</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="be">дзённы</trd>
+        <trd lng="cs">denní</trd>
+        <trd lng="en">daytime</trd>
+        <trd lng="es">diurno</trd>
+        <trd lng="fr">diurne</trd>
+        <trd lng="hu">nappali</trd>
+        <trd lng="id">
+          <ind>hari</ind>an</trd>
+        <trd lng="nl">dag-</trd>
+        <trd lng="pl">dzienny</trd>
+        <trd lng="ru">дневной</trd>
+        <trd lng="sk">denný</trd>
+        <trd lng="tr">gündüz</trd>
+        <trdgrp lng="de">
+          <trd>Tages<klr>-</klr>
+          </trd>,
+      <trd>Tag<klr>-</klr>
+          </trd>,
+      <trd>am <ind>Tag(e)</ind>
+          </trd>
+        </trdgrp>
+      </snc>
+      <snc mrk="tag.0a.tempo">
+        <dif>
+          <klr>(en kunmetaĵoj)</klr> De certa daŭro aŭ en certa <tld/>o:
+      <ekz>
+        tri<tld/>a irado
+        <fnt>
+              <bib>MT</bib>
+              <lok>Genezo 30:36</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        tri<tld/>a pluvo
+        <fnt>
+              <bib>ElektFab</bib>
+              <lok>La bremenaj muzikistoj</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        duon<tld/>a plugado
+        <fnt>
+              <bib>MT</bib>
+              <lok>I. Samuel 14:14</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la nasko<tld/>a festo
+        <fnt>
+              <bib>NT</bib>
+              <lok>S. Mateo 14:6</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        festo<tld/>a laboro estas sen valoro
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="be">-<ind>дзённы</ind>
+        </trd>
+      </snc>
+      <trd lng="uk">денний</trd>
+      <trdgrp lng="de">
+        <trd>am <ind>Tag</ind>
+        </trd>,
+  <trd>-<ind>tägig</ind>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="ja">
+        <trd>昼の  <pr>ひるの</pr>
+        </trd>,
+    <trd>日中の  <pr>にちちゅうの</pr>
+        </trd>,
+    <trd>一日の  <pr>ひとにちの</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="tag.0e">
+      <kap>
+        <tld/>e</kap>
+      <snc>
+        <dif>
+      Dum la <tld/>lumo:
+      <ekz>
+        ili povu iri <tld/>e kaj nokte
+        <fnt>
+              <bib>MT</bib>
+              <lok>Eliro 13:21</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la fiŝkaptisto dormis bone kaj profunde, ĉar li
+        multe kuris <tld/>e
+        <fnt>
+              <bib>ElektFab</bib>
+              <lok>Fiŝkaptisto kaj lia
+        edzino</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la pezeco de la palpebroj, <tld/>e apenaŭ rimarkebla, vespere
+        estas tiel granda
+        <fnt>
+              <bib>FK</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">удзень</trd>
+      <trd lng="en">during the <ind>day</ind>
+      </trd>
+      <trd lng="es">durante el <ind>día</ind>
+      </trd>
+      <trd lng="fr">de <ind>jour</ind>
+      </trd>
+      <trd lng="he">ביום</trd>
+      <trd lng="hu">nappal</trd>
+      <trd lng="id">se<ind>hari</ind>an</trd>
+      <trd lng="nl">overdag</trd>
+      <trd lng="pl">w ciągu <ind>dnia</ind>
+      </trd>
+      <trd lng="ro">zilnic</trd>
+      <trd lng="ru">днём</trd>
+      <trd lng="sk">deň</trd>
+      <trd lng="sv">på <ind>dagen</ind>
+      </trd>
+      <trd lng="tr">gündüzleyin</trd>
+      <trd lng="uk">удень</trd>
+      <trdgrp lng="de">
+        <trd>tags</trd>,
+    <trd>am <ind>Tag(e)</ind>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="ja">
+        <trd>昼間に  <pr>ひるまに</pr>
+        </trd>,
+    <trd>日中に  <pr>にちちゅうに</pr>
+        </trd>,
+    <trd>一日に  <pr>ひとにちに</pr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>白天 <pr>báitiān</pr>
+        </trd>,
+    <trd>白昼 <pr>báizhòu</pr>
+        </trd>,
+    <trd>白晝 <pr>báizhòu</pr>
+        </trd>,
+    <trd>日裡 <pr>rìlǐ</pr>
+        </trd>,
+    <trd>日里 <pr>rìlǐ</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="tag.0igxi">
+      <kap>
+        <tld/>iĝi</kap>
+      <snc mrk="tag.0igxi.KAL">
+        <gra>sensubjekta</gra>
+        <dif>
+      Ekesti <tld/>o:
+      <ekz>
+        matene, tuj post kiam <tld/>iĝis
+        <fnt>
+              <aut>M. Mirkadiri</aut>
+              <vrk>Donaco el vojaĝo</vrk>
+              <bib>LOdE</bib>
+              <lok>2003:3 (101)</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        kiam <tld/>iĝis, li alvokis siajn disĉiplojn
+        <fnt>
+              <bib>NT</bib>
+              <lok>S. Luko 6:13</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        komencis <tld/>iĝi
+        <fnt>
+              <bib>Fab1</bib>
+              <lok>Sovaĝaj cignoj</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        plene <tld/>iĝis
+        <fnt>
+              <bib>NT</bib>
+              <lok>La agoj 27:39</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        kuŝu ĝis la <tld/>iĝo
+        <fnt>
+              <bib>MT</bib>
+              <lok>Rut 3:13</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trdgrp lng="de">
+          <trd>
+            <ind>Tag</ind> werden</trd>,
+      <trd>dämmern <klr>(Morgen)</klr>
+          </trd>
+        </trdgrp>
+      </snc>
+      <trd lng="be">днець</trd>
+      <trd lng="es">hacerse de <ind>día</ind>
+      </trd>
+      <trd lng="fr">le <ind>jour</ind> se lève</trd>
+      <trd lng="ja">夜が明ける  <pr>よがあける</pr>
+      </trd>
+      <trd lng="nl">dag worden</trd>
+      <trd lng="ro">în zori</trd>
+      <trd lng="tr">gün ağarıyor</trd>
+      <trdgrp lng="pl">
+        <trd>dnieć</trd>,
+    <trd>świtać</trd>
+      </trdgrp>
+      <trdgrp lng="uk">
+        <trd>дніти</trd>,
+    <trd>розвиднятися</trd>,
+    <trd>розвиднюватися</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="tag.antaux0o">
+      <kap>antaŭ<tld/>o, <var>
+          <kap>antaŭa <tld/>o</kap>
+        </var>
+      </kap>
+      <snc>
+        <dif>
+      La <tld/>o ĝuste antaŭa al la koncerna:
+      <ekz>
+        foje, <ind>en antaŭ<tld/>o</ind> de sabato ŝia
+        patro venis en la bienon
+        <fnt>
+              <bib>Far1</bib>
+              <lok>ĉapitro 9a</lok>
+            </fnt>;
+        <trd lng="ru">накануне</trd>
+          </ekz>
+          <ekz>
+        li <klr>[…]</klr> rakontis pri sia interparolo
+        kun la viktimo en la antaŭa <tld/>o
+        <fnt>
+              <bib>UrdHadda</bib>
+              <lok>p. 26a</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <ref tip="vid" cel="hierau.0o">hieraŭo</ref>
+      </snc>
+      <trd lng="id">
+        <ind>hari</ind> sebelumnya</trd>
+      <trd lng="nl">dag voordien</trd>
+      <trd lng="pl">poprzedni <ind>dzień</ind>
+      </trd>
+      <trd lng="zh">前一天 <pr>qiányītiān</pr>
+      </trd>
+      <trdgrp lng="be">
+        <trd>учорашні дзень</trd>,
+    <trd>папярэдні дзень</trd>
+      </trdgrp>
+      <trdgrp lng="de">
+        <trd>vorheriger <ind>Tag</ind>
+        </trd>,
+    <trd>Vortag</trd>,
+    <trd>der <ind>Tag</ind> davor</trd>
+      </trdgrp>
+      <trdgrp lng="es">
+        <trd>
+          <ind>día</ind> anterior</trd>,
+    <trd>ayer</trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>veille<klr tip="ind"> (jour
+    précédent)</klr>
+        </trd>,
+    <trd>jour précédent</trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>вчерашний день</trd>,
+    <trd>прошедший день</trd>
+      </trdgrp>
+      <trdgrp lng="uk">
+        <trd>переддень</trd>,
+    <trd>попередній день</trd>,
+    <trd>учорашній день</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="tag.cxi0e">
+      <kap>ĉi-<tld/>e</kap>
+      <snc mrk="tag.cxi0e.hodiaux">
+        <dif>
+          <ref tip="dif" cel="hodiau.0">Hodiaŭ</ref>:
+      <ekz>
+        multajn pli gravajn aferojn oni diskutas ĉi-<tld/>e en la
+        novaĵgrupo
+        <fnt>
+              <aut>F. Zenith</aut>,
+        <vrk>Opera 7.03 finfine en esperanto!</vrk>,
+        <lok>soc.culture.esperanto, 2003-03-24</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la plej kortuŝaj momentoj ĉi-<tld/>e okazas je la <tld/>iĝo
+        matene, kiam la ĵiloj dancas sur la stratoj de la ankoraŭ dormanta urbo
+        <fnt>
+              <aut>Maxime Lechien</aut>
+              <vrk>
+                <url ref="https://www.monato.be/2000/006955.php">Fama karnavalo en Binche</url>
+              </vrk>
+              <bib>Monato</bib>
+              <lok>2000/06, p. 16</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <uzo tip="stl">RAR</uzo>
+      <trd lng="de">heute</trd>
+      <trd lng="es">este día</trd>
+      <trd lng="fr">ce <ind>jour</ind>-ci</trd>
+      <trd lng="id">
+        <ind>hari</ind> ini</trd>
+      <trd lng="nl">dezer <ind>dagen</ind>
+      </trd>
+      <trd lng="pl">dzisiejszego <ind>dnia</ind>
+      </trd>
+      <trd lng="ro">azi</trd>
+      <trd lng="ru">сегодня</trd>
+      <trd lng="tr">bu gün</trd>
+      <trd lng="zh">今日 <pr>jīnrì</pr>
+      </trd>
+      <trdgrp lng="be">
+        <trd>сёньня</trd>,
+    <trd>сягодня</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="tag.cxiu0a">
+      <kap>ĉiu<tld/>a,
+  <var>
+          <kap>
+            <tld/>
+            <tld/>a</kap>
+        </var>
+      </kap>
+      <snc mrk="tag.cxiu0a.KOMUNE">
+        <dif>
+      Okazanta aŭ aperanta ĉiun <tld/>on:
+      <ekz>
+        ĉiu<tld/>a gazeto;
+      </ekz>
+          <ekz>
+        pretigu vian ĉiu<tld/>an laboron
+        <fnt>
+              <bib>MT</bib>
+              <lok>Eliro 5:13</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        estos duobla porcio kompare kun tio, kion ili kolektas
+        ĉiu<tld/>e
+        <fnt>
+              <bib>MT</bib>
+              <lok>Eliro 16:5</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ĉar ŝi tedadis lin per siaj vortoj ĉiu<tld/>e kaj turmentadis
+        lin, lia animo morte laciĝis
+        <fnt>
+              <bib>MT</bib>
+              <lok>Juĝistoj 16:16</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        okupita de laboro por ĉiu<tld/>a pano
+        <fnt>
+              <bib>DL</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        el la ĉiu<tld/>a sperto ni ĉiuj ja scias tre bone, ke
+        <klr>[…]</klr>
+            <fnt>
+              <bib>FK</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="be">штодзённы</trd>
+        <trd lng="de">täglich</trd>
+        <trd lng="en">daily</trd>
+        <trd lng="es">cada día</trd>
+        <trd lng="he">יומי</trd>
+        <trd lng="nl">dagelijks</trd>
+        <trd lng="pl">codzienny</trd>
+        <trd lng="ro">zilnic</trd>
+        <trd lng="ru">ежедневный
+    </trd>
+        <trd lng="sv">daglig</trd>
+        <trdgrp lng="hu">
+          <trd>napi</trd>,
+      <trd>mindennapi</trd>
+        </trdgrp>
+        <trdgrp lng="id">
+          <trd>harian</trd>,
+      <trd>se<ind>tiap</ind> hari</trd>
+        </trdgrp>
+        <trdgrp lng="zh">
+          <trd>天天 <pr>tiāntiān</pr>
+          </trd>,
+    <trd>日常 <pr>rìcháng</pr>
+          </trd>,
+    <trd>逐日 <pr>zhúrì</pr>
+          </trd>
+        </trdgrp>
+      </snc>
+      <snc mrk="tag.cxiu0a.banala">
+        <dif>
+      Ordinara, banala:
+      <ekz>
+       morgaŭ li jam estos <klr>[…]</klr> en la tropikoj, ĝuos puran
+       aeron, puran akvon kaj neniam plu pensos pri sia <tld/>
+            <tld/>a
+       vivo <klr>[…]</klr> en malpura aero apud malsanaj homaĉoj
+        <fnt>
+              <aut>Franz-Georg Rössler</aut>
+              <vrk>
+                <url ref="https://www.monato.be/2004/008358.html">Kuracbaneje</url>
+              </vrk>
+              <bib>Monato</bib>
+              <lok>2004/09, p. 28</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ne similu forĝistojn en la senĝenaj ĉiu<tld/>aj vestoj
+        <fnt>
+              <bib>Revizoro</bib>
+              <lok>Akto unua</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="proz.0a">proza</ref>
+        </refgrp>
+        <trd lng="be">абыдзенны</trd>
+        <trd lng="de">alltäglich</trd>
+        <trd lng="he">יומיומי</trd>
+        <trd lng="nl">dagdagelijks</trd>
+        <trd lng="sv">vardaglig</trd>
+        <trd lng="zh">平日 <pr>píngrì</pr>
+        </trd>
+        <trdgrp lng="en">
+          <trd>everyday</trd>,
+      <trd>casual</trd>
+        </trdgrp>
+        <trdgrp lng="hu">
+          <trd>mindennapos</trd>,
+      <trd>hétköznapi</trd>
+        </trdgrp>
+        <trdgrp lng="id">
+          <trd>se<ind>hari</ind>-hari</trd>,
+      <trd>kasual</trd>
+        </trdgrp>
+        <trdgrp lng="pl">
+          <trd>szary <ind>dzień</ind>
+          </trd>,
+      <trd>zwyczajny <ind>dzień</ind>
+          </trd>,
+      <trd>
+            <ind>dzień</ind> jak co dzień</trd>,
+    </trdgrp>
+        <trdgrp lng="ru">
+          <trd>обыденный</trd>,
+      <trd>каждодневный</trd>
+        </trdgrp>
+      </snc>
+      <trd lng="es">diario</trd>
+      <trd lng="fr">quotidien</trd>
+      <trd lng="tr">günlük</trd>
+      <trdgrp lng="ja">
+        <trd>毎日の  <pr>まいにちの</pr>
+        </trd>,
+    <trd>日常の  <pr>にちじょうの</pr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="uk">
+        <trd>щоденний</trd>,
+    <trd>(про хліб ще)
+    насущний</trd>,
+    <trd>повсякденний</trd>,
+    <trd>буденний</trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>每日 <pr>měirì</pr>
+        </trd>,
+    <trd>日常 <pr>rìcháng</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="tag.cxiu0ajxo">
+      <kap>
+    ĉiu<tld/>aĵo
+  </kap>
+      <snc mrk="tag.cxiu0ajxo.KOMUNE">
+        <dif>
+      Aĵo banala, ĉiu<tld/>e vidata aŭ spertata:
+      <ekz>
+        ŝi postlasis la ĉiu<tld/>aĵojn de sia tuta pasinta vivo
+        <fnt>
+              <aut>H. Laxness, trad. B. Ragnarsson</aut>
+              <vrk>Sendependaj homoj</vrk>
+              <lok>2007</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trdgrp lng="be">
+        <trd>паўсядзённасьць</trd>,
+    <trd>нешта
+    <ind>паўсядзённае</ind>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>banalité</trd>,
+    <trd>trivialité</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="tag.cxiu0eco">
+      <kap>ĉiu<tld/>eco</kap>
+      <snc mrk="tag.cxiu0eco.KOMUNE">
+        <dif>
+      Karaktero de tio, kio konstantas aŭ ripetiĝas tra la <tld/>oj:
+      <ekz>
+         la griza ĉiu<tld/>eco de la vivo
+      </ekz>
+          <ekz>
+        la ĉiu<tld/>eco tiras min kvazaŭ peza ankro en la mar'
+        <fnt>
+              <aut>Adam Forta</aut>
+              <vrk>
+                <url ref="https://tubaro.aperu.net/v/ytb_IuB9SAaWIio/">Ĉiutageco</url>
+              </vrk>
+              <lok>Inspiro studio, 2025-08</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <refgrp tip="vid">
+        <ref cel="rutin.0o">rutino</ref>
+      </refgrp>
+      <trd lng="be">паўсядзённасьць</trd>
+      <trdgrp lng="de">
+        <trd>Alltäglichkeit</trd>,
+    <trd>Alltag</trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>banalité</trd>,
+    <trd>trivialité</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="tag.super0o">
+      <kap>
+    super<tld/>o
+  </kap>
+      <snc>
+        <uzo tip="fak">KAL</uzo>
+        <dif>
+          <tld lit="T"/>o aldonata al superjaro, kutime la 29a de Februaro:
+      <ekz>
+        en ĉiu kvara jaro, februaro havas 29 <tld/>ojn, la aldona <tld/>o nomiĝas
+        super<tld/>o
+        <fnt>
+              <aut>Walter Klag</aut>
+              <vrk>
+                <url ref="https://www.monato.be/2015/011452.php">Alia kalendaro eblas</url>
+              </vrk>
+              <bib>Monato</bib>
+              <lok>2015/04, p. 18</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">дадатковы <ind>дзень</ind>
+        <klr>(у высакосны год)</klr>
+      </trd>
+      <trd lng="de">Schalttag</trd>
+      <trd lng="fr">jour intercalaire</trd>
+      <trdgrp lng="en">
+        <trd>leap day</trd>,
+    <trd>intercalary day</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="tag.Danko0o">
+      <kap>Danko<tld/>o</kap>
+      <snc mrk="tag.Danko0o.KAL">
+        <uzo tip="fak">KAL</uzo>
+        <dif>
+          <ref tip="dif" cel="fest.Danko0o">Dankofesto</ref>:
+      <ekz>
+        hodiaŭ la 23a de novembro estas Danko<tld/>o en
+        Usono
+        <fnt>
+              <aut>Arono kaj Karlina</aut>,
+          <vrk>
+                <url ref="http://radioverda.com/">
+              Radio Verda</url>
+              </vrk>,
+          <lok>2006-11-23</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">Дзень
+  дзякаваньня</trd>
+      <trd lng="ca">dia d'acció de gràcies</trd>
+      <trd lng="en">Thanksgiving Day</trd>
+      <trd lng="es">Día de Acción de <ind>Gracias</ind>
+      </trd>
+      <trd lng="fr">Thanksgiving</trd>
+      <trd lng="hu">hálaadó ünnep</trd>
+      <trd lng="id">
+        <ind>Hari</ind> Thanksgiving</trd>
+      <trd lng="nl">dankdag</trd>
+      <trd lng="pl">Święto Dziękczynienia</trd>
+      <trd lng="pt">Dia de acção de graças</trd>
+      <trd lng="ru">День
+  Благодарения</trd>
+      <trdgrp lng="de">
+        <trd>Erntedankfest</trd>,
+    <trd>Dankfest</trd>
+      </trdgrp>
+      <trdgrp lng="no">
+        <trd>høsttakkefest</trd>,
+    <trd>takkefest</trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>感恩節 <pr>gǎnēnjié</pr>
+        </trd>,
+    <trd>感恩节 <pr>gǎnēnjié</pr>
+        </trd>,
+    <trd>收穫感恩節 <pr>shōuhuògǎnēnjié</pr>
+        </trd>,
+    <trd>收获感恩节 <pr>shōuhuògǎnēnjié</pr>
+        </trd>,
+    <trd>收穫節 <pr>shōuhuòjié</pr>
+        </trd>,
+    <trd>收获节 <pr>shōuhuòjié</pr>
+        </trd>,
+    <trd>感恩節 <pr>Gǎnēnjié</pr>
+        </trd>,
+    <trd>感恩节 <pr>Gǎnēnjié</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="tag.naskigx0o">
+      <kap>naskiĝ<tld/>o</kap>
+      <snc mrk="tag.naskigx0o.KAL">
+        <uzo tip="fak">KAL</uzo>
+        <dif>
+          <tld lit="T"/>o de ies naskiĝo,
+      kaj ĉiuj sekvajaraj <ref tip="vid" cel="ven.datre0o">datrevenoj</ref>:
+      <ekz>
+        hodiaŭ estas mia naskiĝ<tld/>o, kaj porhonore de tio
+        estas <klr>[…]</klr> transdonita al mi paro da galoŝoj
+        <fnt>
+              <bib>Fab1</bib>
+              <lok>Galoŝoj de feliĉo</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        festi sian naskiĝ<tld/>on
+        <fnt>
+              <bib>Fab2</bib>
+              <lok>Dio de dormo</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        fari migdalan torton por <klr>[…]</klr> la sesdeka naskiĝ<tld/>o
+        de la patrino
+        <fnt>
+              <aut>István Ertl</aut>
+              <vrk>
+                <url ref="https://www.monato.be/2013/010910.php">Dobos
+          Delight</url>
+              </vrk>
+              <bib>Monato</bib>
+              <lok>2013/01, p. 29</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ĉar liaj gepatroj mortis kiam li estis tre juna, li
+        ne sciis la precizan daton de sia naskiĝ<tld/>o
+        <fnt>
+              <aut>Lao She, trad. Wang Chongfang</aut>,
+          <vrk>
+                <url ref="http://edu.i-lo.tarnow.pl/esp/lern/librejo/0026/">
+          Kamelo Ŝjangzi</url>
+              </vrk>,
+          <lok>1988</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="bo">སྐྱེས་བ་དུས་ཆེན་</trd>
+      <trd lng="de">Geburtstag</trd>
+      <trd lng="en">birthday</trd>
+      <trd lng="es">cumpleaños</trd>
+      <trd lng="fr">anniversaire<klr> (de naissance)</klr>
+      </trd>
+      <trd lng="id">
+        <ind>hari</ind> ulang tahun</trd>
+      <trd lng="ja">誕生日  <pr>たんじょうび</pr>
+      </trd>
+      <trd lng="uk">день народження</trd>
+      <trdgrp lng="be">
+        <trd>дзень
+    нараджэньня</trd>,
+    <trd>дзень народзінаў</trd>
+      </trdgrp>
+      <trdgrp lng="nl">
+        <trd>verjaardag</trd>,
+    <trd>geboortedag</trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>誕 <pr>dàn</pr>
+        </trd>,
+    <trd>诞 <pr>dàn</pr>
+        </trd>,
+    <trd>生辰 <pr>shēngchén</pr>
+        </trd>,
+    <trd>誕辰 <pr>dànchén</pr>
+        </trd>,
+    <trd>诞辰 <pr>dànchén</pr>
+        </trd>,
+    <trd>生日 <pr>shēngrì</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="tag.sekva0e">
+      <kap>sekva<tld/>e</kap>
+      <snc>
+        <dif>
+     Je la sekva (sekvanta, sekvinta, sekvonta) <tld/>o:
+     <ekz>
+       Sekva<tld/>e rondiris anekdot' pri tio
+       <fnt>
+              <aut>A. Mickiewicz, tr. A. Grabowski</aut>:
+         <vrk>Sinjoro Tadeo</vrk>. <lok>Libro 2ª</lok>.
+       </fnt>;
+     </ekz>
+          <ekz>
+            <nom>Enver Yalĉin</nom>
+            <klr>[…]</klr> telefone kontaktis min kaj diris,
+       ke sekva<tld/>e li vojaĝos al Irano por helpi min reveni al
+       Turkio
+       <fnt>
+              <aut>Heshmat Yalçin</aut>:
+         <vrk>Karcero pro esperantaĵoj</vrk>.
+         <lok>TEJO Tutmonde, okt-dek'94.</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">на наступны
+  дзень</trd>
+      <trd lng="fr">le <ind>lendemain</ind>
+      </trd>
+      <trd lng="ru">на <ind>следующий
+  день</ind>
+      </trd>
+      <trdgrp lng="de">
+        <trd>am nächsten <ind>Tag</ind>
+        </trd>,
+    <trd>anderentags</trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>明日 <pr>míngrì</pr>
+        </trd>,
+    <trd>明天 <pr>míngtiān</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="tag.posta0o">
+      <kap>
+     posta <tld/>o,
+     <var>
+          <kap>sekvanta <tld/>o</kap>
+        </var>
+      </kap>
+      <snc>
+        <dif>
+      La <tld/>o ĝuste posta al la koncerna:
+      <ekz>
+        en la sekvanta <tld/>o estis serena frosta vetero
+        <fnt>
+              <bib>Fab2</bib>
+              <lok>Neĝa reĝino</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        kiam la pomoj maturiĝis, oni kalkulis ilin,
+        sed tuj en la posta <tld/>o unu mankis
+        <fnt>
+              <bib>ElektFab</bib>
+              <lok>La ora birdo</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la postan <tld/>on iris mi vizite
+        <fnt>
+              <aut>P. Peneter</aut>,
+        <vrk>Sekretaj Sonetoj</vrk>, <lok>VII</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <ref tip="vid" cel="morgau.0o">morgaŭo</ref>
+      </snc>
+      <trd lng="id">
+        <ind>hari</ind> berikutnya</trd>
+      <trd lng="ja">翌日  <pr>よくじつ</pr>
+      </trd>
+      <trd lng="nl">volgende <ind>dag</ind>
+      </trd>
+      <trd lng="tr">ertesi gün</trd>
+      <trd lng="zh">翌日 <pr>yìrì</pr>
+      </trd>
+      <trdgrp lng="be">
+        <trd>заўтрашні дзень</trd>,
+    <trd>наступны дзень</trd>
+      </trdgrp>
+      <trdgrp lng="de">
+        <trd>folgender <ind>Tag</ind>
+        </trd>,
+    <trd>Folgetag</trd>,
+    <trd>der <ind>Tag</ind> danach</trd>
+      </trdgrp>
+      <trdgrp lng="es">
+        <trd>mañana</trd>,
+    <trd>día posterior</trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>lendemain</trd>,
+    <trd>jour suivant</trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>przyszły <ind>dzień</ind>
+        </trd>,
+    <trd>nadchodzący <ind>dzień</ind>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>завтрашний день</trd>,
+    <trd>следующий день</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="tag.unu0a">
+      <kap>
+        <ofc>*</ofc>unu<tld/>a</kap>
+      <snc>
+        <dif>
+      Daŭranta nur unu <tld/>on:
+      <ekz>
+            <ind>unu<tld/>a muŝo</ind>
+            <klr>(vd <ref tip="vid" cel="efemer.0o">efemero</ref>)</klr>
+            <fnt>
+              <bib>Fab4</bib>
+              <lok>Lasta sonĝo de maljuna kverko</lok>
+            </fnt>.
+        <trd lng="de">Eintagsfliege</trd>
+            <trd lng="nl">eendagsvlieg</trd>
+          </ekz>
+          <ekz>
+        la unu<tld/>a regado de tiu ĉi estro ne restis sen postsignoj
+        <fnt>
+              <bib>DL</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        unu<tld/>a irado sur unu flanko kaj <klr>[…]</klr> unu<tld/>a
+        irado sur la dua flanko
+        <fnt>
+              <bib>MT</bib>
+              <lok>Nombroj 11:31</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="efemer.0a">efemera</ref>
+        </refgrp>
+      </snc>
+      <trd lng="be">аднадзённы</trd>
+      <trd lng="cs">jednodenní</trd>
+      <trd lng="de">eintägig</trd>
+      <trd lng="en">single-<ind>day</ind>
+      </trd>
+      <trd lng="es">efímero<klr> (de un día)</klr>
+      </trd>
+      <trd lng="fr">ephémère<klr> (d'un jour)</klr>
+      </trd>
+      <trd lng="nl">eendags-</trd>
+      <trd lng="pl">jednodniowy</trd>
+      <trd lng="ru">
+  однодневный</trd>
+      <trd lng="sk">jednodenný</trd>
+      <trd lng="uk">одноденний</trd>
+      <trdgrp lng="hu">
+        <trd>egynapos</trd>,
+    <trd>napos</trd>
+      </trdgrp>
+      <trdgrp lng="ja">
+        <trd>一日の  <pr>ひとにちの</pr>
+        </trd>,
+    <trd>一日限りの
+    <pr>ひとにちかぎりの</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="tag.0ekajnokte">
+      <kap>
+        <tld/>e kaj nokte</kap>
+      <snc mrk="tag.0ekajnokte.cxiam">
+        <dif>
+          <ref tip="vid" cel="konsta.0e">Konstante</ref>, senĉese,
+      persiste:
+      <ekz>
+        la kantistoj <klr>[…]</klr> estis liberaj de servado
+        <klr>[…]</klr>,
+        ĉar <tld/>e kaj nokte ili devis sin okupadi per sia arto
+        <fnt>
+              <bib>MT</bib>
+              <lok>I. Kroniko 9:33</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        fastu por mi, ne manĝu kaj ne trinku dum tri <tld/>oj, <tld/>e
+        kaj nokte
+        <fnt>
+              <bib>MT</bib>
+              <lok>Ester 4:16</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <tld/>e kaj nokte apud ĝi staris gardostaranto
+        <fnt>
+              <bib>Fab3</bib>, <lok>folio el la ĉielo</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <uzo tip="stl">FRAZ</uzo>
+      <trd lng="cs">ve dne v noci</trd>
+      <trd lng="es">día y noche</trd>
+      <trd lng="fr">jour et nuit</trd>
+      <trd lng="id">
+        <ind>siang</ind> malam</trd>
+      <trd lng="nl">dag en nacht</trd>
+      <trd lng="pl">dniem i nocą</trd>
+      <trd lng="ru">днём и ночью</trd>
+      <trd lng="sk">vo dne v noci</trd>
+      <trd lng="tr">gündüz ve gece</trd>
+      <trd lng="uk">удень і вночі</trd>
+      <trdgrp lng="be">
+        <trd>днём і ноччу</trd>,
+    <trd>дзень і ноч</trd>,
+    <trd>кругласутачна</trd>
+      </trdgrp>
+      <trdgrp lng="de">
+        <trd>Tag und Nacht</trd>,
+    <trd>tagaus tagein</trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>夜以繼日 <pr>yèyǐjìrì</pr>
+        </trd>,
+    <trd>夜以继日 <pr>yèyǐjìrì</pr>
+        </trd>,
+    <trd>日夜 <pr>rìyè</pr>
+        </trd>,
+    <trd>昼夜 <pr>zhòuyè</pr>
+        </trd>,
+    <trd>晝夜 <pr>zhòuyè</pr>
+        </trd>,
+    <trd>夜以繼日地 <pr>yèyǐjìrìde</pr>
+        </trd>,
+    <trd>夜以继日地 <pr>yèyǐjìrìde</pr>
+        </trd>,
+    <trd>沒日沒夜 <pr>méirìméiyè</pr>
+        </trd>,
+    <trd>没日没夜 <pr>méirìméiyè</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+  </art>
+</vortaro>
+

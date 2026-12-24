@@ -1,0 +1,1502 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vortaro>
+  <art mrk="$Id: dom.xml,v 1.168 2026/12/16 23:03:34 revo Exp $">
+    <kap>
+      <ofc>*</ofc>
+      <rad>dom</rad>/o
+  <fnt>
+        <bib>UV</bib>
+      </fnt>
+    </kap>
+    <drv mrk="dom.0o">
+      <kap>
+        <ofc>*</ofc>
+        <tld/>o</kap>
+      <snc mrk="dom.0o.konstruajxo">
+        <uzo tip="fak">ARKI</uzo>
+        <dif>
+      Tuta <ref tip="super" cel="konstr.0ajxo.domo">konstruaĵo</ref>,
+      destinita por homa loĝado (<tld/>o kun unu aŭ pluraj
+      loĝejoj), por oficejoj
+      (<ref tip="sub" cel="dom.urbo0o">urbo<tld/>o</ref>) aŭ publikaj
+      servoj (<ref tip="sub" cel="dom.staci0o">staci<tld/>o</ref>, Esperanto-<tld/>o):
+      <ekz>
+        antaŭ la <tld/>o staras arbo
+        <fnt>
+              <bib>F</bib>
+              <lok>Ekzercaro, § 8</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        niaj fratoj eliris kun la gastoj el sia <tld/>o kaj akompanis ilin ĝis ilia
+        <tld/>o
+        <fnt>
+              <bib>F</bib>
+              <lok>Ekzercaro, § 18</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la <tld/>o, en kiu oni lernas, estas lernejo, kaj la <tld/>o, en kiu oni preĝas,
+        estas preĝejo
+        <fnt>
+              <bib>F</bib>
+              <lok>Ekzercaro, § 40</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        kamparana <tld/>o
+        <fnt>
+              <bib>ElektFab</bib>
+              <lok>Kamarado Gaja</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ĉe tagiĝo <klr>[ili]</klr> venis al la patra domo
+        <fnt>
+              <bib>ElektFab</bib>
+              <lok>Haĉjo kaj Grenjo</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        antaŭ la sojlo de la <tld/>o
+        <fnt>
+              <bib>MT</bib>
+              <lok>Genezo 19:11</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ĉu en la <tld/>o de via patro estas loko por ni,
+        por tradormi la nokton
+        <fnt>
+              <bib>MT</bib>
+              <lok>Genezo 24:23</lok>
+            </fnt>?
+      </ekz>
+          <ekz>
+        la administranto de mia <tld/>o
+        <fnt>
+              <bib>MT</bib>
+              <lok>Genezo 15:2</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <uzo tip="stl">FIG</uzo>
+        li renkontis malplenan limakan <tld/>on
+        <fnt>
+              <bib>ElektFab</bib>
+              <lok>Fingreto</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <tld/>fasado
+        <fnt>
+              <aut>Evgeni Georgiev</aut>
+              <vrk>
+                <url ref="https://www.monato.be/2000/007014.php">Orfiĝinta beleco</url>
+              </vrk>
+              <bib>Monato</bib>
+              <lok>2000/07, p. 12</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        plenokupaj <tld/>mastrinoj
+        <fnt>
+              <aut>Gianfranco Cazzaro</aut>
+              <vrk>
+                <url ref="https://www.monato.be/1995/A950101.php">La modo de fiksokuloj</url>
+              </vrk>
+              <bib>Monato</bib>
+              <lok>1995/01, p. 12</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <tld/>plantoj
+        <fnt>
+              <aut>Máire NicAoidh</aut>
+              <vrk>
+                <url ref="https://www.monato.be/2000/006878.php">Ĝardenumi</url>
+              </vrk>
+              <bib>Monato</bib>
+              <lok>2000/04, p. 20</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        bona estas <tld/>o nova kaj amiko malnova
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        apud propra <tld/>o ŝtelisto ne ŝtelas
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        dronanto <tld/>on proponas, savito eĉ brikon ne donas
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        tolaĵon malpuran lavu en la <tld/>o
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="sub">
+          <ref cel="cxaled.0o">ĉaleto</ref>,
+      <ref cel="kaban.0o">kabano</ref>,
+      <ref cel="palac.0o">palaco</ref>,
+      <ref cel="vila.0o">vilao</ref>
+        </refgrp>
+        <refgrp tip="vid">
+          <ref cel="ej.0">-ej</ref>
+        </refgrp>
+        <refgrp tip="vid">
+          <ref cel="best.dom0o">dombesto</ref>
+        </refgrp>
+        <trd lng="br">ti</trd>
+        <trd lng="hu">ház</trd>
+        <trd lng="pt">casa</trd>
+        <trdgrp lng="be">
+          <trd>дом</trd>,
+      <trd>будынак</trd>,
+      <trd>ізба</trd>,
+      <trd>хата</trd>
+        </trdgrp>
+        <trdgrp lng="bo">
+          <trd>ཁང་</trd>,
+      <trd>ཁང་པ་</trd>
+        </trdgrp>
+        <trdgrp lng="cv">
+          <trd>ҫурт</trd>,
+      <trd>пӳрт</trd>,
+      <trd>кил-ҫурт</trd>
+        </trdgrp>
+        <trdgrp lng="de">
+          <trd>Haus</trd>,
+      <trd>Gebäude</trd>,
+      <trd>Hütte</trd>
+        </trdgrp>
+        <trdgrp lng="fr">
+          <trd>maison<klr tip="ind"> (construction)</klr>
+          </trd>,
+      <trd>bâtiment</trd>
+        </trdgrp>
+        <trdgrp lng="pl">
+          <trd>dom</trd>,
+      <trd>domostwo</trd>,
+      <trd>budynek</trd>,
+      <trd>blok<klr> (np. mieszkalny)</klr>
+          </trd>,
+      <trd>rezydencja</trd>
+        </trdgrp>
+        <trdgrp lng="ro">
+          <trd>casă</trd>,
+      <trd>locuință</trd>,
+    </trdgrp>
+        <trdgrp lng="ru">
+          <trd>дом</trd>,
+      <trd>здание</trd>,
+      <trd>изба</trd>
+        </trdgrp>
+        <trdgrp lng="zh">
+          <trd>房屋 <pr>fángwū</pr>
+          </trd>,
+      <trd>房 <pr>fáng</pr>
+          </trd>
+        </trdgrp>
+        <bld lok="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/1923_villa_ritning.jpg/330px-1923_villa_ritning.jpg" prm="PD" tip="img">desegno de sveda loĝdomo
+        <fnt>
+            <aut>http://www.lansmuseum.a.se/</aut>
+            <lok>
+              <url ref="https://commons.wikimedia.org/wiki/File:1923_villa_ritning.jpg">https://commons.wikimedia.org/wiki/File:1923_villa_ritning.jpg</url>
+            </lok>
+          </fnt>
+          <mrk stl="left:45%;top:20%;color:darkblue" cel="tegment.0o">tegmento</mrk>
+          <mrk stl="left:41%;top:10%;color:darkblue" cel="tub.kamen0o">kamentubo</mrk>
+          <mrk stl="left:11%;top:28%;color:darkblue" cel="ir.en0ejo">enirejo</mrk>
+          <mrk stl="left:11%;top:31%;color:darkblue" cel="porĉ.0o">(porĉo)</mrk>
+          <mrk stl="left:35%;top:33%;color:darkblue" cel="fenestr.0o">fenestro</mrk>
+          <mrk stl="left:53%;top:40%;color:darkblue" cel="mur.0o">muro</mrk>
+          <mrk stl="left:58%;top:47%;color:darkblue" cel="kel.0o">kelo</mrk>
+          <mrk stl="left:60%;top:68%;color:darkblue" cel="ĉambr.0o">ĉambro</mrk>
+          <mrk stl="left:36%;top:68%;color:darkblue" cel="kuir.0ejo">kuirejo</mrk>
+          <mrk stl="left:30%;top:84%;width:11%;color:darkblue" cel="ŝtup.0arejo">ŝtup- arejo</mrk>
+        </bld>
+      </snc>
+      <snc mrk="dom.0o.GEN">
+        <uzo tip="fak">GEN</uzo>
+        <dif>
+      Nobela, eminenta familianaro:
+      <ekz>
+        edzoligiĝi kun <tld/>o de nobelo
+        <fnt>
+              <aut>Molière, trad. Zamenhof</aut>
+              <vrk>
+                <url ref="https://www.americanroads.us/esperanto/Georgo_Dandin_Moliere.pdf">Georgo
+          Dandin</url>
+              </vrk>
+            </fnt>;
+      </ekz>
+          <ekz>
+        ni gardis honeste la honoron de nia <tld/>o, ni povas kun pura konscienco
+        partopreni en la komuna festo de nia familio
+        <fnt>
+              <bib>Paroloj</bib>
+              <vrk>Parolado antaŭ la Kvina Kongreso Esperantista en Barcelona en la 6a de septembro
+          1909</vrk>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="sub">
+          <ref cel="dinast.0o">dinastio</ref>
+        </refgrp>
+        <trd lng="be">дом</trd>
+        <trd lng="br">tiegezh<klr tip="ind"> (lignez)</klr>
+        </trd>
+        <trd lng="hu">ház</trd>
+        <trd lng="pl">dom</trd>
+        <trd lng="pt">casa</trd>
+        <trd lng="ru">дом</trd>
+        <trd lng="zh">朝 <pr>cháo</pr>
+        </trd>
+        <trdgrp lng="de">
+          <trd>Haus</trd>,
+      <trd>Dynastie</trd>,
+      <trd>Sippe</trd>
+        </trdgrp>
+        <trdgrp lng="fr">
+          <trd>maison<klr tip="ind"> (lignée)</klr>
+          </trd>,
+      <trd>lignée</trd>
+        </trdgrp>
+        <tezrad fak="GEN"/>
+      </snc>
+      <snc mrk="dom.0o.hejmo">
+        <uzo tip="stl">ARK</uzo>
+        <dif>
+          <ref tip="dif" cel="hejm.0o">Hejmo</ref>:
+      <ekz>
+        mi restos hodiaŭ <tld/>e
+        <fnt>
+              <bib>F</bib>, <lok>Ekzercaro, § 28</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        jam estas tempo iri <tld/>en
+        <fnt>
+              <bib>F</bib>, <lok>Ekzercaro, § 28</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="en">home</trd>
+        <trd lng="fr">domicile</trd>
+        <trd lng="hu">otthon</trd>
+        <trd lng="pl">dom<klr> rodzinny</klr>
+        </trd>
+        <trd lng="ru">дом</trd>
+        <trdgrp lng="be">
+          <trd>дом</trd>,
+      <trd>дамашні ачаг
+      </trd>
+        </trdgrp>
+        <trdgrp lng="br">
+          <trd>kêr<klr tip="ind"> (annez)</klr>
+          </trd>,
+      <trd>annez</trd>
+        </trdgrp>
+        <trdgrp lng="de">
+          <trd>Heim</trd>,
+      <trd>Zuhause</trd>,
+      <trd>trautes <ind>Heim</ind>
+          </trd>
+        </trdgrp>
+        <trdgrp lng="pt">
+          <trd>casa</trd>,
+      <trd>lar</trd>,
+      <trd>domicílio</trd>
+        </trdgrp>
+        <trdgrp lng="zh">
+          <trd>安乐窝 <pr>ānlèwō</pr>
+          </trd>,
+    <trd>居所 <pr>jūsuǒ</pr>
+          </trd>,
+    <trd>故乡 <pr>gùxiāng</pr>
+          </trd>,
+    <trd>炉边 <pr>lúbiān</pr>
+          </trd>
+        </trdgrp>
+      </snc>
+      <trd lng="af">huis</trd>
+      <trd lng="am">ቤት</trd>
+      <trd lng="ar">منزل</trd>
+      <trd lng="az">ev</trd>
+      <trd lng="bg">кьща</trd>
+      <trd lng="bn">ঘর</trd>
+      <trd lng="bs">kuća</trd>
+      <trd lng="ca">casa</trd>
+      <trd lng="co">gîte</trd>
+      <trd lng="cy">tŷ</trd>
+      <trd lng="da">hus</trd>
+      <trd lng="en">house</trd>
+      <trd lng="es">casa</trd>
+      <trd lng="et">maja</trd>
+      <trd lng="eu">etxea</trd>
+      <trd lng="fr">maison</trd>
+      <trd lng="fy">hûs</trd>
+      <trd lng="ga">teach</trd>
+      <trd lng="gd">taigh</trd>
+      <trd lng="gl">casa</trd>
+      <trd lng="gu">ઘર</trd>
+      <trd lng="hi">घर</trd>
+      <trd lng="hmn">tsev</trd>
+      <trd lng="hr">kuća</trd>
+      <trd lng="ht">kay</trd>
+      <trd lng="hy">տուն</trd>
+      <trd lng="ig">ụlọ</trd>
+      <trd lng="is">hús</trd>
+      <trd lng="ja">家 <pr>ち</pr>
+      </trd>
+      <trd lng="ka">სახლი</trd>
+      <trd lng="kk">үй</trd>
+      <trd lng="km">ផ្ទះ</trd>
+      <trd lng="kn">ಮನೆ</trd>
+      <trd lng="ko">집</trd>
+      <trd lng="ku">xanî</trd>
+      <trd lng="ky">үй</trd>
+      <trd lng="lat">domus</trd>
+      <trd lng="lo">ເຮືອນ</trd>
+      <trd lng="lt">namas</trd>
+      <trd lng="lv">māja</trd>
+      <trd lng="mg">trano</trd>
+      <trd lng="mi">whare</trd>
+      <trd lng="mk">куќа</trd>
+      <trd lng="ml">വീട്</trd>
+      <trd lng="mn">байшин</trd>
+      <trd lng="mr">घर</trd>
+      <trd lng="ms">rumah</trd>
+      <trd lng="my">အိမ်</trd>
+      <trd lng="ne">घर</trd>
+      <trd lng="nl">huis</trd>
+      <trd lng="ny">m’nyumba</trd>
+      <trd lng="oc">ostal</trd>
+      <trd lng="pa">ਦੇ ਘਰ</trd>
+      <trd lng="ps">کور</trd>
+      <trd lng="rw">inzu</trd>
+      <trd lng="sd">گھر</trd>
+      <trd lng="si">නිවසක්</trd>
+      <trd lng="sk">dom</trd>
+      <trd lng="sl">hiša</trd>
+      <trd lng="sm">fale</trd>
+      <trd lng="sn">imba</trd>
+      <trd lng="so">guriga</trd>
+      <trd lng="sq">shtëpi</trd>
+      <trd lng="st">ntlo</trd>
+      <trd lng="su">imah</trd>
+      <trd lng="sv">hus</trd>
+      <trd lng="sw">nyumba</trd>
+      <trd lng="ta">வீட்டில்</trd>
+      <trd lng="te">ఇల్లు</trd>
+      <trd lng="tg">хона</trd>
+      <trd lng="th">บ้าน</trd>
+      <trd lng="tl">bahay</trd>
+      <trd lng="tr">ev</trd>
+      <trd lng="tt">йорт</trd>
+      <trd lng="uk">будинок</trd>
+      <trd lng="ur">گھر</trd>
+      <trd lng="uz">uy</trd>
+      <trd lng="vi">nhà</trd>
+      <trd lng="vo">dom</trd>
+      <trd lng="xh">indlu</trd>
+      <trd lng="yi">הויז</trd>
+      <trd lng="yo">ile</trd>
+      <trd lng="zu">indlu</trd>
+      <trdgrp lng="cs">
+        <trd>barák</trd>,
+    <trd>dům</trd>,
+    <trd>dům</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>rumah</trd>,
+    <trd>griya</trd>,
+    <trd>gerha</trd>,
+    <trd>wisma</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.0acxo">
+      <kap>
+        <tld/>aĉo</kap>
+      <snc mrk="dom.0acxo.KOMUNE">
+        <uzo tip="stl">KOMUNE</uzo>
+        <dif>
+      Malbona <tld/>o, maloportuna, malsolida aŭ iel difektita:
+      <ekz>
+        kiel longe ankoraŭ tiu malnova <tld/>aĉo staros
+        ĉi tie ĉe la strato
+        <fnt>
+              <bib>Fab2</bib>, <lok>malnova domo</lok>
+            </fnt>?
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="barak.0o">barako</ref>,
+      <ref cel="dom.0eto.KOMUNE">dometo</ref>,
+      <ref cel="kaban.0o">kabano</ref>
+        </refgrp>
+        <trd lng="de">Bruchbude</trd>
+      </snc>
+      <trd lng="he">בית מט לנפול</trd>
+      <trd lng="ja">あばらや</trd>
+      <trd lng="sv">ruckel</trd>
+      <trd lng="uk"> халупа</trd>
+      <trdgrp lng="be">
+        <trd>халупа</trd>,
+    <trd>халупіна</trd>
+      </trdgrp>
+      <trdgrp lng="en">
+        <trd>shack</trd>,
+    <trd>hut</trd>
+      </trdgrp>
+      <trdgrp lng="es">
+        <trd>choza</trd>,
+    <trd>chabola</trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>bicoque</trd>,
+    <trd>masure</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>gubuk</trd>,
+    <trd>teratak</trd>
+      </trdgrp>
+      <trdgrp lng="nl">
+        <trd>hut</trd>,
+    <trd>krot</trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>rudera</trd>,
+    <trd>ruina</trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>домишко</trd>,
+    <trd>хибара</trd>,
+    <trd>халупа</trd>,
+    <trd>лачуга</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.0ano">
+      <kap>
+        <tld/>ano</kap>
+      <snc mrk="dom.0ano.ajna">
+        <dif>
+      Loĝanto de <tld/>o:
+      <ekz>
+        la fajrogrigado savis ĉiujn <tld/>anojn.
+      </ekz>
+        </dif>
+        <trd lng="de">Hausbewohner</trd>
+        <trd lng="id">
+          <baz>huni</baz>penghuni rumah</trd>
+        <trd lng="ru">жилец<klr tip="amb">
+(дома)</klr>
+        </trd>
+      </snc>
+      <snc mrk="dom.0ano.subulo">
+        <dif>
+      Kunvivanto en iu hejmo, samhejmano, eventuale kontraste al la
+      <tld/>mastro:
+      <ekz>
+            <nom>Esav</nom> prenis siajn edzinojn kaj siajn filojn kaj siajn filinojn
+        kaj ĉiujn siajn <tld/>anojn <klr>[…]</klr> kaj foriris en
+        alian landon
+        <fnt>
+              <bib>MT</bib>
+              <lok>Genezo 36:6</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <nom>Abram</nom> diris: al mi Vi ne donis ja idaron, kaj jen mia <tld/>ano estos mia
+        heredanto
+        <fnt>
+              <bib>MT</bib>
+              <lok>Genezo 15:3</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <trd lng="de">Mitbewohner</trd>
+        <trd lng="ru">домочадец</trd>
+        <trdgrp lng="id">
+          <trd>teman serumah</trd>,
+      <trd>teman sekamar</trd>
+        </trdgrp>
+        <trdgrp lng="zh">
+          <trd>室友 <pr>shìyǒu</pr>
+          </trd>,
+    <trd>住戶 <pr>zhùhù</pr>
+          </trd>
+        </trdgrp>
+      </snc>
+      <trd lng="be">дамачадзец
+  </trd>
+      <trd lng="cs">obyvatel domu</trd>
+      <trd lng="he">דייר</trd>
+      <trd lng="hu">lakótárs</trd>
+      <trd lng="ja">家人  <pr>けにん</pr>
+      </trd>
+      <trd lng="nl">medebewoner</trd>
+      <trd lng="pl">domownik</trd>
+      <trd lng="sk">obyvateľ domu</trd>
+      <trdgrp lng="en">
+        <trd>housemate</trd>,
+    <trd>cohabitant</trd>,
+    <trd>roommate</trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>commensal</trd>,
+    <trd>familier<klr> (du même foyer)</klr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.0anaro">
+      <kap>
+        <tld/>anaro</kap>
+      <snc mrk="dom.0anaro.KOMUNE">
+        <dif>
+      La tuto de loĝantoj en unu <tld/>o, anoj de kunloĝa
+      familio:
+      <ekz>
+            <nom>Adaha</nom> tuj gajnis la sinceran korinklinon de la tuta <tld/>anaro
+        per sia natura amindeco
+        <fnt>
+              <bib>Iŝtar</bib>
+              <lok>ĉapitro 12a, Lemuel kaj
+        Adaha</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">дамачадцы</trd>
+      <trd lng="de">Hausgemeinschaft</trd>
+      <trd lng="en">household</trd>
+      <trd lng="fr">maisonnée</trd>
+      <trd lng="he">בני בית</trd>
+      <trd lng="id">rumah tangga</trd>
+      <trd lng="nl">bewoners</trd>
+      <trd lng="pl">domownicy</trd>
+      <trd lng="sk">obyvateľ domu</trd>
+      <trdgrp lng="cs">
+        <trd>obyvatelstvo domu</trd>,
+    <trd>obyvatelé domu</trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>домашние</trd>,
+    <trd>домочадцы</trd>
+      </trdgrp>
+      <trdgrp lng="uk">
+        <trd>челядь</trd>,
+    <trd>мешканці будинку</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.0ego">
+      <kap>
+        <tld/>ego</kap>
+      <snc mrk="dom.0ego.ARKI">
+        <uzo tip="fak">ARKI</uzo>
+        <dif>
+      Granda <ref tip="super" cel="dom.0o.konstruajxo">
+            <tld/>o</ref>
+      ofte entenanta multajn loĝejojn aŭ oficejojn:
+      <ekz>
+        princa <tld/>ego
+        <fnt>
+              <bib>KPr</bib>
+              <lok>Ĉapitro Dua</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        kampara <tld/>ego en la graflando <nom>York</nom>
+            <fnt>
+              <bib>MrA</bib>
+              <lok>Ĉapitro IX</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        mi havas komision desegni <tld/>egon en angla stilo por sinjoro bankiero
+        <nom>Brockhaus</nom>
+            <fnt>
+              <bib>MrA</bib>
+              <lok>Ĉapitro XVI</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        magazenoj, fabrikoj kaj laboristaj <tld/>egoj
+        <fnt>
+              <bib>Kiso</bib>, <lok>tombeja arabesko</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="kort.0ego">kortego</ref>,
+      <ref cel="palac.0o">palaco</ref>,
+      <ref cel="vila.0o">vilao</ref>
+        </refgrp>
+      </snc>
+      <trd lng="nl">gebouw</trd>
+      <trd lng="ro">clădire</trd>
+      <trd lng="sw">jumba</trd>
+      <trd lng="tr">bina</trd>
+      <trdgrp lng="be">
+        <trd>гмах</trd>,
+    <trd>хароміна</trd>
+      </trdgrp>
+      <trdgrp lng="de">
+        <trd>Wohnsitz</trd>,
+    <trd>Hof <klr>(Wohnsitz)</klr>
+        </trd>,
+    <trd>Villa</trd>
+      </trdgrp>
+      <trdgrp lng="en">
+        <trd>building <klr>(apartment, office)</klr>
+        </trd>,
+    <trd>mansion</trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>batisse</trd>,
+    <trd>immeuble</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>bangunan</trd>,
+    <trd>gedung</trd>,
+    <trd>rumah besar</trd>,
+    <trd>vila</trd>,
+    <trd>wastu</trd>
+      </trdgrp>
+      <trdgrp lng="ja">
+        <trd>大きい家  <pr>おおきいいえ</pr>
+        </trd>,
+    <trd>館  <pr>むろつみ</pr>
+        </trd>,
+    <trd>ビル  <pr>びる</pr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>gmach</trd>,
+    <trd>blok<klr> (np. mieszkalny)</klr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.0estro">
+      <kap>
+        <tld/>estro
+  </kap>
+      <snc>
+        <dif>
+          <tld lit="D"/>posedanto aŭ <ref cel="ekonom.0o">ekonomo</ref> (<tld/>zorgisto):
+      <ekz>
+        se ili akiros posedaĵojn kaj domojn <klr>[…]</klr>, ili fariĝos <tld/>estroj kaj
+        kultivistoj
+        <fnt>
+              <bib>Rsp</bib>
+              <lok>Parto Tri</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        la <tld/>estro de <klr>[…]</klr> mia sinjoro, humile petas vin enveni
+        <fnt>
+              <bib>Iŝtar</bib>
+              <lok>Ĉapitro XXII</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="pl">gospodarz <ind>domu</ind>
+      </trd>
+      <trd lng="zh">东家 <pr>dōngjiā</pr>
+      </trd>
+      <trdgrp lng="be">
+        <trd>гаспадар <ind>дома</ind>
+        </trd>,
+    <trd>домакіраўнік</trd>
+      </trdgrp>
+      <trdgrp lng="de">
+        <trd>Hausherr</trd>,
+    <trd>Hausverwalter</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>
+          <baz>milik</baz>pemilik rumah</trd>,
+    <trd>tuan rumah</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.0eto">
+      <kap>
+        <tld/>eto</kap>
+      <snc mrk="dom.0eto.KOMUNE">
+        <dif>
+      Malgranda
+      <ref tip="super" cel="dom.0o.konstruajxo">
+            <tld/>o</ref>
+      kun malmultaj etaĝoj, malmultaj ĉambroj:
+      <ekz>
+        ni vidas Doroteon, sin direktantan al sia kaduka <tld/>eto
+        <fnt>
+              <bib>FK</bib>, <lok>4, rakontoj, la forgesita pipo</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="kaban.0o">kabano</ref>
+        </refgrp>
+      </snc>
+      <trd lng="en">cottage</trd>
+      <trd lng="es">casita</trd>
+      <trd lng="he">בקתה</trd>
+      <trd lng="nl">huisje</trd>
+      <trd lng="pl">domek</trd>
+      <trd lng="ro">căsuță</trd>
+      <trd lng="ru">домик</trd>
+      <trd lng="sw">kijumba</trd>
+      <trdgrp lng="be">
+        <trd>хатка</trd>,
+    <trd>хацінка</trd>
+      </trdgrp>
+      <trdgrp lng="ca">
+        <trd>caseta</trd>,
+    <trd>casa petita</trd>
+      </trdgrp>
+      <trdgrp lng="de">
+        <trd>Häuschen</trd>,
+    <trd>Hütte</trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>bungalow</trd>,
+    <trd>maisonnette</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>bungalo</trd>,
+    <trd>pondok</trd>,
+    <trd>rumah kecil</trd>
+      </trdgrp>
+      <trdgrp lng="ja">
+        <trd>小さい家  <pr>ちいさいいえ</pr>
+        </trd>,
+    <trd>小屋  <pr>こや</pr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="uk">
+        <trd>будиночок</trd>,
+    <trd>хатина</trd>,
+    <trd>хатка</trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>窝棚 <pr>wōpeng</pr>
+        </trd>,
+    <trd>棚屋 <pr>péngwū</pr>
+        </trd>,
+    <trd>寮 <pr>liáo</pr>
+        </trd>,
+    <trd>茅屋 <pr>máowū</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.alt0o">
+      <kap>
+    alt<tld/>o, <var>
+          <kap>tur<tld/>o</kap>
+        </var>
+      </kap>
+      <snc>
+        <dif>
+      Multetaĝa, tre alta <tld/>o:
+      <ekz>
+        ekfunkcii<klr>[ĝ]</klr>is la unua <klr>[…]</klr> pasiva <ind>oficeja tur<tld/>o</ind>, kiu
+        estas la plej granda pasiva domo en la mondo
+        <fnt>
+              <bib>Monato</bib>
+              <aut>Walter Klag</aut>
+              <vrk>
+                <url ref="https://www.monato.be/2014/011177.php">Pasive en la estontecon</url>
+              </vrk>
+              <lok>2014</lok>
+            </fnt>;
+        <trd lng="de">Büroturm</trd>
+            <trd lng="en">office tower</trd>
+            <trd lng="id">menara kantor</trd>
+          </ekz>
+          <ekz>
+        en 2004 simbole ekkonstruiĝis nova tur<tld/>o nomita komence Turo de Libero
+        <fnt>
+              <bib>Viki</bib>
+              <lok>
+                <url ref="https://eo.wikipedia.org/?curid=1545">World Trade Center</url>
+              </lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <nom>Unicredit</nom>-alt<tld/>o, Milano, 231 metroj
+        <fnt>
+              <bib>Viki</bib>
+              <lok>
+                <url ref="https://eo.wikipedia.org/?curid=542906">Listo de la plej altaj konstruaĵoj laŭ ŝtatoj</url>
+              </lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <ref tip="sin" cel="skrap.cxiel0anto">nubskrapanto, ĉielskrapulo</ref>
+      </snc>
+      <trd lng="de">Hochhaus</trd>
+      <trd lng="pl">wieżowiec</trd>
+      <trdgrp lng="be">
+        <trd>шматэтажны
+    <ind>будынак</ind>
+        </trd>,
+    <trd>вышынны <ind>будынак</ind>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>gedung tinggi</trd>,
+    <trd>menara (gedung)</trd>,
+    <trd>bangunan tinggi</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.ban0o">
+      <kap>ban<tld/>o</kap>
+      <snc mrk="dom.ban0o.ARKI">
+        <uzo tip="fak">ARKI</uzo>
+        <dif>
+          <ref tip="super" cel="dom.0o.konstruajxo">
+            <tld lit="D"/>o</ref>
+      aŭ dometo aranĝita kiel <ref tip="super" cel="ban.0ejo">banejo</ref>:
+      <ekz>
+        la „ban<tld/>o“ estis plej eble primitiva, konstruita el maldikaj
+        vergetoj kaj
+        kanoj, kaj havis lokon por maksimume du aŭ tri personoj
+        <fnt>
+              <bib>VojaĝImp</bib>
+              <lok>Ĉe Lev Tolstoj en Jasnaja Poljana</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        kiam <klr>[…]</klr> la princino iris en la ban<tld/>on, li
+        saltis al ŝi
+        <fnt>
+              <bib>ElektFab</bib>
+              <lok>La ora birdo</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <ref tip="vid" cel="sauxn.0ejo">saŭnejo</ref>
+      </snc>
+      <trd lng="be">лазьня
+  <klr>(будынак)</klr>
+      </trd>
+      <trd lng="ca">casa de banys</trd>
+      <trd lng="cs">lázně budova</trd>
+      <trd lng="de">Badehaus</trd>
+      <trd lng="en">bathhouse</trd>
+      <trd lng="es">casa de baños</trd>
+      <trd lng="he">בית רחצה</trd>
+      <trd lng="id">
+        <baz>mandi</baz>pemandian umum</trd>
+      <trd lng="nl">badhuis</trd>
+      <trd lng="pl">łaźnia</trd>
+      <trd lng="ru">баня<klr tip="amb">
+(дом)</klr>
+      </trd>
+      <trd lng="sk">kúpele <klr>(budova)</klr>
+      </trd>
+      <trd lng="sv">badhus</trd>
+      <trd lng="tr">hamam</trd>
+      <trdgrp lng="fr">
+        <trd>bains publics</trd>,
+    <trd>hammam</trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>浴堂 <pr>yùtáng</pr>
+        </trd>,
+    <trd>公共浴室 <pr>gōnggòngyùshì</pr>
+        </trd>,
+    <trd>堂子 <pr>tángzi</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.cxas0o">
+      <kap>ĉas<tld/>o</kap>
+      <snc mrk="dom.cxas0o.CXAS">
+        <dif>
+          <ref tip="super" cel="dom.0o.konstruajxo">
+            <tld lit="D"/>o</ref>
+      en sovaĝejo, por restado dum plurtaga ĉasado aŭ
+      plezurekskurso:
+      <ekz>
+        ŝi eltrovis, ke la vojo <klr>[…]</klr> kondukas nur al
+        reĝa ĉas<tld/>o; kaj ke tiu <tld/>o troviĝas
+        en la mezo de vasta arbaro
+        <fnt>
+              <bib>Iŝtar</bib>
+              <lok>ĉapitro 17a, Adaha
+        serĉas Omaron</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">хатка
+  паляўнічага</trd>
+      <trd lng="ca">pavelló de caça</trd>
+      <trd lng="de">Jagdhaus</trd>
+      <trd lng="fr">pavillon de chasse</trd>
+      <trd lng="he">בקתת ציד</trd>
+      <trd lng="id">pondok berburu</trd>
+      <trd lng="nl">jachthuisje</trd>
+      <trd lng="ru">охотничий домик</trd>
+      <trd lng="sv">jaktstuga</trd>
+      <trdgrp lng="en">
+        <trd>hunting cabin</trd>,
+    <trd>hunting lodge</trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>chatka myśliwska</trd>,
+    <trd>schronisko</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.feri0o">
+      <kap>
+    feri<tld/>o, <var>
+          <kap>ferio<tld/>o</kap>
+        </var>
+      </kap>
+      <snc>
+        <dif>
+          <tld lit="D"/>o loĝata precipe dum ferioj, ĉu privata, ĉu luata al ferigastoj:
+      <ekz>
+        sur la apuda insularo loĝas trimilo da homoj, kaj troviĝas dekmilo da
+        ferio<tld/>oj
+        <fnt>
+              <bib>Monato</bib>
+              <aut>Saliko</aut>
+              <vrk>
+                <url ref="https://www.monato.be/2009/009824.php">Ĉarma urbo ĉe la Finna Golfo</url>
+              </vrk>
+              <lok>2009</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        kio okazos post mia morto al la feri<tld/>o, kiun mi posedas apud Mediteraneo
+        <fnt>
+              <bib>Monato</bib>
+              <aut>Roland Rotsaert</aut>
+              <vrk>
+                <url ref="https://www.monato.be/2005/008594.php">Transnacie bonfari</url>
+              </vrk>
+              <lok>2005</lok>
+            </fnt>?
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="aparta.0o.hotela">apartamento<sncref/>
+          </ref>,
+      <ref cel="dom.somer0o">somerdomo</ref>
+        </refgrp>
+      </snc>
+      <trd lng="be">дача</trd>
+      <trd lng="de">Ferienhaus</trd>
+      <trd lng="id">pondok liburan</trd>
+      <trdgrp lng="ca">
+        <trd>casa de vacances</trd>,
+    <trd>casa de cap de setmana</trd>,
+    <trd>casa d’estiueig</trd>,
+    <trd>casa d’estiu</trd>,
+    <trd>casa de camp</trd>
+      </trdgrp>
+      <trdgrp lng="en">
+        <trd>holiday cottage</trd>,
+    <trd>vacation home</trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>domek wakacyjny</trd>,
+    <trd>dom wczasowy</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.logx0o">
+      <kap>loĝ<tld/>o</kap>
+      <snc mrk="dom.logx0o.ARKI">
+        <uzo tip="fak">ARKI</uzo>
+        <dif>
+          <ref tip="super" cel="dom.0o.konstruajxo">
+            <tld lit="D"/>o</ref>
+      aranĝita kiel unu aŭ pluraj <ref tip="vid" cel="logx.0ejo">loĝejoj</ref>:
+      <ekz>
+        la altaj loĝ<tld/>oj kreskis kaj kreskis
+        <fnt>
+              <bib>MortulŜip</bib>, <lok>tria libro, ĉapitro
+        48a</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="de">Wohnhaus</trd>
+      <trd lng="en">residential building</trd>
+      <trd lng="fr">résidence</trd>
+      <trd lng="he">בֵּית
+  מְℷוּרִים</trd>
+      <trd lng="id">tempat tinggal</trd>
+      <trd lng="nl">woonhuis</trd>
+      <trd lng="ru">жилой <ind>дом</ind>
+      </trd>
+      <trd lng="sv">bostadshus</trd>
+      <trd lng="uk">житловий будинок</trd>
+      <trdgrp lng="be">
+        <trd>жылы <ind>дом</ind>
+        </trd>,
+    <trd>жылы <ind>будынак</ind>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="ca">
+        <trd>habitatge</trd>,
+    <trd>casa de veïns</trd>,
+    <trd>casa de pisos</trd>
+      </trdgrp>
+      <trdgrp lng="es">
+        <trd>vivienda</trd>,
+    <trd>residencia</trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>dom mieszkalny</trd>,
+    <trd>budynek mieszkalny</trd>,
+    <trd>blok mieszkalny</trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>民宅 <pr>mínzhái</pr>
+        </trd>,
+    <trd>住房 <pr>zhùfáng</pr>
+        </trd>,
+    <trd>宅子 <pr>zháizi</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.palis0o">
+      <kap>
+    palis<tld/>o
+  </kap>
+      <snc>
+        <uzo tip="fak">ARKI</uzo>
+        <dif>
+          <tld lit="D"/>o starigita sur palisoj, kutime super akvo aŭ marĉo; <ref tip="sin" cel="palafi.0o">palafito</ref>:
+      <ekz>
+        Sur la insulo <nom>Wolin</nom> trovitaj estis palis<tld/>oj, karakterizaj por la norda
+        parto de Eŭropo
+        <fnt>
+              <aut>Karolina Czonstke, trad. Henryk Kosicki	</aut>
+              <vrk>
+                <url ref="https://sites.google.com/prod/view/triurbo/esperanto-sur-la-strando/esls-2020/esls-2020-prelego">Kontaktoj en la regiono de la Balta Maro en la frua mezepoko</url>
+              </vrk>
+              <lok>Esperanto Sopot, 2020</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <ref tip="sin" cel="palafi.0o">palafito</ref>
+      </snc>
+      <trd lng="be">будынак на палях</trd>
+      <trd lng="ca">palafit</trd>
+      <trd lng="de">Pfahlbau</trd>
+      <trd lng="en">stilt house</trd>
+      <trd lng="fr">palafitte</trd>
+      <trd lng="id">rumah panggung</trd>
+      <trd lng="pl">domek z cegieł</trd>
+      <trd lng="ru">свайное жилище</trd>
+    </drv>
+    <drv mrk="dom.panel0o">
+      <kap>panel<tld/>o</kap>
+      <snc mrk="dom.panel0o.ARKI">
+        <uzo tip="fak">ARKI</uzo>
+        <dif>
+      Longa, pluretaĝa domo entenanta multajn vicojn
+      de loĝejoj ordinare alireblaj per
+      sinsekvaj enirejoj:
+      <ekz>
+        ni serĉis nian studentan hejmon, kiu estis inter
+        multaj panel<tld/>oj dekomence nevidebla
+        <fnt>
+              <aut>J. Rada</aut>
+              <vrk>Miaj impresoj el Vilno</vrk>
+              <lok>
+                <url ref="http://members.chello.cz/malovec/Start305.htm">
+          Starto, 2005:3 (216)</url>
+              </lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">панэльны будынак</trd>
+      <trd lng="fr">barre d'immeuble</trd>
+      <trd lng="pl">dom panelowy</trd>
+      <trdgrp lng="de">
+        <trd>Wohnblock</trd>,
+    <trd>Mietskaserne</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>rumah susun</trd>,
+    <trd>rusun</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.rul0o">
+      <kap>rul<tld/>o</kap>
+      <snc mrk="dom.rul0o.AUT">
+        <uzo tip="fak">AUT</uzo>
+        <uzo tip="fak">TRA</uzo>
+        <dif>
+      Radhava veturilo ene aranĝita por loĝo, movata per
+      tirbesto aŭ aŭto:
+      <ekz>
+        certe vi aŭdis iel pri la vojaĝo de juna paro tra
+        Eŭropo per simpla rul<tld/>o tirata de ĉevalo
+        <fnt>
+              <aut>amikeca reto</aut>, <vrk>al niaj nederlandaj
+        samideanoj</vrk>, <lok>soc.culture.esperanto,
+        1997-12-20</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="auxt.logx0o.AUT">loĝaŭto</ref>
+        </refgrp>
+      </snc>
+      <trd lng="es">caravana</trd>
+      <trd lng="fr">caravane<klr tip="amb"> (véhicule)</klr>
+      </trd>
+      <trd lng="he">קָרוֹן</trd>
+      <trd lng="id">karavan</trd>
+      <trd lng="ja">トレーラーハウス</trd>
+      <trd lng="tr">karavan</trd>
+      <trd lng="zh">房車 <pr>fángchē</pr>
+      </trd>
+      <trdgrp lng="be">
+        <trd>дом на колах</trd>,
+    <trd>трэйлер <klr>(жылы)</klr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="ca">
+        <trd>caravana</trd>,
+    <trd>rulot</trd>
+      </trdgrp>
+      <trdgrp lng="cs">
+        <trd>maringotka</trd>,
+    <trd>obytný přívěs</trd>
+      </trdgrp>
+      <trdgrp lng="de">
+        <trd>Wohnwagen</trd>,
+    <trd>Caravan</trd>
+      </trdgrp>
+      <trdgrp lng="en">
+        <trd>mobile home</trd>,
+    <trd>trailer house</trd>
+      </trdgrp>
+      <trdgrp lng="nl">
+        <trd>caravan</trd>,
+    <trd>sleurhut</trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>kampobus</trd>,
+    <trd>karawaning</trd>,
+    <trd>przyczepa kempingowa</trd>,
+    <trd>barakowóz</trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>пассажирский
+<ind>автоприцеп</ind>
+        </trd>,
+    <trd>жилой
+<ind>автофургон</ind>
+        </trd>,
+    <trd>трейлер</trd>
+      </trdgrp>
+      <trdgrp lng="sk">
+        <trd>maringotka</trd>,
+    <trd>obytný príves</trd>
+      </trdgrp>
+      <trdgrp lng="uk">
+        <trd>житловий
+    автофурґон</trd>,
+    <trd>пересувний
+    будиночок</trd>,
+    <trd>будиночок на
+    колесах</trd>,
+    <trd>караванінг</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.somer0o">
+      <kap>somer<tld/>o</kap>
+      <snc mrk="dom.somer0o.ARKI">
+        <uzo tip="fak">ARKI</uzo>
+        <dif>
+      Eksterurba privata <ref tip="super" cel="dom.0o.konstruajxo">domo</ref>, por pli agrabla
+      somera loĝado:
+      <ekz>
+        la roma imperiestro Klaŭdio havis en Pompejo
+        somer<tld/>on
+        <fnt>
+              <bib>IntArkeol</bib>, <lok>p. 24a</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+        <refgrp tip="vid">
+          <ref cel="cxaled.0o">ĉaledo</ref>,
+      <ref cel="dacx.0o">daĉo</ref>
+        </refgrp>
+      </snc>
+      <trd lng="br">ti-hañv</trd>
+      <trd lng="de">Sommerhaus</trd>
+      <trd lng="en">summer house</trd>
+      <trd lng="es">casa de verano</trd>
+      <trd lng="he">בית קיץ</trd>
+      <trd lng="id">rumah musim panas</trd>
+      <trd lng="nl">zomerhuisje</trd>
+      <trd lng="sv">sommarstuga</trd>
+      <trd lng="tr">kır evi</trd>
+      <trdgrp lng="be">
+        <trd>дача</trd>,
+    <trd>лецішча</trd>
+      </trdgrp>
+      <trdgrp lng="ca">
+        <trd>casa d'estiueig</trd>,
+    <trd>casa d'estiu</trd>
+      </trdgrp>
+      <trdgrp lng="cs">
+        <trd>dům pro letní pobyt</trd>,
+    <trd>letní sídlo</trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>maison de campagne</trd>,
+    <trd>résidence secondaire</trd>
+      </trdgrp>
+      <trdgrp lng="ja">
+        <trd>別荘  <pr>べっそう</pr>
+        </trd>,
+    <trd>サマーハウス</trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>domek kempingowy</trd>,
+    <trd>domek weekendowy</trd>,
+    <trd>domek letni</trd>,
+    <trd>letniak</trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>летний
+<ind>домик</ind>
+        </trd>,
+    <trd>дача</trd>,
+    <trd>вилла</trd>
+      </trdgrp>
+      <trdgrp lng="sk">
+        <trd>chalupa</trd>,
+    <trd>chata</trd>
+      </trdgrp>
+      <trdgrp lng="uk">
+        <trd>дача</trd>,
+    <trd>літній будиночок</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.staci0o">
+      <kap>
+        <ofc>*</ofc>staci<tld/>o</kap>
+      <snc mrk="dom.staci0o.ARKI">
+        <uzo tip="fak">ARKI</uzo>
+        <uzo tip="fak">FER</uzo>
+        <dif>
+          <ref tip="super" cel="konstr.0ajxo">Konstruaĵo</ref>
+      por halto de vagonaroj, eliĝado kaj eniĝado de
+      pasaĝeroj aŭ komercaĵoj:
+      <ekz>
+        la vagonaro brue venis al la <klr>[…]</klr> staci<tld/>o
+        <fnt>
+              <bib>FK</bib>, <lok>4, rakontoj, Arturo, (rakonto de V.
+        Devjatnin), 2</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">вакзал</trd>
+      <trd lng="bg">гара</trd>
+      <trd lng="ca">estació</trd>
+      <trd lng="de">Bahnhof</trd>
+      <trd lng="es">estación</trd>
+      <trd lng="he">תַחֲנָה</trd>
+      <trd lng="hu">állomásépület</trd>
+      <trd lng="id">stasiun</trd>
+      <trd lng="ja">駅舎  <pr>えきしゃ</pr>
+      </trd>
+      <trd lng="nl">stationsgebouw</trd>
+      <trd lng="oc">gara</trd>
+      <trd lng="ru">вокзал</trd>
+      <trd lng="uk">на вокзалі</trd>
+      <trd lng="vo">stejen</trd>
+      <trd lng="zh">駐地 <pr>zhùdì</pr>
+      </trd>
+      <trdgrp lng="br">
+        <trd>porzh-houarn</trd>,
+    <trd>ti-gar</trd>
+      </trdgrp>
+      <trdgrp lng="cs">
+        <trd>nádraží</trd>,
+    <trd>staniční dům</trd>
+      </trdgrp>
+      <trdgrp lng="en">
+        <trd>terminal</trd>, <trd>station</trd>, <trd>depot</trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>gare</trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>stacja</trd>,
+    <trd>dworzec</trd>
+      </trdgrp>
+      <trdgrp lng="ro">
+        <trd>stație feroviară</trd>,
+    <trd>gară</trd>
+      </trdgrp>
+      <trdgrp lng="sk">
+        <trd>stanica</trd>,
+    <trd>staničná budova</trd>
+      </trdgrp>
+      <trdgrp lng="sv">
+        <trd>station</trd>,
+    <trd>stationshus</trd>
+      </trdgrp>
+      <trdgrp lng="tr">
+        <trd>istasyon</trd>,
+    <trd>gar</trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.urbo0o">
+      <kap>urbo<tld/>o</kap>
+      <snc mrk="dom.urbo0o.ARKI">
+        <uzo tip="fak">ARKI</uzo>
+        <uzo tip="fak">POL</uzo>
+        <dif>
+          <ref tip="super" cel="konstr.0ajxo">Konstruaĵo</ref>
+      funkcianta kiel ĉefoficejo kaj solenejo de urba administro:
+      <ekz>
+        la mikskolora blazono sur la malnova urbo<tld/>o
+        <fnt>
+              <bib>Fab1</bib>, <lok>kupra porko</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">ратуша</trd>
+      <trd lng="bg">кметство</trd>
+      <trd lng="br">ti-kêr</trd>
+      <trd lng="cs">radnice <klr>(budova)</klr>
+      </trd>
+      <trd lng="de">Rathaus</trd>
+      <trd lng="es">ayuntamiento</trd>
+      <trd lng="he">בית העירייה</trd>
+      <trd lng="hu">városháza</trd>
+      <trd lng="id">balai kota</trd>
+      <trd lng="nl">stadhuis</trd>
+      <trd lng="oc">comuna, ostal comunal</trd>
+      <trd lng="pl">ratusz</trd>
+      <trd lng="ro">primărie</trd>
+      <trd lng="sk">radnica</trd>
+      <trd lng="sv">stadshus</trd>
+      <trdgrp lng="ca">
+        <trd>ajuntament</trd>,
+    <trd>casa consistorial</trd>
+      </trdgrp>
+      <trdgrp lng="en">
+        <trd>town hall</trd>,
+    <trd>city hall</trd>
+      </trdgrp>
+      <trdgrp lng="fr">
+        <trd>hôtel de ville</trd>,
+    <trd>mairie</trd>
+      </trdgrp>
+      <trdgrp lng="ja">
+        <trd>市役所  <pr>しやくしょ</pr>
+        </trd>,
+    <trd>町役場  <pr>まちやくば</pr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>городская
+управа</trd>,
+    <trd>ратуша</trd>,
+    <trd>мэрия<klr tip="amb"> (дом)
+    </klr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="tr">
+        <trd>belediye</trd>,
+    <trd>belediye binası</trd>
+      </trdgrp>
+      <trdgrp lng="uk">
+        <trd>ратуша</trd>,
+    <trd>міська дума</trd>,
+    <trd>мерія</trd>,
+    <trd>муніципалітет</trd>,
+    <trd>міська рада
+    (будинок)</trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>社区会堂 <pr>shèqūkuàitáng</pr>
+        </trd>,
+    <trd>市政厅 <pr>shìzhèngtīng</pr>
+        </trd>,
+    <trd>市政大厅 <pr>shìzhèngdàtīng</pr>
+        </trd>,
+    <trd>社区会堂 <pr>shèqūhuìtáng</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+    <drv mrk="dom.vic0o">
+      <kap>
+    vic<tld/>o
+  </kap>
+      <snc mrk="dom.vic0o.ARKI">
+        <uzo tip="fak">ARKI</uzo>
+        <dif>
+      Loĝ<ref tip="super" cel="dom.0o.konstruajxo">domo<sncref/>
+          </ref>
+      ordinare unufamilia,
+      konstruita sammodele kun najbaraj, staranta vice apud ili:
+      <ekz>
+        la geonkloj loĝis en vic<tld/>o iom sude de la kvartalcentro
+        <fnt>
+              <aut>S. Johanson</aut>
+              <vrk>Ne eblas aplaŭdi unumane</vrk>
+              <lok>2019</lok>
+            </fnt>.
+      </ekz>
+        </dif>
+      </snc>
+      <trd lng="be">дом у шараговай
+  забудове</trd>
+      <trd lng="de">Reihenhaus</trd>
+      <trd lng="fr">maison en bande</trd>
+      <trdgrp lng="ca">
+        <trd>casa aparellada</trd>,
+    <trd>casa bessona</trd>
+      </trdgrp>
+      <trdgrp lng="id">
+        <trd>rumah sambung</trd>,
+    <trd>rumah teras</trd>,
+    <trd>rumah bandar</trd>
+      </trdgrp>
+      <trdgrp lng="pl">
+        <trd>dom szeregowy</trd>,
+    <trd>szeregowiec <klr>(dom)</klr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="zh">
+        <trd>排屋 <pr>páiwū</pr>
+        </trd>,
+    <trd>连房 <pr>liánfáng</pr>
+        </trd>
+      </trdgrp>
+    </drv>
+  </art>
+</vortaro>
+

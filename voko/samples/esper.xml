@@ -1,0 +1,937 @@
+<?xml version="1.0"?>
+<!DOCTYPE vortaro SYSTEM "../dtd/vokoxml.dtd">
+<vortaro>
+<art mrk="$Id: esper.xml,v 1.127 2026/09/06 22:00:21 revo Exp $">
+<kap>
+  <ofc>*</ofc>
+  <rad>esper</rad>/i <fnt><bib>UV</bib></fnt>
+</kap>
+<drv mrk="esper.0i">
+  <kap><ofc>*</ofc><tld/>i</kap>
+  <gra><vspec>x</vspec></gra>
+  <snc mrk="esper.0i.KOMUNE">
+    <dif>
+      <ref tip="super" cel="kred.0i">Kredi</ref>, ke tio, kion oni deziras, reali&gcirc;os:
+      <ekz>
+        vidi vian viza&gcirc;on mi ne <tld/>is, kaj jen Dio vidigis al mi e&ccirc; vian idaron
+        <fnt>
+          <bib>MT</bib>
+          <lok>Genezo 48:11</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <nom>Saul</nom> <tld/>is faligi Davidon per la manoj de la Fili&scirc;toj
+        <fnt>
+          <bib>MT</bib>
+          <lok>I. Samuel 18:25</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        mi <tld/>is lumon, sed venis mallumo
+        <fnt>
+          <bib>MT</bib>
+          <lok>Ijob 30:26</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        ni <tld/>is en Kristo
+        <fnt>
+          <bib>NT</bib>
+          <lok>I. Korintanoj 15:19</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <klr>[ili]</klr> faris tiun komplezon <klr>[&#8230;]</klr> ne kiel ni <tld/>is
+        <fnt>
+          <bib>NT</bib>
+          <lok>II. Korintanoj 8:5</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        mi &ccirc;iam <tld/>is, ke la knabo iam povos helpi al mi
+        <fnt>
+          <bib>Fab4</bib>
+          <lok>Anneto</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        &ccirc;i tie, kie li <tld/>is forgesi &scirc;in, &gcirc;uste &ccirc;i tie &scirc;i staris tute vivanta anta&ubreve;
+        lia animo
+        <fnt>
+          <bib>Fab3</bib>
+          <lok>Sub la saliko</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        neniam <tld/>ita amo, kiu subite estis sentigita al &scirc;i
+        <fnt>
+          <bib>Fab4</bib>
+          <lok>Knabino, kiu pa&scirc;is sur panon</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <klr>[li]</klr> <tld/>is nin akcepti en Kembri&gcirc;o
+        <fnt>
+          <bib>Paroloj</bib>
+          <vrk>Parolado anta&ubreve; la Tria Kongreso Esperantista en Cambridge en la 12a de a&ubreve;gusto
+          1907</vrk>
+        </fnt>;
+      </ekz>
+      <ekz>
+        ne atendita, ne <tld/>ita ofte venas subite
+        <fnt>
+          <bib>PrV</bib>
+        </fnt>;
+      </ekz>
+      <ekz>
+        mi panon ne <tld/>is, subite kuko aperis
+        <fnt>
+          <bib>PrV</bib>
+        </fnt>.
+      </ekz>
+    </dif>
+    <refgrp tip="vid">
+      <ref cel="atend.0i">atendi</ref>,
+      <ref cel="vid.antaux0i">anta&ubreve;vidi</ref>,
+      <ref cel="dezir.0i">deziri</ref>,
+      <ref cel="fid.0i">fidi</ref>,
+      <ref cel="sopir.0i">sopiri</ref>.
+    </refgrp>
+  </snc>
+  <trd lng="af">hoop</trd>
+  <trd lng="am">&#4720;&#4661;&#4939;</trd>
+  <trd lng="ar">&a_n;&a_A_hamza_sure;&a_m;&a_l;</trd>
+  <trd lng="az">&uuml;mid</trd>
+  <trd lng="be">&c_s;&c_p;&c_a;&c_d;&c_z;&c_ja;&c_v;&c_a;&c_c;&c_c;&c_a;</trd>
+  <trd lng="bn">&#2438;&#2486;&#2494;</trd>
+  <trd lng="bs">nadam se da</trd>
+  <trd lng="ca">esperar<klr tip="amb"> (tenir esperan&ccedil;a)</klr></trd>
+  <trd lng="co">speru</trd>
+  <trdgrp lng="cs">
+    <trd>doufat</trd>,
+    <trd>m&iacute;t nad&ecaron;ji</trd>,
+    <trd>o&ccaron;ek&aacute;vat</trd>
+  </trdgrp>
+  <trd lng="cy">gobeithio</trd>
+  <trd lng="da">h&aring;ber</trd>
+  <trd lng="de">hoffen</trd>
+  <trd lng="en">hope</trd>
+  <trdgrp lng="es">
+    <trd>esperar</trd>,
+    <trd>tener esperanza</trd>
+  </trdgrp>
+  <trd lng="et">loodan</trd>
+  <trd lng="eu">espero</trd>
+  <trd lng="fr">esp&eacute;rer</trd>
+  <trd lng="fy">hope</trd>
+  <trd lng="ga">t&aacute; s&uacute;il</trd>
+  <trd lng="gd">d&ograve;chas</trd>
+  <trd lng="gl">esperanza</trd>
+  <trd lng="gu">&#2694;&#2742;&#2750;</trd>
+  <trd lng="ha">fata</trd>
+  <trd lng="hi">&#2310;&#2358;&#2366;</trd>
+  <trd lng="hmn">cia siab</trd>
+  <trd lng="hr">nadam</trd>
+  <trd lng="ht">espere</trd>
+  <trdgrp lng="hu">
+    <trd>rem&eacute;l</trd>,
+    <trd>bizakodik</trd>
+  </trdgrp>
+  <trd lng="hy">&#1392;&#1400;&#1410;&#1405;&#1400;&#1406;</trd>
+  <trdgrp lng="id">
+    <trd>ber<ind>harap</ind></trd>,
+    <trd>meng<ind>harap</ind>kan</trd>
+  </trdgrp>
+  <trd lng="ig">nwere olileanya</trd>
+  <trd lng="is">vona</trd>
+  <trd lng="ja">&#24076;&#26395; <pr>&#12365;&#12412;&#12358;</pr></trd>
+  <trd lng="jv">mugi</trd>
+  <trd lng="ka">&#4312;&#4315;&#4308;&#4307;&#4312;
+  &#4315;&#4304;&#4325;&#4309;&#4321;,</trd>
+  <trd lng="kk">&#1199;&c_m;&c_ib;&c_t;</trd>
+  <trd lng="km">&#6047;&#6020;&#6098;&#6019;&#6073;&#6040;</trd>
+  <trd
+  lng="kn">&#3245;&#3262;&#3253;&#3263;&#3256;&#3265;&#3236;&#3277;&#3236;&#3271;&#3253;&#3270;</trd>
+  <trd lng="ko">&#44592;&#45824;</trd>
+  <trd lng="ku">h&ecirc;v&icirc;</trd>
+  <trd lng="ky">&#1199;&c_m;&#1199;&c_t;</trd>
+  <trd lng="lat">spero</trd>
+  <trd lng="lo">&#3755;&#3751;&#3761;&#3719;&#3751;&#3784;&#3762;</trd>
+  <trd lng="lt">tikiuosi</trd>
+  <trd lng="lv">cer&imacron;ba</trd>
+  <trd lng="mg">manantena</trd>
+  <trd lng="mi">te ti&#8217;aturi nei</trd>
+  <trd lng="mk">&c_s;&c_je; &c_n;&c_a;&c_d;&c_je;&c_v;&c_a;&c_m;</trd>
+  <trd lng="ml">&#3370;&#3405;&#3376;&#3364;&#3405;&#3375;&#3390;&#3382;</trd>
+  <trd lng="mn">&c_g;&c_e;&c_d;&c_e;&c_g;&c_t; &c_n;&c_a;&c_j;&c_d;&c_a;&c_zh;
+  &c_b;&c_a;&c_j;&c_n;&c_a;</trd>
+  <trd lng="mr">&#2310;&#2358;&#2366; &#2310;&#2361;&#2375;</trd>
+  <trd lng="ms">berharap</trd>
+  <trd lng="mt">tama</trd>
+  <trd lng="my">&#4121;&#4155;&#4158;&#4145;&#4140;&#4154;&#4124;&#4100;&#4151;&#4154;&#4097;&#4155;&#4096;&#4154;</trd>
+  <trd lng="ne">&#2310;&#2358;&#2366;</trd>
+  <trd lng="nl">hopen</trd>
+  <trd lng="ny">ndikuyembekeza</trd>
+  <trd lng="pa">&#2566;&#2616; &#2617;&#2632;</trd>
+  <trdgrp lng="pl">
+    <trd>mie&cacute; <ind>nadziej&eogonek;</ind></trd>,
+    <trd>spodziewa&cacute; si&eogonek;</trd>
+  </trdgrp>
+  <trd lng="ps">&a_h;&a_y;&a_l;&a_h;</trd>
+  <trdgrp lng="pt">
+    <trd>esperar</trd>,
+    <trd>ter <ind>esperan&ccedil;a</ind> de</trd>
+  </trdgrp>
+  <trdgrp lng="ru">
+    <trd>&c_n;&c_a;&c_d;&c_je;&c_ja;&c_t;&c_mol;&c_s;&c_ja;</trd>,
+    <trd>&c_u;&c_p;&c_o;&c_v;&c_a;&c_t;&c_mol;</trd>
+  </trdgrp>
+  <trd lng="rw">ibyiringiro</trd>
+  <trd lng="sd">&a_A;&a_m;&a_y;&a_d;</trd>
+  <trd
+  lng="si">&#3510;&#3517;&#3535;&#3508;&#3548;&#3515;&#3548;&#3501;&#3530;&#3501;&#3540;&#3520;</trd>
+  <trdgrp lng="sk">
+    <trd>d&uacute;fa&tcaron;</trd>,
+    <trd>o&ccaron;ak&aacute;va&tcaron;</trd>
+  </trdgrp>
+  <trd lng="sl">upam,</trd>
+  <trd lng="sm">faamoemoe</trd>
+  <trd lng="sn">tarisiro</trd>
+  <trd lng="so">rajeyneynaa</trd>
+  <trd lng="sq">shpresoj</trd>
+  <trd lng="st">le t&scaron;epo ea</trd>
+  <trd lng="su">harepan</trd>
+  <trd lng="sw">matumaini</trd>
+  <trd lng="ta">&#2984;&#2990;&#3021;&#2986;&#3007;&#2965;&#3021;&#2965;&#3016;</trd>
+  <trd
+  lng="te">&#3078;&#3126;&#3135;&#3128;&#3149;&#3108;&#3137;&#3112;&#3149;&#3112;&#3134;&#3118;&#3137;</trd>
+  <trd lng="tg">&c_u;&c_m;&c_je;&c_d;</trd>
+  <trd lng="th">&#3627;&#3623;&#3633;&#3591;&#3623;&#3656;&#3634;</trd>
+  <trd lng="tl">umaasa</trd>
+  <trd lng="tt">&#1257;&c_m;&c_je;&c_t;</trd>
+  <trd lng="uk">&c_s;&c_p;&c_o;&c_d;&c_ib;&c_v;&c_a;&c_t;&c_i;&c_s;&c_ja;</trd>
+  <trd lng="ur">&a_A;&a_m;&f_y;&a_d;</trd>
+  <trd lng="uz">umid</trd>
+  <trd lng="vi">hy v&#7885;ng</trd>
+  <trd lng="xh">ithemba</trd>
+  <trd lng="yi">&he;&alef;&#1464;&pe;&ayin;&nun;&vav;&nun;&#8503;</trd>
+  <trd lng="yo">lero</trd>
+  <trdgrp lng="zh">
+    <trd>&#24076;&#26395;</trd>
+  </trdgrp>
+  <trd lng="zu">ngethemba</trd>
+</drv>
+
+<drv mrk="esper.0o">
+  <kap><tld/>o</kap>
+  <snc mrk="esper.0o.ado">
+    <dif>
+      Ago <tld/>i:
+      <ekz>
+        meti sian <tld/>on sur la Eternulo
+        <fnt><bib>MT</bib>, <lok>&Psa; 40:4</lok></fnt>;
+      </ekz>
+      <ekz>
+        mi havas ankora&ubreve; <tld/>on
+        <fnt>
+          <bib>MT</bib>
+          <lok>Rut 1:12</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        mi perdis la <tld/>on
+        <fnt><bib>MT</bib>, <lok>&Jes; 57:10</lok></fnt>;
+      </ekz>
+      <ekz>
+        <tld/>o logas, <tld/>o mensogas
+        <fnt><bib>PrV</bib></fnt>;
+      </ekz>
+      <ekz>
+        de atendo kaj <tld/>o pereis multaj sur la tero
+        <fnt>
+          <bib>PrV</bib>
+        </fnt>;
+      </ekz>
+      <ekz>
+        <tld/>o panon ne donas
+        <fnt><bib>PrV</bib></fnt>.
+      </ekz>
+    </dif>
+  </snc>
+  <snc mrk="esper.0o.sento">
+    <dif>
+      Io, kion oni esperas:
+      <ekz>
+        mi ne povas doni al vi e&ccirc; la plej malgrandan <tld/>on ricevi lokon kune kun la
+        infano
+        <fnt>
+          <bib>Marta</bib>
+        </fnt>;
+      </ekz>
+      <ekz>
+        li multe parolis <klr>[&#8230;]</klr> pri detruitaj <tld/>oj
+        <fnt>
+          <bib>Rabistoj</bib>
+          <lok>Akto Dua</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        montri <klr>[&#8230;]</klr> sian plej vivan simpation <klr>[&#8230;]</klr> al via celo kaj
+        <tld/>oj
+        <fnt>
+          <bib>Paroloj</bib>
+          <vrk>Parolado anta&ubreve; la Kvina Kongreso Esperantista en Barcelona en la 6a de septembro
+          1909</vrk>
+        </fnt>;
+      </ekz>
+      <ekz>
+        ni havas plenan <tld/>on, ke post nia nuna kongreso <klr>[&#8230;]</klr> nia afero &ccirc;i
+        tie ekfloros ne malpli potence
+        <fnt>
+          <bib>Paroloj</bib>
+          <vrk>Parolado anta&ubreve; la Kvara Kongreso Esperantista en Dresden en la 17a de a&ubreve;gusto
+          1908</vrk>
+        </fnt>.
+      </ekz>
+    </dif>
+  </snc>
+  <snc mrk="esper.0o.priesperajxo">
+    <dif>
+      Persono a&ubreve; afero, pri kiu oni multe <tld/>as:
+      <ekz>
+        la sola filo, la <ref cel="gxoj.0o.kauxzo">&gcirc;ojo</ref>
+        de la gepatroj kaj ilia <tld/>o por la estonteco
+        <fnt>
+          <bib>Fab4</bib>
+          <lok>Infano en la tombo</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+  </snc>
+  <trdgrp lng="be">
+    <trd>&c_n;&c_a;&c_d;&c_z;&c_je;&c_ja;</trd>,
+    <trd>&c_s;&c_p;&c_a;&c_d;&c_z;&c_ja;&c_v;&c_a;&c_n;&c_mol;&c_n;&c_je;</trd>
+  </trdgrp>
+  <trd lng="bo">&t_ra;&t_drengbu;&t_tsheg;&t_ba;&t_tsheg;</trd>
+  <trd lng="ca">esperan&ccedil;a</trd>
+  <trdgrp lng="cs">
+    <trd>nad&ecaron;je</trd>,
+    <trd>nad&ecaron;je</trd>
+  </trdgrp>
+  <trd lng="de">Hoffnung</trd>
+  <trd lng="es">esperanza</trd>
+  <trd lng="fr">espoir</trd>
+  <trd lng="he">&tav;&qof;&vav;&vav;&he;</trd>
+  <trd lng="hu">rem&eacute;ny</trd>
+  <trd lng="id"><ind>harap</ind>an</trd>
+  <trd lng="ils" kod="M539x553S2ff00482x483S11a10524x506S11a19491x522S26a20509x539"></trd>
+  <trdgrp lng="ja">
+    <trd>&#24076;&#26395;  <pr>&#12365;&#12412;&#12358;</pr></trd>,
+    <trd>&#26399;&#24453;  <pr>&#12365;&#12383;&#12356;</pr></trd>
+  </trdgrp>
+  <trd lng="nl">hoop</trd>
+  <trd lng="pl">nadzieja</trd>
+  <trd lng="ru">&c_n;&c_a;&c_d;&c_je;&c_zh;&c_d;&c_a;</trd>
+  <trd lng="sgn"
+  kod="M521x580S2ff00482x483S36d00479x525S11a10499x536S11a18483x536S20500494x569">r@38*</trd>
+  <trdgrp lng="sk">
+    <trd>n&aacute;dej</trd>,
+    <trd>o&ccaron;ak&aacute;vanie</trd>,
+    <trd>&uacute;fnos&tcaron;</trd>
+  </trdgrp>
+  <trdgrp lng="uk">
+    <trd>&c_n;&c_a;&c_d;&c_ib;&c_ja;</trd>,
+    <trd>&c_s;&c_p;&c_o;&c_d;&c_ib;&c_v;&c_a;&c_n;&c_n;&c_ja;</trd>
+  </trdgrp>
+  <trdgrp lng="zh">
+    <trd>&#23492;&#20104;&#21402;&#26395;&#30340;&#20154;
+    <pr>j&igrave;y&uacute;h&ograve;uw&agrave;ngder&eacute;n</pr></trd>,
+    <trd>&#26399;&#26395; <pr>q&imacron;w&agrave;ng</pr></trd>,
+    <trd>&#40140;&#22836;&#20799; <pr>&aacute;ot&oacute;ur</pr></trd>,
+    <trd>&#25351;&#26395; <pr>zh&#464;w&agrave;ng</pr></trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="esper.0eble">
+  <kap><tld/>eble</kap>
+  <snc mrk="esper.0eble.ARG">
+    <dif>
+      La&ubreve; tio, kion oni povas <tld/>i:
+      <ekz>
+        balda&ubreve; <tld/>eble venos iu a&ubreve; alia
+        <fnt>
+          <bib>Fab1</bib>
+          <lok>Floroj de la malgranda Ida</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        Dio <tld/>eble anka&ubreve; por mia koro donos konsilon
+        <fnt>
+          <bib>Fab3</bib>
+          <lok>Ib kaj malgranda kristino</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        ne estas <tld/>eble, ke la pordo de favorkoreco malfermi&gcirc;os por &scirc;i
+        <fnt>
+          <bib>Fab4</bib>
+          <lok>Knabino, kiu pa&scirc;is sur panon</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        &gcirc;i estas la unua kaj <tld/>eble anka&ubreve; la lasta fojo <klr>[&#8230;]</klr>
+        <fnt>
+          <bib>Paroloj</bib>
+          <vrk>Parolado anta&ubreve; la Kvara Kongreso Esperantista en Dresden en la 17a de a&ubreve;gusto
+          1908</vrk>
+        </fnt>;
+      </ekz>
+      <ekz>
+        vi <tld/>eble faros al mi la honoron esti gasto de mia domo
+        <fnt>
+          <bib>BdV</bib>
+        </fnt>.
+      </ekz>
+    </dif>
+  </snc>
+  <trdgrp lng="be">
+    <trd>&c_m;&c_o;&c_zh;&c_n;&c_a;
+    <ind>&c_s;&c_p;&c_a;&c_d;&c_z;&c_ja;&c_v;&c_a;&c_c;&c_c;&c_a;</ind></trd>,
+    <trd>&c_m;&c_a;&c_g;&c_ch;&c_y;&c_m;&c_a;</trd>
+  </trdgrp>
+  <trdgrp lng="ca">
+    <trd>espero<klr tip="amb"> (espere, esper, esperi)</klr></trd>,
+    <trd>esperem</trd>
+  </trdgrp>
+  <trd lng="cs">asi <klr>(snad)</klr></trd>
+  <trd lng="de">hoffentlich</trd>
+  <trd lng="es">esperable</trd>
+  <trd lng="fr">esp&eacute;rons que...</trd>
+  <trd lng="he">&bet;&tav;&qof;&vav;&vav;&he;</trd>
+  <trd lng="hu">rem&eacute;lhet&odblac;en</trd>
+  <trdgrp lng="id">
+    <trd>mudah-mudahan</trd>,
+    <trd>semoga</trd>
+  </trdgrp>
+  <trdgrp lng="ja">
+    <trd>&#26395;&#12416;&#12425;&#12367;&#12399;  <pr>&#12398;&#12382;&#12416;&#12425;&#12367;&#12399;</pr></trd>,
+    <trd>&#12383;&#12406;&#12435;</trd>
+  </trdgrp>
+  <trd lng="nl">hopelijk</trd>
+  <trdgrp lng="pl">
+    <trd>przypuszczalnie</trd>,
+    <trd>prawdopodobnie</trd>
+  </trdgrp>
+  <trdgrp lng="ru">
+    <trd>&c_m;&c_o;&c_zh;&c_n;&c_o; &c_n;&c_a;&c_d;&c_je;&c_ja;&c_t;&c_mol;&c_s;&c_ja;</trd>,
+    <trd>&c_v;&c_o;&c_z;&c_m;&c_o;&c_zh;&c_n;&c_o;</trd>
+  </trdgrp>
+  <trd lng="sk">asi</trd>
+  <trdgrp lng="uk">
+    <trd>&c_m;&c_o;&c_zh;&c_l;&c_i;&c_v;&c_o;</trd>,
+    <trd>&c_m;&c_o;&c_zh;&c_n;&c_a; &c_s;&c_p;&c_o;&c_d;&c_ib;&c_v;&c_a;&c_t;&c_i;&c_s;&c_ja;</trd>
+  </trdgrp>
+  <trd lng="zh">&#20294;&#24895; <pr>d&agrave;nyu&agrave;n</pr></trd>
+</drv>
+
+<drv mrk="esper.0iga">
+  <kap><tld/>iga</kap>
+  <snc mrk="esper.0iga.KOMUNE">
+    <dif>
+      Donanta <tld/>ojn, promesplena, bona&ubreve;gura:
+      <ekz>
+        <klr>[&scirc;iaj]</klr> okuloj <klr>[&#8230;]</klr> anta&ubreve; momento esprimis <tld/>igan
+        meditadon
+        <fnt>
+          <bib>Marta</bib>
+        </fnt>;
+      </ekz>
+      <ekz>
+        komence de januaro okazis <tld/>iga evento
+        <fnt>
+       <aut>Zofia Banet-Fornalowa/pg</aut>
+          <vrk><url ref="&Monato;/2000/006882.php">Kiam orkestro fari&gcirc;as orkesto</url></vrk>
+          <bib>Monato</bib>
+          <lok>2000/05, p. 12</lok>
+        </fnt>.
+      </ekz>
+      <ekz>
+        libera programaro estas nova kaj <tld/>iga fenomeno
+        <fnt>
+          <aut>D. E. Rogers</aut>
+          <vrk><url ref="&Monato;/2004/008269.html">Libera programaro: nova rimedo
+          komerci</url></vrk>
+          <bib>Monato</bib>
+          <lok>2004/04, p. 12</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        mediprotekta industrio havas <tld/>igan estonton
+        <fnt>
+          <aut>MU Binghua</aut>
+            <vrk><url ref="&Monato;/2001/007256.php">Mediprotekta industrio havas esperigan
+            estonton</url></vrk>
+            <bib>Monato</bib>
+            <lok>2001/02, p. 10</lok>
+          </fnt>.
+      </ekz>
+    </dif>
+  </snc>
+  <trd lng="be">&c_a;&c_b;&c_n;&c_a;&c_d;&c_z;&c_je;&c_j;&c_l;&c_ib;&c_v;&c_y;</trd>
+  <trd lng="ca">esperan&ccedil;ador</trd>
+  <trdgrp lng="cs">
+    <trd>nad&ecaron;jn&yacute;</trd>,
+    <trd>povzbudiv&yacute;</trd>
+  </trdgrp>
+  <trdgrp lng="de">
+    <trd>hoffnungsvoll</trd>,
+    <trd>verhei&szlig;end</trd>,
+    <trd>vielversprechend</trd>
+  </trdgrp>
+  <trdgrp lng="fr">
+    <trd>bon<klr tip="ind"> (prometteur)</klr></trd>,
+    <trd>prometteur</trd></trdgrp>
+  <trd lng="he">&mem;&bet;&tet;&yod;&het;</trd>
+  <trdgrp lng="hu">
+    <trd>rem&eacute;nykelt&odblac;</trd>,
+    <trd>b&iacute;ztat&oacute;</trd>,
+    <trd>&iacute;g&eacute;retes</trd>
+  </trdgrp>
+  <trdgrp lng="ja">
+    <trd>&#24076;&#26395;&#12434;&#25345;&#12383;&#12379;&#12427;
+    <pr>&#12365;&#12412;&#12358;&#12434;&#12418;&#12383;&#12379;&#12427;</pr></trd>,
+    <trd>&#26399;&#24453;&#12373;&#12379;&#12427;  <pr>&#12365;&#12383;&#12356;&#12373;&#12379;&#12427;</pr></trd>
+  </trdgrp>
+  <trd lng="nl">hoopvol</trd>
+  <trdgrp lng="pl">
+    <trd>daj&aogonek;cy <ind>nadziej&eogonek;</ind></trd>,
+    <trd>budz&aogonek;cy <ind>nadziej&eogonek;</ind></trd>,
+    <trd>rokuj&aogonek;cy <ind>nadziej&eogonek;</ind></trd>
+  </trdgrp>
+  <trdgrp lng="ru">
+    <trd>&c_o;&c_b;&c_n;&c_a;&c_d;&c_jo;&c_zh;&c_i;&c_v;&c_a;&c_ju;&c_shch;&c_i;&c_j;</trd>,
+    <trd>&c_p;&c_o;&c_d;&c_a;&c_ju;&c_shch;&c_i;&c_j; &c_n;&c_a;&c_d;&c_je;&c_zh;&c_d;&c_u;</trd>
+  </trdgrp>
+  <trdgrp lng="sk">
+    <trd>n&aacute;dejn&yacute;</trd>,
+    <trd>povzbudiv&yacute;</trd>
+  </trdgrp>
+  <trdgrp lng="uk">
+    <trd>&c_p;&c_ib;&c_d;&c_b;&c_a;&c_d;&c_mol;&c_o;&c_r;&c_ju;&c_ju;&c_ch;&c_i;&c_j;</trd>,
+    <trd>&c_o;&c_b;&c_n;&c_a;&c_d;&c_ib;&c_j;&c_l;&c_i;&c_v;&c_i;&c_j;</trd>
+  </trdgrp>
+  <trdgrp lng="zh">
+    <trd>&#26377;&#20026; <pr>y&#466;uw&eacute;i</pr></trd>,
+    <trd>&#31077;&#29790; <pr>xi&aacute;ngru&igrave;</pr></trd>,
+    <trd>&#20805;&#28385;&#24076;&#26395; <pr>ch&omacron;ngm&#462;nx&imacron;w&agrave;ng</pr></trd>,
+    <trd>&#21487;&#20197;&#38928;&#35211; <pr>k&ecaron;y&#464;y&ugrave;ji&agrave;n</pr></trd>,
+    <trd>&#22823;&#26377;&#24076;&#26395; <pr>d&agrave;y&#466;ux&imacron;w&agrave;ng</pr></trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="esper.mal0i">
+  <kap><ofc>*</ofc>mal<tld/>i <fnt><bib>F</bib>, <lok>Universala
+  Vortaro, <url
+  ref="&AdE;/fundamento/universala_vortaro.html#av-5015">mal'esper'</url></lok></fnt></kap>
+  <gra><vspec>x</vspec></gra>
+  <snc mrk="esper.mal0i.KOMUNE">
+    <dif>
+      Tute perdi <tld/>on:
+      <ekz>
+        en Azio <klr>[&#8230;]</klr> ni ekstreme super la forto estis depremitaj, tiel, ke ni
+        forte mal<tld/>is, e&ccirc; pri la vivo
+        <fnt>
+          <bib>NT</bib>
+          <lok>II. Korintanoj 1:8</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        post sep tagoj li vidis, ke la rezultato estas nula, li mal&gcirc;ojis kaj mal<tld/>is
+        <fnt>
+          <bib>ElektFab</bib>
+          <lok>La ora birdo</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        mi mal<tld/>is ne trovinte vin
+        <fnt>
+          <bib>IK</bib>
+        </fnt>;
+      </ekz>
+      <ekz>
+        hom' mal<tld/>as, Dio aperas
+         <fnt><bib>PrV</bib></fnt>.
+      </ekz>
+    </dif>
+    <ref tip="vid" cel="pesimi1.0o">pesimismo</ref>
+  </snc>
+  <trd lng="be">&c_a;&c_b;&c_je;&c_z;&c_n;&c_a;&c_d;&c_z;&c_je;&c_j;&c_v;&c_a;&c_c;&c_c;&c_a;</trd>
+  <trdgrp lng="ca">
+    <trd>desesperar-se</trd>,
+    <trd>perdre <ind>esperan&ccedil;a</ind></trd>
+  </trdgrp>
+  <trd lng="cs">zoufat</trd>
+  <trd lng="de">verzweifeln</trd>
+  <trdgrp lng="en">
+    <trd>lose hope</trd>,
+    <trd>despair</trd>
+  </trdgrp>
+  <trdgrp lng="fr">
+    <trd>d&eacute;sesp&eacute;rer (de)<klr tip="ind"> (tr. ind.)</klr>
+    </trd>,
+    <trd>se <ind>d&eacute;sesp&eacute;rer</ind></trd></trdgrp>
+  <trd lng="he">&lamed;&he;&tav;&yod;&yod;&alef;&shin;</trd>
+  <trdgrp lng="hu">
+    <trd>k&eacute;ts&eacute;gbe esik</trd>,
+    <trd>rem&eacute;ny&eacute;t veszti</trd>
+  </trdgrp>
+  <trd lng="id">putus asa</trd>
+  <trdgrp lng="ja">
+    <trd>&#32118;&#26395;&#12377;&#12427;  <pr>&#12380;&#12388;&#12412;&#12358;&#12377;&#12427;</pr></trd>,
+    <trd>&#22833;&#26395;&#12377;&#12427;  <pr>&#12375;&#12388;&#12412;&#12358;&#12377;&#12427;</pr></trd>
+  </trdgrp>
+  <trd lng="nl">wanhopen</trd>
+  <trdgrp lng="pl">
+    <trd>rozpacza&cacute;</trd>,
+    <trd>straci&cacute; <ind>nadziej&eogonek;</ind></trd>,
+    <trd>porzuca&cacute; <klr>(wszelk&aogonek;)</klr> <ind>nadziej&eogonek;</ind></trd>
+  </trdgrp>
+  <trdgrp lng="ru">
+    <trd>&c_o;&c_t;&c_ch;&c_a;&c_ja;&c_t;&c_mol;&c_s;&c_ja;</trd>,
+    <trd>&c_p;&c_o;&c_t;&c_je;&c_r;&c_ja;&c_t;&c_mol; &c_n;&c_a;&c_d;&c_je;&c_zh;&c_d;&c_u;</trd>
+  </trdgrp>
+  <trd lng="sk">z&uacute;fa&tcaron;</trd>
+  <trd lng="zh">&#21970; <pr>t&agrave;</pr></trd>
+</drv>
+
+<drv mrk="esper.mal0o">
+  <kap>mal<tld/>o</kap>
+  <snc mrk="esper.mal0o.KOMUNE">
+    <dif>
+      La sento, la animstato de mal<tld/>anto:
+      <ekz>
+        mal<tld/>o min kaptas, kiam mi rigardas la
+        malgrasi&gcirc;intan viza&gcirc;on de mia infano
+        <fnt><bib>Marta</bib></fnt>;
+      </ekz>
+      <ekz>
+        &scirc;i havis nenion, al kio &scirc;i povus alkro&ccirc;i&gcirc;i, kaj &scirc;i falis en senfundan abismon de
+        mal<tld/>o
+        <fnt>
+          <bib>Fab4</bib>
+          <lok>Infano en la tombo</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        en la mal<tld/>o &scirc;i ku&scirc;i&gcirc;is, por eltrinki la lagon, kaj tio por homo estas ja ne
+        ebla
+        <fnt>
+          <bib>Fab3</bib>
+          <lok>Historio de unu patrino</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        tute sola tie mi frenezi&gcirc;us de mal<tld/>o
+        <fnt>
+          <bib>IK</bib>
+        </fnt>;
+      </ekz>
+      <ekz>
+        krio de mal<tld/>o
+        <fnt>
+          <aut>Charles Dickens, tr. &Z;</aut>:
+          <vrk>La batalo de l' vivo</vrk>. <lok>1891</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        lacaj de la sendanka laborado, ni kun mal<tld/>o kaj apatio lasus fali la manojn
+        <fnt>
+          <bib>EE</bib>
+        </fnt>;
+      </ekz>
+      <ekz>
+        malanta&ubreve;e mizero, anta&ubreve;e mal<tld/>o
+        <fnt>
+          <bib>PrV</bib>
+        </fnt>.
+      </ekz>
+    </dif>
+  </snc>
+  <trdgrp lng="be">
+    <trd>&c_r;&c_o;&c_s;&c_p;&c_a;&c_ch;</trd>,
+    <trd>&c_b;&c_je;&c_z;&c_n;&c_a;&c_d;&c_z;&c_je;&c_j;&c_n;&c_a;&c_s;&c_mol;&c_c;&c_mol;</trd>
+  </trdgrp>
+  <trd lng="ca">desesperaci&oacute;</trd>
+  <trdgrp lng="cs">
+    <trd>beznad&ecaron;j</trd>,
+    <trd>zoufalstv&iacute;</trd>
+  </trdgrp>
+  <trd lng="de">Verzweifelung</trd>
+  <trd lng="fr">d&eacute;sespoir</trd>
+  <trd lng="he">&yod;&alef;&vav;&shin;</trd>
+  <trd lng="id"><baz>putus asa</baz>keputusasaan</trd>
+  <trdgrp lng="ja">
+    <trd>&#32118;&#26395;  <pr>&#12380;&#12388;&#12412;&#12358;</pr></trd>,
+    <trd>&#22833;&#26395;  <pr>&#12375;&#12388;&#12412;&#12358;</pr></trd>
+  </trdgrp>
+  <trd lng="nl">wanhoop</trd>
+  <trd lng="pl">rozpacz</trd>
+  <trd lng="ru">&c_o;&c_t;&c_ch;&c_a;&c_ja;&c_n;&c_i;&c_je;</trd>
+  <trd lng="sk">z&uacute;falstvo</trd>
+  <trdgrp lng="zh">
+    <trd>&#24958;&#32085; <pr>y&ugrave;ju&eacute;</pr></trd>,
+    <trd>&#32085;&#26395; <pr>ju&eacute;w&agrave;ng</pr></trd>,
+    <trd>&#28902;&#38391; <pr>f&aacute;nm&emacron;n</pr></trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="esper.mal0a">
+  <kap>mal<tld/>a</kap>
+  <snc mrk="esper.mal0a.KOMUNE">
+    <dif>
+      Rilata al mal<tld/>o:
+      <ekz>
+        fajro de mal<tld/>aj pensoj <klr>[&#8230;]</klr> atakis &scirc;ian kapon
+        <fnt><bib>Marta</bib></fnt>;
+      </ekz>
+      <ekz>
+        &scirc;ia la&ubreve;ta, mal<tld/>a ekkrio plenigis la du &gcirc;ardenojn
+        <fnt>
+          <bib>IK</bib>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la amo ruinigas la amanton,
+        kondukas al decidoj mal<tld/>aj
+        <fnt>
+          <aut>&Scirc;ekspiro, tr. &Z;</aut>:
+          <vrk>Hamleto Re&gcirc;ido de Danujo</vrk>. <lok>2:1</lok>.
+        </fnt>;
+      </ekz>
+      <ekz>
+        la nomar&hcirc;o per mal<tld/>a movo &scirc;topis al si la orelojn
+        <fnt>
+          <bib>Far2</bib>
+          <lok>&Ccirc;apitro XVI</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+  </snc>
+  <trdgrp lng="be">
+    <trd>&c_r;&c_o;&c_s;&c_p;&c_a;&c_ch;&c_n;&c_y;</trd>,
+    <trd>&c_b;&c_je;&c_z;&c_n;&c_a;&c_d;&c_z;&c_je;&c_j;&c_n;&c_y;</trd>
+  </trdgrp>
+  <trd lng="ca">de <ind>desesperaci&oacute;</ind></trd>
+  <trdgrp lng="cs">
+    <trd>beznad&ecaron;jn&yacute;</trd>,
+    <trd>zoufal&yacute;</trd>
+  </trdgrp>
+  <trd lng="he">&nun;&vav;&#1465;&alef;&#1464;&shin;&#1473;</trd>
+  <trdgrp lng="ja">
+    <trd>&#32118;&#26395;&#30340;&#12394;  <pr>&#12380;&#12388;&#12412;&#12358;&#12390;&#12365;&#12394;</pr></trd>,
+    <trd>&#32118;&#26395;&#12375;&#12383;  <pr>&#12380;&#12388;&#12412;&#12358;&#12375;&#12383;</pr></trd>
+  </trdgrp>
+  <trd lng="pl">rozpaczliwy</trd>
+  <trdgrp lng="ru">
+    <trd>&c_b;&c_je;&c_n;&c_a;&c_d;&c_jo;&c_zh;&c_n;&c_y;&c_j;</trd>,
+    <trd>&c_o;&c_t;&c_ch;&c_a;&c_ja;&c_n;&c_n;&c_y;&c_j;</trd>
+  </trdgrp>
+  <trdgrp lng="sk">
+    <trd>bezn&aacute;dejn&yacute;</trd>,
+    <trd>z&uacute;fal&yacute;</trd>
+  </trdgrp>
+  <trdgrp lng="zh">
+    <trd>&#35201;&#27515;&#35201;&#27963; <pr>y&agrave;os&#464;y&agrave;ohu&oacute;</pr></trd>,
+    <trd>&#20129;&#21629; <pr>w&aacute;ngm&igrave;ng</pr></trd>,
+    <trd>&#25340;&#21629;&#22320; <pr>p&imacron;nm&igrave;ngde</pr></trd>
+  </trdgrp>
+</drv>
+
+<drv mrk="esper.mal0igi">
+  <kap>mal<tld/>igi,
+  <var><kap>sen<tld/>igi</kap></var></kap>
+  <gra><vspec>tr</vspec></gra>
+  <snc mrk="esper.mal0igi.KOMUNE">
+    <dif>
+      Senigi je <tld/>o:
+      <ekz>
+        mia kunparolanto parolis nur sian gepatran lingvon, kio mal<tld/>igis min a&ubreve;
+        pelis al pantomimo
+        <fnt>
+          <aut>Zlatko Ti&scaron;ljar</aut>
+          <vrk><url ref="&Monato;/2007/009137.php">Helpi financi edukadon por e&ubreve;ropa
+          konscio</url></vrk>
+          <bib>Monato</bib>
+          <lok>2007/03, p. 11</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        katastrofo <klr>[&#8230;]</klr> remalri&ccirc;igas kaj sen<tld/>igas la familion
+        <fnt>
+          <aut>Donald Broadribb</aut>
+          <vrk><url ref="&Monato;/2007/009098.php">Bele prezentita romano</url></vrk>
+          <bib>Monato</bib>
+          <lok>2007/11, p. 25</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la financa situacio <klr>[&#8230;]</klr> i&gcirc;is mal<tld/>iga
+        <fnt>
+          <aut>Roland Rotsaert</aut>
+            <vrk><url ref="&Monato;/2000/007217.php">Vindozo kaj Linukso
+            interproksimi&gcirc;as</url></vrk>
+            <bib>Monato</bib>
+            <lok>2000/12, p. 17</lok>
+          </fnt>;
+      </ekz>
+      <ekz>
+        estas anka&ubreve; mal<tld/>ige vidi, ke da&ubreve;ris tre longe, de la unua publika atento
+        pri la klimatoproblemo en la 1980aj jaroj &gcirc;is konkretaj malgrandaj kaj
+        nesufi&ccirc;aj agoj
+        <fnt>
+          <aut>Werner Fu&szlig;</aut>
+          <vrk><url ref="&Monato;/2011/010273.php">Verdigu la dezertojn!</url></vrk>
+          <bib>Monato</bib>
+          <lok>2011/07, p. 14</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        jen situacio teorie sen<tld/>iga, tamen prezentas sin du ebloj
+        <fnt>
+          <aut>Zlatko Ti&scaron;ljar</aut>
+          <vrk><url ref="&Monato;/2013/011135.php">Stato de la &scirc;tatoj de la iama
+          Jugoslavio ... kaj la solvo</url></vrk>
+          <bib>Monato</bib>
+          <lok>2013/11, p. 25</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+  </snc>
+  <trd lng="be">&c_a;&c_b;&c_je;&c_z;&c_n;&c_a;&c_d;&c_z;&c_je;&c_j;&c_v;&c_a;&c_c;&c_mol;</trd>
+  <trd lng="ca">desesperar</trd>
+  <trd lng="cs">p&rcaron;iv&aacute;d&ecaron;t k zoufalstv&iacute;</trd>
+  <trd lng="de">verzweifeln lassen</trd>
+  <trd lng="fr">d&eacute;sesp&eacute;rer<klr tip="ind"> (tr. dir.)</klr>
+  </trd>
+  <trdgrp lng="hu">
+    <trd>k&eacute;ts&eacute;gbe ejt</trd>,
+    <trd>rem&eacute;nytelenn&eacute; tesz</trd>
+  </trdgrp>
+  <trd lng="ja">&#22833;&#26395;&#12373;&#12379;&#12427;  <pr>&#12375;&#12388;&#12412;&#12358;&#12373;&#12379;&#12427;</pr></trd>
+  <trd lng="nl">de <ind>hoop</ind> doen varen</trd>
+  <trdgrp lng="pl">
+    <trd>popada&cacute; w <ind>rozpacz</ind></trd>,
+    <trd>doprowadza&cacute; do <ind>rozpaczy</ind></trd>,
+    <trd>pozbawia&cacute; <klr>(wszelkiej)</klr> <ind>nadziei</ind>
+    </trd>
+  </trdgrp>
+  <trd lng="ru">&c_p;&c_r;&c_i;&c_v;&c_je;&c_s;&c_t;&c_i; &c_v;
+  &c_o;&c_t;&c_ch;&c_a;&c_ja;&c_n;&c_i;&c_je;</trd>
+  <trd lng="sk">vohna&tcaron; do z&uacute;falstva</trd>
+</drv>
+
+<drv mrk="esper.sen0a">
+  <kap>sen<tld/>a</kap>
+  <snc mrk="esper.sen0a.PSI">
+    <dif>
+      <klr>(iu)</klr> Kiu ne a&ubreve; ne plu <tld/>as, aflikti&gcirc;as:
+      <ekz>
+        li &gcirc;emis simile al sen<tld/>a animo
+        <fnt>
+          <bib>Fab4</bib>
+          <lok>La vento rakontas pri Valdemaro Doe kaj pri liaj filinoj</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        tremanta de frosto la kompatinda knabineto trenadis sin <klr>[&#8230;]</klr> jam tute
+        sen<tld/>a
+        <fnt>
+          <bib>Fab2</bib>
+          <lok>Knabineto kun alumetoj</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        la sen<tld/>aj fratinoj ser&ccirc;is lin en la tuta urbo
+        <fnt>
+          <aut>A. Niemojewski, trad. Kabe</aut>,
+          <vrk>En Kvieta Vespero</vrk>,
+          <lok>Internacia Krestomatio</lok>
+        </fnt>.
+      </ekz>
+    </dif>
+  </snc>
+  <snc mrk="esper.sen0a.objektive">
+    <dif>
+      <klr>(io)</klr> Sen<tld/>iga, kiu ne havas &scirc;ancojn de sukceso;
+      <ref tip="vid" cel="perspe.sen0a.FIG">senperspektiva</ref>:
+      <ekz>
+        sen<tld/>a ser&ccirc;ado
+        <fnt>
+          <aut>Zofia Banet-Fornalowa</aut>
+          <vrk><url ref="&Monato;/2003/008093.html">Li semis bonon kaj
+          belon</url></vrk>
+          <bib>Monato</bib>
+          <lok>2003/09, p. 18</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        sen<tld/>a utopia&jcirc;o
+        <fnt>
+          <aut>Garbhan MacAoidh</aut>
+          <vrk><url ref="&Monato;/2004/008394.html">La angla, &ccirc;u troja
+          &ccirc;evalo?</url></vrk>
+          <bib>Monato</bib>
+          <lok>2004/10, p. 20</lok>
+        </fnt>;
+      </ekz>
+      <ekz>
+        estas afero sen<tld/>a, kion mi povas fari?
+        <fnt><aut>S. Engholm</aut>,
+        <vrk>Vivo vokas</vrk>,
+        <lok>1946</lok></fnt>.
+      </ekz>
+    </dif>
+  </snc>
+  <trd lng="be">&c_b;&c_je;&c_z;&c_n;&c_a;&c_d;&c_z;&c_je;&c_j;&c_n;&c_y;</trd>
+  <trd lng="ca">desesperat</trd>
+  <trd lng="cs">beznad&ecaron;jn&yacute;</trd>
+  <trd lng="de">hoffnungslos</trd>
+  <trd lng="fr">d&eacute;sesp&eacute;r&eacute;<klr> (adj.)</klr></trd>
+  <trd lng="id">putus asa</trd>
+  <trdgrp lng="pl">
+    <trd>beznadziejny</trd>,
+    <trd>zrozpaczony</trd>
+  </trdgrp>
+  <trd lng="sk">bezn&aacute;dejn&yacute;</trd>
+  <trdgrp lng="zh">
+    <trd>&#26080;&#26395; <klr>(w&uacute; w&agrave;ng)</klr></trd>
+    <trd>&#32477;&#26395; <klr>(ju&eacute; w&agrave;ng)</klr></trd>
+  </trdgrp>
+</drv>
+</art>
+<!--
+$Log$
+versio 1.127 2026/09/06 22:00:21
+Hector Alos i Font: +trd ca
+
+versio 1.126 2026/02/06 20:49:48
+Wolfram Diestel: ref
+
+versio 1.125 2025/09/18 22:28:14
+Vito Redsky: trd pl
+
+versio 1.124 2024/08/29 15:30:49
+Wolfram Diestel: ~o: +trd ils, sgn
+
+versio 1.122 2023/10/14 15:49:05
+revo: transskribo per <pr>
+
+versio 1.120 2023/08/29 13:30:08
+Wolfram Diestel: ja: +prononco
+
+versio 1.119 2023/07/15 19:22:31
+Mahaer Mahmud: aldonis anglajn tradukojn
+
+versio 1.118 2023/05/12 07:23:59
+-->
+</vortaro>
