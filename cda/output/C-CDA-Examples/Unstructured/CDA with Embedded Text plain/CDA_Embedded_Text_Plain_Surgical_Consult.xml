@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cda:ClinicalDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cda="urn:hl7-org:v3" xmlns:sdtc="urn:hl7-org:sdtc">
+  <cda:realmCode code="US"/>
+  <cda:typeId root="2.16.840.1.113883.1.3" extension="POCD_HD000040"/>
+  <cda:templateId root="2.16.840.1.113883.10.20.22.1.1"/>
+  <cda:templateId root="2.16.840.1.113883.10.20.22.1.10"/>
+  <cda:templateId root="2.16.840.1.113883.10.20.22.1.1" extension="2014-08-01"/>
+  <cda:templateId root="2.16.840.1.113883.10.20.22.1.10" extension="2015-08-01"/>
+  <cda:id root="2.16.840.1.113883.19.5.999535454.1" extension="X451212"/>
+  <cda:code code="34847-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Surgery Consult note"/>
+  <cda:title>Community Health and Hospitals: SURGICAL CONSULT</cda:title>
+  <cda:effectiveTime value="202004201918-0800"/>
+  <cda:confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" displayName="normal"/>
+  <cda:languageCode code="en-US"/>
+  <cda:setId root="2.16.840.1.113883.19.5.99999.19" extension="sTT988"/>
+  <cda:versionNumber value="1"/>
+  <cda:recordTarget>
+    <cda:patientRole>
+      <cda:id root="2.16.840.1.113883.4.1" extension="111-00-2330"/>
+      <cda:addr use="HP">
+        <cda:streetAddressLine>1357 Amber Drive</cda:streetAddressLine>
+        <cda:city>Beaverton</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>97867</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:(816)276-6909" use="HP"/>
+      <cda:patient>
+        <cda:name use="L">
+          <cda:given>Juan</cda:given>
+          <cda:family>Damore</cda:family>
+        </cda:name>
+        <cda:administrativeGenderCode code="M" codeSystem="2.16.840.1.113883.5.1" displayName="Male"/>
+        <cda:birthTime value="19530302"/>
+        <cda:maritalStatusCode code="M" codeSystem="2.16.840.1.113883.5.2" codeSystemName="MaritalStatusCode" displayName="Married"/>
+        <cda:religiousAffiliationCode code="1013" codeSystem="2.16.840.1.113883.5.1076" codeSystemName="HL7 Religious Affiliation" displayName="Christian (non-Catholic, non-specific)"/>
+        <cda:raceCode code="1002-5" codeSystem="2.16.840.1.113883.6.238" codeSystemName="Race &amp; Ethnicity - CDC" displayName="American Indian or Alaska Native"/>
+        <cda:ethnicGroupCode code="2186-5" codeSystem="2.16.840.1.113883.6.238" codeSystemName="Race &amp; Ethnicity - CDC" displayName="Not Hispanic or Latino"/>
+        <cda:languageCommunication>
+          <cda:languageCode code="en"/>
+          <cda:modeCode code="ESP" codeSystem="2.16.840.1.113883.5.60" codeSystemName="LanguageAbilityMode" displayName="Expressed spoken"/>
+          <cda:preferenceInd value="true"/>
+        </cda:languageCommunication>
+      </cda:patient>
+      <cda:providerOrganization>
+        <cda:id root="2.16.840.1.113883.19.5.9999.1393"/>
+        <cda:name>Community Health Hospital</cda:name>
+        <cda:telecom value="tel: 555-555-5000" use="WP"/>
+        <cda:addr>
+          <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+          <cda:city>Portland</cda:city>
+          <cda:state>OR</cda:state>
+          <cda:postalCode>99123</cda:postalCode>
+          <cda:country>US</cda:country>
+        </cda:addr>
+      </cda:providerOrganization>
+    </cda:patientRole>
+  </cda:recordTarget>
+  <cda:author>
+    <cda:time value="202004201918-0800"/>
+    <cda:assignedAuthor>
+      <cda:id root="2.16.840.1.113883.4.6" extension="99999999"/>
+      <cda:code code="200000000X" codeSystem="2.16.840.1.113883.6.101" displayName="Allopathic &amp; Osteopathic Physicians"/>
+      <cda:addr>
+        <cda:streetAddressLine>1002 Healthcare Drive </cda:streetAddressLine>
+        <cda:city>Portland</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>99123</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:555-555-1002" use="WP"/>
+      <cda:assignedPerson>
+        <cda:name>
+          <cda:given>Mostafa</cda:given>
+          <cda:family>Balimood</cda:family>
+        </cda:name>
+      </cda:assignedPerson>
+    </cda:assignedAuthor>
+  </cda:author>
+  <cda:custodian>
+    <cda:assignedCustodian>
+      <cda:representedCustodianOrganization>
+        <cda:id root="2.16.840.1.113883.4.6" extension="99999999"/>
+        <cda:name>Community Health and Hospitals</cda:name>
+        <cda:telecom value="tel: 555-555-1002" use="WP"/>
+        <cda:addr use="WP">
+          <cda:streetAddressLine>1002 Healthcare Drive </cda:streetAddressLine>
+          <cda:city>Portland</cda:city>
+          <cda:state>OR</cda:state>
+          <cda:postalCode>99123</cda:postalCode>
+          <cda:country>US</cda:country>
+        </cda:addr>
+      </cda:representedCustodianOrganization>
+    </cda:assignedCustodian>
+  </cda:custodian>
+  <cda:component>
+    <cda:nonXMLBody>
+      <cda:text representation="B64">TE9DQUwgVElUTEU6IFNVUkdJQ0FMIENPTlNVTFQgICAgICAgICAgICAgICAgICAgICAgICAgCgpESUNUIERBVEU6IEFQUiAyMCwgMjAyMEAxNzowMyAgICAgRU5UUlkgREFURTogQVBSIDIwLCAyMDIwQDE3OjA0OjE2ICAgICAgCkRJQ1RBVEVEIEJZOiBCQUxJTU9PRCwgTU9TVEFGQSAgICBBVFRFTkRJTkc6IEFHVVJULCBUSE9NQVMgSk9TRVBIClVSR0VOQ1k6IHJvdXRpbmUgICAgICAgICAgICAgICAgICBTVEFUVVM6IFNJR05FRCBOT1QgWUVUIENPU0lHTkVEICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICoqKiBOT1QgWUVUIENPU0lHTkVEICoqKiAgICAgICAgICAgICAgICAgICAgICAgICAgIAoKUGF0aWVudApDQzogQ2hyb25pYyBjZXJ2aWNhbCBwYWluLCBzdGFibGUgc3ltcHRvbWF0b2xvZ3kuCgpEWDogQ2VydmljYWwgZGlzYyBkZWdlbmVyYXRpb24sIHVuc3BlY2lmaWVkIGNlcnZpY2FsIHJlZ2lvbiBvZiBjZXJ2aWNhbCBzcGluZSAoTTUwLjMwKSwgbm8gZm9jYWwgbmV1cm9kZWZpY2l0LgoKUExBTjogRi91IHJvdXRpbmUsIHB0IGlzIG5vdCBpbnRlcmVzdGVkIGluIGludmFzaXZlIHByb2NlZHVyZSBvciBzdXJnaWNhbCBpbnRlcnZlbnRpb24gYXQgdGhpcyB0aW1lLgogCkVsZWN0cm9uaWNhbGx5IHNpZ25lZCBieSBNb3N0YWZhIEJBTElNT09EIDA0LzIwLzIwMjAgMTc6MDc=
+			</cda:text>
+    </cda:nonXMLBody>
+  </cda:component>
+</cda:ClinicalDocument>

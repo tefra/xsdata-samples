@@ -1,0 +1,1058 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ClinicalDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:hl7-org:v3" xmlns:voc="urn:hl7-org:v3/voc" xmlns:sdtc="urn:hl7-org:sdtc">
+  <realmCode code="US"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_HD000040"/>
+  <templateId root="2.16.840.1.113883.10.20.22.1.15"/>
+  <id root="db734647-fc99-424c-a864-7e3cda82e703"/>
+  <code code="52521-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Overall Plan of Care/Advance Care Directives"/>
+  <title>Good Health Hospital Care Plan</title>
+  <effectiveTime value="201308201120-0800"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" displayName="normal"/>
+  <languageCode code="en-US"/>
+  <setId root="004bb033-b948-4f4c-b5bf-a8dbd7d8dd40"/>
+  <versionNumber value="2"/>
+  <recordTarget>
+    <patientRole>
+      <id root="2.16.840.1.113883.4.1" extension="444222222"/>
+      <addr use="HP">
+        <streetAddressLine>2222 Home Street</streetAddressLine>
+        <city>Beaverton</city>
+        <state>OR</state>
+        <postalCode>97867</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:+1(555)555-2003" use="HP"/>
+      <patient>
+        <name use="L">
+          <given>Eve</given>
+          <family qualifier="SP">Betterhalf</family>
+        </name>
+        <name use="SRCH">
+          <given>Eve</given>
+          <family qualifier="BR">Everywoman</family>
+        </name>
+        <administrativeGenderCode code="F" codeSystem="2.16.840.1.113883.5.1" codeSystemName="AdministrativeGender" displayName="Female"/>
+        <birthTime value="19750501"/>
+        <maritalStatusCode code="M" codeSystem="2.16.840.1.113883.5.2" codeSystemName="MaritalStatusCode" displayName="Married"/>
+        <religiousAffiliationCode code="1013" codeSystem="2.16.840.1.113883.5.1076" codeSystemName="HL7 Religious Affiliation" displayName="Christian (non-Catholic, non-specific)"/>
+        <raceCode code="2106-3" codeSystem="2.16.840.1.113883.6.238" codeSystemName="Race &amp; Ethnicity - CDC" displayName="White"/>
+        <sdtc:raceCode code="2076-8" codeSystem="2.16.840.1.113883.6.238" codeSystemName="Race &amp; Ethnicity - CDC" displayName="Native Hawaiian or Other Pacific Islander"/>
+        <ethnicGroupCode code="2186-5" codeSystem="2.16.840.1.113883.6.238" codeSystemName="Race &amp; Ethnicity - CDC" displayName="Not Hispanic or Latino"/>
+        <guardian>
+          <code code="POWATT" codeSystem="2.16.840.1.113883.1.11.19830" codeSystemName="ResponsibleParty" displayName="Power of Attorney"/>
+          <addr use="HP">
+            <streetAddressLine>2222 Home Street</streetAddressLine>
+            <city>Beaverton</city>
+            <state>OR</state>
+            <postalCode>97867</postalCode>
+            <country>US</country>
+          </addr>
+          <telecom value="tel:+1(555)555-2008" use="MC"/>
+          <guardianPerson>
+            <name>
+              <given>Boris</given>
+              <given qualifier="CL">Bo</given>
+              <family>Betterhalf</family>
+            </name>
+          </guardianPerson>
+        </guardian>
+        <birthplace>
+          <place>
+            <addr>
+              <streetAddressLine>4444 Home Street</streetAddressLine>
+              <city>Beaverton</city>
+              <state>OR</state>
+              <postalCode>97867</postalCode>
+              <country>US</country>
+            </addr>
+          </place>
+        </birthplace>
+        <languageCommunication>
+          <languageCode code="eng"/>
+          <modeCode code="ESP" codeSystem="2.16.840.1.113883.5.60" codeSystemName="LanguageAbilityMode" displayName="Expressed spoken"/>
+          <proficiencyLevelCode code="G" codeSystem="2.16.840.1.113883.5.61" codeSystemName="LanguageAbilityProficiency" displayName="Good"/>
+          <preferenceInd value="true"/>
+        </languageCommunication>
+      </patient>
+      <providerOrganization>
+        <id root="2.16.840.1.113883.4.6" extension="219BX"/>
+        <name>The DoctorsTogether Physician Group</name>
+        <telecom value="tel: +1(555)555-5000" use="WP"/>
+        <addr>
+          <streetAddressLine>1007 Health Drive</streetAddressLine>
+          <city>Portland</city>
+          <state>OR</state>
+          <postalCode>99123</postalCode>
+          <country>US</country>
+        </addr>
+      </providerOrganization>
+    </patientRole>
+  </recordTarget>
+  <author>
+    <time value="20130730"/>
+    <assignedAuthor>
+      <id root="20cf14fb-b65c-4c8c-a54d-b0cca834c18c"/>
+      <code code="163W00000X" codeSystem="2.16.840.1.113883.6.101" codeSystemName="Healthcare Provider Taxonomy (HIPAA)" displayName="Nursing Service Providers; Registered Nurse"/>
+      <addr>
+        <streetAddressLine>1004 Healthcare Drive </streetAddressLine>
+        <city>Portland</city>
+        <state>OR</state>
+        <postalCode>99123</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:+1(555)555-1004" use="WP"/>
+      <assignedPerson>
+        <name>
+          <given>Nurse</given>
+          <family>Nightingale</family>
+          <suffix>RN</suffix>
+        </name>
+      </assignedPerson>
+      <representedOrganization>
+        <id root="2.16.840.1.113883.19.5"/>
+        <name>Good Health Hospital</name>
+      </representedOrganization>
+    </assignedAuthor>
+  </author>
+  <dataEnterer>
+    <assignedEntity>
+      <id root="2.16.840.1.113883.4.6" extension="333777777"/>
+      <addr>
+        <streetAddressLine>1007 Healthcare Drive</streetAddressLine>
+        <city>Portland</city>
+        <state>OR</state>
+        <postalCode>99123</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:+1(555)-1050" use="WP"/>
+      <assignedPerson>
+        <name>
+          <given>Ellen</given>
+          <family>Enter</family>
+        </name>
+      </assignedPerson>
+    </assignedEntity>
+  </dataEnterer>
+  <informant>
+    <assignedEntity>
+      <id root="2.16.840.1.113883.19.5" extension="888888888"/>
+      <addr>
+        <streetAddressLine>1007 Healthcare Drive</streetAddressLine>
+        <city>Portland</city>
+        <state>OR</state>
+        <postalCode>99123</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:+1(555)-1003" use="WP"/>
+      <assignedPerson>
+        <name>
+          <given>Harold</given>
+          <family>Hippocrates</family>
+          <suffix qualifier="AC">D.O.</suffix>
+        </name>
+      </assignedPerson>
+    </assignedEntity>
+  </informant>
+  <custodian>
+    <assignedCustodian>
+      <representedCustodianOrganization>
+        <id root="2.16.840.1.113883.4.6" extension="321CX"/>
+        <name>Good Health HIE</name>
+        <telecom value="tel:+1(555)555-1009" use="WP"/>
+        <addr use="WP">
+          <streetAddressLine>1009 Healthcare Drive </streetAddressLine>
+          <city>Portland</city>
+          <state>OR</state>
+          <postalCode>99123</postalCode>
+          <country>US</country>
+        </addr>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <informationRecipient>
+    <intendedRecipient>
+      <id root="a1cd2b74-c6de-44ee-b552-3adacb7983cc"/>
+      <id root="c72f64c2-b1db-444b-bbff-4d2e1d6bd659"/>
+      <id root="fa883fee-b255-4465-8fb5-1d8135e39896"/>
+      <addr>
+        <streetAddressLine>100 Better Health Rd.</streetAddressLine>
+        <city>Ann Arbor</city>
+        <state>MI</state>
+        <postalCode>97857</postalCode>
+        <country>US</country>
+      </addr>
+      <informationRecipient>
+        <name>
+          <given>Nurse</given>
+          <family>Caresalot</family>
+          <suffix>RN</suffix>
+        </name>
+      </informationRecipient>
+      <receivedOrganization>
+        <id root="c4c416a7-aeeb-4dcc-9662-ab836ff4d265"/>
+        <id root="ab47f3c4-1267-4b9e-9a29-e966b5a861c8"/>
+        <name>Better Health Hospital</name>
+        <addr>
+          <streetAddressLine>100 Better Health Rd.</streetAddressLine>
+          <city>Ann Arbor</city>
+          <state>MI</state>
+          <postalCode>97857</postalCode>
+          <country>US</country>
+        </addr>
+        <standardIndustryClassCode code="282E00000X" codeSystem="2.16.840.1.114222.4.11.1066" codeSystemName="Healthcare Provider Taxonomy (HIPAA)" displayName="Long Term Care Hospital"/>
+      </receivedOrganization>
+    </intendedRecipient>
+  </informationRecipient>
+  <legalAuthenticator>
+    <time value="20130730"/>
+    <signatureCode code="S"/>
+    <sdtc:signatureText representation="B64" mediaType="text/xml">omSJUEdmde9j44zmMiromSJUEdmde9j44zmMirdMDSsWdIJdksIJR3373jeu83
+      6edjzMMIjdMDSsWdIJdksIJR3373jeu83MNYD83jmMdomSJUEdmde9j44zmMir ...
+      MNYD83jmMdomSJUEdmde9j44zmMir6edjzMMIjdMDSsWdIJdksIJR3373jeu83
+      4zmMir6edjzMMIjdMDSsWdIJdksIJR3373jeu83==</sdtc:signatureText>
+    <assignedEntity>
+      <id root="20cf14fb-b65c-4c8c-a54d-b0cca834c18c"/>
+      <code code="163W00000X" codeSystem="2.16.840.1.113883.6.101" displayName="Nursing Service Providers; Registered Nurse"/>
+      <addr>
+        <streetAddressLine>1004 Healthcare Drive </streetAddressLine>
+        <city>Portland</city>
+        <state>OR</state>
+        <postalCode>99123</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:+1(555)555-1004" use="WP"/>
+      <assignedPerson>
+        <name>
+          <given>Nurse</given>
+          <family>Nightingale</family>
+          <suffix>RN</suffix>
+        </name>
+      </assignedPerson>
+      <representedOrganization>
+        <id root="2.16.840.1.113883.19.5"/>
+        <name>Good Health Hospital</name>
+      </representedOrganization>
+    </assignedEntity>
+  </legalAuthenticator>
+  <authenticator>
+    <time value="20130802"/>
+    <signatureCode code="S"/>
+    <sdtc:signatureText representation="B64" mediaType="text/xml">omSJUEdmde9j44zmMiromSJUEdmde9j44zmMirdMDSsWdIJdksIJR3373jeu83
+      6edjzMMIjdMDSsWdIJdksIJR3373jeu83MNYD83jmMdomSJUEdmde9j44zmMir ...
+      MNYD83jmMdomSJUEdmde9j44zmMir6edjzMMIjdMDSsWdIJdksIJR3373jeu83
+      4zmMir6edjzMMIjdMDSsWdIJdksIJR3373jeu83==</sdtc:signatureText>
+    <assignedEntity>
+      <id root="2.16.840.1.113883.4.1" extension="444222222"/>
+      <code code="ONESELF" codeSystem="2.16.840.1.113883.5.111" codeSystemName="RoleCode" displayName="self"/>
+      <addr use="HP">
+        <streetAddressLine>2222 Home Street</streetAddressLine>
+        <city>Beaverton</city>
+        <state>OR</state>
+        <postalCode>97867</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:+1(555)555-2003" use="HP"/>
+      <assignedPerson>
+        <name use="L">
+          <given>Eve</given>
+          <family qualifier="SP">Everywoman</family>
+        </name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <participant typeCode="VRF">
+    <functionCode code="425268008" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Review of care plan"/>
+    <time value="20130801"/>
+    <associatedEntity classCode="ASSIGNED">
+      <id root="20cf14fb-b65c-4c8c-a54d-b0cca834c18c"/>
+    </associatedEntity>
+  </participant>
+  <participant typeCode="VRF">
+    <functionCode code="425268008" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Review of care plan"/>
+    <time value="20131001"/>
+    <associatedEntity classCode="ASSIGNED">
+      <id root="20cf14fb-b65c-4c8c-a54d-b0cca834c18c"/>
+      <code code="SELF" codeSystem="2.16.840.1.113883.5.111" displayName="self"/>
+    </associatedEntity>
+  </participant>
+  <participant typeCode="IND">
+    <associatedEntity classCode="ECON">
+      <addr>
+        <streetAddressLine>17 Daws Rd.</streetAddressLine>
+        <city>Ann Arbor</city>
+        <state>MI</state>
+        <postalCode>97857</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:(999)555-1212" use="WP"/>
+      <associatedPerson>
+        <name>
+          <prefix>Mrs.</prefix>
+          <given>Martha</given>
+          <family>Jones</family>
+        </name>
+      </associatedPerson>
+    </associatedEntity>
+  </participant>
+  <participant typeCode="IND">
+    <associatedEntity classCode="CAREGIVER">
+      <addr>
+        <streetAddressLine>17 Daws Rd.</streetAddressLine>
+        <city>Ann Arbor</city>
+        <state>MI</state>
+        <postalCode>97857</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:(999)555-1212" use="WP"/>
+      <associatedPerson>
+        <name>
+          <prefix>Mrs.</prefix>
+          <given>Martha</given>
+          <family>Jones</family>
+        </name>
+      </associatedPerson>
+    </associatedEntity>
+  </participant>
+  <documentationOf>
+    <serviceEvent classCode="PCPR">
+      <effectiveTime>
+        <low value="20130720"/>
+        <high value="20130815"/>
+      </effectiveTime>
+      <performer typeCode="PRF">
+        <time value="20130715223615-0800"/>
+        <assignedEntity>
+          <id root="2.16.840.1.113883.4.6" extension="5555555555"/>
+          <code code="207QA0505X" codeSystem="2.16.840.1.113883.6.101" codeSystemName="Healthcare Provider Taxonomy (HIPAA)" displayName="Allopathic &amp; Osteopathic Physicians; Family Medicine, Adult Medicine"/>
+          <addr>
+            <streetAddressLine>1004 Healthcare Drive </streetAddressLine>
+            <city>Portland</city>
+            <state>OR</state>
+            <postalCode>99123</postalCode>
+            <country>US</country>
+          </addr>
+          <telecom value="tel:+1(555)-1004" use="WP"/>
+          <assignedPerson>
+            <name>
+              <given>Patricia</given>
+              <given qualifier="CL">Patty</given>
+              <family>Primary</family>
+              <suffix qualifier="AC">M.D.</suffix>
+            </name>
+          </assignedPerson>
+        </assignedEntity>
+      </performer>
+    </serviceEvent>
+  </documentationOf>
+  <relatedDocument typeCode="RPLC">
+    <parentDocument>
+      <id root="223769be-f6ee-4b04-a0ce-b56ae998c880"/>
+      <code code="CarePlan-x" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Care Plan"/>
+      <setId root="004bb033-b948-4f4c-b5bf-a8dbd7d8dd40"/>
+      <versionNumber value="1"/>
+    </parentDocument>
+  </relatedDocument>
+  <componentOf>
+    <encompassingEncounter>
+      <id root="2.16.840.1.113883.19" extension="9937012"/>
+      <code code="IMP" codeSystem="2.16.840.1.113883.5.4" displayName="Inpatient"/>
+      <effectiveTime>
+        <low value="20130615"/>
+      </effectiveTime>
+    </encompassingEncounter>
+  </componentOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.58"/>
+          <code code="75310-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Health Concerns Document"/>
+          <title>Health Concerns Section</title>
+          <text>
+            <table width="100%" border="1">
+              <thead>
+                <tr>
+                  <th>Concern</th>
+                  <th>Status</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Current every day smoker</td>
+                  <td>Active</td>
+                  <td>Concern from June 16, 2013</td>
+                </tr>
+                <tr>
+                  <td>Respiratory insufficiency</td>
+                  <td>Completed</td>
+                  <td>Concern from June 13, 2013</td>
+                </tr>
+                <tr>
+                  <td>Pneumonia</td>
+                  <td>Completed</td>
+                  <td>June 16, 2013</td>
+                </tr>
+              </tbody>
+            </table>
+            <table width="100%" border="1">
+              <thead>
+                <tr>
+                  <th>Related observation</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Productive cough</td>
+                  <td>June 15, 2013</td>
+                </tr>
+              </tbody>
+            </table>
+            <paragraph styleCode="Bold">Patient priority:</paragraph> high priority <paragraph styleCode="Bold">Provider
+              priority:</paragraph> high priority<br/>
+            <br/>
+            <table width="100%" border="1">
+              <thead>
+                <tr>
+                  <th>Risk</th>
+                  <th>Status</th>
+                  <th>Effective Date</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Malignant neoplastic disease</td>
+                  <td>Active</td>
+                  <td>June 16, 2013</td>
+                </tr>
+              </tbody>
+            </table>
+            <br/>
+            <paragraph styleCode="Bold">Patient priority:</paragraph> high priority <paragraph styleCode="Bold">Provider
+              priority:</paragraph> high priority<br/>
+          </text>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.132"/>
+              <id root="4eab0e52-dd7d-4285-99eb-72d32ddb195c"/>
+              <code code="75310-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Health Concern"/>
+              <statusCode code="active"/>
+              <effectiveTime value="20130616"/>
+              <entryRelationship typeCode="REFR">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.85" extension="2014-06-09"/>
+                  <id root="031b375e-e1aa-4602-9855-f65ec3bbee50"/>
+                  <code code="11367-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="History of tobacco use"/>
+                  <statusCode code="completed"/>
+                  <effectiveTime>
+                    <low value="20090214"/>
+                  </effectiveTime>
+                  <value code="449868002" codeSystem="2.16.840.1.113883.6.96" displayName="Smokes tobacco daily" xsi:type="CD"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="REFR">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2014-06-09"/>
+                  <id root="8dfacd73-1682-4cc4-9351-e54ccea83612"/>
+                  <code code="75326-9" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Problem"/>
+                  <statusCode code="completed"/>
+                  <effectiveTime>
+                    <low value="20130613"/>
+                  </effectiveTime>
+                  <value code="409623005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Respiratory insufficiency" xsi:type="CD"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="REFR">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2014-06-09"/>
+                  <id root="8dfacd73-1682-4cc4-9351-e54ccea83612"/>
+                  <code code="29308-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnosis"/>
+                  <statusCode code="completed"/>
+                  <effectiveTime>
+                    <low value="20130616"/>
+                  </effectiveTime>
+                  <value code="233604007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Pneumonia" xsi:type="CD"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="SPRT">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2014-06-09"/>
+                  <id root="01cb0d7a-46e2-4367-b38b-9465ffbf64e3"/>
+                  <code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4"/>
+                  <statusCode code="completed"/>
+                  <effectiveTime>
+                    <low value="20130615"/>
+                  </effectiveTime>
+                  <value code="28743005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Productive cough" xsi:type="CD"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="RSON">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.143"/>
+                  <id root="a5b64706-9438-4d13-8dcf-651da3ef83bf"/>
+                  <code code="225773000" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Preference"/>
+                  <value code="394849002" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="High priority" xsi:type="CD"/>
+                  <author>
+                    <templateId root="2.16.840.1.113883.10.20.22.4.119"/>
+                    <time value="20130801"/>
+                    <assignedAuthor>
+                      <id root="2.16.840.1.113883.4.1" extension="444222222"/>
+                    </assignedAuthor>
+                  </author>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="RSON">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.143"/>
+                  <id root="7d66f448-ba82-4291-a9da-9e5db5e58803"/>
+                  <code code="225773000" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="preference"/>
+                  <value code="394849002" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED" displayName="High priority" xsi:type="CD"/>
+                  <author>
+                    <templateId root="2.16.840.1.113883.10.20.22.4.119"/>
+                    <time value="20130801"/>
+                    <assignedAuthor>
+                      <id root="20cf14fb-b65c-4c8c-a54d-b0cca834c18c"/>
+                    </assignedAuthor>
+                  </author>
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.136"/>
+              <id root="cbcbf20a-d011-449f-87d1-a23cc3e5f7cf"/>
+              <code code="281694009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Finding of at risk"/>
+              <statusCode code="active"/>
+              <effectiveTime value="20130616"/>
+              <entryRelationship typeCode="REFR">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2014-06-09"/>
+                  <id root="8dfacd73-1682-4cc4-9351-e54ccea83612"/>
+                  <code code="281694009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Finding of at risk"/>
+                  <statusCode code="completed"/>
+                  <effectiveTime>
+                    <low value="20130613"/>
+                  </effectiveTime>
+                  <value code="409623005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Respiratory insufficiency" xsi:type="CD"/>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="RSON">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.143"/>
+                  <id root="a5b64706-9438-4d13-8dcf-651da3ef83bf"/>
+                  <code code="225773000" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Preference"/>
+                  <value code="394849002" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="High priority" xsi:type="CD"/>
+                  <author>
+                    <templateId root="2.16.840.1.113883.10.20.22.4.119"/>
+                    <time value="20130801"/>
+                    <assignedAuthor>
+                      <id root="2.16.840.1.113883.4.1" extension="444222222"/>
+                    </assignedAuthor>
+                  </author>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="RSON">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.143"/>
+                  <id root="7d66f448-ba82-4291-a9da-9e5db5e58803"/>
+                  <code code="225773000" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="preference"/>
+                  <value code="394849002" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED" displayName="High priority" xsi:type="CD"/>
+                  <author>
+                    <templateId root="2.16.840.1.113883.10.20.22.4.119"/>
+                    <time value="20130801"/>
+                    <assignedAuthor>
+                      <id root="20cf14fb-b65c-4c8c-a54d-b0cca834c18c"/>
+                    </assignedAuthor>
+                  </author>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="REFR">
+                <act classCode="ACT" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.122"/>
+                  <id root="4eab0e52-dd7d-4285-99eb-72d32ddb195c"/>
+                  <code nullFlavor="NP"/>
+                  <statusCode code="completed"/>
+                </act>
+              </entryRelationship>
+            </act>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.60"/>
+          <code code="61146-7" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Goals"/>
+          <title>Goals Section</title>
+          <text>
+            <table width="100%" border="1">
+              <thead>
+                <tr>
+                  <th>Goal</th>
+                  <th>Value</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Pulse oximetry</td>
+                  <td>92%</td>
+                  <td>September 2, 2013</td>
+                </tr>
+              </tbody>
+            </table>
+            <paragraph styleCode="Bold">Patient priority:</paragraph> high priority <paragraph styleCode="Bold">Provider
+              priority:</paragraph> high priority<br/>
+          </text>
+          <entry>
+            <observation classCode="OBS" moodCode="GOL">
+              <templateId root="2.16.840.1.113883.10.20.22.4.121"/>
+              <id root="3700b3b0-fbed-11e2-b778-0800200c9a66"/>
+              <code code="44616-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Pulse oximetry panel"/>
+              <statusCode code="active"/>
+              <effectiveTime value="20130902"/>
+              <value xsi:type="IVL_PQ">
+                <low value="92.0" unit="%"/>
+              </value>
+              <author>
+                <templateId root="2.16.840.1.113883.10.20.22.4.119"/>
+                <time value="20130730"/>
+                <assignedAuthor>
+                  <id root="d839038b-7171-4165-a760-467925b43857"/>
+                  <code code="163W00000X" codeSystem="2.16.840.1.113883.6.101" codeSystemName="Healthcare Provider Taxonomy (HIPAA)" displayName="Nursing Service Providers; Registered Nurse"/>
+                  <assignedPerson>
+                    <name>
+                      <given>Nurse</given>
+                      <family>Florence</family>
+                      <suffix>RN</suffix>
+                    </name>
+                  </assignedPerson>
+                </assignedAuthor>
+              </author>
+              <author>
+                <templateId root="2.16.840.1.113883.10.20.22.4.119"/>
+                <time/>
+                <assignedAuthor>
+                  <id root="2.16.840.1.113883.19.5" extension="996-756-495"/>
+                </assignedAuthor>
+              </author>
+              <entryRelationship typeCode="REFR">
+                <act classCode="ACT" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.122"/>
+                  <id root="4eab0e52-dd7d-4285-99eb-72d32ddb195c"/>
+                  <code nullFlavor="NP"/>
+                  <statusCode code="completed"/>
+                </act>
+              </entryRelationship>
+              <entryRelationship typeCode="RSON">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.143"/>
+                  <id root="a5b64706-9438-4d13-8dcf-651da3ef83bf"/>
+                  <code code="225773000" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Preference"/>
+                  <value code="394849002" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="High priority" xsi:type="CD"/>
+                  <author>
+                    <templateId root="2.16.840.1.113883.10.20.22.4.119"/>
+                    <time value="20130801"/>
+                    <assignedAuthor>
+                      <id root="2.16.840.1.113883.4.1" extension="444222222"/>
+                    </assignedAuthor>
+                  </author>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="RSON">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.143"/>
+                  <id root="7d66f448-ba82-4291-a9da-9e5db5e58803"/>
+                  <code code="225773000" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="preference"/>
+                  <value code="394849002" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED" displayName="High priority" xsi:type="CD"/>
+                  <author>
+                    <templateId root="2.16.840.1.113883.10.20.22.4.119"/>
+                    <time value="20130801"/>
+                    <assignedAuthor>
+                      <id root="20cf14fb-b65c-4c8c-a54d-b0cca834c18c"/>
+                    </assignedAuthor>
+                  </author>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.21.2.3" extension="2014-06-09"/>
+          <code code="62387-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Interventions Provided"/>
+          <title>Interventions Section</title>
+          <text>
+            <table width="100%" border="1">
+              <thead>
+                <tr>
+                  <th>Planned Intervention</th>
+                  <th>Status</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Elevate head of bed</td>
+                  <td>active</td>
+                  <td>September 2, 2013</td>
+                </tr>
+                <tr>
+                  <td>Oxygen administration by nasal cannula</td>
+                  <td>active</td>
+                  <td>September 1, 2013</td>
+                </tr>
+                <tr>
+                  <td>pulse oximetry monitoring</td>
+                  <td>active</td>
+                  <td>September 3, 2013</td>
+                </tr>
+              </tbody>
+            </table>
+            <table width="100%" border="1">
+              <thead>
+                <tr>
+                  <th>Completed Intervention</th>
+                  <th>Status</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Elevate head of bed</td>
+                  <td>completed</td>
+                  <td>August 1, 2013</td>
+                </tr>
+              </tbody>
+            </table>
+          </text>
+          <entry>
+            <act classCode="ACT" moodCode="INT">
+              <templateId root="2.16.840.1.113883.10.20.22.4.146"/>
+              <id root="85fa4b62-e3a9-4385-b064-fe04cca35adb"/>
+              <code code="362956003" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Intervention"/>
+              <statusCode code="active"/>
+              <entryRelationship typeCode="REFR">
+                <act classCode="ACT" moodCode="INT">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.39" extension="2014-06-09"/>
+                  <id root="7658963e-54da-496f-bf18-dea1dddaa3b0"/>
+                  <code code="423171007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Elevation of head of bed"/>
+                  <statusCode code="active"/>
+                  <effectiveTime value="20130902"/>
+                  <author>
+                    <templateId root="2.16.840.1.113883.10.20.22.4.119"/>
+                    <time value="20130901"/>
+                    <assignedAuthor>
+                      <id root="20cf14fb-b65c-4c8c-a54d-b0cca834c18c"/>
+                    </assignedAuthor>
+                  </author>
+                  <entryRelationship typeCode="COMP">
+                    <act classCode="ACT" moodCode="INT">
+                      <templateId root="2.16.840.1.113883.10.20.22.4.129"/>
+                      <id root="03f5e10b-7e79-4610-9626-d2984ff10cc1"/>
+                      <code code="48768-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Payment Sources"/>
+                      <statusCode code="active"/>
+                      <entryRelationship typeCode="COMP">
+                        <act classCode="ACT" moodCode="INT">
+                          <id root="4c9a3be1-5f09-46dd-88e7-14c8ec612e4c"/>
+                          <code code="111" codeSystem="2.16.840.1.113883.3.221.5" codeSystemName="Source of Payment Typology Health Insurance Type Code List" displayName="Medicare HMO"/>
+                          <statusCode code="active"/>
+                        </act>
+                      </entryRelationship>
+                    </act>
+                  </entryRelationship>
+                </act>
+              </entryRelationship>
+              <entryRelationship typeCode="REFR">
+                <procedure classCode="PROC" moodCode="INT">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.41" extension="2014-06-09"/>
+                  <id root="6a560f3d-88fd-4292-9415-f9371adaec46"/>
+                  <code code="371907003" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Oxygen administration by nasal cannula"/>
+                  <statusCode code="active"/>
+                  <effectiveTime value="20130901"/>
+                  <author>
+                    <templateId root="2.16.840.1.113883.10.20.22.4.119"/>
+                    <time value="20130801"/>
+                    <assignedAuthor>
+                      <id root="20cf14fb-b65c-4c8c-a54d-b0cca834c18c"/>
+                    </assignedAuthor>
+                  </author>
+                  <entryRelationship typeCode="COMP">
+                    <act classCode="ACT" moodCode="INT">
+                      <templateId root="2.16.840.1.113883.10.20.22.4.129"/>
+                      <id root="03f5e10b-7e79-4610-9626-d2984ff10cc1"/>
+                      <code code="48768-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Payment Sources"/>
+                      <statusCode code="active"/>
+                      <entryRelationship typeCode="COMP">
+                        <act classCode="ACT" moodCode="INT">
+                          <id root="4c9a3be1-5f09-46dd-88e7-14c8ec612e4c"/>
+                          <code code="111" codeSystem="2.16.840.1.113883.3.221.5" codeSystemName="Source of Payment Typology Health Insurance Type Code List" displayName="Medicare HMO"/>
+                          <statusCode code="active"/>
+                        </act>
+                      </entryRelationship>
+                    </act>
+                  </entryRelationship>
+                </procedure>
+              </entryRelationship>
+              <entryRelationship typeCode="REFR">
+                <observation classCode="OBS" moodCode="INT">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.44" extension="2014-06-09"/>
+                  <id root="b52bee94-c34b-4e2c-8c15-5ad9d6def205"/>
+                  <code code="71850-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Oxygen saturation [Pure mass fraction] in Capillary blood by Oximetry"/>
+                  <statusCode code="active"/>
+                  <effectiveTime value="20130903"/>
+                  <author>
+                    <templateId root="2.16.840.1.113883.10.20.22.4.119"/>
+                    <time value="20130801"/>
+                    <assignedAuthor>
+                      <id root="20cf14fb-b65c-4c8c-a54d-b0cca834c18c"/>
+                    </assignedAuthor>
+                  </author>
+                  <entryRelationship typeCode="COMP">
+                    <act classCode="ACT" moodCode="INT">
+                      <templateId root="2.16.840.1.113883.10.20.22.4.129"/>
+                      <id root="03f5e10b-7e79-4610-9626-d2984ff10cc1"/>
+                      <code code="48768-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Payment Sources"/>
+                      <statusCode code="active"/>
+                      <entryRelationship typeCode="COMP">
+                        <act classCode="ACT" moodCode="INT">
+                          <id root="4c9a3be1-5f09-46dd-88e7-14c8ec612e4c"/>
+                          <code code="111" codeSystem="2.16.840.1.113883.3.221.5" codeSystemName="Source of Payment Typology Health Insurance Type Code List" displayName="Medicare HMO"/>
+                          <statusCode code="active"/>
+                        </act>
+                      </entryRelationship>
+                    </act>
+                  </entryRelationship>
+                </observation>
+              </entryRelationship>
+              <entryRelationship typeCode="RSON">
+                <act classCode="ACT" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.122"/>
+                  <id root="3700b3b0-fbed-11e2-b778-0800200c9a66"/>
+                  <code nullFlavor="NP"/>
+                  <statusCode code="completed"/>
+                </act>
+              </entryRelationship>
+              <entryRelationship typeCode="GEVL">
+                <act classCode="ACT" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.122"/>
+                  <id root="3700b3b0-fbed-11e2-b778-0800200c9a66"/>
+                  <code nullFlavor="NP"/>
+                  <statusCode code="completed"/>
+                </act>
+              </entryRelationship>
+              <entryRelationship typeCode="REFR">
+                <act classCode="ACT" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.141"/>
+                  <code code="432138007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Handoff communication (procedure)"/>
+                  <statusCode code="completed"/>
+                  <effectiveTime value="20130712"/>
+                  <author>
+                    <templateId root="2.16.840.1.113883.10.20.22.4.119"/>
+                    <time value="20130731"/>
+                    <assignedAuthor>
+                      <id root="d839038b-7171-4165-a760-467925b43857"/>
+                      <code code="163W00000X" codeSystem="2.16.840.1.113883.6.101" codeSystemName="Healthcare Provider Taxonomy (HIPAA)" displayName="Nursing Service Providers; Registered Nurse"/>
+                      <assignedPerson>
+                        <name>
+                          <given>Nurse</given>
+                          <family>Florence</family>
+                          <suffix>RN</suffix>
+                        </name>
+                      </assignedPerson>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="IRCP">
+                    <participantRole>
+                      <id root="2.16.840.1.113883.19" extension="1138345"/>
+                      <code code="163W00000X" codeSystem="2.16.840.1.113883.6.101" codeSystemName="NUCC Health Care Provider Taxonomy" displayName="Nursing Service Providers; Registered Nurse"/>
+                      <addr>
+                        <streetAddressLine>1006 Health Drive</streetAddressLine>
+                        <city>Ann Arbor</city>
+                        <state>MI</state>
+                        <postalCode>97867</postalCode>
+                        <country>US</country>
+                      </addr>
+                      <telecom value="tel:+1(555)555-1014" use="WP"/>
+                      <playingEntity>
+                        <name>
+                          <family>Nancy</family>
+                          <given>Nightingale</given>
+                          <suffix>RN</suffix>
+                        </name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                </act>
+              </entryRelationship>
+            </act>
+          </entry>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.131"/>
+              <id root="b3c091b3-f9a4-41e4-a8e4-2d1b11f2eb22"/>
+              <code code="362956003" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Intervention"/>
+              <statusCode code="completed"/>
+              <entryRelationship typeCode="REFR">
+                <act classCode="ACT" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.12" extension="2014-06-09"/>
+                  <id root="7658963e-54da-496f-bf18-dea1dddaa3b0"/>
+                  <code code="423171007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Elevation of head of bed"/>
+                  <statusCode code="completed"/>
+                  <effectiveTime value="20130801"/>
+                </act>
+              </entryRelationship>
+              <entryRelationship typeCode="RSON">
+                <act classCode="ACT" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.122"/>
+                  <id root="3700b3b0-fbed-11e2-b778-0800200c9a66"/>
+                  <code nullFlavor="NP"/>
+                  <statusCode code="completed"/>
+                </act>
+              </entryRelationship>
+              <entryRelationship typeCode="REFR">
+                <act classCode="ACT" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.122"/>
+                  <id root="3700b3b0-fbed-11e2-b778-0800200c9a66"/>
+                  <code nullFlavor="NP"/>
+                  <statusCode code="completed"/>
+                </act>
+              </entryRelationship>
+              <entryRelationship typeCode="GEVL">
+                <act classCode="ACT" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.122"/>
+                  <id root="3700b3b0-fbed-11e2-b778-0800200c9a66"/>
+                  <code nullFlavor="NP"/>
+                  <statusCode code="completed"/>
+                </act>
+              </entryRelationship>
+              <entryRelationship typeCode="REFR">
+                <act classCode="ACT" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.141"/>
+                  <code code="432138007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Handoff communication (procedure)"/>
+                  <statusCode code="completed"/>
+                  <effectiveTime value="20130712"/>
+                  <author>
+                    <templateId root="2.16.840.1.113883.10.20.22.4.119"/>
+                    <time value="20130731"/>
+                    <assignedAuthor>
+                      <id root="d839038b-7171-4165-a760-467925b43857"/>
+                      <code code="163W00000X" codeSystem="2.16.840.1.113883.6.101" codeSystemName="Healthcare Provider Taxonomy (HIPAA)" displayName="Nursing Service Providers; Registered Nurse"/>
+                      <assignedPerson>
+                        <name>
+                          <given>Nurse</given>
+                          <family>Florence</family>
+                          <suffix>RN</suffix>
+                        </name>
+                      </assignedPerson>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="IRCP">
+                    <participantRole>
+                      <id root="2.16.840.1.113883.19" extension="1138345"/>
+                      <code code="163W00000X" codeSystem="2.16.840.1.113883.6.101" codeSystemName="NUCC Health Care Provider Taxonomy" displayName="Nursing Service Providers; Registered Nurse"/>
+                      <addr>
+                        <streetAddressLine>1006 Health Drive</streetAddressLine>
+                        <city>Ann Arbor</city>
+                        <state>MI</state>
+                        <postalCode>97867</postalCode>
+                        <country>US</country>
+                      </addr>
+                      <telecom value="tel:+1(555)555-1014" use="WP"/>
+                      <playingEntity>
+                        <name>
+                          <family>Nancy</family>
+                          <given>Nightingale</given>
+                          <suffix>RN</suffix>
+                        </name>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                </act>
+              </entryRelationship>
+            </act>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.61"/>
+          <code code="11383-7" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Patient Problem Outcome"/>
+          <title>Health Status Evaluations/Outcomes Section</title>
+          <text>
+            <table width="100%" border="1">
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Outcome</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Pulse oximetry</td>
+                  <td>95%</td>
+                  <td>August 6, 2013</td>
+                </tr>
+              </tbody>
+            </table>
+          </text>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.144"/>
+              <id root="0aaaa123-24e2-46b3-9d49-6b753c712dec"/>
+              <code code="44616-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Pulse oximetry panel"/>
+              <statusCode code="completed"/>
+              <effectiveTime value="20130806"/>
+              <value value="95.0" unit="%" xsi:type="PQ"/>
+              <author>
+                <time value="20130806"/>
+                <assignedAuthor>
+                  <id root="20cf14fb-b65c-4c8c-a54d-b0cca834c18c"/>
+                </assignedAuthor>
+              </author>
+              <entryRelationship typeCode="RSON">
+                <act classCode="ACT" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.122"/>
+                  <id root="b3c091b3-f9a4-41e4-a8e4-2d1b11f2eb22"/>
+                  <code nullFlavor="NP"/>
+                  <statusCode code="completed"/>
+                </act>
+              </entryRelationship>
+              <entryRelationship typeCode="GEVL">
+                <act classCode="ACT" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.122"/>
+                  <id root="3700b3b0-fbed-11e2-b778-0800200c9a66"/>
+                  <code nullFlavor="NP"/>
+                  <statusCode code="completed"/>
+                </act>
+              </entryRelationship>
+              <entryRelationship typeCode="SPRT" inversionInd="true">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.110"/>
+                  <id root="2afcf057-aae4-47cf-bfee-b7498e300424"/>
+                  <code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4"/>
+                  <statusCode code="completed"/>
+                  <value code="390802008" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Goal achieved" xsi:type="CD"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <code code="DOCCLIN" codeSystem="2.16.840.1.113883.5.6" codeSystemName="ActClass" displayName="clinical document"/>
+              <reference typeCode="REFR">
+                <externalDocument classCode="DOCCLIN">
+                  <id root="1.2.840.113619.2.62.994044785528.12" extension="20060828170821659"/>
+                  <code code="18842-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Discharge summary"/>
+                </externalDocument>
+              </reference>
+            </act>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

@@ -1,0 +1,925 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ClinicalDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:hl7-org:v3" xmlns:voc="urn:hl7-org:v3/voc" xmlns:sdtc="urn:hl7-org:sdtc">
+  <realmCode code="US"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_HD000040"/>
+  <templateId root="2.16.840.1.113883.10.20.22.1.2" extension="2014-06-09"/>
+  <id root="be84a8e4-a22e-4210-a4a6-b3c48273e84c" extension="EHRVersion2.0"/>
+  <code code="34133-9" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Summary of episode note"/>
+  <title>Summary of Patient Chart</title>
+  <effectiveTime value="20141015103026-0500"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" codeSystemName="Confidentiality" displayName="normal"/>
+  <languageCode code="en-US"/>
+  <setId root="2.16.840.1.113883.19.5.99999.19" extension="sTT988"/>
+  <versionNumber value="1"/>
+  <recordTarget>
+    <patientRole>
+      <id root="1.3.6.1.4.1.16517.1" extension="98765432"/>
+      <id root="2.16.840.1.113883.4.1" extension="12345679"/>
+      <addr use="HP">
+        <streetAddressLine>4567 Residence Rd</streetAddressLine>
+        <city>Beaverton</city>
+        <postalCode>97867</postalCode>
+        <state>OR</state>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:+1(444)444-4444" use="MC"/>
+      <telecom value="mailto:Isbella.Jones.CCD@gmail.com"/>
+      <patient>
+        <name use="L">
+          <given>Isabella</given>
+          <family qualifier="SP">Jones</family>
+        </name>
+        <administrativeGenderCode code="F" codeSystem="2.16.840.1.113883.5.1" codeSystemName="AdministrativeGender" displayName="Female"/>
+        <birthTime value="19501219"/>
+        <maritalStatusCode code="M" codeSystem="2.16.840.1.113883.5.2" codeSystemName="MaritalStatusCode" displayName="Married"/>
+        <religiousAffiliationCode code="1013" codeSystem="2.16.840.1.113883.5.1076" codeSystemName="HL7 Religious Affiliation" displayName="Christian (non-Catholic, non-specific)"/>
+        <raceCode code="2106-3" codeSystem="2.16.840.1.113883.6.238" codeSystemName="Race &amp; Ethnicity - CDC" displayName="White"/>
+        <sdtc:raceCode code="2114-7" codeSystem="2.16.840.1.113883.6.238" codeSystemName="Race &amp; Ethnicity - CDC" displayName="Italian"/>
+        <ethnicGroupCode code="2186-5" codeSystem="2.16.840.1.113883.6.238" codeSystemName="Race &amp; Ethnicity - CDC" displayName="Not Hispanic or Latino"/>
+        <guardian>
+          <code code="POWATT" codeSystem="2.16.840.1.113883.1.11.19830" codeSystemName="ResponsibleParty" displayName="Power of Attorney"/>
+          <addr use="HP">
+            <streetAddressLine>4567 Residence Rd</streetAddressLine>
+            <city>Beaverton</city>
+            <state>OR</state>
+            <postalCode>97867</postalCode>
+            <country>US</country>
+          </addr>
+          <telecom value="tel:+1(444)444-4444" use="MC"/>
+          <guardianPerson>
+            <name>
+              <given>Boris</given>
+              <given qualifier="CL">Bo</given>
+              <family>Jones</family>
+            </name>
+          </guardianPerson>
+        </guardian>
+        <birthplace>
+          <place>
+            <addr>
+              <streetAddressLine>4444 Home Street</streetAddressLine>
+              <city>Beaverton</city>
+              <state>OR</state>
+              <postalCode>97867</postalCode>
+              <country>US</country>
+            </addr>
+          </place>
+        </birthplace>
+        <languageCommunication>
+          <languageCode code="ita"/>
+          <modeCode code="ESP" codeSystem="2.16.840.1.113883.5.60" codeSystemName="LanguageAbilityMode" displayName="Expressed spoken"/>
+          <proficiencyLevelCode code="G" codeSystem="2.16.840.1.113883.5.61" codeSystemName="LanguageAbilityProficiency" displayName="Good"/>
+          <preferenceInd value="true"/>
+        </languageCommunication>
+        <languageCommunication>
+          <languageCode code="eng"/>
+          <modeCode code="ESP" codeSystem="2.16.840.1.113883.5.60" codeSystemName="LanguageAbilityMode" displayName="Expressed spoken"/>
+          <proficiencyLevelCode code="P" codeSystem="2.16.840.1.113883.5.61" codeSystemName="LanguageAbilityProficiency" displayName="Poor"/>
+          <preferenceInd value="false"/>
+        </languageCommunication>
+      </patient>
+      <providerOrganization>
+        <id root="1.1.1.1.1.1.1.1.2" extension="219BX"/>
+        <name>The Doctors Together Physician Group</name>
+        <telecom value="tel: +1(555)555-5000" use="WP"/>
+        <addr>
+          <streetAddressLine>1007 Health Drive</streetAddressLine>
+          <city>Portland</city>
+          <state>OR</state>
+          <postalCode>99123</postalCode>
+          <country>US</country>
+        </addr>
+      </providerOrganization>
+    </patientRole>
+  </recordTarget>
+  <author>
+    <time value="20141015103026-0500"/>
+    <assignedAuthor>
+      <id root="2.16.840.1.113883.4.6" extension="5555555555"/>
+      <code code="207QA0505X" codeSystem="2.16.840.1.113883.6.101" codeSystemName="Healthcare Provider Taxonomy (HIPAA)" displayName="Allopathic &amp; Osteopathic Physicians; Family Medicine, Adult Medicine"/>
+      <addr>
+        <streetAddressLine>1004 Healthcare Drive </streetAddressLine>
+        <city>Portland</city>
+        <state>OR</state>
+        <postalCode>99123</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:+1(555)555-1004" use="WP"/>
+      <assignedPerson>
+        <name>
+          <given>Patricia</given>
+          <given qualifier="CL">Patty</given>
+          <family>Primary</family>
+          <suffix qualifier="AC">M.D.</suffix>
+        </name>
+      </assignedPerson>
+    </assignedAuthor>
+  </author>
+  <author>
+    <time value="20141015103026-0500"/>
+    <assignedAuthor>
+      <id nullFlavor="NI"/>
+      <addr>
+        <streetAddressLine>1004 Healthcare Drive </streetAddressLine>
+        <city>Portland</city>
+        <state>OR</state>
+        <postalCode>99123</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:+1(555)555-1004" use="WP"/>
+      <assignedAuthoringDevice>
+        <manufacturerModelName>Generic EHR Clinical System 2.0.0.0.0.0</manufacturerModelName>
+        <softwareName>Generic EHR C-CDA Factory 2.0.0.0.0.0 - C-CDA Transform 2.0.0.0.0</softwareName>
+      </assignedAuthoringDevice>
+      <representedOrganization>
+        <id root="1.3.6.1.4.1.22812.3.99930.3" extension="3"/>
+        <name>The Doctors Together Physician Group</name>
+        <telecom value="tel:+1(555)555-1004"/>
+        <addr>
+          <streetAddressLine>1004 Healthcare Drive </streetAddressLine>
+          <city>Portland</city>
+          <state>OR</state>
+          <postalCode>99123</postalCode>
+          <country>US</country>
+        </addr>
+      </representedOrganization>
+    </assignedAuthor>
+  </author>
+  <dataEnterer>
+    <assignedEntity>
+      <id root="2.16.840.1.113883.4.6" extension="333777777"/>
+      <addr>
+        <streetAddressLine>1007 Healthcare Drive</streetAddressLine>
+        <city>Portland</city>
+        <state>OR</state>
+        <postalCode>99123</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:+1(555)555-1050" use="WP"/>
+      <assignedPerson>
+        <name>
+          <given>Ellen</given>
+          <family>Enter</family>
+        </name>
+      </assignedPerson>
+    </assignedEntity>
+  </dataEnterer>
+  <informant>
+    <assignedEntity>
+      <id root="1.1.1.1.1.1.1.4" extension="333444444"/>
+      <addr>
+        <streetAddressLine>1017 Health Drive</streetAddressLine>
+        <city>Portland</city>
+        <state>OR</state>
+        <postalCode>99123</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:+1(555)555-1017" use="WP"/>
+      <assignedPerson>
+        <name>
+          <given>William</given>
+          <given qualifier="CL">Bill</given>
+          <family>Beaker</family>
+        </name>
+      </assignedPerson>
+      <representedOrganization>
+        <name>Good Health Laboratory</name>
+      </representedOrganization>
+    </assignedEntity>
+  </informant>
+  <informant>
+    <relatedEntity classCode="PRS">
+      <code code="SPS" codeSystem="2.16.840.1.113883.1.11.19563" codeSystemName="Personal Relationship Role Type Value Set" displayName="SPOUSE"/>
+      <relatedPerson>
+        <name>
+          <given>Boris</given>
+          <given qualifier="CL">Bo</given>
+          <family>Jones</family>
+        </name>
+      </relatedPerson>
+    </relatedEntity>
+  </informant>
+  <custodian>
+    <assignedCustodian>
+      <representedCustodianOrganization>
+        <id root="1.1.1.1.1.1.1.1.3" extension="321CX"/>
+        <name>Good Health HIE</name>
+        <telecom value="tel:+1(555)555-1009" use="WP"/>
+        <addr use="WP">
+          <streetAddressLine>1009 Healthcare Drive </streetAddressLine>
+          <city>Portland</city>
+          <state>OR</state>
+          <postalCode>99123</postalCode>
+          <country>US</country>
+        </addr>
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <informationRecipient>
+    <intendedRecipient>
+      <informationRecipient>
+        <name>
+          <given>Sara</given>
+          <family>Specialize</family>
+          <suffix qualifier="AC">M.D.</suffix>
+        </name>
+      </informationRecipient>
+      <receivedOrganization>
+        <name>The DoctorsApart Physician Group</name>
+      </receivedOrganization>
+    </intendedRecipient>
+  </informationRecipient>
+  <legalAuthenticator>
+    <time value="20141015103026-0500"/>
+    <signatureCode code="S"/>
+    <assignedEntity>
+      <id root="2.16.840.1.113883.4.6" extension="5555555555"/>
+      <code code="207QA0505X" codeSystem="2.16.840.1.113883.6.101" codeSystemName="Healthcare Provider Taxonomy (HIPAA)" displayName="Allopathic &amp; Osteopathic Physicians; Family Medicine, Adult Medicine"/>
+      <addr>
+        <streetAddressLine>1004 Healthcare Drive </streetAddressLine>
+        <city>Portland</city>
+        <state>OR</state>
+        <postalCode>99123</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:+1(555)555-1004" use="WP"/>
+      <assignedPerson>
+        <name>
+          <given>Patricia</given>
+          <given qualifier="CL">Patty</given>
+          <family>Primary</family>
+          <suffix qualifier="AC">M.D.</suffix>
+        </name>
+      </assignedPerson>
+    </assignedEntity>
+  </legalAuthenticator>
+  <authenticator>
+    <time value="20141015103026-0500"/>
+    <signatureCode code="S"/>
+    <assignedEntity>
+      <id root="2.16.840.1.113883.4.6" extension="5555555555"/>
+      <code code="207QA0505X" codeSystem="2.16.840.1.113883.6.101" codeSystemName="Healthcare Provider Taxonomy (HIPAA)" displayName="Allopathic &amp; Osteopathic Physicians; Family Medicine, Adult Medicine"/>
+      <addr>
+        <streetAddressLine>1004 Healthcare Drive </streetAddressLine>
+        <city>Portland</city>
+        <state>OR</state>
+        <postalCode>99123</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:+1(555)555-1004" use="WP"/>
+      <assignedPerson>
+        <name>
+          <given>Patricia</given>
+          <given qualifier="CL">Patty</given>
+          <family>Primary</family>
+          <suffix qualifier="AC">M.D.</suffix>
+        </name>
+      </assignedPerson>
+    </assignedEntity>
+  </authenticator>
+  <participant typeCode="IND">
+    <associatedEntity classCode="NOK">
+      <addr use="HP">
+        <streetAddressLine>2222 Home Street</streetAddressLine>
+        <city>Beaverton</city>
+        <state>OR</state>
+        <postalCode>97867</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:+1(555)555-2008" use="MC"/>
+      <associatedPerson>
+        <name>
+          <given>Boris</given>
+          <given qualifier="CL">Bo</given>
+          <family>Jones</family>
+        </name>
+      </associatedPerson>
+    </associatedEntity>
+  </participant>
+  <participant typeCode="IND">
+    <associatedEntity classCode="ECON">
+      <addr use="HP">
+        <streetAddressLine>2222 Home Street</streetAddressLine>
+        <city>Beaverton</city>
+        <state>OR</state>
+        <postalCode>97867</postalCode>
+        <country>US</country>
+      </addr>
+      <telecom value="tel:+1(555)555-2008" use="MC"/>
+      <associatedPerson>
+        <name>
+          <given>Boris</given>
+          <given qualifier="CL">Bo</given>
+          <family>Jones</family>
+        </name>
+      </associatedPerson>
+    </associatedEntity>
+  </participant>
+  <documentationOf>
+    <serviceEvent classCode="PCPR">
+      <effectiveTime>
+        <low value="20141001"/>
+        <high value="20141015103026-0500"/>
+      </effectiveTime>
+      <performer typeCode="PRF">
+        <functionCode code="PCP" codeSystem="2.16.840.1.113883.5.88" codeSystemName="Participation Function" displayName="primary care physician">
+          <originalText>Primary Care Provider</originalText>
+        </functionCode>
+        <assignedEntity>
+          <id root="2.16.840.1.113883.4.6" extension="5555555555"/>
+          <code code="207QA0505X" codeSystem="2.16.840.1.113883.6.101" codeSystemName="Healthcare Provider Taxonomy (HIPAA)" displayName="Allopathic &amp; Osteopathic Physicians; Family Medicine, Adult Medicine"/>
+          <addr>
+            <streetAddressLine>1004 Healthcare Drive </streetAddressLine>
+            <city>Portland</city>
+            <state>OR</state>
+            <postalCode>99123</postalCode>
+            <country>US</country>
+          </addr>
+          <telecom value="tel:+1(555)555-1004" use="WP"/>
+          <assignedPerson>
+            <name>
+              <given>Patricia</given>
+              <given qualifier="CL">Patty</given>
+              <family>Primary</family>
+              <suffix qualifier="AC">M.D.</suffix>
+            </name>
+          </assignedPerson>
+          <representedOrganization>
+            <id root="1.1.1.1.1.1.1.1.2" extension="219BX"/>
+            <name>The DoctorsTogether Physician Group</name>
+            <telecom value="tel: +1(555)555-5000" use="WP"/>
+            <addr>
+              <streetAddressLine>1004 Health Drive</streetAddressLine>
+              <city>Portland</city>
+              <state>OR</state>
+              <postalCode>99123</postalCode>
+              <country>US</country>
+            </addr>
+          </representedOrganization>
+        </assignedEntity>
+      </performer>
+    </serviceEvent>
+  </documentationOf>
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.6.1" extension="2014-06-09"/>
+          <code code="48765-2" codeSystem="2.16.840.1.113883.6.1"/>
+          <title>ALLERGIES AND ADVERSE REACTIONS</title>
+          <text>
+            <paragraph>No known allergies</paragraph>
+          </text>
+          <entry typeCode="DRIV">
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.30" extension="2014-06-09"/>
+              <id root="36e3e930-7b14-11db-9fe1-0800200c9a66"/>
+              <code code="CONC" codeSystem="2.16.840.1.113883.5.6"/>
+              <statusCode code="active"/>
+              <effectiveTime>
+                <low value="20141003103026-0500"/>
+              </effectiveTime>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN" negationInd="true">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.7" extension="2014-06-09"/>
+                  <id root="4adc1020-7b14-11db-9fe1-0800200c9a66"/>
+                  <code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4"/>
+                  <statusCode code="completed"/>
+                  <effectiveTime>
+                    <low nullFlavor="NA"/>
+                  </effectiveTime>
+                  <value code="419199007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Allergy to substance (disorder)" xsi:type="CD"/>
+                  <author>
+                    <time value="20141003103026-0500"/>
+                    <assignedAuthor>
+                      <id root="2.16.840.1.113883.4.6" extension="99999999"/>
+                      <code code="200000000X" codeSystem="2.16.840.1.113883.6.101" displayName="Allopathic &amp; Osteopathic Physicians"/>
+                      <telecom value="tel:555-555-1002" use="WP"/>
+                      <assignedPerson>
+                        <name>
+                          <given>Henry</given>
+                          <family>Seven</family>
+                        </name>
+                      </assignedPerson>
+                    </assignedAuthor>
+                  </author>
+                  <participant typeCode="CSM">
+                    <participantRole classCode="MANU">
+                      <playingEntity classCode="MMAT">
+                        <code code="105590001" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Substance"/>
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section nullFlavor="NI">
+          <templateId root="2.16.840.1.113883.10.20.22.2.1.1" extension="2014-06-09"/>
+          <code code="10160-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HISTORY OF MEDICATION USE"/>
+          <title>MEDICATIONS</title>
+          <text>
+            <paragraph>No information</paragraph>
+          </text>
+        </section>
+      </component>
+      <component>
+        <section nullFlavor="NI">
+          <templateId root="2.16.840.1.113883.10.20.22.2.5.1" extension="2014-06-09"/>
+          <code code="11450-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="PROBLEM LIST"/>
+          <title>PROBLEMS</title>
+          <text>No Information</text>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.7.1" extension="2014-06-09"/>
+          <code code="47519-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HISTORY OF PROCEDURES"/>
+          <title>PROCEDURES</title>
+          <text>
+            <table>
+              <thead>
+                <tr>
+                  <th>Description</th>
+                  <th>Date and Time (Range)</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr ID="Procedure1">
+                  <td ID="ProcedureDesc1">Laparoscopic appendectomy</td>
+                  <td>03 Feb 2014 09:22am- 03 Feb 2014 11:15am</td>
+                  <td>Completed</td>
+                </tr>
+                <tr ID="Procedure2">
+                  <td ID="ProcedureDesc2">Electrocardiogram (12-Lead)</td>
+                  <td>29 Mar 2014 09:15am</td>
+                  <td>Completed</td>
+                </tr>
+                <tr ID="Procedure3">
+                  <td ID="ProcedureDesc3">Individual Counseling For Medical Nutrition </td>
+                  <td>29 Mar 2014 10:45am</td>
+                  <td>Completed</td>
+                </tr>
+              </tbody>
+            </table>
+          </text>
+          <entry typeCode="DRIV">
+            <procedure classCode="PROC" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.14" extension="2014-06-09"/>
+              <id root="64af26d5-88ef-4169-ba16-c6ef16a1824f"/>
+              <code code="6025007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED-CT" displayName="Laparoscopic appendectomy" xsi:type="CE">
+                <originalText> Laparoscopic appendectomy<reference value="#ProcedureDesc1"/>
+                </originalText>
+                <translation code="44970" codeSystem="2.16.840.1.113883.6.12" codeSystemName="CPT" displayName="Laparoscopic Appendectomy" xsi:type="CE"/>
+                <translation code="0DTJ4ZZ" codeSystem="2.16.840.1.113883.6.4" codeSystemName="ICD-10-PCS" displayName="Resection of Appendix, Percutaneous Endoscopic Approach" xsi:type="CE"/>
+                <translation code="47.01" codeSystem="2.16.840.1.113883.6.104" codeSystemName="ICD-9-CM" displayName="Laparoscopic appendectomy" xsi:type="CE"/>
+              </code>
+              <text>
+                <reference value="#Procedure1"/>
+              </text>
+              <statusCode code="completed"/>
+              <effectiveTime>
+                <low value="20141002103026-0500"/>
+                <high value="20141002124245-0500"/>
+              </effectiveTime>
+              <methodCode code="51316009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED-CT" displayName="Laparoscopic procedure"/>
+              <targetSiteCode code="181255000" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED-CT" displayName="Entire appendix"/>
+              <performer>
+                <assignedEntity>
+                  <id root="2.16.840.1.113883.19.5.9999.456" extension="2981823"/>
+                  <addr>
+                    <streetAddressLine>1001 Village Avenue</streetAddressLine>
+                    <city>Portland</city>
+                    <state>OR</state>
+                    <postalCode>99123</postalCode>
+                    <country>US</country>
+                  </addr>
+                  <telecom value="+1(555)555-5000" use="WP"/>
+                  <representedOrganization>
+                    <id root="2.16.840.1.113883.19.5.9999.1393"/>
+                    <name>Community Health and Hospitals</name>
+                    <telecom value="+1(555)555-5000" use="WP"/>
+                    <addr>
+                      <streetAddressLine>1001 Village Avenue</streetAddressLine>
+                      <city>Portland</city>
+                      <state>OR</state>
+                      <postalCode>99123</postalCode>
+                      <country>US</country>
+                    </addr>
+                  </representedOrganization>
+                </assignedEntity>
+              </performer>
+            </procedure>
+          </entry>
+          <entry typeCode="DRIV">
+            <observation classCode="OBS" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.13" extension="2014-06-09"/>
+              <id root="c03e5445-af1b-4911-a419-e2782f21448c"/>
+              <code code="268400002" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED-CT" displayName="12 lead electrocardiogram" xsi:type="CE">
+                <originalText> Electrocardiogram (12-Lead)<reference value="#ProcedureDesc2"/>
+                </originalText>
+                <translation code="93000" codeSystem="2.16.840.1.113883.6.12" codeSystemName="CPT" displayName="Electrocardiogram, complete" xsi:type="CE"/>
+                <translation code="G8704" codeSystem="2.16.840.1.113883.6.13" codeSystemName="HCPCS" displayName="12-Lead Electrocardiogram (Ecg) Performed" xsi:type="CE"/>
+                <translation code="89.52" codeSystem="2.16.840.1.113883.6.104" codeSystemName="ICD-9 Procedure" displayName="Electrocardiogram" xsi:type="CE"/>
+                <translation code="4A02X4Z" codeSystem="2.16.840.1.113883.6.4" codeSystemName="ICD-10 Procedure" displayName="Measurement of Cardiac Electrical Activity, External Approach" xsi:type="CE"/>
+              </code>
+              <text>
+                <reference value="#Procedure2"/>
+              </text>
+              <statusCode code="completed"/>
+              <effectiveTime value="20141001103026-0500"/>
+              <value code="251135002" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED-CT" displayName="Borderline normal electrocardiogram" xsi:type="CD"/>
+              <targetSiteCode code="302509004" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED-CT" displayName="Entire heart"/>
+              <performer>
+                <assignedEntity>
+                  <id root="2.16.840.1.113883.19.5.9999.456" extension="2981823"/>
+                  <addr>
+                    <streetAddressLine>1001 Village Avenue</streetAddressLine>
+                    <city>Portland</city>
+                    <state>OR</state>
+                    <postalCode>99123</postalCode>
+                    <country>US</country>
+                  </addr>
+                  <telecom value="+1(555)555-5000" use="WP"/>
+                  <representedOrganization>
+                    <id root="2.16.840.1.113883.19.5.9999.1393"/>
+                    <name>Community Health and Hospitals</name>
+                    <telecom value="+1(555)555-5000" use="WP"/>
+                    <addr>
+                      <streetAddressLine>1001 Village Avenue</streetAddressLine>
+                      <city>Portland</city>
+                      <state>OR</state>
+                      <postalCode>99123</postalCode>
+                      <country>US</country>
+                    </addr>
+                  </representedOrganization>
+                </assignedEntity>
+              </performer>
+            </observation>
+          </entry>
+          <entry typeCode="DRIV">
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.12" extension="2014-06-09"/>
+              <id root="9c0f070c-2e9e-4be1-a5b5-ff6d0f68123c"/>
+              <code code="61310001" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED-CT" displayName="Nutrition education" xsi:type="CE">
+                <originalText> Individual Counseling For Medical Nutrition<reference value="#ProcedureDesc3"/>
+                </originalText>
+                <translation code="97802" codeSystem="2.16.840.1.113883.6.12" codeSystemName="CPT" displayName="Medical nutrition therapy; initial assessment and intervention, individual, face-to-face with the patient, each 15 minutes" xsi:type="CE"/>
+                <translation code="S9470" codeSystem="2.16.840.1.113883.6.13" codeSystemName="HCPCS" displayName="Nutritional counseling, diet" xsi:type="CE"/>
+                <translation code="V65.3" codeSystem="2.16.840.1.113883.6.103" codeSystemName="ICD-9 Diagnosis" displayName="Dietary surveillance and counseling" xsi:type="CE"/>
+                <translation code="Z71.3" codeSystem="2.16.840.1.113883.6.90" codeSystemName="ICD-10 Diagnosis" displayName="Dietary counseling and surveillance" xsi:type="CE"/>
+              </code>
+              <text>
+                <reference value="#Procedure3"/>
+              </text>
+              <statusCode code="completed"/>
+              <effectiveTime value="20141001143221-0500"/>
+              <performer>
+                <assignedEntity>
+                  <id root="2.16.840.1.113883.19.5.9999.456" extension="2981823"/>
+                  <addr>
+                    <streetAddressLine>1001 Village Avenue</streetAddressLine>
+                    <city>Portland</city>
+                    <state>OR</state>
+                    <postalCode>99123</postalCode>
+                    <country>US</country>
+                  </addr>
+                  <telecom value="+1(555)555-5000" use="WP"/>
+                  <representedOrganization>
+                    <id root="2.16.840.1.113883.19.5.9999.1393"/>
+                    <name>Community Health and Hospitals</name>
+                    <telecom value="+1(555)555-5000" use="WP"/>
+                    <addr>
+                      <streetAddressLine>1001 Village Avenue</streetAddressLine>
+                      <city>Portland</city>
+                      <state>OR</state>
+                      <postalCode>99123</postalCode>
+                      <country>US</country>
+                    </addr>
+                  </representedOrganization>
+                </assignedEntity>
+              </performer>
+            </act>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.3.1" extension="2014-06-09"/>
+          <code code="30954-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="RESULTS"/>
+          <title>RESULTS</title>
+          <text>
+            <table width="100%" border="1">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Actual Result</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>CBC with Ordered Manual Differential panel - Blood</td>
+                  <td/>
+                  <td>8/6/2012</td>
+                </tr>
+                <tr>
+                  <td>
+                    <content ID="result5">Leukocytes [#/​volume] in Blood by Manual count [LOINC: 804-5]</content>
+                  </td>
+                  <td>Pending</td>
+                  <td>8/6/2012 11:45am</td>
+                </tr>
+              </tbody>
+            </table>
+          </text>
+          <entry typeCode="DRIV">
+            <organizer classCode="BATTERY" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.1" extension="2014-06-09"/>
+              <id root="7d5a02b0-67a4-11db-bd13-0800200c9a66"/>
+              <code code="57782-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="CBC with Ordered Manual Differential panel - Blood" xsi:type="CE"/>
+              <statusCode code="active"/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.2" extension="2014-06-09"/>
+                  <id root="68762391-bfa5-4dfa-9f6f-d37109a97d19"/>
+                  <code code="804-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Leukocytes [#/​volume] in Blood by Manual count" xsi:type="CE"/>
+                  <text>
+                    <reference value="#result5"/>
+                  </text>
+                  <statusCode code="active"/>
+                  <effectiveTime value="20141015103026-0500"/>
+                  <value nullFlavor="NA" xsi:type="PQ"/>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.17" extension="2014-06-09"/>
+          <code code="29762-2" codeSystem="2.16.840.1.113883.6.1" displayName="Social History"/>
+          <title>SOCIAL HISTORY</title>
+          <text>
+            <table width="100%" border="1">
+              <thead>
+                <tr>
+                  <th>Social History Observation</th>
+                  <th>Description</th>
+                  <th>Dates Observed</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Current Smoking Status</td>
+                  <td>
+                    <content ID="soc1"/>Unknown if ever smoked</td>
+                  <td>September 10, 2012 11:45am</td>
+                </tr>
+              </tbody>
+            </table>
+          </text>
+          <entry typeCode="DRIV">
+            <observation classCode="OBS" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.78" extension="2014-06-09"/>
+              <id root="2.16.840.1.113883.19" extension="123456789"/>
+              <code code="72166-2" codeSystem="2.16.840.1.113883.6.1" displayName="Tobacco smoking status NHIS"/>
+              <statusCode code="completed"/>
+              <effectiveTime value="20141001103026-0500"/>
+              <value code="266927001" codeSystem="2.16.840.1.113883.6.96" displayName="Tobacco smoking consumption unknown" xsi:type="CD"/>
+              <author>
+                <time value="20141001103026-0500"/>
+                <assignedAuthor>
+                  <id root="1.1.1.1.1.1.1.2" extension="5555555555"/>
+                </assignedAuthor>
+              </author>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.4.1" extension="2014-06-09"/>
+          <code code="8716-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Vital signs"/>
+          <title>Vital Signs (Last Filed)</title>
+          <text>
+            <table>
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Blood Pressure</th>
+                  <th>Pulse</th>
+                  <th>Temperature</th>
+                  <th>Respiratory Rate</th>
+                  <th>Height</th>
+                  <th>Weight</th>
+                  <th>BMI</th>
+                  <th>SpO2</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>05/20/2014 7:36pm</td>
+                  <td>
+                    <content ID="SystolicBP_1">120</content>/<content ID="DiastolicBP_1">80</content>mm[Hg] </td>
+                  <td ID="Pulse_1">80 /min</td>
+                  <td ID="Temp_1">37.2 C</td>
+                  <td ID="RespRate_1">18 /min</td>
+                  <td ID="Height_1">170.2 cm</td>
+                  <td ID="Weight_1">108.8 kg</td>
+                  <td ID="BMI_1">37.58 kg/m2</td>
+                  <td ID="SPO2_1">98%</td>
+                </tr>
+              </tbody>
+            </table>
+          </text>
+          <entry typeCode="DRIV">
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.26" extension="2014-06-09"/>
+              <id root="e6c800c4-4a71-41bf-80e2-e741dd1168e9"/>
+              <code code="74728-7" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="VITAL SIGNS"/>
+              <statusCode code="completed"/>
+              <effectiveTime value="20141001103026-0500"/>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09"/>
+                  <id root="fdbd831b-5919-4f06-9467-76b07022f8e8"/>
+                  <code code="8480-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Systolic blood pressure"/>
+                  <text>
+                    <reference value="#SystolicBP_1"/>
+                  </text>
+                  <statusCode code="completed"/>
+                  <effectiveTime value="20141001103026-0500"/>
+                  <value value="120.0" unit="mm[Hg]" xsi:type="PQ"/>
+                  <author>
+                    <time value="20141001103026-0500"/>
+                    <assignedAuthor>
+                      <id root="1.1.1.1.1.1.1.2" extension="5555555555"/>
+                    </assignedAuthor>
+                  </author>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09"/>
+                  <id root="553f3f45-9046-4659-b3e7-5de904003550"/>
+                  <code code="8462-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diastolic blood pressure"/>
+                  <text>
+                    <reference value="#DiastolicBP_1"/>
+                  </text>
+                  <statusCode code="completed"/>
+                  <effectiveTime value="20141001103026-0500"/>
+                  <value value="80.0" unit="mm[Hg]" xsi:type="PQ"/>
+                  <author>
+                    <time value="20141001103026-0500"/>
+                    <assignedAuthor>
+                      <id root="1.1.1.1.1.1.1.2" extension="5555555555"/>
+                    </assignedAuthor>
+                  </author>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09"/>
+                  <id root="77bfe276-a1dd-4372-9072-e603905acc07"/>
+                  <code code="8867-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Heart rate"/>
+                  <text>
+                    <reference value="#Pulse_1"/>
+                  </text>
+                  <statusCode code="completed"/>
+                  <effectiveTime value="20141001103026-0500"/>
+                  <value value="80.0" unit="/min" xsi:type="PQ"/>
+                  <author>
+                    <time value="20141001103026-0500"/>
+                    <assignedAuthor>
+                      <id root="1.1.1.1.1.1.1.2" extension="5555555555"/>
+                    </assignedAuthor>
+                  </author>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09"/>
+                  <id root="24faa204-db62-4610-864f-cb50b650d0fa"/>
+                  <code code="8310-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Body temperature"/>
+                  <text>
+                    <reference value="#Temp_1"/>
+                  </text>
+                  <statusCode code="completed"/>
+                  <effectiveTime value="20141001103026-0500"/>
+                  <value value="37.2" unit="Cel" xsi:type="PQ"/>
+                  <author>
+                    <time value="20141001103026-0500"/>
+                    <assignedAuthor>
+                      <id root="1.1.1.1.1.1.1.2" extension="5555555555"/>
+                    </assignedAuthor>
+                  </author>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09"/>
+                  <id root="79f25395-8ec6-488b-8c05-becc97f79995"/>
+                  <code code="9279-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Respiratory rate"/>
+                  <text>
+                    <reference value="#RespRate_1"/>
+                  </text>
+                  <statusCode code="completed"/>
+                  <effectiveTime value="20141001103026-0500"/>
+                  <value value="18.0" unit="/min" xsi:type="PQ"/>
+                  <author>
+                    <time value="20141001103026-0500"/>
+                    <assignedAuthor>
+                      <id root="1.1.1.1.1.1.1.2" extension="5555555555"/>
+                    </assignedAuthor>
+                  </author>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09"/>
+                  <id root="6d3fa9f8-6049-41bd-b0c3-b0196bb6bd37"/>
+                  <code code="8302-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Body height"/>
+                  <text>
+                    <reference value="#Height_1"/>
+                  </text>
+                  <statusCode code="completed"/>
+                  <effectiveTime value="20141001103026-0500"/>
+                  <value value="170.2" unit="cm" xsi:type="PQ"/>
+                  <author>
+                    <time value="20141001103026-0500"/>
+                    <assignedAuthor>
+                      <id root="1.1.1.1.1.1.1.2" extension="5555555555"/>
+                    </assignedAuthor>
+                  </author>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09"/>
+                  <id root="2594e631-2189-4e72-9dd1-d6769ee2a7be"/>
+                  <code code="3141-9" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="WEIGHT"/>
+                  <text>
+                    <reference value="#Weight_1"/>
+                  </text>
+                  <statusCode code="completed"/>
+                  <effectiveTime value="20141001103026-0500"/>
+                  <value value="108.863" unit="kg" xsi:type="PQ"/>
+                  <author>
+                    <time value="20141001103026-0500"/>
+                    <assignedAuthor>
+                      <id root="1.1.1.1.1.1.1.2" extension="5555555555"/>
+                    </assignedAuthor>
+                  </author>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09"/>
+                  <id root="5858e765-2ffe-413f-9197-260f2c6e7aa8"/>
+                  <code code="39156-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Body mass index (BMI) [Ratio]"/>
+                  <text>
+                    <reference value="#BMI_1"/>
+                  </text>
+                  <statusCode code="completed"/>
+                  <effectiveTime value="20141001103026-0500"/>
+                  <value value="37.58" unit="kg/m2" xsi:type="PQ"/>
+                  <author>
+                    <time value="20141001103026-0500"/>
+                    <assignedAuthor>
+                      <id root="1.1.1.1.1.1.1.2" extension="5555555555"/>
+                    </assignedAuthor>
+                  </author>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09"/>
+                  <id root="4ce6046c-f6e3-41b0-91fc-2d5325f2bbc3"/>
+                  <code code="2710-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="OXYGEN SATURATION"/>
+                  <text>
+                    <reference value="#SPO2_1"/>
+                  </text>
+                  <statusCode code="completed"/>
+                  <effectiveTime value="20141001103026-0500"/>
+                  <value value="98.0" unit="%" xsi:type="PQ"/>
+                  <author>
+                    <time value="20141001103026-0500"/>
+                    <assignedAuthor>
+                      <id root="1.1.1.1.1.1.1.2" extension="5555555555"/>
+                    </assignedAuthor>
+                  </author>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

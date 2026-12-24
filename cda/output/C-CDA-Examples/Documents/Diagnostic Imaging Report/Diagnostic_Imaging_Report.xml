@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cda:ClinicalDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mif="urn:hl7-org:v3/mif" xmlns:cda="urn:hl7-org:v3" xmlns:sdtc="urn:hl7-org:sdtc">
+  <cda:realmCode code="US"/>
+  <cda:typeId root="2.16.840.1.113883.1.3" extension="POCD_HD000040"/>
+  <cda:templateId root="2.16.840.1.113883.10.20.22.1.1" extension="2014-06-09"/>
+  <cda:templateId root="2.16.840.1.113883.10.20.22.1.5" extension="2014-06-09"/>
+  <cda:id root="2.16.840.1.113883.19.4.27" extension="20060828170821659"/>
+  <cda:code code="18748-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diagnostic imaging study"/>
+  <cda:title>Chest X-Ray, PA and LAT View</cda:title>
+  <cda:effectiveTime value="20050329171504-0500"/>
+  <cda:confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" displayName="normal"/>
+  <cda:languageCode code="en-US"/>
+  <cda:setId root="2.16.840.1.113883.19" extension="111199021"/>
+  <cda:versionNumber value="1"/>
+  <cda:recordTarget>
+    <cda:patientRole>
+      <cda:id root="2.16.840.1.113883.19.5" extension="12345"/>
+      <cda:addr use="HP">
+        <cda:streetAddressLine>17 Daws Rd.</cda:streetAddressLine>
+        <cda:city>Blue Bell</cda:city>
+        <cda:state>MA</cda:state>
+        <cda:postalCode>02368</cda:postalCode>
+        <cda:country>USA</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:(781)555-1212" use="HP"/>
+      <cda:patient>
+        <cda:name use="L">
+          <cda:given>Adam</cda:given>
+          <cda:family>Everyman</cda:family>
+        </cda:name>
+        <cda:administrativeGenderCode code="M" codeSystem="2.16.840.1.113883.5.1" displayName="Male"/>
+        <cda:birthTime value="19541125"/>
+        <cda:maritalStatusCode code="M" codeSystem="2.16.840.1.113883.5.2" codeSystemName="MaritalStatusCode" displayName="Married"/>
+        <cda:religiousAffiliationCode code="1013" codeSystem="2.16.840.1.113883.5.1076" codeSystemName="HL7 Religious Affiliation " displayName="Christian"/>
+        <cda:raceCode code="2106-3" codeSystem="2.16.840.1.113883.6.238" codeSystemName="Race &amp; Ethnicity - CDC" displayName="White"/>
+        <cda:ethnicGroupCode code="2186-5" codeSystem="2.16.840.1.113883.6.238" codeSystemName="Race &amp; Ethnicity - CDC" displayName="Not Hispanic or Latino"/>
+        <cda:guardian>
+          <cda:code code="GRFTH" codeSystem="2.16.840.1.113883.5.111" codeSystemName="HL7 Role code" displayName="grandfather"/>
+          <cda:addr use="HP">
+            <cda:streetAddressLine>17 Daws Rd.</cda:streetAddressLine>
+            <cda:city>Blue Bell</cda:city>
+            <cda:state>MA</cda:state>
+            <cda:postalCode>02368</cda:postalCode>
+            <cda:country>USA</cda:country>
+          </cda:addr>
+          <cda:telecom value="tel:(781)555-1212" use="HP"/>
+          <cda:guardianPerson>
+            <cda:name>
+              <cda:given>Ralph</cda:given>
+              <cda:family>Relative</cda:family>
+            </cda:name>
+          </cda:guardianPerson>
+        </cda:guardian>
+        <cda:birthplace>
+          <cda:place>
+            <cda:addr>
+              <cda:state>MA</cda:state>
+              <cda:postalCode>02368</cda:postalCode>
+              <cda:country>USA</cda:country>
+            </cda:addr>
+          </cda:place>
+        </cda:birthplace>
+        <cda:languageCommunication>
+          <cda:languageCode code="fr-CN"/>
+          <cda:modeCode code="RWR" codeSystem="2.16.840.1.113883.5.60" codeSystemName="LanguageAbilityMode" displayName="Received written"/>
+          <cda:proficiencyLevelCode code="G" codeSystem="2.16.840.1.113883.5.61" codeSystemName="LanguageAbilityProficiency" displayName="Good"/>
+          <cda:preferenceInd value="true"/>
+        </cda:languageCommunication>
+      </cda:patient>
+      <cda:providerOrganization>
+        <cda:id root="2.16.840.1.113883.19.5"/>
+        <cda:name>Good Health Clinic</cda:name>
+        <cda:telecom value="tel:(781)555-1212" use="WP"/>
+        <cda:addr>
+          <cda:streetAddressLine>21 North Ave</cda:streetAddressLine>
+          <cda:city>Burlington</cda:city>
+          <cda:state>MA</cda:state>
+          <cda:postalCode>02368</cda:postalCode>
+          <cda:country>USA</cda:country>
+        </cda:addr>
+      </cda:providerOrganization>
+    </cda:patientRole>
+  </cda:recordTarget>
+  <cda:author>
+    <cda:time value="20050329224411-0500"/>
+    <cda:assignedAuthor>
+      <cda:id root="2.16.840.1.113883.4.6" extension="KP00017"/>
+      <cda:code code="200000000X" codeSystem="2.16.840.1.113883.6.101" displayName="Allopathic &amp; Osteopathic Physicians"/>
+      <cda:addr>
+        <cda:streetAddressLine>21 North Ave.</cda:streetAddressLine>
+        <cda:city>Burlington</cda:city>
+        <cda:state>MA</cda:state>
+        <cda:postalCode>02368</cda:postalCode>
+        <cda:country>USA</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:(555)555-1003" use="WP"/>
+      <cda:assignedPerson>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:assignedPerson>
+    </cda:assignedAuthor>
+  </cda:author>
+  <cda:dataEnterer>
+    <cda:assignedEntity>
+      <cda:id root="2.16.840.1.113883.19.5" extension="43252"/>
+      <cda:addr>
+        <cda:streetAddressLine>21 North Ave.</cda:streetAddressLine>
+        <cda:city>Burlington</cda:city>
+        <cda:state>MA</cda:state>
+        <cda:postalCode>02368</cda:postalCode>
+        <cda:country>USA</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:(555)555-1003" use="WP"/>
+      <cda:assignedPerson>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:assignedPerson>
+    </cda:assignedEntity>
+  </cda:dataEnterer>
+  <cda:custodian>
+    <cda:assignedCustodian>
+      <cda:representedCustodianOrganization>
+        <cda:id root="2.16.840.1.113883.19.5"/>
+        <cda:name>Good Health Clinic</cda:name>
+        <cda:telecom value="tel:(555)555-1212" use="WP"/>
+        <cda:addr use="WP">
+          <cda:streetAddressLine>17 Daws Rd.</cda:streetAddressLine>
+          <cda:city>Blue Bell</cda:city>
+          <cda:state>MA</cda:state>
+          <cda:postalCode>02368</cda:postalCode>
+          <cda:country>USA</cda:country>
+        </cda:addr>
+      </cda:representedCustodianOrganization>
+    </cda:assignedCustodian>
+  </cda:custodian>
+  <cda:informationRecipient>
+    <cda:intendedRecipient>
+      <cda:informationRecipient>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:informationRecipient>
+      <cda:receivedOrganization>
+        <cda:name>Good Health Clinic</cda:name>
+      </cda:receivedOrganization>
+    </cda:intendedRecipient>
+  </cda:informationRecipient>
+  <cda:legalAuthenticator>
+    <cda:time value="20050329224411-0500"/>
+    <cda:signatureCode code="S"/>
+    <cda:assignedEntity>
+      <cda:id root="2.16.840.1.113883.19.5" extension="KP00017"/>
+      <cda:addr>
+        <cda:streetAddressLine>21 North Ave.</cda:streetAddressLine>
+        <cda:city>Burlington</cda:city>
+        <cda:state>MA</cda:state>
+        <cda:postalCode>02368</cda:postalCode>
+        <cda:country>USA</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:(555)555-1003" use="WP"/>
+      <cda:assignedPerson>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:assignedPerson>
+    </cda:assignedEntity>
+  </cda:legalAuthenticator>
+  <cda:authenticator>
+    <cda:time value="20050329224411-0500"/>
+    <cda:signatureCode code="S"/>
+    <cda:assignedEntity>
+      <cda:id root="2.16.840.1.113883.19.5" extension="KP00017"/>
+      <cda:addr>
+        <cda:streetAddressLine>21 North Ave.</cda:streetAddressLine>
+        <cda:city>Burlington</cda:city>
+        <cda:state>MA</cda:state>
+        <cda:postalCode>02368</cda:postalCode>
+        <cda:country>USA</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:(555)555-1003" use="WP"/>
+      <cda:assignedPerson>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:assignedPerson>
+    </cda:assignedEntity>
+  </cda:authenticator>
+  <cda:participant typeCode="REF">
+    <cda:associatedEntity classCode="PROV">
+      <cda:id nullFlavor="NI"/>
+      <cda:addr nullFlavor="NI"/>
+      <cda:telecom nullFlavor="NI"/>
+      <cda:associatedPerson>
+        <cda:name>
+          <cda:given>Amanda</cda:given>
+          <cda:family>Assigned</cda:family>
+          <cda:suffix>MD</cda:suffix>
+        </cda:name>
+      </cda:associatedPerson>
+    </cda:associatedEntity>
+  </cda:participant>
+  <cda:inFulfillmentOf>
+    <cda:order>
+      <cda:id root="1.2.840.113619.2.62.994044785528.27" extension="10523475"/>
+      <cda:id root="1.2.840.113619.2.62.994044785528.28" extension="123452"/>
+      <cda:id root="1.2.840.113619.2.62.994044785528.29" extension="123451"/>
+    </cda:order>
+  </cda:inFulfillmentOf>
+  <cda:documentationOf>
+    <cda:serviceEvent>
+      <cda:id root="1.2.840.113619.2.62.994044785528.114289542805"/>
+      <cda:id root="1.2.840.113619.2.62.994044785528.26" extension="123453"/>
+      <cda:code code="70544" codeSystem="2.16.840.1.113883.6.12" codeSystemName="CPT4" displayName="Magnetic resonance angiography, head; without contrast material(s)"/>
+      <cda:effectiveTime>
+        <cda:low value="20060823222400"/>
+      </cda:effectiveTime>
+      <cda:performer typeCode="PRF">
+        <cda:templateId root="2.16.840.1.113883.10.20.6.2.1"/>
+        <cda:assignedEntity>
+          <cda:id root="2.16.840.1.113883.19.5" extension="121008"/>
+          <cda:code code="2085R0202X" codeSystem="2.16.840.1.113883.6.101" codeSystemName="Healthcare Provider Taxonomy (HIPAA)" displayName="Allopathic &amp; Osteopathic Physicians; Radiology, Diagnostic Radiology"/>
+          <cda:addr nullFlavor="NI"/>
+          <cda:telecom nullFlavor="NI"/>
+          <cda:assignedPerson>
+            <cda:name>
+              <cda:given>Christine</cda:given>
+              <cda:family>Cure</cda:family>
+              <cda:suffix>MD</cda:suffix>
+            </cda:name>
+          </cda:assignedPerson>
+        </cda:assignedEntity>
+      </cda:performer>
+    </cda:serviceEvent>
+  </cda:documentationOf>
+  <cda:relatedDocument typeCode="XFRM">
+    <cda:parentDocument>
+      <cda:id root="1.2.840.113619.2.62.994044785528.20060823.200608232232322.9"/>
+    </cda:parentDocument>
+  </cda:relatedDocument>
+  <cda:componentOf>
+    <cda:encompassingEncounter>
+      <cda:id root="1.3.6.4.1.4.1.2835.12" extension="9937012"/>
+      <cda:effectiveTime value="20060828170821"/>
+      <cda:encounterParticipant typeCode="ATND">
+        <cda:templateId root="2.16.840.1.113883.10.20.6.2.2" extension="2014-06-09"/>
+        <cda:assignedEntity>
+          <cda:id root="2.16.840.1.113883.4.6" extension="44444444"/>
+          <cda:code code="208D00000X" codeSystem="2.16.840.1.113883.6.101" codeSystemName="Healthcare Provider Taxonomy (HIPAA)" displayName="Allopathic &amp; Osteopathic Physicians; General Practice"/>
+          <cda:addr nullFlavor="NI"/>
+          <cda:telecom nullFlavor="NI"/>
+          <cda:assignedPerson>
+            <cda:name>
+              <cda:prefix>Dr.</cda:prefix>
+              <cda:given>Fay</cda:given>
+              <cda:family>Family</cda:family>
+            </cda:name>
+          </cda:assignedPerson>
+        </cda:assignedEntity>
+      </cda:encounterParticipant>
+    </cda:encompassingEncounter>
+  </cda:componentOf>
+  <cda:component>
+    <cda:structuredBody>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.6.1.1"/>
+          <cda:code code="121181" codeSystem="1.2.840.10008.2.16.4" codeSystemName="DCM" displayName="DICOM Object Catalog"/>
+          <cda:entry>
+            <cda:act classCode="ACT" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.6.2.6"/>
+              <cda:id root="1.2.840.113619.2.62.994044785528.114289542805"/>
+              <cda:code code="113014" codeSystem="1.2.840.10008.2.16.4" codeSystemName="DCM" displayName="Study"/>
+              <cda:effectiveTime value="20060828170821"/>
+              <cda:entryRelationship typeCode="COMP">
+                <cda:act classCode="ACT" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.63"/>
+                  <cda:id root="1.2.840.113619.2.62.994044785528.20060823223142485051"/>
+                  <cda:code code="113015" codeSystem="1.2.840.10008.2.16.4" codeSystemName="DCM" displayName="Series">
+                    <cda:qualifier>
+                      <cda:name code="121139" codeSystem="1.2.840.10008.2.16.4" codeSystemName="DCM" displayName="Modality"/>
+                      <cda:value code="CR" codeSystem="1.2.840.10008.2.16.4" codeSystemName="DCM" displayName="Computed Radiography"/>
+                    </cda:qualifier>
+                  </cda:code>
+                  <cda:effectiveTime value="20060828170821"/>
+                  <cda:entryRelationship typeCode="COMP">
+                    <cda:observation classCode="DGIMG" moodCode="EVN">
+                      <cda:templateId root="2.16.840.1.113883.10.20.6.2.8"/>
+                      <cda:id root="1.2.840.113619.2.62.994044785528.20060823.200608232232322.3"/>
+                      <cda:code code="1.2.840.10008.5.1.4.1.1.1" codeSystem="1.2.840.10008.2.6.1" codeSystemName="DCMUID" displayName="Computed Radiography Image Storage"/>
+                      <cda:text mediaType="application/dicom">
+                        <cda:reference value="http://www.example.org/wado?requestType=WADO&amp;studyUID=1.2.840.113619.2.62.994044785528.114289542805&amp;seriesUID=1.2.840.113619.2.62.994044785528.20060823223142485051&amp;objectUID=1.2.840.113619.2.62.994044785528.20060823.200608232232322.3&amp;contentType=application/dicom"/>
+                      </cda:text>
+                      <cda:effectiveTime value="20060823223232"/>
+                    </cda:observation>
+                  </cda:entryRelationship>
+                  <cda:entryRelationship typeCode="COMP">
+                    <cda:observation classCode="DGIMG" moodCode="EVN">
+                      <cda:templateId root="2.16.840.1.113883.10.20.6.2.8"/>
+                      <cda:id root="1.2.840.113619.2.62.994044785528.20060823.200608232231422.3"/>
+                      <cda:code code="1.2.840.10008.5.1.4.1.1.1" codeSystem="1.2.840.10008.2.6.1" codeSystemName="DCMUID" displayName="Computed Radiography Image Storage"/>
+                      <cda:text mediaType="application/dicom">
+                        <cda:reference value="http://www.example.org/wado?requestType=WADO&amp;studyUID=1.2.840.113619.2.62.994044785528.114289542805&amp;seriesUID=1.2.840.113619.2.62.994044785528.20060823223142485051&amp;objectUID=1.2.840.113619.2.62.994044785528.20060823.200608232231422.3&amp;contentType=application/dicom"/>
+                      </cda:text>
+                      <cda:effectiveTime value="20060823223142"/>
+                    </cda:observation>
+                  </cda:entryRelationship>
+                </cda:act>
+              </cda:entryRelationship>
+            </cda:act>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:code code="121109" codeSystem="1.2.840.10008.2.16.4" codeSystemName="DCM" displayName="Indications for Procedure"/>
+          <cda:title>Indications for Procedure</cda:title>
+          <cda:text>Suspected lung tumor</cda:text>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:code code="11329-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="History general Narrative - Reported"/>
+          <cda:title>History</cda:title>
+          <cda:text>
+            <cda:paragraph>
+              <cda:caption>History</cda:caption>
+              <cda:content ID="Fndng1">Sore throat.</cda:content>
+            </cda:paragraph>
+          </cda:text>
+          <cda:entry>
+            <cda:observation classCode="OBS" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.6.2.12"/>
+              <cda:code code="121060" codeSystem="1.2.840.10008.2.16.4" codeSystemName="DCM" displayName="History"/>
+              <cda:effectiveTime value="20060828170821"/>
+              <cda:value xsi:type="cda:ED">
+                <cda:reference value="#Fndng1"/>
+              </cda:value>
+            </cda:observation>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.6.1.2"/>
+          <cda:code code="121070" codeSystem="1.2.840.10008.2.16.4" codeSystemName="DCM" displayName="Findings"/>
+          <cda:title>Findings</cda:title>
+          <cda:text>
+            <cda:paragraph>
+              <cda:caption>Finding</cda:caption>
+              <cda:content ID="Fndng2">The cardiomediastinum is within normal limits. The trachea is midline. The previously described opacity at the
+                medial right lung base has cleared. There are no new infiltrates. There is a new round density at the left hilus, superiorly (diameter
+                about 45mm). A CT scan is recommended for further evaluation. The pleural spaces are clear. The visualized musculoskeletal structures
+                and the upper abdomen are stable and unremarkable.</cda:content>
+            </cda:paragraph>
+            <cda:paragraph>
+              <cda:caption>Diameter</cda:caption>
+              <cda:content ID="Diam2">45mm</cda:content>
+            </cda:paragraph>
+            <cda:paragraph>
+              <cda:caption>Source of Measurement</cda:caption>
+              <cda:content ID="SrceOfMeas2">
+                <cda:linkHtml href="http://www.example.org/wado?requestType=WADO&amp;studyUID=1.2.840.113619.2.62.994044785528.114289542805&amp;seriesUID=1.2.840.113619.2.62.994044785528.20060823223142485051&amp;objectUID=1.2.840.113619.2.62.994044785528.20060823.200608232232322.3&amp;contentType=application/dicom">Chest_PA </cda:linkHtml>
+              </cda:content>
+            </cda:paragraph>
+          </cda:text>
+          <cda:entry>
+            <cda:observation classCode="OBS" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.6.2.12"/>
+              <cda:code code="121071" codeSystem="1.2.840.10008.2.16.4" codeSystemName="DCM" displayName="Finding"/>
+              <cda:effectiveTime value="20060828170821"/>
+              <cda:value xsi:type="cda:ED">
+                <cda:reference value="#Fndng2"/>
+              </cda:value>
+              <cda:entryRelationship typeCode="SPRT">
+                <cda:observation classCode="OBS" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.6.2.14"/>
+                  <cda:code code="246120007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Nodule size">
+                    <cda:originalText>
+                      <cda:reference value="#Diam2"/>
+                    </cda:originalText>
+                  </cda:code>
+                  <cda:effectiveTime value="20060823223912"/>
+                  <cda:value value="45.0" unit="mm" xsi:type="cda:PQ">
+                    <cda:translation code="mm" codeSystem="2.16.840.1.113883.6.8" codeSystemName="UCUM" codeSystemVersion="1.5" displayName="millimeter"/>
+                  </cda:value>
+                  <cda:entryRelationship typeCode="SUBJ">
+                    <cda:observation classCode="DGIMG" moodCode="EVN">
+                      <cda:templateId root="2.16.840.1.113883.10.20.6.2.8"/>
+                      <cda:id root="1.2.840.113619.2.62.994044785528.20060823.200608232232322.3"/>
+                      <cda:code code="1.2.840.10008.5.1.4.1.1.1" codeSystem="1.2.840.10008.2.6.1" codeSystemName="DCMUID" displayName="Computed Radiography Image Storage"/>
+                      <cda:text mediaType="application/dicom">
+                        <cda:reference value="http://www.example.org/wado?requestType=WADO&amp;studyUID=1.2.840.113619.2.62.994044785528.114289542805&amp;seriesUID=1.2.840.113619.2.62.994044785528.20060823223142485051&amp;objectUID=1.2.840.113619.2.62.994044785528.20060823.200608232232322.3&amp;contentType=application/dicom"/>
+                      </cda:text>
+                      <cda:effectiveTime value="20060823223232"/>
+                      <cda:entryRelationship typeCode="COMP">
+                        <cda:observation classCode="ROIBND" moodCode="EVN">
+                          <cda:templateId root="2.16.840.1.113883.10.20.6.2.10"/>
+                          <cda:code code="121190" codeSystem="1.2.840.10008.2.16.4" displayName="Referenced Frames"/>
+                          <cda:entryRelationship typeCode="COMP">
+                            <cda:observation classCode="OBS" moodCode="EVN">
+                              <cda:templateId root="2.16.840.1.113883.10.20.6.2.11"/>
+                              <cda:code code="113036" codeSystem="1.2.840.10008.2.16.4" displayName="Group of Frames for Display"/>
+                              <cda:value value="1" xsi:type="cda:INT"/>
+                            </cda:observation>
+                          </cda:entryRelationship>
+                        </cda:observation>
+                      </cda:entryRelationship>
+                      <cda:entryRelationship typeCode="RSON">
+                        <cda:observation classCode="OBS" moodCode="EVN">
+                          <cda:templateId root="2.16.840.1.113883.10.20.6.2.9"/>
+                          <cda:code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4"/>
+                          <cda:value code="121112" codeSystem="1.2.840.10008.2.16.4" codeSystemName="DCM" displayName="Source of Measurement" xsi:type="cda:CD">
+                            <cda:originalText>
+                              <cda:reference value="#SrceOfMeas2"/>
+                            </cda:originalText>
+                          </cda:value>
+                        </cda:observation>
+                      </cda:entryRelationship>
+                    </cda:observation>
+                  </cda:entryRelationship>
+                </cda:observation>
+              </cda:entryRelationship>
+            </cda:observation>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:code code="121072" codeSystem="1.2.840.10008.2.16.4" codeSystemName="DCM" displayName="Impressions"/>
+          <cda:title>Impressions</cda:title>
+          <cda:text>
+            <cda:paragraph>
+              <cda:caption>Impression</cda:caption>
+              <cda:content ID="Fndng3">No acute cardiopulmonary process. Round density in left superior hilus, further evaluation with CT is recommended
+                as underlying malignancy is not excluded.</cda:content>
+            </cda:paragraph>
+          </cda:text>
+          <cda:entry>
+            <cda:observation classCode="OBS" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.6.2.12"/>
+              <cda:code code="121073" codeSystem="1.2.840.10008.2.16.4" codeSystemName="DCM" displayName="Impression"/>
+              <cda:effectiveTime value="20060828170821"/>
+              <cda:value xsi:type="cda:ED">
+                <cda:reference value="#Fndng3"/>
+              </cda:value>
+            </cda:observation>
+          </cda:entry>
+          <cda:entry>
+            <cda:act classCode="ACT" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.6.2.5"/>
+              <cda:code code="70548" codeSystem="2.16.840.1.113883.6.12" codeSystemName="CPT4" displayName="Magnetic resonance angiography, head; with contrast material(s)"/>
+              <cda:effectiveTime value="20060823222400"/>
+            </cda:act>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+    </cda:structuredBody>
+  </cda:component>
+</cda:ClinicalDocument>

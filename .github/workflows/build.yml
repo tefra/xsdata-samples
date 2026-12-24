@@ -25,6 +25,7 @@ jobs:
           - { name: "Amadeus", id: "amadeus" }
           - { name: "Autosar", id: "autosar" }
           - { name: "BPMN", id: "bpmn" }
+          - { name: "CDA", id: "cda" }
           - { name: "Common Types", id: "common_types" }
           - { name: "Crossref Metadata", id: "crossref" }
           - { name: "Databinding", id: "databinding" }

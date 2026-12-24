@@ -1,0 +1,1489 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cda:ClinicalDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cda="urn:hl7-org:v3" xmlns:sdtc="urn:hl7-org:sdtc">
+  <cda:realmCode code="US"/>
+  <cda:typeId root="2.16.840.1.113883.1.3" extension="POCD_HD000040"/>
+  <cda:templateId root="2.16.840.1.113883.10.20.22.1.1" extension="2014-06-09"/>
+  <cda:templateId root="2.16.840.1.113883.10.20.22.1.8" extension="2014-06-09"/>
+  <cda:id root="2.16.840.1.113883.19.5.99999.1" extension="TT988"/>
+  <cda:code code="18842-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Discharge summary"/>
+  <cda:title>Community Health and Hospitals: Discharge Summary</cda:title>
+  <cda:effectiveTime value="201409171904-0500"/>
+  <cda:confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25" displayName="normal"/>
+  <cda:languageCode code="en-US"/>
+  <cda:setId root="2.16.840.1.113883.19.5.99999.19" extension="sTT988"/>
+  <cda:versionNumber value="1"/>
+  <cda:recordTarget>
+    <cda:patientRole>
+      <cda:id root="2.16.840.1.113883.19.5.99999.2" extension="998991"/>
+      <cda:id root="2.16.840.1.113883.4.1" extension="111-00-2330"/>
+      <cda:addr use="HP">
+        <cda:streetAddressLine>1357 Amber Drive</cda:streetAddressLine>
+        <cda:city>Beaverton</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>97867</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:(816)276-6909" use="HP"/>
+      <cda:patient>
+        <cda:name use="L">
+          <cda:given>Isabella</cda:given>
+          <cda:family>Jones</cda:family>
+        </cda:name>
+        <cda:administrativeGenderCode code="F" codeSystem="2.16.840.1.113883.5.1" displayName="Female"/>
+        <cda:birthTime value="20050501"/>
+        <cda:maritalStatusCode code="M" codeSystem="2.16.840.1.113883.5.2" codeSystemName="MaritalStatusCode" displayName="Married"/>
+        <cda:religiousAffiliationCode code="1013" codeSystem="2.16.840.1.113883.5.1076" codeSystemName="HL7 Religious Affiliation" displayName="Christian (non-Catholic, non-specific)"/>
+        <cda:raceCode code="2028-9" codeSystem="2.16.840.1.113883.6.238" codeSystemName="Race &amp; Ethnicity - CDC" displayName="Asian"/>
+        <cda:ethnicGroupCode code="2186-5" codeSystem="2.16.840.1.113883.6.238" codeSystemName="Race &amp; Ethnicity - CDC" displayName="Not Hispanic or Latino"/>
+        <cda:guardian>
+          <cda:code code="GRPRN" codeSystem="2.16.840.1.113883.5.111" codeSystemName="HL7 Role code" displayName="grandparent"/>
+          <cda:addr use="HP">
+            <cda:streetAddressLine>1357 Amber Drive</cda:streetAddressLine>
+            <cda:city>Beaverton</cda:city>
+            <cda:state>OR</cda:state>
+            <cda:postalCode>97867</cda:postalCode>
+            <cda:country>US</cda:country>
+          </cda:addr>
+          <cda:telecom value="tel:(816)276-6909" use="HP"/>
+          <cda:guardianPerson>
+            <cda:name>
+              <cda:given>Ralph</cda:given>
+              <cda:family>Jones</cda:family>
+            </cda:name>
+          </cda:guardianPerson>
+        </cda:guardian>
+        <cda:birthplace>
+          <cda:place>
+            <cda:addr>
+              <cda:city>Beaverton</cda:city>
+              <cda:state>OR</cda:state>
+              <cda:postalCode>97867</cda:postalCode>
+              <cda:country>US</cda:country>
+            </cda:addr>
+          </cda:place>
+        </cda:birthplace>
+        <cda:languageCommunication>
+          <cda:languageCode code="eng"/>
+          <cda:modeCode code="ESP" codeSystem="2.16.840.1.113883.5.60" codeSystemName="LanguageAbilityMode" displayName="Expressed spoken"/>
+          <cda:proficiencyLevelCode code="G" codeSystem="2.16.840.1.113883.5.61" codeSystemName="LanguageAbilityProficiency" displayName="Good"/>
+          <cda:preferenceInd value="true"/>
+        </cda:languageCommunication>
+      </cda:patient>
+      <cda:providerOrganization>
+        <cda:id root="2.16.840.1.113883.19.5.9999.1393"/>
+        <cda:name>Community Health and Hospitals</cda:name>
+        <cda:telecom value="tel: 555-555-5000" use="WP"/>
+        <cda:addr>
+          <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+          <cda:city>Portland</cda:city>
+          <cda:state>OR</cda:state>
+          <cda:postalCode>99123</cda:postalCode>
+          <cda:country>US</cda:country>
+        </cda:addr>
+      </cda:providerOrganization>
+    </cda:patientRole>
+  </cda:recordTarget>
+  <cda:author>
+    <cda:time value="201409171904-0500"/>
+    <cda:assignedAuthor>
+      <cda:id root="2.16.840.1.113883.4.6" extension="99999999"/>
+      <cda:code code="200000000X" codeSystem="2.16.840.1.113883.6.101" displayName="Allopathic &amp; Osteopathic Physicians"/>
+      <cda:addr>
+        <cda:streetAddressLine>1002 Healthcare Drive </cda:streetAddressLine>
+        <cda:city>Portland</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>99123</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:555-555-1002" use="WP"/>
+      <cda:assignedPerson>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:assignedPerson>
+    </cda:assignedAuthor>
+  </cda:author>
+  <cda:author>
+    <cda:time value="201409171904-0500"/>
+    <cda:assignedAuthor>
+      <cda:id nullFlavor="NI"/>
+      <cda:addr>
+        <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+        <cda:city>Portland</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>99123</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:+1(555)555-1004" use="WP"/>
+      <cda:assignedAuthoringDevice>
+        <cda:manufacturerModelName>Generic EHR Clinical System 2.0.0.0.0.0</cda:manufacturerModelName>
+        <cda:softwareName>Generic EHR C-CDA Factory 2.0.0.0.0.0 - C-CDA Transform 2.0.0.0.0</cda:softwareName>
+      </cda:assignedAuthoringDevice>
+      <cda:representedOrganization>
+        <cda:id root="2.16.840.1.113883.19.5.9999.1393"/>
+        <cda:name>Community Health and Hospitals</cda:name>
+        <cda:telecom value="tel: 555-555-5000" use="WP"/>
+        <cda:addr>
+          <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+          <cda:city>Portland</cda:city>
+          <cda:state>OR</cda:state>
+          <cda:postalCode>99123</cda:postalCode>
+          <cda:country>US</cda:country>
+        </cda:addr>
+      </cda:representedOrganization>
+    </cda:assignedAuthor>
+  </cda:author>
+  <cda:dataEnterer>
+    <cda:assignedEntity>
+      <cda:id root="2.16.840.1.113883.4.6" extension="999999943252"/>
+      <cda:addr>
+        <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+        <cda:city>Portland</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>99123</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:555-555-1002" use="WP"/>
+      <cda:assignedPerson>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:assignedPerson>
+    </cda:assignedEntity>
+  </cda:dataEnterer>
+  <cda:informant>
+    <cda:assignedEntity>
+      <cda:id root="2.16.840.1.113883.19.5" extension="KP00017"/>
+      <cda:addr>
+        <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+        <cda:city>Portland</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>99123</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:555-555-1002" use="WP"/>
+      <cda:assignedPerson>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:assignedPerson>
+    </cda:assignedEntity>
+  </cda:informant>
+  <cda:informant>
+    <cda:relatedEntity classCode="PRS">
+      <cda:code code="SPS" codeSystem="2.16.840.1.113883.1.11.19563" codeSystemName="Personal Relationship Role Type Value Set" displayName="SPOUSE"/>
+      <cda:relatedPerson>
+        <cda:name>
+          <cda:given>Frank</cda:given>
+          <cda:family>Jones</cda:family>
+        </cda:name>
+      </cda:relatedPerson>
+    </cda:relatedEntity>
+  </cda:informant>
+  <cda:custodian>
+    <cda:assignedCustodian>
+      <cda:representedCustodianOrganization>
+        <cda:id root="2.16.840.1.113883.4.6" extension="99999999"/>
+        <cda:name>Community Health and Hospitals</cda:name>
+        <cda:telecom value="tel: 555-555-1002" use="WP"/>
+        <cda:addr use="WP">
+          <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+          <cda:city>Portland</cda:city>
+          <cda:state>OR</cda:state>
+          <cda:postalCode>99123</cda:postalCode>
+          <cda:country>US</cda:country>
+        </cda:addr>
+      </cda:representedCustodianOrganization>
+    </cda:assignedCustodian>
+  </cda:custodian>
+  <cda:informationRecipient>
+    <cda:intendedRecipient>
+      <cda:informationRecipient>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:informationRecipient>
+      <cda:receivedOrganization>
+        <cda:name>Community Health and Hospitals</cda:name>
+      </cda:receivedOrganization>
+    </cda:intendedRecipient>
+  </cda:informationRecipient>
+  <cda:legalAuthenticator>
+    <cda:time value="201409171904-0500"/>
+    <cda:signatureCode code="S"/>
+    <cda:assignedEntity>
+      <cda:id root="2.16.840.1.113883.4.6" extension="999999999"/>
+      <cda:addr>
+        <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+        <cda:city>Portland</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>99123</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:555-555-1002" use="WP"/>
+      <cda:assignedPerson>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:assignedPerson>
+    </cda:assignedEntity>
+  </cda:legalAuthenticator>
+  <cda:authenticator>
+    <cda:time value="201409171904-0500"/>
+    <cda:signatureCode code="S"/>
+    <cda:assignedEntity>
+      <cda:id root="2.16.840.1.113883.4.6" extension="999999999"/>
+      <cda:addr>
+        <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+        <cda:city>Portland</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>99123</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:555-555-1002" use="WP"/>
+      <cda:assignedPerson>
+        <cda:name>
+          <cda:given>Henry</cda:given>
+          <cda:family>Seven</cda:family>
+        </cda:name>
+      </cda:assignedPerson>
+    </cda:assignedEntity>
+  </cda:authenticator>
+  <cda:participant typeCode="IND">
+    <cda:time>
+      <cda:low value="19890101"/>
+      <cda:high value="20140916"/>
+    </cda:time>
+    <cda:associatedEntity classCode="NOK">
+      <cda:code code="MTH" codeSystem="2.16.840.1.113883.5.111" displayName="mother"/>
+      <cda:addr>
+        <cda:streetAddressLine>17 Daws Rd.</cda:streetAddressLine>
+        <cda:city>Beaverton</cda:city>
+        <cda:state>OR</cda:state>
+        <cda:postalCode>97867</cda:postalCode>
+        <cda:country>US</cda:country>
+      </cda:addr>
+      <cda:telecom value="tel:(999)555-1212" use="WP"/>
+      <cda:associatedPerson>
+        <cda:name>
+          <cda:prefix>Mrs.</cda:prefix>
+          <cda:given>Martha</cda:given>
+          <cda:family>Jones</cda:family>
+        </cda:name>
+      </cda:associatedPerson>
+    </cda:associatedEntity>
+  </cda:participant>
+  <cda:documentationOf>
+    <cda:serviceEvent classCode="PCPR">
+      <cda:code code="6025007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Laparoscopic appendectomy"/>
+      <cda:effectiveTime>
+        <cda:low value="201409091904-0500"/>
+        <cda:high value="201409161904-0500"/>
+      </cda:effectiveTime>
+      <cda:performer typeCode="PRF">
+        <cda:functionCode code="PP" codeSystem="2.16.840.1.113883.12.443" codeSystemName="Provider Role" displayName="Primary Care Provider">
+          <cda:originalText>Primary Care Provider</cda:originalText>
+        </cda:functionCode>
+        <cda:time>
+          <cda:low value="201409091904-0500"/>
+          <cda:high value="201409161904-0500"/>
+        </cda:time>
+        <cda:assignedEntity>
+          <cda:id root="2.16.840.1.113883.4.6" extension="PseudoMD-1"/>
+          <cda:code code="200000000X" codeSystem="2.16.840.1.113883.6.101" codeSystemName="Provider Codes" displayName="Allopathic and Osteopathic Physicians"/>
+          <cda:addr>
+            <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+            <cda:city>Portland</cda:city>
+            <cda:state>OR</cda:state>
+            <cda:postalCode>99123</cda:postalCode>
+            <cda:country>US</cda:country>
+          </cda:addr>
+          <cda:telecom value="tel:+1-555-555-5000" use="WP"/>
+          <cda:assignedPerson>
+            <cda:name>
+              <cda:prefix>Dr.</cda:prefix>
+              <cda:given>Henry</cda:given>
+              <cda:family>Seven</cda:family>
+            </cda:name>
+          </cda:assignedPerson>
+          <cda:representedOrganization>
+            <cda:id root="2.16.840.1.113883.19.5.9999.1393"/>
+            <cda:name>Community Health and Hospitals</cda:name>
+            <cda:telecom value="tel:+1-555-555-5000" use="WP"/>
+            <cda:addr>
+              <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+              <cda:city>Portland</cda:city>
+              <cda:state>OR</cda:state>
+              <cda:postalCode>99123</cda:postalCode>
+              <cda:country>US</cda:country>
+            </cda:addr>
+          </cda:representedOrganization>
+        </cda:assignedEntity>
+      </cda:performer>
+      <cda:performer typeCode="PPRF">
+        <cda:functionCode code="PP" codeSystem="2.16.840.1.113883.12.443" codeSystemName="Provider Role" displayName="Primary Performer">
+          <cda:originalText>Primary Care Provider</cda:originalText>
+        </cda:functionCode>
+        <cda:time>
+          <cda:low value="201409091904-0500"/>
+          <cda:high value="201409161904-0500"/>
+        </cda:time>
+        <cda:assignedEntity>
+          <cda:id root="2.16.840.1.113883.4.6" extension="PseudoMD-3"/>
+          <cda:code code="207RG0100X" codeSystem="2.16.840.1.113883.6.101" codeSystemName="Provider Codes" displayName="Allopathic &amp; Osteopathic Physicians; Internal Medicine, Gastroenterology"/>
+          <cda:addr>
+            <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+            <cda:city>Portland</cda:city>
+            <cda:state>OR</cda:state>
+            <cda:postalCode>99123</cda:postalCode>
+            <cda:country>US</cda:country>
+          </cda:addr>
+          <cda:telecom value="tel:+1-555-555-5000" use="HP"/>
+          <cda:assignedPerson>
+            <cda:name>
+              <cda:prefix>Dr.</cda:prefix>
+              <cda:given>Herman</cda:given>
+              <cda:family>Eight</cda:family>
+            </cda:name>
+          </cda:assignedPerson>
+          <cda:representedOrganization>
+            <cda:id root="2.16.840.1.113883.19.5.9999.1393"/>
+            <cda:name>Community Health and Hospitals</cda:name>
+            <cda:telecom value="tel:+1-555-555-5000" use="HP"/>
+            <cda:addr>
+              <cda:streetAddressLine>1001 Village Avenue</cda:streetAddressLine>
+              <cda:city>Portland</cda:city>
+              <cda:state>OR</cda:state>
+              <cda:postalCode>99123</cda:postalCode>
+              <cda:country>US</cda:country>
+            </cda:addr>
+          </cda:representedOrganization>
+        </cda:assignedEntity>
+      </cda:performer>
+    </cda:serviceEvent>
+  </cda:documentationOf>
+  <cda:componentOf>
+    <cda:encompassingEncounter>
+      <cda:id root="2.16.840.1.113883.19" extension="9937012"/>
+      <cda:effectiveTime>
+        <cda:low value="201409091904-0500"/>
+        <cda:high value="201409161904-0500"/>
+      </cda:effectiveTime>
+      <cda:dischargeDispositionCode code="01" codeSystem="2.16.840.1.113883.12.112" codeSystemName="HL7 Discharge Disposition" displayName="Routine Discharge"/>
+      <cda:location>
+        <cda:healthCareFacility>
+          <cda:id root="2.16.540.1.113883.19.2"/>
+        </cda:healthCareFacility>
+      </cda:location>
+    </cda:encompassingEncounter>
+  </cda:componentOf>
+  <cda:component>
+    <cda:structuredBody>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.43" extension="2014-06-09"/>
+          <cda:code code="42347-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Admission Diagnosis"/>
+          <cda:title>ADMISSION DIAGNOSIS</cda:title>
+          <cda:text>
+            <cda:content ID="AdmDx">Appendicitis</cda:content>
+          </cda:text>
+          <cda:entry>
+            <cda:act classCode="ACT" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.34" extension="2014-06-09"/>
+              <cda:id root="5a784260-6856-4f38-9638-80c751aff2fb"/>
+              <cda:code code="46241-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Hospital Admission Diagnosis"/>
+              <cda:statusCode code="active"/>
+              <cda:effectiveTime>
+                <cda:low value="201409091904-0500"/>
+              </cda:effectiveTime>
+              <cda:entryRelationship typeCode="SUBJ" inversionInd="false">
+                <cda:observation classCode="OBS" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2014-06-09"/>
+                  <cda:id root="ab1791b0-5c71-11db-b0de-0800200c9a66"/>
+                  <cda:code code="29308-4" codeSystem="2.16.840.1.113883.6.1" displayName="Diagnosis"/>
+                  <cda:text>
+                    <cda:reference value="#AdmDx"/>
+                  </cda:text>
+                  <cda:statusCode code="completed"/>
+                  <cda:effectiveTime>
+                    <cda:low value="20140908"/>
+                  </cda:effectiveTime>
+                  <cda:value code="74400008" codeSystem="2.16.840.1.113883.6.96" displayName="Appendicitis" xsi:type="cda:CD"/>
+                </cda:observation>
+              </cda:entryRelationship>
+            </cda:act>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.6" extension="2014-06-09"/>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.6.1" extension="2014-06-09"/>
+          <cda:code code="48765-2" codeSystem="2.16.840.1.113883.6.1"/>
+          <cda:title>ALLERGIES, ADVERSE REACTIONS, ALERTS</cda:title>
+          <cda:text>
+            <cda:table width="100%" border="1">
+              <cda:thead>
+                <cda:tr>
+                  <cda:th>Substance</cda:th>
+                  <cda:th>Reaction</cda:th>
+                  <cda:th>Severity</cda:th>
+                  <cda:th>Status</cda:th>
+                </cda:tr>
+              </cda:thead>
+              <cda:tbody>
+                <cda:tr ID="allergy1">
+                  <cda:td ID="allergen1">Penicillin</cda:td>
+                  <cda:td>
+                    <cda:content ID="reaction1">Nausea</cda:content>
+                  </cda:td>
+                  <cda:td>
+                    <cda:content ID="severity1">Moderate to severe</cda:content>
+                  </cda:td>
+                  <cda:td>Active</cda:td>
+                </cda:tr>
+                <cda:tr ID="allergy2">
+                  <cda:td ID="allergen2">Codeine</cda:td>
+                  <cda:td>
+                    <cda:content ID="reaction2">Wheezing</cda:content>
+                  </cda:td>
+                  <cda:td>
+                    <cda:content ID="severity2">Moderate</cda:content>
+                  </cda:td>
+                  <cda:td>Active</cda:td>
+                </cda:tr>
+                <cda:tr ID="allergy3">
+                  <cda:td ID="allergen3">Eggs</cda:td>
+                  <cda:td>
+                    <cda:content ID="reaction3">Hives</cda:content>
+                  </cda:td>
+                  <cda:td>
+                    <cda:content ID="severity3">Moderate</cda:content>
+                  </cda:td>
+                  <cda:td>Active</cda:td>
+                </cda:tr>
+              </cda:tbody>
+            </cda:table>
+          </cda:text>
+          <cda:entry typeCode="DRIV">
+            <cda:act classCode="ACT" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.30" extension="2014-06-09"/>
+              <cda:id root="36e3e930-7b14-11db-9fe1-0800200c9a66"/>
+              <cda:code code="CONC" codeSystem="2.16.840.1.113883.5.6"/>
+              <cda:statusCode code="active"/>
+              <cda:effectiveTime>
+                <cda:low value="201403031114-0500"/>
+              </cda:effectiveTime>
+              <cda:entryRelationship typeCode="SUBJ">
+                <cda:observation classCode="OBS" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.7" extension="2014-06-09"/>
+                  <cda:id root="4adc1020-7b14-11db-9fe1-0800200c9a66"/>
+                  <cda:code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4"/>
+                  <cda:text>
+                    <cda:reference value="#allergy1"/>
+                  </cda:text>
+                  <cda:statusCode code="completed"/>
+                  <cda:effectiveTime>
+                    <cda:low value="20070501"/>
+                  </cda:effectiveTime>
+                  <cda:value code="419511003" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Propensity to adverse reactions to drug" xsi:type="cda:CD"/>
+                  <cda:participant typeCode="CSM">
+                    <cda:participantRole classCode="MANU">
+                      <cda:playingEntity classCode="MMAT">
+                        <cda:code code="7980" codeSystem="2.16.840.1.113883.6.88" codeSystemName="RxNorm" displayName="penicillin G">
+                          <cda:originalText>
+                            <cda:reference value="#allergen1"/>
+                          </cda:originalText>
+                        </cda:code>
+                      </cda:playingEntity>
+                    </cda:participantRole>
+                  </cda:participant>
+                  <cda:entryRelationship typeCode="MFST" inversionInd="true">
+                    <cda:observation classCode="OBS" moodCode="EVN">
+                      <cda:templateId root="2.16.840.1.113883.10.20.22.4.9" extension="2014-06-09"/>
+                      <cda:id root="4adc1020-7b14-11db-9fe1-0800200c9a64"/>
+                      <cda:code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4"/>
+                      <cda:text>
+                        <cda:reference value="#reaction1"/>
+                      </cda:text>
+                      <cda:statusCode code="completed"/>
+                      <cda:effectiveTime>
+                        <cda:low value="20070501"/>
+                      </cda:effectiveTime>
+                      <cda:value code="73879007" codeSystem="2.16.840.1.113883.6.96" displayName="Nausea" xsi:type="cda:CD"/>
+                      <cda:entryRelationship typeCode="SUBJ" inversionInd="true">
+                        <cda:observation classCode="OBS" moodCode="EVN">
+                          <cda:templateId root="2.16.840.1.113883.10.20.22.4.8" extension="2014-06-09"/>
+                          <cda:code code="SEV" codeSystem="2.16.840.1.113883.5.4" codeSystemName="ActCode" displayName="Severity Observation"/>
+                          <cda:text>
+                            <cda:reference value="#severity1"/>
+                          </cda:text>
+                          <cda:statusCode code="completed"/>
+                          <cda:value code="371924009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Moderate to severe" xsi:type="cda:CD"/>
+                        </cda:observation>
+                      </cda:entryRelationship>
+                    </cda:observation>
+                  </cda:entryRelationship>
+                </cda:observation>
+              </cda:entryRelationship>
+            </cda:act>
+          </cda:entry>
+          <cda:entry typeCode="DRIV">
+            <cda:act classCode="ACT" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.30" extension="2014-06-09"/>
+              <cda:id root="36e3e930-7b14-11db-9fe1-0800200c9a66"/>
+              <cda:code code="CONC" codeSystem="2.16.840.1.113883.5.6"/>
+              <cda:statusCode code="active"/>
+              <cda:effectiveTime>
+                <cda:low value="201403031114-0500"/>
+              </cda:effectiveTime>
+              <cda:entryRelationship typeCode="SUBJ">
+                <cda:observation classCode="OBS" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.7" extension="2014-06-09"/>
+                  <cda:id root="4adc1020-7b14-11db-9fe1-0800200c9a66"/>
+                  <cda:code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4"/>
+                  <cda:text>
+                    <cda:reference value="#allergy2"/>
+                  </cda:text>
+                  <cda:statusCode code="completed"/>
+                  <cda:effectiveTime>
+                    <cda:low value="20060501"/>
+                  </cda:effectiveTime>
+                  <cda:value code="419511003" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Propensity to adverse reactions to drug" xsi:type="cda:CD"/>
+                  <cda:participant typeCode="CSM">
+                    <cda:participantRole classCode="MANU">
+                      <cda:playingEntity classCode="MMAT">
+                        <cda:code code="2670" codeSystem="2.16.840.1.113883.6.88" codeSystemName="RxNorm" displayName="codeine">
+                          <cda:originalText>
+                            <cda:reference value="#allergen2"/>
+                          </cda:originalText>
+                        </cda:code>
+                      </cda:playingEntity>
+                    </cda:participantRole>
+                  </cda:participant>
+                  <cda:entryRelationship typeCode="MFST" inversionInd="true">
+                    <cda:observation classCode="OBS" moodCode="EVN">
+                      <cda:templateId root="2.16.840.1.113883.10.20.22.4.9" extension="2014-06-09"/>
+                      <cda:id root="4adc1020-7b14-11db-9fe1-0800200c9a64"/>
+                      <cda:code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4"/>
+                      <cda:text>
+                        <cda:reference value="#reaction2"/>
+                      </cda:text>
+                      <cda:statusCode code="completed"/>
+                      <cda:effectiveTime>
+                        <cda:low value="20060501"/>
+                      </cda:effectiveTime>
+                      <cda:value code="56018004" codeSystem="2.16.840.1.113883.6.96" displayName="Wheezing" xsi:type="cda:CD"/>
+                      <cda:entryRelationship typeCode="SUBJ" inversionInd="true">
+                        <cda:observation classCode="OBS" moodCode="EVN">
+                          <cda:templateId root="2.16.840.1.113883.10.20.22.4.8" extension="2014-06-09"/>
+                          <cda:code code="SEV" codeSystem="2.16.840.1.113883.5.4" codeSystemName="ActCode" displayName="Severity Observation"/>
+                          <cda:text>
+                            <cda:reference value="#severity2"/>
+                          </cda:text>
+                          <cda:statusCode code="completed"/>
+                          <cda:value code="6736007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Moderate" xsi:type="cda:CD"/>
+                        </cda:observation>
+                      </cda:entryRelationship>
+                    </cda:observation>
+                  </cda:entryRelationship>
+                </cda:observation>
+              </cda:entryRelationship>
+            </cda:act>
+          </cda:entry>
+          <cda:entry typeCode="DRIV">
+            <cda:act classCode="ACT" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.30" extension="2014-06-09"/>
+              <cda:id root="0fffb34f-c1e0-47c2-92af-c414a3ff21ec"/>
+              <cda:code code="CONC" codeSystem="2.16.840.1.113883.5.6"/>
+              <cda:statusCode code="active"/>
+              <cda:effectiveTime>
+                <cda:low value="20140909123506-0500"/>
+              </cda:effectiveTime>
+              <cda:entryRelationship typeCode="SUBJ">
+                <cda:observation classCode="OBS" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.7" extension="2014-06-09"/>
+                  <cda:id root="0fffb34f-c1e0-47c2-92af-c414a3ff21ec"/>
+                  <cda:code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4"/>
+                  <cda:text>
+                    <cda:reference value="#allergy3"/>
+                  </cda:text>
+                  <cda:statusCode code="completed"/>
+                  <cda:effectiveTime>
+                    <cda:low value="1998"/>
+                  </cda:effectiveTime>
+                  <cda:value code="414285001" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Allergy to food (finding)" xsi:type="cda:CD"/>
+                  <cda:participant typeCode="CSM">
+                    <cda:participantRole classCode="MANU">
+                      <cda:playingEntity classCode="MMAT">
+                        <cda:code code="291P45F896" codeSystem="2.16.840.1.113883.4.9" codeSystemName="UNII" displayName="Egg">
+                          <cda:originalText>
+                            <cda:reference value="#allergen3"/>
+                          </cda:originalText>
+                        </cda:code>
+                      </cda:playingEntity>
+                    </cda:participantRole>
+                  </cda:participant>
+                  <cda:entryRelationship typeCode="MFST" inversionInd="true">
+                    <cda:observation classCode="OBS" moodCode="EVN">
+                      <cda:templateId root="2.16.840.1.113883.10.20.22.4.9" extension="2014-06-09"/>
+                      <cda:id root="d89ce431-e0f1-4f8d-a81f-489b6ed91f09"/>
+                      <cda:code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4"/>
+                      <cda:text>
+                        <cda:reference value="#reaction3"/>
+                      </cda:text>
+                      <cda:statusCode code="completed"/>
+                      <cda:effectiveTime>
+                        <cda:low value="1998"/>
+                      </cda:effectiveTime>
+                      <cda:value code="247472004" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Wheal" xsi:type="cda:CD"/>
+                      <cda:entryRelationship typeCode="SUBJ" inversionInd="true">
+                        <cda:observation classCode="OBS" moodCode="EVN">
+                          <cda:templateId root="2.16.840.1.113883.10.20.22.4.8" extension="2014-06-09"/>
+                          <cda:code code="SEV" codeSystem="2.16.840.1.113883.5.4" codeSystemName="ActCode"/>
+                          <cda:text>
+                            <cda:reference value="#severity3"/>
+                          </cda:text>
+                          <cda:statusCode code="completed"/>
+                          <cda:value code="6736007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Moderate" xsi:type="cda:CD"/>
+                        </cda:observation>
+                      </cda:entryRelationship>
+                    </cda:observation>
+                  </cda:entryRelationship>
+                </cda:observation>
+              </cda:entryRelationship>
+            </cda:act>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.13"/>
+          <cda:code code="46239-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="REASON FOR VISIT + CHIEF COMPLAINT"/>
+          <cda:title>REASON FOR VISIT/CHIEF COMPLAINT</cda:title>
+          <cda:text>
+            <cda:paragraph>Dark stools.</cda:paragraph>
+          </cda:text>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.24" extension="2014-06-09"/>
+          <cda:id root="2.16.840.1.113883.19" extension="9937012"/>
+          <cda:code code="C-CDAV2-DDN" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Hospital Discharge Diagnosis"/>
+          <cda:title>DISCHARGE DIAGNOSIS</cda:title>
+          <cda:text>
+            <cda:content ID="DschDx">Appendicitis</cda:content>
+          </cda:text>
+          <cda:entry>
+            <cda:act classCode="ACT" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.33" extension="2014-06-09"/>
+              <cda:id root="5a784260-6856-4f38-9638-80c751aff2fb"/>
+              <cda:code code="11535-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HOSPITAL DISCHARGE DIAGNOSIS"/>
+              <cda:statusCode code="active"/>
+              <cda:effectiveTime>
+                <cda:low value="201409181904-0500"/>
+              </cda:effectiveTime>
+              <cda:entryRelationship typeCode="SUBJ" inversionInd="false">
+                <cda:observation classCode="OBS" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2014-06-09"/>
+                  <cda:id root="ab1791b0-5c71-11db-b0de-0800200c9a66"/>
+                  <cda:code code="29308-4" codeSystem="2.16.840.1.113883.6.1" displayName="Diagnosis"/>
+                  <cda:text>
+                    <cda:reference value="DschDx"/>
+                  </cda:text>
+                  <cda:statusCode code="completed"/>
+                  <cda:effectiveTime>
+                    <cda:low value="20140908"/>
+                  </cda:effectiveTime>
+                  <cda:value code="74400008" codeSystem="2.16.840.1.113883.6.96" displayName="Appendicitis" xsi:type="cda:CD"/>
+                </cda:observation>
+              </cda:entryRelationship>
+            </cda:act>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.11.1" extension="2014-06-09"/>
+          <cda:code code="75311-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Discharge Medications"/>
+          <cda:title>DISCHARGE MEDICATIONS</cda:title>
+          <cda:text>
+            <cda:table width="100%" border="1">
+              <cda:thead>
+                <cda:tr>
+                  <cda:th>Medication</cda:th>
+                  <cda:th>Instructions</cda:th>
+                  <cda:th>Dosage</cda:th>
+                  <cda:th>Effective Dates (start - stop)</cda:th>
+                  <cda:th>Status</cda:th>
+                </cda:tr>
+              </cda:thead>
+              <cda:tbody>
+                <cda:tr ID="Medication_0">
+                  <cda:td>
+                    <cda:content ID="MedicationName_0">Ibuprofen 600mg Oral Tablet</cda:content>
+                  </cda:td>
+                  <cda:td>
+                    <cda:content ID="MedicationSig_0">take 1 tablet QID PRN</cda:content>
+                  </cda:td>
+                  <cda:td>
+                    <cda:content ID="MedicationDosage_0">600 MG</cda:content>
+                  </cda:td>
+                  <cda:td>Sep-16-2014 - </cda:td>
+                  <cda:td>Active</cda:td>
+                </cda:tr>
+              </cda:tbody>
+            </cda:table>
+          </cda:text>
+          <cda:entry typeCode="DRIV">
+            <cda:act classCode="ACT" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.35" extension="2014-06-09"/>
+              <cda:code code="10183-2" codeSystem="2.16.840.1.113883.6.1" displayName="Discharge medication"/>
+              <cda:statusCode code="completed"/>
+              <cda:entryRelationship typeCode="SUBJ">
+                <cda:substanceAdministration classCode="SBADM" moodCode="INT">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.16" extension="2014-06-09"/>
+                  <cda:id root="47d3e719-f688-459d-bcdc-47c6de0767a9"/>
+                  <cda:text>
+                    <cda:reference value="#Medication_0"/>
+                  </cda:text>
+                  <cda:statusCode code="active"/>
+                  <cda:effectiveTime xsi:type="cda:IVL_TS">
+                    <cda:low value="201409161300-0500"/>
+                    <cda:high nullFlavor="NI"/>
+                  </cda:effectiveTime>
+                  <cda:effectiveTime operator="A" institutionSpecified="true" xsi:type="cda:PIVL_TS">
+                    <cda:period value="6.0" unit="h"/>
+                  </cda:effectiveTime>
+                  <cda:routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="NCI Thesaurus" displayName="Oral Route of Administration"/>
+                  <cda:doseQuantity value="1.0"/>
+                  <cda:consumable>
+                    <cda:manufacturedProduct>
+                      <cda:templateId root="2.16.840.1.113883.10.20.22.4.23" extension="2014-06-09"/>
+                      <cda:id root="2a620155-9d11-439e-92b3-5d9815ff4ee8"/>
+                      <cda:manufacturedMaterial>
+                        <cda:code code="197806" codeSystem="2.16.840.1.113883.6.88" codeSystemName="RxNorm" displayName="ibuprofen 600 MG Oral Tablet">
+                          <cda:originalText>
+                            <cda:reference value="#MedicationName_0"/>
+                          </cda:originalText>
+                        </cda:code>
+                      </cda:manufacturedMaterial>
+                    </cda:manufacturedProduct>
+                  </cda:consumable>
+                  <cda:precondition>
+                    <cda:criterion>
+                      <cda:templateId root="2.16.840.1.113883.10.20.22.4.25" extension="2014-06-09"/>
+                      <cda:code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4"/>
+                      <cda:value nullFlavor="NI" xsi:type="cda:CD"/>
+                    </cda:criterion>
+                  </cda:precondition>
+                </cda:substanceAdministration>
+              </cda:entryRelationship>
+            </cda:act>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.15" extension="2014-06-09"/>
+          <cda:code code="10157-6" codeSystem="2.16.840.1.113883.6.1"/>
+          <cda:title>FAMILY HISTORY</cda:title>
+          <cda:text>
+            <cda:paragraph>Father (deceased)</cda:paragraph>
+            <cda:table width="100%" border="1">
+              <cda:thead>
+                <cda:tr>
+                  <cda:th>Diagnosis</cda:th>
+                  <cda:th>Age At Onset</cda:th>
+                </cda:tr>
+              </cda:thead>
+              <cda:tbody>
+                <cda:tr>
+                  <cda:td>Myocardial Infarction (cause of death)</cda:td>
+                  <cda:td>57</cda:td>
+                </cda:tr>
+                <cda:tr>
+                  <cda:td>Diabetes</cda:td>
+                  <cda:td>6</cda:td>
+                </cda:tr>
+              </cda:tbody>
+            </cda:table>
+          </cda:text>
+          <cda:entry typeCode="DRIV">
+            <cda:organizer classCode="CLUSTER" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.45" extension="2014-06-09"/>
+              <cda:id root="eb8da8aa-fc07-46a6-95b6-05f275cd8028"/>
+              <cda:statusCode code="completed"/>
+              <cda:subject>
+                <cda:relatedSubject>
+                  <cda:code code="FTH" codeSystem="2.16.840.1.113883.5.111" codeSystemName="HL7 FamilyMember" displayName="father">
+                    <cda:translation code="9947008" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED" displayName="Biological father"/>
+                  </cda:code>
+                  <cda:subject>
+                    <cda:administrativeGenderCode code="M" codeSystem="2.16.840.1.113883.5.1" displayName="Male"/>
+                    <cda:birthTime value="1910"/>
+                  </cda:subject>
+                </cda:relatedSubject>
+              </cda:subject>
+              <cda:component>
+                <cda:observation classCode="OBS" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.46" extension="2014-06-09"/>
+                  <cda:id root="d42ebf70-5c89-11db-b0de-0800200c9a66"/>
+                  <cda:code code="64572001" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Disease"/>
+                  <cda:statusCode code="completed"/>
+                  <cda:effectiveTime value="1967"/>
+                  <cda:value code="22298006" codeSystem="2.16.840.1.113883.6.96" displayName="Myocardial infarction" xsi:type="cda:CD"/>
+                  <cda:entryRelationship typeCode="CAUS">
+                    <cda:observation classCode="OBS" moodCode="EVN">
+                      <cda:templateId root="2.16.840.1.113883.10.20.22.4.47"/>
+                      <cda:id root="6898fae0-5c8a-11db-b0de-0800200c9a66"/>
+                      <cda:code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4"/>
+                      <cda:statusCode code="completed"/>
+                      <cda:value code="419099009" codeSystem="2.16.840.1.113883.6.96" displayName="Dead" xsi:type="cda:CD"/>
+                    </cda:observation>
+                  </cda:entryRelationship>
+                  <cda:entryRelationship typeCode="SUBJ" inversionInd="true">
+                    <cda:observation classCode="OBS" moodCode="EVN">
+                      <cda:templateId root="2.16.840.1.113883.10.20.22.4.31"/>
+                      <cda:code code="445518008" codeSystem="2.16.840.1.113883.6.96" displayName="Age At Onset"/>
+                      <cda:statusCode code="completed"/>
+                      <cda:value value="57.0" unit="a" xsi:type="cda:PQ"/>
+                    </cda:observation>
+                  </cda:entryRelationship>
+                </cda:observation>
+              </cda:component>
+              <cda:component>
+                <cda:observation classCode="OBS" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.46" extension="2014-06-09"/>
+                  <cda:id root="5bfe3ec0-5c8b-11db-b0de-0800200c9a66"/>
+                  <cda:code code="64572001" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Disease"/>
+                  <cda:statusCode code="completed"/>
+                  <cda:effectiveTime value="1916"/>
+                  <cda:value code="46635009" codeSystem="2.16.840.1.113883.6.96" displayName="Diabetes mellitus type 1" xsi:type="cda:CD"/>
+                  <cda:entryRelationship typeCode="SUBJ" inversionInd="true">
+                    <cda:observation classCode="OBS" moodCode="EVN">
+                      <cda:templateId root="2.16.840.1.113883.10.20.22.4.31"/>
+                      <cda:code code="445518008" codeSystem="2.16.840.1.113883.6.96" displayName="Age At Onset"/>
+                      <cda:statusCode code="completed"/>
+                      <cda:value value="6.0" unit="a" xsi:type="cda:PQ"/>
+                    </cda:observation>
+                  </cda:entryRelationship>
+                </cda:observation>
+              </cda:component>
+            </cda:organizer>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.14" extension="2014-06-09"/>
+          <cda:code code="47420-5" codeSystem="2.16.840.1.113883.6.1" displayName="Functional status assessment note"/>
+          <cda:title>Functional Status</cda:title>
+          <cda:text>
+            <cda:table width="100%" border="1">
+              <cda:thead>
+                <cda:tr>
+                  <cda:th>Functional Status Finding</cda:th>
+                  <cda:th>Observation Date</cda:th>
+                  <cda:th>Condition Status</cda:th>
+                </cda:tr>
+              </cda:thead>
+              <cda:tbody>
+                <cda:tr ID="FunCogStatus1">
+                  <cda:td>Dyspnea</cda:td>
+                  <cda:td>February 2007</cda:td>
+                  <cda:td>Active</cda:td>
+                </cda:tr>
+              </cda:tbody>
+            </cda:table>
+          </cda:text>
+          <cda:entry typeCode="DRIV">
+            <cda:observation classCode="OBS" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2014-06-09"/>
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.68" extension="2014-06-09"/>
+              <cda:id root="08edb7c0-2111-43f2-a784-9a5fdfaa67f0"/>
+              <cda:code code="54522-8" codeSystem="2.16.840.1.113883.6.96" displayName="Functional Status"/>
+              <cda:text>
+                <cda:reference value="#FunCogStatus1"/>
+              </cda:text>
+              <cda:statusCode code="completed"/>
+              <cda:effectiveTime>
+                <cda:low value="200702"/>
+              </cda:effectiveTime>
+              <cda:value code="267036007" codeSystem="2.16.840.1.113883.6.96" displayName="Dyspnea" xsi:type="cda:CD"/>
+            </cda:observation>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.20" extension="2014-06-09"/>
+          <cda:code code="11348-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HISTORY OF PAST ILLNESS"/>
+          <cda:title>PAST MEDICAL HISTORY</cda:title>
+          <cda:text>
+            <cda:paragraph>See History of Present Illness.</cda:paragraph>
+          </cda:text>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="1.3.6.1.4.1.19376.1.5.3.1.3.4" extension="2014-06-09"/>
+          <cda:code code="10164-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HISTORY OF PRESENT ILLNESS"/>
+          <cda:title>HISTORY OF PRESENT ILLNESS</cda:title>
+          <cda:text>
+            <cda:paragraph>This patient was only recently discharged for a recurrent GI pain .... </cda:paragraph>
+            <cda:paragraph>She presented to the ER today c/o a dark stool yesterday but a normal brown stool today. On exam
+              she reported lower quadrant abdominal pain .... .... .... </cda:paragraph>
+            <cda:paragraph>Patient has previously reported functional limitations of trouble breathing ...</cda:paragraph>
+            <cda:paragraph>Lab at discharge: Glucose 112, BUN 16, creatinine 1.1, electrolytes normal. H. pylori antibody
+              pending. Admission hematocrit 16%, discharge hematocrit 29%. WBC 7300, platelet count 256,000. Urinalysis
+              normal. Urine culture: No growth. INR 1.1, PTT 40. </cda:paragraph>
+            <cda:paragraph>Procedure: Appendectomy performed on .... </cda:paragraph>
+          </cda:text>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.42" extension="2014-06-09"/>
+          <cda:code code="18841-7" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Hospital Consultations Section"/>
+          <cda:title>HOSPITAL CONSULTATIONS</cda:title>
+          <cda:text>
+            <cda:table>
+              <cda:tbody>
+                <cda:tr>
+                  <cda:td>Gastroenterology</cda:td>
+                </cda:tr>
+                <cda:tr>
+                  <cda:td>Cardiology</cda:td>
+                </cda:tr>
+                <cda:tr>
+                  <cda:td>Dietitian</cda:td>
+                </cda:tr>
+              </cda:tbody>
+            </cda:table>
+          </cda:text>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="1.3.6.1.4.1.19376.1.5.3.1.3.5" extension="2014-06-09"/>
+          <cda:code code="8648-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HOSPITAL COURSE"/>
+          <cda:title>HOSPITAL COURSE</cda:title>
+          <cda:text> Patient presented with dark stools and pain lower left quadrant of abdomen. After examination and
+            imaging, patient was diagnosed with acute appendicitis and scheduled for emergengent appendectomy. Appendix
+            was removed with additional consults for cardiology and nurtition concerns during hsoptialization. Patient
+            can ambulate with well-managed pain. Will discharge. </cda:text>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.41"/>
+          <cda:code code="8653-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Hospital Discharge instructions"/>
+          <cda:title>HOSPITAL DISCHARGE INSTRUCTIONS</cda:title>
+          <cda:text>
+            <cda:list listType="ordered">
+              <cda:item>Take all of your prescription medication as directed. </cda:item>
+              <cda:item>Make an appointment with your doctor to be seen two weeks from the date of your procedure. </cda:item>
+              <cda:item>You may feel slightly bloated after the procedure because of air that was introduced during the
+                examination. </cda:item>
+              <cda:item> Call your physician if you notice: <cda:br/> Bleeding or black stools. <cda:br/> Abdominal pain. <cda:br/>
+                Fever or chills. <cda:br/> Nausea or vomiting. <cda:br/> Any unusual pain or problem. <cda:br/> Pain or redness
+                at the site where the intravenous needle was placed. <cda:br/>
+              </cda:item>
+              <cda:item>Do not drink alcohol for 24 hours. Alcohol amplifies the effect of the sedatives given. </cda:item>
+              <cda:item>Do not drive or operate machinery for 24 hours.</cda:item>
+            </cda:list>
+          </cda:text>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="1.3.6.1.4.1.19376.1.5.3.1.3.26"/>
+          <cda:code code="10184-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HOSPITAL DISCHARGE PHYSICAL"/>
+          <cda:title>HOSPITAL DISCHARGE PHYSICAL</cda:title>
+          <cda:text> GENERAL: Slightly obese female with inflamed appendix. <cda:br/> HEART: Intermittent tachycardia without
+            murmurs or gallops. <cda:br/> PULMONARY: Decreased breath sounds, but no clear-cut rales or wheezes. <cda:br/>
+            EXTREMITIES: Free of edema. </cda:text>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.16"/>
+          <cda:code code="11493-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HOSPITAL DISCHARGE STUDIES SUMMARY"/>
+          <cda:title>HOSPITAL DISCHARGE STUDIES SUMMARY</cda:title>
+          <cda:text>
+            <cda:table width="100%" border="1">
+              <cda:thead>
+                <cda:tr>
+                  <cda:th>Laboratory Information</cda:th>
+                  <cda:th>Chemistries and drug levels</cda:th>
+                </cda:tr>
+              </cda:thead>
+              <cda:tbody>
+                <cda:tr>
+                  <cda:td>Potasium</cda:td>
+                  <cda:td>4.0</cda:td>
+                </cda:tr>
+                <cda:tr>
+                  <cda:td>NA (135-145meq/l)</cda:td>
+                  <cda:td>140</cda:td>
+                </cda:tr>
+              </cda:tbody>
+            </cda:table>
+            <cda:br/>
+            <cda:table width="100%" border="1">
+              <cda:thead>
+                <cda:tr>
+                  <cda:th>Other Tests</cda:th>
+                  <cda:th>Results</cda:th>
+                </cda:tr>
+              </cda:thead>
+              <cda:tbody>
+                <cda:tr>
+                  <cda:td>Abdominal CT</cda:td>
+                  <cda:td>Clear evidence of appendicitis.</cda:td>
+                </cda:tr>
+              </cda:tbody>
+            </cda:table>
+          </cda:text>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.2.1" extension="2014-06-09"/>
+          <cda:code code="11369-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="History of immunizations"/>
+          <cda:title>IMMUNIZATIONS</cda:title>
+          <cda:text>
+            <cda:content ID="immunSect"/>
+            <cda:table width="100%" border="1">
+              <cda:thead>
+                <cda:tr>
+                  <cda:th>Vaccine</cda:th>
+                  <cda:th>Date</cda:th>
+                  <cda:th>Status / Notes</cda:th>
+                </cda:tr>
+              </cda:thead>
+              <cda:tbody>
+                <cda:tr>
+                  <cda:td>
+                    <cda:content ID="immun1"/> Influenza virus vaccine, IM </cda:td>
+                  <cda:td>Sep 1, 2014</cda:td>
+                  <cda:td>Completed. <cda:content ID="immun1instr">Possible flu-like symptoms for three days.</cda:content>
+                  </cda:td>
+                </cda:tr>
+                <cda:tr>
+                  <cda:td>
+                    <cda:content ID="immun4"/> Tetanus and diphtheria toxoids, IM (NOT ADMINISTERED)</cda:td>
+                  <cda:td>Sep 1, 2014</cda:td>
+                  <cda:td>Patient Refused</cda:td>
+                </cda:tr>
+              </cda:tbody>
+            </cda:table>
+          </cda:text>
+          <cda:entry typeCode="DRIV">
+            <cda:substanceAdministration classCode="SBADM" moodCode="EVN" negationInd="false">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.52" extension="2014-06-09"/>
+              <cda:id root="e6f1ba43-c0ed-4b9b-9f12-f435d8ad8f92"/>
+              <cda:text>
+                <cda:reference value="#immun1"/>
+              </cda:text>
+              <cda:statusCode code="completed"/>
+              <cda:effectiveTime value="20140901"/>
+              <cda:routeCode code="C28161" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="National Cancer Institute (NCI) Thesaurus" displayName="Intramuscular Route of Administration"/>
+              <cda:doseQuantity value="50.0" unit="ug"/>
+              <cda:consumable>
+                <cda:manufacturedProduct>
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.54" extension="2014-06-09"/>
+                  <cda:manufacturedMaterial>
+                    <cda:code code="141" codeSystem="2.16.840.1.113883.12.292" codeSystemName="CVX" displayName="Influenza, seasonal, injectable">
+                      <cda:originalText>Influenza virus vaccine</cda:originalText>
+                    </cda:code>
+                    <cda:lotNumberText>11234654AA</cda:lotNumberText>
+                  </cda:manufacturedMaterial>
+                  <cda:manufacturerOrganization>
+                    <cda:name>Health LS - Immuno Inc.</cda:name>
+                  </cda:manufacturerOrganization>
+                </cda:manufacturedProduct>
+              </cda:consumable>
+              <cda:entryRelationship typeCode="SUBJ" inversionInd="true">
+                <cda:act classCode="ACT" moodCode="INT">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.20" extension="2014-06-09"/>
+                  <cda:code code="171044003" codeSystem="2.16.840.1.113883.6.96" displayName="Immunization education"/>
+                  <cda:text>
+                    <cda:reference value="#immun1instr"/>
+                  </cda:text>
+                  <cda:statusCode code="completed"/>
+                </cda:act>
+              </cda:entryRelationship>
+            </cda:substanceAdministration>
+          </cda:entry>
+          <cda:entry typeCode="DRIV">
+            <cda:substanceAdministration classCode="SBADM" moodCode="EVN" negationInd="true">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.52" extension="2014-06-09"/>
+              <cda:id root="e6f1ba43-c0ed-4b9b-9f12-f435d8ad8f92"/>
+              <cda:text>
+                <cda:reference value="#immun4"/>
+              </cda:text>
+              <cda:statusCode code="cancelled"/>
+              <cda:effectiveTime value="20140901"/>
+              <cda:routeCode code="C28161" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="National Cancer Institute (NCI) Thesaurus" displayName="Intramuscular Route of Administration"/>
+              <cda:doseQuantity value="50.0" unit="ug"/>
+              <cda:consumable>
+                <cda:manufacturedProduct>
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.54" extension="2014-06-09"/>
+                  <cda:manufacturedMaterial>
+                    <cda:code code="103" codeSystem="2.16.840.1.113883.12.292" codeSystemName="CVX" displayName="meningococcal C conjugate vaccine">
+                      <cda:originalText>Tetanus and diphtheria toxoids - preservative free </cda:originalText>
+                    </cda:code>
+                    <cda:lotNumberText nullFlavor="NA"/>
+                  </cda:manufacturedMaterial>
+                  <cda:manufacturerOrganization>
+                    <cda:name>Health LS - Immuno Inc.</cda:name>
+                  </cda:manufacturerOrganization>
+                </cda:manufacturedProduct>
+              </cda:consumable>
+              <cda:entryRelationship typeCode="RSON">
+                <cda:observation classCode="OBS" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.53"/>
+                  <cda:id root="2a620155-9d11-439e-92b3-5d9815ff4dd8"/>
+                  <cda:code code="PATOBJ" codeSystem="2.16.840.1.113883.5.8" codeSystemName="HL7 ActNoImmunizationReason" displayName="patient objection"/>
+                  <cda:statusCode code="completed"/>
+                </cda:observation>
+              </cda:entryRelationship>
+            </cda:substanceAdministration>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.10" extension="2014-06-09"/>
+          <cda:code code="18776-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Plan of care note"/>
+          <cda:title>PLAN OF CARE</cda:title>
+          <cda:text>
+            <cda:table width="100%" border="1">
+              <cda:thead>
+                <cda:tr>
+                  <cda:th>Planned Activity</cda:th>
+                  <cda:th>Planned Date</cda:th>
+                </cda:tr>
+              </cda:thead>
+              <cda:tbody>
+                <cda:tr>
+                  <cda:td>Colonoscopy</cda:td>
+                  <cda:td>Oct 12, 2014</cda:td>
+                </cda:tr>
+              </cda:tbody>
+            </cda:table>
+          </cda:text>
+          <cda:entry typeCode="DRIV">
+            <cda:observation classCode="OBS" moodCode="RQO">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.44" extension="2014-06-09"/>
+              <cda:id root="9a6d1bac-17d3-4195-89a4-1121bc809b4a"/>
+              <cda:code code="62959-2" codeSystem="2.16.840.1.113883.6.1" displayName="Colonoscopy"/>
+              <cda:statusCode code="active"/>
+              <cda:effectiveTime>
+                <cda:center value="20141012"/>
+              </cda:effectiveTime>
+            </cda:observation>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.5.1" extension="2014-06-09"/>
+          <cda:code code="11450-4" codeSystem="2.16.840.1.113883.6.1" displayName="Problem List"/>
+          <cda:title>Problem List</cda:title>
+          <cda:text>
+            <cda:table>
+              <cda:thead>
+                <cda:tr>
+                  <cda:th>Name</cda:th>
+                  <cda:th>Dates</cda:th>
+                  <cda:th>Status</cda:th>
+                </cda:tr>
+              </cda:thead>
+              <cda:tbody>
+                <cda:tr ID="Problem1">
+                  <cda:td>Dark stools</cda:td>
+                  <cda:td>
+                    <cda:content>Onset: Sept 6 2014</cda:content>
+                  </cda:td>
+                  <cda:td>Active</cda:td>
+                </cda:tr>
+                <cda:tr ID="Problem2">
+                  <cda:td>Appendicitis</cda:td>
+                  <cda:td>
+                    <cda:content>Onset: Sept 8 2014</cda:content>
+                  </cda:td>
+                  <cda:td>Active</cda:td>
+                </cda:tr>
+              </cda:tbody>
+            </cda:table>
+          </cda:text>
+          <cda:entry>
+            <cda:act classCode="ACT" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.3" extension="2014-06-09"/>
+              <cda:id root="102ca2e9-884c-4523-a2b4-1b6c3469c397"/>
+              <cda:code code="CONC" codeSystem="2.16.840.1.113883.5.6"/>
+              <cda:statusCode code="active"/>
+              <cda:effectiveTime>
+                <cda:low value="20140909124536-0500"/>
+              </cda:effectiveTime>
+              <cda:entryRelationship typeCode="SUBJ">
+                <cda:observation classCode="OBS" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2014-06-09"/>
+                  <cda:id root="1.3.6.1.4.1.22812.4.111.0.4.1.2.1" extension="10241104348"/>
+                  <cda:code code="75326-9" codeSystem="2.16.840.1.113883.6.1" displayName="Problem"/>
+                  <cda:text>
+                    <cda:reference value="#Problem1"/>
+                  </cda:text>
+                  <cda:statusCode code="completed"/>
+                  <cda:effectiveTime>
+                    <cda:low value="20140906"/>
+                  </cda:effectiveTime>
+                  <cda:value code="35064005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Dark stools" xsi:type="cda:CD"/>
+                </cda:observation>
+              </cda:entryRelationship>
+            </cda:act>
+          </cda:entry>
+          <cda:entry>
+            <cda:act classCode="ACT" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.3" extension="2014-06-09"/>
+              <cda:id root="102ca2e9-884c-4523-a2b4-1b6c3469c397"/>
+              <cda:code code="CONC" codeSystem="2.16.840.1.113883.5.6"/>
+              <cda:statusCode code="active"/>
+              <cda:effectiveTime>
+                <cda:low value="20140909124536-0500"/>
+              </cda:effectiveTime>
+              <cda:entryRelationship typeCode="SUBJ">
+                <cda:observation classCode="OBS" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2014-06-09"/>
+                  <cda:id root="1.3.6.1.4.1.22812.4.111.0.4.1.2.1" extension="10241104348"/>
+                  <cda:code code="75326-9" codeSystem="2.16.840.1.113883.6.1" displayName="Problem"/>
+                  <cda:text>
+                    <cda:reference value="#Problem2"/>
+                  </cda:text>
+                  <cda:statusCode code="completed"/>
+                  <cda:effectiveTime>
+                    <cda:low value="20140908"/>
+                  </cda:effectiveTime>
+                  <cda:value code="74400008" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Appendicitis" xsi:type="cda:CD"/>
+                </cda:observation>
+              </cda:entryRelationship>
+            </cda:act>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.7.1" extension="2014-06-09"/>
+          <cda:code code="47519-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="HISTORY OF PROCEDURES"/>
+          <cda:title>Procedures</cda:title>
+          <cda:text>
+            <cda:table>
+              <cda:thead>
+                <cda:tr>
+                  <cda:th>Description</cda:th>
+                  <cda:th>Date and Time (Range)</cda:th>
+                  <cda:th>Status</cda:th>
+                </cda:tr>
+              </cda:thead>
+              <cda:tbody>
+                <cda:tr ID="Procedure1">
+                  <cda:td ID="ProcedureDesc1">Laparoscopic appendectomy</cda:td>
+                  <cda:td>(10 Sep 2014 09:22am- 10 Sep 2014 11:15am)</cda:td>
+                  <cda:td>Completed</cda:td>
+                </cda:tr>
+              </cda:tbody>
+            </cda:table>
+          </cda:text>
+          <cda:entry typeCode="DRIV">
+            <cda:procedure classCode="PROC" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.14" extension="2014-06-09"/>
+              <cda:id root="64af26d5-88ef-4169-ba16-c6ef16a1824f"/>
+              <cda:code code="6025007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED-CT" displayName="Laparoscopic appendectomy">
+                <cda:originalText>
+                  <cda:reference value="#ProcedureDesc1"/>
+                </cda:originalText>
+                <cda:translation code="44970" codeSystem="2.16.840.1.113883.6.12" codeSystemName="CPT" displayName="Laparoscopic Appendectomy"/>
+                <cda:translation code="0DTJ4ZZ" codeSystem="2.16.840.1.113883.6.4" codeSystemName="ICD-10-PCS" displayName="Resection of Appendix, Percutaneous Endoscopic Approach"/>
+                <cda:translation code="47.01" codeSystem="2.16.840.1.113883.6.104" codeSystemName="ICD-9-CM" displayName="Laparoscopic appendectomy"/>
+              </cda:code>
+              <cda:text>
+                <cda:reference value="#Procedure1"/>
+              </cda:text>
+              <cda:statusCode code="completed"/>
+              <cda:effectiveTime>
+                <cda:low value="20140910092205-0500"/>
+                <cda:high value="20140910111514-0500"/>
+              </cda:effectiveTime>
+              <cda:methodCode code="51316009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED-CT" displayName="Laparoscopic procedure"/>
+              <cda:targetSiteCode code="181255000" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED-CT" displayName="Entire appendix"/>
+            </cda:procedure>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="1.3.6.1.4.1.19376.1.5.3.1.3.18"/>
+          <cda:code code="10187-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="REVIEW OF SYSTEMS"/>
+          <cda:title>REVIEW OF SYSTEMS</cda:title>
+          <cda:text>
+            <cda:paragraph>Patient denies recent history of fever or malaise. Positive for weakness and shortness of breath.
+              .... </cda:paragraph>
+          </cda:text>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.17" extension="2014-06-09"/>
+          <cda:code code="29762-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Social History"/>
+          <cda:title>Social History</cda:title>
+          <cda:text>
+            <cda:list>
+              <cda:caption>Smoking Status</cda:caption>
+              <cda:item>
+                <cda:content>Never smoked</cda:content>
+                <cda:content>Started: </cda:content>
+                <cda:content>Stopped:</cda:content>
+                <cda:content>Recorded Sept 10, 2014 12:54pm</cda:content>
+              </cda:item>
+            </cda:list>
+          </cda:text>
+          <cda:entry>
+            <cda:observation classCode="OBS" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.78" extension="2014-06-09"/>
+              <cda:id root="68eac164-c13e-498c-abe3-e87735ef5f1d"/>
+              <cda:code code="72166-2" codeSystem="2.16.840.1.113883.6.1"/>
+              <cda:statusCode code="completed"/>
+              <cda:effectiveTime value="201409101254-0500"/>
+              <cda:value code="266919005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Never smoked tobacco" xsi:type="cda:CD"/>
+              <cda:author>
+                <cda:time value="201409101254-0500"/>
+                <cda:assignedAuthor>
+                  <cda:id root="2.16.840.1.113883.4.6" extension="99999999"/>
+                  <cda:code code="200000000X" codeSystem="2.16.840.1.113883.6.101" displayName="Allopathic and Osteopathic Physicians"/>
+                  <cda:telecom value="tel:+1(555)555-1002" use="WP"/>
+                  <cda:assignedPerson>
+                    <cda:name>
+                      <cda:given>Henry</cda:given>
+                      <cda:family>Seven</cda:family>
+                    </cda:name>
+                  </cda:assignedPerson>
+                </cda:assignedAuthor>
+              </cda:author>
+            </cda:observation>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+      <cda:component>
+        <cda:section>
+          <cda:templateId root="2.16.840.1.113883.10.20.22.2.4.1" extension="2014-06-09"/>
+          <cda:code code="8716-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Vital signs"/>
+          <cda:title>VITAL SIGNS</cda:title>
+          <cda:text>
+            <cda:table width="100%" border="1">
+              <cda:thead>
+                <cda:tr>
+                  <cda:th align="right">Date / Time: </cda:th>
+                  <cda:th>Sept 16, 2014 8:45am</cda:th>
+                </cda:tr>
+              </cda:thead>
+              <cda:tbody>
+                <cda:tr>
+                  <cda:th align="left">Height</cda:th>
+                  <cda:td>
+                    <cda:content ID="vit1">177 cm</cda:content>
+                  </cda:td>
+                </cda:tr>
+                <cda:tr>
+                  <cda:th align="left">Weight</cda:th>
+                  <cda:td>
+                    <cda:content ID="vit4">86 kg</cda:content>
+                  </cda:td>
+                </cda:tr>
+                <cda:tr>
+                  <cda:th align="left">Blood Pressure</cda:th>
+                  <cda:td>
+                    <cda:content ID="vit5">80 / 55mm[Hg]</cda:content>
+                  </cda:td>
+                </cda:tr>
+              </cda:tbody>
+            </cda:table>
+          </cda:text>
+          <cda:entry typeCode="DRIV">
+            <cda:organizer classCode="CLUSTER" moodCode="EVN">
+              <cda:templateId root="2.16.840.1.113883.10.20.22.4.26" extension="2014-06-09"/>
+              <cda:id root="c6f88320-67ad-11db-bd13-0800200c9a66"/>
+              <cda:code code="74728-7" codeSystem="2.16.840.1.113883.6.1" codeSystemName="SNOMED -CT" displayName="Vital signs"/>
+              <cda:statusCode code="completed"/>
+              <cda:effectiveTime value="201409160845-0500"/>
+              <cda:component>
+                <cda:observation classCode="OBS" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09"/>
+                  <cda:id root="c6f88321-67ad-11db-bd13-0800200c9a66"/>
+                  <cda:code code="8302-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Body height"/>
+                  <cda:text>
+                    <cda:reference value="#vit1"/>
+                  </cda:text>
+                  <cda:statusCode code="completed"/>
+                  <cda:effectiveTime value="201409160845-0500"/>
+                  <cda:value value="177.0" unit="cm" xsi:type="cda:PQ"/>
+                  <cda:interpretationCode code="N" codeSystem="2.16.840.1.113883.5.83" displayName="Normal"/>
+                </cda:observation>
+              </cda:component>
+              <cda:component>
+                <cda:observation classCode="OBS" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09"/>
+                  <cda:id root="c6f88321-67ad-11db-bd13-0800200c9a66"/>
+                  <cda:code code="3141-9" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Patient Body Weight - Measured"/>
+                  <cda:text>
+                    <cda:reference value="#vit4"/>
+                  </cda:text>
+                  <cda:statusCode code="completed"/>
+                  <cda:effectiveTime value="201409160845-0500"/>
+                  <cda:value value="86.0" unit="kg" xsi:type="cda:PQ"/>
+                  <cda:interpretationCode code="N" codeSystem="2.16.840.1.113883.5.83" displayName="Normal"/>
+                </cda:observation>
+              </cda:component>
+              <cda:component>
+                <cda:observation classCode="OBS" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09"/>
+                  <cda:id root="c6f88321-67ad-11db-bd13-0800200c9a66"/>
+                  <cda:code code="8480-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Systolic blood pressure"/>
+                  <cda:text>
+                    <cda:reference value="#vit4"/>
+                  </cda:text>
+                  <cda:statusCode code="completed"/>
+                  <cda:effectiveTime value="201409160845-0500"/>
+                  <cda:value value="80.0" unit="mm[Hg]" xsi:type="cda:PQ"/>
+                  <cda:interpretationCode code="L" codeSystem="2.16.840.1.113883.5.83" displayName="Low"/>
+                </cda:observation>
+              </cda:component>
+              <cda:component>
+                <cda:observation classCode="OBS" moodCode="EVN">
+                  <cda:templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09"/>
+                  <cda:id root="c6f88321-67ad-11db-bd13-0800200c9a66"/>
+                  <cda:code code="8462-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Diastolic blood pressure"/>
+                  <cda:text>
+                    <cda:reference value="#vit5"/>
+                  </cda:text>
+                  <cda:statusCode code="completed"/>
+                  <cda:effectiveTime value="201409160845-0500"/>
+                  <cda:value value="55.0" unit="mm[Hg]" xsi:type="cda:PQ"/>
+                  <cda:interpretationCode code="L" codeSystem="2.16.840.1.113883.5.83" displayName="Low"/>
+                </cda:observation>
+              </cda:component>
+            </cda:organizer>
+          </cda:entry>
+        </cda:section>
+      </cda:component>
+    </cda:structuredBody>
+  </cda:component>
+</cda:ClinicalDocument>
