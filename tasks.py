@@ -20,6 +20,23 @@ COLORS = [
 ]
 RESET = "\033[0m"
 
+IHE_SOURCES = (
+    "schema/IHE/RMD.xsd",
+    "wsdl/PDQSupplier.wsdl",
+    "wsdl/PIXConsumer.wsdl",
+    "wsdl/PIXManager.wsdl",
+    "wsdl/RMU_UpdateResponder.wsdl",
+    "wsdl/XCAInitiatingGatewayQuery.wsdl",
+    "wsdl/XCAInitiatingGatewayRetrieve.wsdl",
+    "wsdl/XCARespondingGatewayQuery.wsdl",
+    "wsdl/XCARespondingGatewayRetrieve.wsdl",
+    "wsdl/XCPDRespondingGateway.wsdl",
+    "wsdl/XDS.b_DocumentConsumerQuery.wsdl",
+    "wsdl/XDS.b_DocumentConsumerRetrieve.wsdl",
+    "wsdl/XDS.b_DocumentRegistry.wsdl",
+    "wsdl/XDS.b_DocumentRepository.wsdl",
+)
+
 SUITES = {
     "aixm": "aixm/schemas/www.aixm.aero/schema/5.1.1/message/AIXM_BasicMessage.xsd",
     "autosar": "autosar/schemas/AUTOSAR_00054_COMPACT.xsd",
@@ -30,6 +47,7 @@ SUITES = {
     "datexii": "datexii/schemas/DATEXII_3_D2Payload.xsd",
     "ewp": "ewp/schemas/ewp-specs-api-discovery/stable-v6/manifest.xsd",
     "generali": "generali/schemas -r --extensions xsd,wsdl",
+    "ihe": " ".join(f"ihe/ITI-Info/{source}" for source in IHE_SOURCES),
     "ipxact": "ipxact/schemas/index.xsd",
     "netex": "netex/NeTEx/xsd/NeTEx_publication.xsd",
     "nfe": "nfe/schemas",
@@ -41,7 +59,6 @@ SUITES = {
     "siri": "siri/SIRI/xsd/siri_wsProducer.wsdl",
     "spacex": "spacex/launches.json",
     "tpdb": "tpdb/repo/xml/xtc.xsd",
-    "travelport": "travelport/schemas -r",
     "ubl": "ubl/schemas/maindoc",
     "voko": "voko/dtd",
     "xcbl": "xcbl/schemas",

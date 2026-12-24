@@ -19,3 +19,6 @@
 [submodule "cda/C-CDA-Examples"]
 	path = cda/C-CDA-Examples
 	url = https://github.com/HL7/C-CDA-Examples.git
+[submodule "ihe/ITI-Info"]
+	path = ihe/ITI-Info
+	url = https://github.com/IHE/ITI-Info.git

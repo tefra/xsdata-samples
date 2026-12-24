@@ -1,0 +1,50 @@
+from __future__ import annotations
+
+from enum import StrEnum
+
+__NAMESPACE__ = "urn:hl7-org:v3"
+
+
+class RoleClassMutualRelationship(StrEnum):
+    """
+    abstDomain: A19316 (C-0-T11555-S13940-A19313-A19316-cpt).
+    """
+
+    CON = "CON"
+    ECON = "ECON"
+    NOK = "NOK"
+    ASSIGNED = "ASSIGNED"
+    COMPAR = "COMPAR"
+    SGNOFF = "SGNOFF"
+    AGNT = "AGNT"
+    GUARD = "GUARD"
+    NAMED = "NAMED"
+    DEPEN = "DEPEN"
+    INDIV = "INDIV"
+    SUBSCR = "SUBSCR"
+    COVPTY = "COVPTY"
+    CLAIM = "CLAIM"
+    PROG = "PROG"
+    EMP = "EMP"
+    MIL = "MIL"
+    INVSBJ = "INVSBJ"
+    CASEBJ = "CASEBJ"
+    RESBJ = "RESBJ"
+    LIC = "LIC"
+    PROV = "PROV"
+    NOT = "NOT"
+    AFFL = "AFFL"
+    CIT = "CIT"
+    CRINV = "CRINV"
+    CRSPNSR = "CRSPNSR"
+    SPNSR = "SPNSR"
+    GUAR = "GUAR"
+    PAYOR = "PAYOR"
+    PAT = "PAT"
+    PAYEE = "PAYEE"
+    POLHOLD = "POLHOLD"
+    QUAL = "QUAL"
+    STD = "STD"
+    UNDWRT = "UNDWRT"
+    CAREGIVER = "CAREGIVER"
+    PRS = "PRS"
