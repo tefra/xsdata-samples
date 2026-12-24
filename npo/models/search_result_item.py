@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from npo.models.hightlight_type import HightlightType
+from npo.models.highlight_type import HighlightType
 
 __NAMESPACE__ = "urn:vpro:api:2013"
 
@@ -19,7 +19,7 @@ class SearchResultItem:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    highlight: list[HightlightType] = field(
+    highlight: list[HighlightType] = field(
         default_factory=list,
         metadata={
             "type": "Element",

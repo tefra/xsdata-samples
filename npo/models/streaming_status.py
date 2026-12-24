@@ -27,3 +27,10 @@ class StreamingStatus:
             "type": "Attribute",
         },
     )
+    audio_without_drm: StreamingStatusValue | None = field(
+        default=None,
+        metadata={
+            "name": "audioWithoutDrm",
+            "type": "Attribute",
+        },
+    )

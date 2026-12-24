@@ -9,3 +9,4 @@ class AvTypeEnum(StrEnum):
     AUDIO = "AUDIO"
     VIDEO = "VIDEO"
     MIXED = "MIXED"
+    UNKNOWN = "UNKNOWN"

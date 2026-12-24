@@ -12,6 +12,7 @@ class GeoRestrictionEnum(StrEnum):
     NLALL = "NLALL"
     EU = "EU"
     EUROPE = "EUROPE"
+    WR = "WR"
 
 
 GeoRestrictionEnum.NL.__doc__ = "Media only playable in the Netherlands."
@@ -29,4 +30,8 @@ GeoRestrictionEnum.EU.__doc__ = (
 )
 GeoRestrictionEnum.EUROPE.__doc__ = (
     "New in 5.6. Europa in breedste zin van het woord"
+)
+GeoRestrictionEnum.WR.__doc__ = (
+    "New in 7.7. Explicitly no geo-restriction. Was renamed from UNIVERSE in "
+    "8.3"
 )

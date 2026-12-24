@@ -9,7 +9,10 @@ from npo.models.av_type_enum import AvTypeEnum
 from npo.models.available_subtitle_type import AvailableSubtitleType
 from npo.models.base_media_type import BaseMediaType
 from npo.models.broadcaster_type import BroadcasterType
+from npo.models.change import Change
+from npo.models.change_type import ChangeType
 from npo.models.channel_enum import ChannelEnum
+from npo.models.chapter_type import ChapterType
 from npo.models.color_type import ColorType
 from npo.models.content_rating_type import ContentRatingType
 from npo.models.country_type import CountryType
@@ -34,6 +37,8 @@ from npo.models.duration_range_matcher_list_type import (
 )
 from npo.models.duration_range_matcher_type import DurationRangeMatcherType
 from npo.models.embed_type import EmbedType
+from npo.models.error import Error
+from npo.models.error_type import ErrorType
 from npo.models.extended_matcher_type import ExtendedMatcherType
 from npo.models.extended_media_facet_type import ExtendedMediaFacetType
 from npo.models.extended_page_facet_type import ExtendedPageFacetType
@@ -59,7 +64,7 @@ from npo.models.group_table_type import GroupTableType
 from npo.models.group_type import GroupType
 from npo.models.group_type_enum import GroupTypeEnum
 from npo.models.gtaa_status_type import GtaaStatusType
-from npo.models.hightlight_type import HightlightType
+from npo.models.highlight_type import HighlightType
 from npo.models.image import Image
 from npo.models.image_type_1 import ImageType1
 from npo.models.image_type_2 import ImageType2
@@ -67,8 +72,8 @@ from npo.models.image_type_enum import ImageTypeEnum
 from npo.models.images_type import ImagesType
 from npo.models.intention_enum import IntentionEnum
 from npo.models.intention_type import IntentionType
-from npo.models.lang_value import LangValue
 from npo.models.language_type import LanguageType
+from npo.models.language_usage_enum import LanguageUsageEnum
 from npo.models.license_enum import LicenseEnum
 from npo.models.link_type import LinkType
 from npo.models.link_type_enum import LinkTypeEnum
@@ -98,6 +103,8 @@ from npo.models.media_relation_search_list_type import (
     MediaRelationSearchListType,
 )
 from npo.models.media_relation_search_type import MediaRelationSearchType
+from npo.models.media_result import MediaResult
+from npo.models.media_result_type import MediaResultType
 from npo.models.media_search_result import MediaSearchResult
 from npo.models.media_search_result_type import MediaSearchResultType
 from npo.models.media_search_results import MediaSearchResults
@@ -167,6 +174,7 @@ from npo.models.program import Program
 from npo.models.program_table_type import ProgramTableType
 from npo.models.program_type import ProgramType
 from npo.models.program_type_enum import ProgramTypeEnum
+from npo.models.publication_reason_type import PublicationReasonType
 from npo.models.publishable_object_type import PublishableObjectType
 from npo.models.range_facet_result_item import RangeFacetResultItem
 from npo.models.range_matcher_type import RangeMatcherType
@@ -207,6 +215,8 @@ from npo.models.streaming_status_value import StreamingStatusValue
 from npo.models.subtitles_form import SubtitlesForm
 from npo.models.subtitles_form_type import SubtitlesFormType
 from npo.models.subtitles_search_type import SubtitlesSearchType
+from npo.models.suggest_result import SuggestResult
+from npo.models.suggest_result_type import SuggestResultType
 from npo.models.suggestion import Suggestion
 from npo.models.tag_type import TagType
 from npo.models.target_group_enum import TargetGroupEnum
@@ -240,7 +250,10 @@ __all__ = [
     "AvailableSubtitleType",
     "BaseMediaType",
     "BroadcasterType",
+    "Change",
+    "ChangeType",
     "ChannelEnum",
+    "ChapterType",
     "ColorType",
     "ContentRatingType",
     "CountryType",
@@ -259,6 +272,8 @@ __all__ = [
     "DurationRangeMatcherListType",
     "DurationRangeMatcherType",
     "EmbedType",
+    "Error",
+    "ErrorType",
     "ExtendedMatcherType",
     "ExtendedMediaFacetType",
     "ExtendedPageFacetType",
@@ -280,7 +295,7 @@ __all__ = [
     "GroupType",
     "GroupTypeEnum",
     "GtaaStatusType",
-    "HightlightType",
+    "HighlightType",
     "Image",
     "ImageType1",
     "ImageType2",
@@ -288,8 +303,8 @@ __all__ = [
     "ImagesType",
     "IntentionEnum",
     "IntentionType",
-    "LangValue",
     "LanguageType",
+    "LanguageUsageEnum",
     "LicenseEnum",
     "LinkType",
     "LinkTypeEnum",
@@ -311,6 +326,8 @@ __all__ = [
     "MediaRelationFacetType",
     "MediaRelationSearchListType",
     "MediaRelationSearchType",
+    "MediaResult",
+    "MediaResultType",
     "MediaSearchResult",
     "MediaSearchResultType",
     "MediaSearchResults",
@@ -366,6 +383,7 @@ __all__ = [
     "ProgramTableType",
     "ProgramType",
     "ProgramTypeEnum",
+    "PublicationReasonType",
     "PublishableObjectType",
     "RangeFacetResultItem",
     "RangeMatcherType",
@@ -406,6 +424,8 @@ __all__ = [
     "SubtitlesForm",
     "SubtitlesFormType",
     "SubtitlesSearchType",
+    "SuggestResult",
+    "SuggestResultType",
     "Suggestion",
     "TagType",
     "TargetGroupEnum",

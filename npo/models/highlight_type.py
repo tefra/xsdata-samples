@@ -6,9 +6,9 @@ __NAMESPACE__ = "urn:vpro:api:2013"
 
 
 @dataclass(kw_only=True)
-class HightlightType:
+class HighlightType:
     class Meta:
-        name = "hightlightType"
+        name = "highlightType"
 
     body: list[str | None] = field(
         default_factory=list,

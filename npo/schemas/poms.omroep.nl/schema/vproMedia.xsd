@@ -9,7 +9,7 @@
 
   <xs:import
     namespace="http://www.w3.org/XML/1998/namespace"
-    schemaLocation="../../xml.xsd" />
+    schemaLocation="w3/xml.xsd" />
 
   <xs:annotation>
     <xs:documentation>This is the XSD for the POMS domain.</xs:documentation>
@@ -84,7 +84,7 @@
     </xs:sequence>
   </xs:complexType>
 
-  <xs:complexType name="programType">
+  <xs:complexType name="programType" final="extension restriction">
     <xs:complexContent>
       <xs:extension base="baseMediaType">
         <xs:sequence>
@@ -194,6 +194,16 @@
       <xs:enumeration value="VISUALRADIO"/>
       <xs:enumeration value="PROMO"/>
       <xs:enumeration value="RECORDING"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="chapterType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="IDENT"/>
+      <xs:enumeration value="RECAP"/>
+      <xs:enumeration value="INTRO"/>
+      <xs:enumeration value="MAIN"/>
+      <xs:enumeration value="CREDITS"/>
     </xs:restriction>
   </xs:simpleType>
 
@@ -320,6 +330,17 @@
     <xs:attribute type="xs:boolean" name="hasSubtitles" use="optional" default="false"/>
     <xs:attributeGroup ref="shared:publishableAttributesGroup"/>
     <xs:attribute type="midType" name="mergedTo" use="optional"/>
+    <xs:attribute name="adoptQualityFromPlus" type="xs:boolean" use="optional">
+      <xs:annotation>
+        <xs:documentation>
+          This attribute is used to indicate whether a program/segment is available in HD quality for internet VOD. For
+          groups this indicates the default value for its members/episodes.
+
+          This is an experimental feature which is/will be used in 2024 for the player.
+        </xs:documentation>
+      </xs:annotation>
+    </xs:attribute>
+
   </xs:complexType>
 
   <xs:attributeGroup name="restrictionAttributesGroup">
@@ -354,10 +375,32 @@
 
   <xs:simpleType name="platformTypeEnum">
     <xs:restriction base="xs:string">
-      <xs:enumeration value="INTERNETVOD"/>
-      <xs:enumeration value="TVVOD"/>
-      <xs:enumeration value="PLUSVOD"/>
-      <xs:enumeration value="NPOPLUSVOD"/>
+      <xs:enumeration value="INTERNETVOD">
+        <xs:annotation>
+          <xs:documentation>NPO Start</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="TVVOD">
+        <xs:annotation>
+          <xs:documentation>Distributeurs Nederland</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="TVVODHD">
+        <xs:annotation>
+          <xs:documentation>Distributeurs België</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="PLUSVOD">
+        <xs:annotation>
+          <xs:documentation>NPO Plus / NLZiet</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="NPOPLUSVOD">
+         <xs:annotation>
+          <xs:documentation>Unused?</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="TEST"/>
     </xs:restriction>
   </xs:simpleType>
 
@@ -393,6 +436,8 @@
   <xs:simpleType name="textualTypeEnum">
     <xs:restriction base="xs:string">
       <xs:enumeration value="MAIN"/>
+      <xs:enumeration value="LONG"/>
+      <xs:enumeration value="MEDIUM"/>
       <xs:enumeration value="SHORT"/>
       <xs:enumeration value="SUB"/>
       <xs:enumeration value="KICKER"/>
@@ -401,6 +446,7 @@
       <xs:enumeration value="WORK"/>
       <xs:enumeration value="LEXICO"/>
       <xs:enumeration value="ABBREVIATION"/>
+      <xs:enumeration value="STYLED" />
     </xs:restriction>
   </xs:simpleType>
 
@@ -419,13 +465,16 @@
 
   <xs:simpleType name="targetGroupEnum">
     <xs:restriction base="xs:string">
+      <xs:enumeration value="EVERYONE"/>
       <xs:enumeration value="KIDS_6"/>
+      <xs:enumeration value="KIDS_9"/>
       <xs:enumeration value="KIDS_12"/>
+      <xs:enumeration value="KIDS_14"/>
+      <xs:enumeration value="KIDS_16"/>
       <xs:enumeration value="YOUNG_ADULTS"/>
       <xs:enumeration value="ADULTS"/>
       <xs:enumeration value="ADULTS_WITH_KIDS_6"/>
       <xs:enumeration value="ADULTS_WITH_KIDS_12"/>
-      <xs:enumeration value="EVERYONE"/>
     </xs:restriction>
   </xs:simpleType>
 
@@ -434,6 +483,7 @@
       <xs:enumeration value="AUDIO"/>
       <xs:enumeration value="VIDEO"/>
       <xs:enumeration value="MIXED"/>
+      <xs:enumeration value="UNKNOWN"/>
     </xs:restriction>
   </xs:simpleType>
 
@@ -527,6 +577,8 @@
     <xs:restriction base="xs:string">
       <xs:enumeration value="4:3"/>
       <xs:enumeration value="16:9"/>
+      <xs:enumeration value="xCIF"/>
+      <xs:enumeration value="9:16"/>
     </xs:restriction>
   </xs:simpleType>
 
@@ -549,12 +601,17 @@
 
   <xs:complexType name="personType">
     <xs:sequence>
-      <xs:element type="xs:string" name="givenName"/>
-      <xs:element type="xs:string" name="familyName"/>
+      <xs:element type="xs:string" name="givenName" />
+      <xs:element type="xs:string" name="familyName" />
     </xs:sequence>
     <xs:attribute type="roleType" name="role" use="required"/>
     <xs:attribute name="gtaaUri" type="xs:string"/>
     <xs:attribute name="gtaaStatus" type="gtaaStatusType"/>
+    <xs:attribute name="externalId" type="xs:string">
+       <xs:annotation>
+          <xs:documentation>Contains the id of this person in some exernalt system.</xs:documentation>
+       </xs:annotation>
+    </xs:attribute>
   </xs:complexType>
 
   <xs:complexType name="nameType">
@@ -582,13 +639,8 @@
       <xs:enumeration value="COMMENTATOR"/>
       <xs:enumeration value="SCRIPTWRITER"/>
       <xs:enumeration value="COMPOSER"/>
-      <xs:enumeration value="SUBJECT">
-
-      </xs:enumeration>
-      <xs:enumeration value="PARTICIPANT">
-      </xs:enumeration>
-
-
+      <xs:enumeration value="SUBJECT" />
+      <xs:enumeration value="PARTICIPANT" />
       <xs:enumeration value="SIDEKICK">
         <xs:annotation>
           <xs:documentation>Introduced for MediaConnect sync. This is experimental</xs:documentation>
@@ -599,6 +651,19 @@
           <xs:documentation>Introduced for MediaConnect sync. This is experimental</xs:documentation>
         </xs:annotation>
       </xs:enumeration>
+
+      <xs:enumeration value="ASSISTANT_DIRECTOR" />
+      <xs:enumeration value="CAMERA" />
+      <xs:enumeration value="CHOREOGRAPHY" />
+      <xs:enumeration value="DUBBING" />
+      <xs:enumeration value="MAKEUP" />
+      <xs:enumeration value="PRODUCTION_MANAGEMENT" />
+      <xs:enumeration value="STAGING" />
+      <xs:enumeration value="STUNT" />
+      <xs:enumeration value="VISUAL_EFFECTS" />
+
+      <xs:enumeration value="HOST" />
+
        <xs:enumeration value="UNDEFINED"/>
     </xs:restriction>
   </xs:simpleType>
@@ -618,15 +683,16 @@
     </xs:sequence>
   </xs:complexType>
 
-  <xs:complexType name="segmentType">
+  <xs:complexType name="segmentType" final="extension restriction">
     <xs:complexContent>
       <xs:extension base="baseMediaType">
         <xs:sequence>
           <xs:element name="segmentOf" type="recursiveMemberRef" minOccurs="0"/>
           <xs:element type="xs:duration" name="start"/>
         </xs:sequence>
+        <xs:attribute name="chapterType" type="chapterType"/>
         <xs:attribute type="midType" name="midRef" use="required"/>
-        <xs:attribute type="xs:anyURI" name="urnRef" use="required"/>
+        <xs:attribute type="xs:anyURI" name="urnRef" />
         <xs:attribute type="segmentTypeEnum" name="type" use="required"/>
       </xs:extension>
     </xs:complexContent>
@@ -649,19 +715,6 @@
       <xs:element ref="shared:image" minOccurs="0" maxOccurs="unbounded"/>
     </xs:sequence>
   </xs:complexType>
-
-  <xs:simpleType name="license">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="COPYRIGHTED"/>
-      <xs:enumeration value="PUBLIC_DOMAIN"/>
-      <xs:enumeration value="CC_BY"/>
-      <xs:enumeration value="CC_BY_SA"/>
-      <xs:enumeration value="CC_BY_ND"/>
-      <xs:enumeration value="CC_BY_NC"/>
-      <xs:enumeration value="CC_BY_NC_SA"/>
-      <xs:enumeration value="CC_BY_NC_ND"/>
-    </xs:restriction>
-  </xs:simpleType>
 
   <xs:complexType name="groupTableType">
     <xs:sequence>
@@ -686,6 +739,12 @@
             <xs:restriction base="xs:string">
               <xs:enumeration value="ACCOUNT"/>
               <xs:enumeration value="HASHTAG"/>
+              <xs:enumeration value="BSKY"/>
+              <xs:enumeration value="LINKEDIN"/>
+              <xs:enumeration value="FACEBOOK"/>
+              <xs:enumeration value="INSTAGRAM"/>
+              <xs:enumeration value="MASTODON"/>
+              <xs:enumeration value="OTHER"/>
             </xs:restriction>
           </xs:simpleType>
         </xs:attribute>
@@ -711,6 +770,7 @@
     <xs:attribute name="start" type="xs:dateTime"/>
     <xs:attribute name="stop" type="xs:dateTime"/>
     <xs:attribute name="reruns" type="xs:boolean"/>
+    <xs:attribute type="xs:string" name="source"/>
   </xs:complexType>
 
   <xs:complexType name="scheduleEventsType">
@@ -741,7 +801,7 @@
     <xs:attribute type="xs:string" name="net"/>
     <xs:attribute type="xs:date" name="guideDay"/>
     <xs:attribute type="midType" name="midRef" use="required"/>
-    <xs:attribute type="xs:anyURI" name="urnRef" use="required"/>
+    <xs:attribute type="xs:anyURI" name="urnRef" />
     <xs:attribute type="scheduleEventTypeEnum" name="type"/>
   </xs:complexType>
 
@@ -766,6 +826,16 @@
   <xs:simpleType name="scheduleEventTypeEnum">
     <xs:restriction base="xs:string">
       <xs:enumeration value="STRAND"/>
+      <xs:enumeration value="ON_DEMAND">
+        <xs:annotation>
+          <xs:documentation>
+            This type is used for schedule events which are not broadcasted, but only available as VOD. This is used for example for NPO Start.
+
+            New since poms 8.13
+          </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+
     </xs:restriction>
   </xs:simpleType>
 
@@ -773,12 +843,24 @@
     <xs:restriction base="xs:string">
       <xs:enumeration value="NOT_ANNOUNCED">
         <xs:annotation>
-          <xs:documentation>This value is not exposed, it can be present in the database though.</xs:documentation>
+          <xs:documentation>This value is not exposed, it can be present in the database though. It means that for given platform no playability is or was present or predicted.</xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-      <xs:enumeration value="ANNOUNCED"/>
-      <xs:enumeration value="REALIZED"/>
-      <xs:enumeration value="REVOKED"/>
+      <xs:enumeration value="ANNOUNCED">
+        <xs:annotation>
+          <xs:documentation>For given platform no playability is present, but it predicted though, because it was announced.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="REALIZED">
+        <xs:annotation>
+          <xs:documentation>For given platform playability currently is present.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="REVOKED">
+        <xs:annotation>
+          <xs:documentation>For given platform playability currently is revoked. It used to be present though.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
     </xs:restriction>
   </xs:simpleType>
 
@@ -826,7 +908,7 @@
     <xs:attribute name="type" type="xs:string"/>
   </xs:complexType>
 
-  <xs:complexType name="groupType">
+  <xs:complexType name="groupType" final="extension restriction">
     <xs:complexContent>
       <xs:extension base="baseMediaType">
         <xs:sequence>
@@ -834,7 +916,6 @@
         </xs:sequence>
         <xs:attribute name="isOrdered" type="xs:boolean" use="required"/>
         <xs:attribute name="type" type="groupTypeEnum" use="required"/>
-        <xs:attribute name="defaultElement" type="xs:long"/>
       </xs:extension>
     </xs:complexContent>
   </xs:complexType>
@@ -861,7 +942,7 @@
         </xs:documentation>
       </xs:annotation>
     </xs:attribute>
-    <xs:attribute type="xs:anyURI" name="urnRef" use="optional">
+    <xs:attribute type="xs:anyURI" name="urnRef" >
       <xs:annotation>
         <xs:documentation>
           Reference to the URN of the parent of this object. URN's are no longer actively used, but the attribute is
@@ -892,7 +973,8 @@
       <xs:element name="episodeOf" type="recursiveMemberRef" minOccurs="0" maxOccurs="unbounded"/>
       <xs:element name="segmentOf" type="recursiveMemberRef" minOccurs="0"/>
     </xs:sequence>
-    <xs:attribute name="midRef" type="xs:string"/>
+   <xs:attribute name="midRef" type="xs:string"/>
+   <xs:attribute name="cridRef" type="xs:anyURI"/>
     <xs:attribute name="type" type="mediaTypeEnum"/>
     <xs:attribute name="index" type="xs:int"/>
     <xs:attribute name="highlighted" type="xs:boolean" default="false"/>
@@ -902,7 +984,7 @@
     <xs:restriction base="xs:string">
       <xs:minLength value="4"/>
       <xs:maxLength value="255"/>
-      <xs:pattern value="[ \.a-zA-Z0-9_-]+"/>
+      <xs:pattern value="[ .a-zA-Z0-9_-]+"/>
     </xs:restriction>
   </xs:simpleType>
 
@@ -1046,10 +1128,18 @@
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-       <xs:enumeration value="EUROPE">
+      <xs:enumeration value="EUROPE">
         <xs:annotation>
           <xs:documentation>
             New in 5.6. Europa in breedste zin van het woord
+          </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+
+      <xs:enumeration value="WR">
+        <xs:annotation>
+          <xs:documentation>
+            New in 7.7. Explicitly no geo-restriction. Was renamed from UNIVERSE in 8.3
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
@@ -1170,7 +1260,8 @@
       <xs:enumeration value="NOT_YET_RATED">
         <xs:annotation>
           <xs:documentation>
-            Not yet rated
+            Not yet rated.
+            Experimental. Not currently accepted.
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
@@ -1201,16 +1292,17 @@
     <xs:simpleContent>
       <xs:extension base="xs:string">
         <xs:attribute type="languageCodeType" name="code"/>
+        <xs:attribute type="languageUsageEnum" name="usage"/>
       </xs:extension>
     </xs:simpleContent>
   </xs:complexType>
 
   <xs:simpleType name="languageCodeType">
     <xs:restriction base="xs:string">
-      <xs:pattern value="(\w){2,4}">
+      <xs:pattern value="(\w){2,4}(-\w{2}(-\w+)?)?">
         <xs:annotation>
           <xs:documentation>
-            ISO 639-1 language code.
+            ISO 639-1 or ISO 639-3 language code, possibly with postfixing region and variant.
           </xs:documentation>
         </xs:annotation>
       </xs:pattern>
@@ -1551,7 +1643,14 @@
       <xs:enumeration value="ARTE">
         <xs:annotation>
           <xs:documentation>
-            ARTE.
+            ARTE France
+          </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="ART">
+        <xs:annotation>
+          <xs:documentation>
+            ARTE Deutschland
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
@@ -2774,7 +2873,7 @@
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-      <xs:enumeration value="R2SJ"/>
+      <xs:enumeration value="SENJ"/>
       <xs:enumeration value="RAD3">
         <xs:annotation>
           <xs:documentation>
@@ -2782,7 +2881,8 @@
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-      <xs:enumeration value="R3KX"/>
+      <xs:enumeration value="KXFM"/>
+      <xs:enumeration value="R3AL"/>
       <xs:enumeration value="RAD4">
         <xs:annotation>
           <xs:documentation>
@@ -2798,7 +2898,7 @@
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-      <xs:enumeration value="R5ST"/>
+      <xs:enumeration value="STNL"/>
       <xs:enumeration value="RAD6">
         <xs:annotation>
           <xs:documentation>
@@ -2821,6 +2921,13 @@
         <xs:annotation>
           <xs:documentation>
             Omrop Fryslân radio.
+          </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="DRRD">
+        <xs:annotation>
+          <xs:documentation>
+            Radio Drenthe.
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
@@ -2985,73 +3092,87 @@
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-      <xs:enumeration value="FNXA">
+      <xs:enumeration value="FUNA">
         <xs:annotation>
           <xs:documentation>
             FunX Amsterdam.
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-      <xs:enumeration value="FNXR">
+      <xs:enumeration value="FUNR">
         <xs:annotation>
           <xs:documentation>
             FunX Rotterdam.
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-      <xs:enumeration value="FNXU">
+      <xs:enumeration value="FUNU">
         <xs:annotation>
           <xs:documentation>
             FunX Utrecht.
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-      <xs:enumeration value="FNXD">
+      <xs:enumeration value="FUNG">
         <xs:annotation>
           <xs:documentation>
             FunX Den Haag.
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-      <xs:enumeration value="FNXAR">
+      <xs:enumeration value="FUNB">
         <xs:annotation>
           <xs:documentation>
             FunX Arab
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-      <xs:enumeration value="FNXDA">
+      <xs:enumeration value="FUND">
          <xs:annotation>
           <xs:documentation>
             FunX Dance
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-      <xs:enumeration value="FNXHH">
+      <xs:enumeration value="FUNH">
          <xs:annotation>
           <xs:documentation>
             FunX HipHop
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-      <xs:enumeration value="FNXLA">
+      <xs:enumeration value="FUNL">
         <xs:annotation>
           <xs:documentation>
             FunX Latin
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-      <xs:enumeration value="FNXRE">
+      <xs:enumeration value="FUNJ">
          <xs:annotation>
           <xs:documentation>
             FunX Reggae
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-      <xs:enumeration value="FNXSJ">
+      <xs:enumeration value="FUNS">
          <xs:annotation>
           <xs:documentation>
             FunX SlowJamz
+          </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="FUNF">
+         <xs:annotation>
+          <xs:documentation>
+            FunX Fissa
+          </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="FUNO">
+         <xs:annotation>
+          <xs:documentation>
+            FunX Afro
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
@@ -3184,12 +3305,82 @@
       <xs:enumeration value="TVDR"/>
       <xs:enumeration value="VRTC"/>
 
+      <xs:enumeration value="10TB">
+         <xs:annotation>
+          <xs:documentation>
+            NPO 1 Extra
+          </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
 
+      <xs:enumeration value="TRT1">
+        <xs:annotation>
+          <xs:documentation>
+            TRT 1
+          </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+
+      <xs:enumeration value="ALJI">
+        <xs:annotation>
+          <xs:documentation>
+            Al Jazeera English
+          </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+
+
+      <xs:enumeration value="SPID">
+        <xs:annotation>
+          <xs:documentation>
+            Spike Nederland
+          </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+
+      <xs:enumeration value="PRMT">
+        <xs:annotation>
+          <xs:documentation>
+            Paramount Nederland
+          </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+
+      <xs:enumeration value="BLND">
+        <xs:annotation>
+          <xs:documentation>
+            NPO BLend
+          </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+
+      <xs:enumeration value="NVOD">
+        <xs:annotation>
+          <xs:documentation>
+            NPO Start
+          </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+
+      <xs:enumeration value="PONI">
+        <xs:annotation>
+          <xs:documentation>
+            NPO Politiek &amp; Nieuws
+          </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
 
       <xs:enumeration value="XXXX">
         <xs:annotation>
           <xs:documentation>
-            Test channel. This channel only exist for the sake of testing.
+            Test channel. This channel only exists for the sake of testing.
+          </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="XXXY">
+        <xs:annotation>
+          <xs:documentation>
+            Second test channel. This channel only exists for the sake of testing.
           </xs:documentation>
         </xs:annotation>
       </xs:enumeration>
@@ -3198,10 +3389,11 @@
   </xs:simpleType>
 
    <xs:complexType name="streamingStatus">
-    <xs:sequence/>
-    <xs:attribute name="withDrm" type="streamingStatusValue"/>
-    <xs:attribute name="withoutDrm" type="streamingStatusValue"/>
-  </xs:complexType>
+     <xs:sequence/>
+     <xs:attribute name="withDrm" type="streamingStatusValue"/>
+     <xs:attribute name="withoutDrm" type="streamingStatusValue"/>
+     <xs:attribute name="audioWithoutDrm" type="streamingStatusValue"/>
+   </xs:complexType>
 
 
   <xs:simpleType name="streamingStatusValue">
@@ -3218,4 +3410,14 @@
       <xs:enumeration value="DRM"/>
     </xs:restriction>
   </xs:simpleType>
+
+  <xs:simpleType name="languageUsageEnum">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="AUDIODESCRIPTION"/>
+      <xs:enumeration value="DUBBED"/>
+      <xs:enumeration value="SUPPLEMENTAL"/>
+      <xs:enumeration value="SIGNING"/>
+    </xs:restriction>
+  </xs:simpleType>
+
 </xs:schema>

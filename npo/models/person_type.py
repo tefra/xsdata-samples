@@ -46,3 +46,11 @@ class PersonType:
             "type": "Attribute",
         },
     )
+    external_id: str | None = field(
+        default=None,
+        metadata={
+            "name": "externalId",
+            "type": "Attribute",
+            "doc": "Contains the id of this person in some exernalt system.",
+        },
+    )
