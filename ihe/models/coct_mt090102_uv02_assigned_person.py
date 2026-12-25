@@ -68,13 +68,12 @@ class CoctMt090102Uv02AssignedPerson:
         },
     )
     assigned_person: CoctMt090102Uv02Person | None = field(
-        default=None,
         metadata={
             "name": "assignedPerson",
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
             "nillable": True,
-        },
+        }
     )
     represented_organization: CoctMt150002Uv01Organization | None = field(
         default=None,

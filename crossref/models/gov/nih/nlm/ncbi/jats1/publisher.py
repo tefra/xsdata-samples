@@ -25,6 +25,7 @@ class Publisher:
         metadata={
             "name": "publisher-name",
             "type": "Element",
+            "min_occurs": 1,
             "sequence": 1,
         },
     )

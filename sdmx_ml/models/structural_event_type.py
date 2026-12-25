@@ -19,11 +19,10 @@ class StructuralEventType:
         the one changed object.
     """
 
-    structures: Structures | None = field(
-        default=None,
+    structures: Structures = field(
         metadata={
             "name": "Structures",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-        },
+        }
     )

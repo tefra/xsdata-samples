@@ -30,11 +30,10 @@ class Standard:
         name = "standard"
         namespace = "http://www.crossref.org/schema/5.5.0"
 
-    standard_metadata: StandardMetadata | None = field(
-        default=None,
+    standard_metadata: StandardMetadata = field(
         metadata={
             "type": "Element",
-        },
+        }
     )
     content_item: list[ContentItem] = field(
         default_factory=list,
