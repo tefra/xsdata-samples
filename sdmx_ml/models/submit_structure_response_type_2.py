@@ -4,9 +4,6 @@ from dataclasses import dataclass, field
 from typing import Any
 
 from sdmx_ml.models.registry_interface_type import RegistryInterfaceType
-from sdmx_ml.models.submit_structure_response_type_1 import (
-    SubmitStructureResponseType1,
-)
 
 __NAMESPACE__ = "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message"
 
@@ -27,11 +24,4 @@ class SubmitStructureResponseType2(RegistryInterfaceType):
         metadata={
             "type": "Ignore",
         },
-    )
-    submit_structure_response: SubmitStructureResponseType1 = field(
-        metadata={
-            "name": "SubmitStructureResponse",
-            "type": "Element",
-            "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message",
-        }
     )

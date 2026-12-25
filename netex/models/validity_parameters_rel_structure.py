@@ -248,6 +248,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "tokens": True,
                 },
             ),
+            "sequence": 1,
         },
     )
     transport_submode: Sequence[TransportSubmode] = field(
@@ -302,6 +303,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     group_of_operators_ref: Sequence[GroupOfOperatorsRef] = field(
@@ -410,6 +412,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     group_of_lines_ref: Sequence[NetworkRef | GroupOfLinesRef] = field(
@@ -428,6 +431,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     line_ref: Sequence[FlexibleLineRef | LineRef] = field(
@@ -446,6 +450,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     type_of_line_ref: Sequence[TypeOfLineRef] = field(
@@ -511,6 +516,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     vehicle_meeting_point_ref: Sequence[VehicleMeetingPointRef] = field(
@@ -549,6 +555,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     place_use: Sequence[PlaceUseEnumeration] = field(
@@ -591,6 +598,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                         "namespace": "http://www.netex.org.uk/netex",
                     },
                 ),
+                "sequence": 1,
             },
         )
     )
@@ -820,6 +828,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     level_ref: Sequence[LevelRef] = field(
@@ -984,6 +993,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     type_of_product_category_ref: Sequence[TypeOfProductCategoryRef] = field(
@@ -1013,6 +1023,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     special_service_ref: Sequence[
@@ -1033,6 +1044,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     dated_vehicle_journey_ref: Sequence[DatedVehicleJourneyRef] = field(
@@ -1140,6 +1152,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     vehicle_model_ref: Sequence[VehicleModelRef] = field(
@@ -1178,6 +1191,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     choice_2: Sequence[
@@ -1307,6 +1321,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     train_element_ref_or_trailing_element_type_ref_or_tractive_element_type_ref: Sequence[
@@ -1332,6 +1347,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     train_component_ref: Sequence[TrainComponentRef] = field(
@@ -1388,6 +1404,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     spot_column_ref: Sequence[SpotColumnRef] = field(
@@ -1431,6 +1448,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     type_of_locatable_spot_ref: Sequence[TypeOfLocatableSpotRef] = field(
@@ -1474,6 +1492,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     type_of_fare_structure_factor_ref: Sequence[
@@ -1523,6 +1542,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     discounting_rule_ref_or_pricing_rule_ref: Sequence[
@@ -1548,6 +1568,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     type_of_pricing_rule_ref: Sequence[TypeOfPricingRuleRef] = field(
@@ -1742,6 +1763,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     fulfilment_method_type: Sequence[

@@ -102,7 +102,7 @@ class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
 
     @dataclass(kw_only=True)
     class FirstDayOffset:
-        value: int = field()
+        value: int = field(default=0)
 
     @dataclass(kw_only=True)
     class LastDepartureTime:
@@ -110,7 +110,7 @@ class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
 
     @dataclass(kw_only=True)
     class LastDayOffset:
-        value: int = field()
+        value: int = field(default=0)
 
     @dataclass(kw_only=True)
     class FirstArrivalTime:

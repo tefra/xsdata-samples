@@ -348,6 +348,7 @@ class TimebandVersionedChildStructure(DataManagedObjectStructure):
                         "name": "DayOffset",
                         "type": int,
                         "namespace": "http://www.netex.org.uk/netex",
+                        "empty_value": "0",
                     },
                     {
                         "name": "Duration",
