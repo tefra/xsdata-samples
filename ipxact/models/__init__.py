@@ -54,9 +54,15 @@ from ipxact.models.bank import Bank
 from ipxact.models.bank_alignment_type import BankAlignmentType
 from ipxact.models.bank_definitions import BankDefinitions
 from ipxact.models.bank_ref import BankRef
-from ipxact.models.banked_bank_type import BankedBankType
+from ipxact.models.banked_bank_type import (
+    BankedBankType,
+    BankedBankTypeBank,
+)
 from ipxact.models.banked_block_type import BankedBlockType
-from ipxact.models.banked_definition_bank_type import BankedDefinitionBankType
+from ipxact.models.banked_definition_bank_type import (
+    BankedDefinitionBankType,
+    BankedDefinitionBankTypeBank,
+)
 from ipxact.models.banked_subspace_type import BankedSubspaceType
 from ipxact.models.base_address import BaseAddress
 from ipxact.models.bit_stride import BitStride
@@ -410,8 +416,10 @@ __all__ = [
     "BankDefinitions",
     "BankRef",
     "BankedBankType",
+    "BankedBankTypeBank",
     "BankedBlockType",
     "BankedDefinitionBankType",
+    "BankedDefinitionBankTypeBank",
     "BankedSubspaceType",
     "BaseAddress",
     "BitStride",
