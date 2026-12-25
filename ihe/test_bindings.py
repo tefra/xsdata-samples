@@ -1,4 +1,3 @@
-from dataclasses import fields
 from functools import cache
 from pathlib import Path
 
@@ -44,13 +43,13 @@ def find_errors(payload):
     return list(schema.iter_errors(payload))
 
 
-def load_envelopes():
+def load_envelopes(context):
     services = [v for v in vars(models).values() if hasattr(v, "transport")]
     messages = [m for s in services for m in (s.input, s.output)]
     return {
-        (m.Meta.namespace, f.metadata["name"]): m
+        (m.Meta.namespace, var.local_name): m
         for m in messages
-        for f in fields(m.Body)
+        for var in context.build(m.Body).get_element_vars()
     }
 
 
@@ -61,7 +60,8 @@ def get_payload(root):
     return next(root.find("{*}Body").iterchildren("*"), None)
 
 
-def load_samples():
+def load_samples(context):
+    envelopes = load_envelopes(context)
     for path in sorted(repo.glob("examples/**/*.xml")):
         try:
             root = etree.parse(path).getroot()
@@ -89,11 +89,11 @@ def load_samples():
         yield pytest.param(path, clazz, id=str(sample), marks=marks)
 
 
-context = XmlContext()
-envelopes = load_envelopes()
+def pytest_generate_tests(metafunc):
+    context = XmlContext(class_type=metafunc.config.getoption("--output-format"))
+    metafunc.parametrize(("sample", "clazz"), list(load_samples(context)))
 
 
-@pytest.mark.parametrize(("sample", "clazz"), list(load_samples()))
 def test_bindings(sample, clazz, xml_parser, xml_serializer):
     ns_map: dict = {}
     obj = xml_parser.from_path(sample, clazz, ns_map=ns_map)
