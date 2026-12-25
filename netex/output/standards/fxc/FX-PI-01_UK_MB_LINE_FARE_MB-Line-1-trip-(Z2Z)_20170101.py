@@ -1365,7 +1365,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_assignment_type=RelativeOperatorEnumeration.EQ,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            line_ref=[
+                                                            choice=[
                                                                 LineRef(
                                                                     value='',
                                                                     version='1.0',
@@ -5412,33 +5412,25 @@ obj = PublicationDelivery(
                                                                                         version='1.0',
                                                                                         ref='noc:METR'
                                                                                     ),
-                                                                                ],
-                                                                                line_ref=[
                                                                                     LineRef(
                                                                                         value='',
                                                                                         version='1.0',
                                                                                         ref='mb:Line_1'
                                                                                     ),
-                                                                                ],
-                                                                                type_of_fare_product_ref=[
                                                                                     TypeOfFareProductRef(
                                                                                         value='',
                                                                                         version='fxc:v1.0',
                                                                                         ref='fxc:standard_product@trip@single'
                                                                                     ),
-                                                                                ],
-                                                                                type_of_travel_document_ref=[
-                                                                                    TypeOfTravelDocumentRef(
-                                                                                        value='',
-                                                                                        version='fxc:v1.0',
-                                                                                        ref='fxc:printed_ticket'
-                                                                                    ),
-                                                                                ],
-                                                                                distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                     DistributionChannelRef(
                                                                                         value='',
                                                                                         version='fxc:v1.0',
                                                                                         ref='fxc:on_board'
+                                                                                    ),
+                                                                                    TypeOfTravelDocumentRef(
+                                                                                        value='',
+                                                                                        version='fxc:v1.0',
+                                                                                        ref='fxc:printed_ticket'
                                                                                     ),
                                                                                 ]
                                                                             )
@@ -5613,33 +5605,25 @@ obj = PublicationDelivery(
                                                                                         version='1.0',
                                                                                         ref='noc:METR'
                                                                                     ),
-                                                                                ],
-                                                                                line_ref=[
                                                                                     LineRef(
                                                                                         value='',
                                                                                         version='1.0',
                                                                                         ref='mb:Line_1'
                                                                                     ),
-                                                                                ],
-                                                                                type_of_fare_product_ref=[
                                                                                     TypeOfFareProductRef(
                                                                                         value='',
                                                                                         version='fxc:v1.0',
                                                                                         ref='fxc:standard_product@trip@single'
                                                                                     ),
-                                                                                ],
-                                                                                type_of_travel_document_ref=[
-                                                                                    TypeOfTravelDocumentRef(
-                                                                                        value='',
-                                                                                        version='fxc:v1.0',
-                                                                                        ref='fxc:printed_ticket'
-                                                                                    ),
-                                                                                ],
-                                                                                distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                     DistributionChannelRef(
                                                                                         value='',
                                                                                         version='fxc:v1.0',
                                                                                         ref='fxc:self_service_ticket_machine'
+                                                                                    ),
+                                                                                    TypeOfTravelDocumentRef(
+                                                                                        value='',
+                                                                                        version='fxc:v1.0',
+                                                                                        ref='fxc:printed_ticket'
                                                                                     ),
                                                                                 ]
                                                                             )

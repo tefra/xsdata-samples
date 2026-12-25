@@ -1167,14 +1167,14 @@
                           <FareStructureElementRef version="any" ref="home_james@prepriced_trip@access"/>
                           <SalesOfferPackageRef version="any" ref="home_james@prepriced_trip-SOP@online"/>
                           <validityParameters>
-                            <VehiclePoolingRef version="any" ref="chauffeured_car"/>
                             <OperatorRef version="any" ref="noc:HJM"/>
+                            <DistributionChannelRef version="any" ref="online"/>
+                            <TypeOfTravelDocumentRef version="any" ref="email_confirmation"/>
+                            <VehiclePoolingRef version="any" ref="chauffeured_car"/>
+                            <ChauffeuredVehicleServiceRef version="any" ref="hj_cars"/>
                             <ServiceFacilitySetRef version="any" ref="no_smoking"/>
                             <SingleJourneyRef version="any" ref="hjmt:anon@trans005@ride5163"/>
-                            <ChauffeuredVehicleServiceRef version="any" ref="hj_cars"/>
                             <VehicleRef ref="CD886645" versionRef="external"/>
-                            <TypeOfTravelDocumentRef version="any" ref="email_confirmation"/>
-                            <DistributionChannelRef version="any" ref="online"/>
                           </validityParameters>
                         </SpecificParameterAssignment>
                       </specificParameterAssignments>

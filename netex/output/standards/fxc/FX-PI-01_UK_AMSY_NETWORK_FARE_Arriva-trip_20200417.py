@@ -1527,12 +1527,10 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllPublicTransportModesEnumeration.BUS,
                                                                 ],
-                                                            ],
-                                                            choice=[
                                                                 OperatorRef(
                                                                     value='AMSY',
                                                                     version='1.0',
@@ -1603,7 +1601,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            group_of_lines_ref=[
+                                                            choice=[
                                                                 GroupOfLinesRef(
                                                                     value='',
                                                                     version='1.0',

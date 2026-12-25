@@ -1061,17 +1061,17 @@
                               <FareStructureElementRef version="any" ref="my_car@single_session@access"/>
                               <SalesOfferPackageRef version="any" ref="my_car@single_session-SOP@mobileApp"/>
                               <validityParameters>
-                                <VehicleSharingRef version="any" ref="car_club"/>
                                 <OperatorRef version="any" ref="coc:MCR"/>
-                                <VehicleSharingParkingAreaRef version="any" ref="car_station_alpha_A1"/>
-                                <CarModelProfileRef version="any" ref="model_a"/>
-                                <VehicleSharingServiceRef version="any" ref="my_car_club"/>
-                                <VehicleRef version="any" ref="car_01"/>
-                                <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
+                                <OnlineServiceOperatorRef version="any" ref="floggit"/>
                                 <DistributionChannelRef version="any" ref="mobile_application"/>
                                 <FulfilmentMethodRef version="any" ref="mobile_device"/>
-                                <OnlineServiceOperatorRef version="any" ref="floggit"/>
+                                <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
+                                <VehicleSharingRef version="any" ref="car_club"/>
+                                <VehicleRef version="any" ref="car_01"/>
+                                <CarModelProfileRef version="any" ref="model_a"/>
+                                <VehicleSharingParkingAreaRef version="any" ref="car_station_alpha_A1"/>
                                 <MonitoredVehicleSharingParkingBayRef version="any" ref="car_station_alpha_A1@01"/>
+                                <VehicleSharingServiceRef version="any" ref="my_car_club"/>
                               </validityParameters>
                               <TimeIntervalRef version="any" ref="my_car@1-day"/>
                             </SpecificParameterAssignment>
@@ -1151,12 +1151,12 @@
                   <validityParameterAssignments>
                     <CustomerPurchaseParameterAssignment id="mct:Good@Cust444@005-1" version="any">
                       <validityParameters>
-                        <VehicleSharingRef ref="car_club"/>
                         <OperatorRef version="any" ref="coc:MCR"/>
-                        <VehicleSharingServiceRef version="any" ref="my_car_club"/>
-                        <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                         <DistributionChannelRef version="any" ref="mobile_application"/>
                         <FulfilmentMethodRef version="any" ref="mobile_device"/>
+                        <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
+                        <VehicleSharingRef ref="car_club"/>
+                        <VehicleSharingServiceRef version="any" ref="my_car_club"/>
                       </validityParameters>
                       <TimeIntervalRef version="any" ref="my_car@1-day"/>
                     </CustomerPurchaseParameterAssignment>

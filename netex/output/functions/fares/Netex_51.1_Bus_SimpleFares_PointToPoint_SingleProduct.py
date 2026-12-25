@@ -376,8 +376,6 @@ obj = PublicationDelivery(
                                                                     version='any',
                                                                     ref='mybus:DTA'
                                                                 ),
-                                                            ],
-                                                            line_ref=[
                                                                 LineRef(
                                                                     value='',
                                                                     version='any',

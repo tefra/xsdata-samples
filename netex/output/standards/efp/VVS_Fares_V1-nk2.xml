@@ -1727,8 +1727,8 @@ Zones	Price	Price
                         <Name>VVS tickets are also valid on IC trains between Stuttgart and Bondorf.</Name>
                         <validityParameters>
                           <VehicleModes>rail</VehicleModes>
-                          <LineRef version="any" ref="de:vvs:Line:Stuttgart-Bondorf"/>
                           <TypeOfProductCategoryRef ref="de:vvs:ProductCategory:ICE" versionRef="efp"/>
+                          <LineRef version="any" ref="de:vvs:Line:Stuttgart-Bondorf"/>
                         </validityParameters>
                       </GenericParameterAssignment>
                     </includes>

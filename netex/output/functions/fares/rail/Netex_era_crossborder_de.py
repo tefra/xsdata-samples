@@ -597,19 +597,15 @@ obj = PublicationDelivery(
                                                         order=1,
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllPublicTransportModesEnumeration.RAIL,
                                                                 ],
-                                                            ],
-                                                            transport_submode=[
                                                                 TransportSubmode(
                                                                     choice=RailSubmode(
                                                                         value=RailSubmodeEnumeration.LONG_DISTANCE
                                                                     )
                                                                 ),
-                                                            ],
-                                                            fare_section_ref=[
                                                                 FareSectionRef(
                                                                     value='',
                                                                     version='01',
@@ -786,7 +782,7 @@ obj = PublicationDelivery(
                                                                         ref='eura:can_access_when'
                                                                     ),
                                                                     temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                        day_type_ref=[
+                                                                        choice=[
                                                                             DayTypeRef(
                                                                                 value='',
                                                                                 version='any',
@@ -805,7 +801,7 @@ obj = PublicationDelivery(
                                                                         ref='eura:can_access_when'
                                                                     ),
                                                                     temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                        day_type_ref=[
+                                                                        choice=[
                                                                             DayTypeRef(
                                                                                 value='',
                                                                                 version='any',
@@ -1297,19 +1293,15 @@ obj = PublicationDelivery(
                                                         version='01',
                                                         order=1,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllModesEnumeration.RAIL,
                                                                 ],
-                                                            ],
-                                                            transport_submode=[
                                                                 TransportSubmode(
                                                                     choice=RailSubmode(
                                                                         value=RailSubmodeEnumeration.HIGH_SPEED_RAIL
                                                                     )
                                                                 ),
-                                                            ],
-                                                            fare_section_ref=[
                                                                 FareSectionRef(
                                                                     value='',
                                                                     version='01',
@@ -1739,7 +1731,7 @@ obj = PublicationDelivery(
                                                         order=1,
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_section_ref=[
+                                                            choice=[
                                                                 FareSectionRef(
                                                                     value='',
                                                                     version='01',
@@ -1763,7 +1755,7 @@ obj = PublicationDelivery(
                                                         order=1,
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_section_ref=[
+                                                            choice=[
                                                                 FareSectionRef(
                                                                     value='',
                                                                     version='01',
@@ -1787,7 +1779,7 @@ obj = PublicationDelivery(
                                                         order=1,
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_section_ref=[
+                                                            choice=[
                                                                 FareSectionRef(
                                                                     value='',
                                                                     version='01',
@@ -1811,7 +1803,7 @@ obj = PublicationDelivery(
                                                         order=1,
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_section_ref=[
+                                                            choice=[
                                                                 FareSectionRef(
                                                                     value='',
                                                                     version='01',
@@ -3151,7 +3143,7 @@ obj = PublicationDelivery(
                                                         ref='eura:can_access'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        class_of_use_ref=[
+                                                        choice=[
                                                             ClassOfUseRef(
                                                                 value='',
                                                                 ref='eura:second'
@@ -3242,7 +3234,7 @@ obj = PublicationDelivery(
                                                         ref='eura:can_access'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        class_of_use_ref=[
+                                                        choice=[
                                                             ClassOfUseRef(
                                                                 value='',
                                                                 ref='eura:second'
@@ -3323,7 +3315,7 @@ obj = PublicationDelivery(
                                                         ref='eura:can_access'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        class_of_use_ref=[
+                                                        choice=[
                                                             ClassOfUseRef(
                                                                 value='',
                                                                 ref='eura:second'
@@ -3459,7 +3451,7 @@ obj = PublicationDelivery(
                                                         ref='eura:can_access'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        class_of_use_ref=[
+                                                        choice=[
                                                             ClassOfUseRef(
                                                                 value='',
                                                                 ref='eura:second'
@@ -4195,7 +4187,7 @@ obj = PublicationDelivery(
                                                         order=1,
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_zone_ref=[
+                                                            choice=[
                                                                 FareZoneRef(
                                                                     value='',
                                                                     version='01',
@@ -4261,7 +4253,7 @@ obj = PublicationDelivery(
                                                         order=1,
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_zone_ref=[
+                                                            choice=[
                                                                 FareZoneRef(
                                                                     value='',
                                                                     version='01',
@@ -4277,7 +4269,7 @@ obj = PublicationDelivery(
                                                                     order=1,
                                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        fare_zone_ref=[
+                                                                        choice=[
                                                                             FareZoneRef(
                                                                                 value='',
                                                                                 version='01',
@@ -4588,7 +4580,7 @@ obj = PublicationDelivery(
                                                         order=1,
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_zone_ref=[
+                                                            choice=[
                                                                 FareZoneRef(
                                                                     value='',
                                                                     version='01',
@@ -4604,7 +4596,7 @@ obj = PublicationDelivery(
                                                                     order=1,
                                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        line_ref=[
+                                                                        choice=[
                                                                             LineRef(
                                                                                 value='',
                                                                                 version='01',
@@ -4966,7 +4958,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllPublicTransportModesEnumeration.RAIL,
                                                                 ],
@@ -4986,7 +4978,7 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     limitation_grouping_type=LogicalOperationEnumeration.OR,
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        type_of_product_category_ref=[
+                                                                        choice=[
                                                                             TypeOfProductCategoryRef(
                                                                                 value='',
                                                                                 version='any',
@@ -5023,7 +5015,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            class_of_use_ref=[
+                                                            choice=[
                                                                 ClassOfUseRef(
                                                                     value='',
                                                                     ref='eura:first'
@@ -5629,7 +5621,7 @@ obj = PublicationDelivery(
                                                         order=1,
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_zone_ref=[
+                                                            choice=[
                                                                 FareZoneRef(
                                                                     value='',
                                                                     version='01',
@@ -5684,7 +5676,7 @@ obj = PublicationDelivery(
                                                         order=1,
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            line_ref=[
+                                                            choice=[
                                                                 LineRef(
                                                                     value='',
                                                                     version='01',
@@ -8409,32 +8401,26 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                fare_section_ref=[
+                                                                                choice=[
                                                                                     FareSectionRef(
                                                                                         value='',
                                                                                         version='01',
                                                                                         ref='tlx:Trilex@Dresden-to-Goerlitz'
                                                                                     ),
-                                                                                ],
-                                                                                class_of_use_ref=[
                                                                                     ClassOfUseRef(
                                                                                         value='',
                                                                                         version='any',
                                                                                         ref='eura:second'
                                                                                     ),
-                                                                                ],
-                                                                                type_of_travel_document_ref=[
-                                                                                    TypeOfTravelDocumentRef(
-                                                                                        value='',
-                                                                                        version='01',
-                                                                                        ref='eura:printed_ticket'
-                                                                                    ),
-                                                                                ],
-                                                                                distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                     DistributionChannelRef(
                                                                                         value='',
                                                                                         version='01',
                                                                                         ref='eura:self_service_ticket_machine'
+                                                                                    ),
+                                                                                    TypeOfTravelDocumentRef(
+                                                                                        value='',
+                                                                                        version='01',
+                                                                                        ref='eura:printed_ticket'
                                                                                     ),
                                                                                 ]
                                                                             )

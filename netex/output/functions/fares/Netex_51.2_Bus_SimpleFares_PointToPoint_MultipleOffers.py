@@ -402,7 +402,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            group_of_lines_ref=[
+                                                            choice=[
                                                                 GroupOfLinesRef(
                                                                     value='',
                                                                     version='any',
@@ -485,7 +485,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            class_of_use_ref=[
+                                                            choice=[
                                                                 ClassOfUseRef(
                                                                     value='',
                                                                     version='any',

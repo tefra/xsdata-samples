@@ -740,8 +740,8 @@ Metro - RER and RER - RER within Paris, for 90 minutes hours between the first a
                                 <RailSubmode>local</RailSubmode>
                               </TransportSubmode>
                               <AuthorityRef version="any" ref="idfm:IDFM"/>
-                              <TariffZoneRef version="any" ref="idfm:rer_central_paris"/>
                               <OperatorRef ref="idfm:RATP" versionRef="EXTERNAL"/>
+                              <TariffZoneRef version="any" ref="idfm:rer_central_paris"/>
                             </validityParameters>
                           </GenericParameterAssignment>
                         </includes>
@@ -788,9 +788,9 @@ Bus - Tram and Tram - Tram, for 90 minutes between the first and last validation
                             <IsAllowed>false</IsAllowed>
                             <ValidityParameterGroupingType>OR</ValidityParameterGroupingType>
                             <validityParameters>
-                              <GroupOfLinesRef version="any" ref="idfm:express_tram"/>
                               <LineRef version="any" ref="idfm:orly_bus"/>
                               <LineRef version="any" ref="idfm:roissy_bus"/>
+                              <GroupOfLinesRef version="any" ref="idfm:express_tram"/>
                             </validityParameters>
                           </GenericParameterAssignment>
                         </includes>
@@ -807,9 +807,9 @@ Bus - Tram and Tram - Tram, for 90 minutes between the first and last validation
                           </UsageValidityPeriod>
                         </limitations>
                         <validityParameters>
+                          <LineRef version="any" ref="idfm:funi_de_Montmartre"/>
                           <TransportModes>funicular</TransportModes>
                           <AuthorityRef version="any" ref="idfm:IDFM"/>
-                          <LineRef version="any" ref="idfm:funi_de_Montmartre"/>
                         </validityParameters>
                       </GenericParameterAssignment>
                     </includes>

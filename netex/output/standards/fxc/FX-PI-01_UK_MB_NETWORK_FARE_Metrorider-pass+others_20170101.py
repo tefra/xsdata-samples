@@ -1530,7 +1530,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_zone_ref=[
+                                                            choice=[
                                                                 FareZoneRef(
                                                                     value='',
                                                                     version='1.0',
@@ -1815,7 +1815,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            type_of_travel_document_ref=[
+                                                            choice=[
                                                                 TypeOfTravelDocumentRef(
                                                                     value='',
                                                                     version='1.0',
@@ -2324,7 +2324,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_zone_ref=[
+                                                            choice=[
                                                                 FareZoneRef(
                                                                     value='',
                                                                     version='1.0',
@@ -2378,7 +2378,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            type_of_travel_document_ref=[
+                                                            choice=[
                                                                 TypeOfTravelDocumentRef(
                                                                     value='',
                                                                     version='1.0',
@@ -2836,7 +2836,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
@@ -2971,7 +2971,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
@@ -3106,7 +3106,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
@@ -3224,7 +3224,7 @@ obj = PublicationDelivery(
                                                     version='1.0',
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
@@ -3341,7 +3341,7 @@ obj = PublicationDelivery(
                                                     version='1.0',
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
@@ -3458,7 +3458,7 @@ obj = PublicationDelivery(
                                                     version='1.0',
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
@@ -3586,7 +3586,7 @@ obj = PublicationDelivery(
                                                     version='1.0',
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
@@ -3714,7 +3714,7 @@ obj = PublicationDelivery(
                                                     version='1.0',
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
@@ -3842,7 +3842,7 @@ obj = PublicationDelivery(
                                                     version='1.0',
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
@@ -3953,7 +3953,7 @@ obj = PublicationDelivery(
                                                         ref='fxc:can_access'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
@@ -4064,7 +4064,7 @@ obj = PublicationDelivery(
                                                         ref='fxc:can_access'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
@@ -4175,7 +4175,7 @@ obj = PublicationDelivery(
                                                         ref='fxc:can_access'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
@@ -4293,7 +4293,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='fxc:v1.0',
@@ -4323,7 +4323,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='fxc:v1.0',
@@ -4353,7 +4353,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='1.0',
@@ -4383,7 +4383,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='fxc:v1.0',
@@ -4590,7 +4590,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='fxc:v1.0',
@@ -4741,7 +4741,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='fxc:v1.0',
@@ -4771,7 +4771,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='1.0',
@@ -8603,7 +8603,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_zone_ref=[
+                                                            choice=[
                                                                 FareZoneRef(
                                                                     value='',
                                                                     version='1.0',
@@ -9462,7 +9462,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            group_of_lines_ref=[
+                                                            choice=[
                                                                 GroupOfLinesRef(
                                                                     value='',
                                                                     version='1.0',
@@ -9531,7 +9531,7 @@ obj = PublicationDelivery(
                                                             ]
                                                         ),
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            type_of_travel_document_ref=[
+                                                            choice=[
                                                                 TypeOfTravelDocumentRef(
                                                                     value='',
                                                                     version='1.0',
@@ -10895,7 +10895,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    group_of_lines_ref=[
+                                                                    choice=[
                                                                         NetworkRef(
                                                                             value='TO DO WHat should this be ',
                                                                             ref='ezt:easitCRAWLEY',
@@ -11215,8 +11215,6 @@ obj = PublicationDelivery(
                                                                 value='EXTERNAL',
                                                                 ref='atoc:Southern'
                                                             ),
-                                                        ],
-                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                             DistributionChannelRef(
                                                                 value='',
                                                                 version='fxc:v1.0',
@@ -11697,7 +11695,7 @@ obj = PublicationDelivery(
                                                                                 ref='fxc:can_access'
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                group_of_operators_ref=[
+                                                                                choice=[
                                                                                     GroupOfOperatorsRef(
                                                                                         value='',
                                                                                         version='1.0',
@@ -11717,7 +11715,7 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameter_assignment_type=RelativeOperatorEnumeration.NE,
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                group_of_operators_ref=[
+                                                                                choice=[
                                                                                     GroupOfOperatorsRef(
                                                                                         value='',
                                                                                         version='1.0',
@@ -12907,7 +12905,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllPublicTransportModesEnumeration.BUS,
                                                                 ],
@@ -12944,7 +12942,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    group_of_lines_ref=[
+                                                                    choice=[
                                                                         NetworkRef(
                                                                             value='',
                                                                             version='any',
@@ -12966,7 +12964,7 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                group_of_operators_ref=[
+                                                                                choice=[
                                                                                     GroupOfOperatorsRef(
                                                                                         value='',
                                                                                         version='any',
@@ -12986,7 +12984,7 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameter_grouping_type=LogicalOperationEnumeration.NOT,
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                group_of_operators_ref=[
+                                                                                choice=[
                                                                                     GroupOfOperatorsRef(
                                                                                         value='',
                                                                                         version='any',
@@ -13006,7 +13004,7 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameter_grouping_type=LogicalOperationEnumeration.NOT,
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                group_of_lines_ref=[
+                                                                                choice=[
                                                                                     NetworkRef(
                                                                                         value='',
                                                                                         version='any',
@@ -16016,7 +16014,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            group_of_lines_ref=[
+                                                            choice=[
                                                                 NetworkRef(
                                                                     value='',
                                                                     version='1.0',
@@ -16235,7 +16233,7 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        tariff_zone_ref=[
+                                                                        choice=[
                                                                             TariffZoneRef(
                                                                                 value='SPECIFY TO RESOLVE',
                                                                                 ref='netex:HOME_ZONE'
@@ -16259,7 +16257,7 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                     temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                        validity_condition_ref=[
+                                                                        choice=[
                                                                             AvailabilityConditionRef(
                                                                                 value='',
                                                                                 version='1.0',
@@ -16268,7 +16266,7 @@ obj = PublicationDelivery(
                                                                         ]
                                                                     ),
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        tariff_zone_ref=[
+                                                                        choice=[
                                                                             TariffZoneRef(
                                                                                 value='SPECIFY TO RESOLVE',
                                                                                 ref='netex:ROAMING_ZONE'
@@ -16594,7 +16592,7 @@ obj = PublicationDelivery(
                                                                     ref='fxc:can_access_when'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value=' ',
                                                                             version='1.0',
@@ -16623,7 +16621,7 @@ obj = PublicationDelivery(
                                                                     ref='fxc:can_access_when'
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='1.0',
@@ -16632,7 +16630,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value=' ',
                                                                             version='1.0',
@@ -17176,33 +17174,25 @@ obj = PublicationDelivery(
                                                                                         version='1.0',
                                                                                         ref='noc:METR'
                                                                                     ),
-                                                                                ],
-                                                                                tariff_zone_ref=[
-                                                                                    TariffZoneRef(
-                                                                                        value='',
-                                                                                        version='1.0',
-                                                                                        ref='mb:metrorider@Crawley'
-                                                                                    ),
-                                                                                ],
-                                                                                type_of_fare_product_ref=[
                                                                                     TypeOfFareProductRef(
                                                                                         value='',
                                                                                         version='fxc:v1.0',
                                                                                         ref='fxc:standard_product@pass@day'
                                                                                     ),
-                                                                                ],
-                                                                                type_of_travel_document_ref=[
-                                                                                    TypeOfTravelDocumentRef(
+                                                                                    TariffZoneRef(
                                                                                         value='',
                                                                                         version='1.0',
-                                                                                        ref='mb:cash-ticket'
+                                                                                        ref='mb:metrorider@Crawley'
                                                                                     ),
-                                                                                ],
-                                                                                distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                     DistributionChannelRef(
                                                                                         value='',
                                                                                         version='fxc:v1.0',
                                                                                         ref='fxc:on_board'
+                                                                                    ),
+                                                                                    TypeOfTravelDocumentRef(
+                                                                                        value='',
+                                                                                        version='1.0',
+                                                                                        ref='mb:cash-ticket'
                                                                                     ),
                                                                                 ]
                                                                             ),
@@ -17364,40 +17354,30 @@ obj = PublicationDelivery(
                                                                                         version='1.0',
                                                                                         ref='noc:METR'
                                                                                     ),
-                                                                                ],
-                                                                                tariff_zone_ref=[
-                                                                                    TariffZoneRef(
-                                                                                        value='',
-                                                                                        version='1.0',
-                                                                                        ref='mb:metrovoyager'
-                                                                                    ),
-                                                                                ],
-                                                                                passenger_seat_ref=[
-                                                                                    PassengerSeatRef(
-                                                                                        value='',
-                                                                                        ref='mb:21A',
-                                                                                        version_ref='1.0'
-                                                                                    ),
-                                                                                ],
-                                                                                type_of_fare_product_ref=[
                                                                                     TypeOfFareProductRef(
                                                                                         value='',
                                                                                         version='fxc:v1.0',
                                                                                         ref='fxc:standard_product@pass@period'
                                                                                     ),
-                                                                                ],
-                                                                                type_of_travel_document_ref=[
+                                                                                    TariffZoneRef(
+                                                                                        value='',
+                                                                                        version='1.0',
+                                                                                        ref='mb:metrovoyager'
+                                                                                    ),
+                                                                                    DistributionChannelRef(
+                                                                                        value='',
+                                                                                        version='fxc:v1.0',
+                                                                                        ref='fxc:online'
+                                                                                    ),
                                                                                     TypeOfTravelDocumentRef(
                                                                                         value='',
                                                                                         version='1.0',
                                                                                         ref='mb:m-ticket'
                                                                                     ),
-                                                                                ],
-                                                                                distribution_channel_ref_or_group_of_distribution_channels_ref=[
-                                                                                    DistributionChannelRef(
+                                                                                    PassengerSeatRef(
                                                                                         value='',
-                                                                                        version='fxc:v1.0',
-                                                                                        ref='fxc:online'
+                                                                                        ref='mb:21A',
+                                                                                        version_ref='1.0'
                                                                                     ),
                                                                                 ]
                                                                             ),
@@ -17516,33 +17496,25 @@ obj = PublicationDelivery(
                                                                                                     version='1.0',
                                                                                                     ref='noc:METR'
                                                                                                 ),
-                                                                                            ],
-                                                                                            tariff_zone_ref=[
-                                                                                                TariffZoneRef(
-                                                                                                    value='',
-                                                                                                    version='1.0',
-                                                                                                    ref='mb:metrovoyager'
-                                                                                                ),
-                                                                                            ],
-                                                                                            type_of_fare_product_ref=[
                                                                                                 TypeOfFareProductRef(
                                                                                                     value='',
                                                                                                     version='fxc:v1.0',
                                                                                                     ref='fxc:standard_product@pass@period'
                                                                                                 ),
-                                                                                            ],
-                                                                                            type_of_travel_document_ref=[
-                                                                                                TypeOfTravelDocumentRef(
+                                                                                                TariffZoneRef(
                                                                                                     value='',
                                                                                                     version='1.0',
-                                                                                                    ref='mb:m-ticket'
+                                                                                                    ref='mb:metrovoyager'
                                                                                                 ),
-                                                                                            ],
-                                                                                            distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                                 DistributionChannelRef(
                                                                                                     value='',
                                                                                                     version='fxc:v1.0',
                                                                                                     ref='fxc:online'
+                                                                                                ),
+                                                                                                TypeOfTravelDocumentRef(
+                                                                                                    value='',
+                                                                                                    version='1.0',
+                                                                                                    ref='mb:m-ticket'
                                                                                                 ),
                                                                                             ]
                                                                                         ),
@@ -17688,33 +17660,25 @@ obj = PublicationDelivery(
                                                                                         version='1.0',
                                                                                         ref='noc:METR'
                                                                                     ),
-                                                                                ],
-                                                                                tariff_zone_ref=[
-                                                                                    TariffZoneRef(
-                                                                                        value='',
-                                                                                        version='1.0',
-                                                                                        ref='mb:metrorider@Horsham'
-                                                                                    ),
-                                                                                ],
-                                                                                type_of_fare_product_ref=[
                                                                                     TypeOfFareProductRef(
                                                                                         value='',
                                                                                         version='fxc:v1.0',
                                                                                         ref='fxc:standard_product@pass@period'
                                                                                     ),
-                                                                                ],
-                                                                                type_of_travel_document_ref=[
-                                                                                    TypeOfTravelDocumentRef(
+                                                                                    TariffZoneRef(
                                                                                         value='',
                                                                                         version='1.0',
-                                                                                        ref='mb:the-key'
+                                                                                        ref='mb:metrorider@Horsham'
                                                                                     ),
-                                                                                ],
-                                                                                distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                     DistributionChannelRef(
                                                                                         value='',
                                                                                         version='1.0',
                                                                                         ref='mb:travel_shop'
+                                                                                    ),
+                                                                                    TypeOfTravelDocumentRef(
+                                                                                        value='',
+                                                                                        version='1.0',
+                                                                                        ref='mb:the-key'
                                                                                     ),
                                                                                 ]
                                                                             ),
@@ -17846,33 +17810,25 @@ obj = PublicationDelivery(
                                                                                         version='1.0',
                                                                                         ref='noc:METR'
                                                                                     ),
-                                                                                ],
-                                                                                tariff_zone_ref=[
-                                                                                    TariffZoneRef(
-                                                                                        value='',
-                                                                                        version='1.0',
-                                                                                        ref='mb:metrorider@RedhillAndReigate'
-                                                                                    ),
-                                                                                ],
-                                                                                type_of_fare_product_ref=[
                                                                                     TypeOfFareProductRef(
                                                                                         value='',
                                                                                         version='fxc:v1.0',
                                                                                         ref='fxc:standard_product@carnet@trips'
                                                                                     ),
-                                                                                ],
-                                                                                type_of_travel_document_ref=[
-                                                                                    TypeOfTravelDocumentRef(
+                                                                                    TariffZoneRef(
                                                                                         value='',
                                                                                         version='1.0',
-                                                                                        ref='mb:the-key'
+                                                                                        ref='mb:metrorider@RedhillAndReigate'
                                                                                     ),
-                                                                                ],
-                                                                                distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                     DistributionChannelRef(
                                                                                         value='',
                                                                                         version='fxc:v1.0',
                                                                                         ref='fxc:online'
+                                                                                    ),
+                                                                                    TypeOfTravelDocumentRef(
+                                                                                        value='',
+                                                                                        version='1.0',
+                                                                                        ref='mb:the-key'
                                                                                     ),
                                                                                 ]
                                                                             ),

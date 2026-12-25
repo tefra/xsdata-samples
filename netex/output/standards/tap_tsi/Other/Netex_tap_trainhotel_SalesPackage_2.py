@@ -1789,7 +1789,7 @@ obj = PublicationDelivery(
                                             version='01',
                                             order=1,
                                             validity_parameters=ValidityParametersRelStructure(
-                                                service_facility_set_ref_or_facility_set_ref=[
+                                                choice=[
                                                     ServiceFacilitySetRef(
                                                         value='',
                                                         version='any',
@@ -1828,14 +1828,12 @@ obj = PublicationDelivery(
                                             version='01',
                                             order=1,
                                             validity_parameters=ValidityParametersRelStructure(
-                                                class_of_use_ref=[
+                                                choice=[
                                                     ClassOfUseRef(
                                                         value='',
                                                         version='any',
                                                         ref='thx:grande'
                                                     ),
-                                                ],
-                                                service_facility_set_ref_or_facility_set_ref=[
                                                     ServiceFacilitySetRef(
                                                         value='',
                                                         version='any',
@@ -1864,14 +1862,12 @@ obj = PublicationDelivery(
                                                 ref='thx:canAccess'
                                             ),
                                             validity_parameters=ValidityParametersRelStructure(
-                                                class_of_use_ref=[
+                                                choice=[
                                                     ClassOfUseRef(
                                                         value='',
                                                         version='any',
                                                         ref='thx:affaires'
                                                     ),
-                                                ],
-                                                service_facility_set_ref_or_facility_set_ref=[
                                                     ServiceFacilitySetRef(
                                                         value='',
                                                         version='any',
@@ -1915,14 +1911,12 @@ obj = PublicationDelivery(
                                                 ref='thx:canAccess'
                                             ),
                                             validity_parameters=ValidityParametersRelStructure(
-                                                class_of_use_ref=[
+                                                choice=[
                                                     ClassOfUseRef(
                                                         value='',
                                                         version='any',
                                                         ref='thx:affaires'
                                                     ),
-                                                ],
-                                                service_facility_set_ref_or_facility_set_ref=[
                                                     ServiceFacilitySetRef(
                                                         value='',
                                                         version='any',
@@ -1951,14 +1945,12 @@ obj = PublicationDelivery(
                                                 ref='thx:canAccess'
                                             ),
                                             validity_parameters=ValidityParametersRelStructure(
-                                                class_of_use_ref=[
+                                                choice=[
                                                     ClassOfUseRef(
                                                         value='',
                                                         version='any',
                                                         ref='thx:touriste'
                                                     ),
-                                                ],
-                                                service_facility_set_ref_or_facility_set_ref=[
                                                     ServiceFacilitySetRef(
                                                         value='',
                                                         version='any',
@@ -1987,14 +1979,12 @@ obj = PublicationDelivery(
                                                 ref='thx:canAccess'
                                             ),
                                             validity_parameters=ValidityParametersRelStructure(
-                                                class_of_use_ref=[
+                                                choice=[
                                                     ClassOfUseRef(
                                                         value='',
                                                         version='any',
                                                         ref='thx:touriste'
                                                     ),
-                                                ],
-                                                service_facility_set_ref_or_facility_set_ref=[
                                                     ServiceFacilitySetRef(
                                                         value='',
                                                         version='any',
@@ -2025,14 +2015,12 @@ obj = PublicationDelivery(
                                                         ref='thx:canAccess'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        class_of_use_ref=[
+                                                        choice=[
                                                             ClassOfUseRef(
                                                                 value='',
                                                                 version='any',
                                                                 ref='thx:Super_Inclinables'
                                                             ),
-                                                        ],
-                                                        service_facility_set_ref_or_facility_set_ref=[
                                                             ServiceFacilitySetRef(
                                                                 value='',
                                                                 version='any',
@@ -9169,14 +9157,12 @@ obj = PublicationDelivery(
                                                         ref='thx:canAccess'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        service_facility_set_ref_or_facility_set_ref=[
+                                                        choice=[
                                                             ServiceFacilitySetRef(
                                                                 value='',
                                                                 version='any',
                                                                 ref='thx:Train_Hotel_Classes'
                                                             ),
-                                                        ],
-                                                        type_of_fare_product_ref=[
                                                             TypeOfFareProductRef(
                                                                 value='',
                                                                 version='any',
@@ -9202,7 +9188,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        series_constraint_ref=[
+                                                        choice=[
                                                             SeriesConstraintRef(
                                                                 value='',
                                                                 version='01',
@@ -9765,7 +9751,7 @@ obj = PublicationDelivery(
                                                         ref='thx:canAccess'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        service_facility_set_ref_or_facility_set_ref=[
+                                                        choice=[
                                                             ServiceFacilitySetRef(
                                                                 value='',
                                                                 version='any',
@@ -9897,7 +9883,7 @@ obj = PublicationDelivery(
                                                         ref='thx:canAccess'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        service_facility_set_ref_or_facility_set_ref=[
+                                                        choice=[
                                                             ServiceFacilitySetRef(
                                                                 value='',
                                                                 version='any',
@@ -10045,7 +10031,7 @@ obj = PublicationDelivery(
                                                         ref='thx:canAccess'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        service_facility_set_ref_or_facility_set_ref=[
+                                                        choice=[
                                                             ServiceFacilitySetRef(
                                                                 value='',
                                                                 version='any',
@@ -10214,7 +10200,7 @@ obj = PublicationDelivery(
                                                         ref='thx:canAccess'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        service_facility_set_ref_or_facility_set_ref=[
+                                                        choice=[
                                                             ServiceFacilitySetRef(
                                                                 value='',
                                                                 version='any',
@@ -10863,7 +10849,7 @@ obj = PublicationDelivery(
                                                         ref='thx:canAccess'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        service_facility_set_ref_or_facility_set_ref=[
+                                                        choice=[
                                                             ServiceFacilitySetRef(
                                                                 value='',
                                                                 version='any',
@@ -11000,7 +10986,7 @@ obj = PublicationDelivery(
                                                         ref='thx:canAccess'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        service_facility_set_ref_or_facility_set_ref=[
+                                                        choice=[
                                                             ServiceFacilitySetRef(
                                                                 value='',
                                                                 version='any',
@@ -11418,7 +11404,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        service_facility_set_ref_or_facility_set_ref=[
+                                                        choice=[
                                                             ServiceFacilitySetRef(
                                                                 value='',
                                                                 version='any',

@@ -574,7 +574,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            group_of_lines_ref=[
+                                                            choice=[
                                                                 NetworkRef(
                                                                     value='',
                                                                     version='any',

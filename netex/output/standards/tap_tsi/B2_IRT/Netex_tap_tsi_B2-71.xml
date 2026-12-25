@@ -10659,8 +10659,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:100@02" version="any" responsibilitySetRef="0071" order="2">
@@ -10671,8 +10671,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:100@03" version="any" responsibilitySetRef="0071" order="3">
@@ -10683,8 +10683,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:100@04" version="any" responsibilitySetRef="0071" order="4">
@@ -10695,8 +10695,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2055-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:100@05" version="any" responsibilitySetRef="0071" order="5">
@@ -10707,8 +10707,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:101@01" version="any" responsibilitySetRef="0071" order="1">
@@ -10719,8 +10719,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:101@02" version="any" responsibilitySetRef="0071" order="2">
@@ -10731,8 +10731,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:101@03" version="any" responsibilitySetRef="0071" order="3">
@@ -10743,8 +10743,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:101@04" version="any" responsibilitySetRef="0071" order="4">
@@ -10755,8 +10755,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:101@05" version="any" responsibilitySetRef="0071" order="5">
@@ -10767,8 +10767,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:102@01" version="any" responsibilitySetRef="0071" order="1">
@@ -10779,8 +10779,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:102@02" version="any" responsibilitySetRef="0071" order="2">
@@ -10791,8 +10791,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:102@03" version="any" responsibilitySetRef="0071" order="3">
@@ -10803,8 +10803,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:102@04" version="any" responsibilitySetRef="0071" order="4">
@@ -10815,8 +10815,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:102@05" version="any" responsibilitySetRef="0071" order="5">
@@ -10827,8 +10827,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:103@01" version="any" responsibilitySetRef="0071" order="1">
@@ -10839,8 +10839,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:103@02" version="any" responsibilitySetRef="0071" order="2">
@@ -10851,8 +10851,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:103@03" version="any" responsibilitySetRef="0071" order="3">
@@ -10863,8 +10863,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:103@04" version="any" responsibilitySetRef="0071" order="4">
@@ -10875,8 +10875,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:103@05" version="any" responsibilitySetRef="0071" order="5">
@@ -10887,8 +10887,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:104@01" version="any" responsibilitySetRef="0071" order="1">
@@ -10899,8 +10899,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:104@02" version="any" responsibilitySetRef="0071" order="2">
@@ -10911,8 +10911,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:104@03" version="any" responsibilitySetRef="0071" order="3">
@@ -10923,8 +10923,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:104@04" version="any" responsibilitySetRef="0071" order="4">
@@ -10935,8 +10935,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:104@05" version="any" responsibilitySetRef="0071" order="5">
@@ -10947,8 +10947,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:200@01" version="any" responsibilitySetRef="0071" order="1">
@@ -10959,8 +10959,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:200@02" version="any" responsibilitySetRef="0071" order="2">
@@ -10971,8 +10971,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:200@03" version="any" responsibilitySetRef="0071" order="3">
@@ -10983,8 +10983,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:200@04" version="any" responsibilitySetRef="0071" order="4">
@@ -10995,8 +10995,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:200@05" version="any" responsibilitySetRef="0071" order="5">
@@ -11007,8 +11007,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:200@06" version="any" responsibilitySetRef="0071" order="6">
@@ -11019,8 +11019,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:200@07" version="any" responsibilitySetRef="0071" order="7">
@@ -11031,8 +11031,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:201@01" version="any" responsibilitySetRef="0071" order="1">
@@ -11043,8 +11043,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:201@02" version="any" responsibilitySetRef="0071" order="2">
@@ -11055,8 +11055,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:201@03" version="any" responsibilitySetRef="0071" order="3">
@@ -11067,8 +11067,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:201@04" version="any" responsibilitySetRef="0071" order="4">
@@ -11079,8 +11079,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:201@05" version="any" responsibilitySetRef="0071" order="5">
@@ -11091,8 +11091,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:201@06" version="any" responsibilitySetRef="0071" order="6">
@@ -11103,8 +11103,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:201@07" version="any" responsibilitySetRef="0071" order="7">
@@ -11115,8 +11115,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:202@01" version="any" responsibilitySetRef="0071" order="1">
@@ -11127,8 +11127,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:202@02" version="any" responsibilitySetRef="0071" order="2">
@@ -11139,8 +11139,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:202@03" version="any" responsibilitySetRef="0071" order="3">
@@ -11151,8 +11151,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:202@04" version="any" responsibilitySetRef="0071" order="4">
@@ -11163,8 +11163,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:202@05" version="any" responsibilitySetRef="0071" order="5">
@@ -11175,8 +11175,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:202@06" version="any" responsibilitySetRef="0071" order="6">
@@ -11187,8 +11187,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:202@07" version="any" responsibilitySetRef="0071" order="7">
@@ -11199,8 +11199,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:203@01" version="any" responsibilitySetRef="0071" order="1">
@@ -11211,8 +11211,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:203@02" version="any" responsibilitySetRef="0071" order="2">
@@ -11223,8 +11223,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:203@03" version="any" responsibilitySetRef="0071" order="3">
@@ -11235,8 +11235,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:203@04" version="any" responsibilitySetRef="0071" order="4">
@@ -11247,8 +11247,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:203@05" version="any" responsibilitySetRef="0071" order="5">
@@ -11259,8 +11259,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:203@06" version="any" responsibilitySetRef="0071" order="6">
@@ -11271,8 +11271,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:203@07" version="any" responsibilitySetRef="0071" order="7">
@@ -11283,8 +11283,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:204@01" version="any" responsibilitySetRef="0071" order="1">
@@ -11295,8 +11295,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:204@02" version="any" responsibilitySetRef="0071" order="2">
@@ -11307,8 +11307,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:204@03" version="any" responsibilitySetRef="0071" order="3">
@@ -11319,8 +11319,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:204@04" version="any" responsibilitySetRef="0071" order="4">
@@ -11331,8 +11331,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:204@05" version="any" responsibilitySetRef="0071" order="5">
@@ -11343,8 +11343,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:204@06" version="any" responsibilitySetRef="0071" order="6">
@@ -11355,8 +11355,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
             <GenericParameterAssignment id="REG:01:204@07" version="any" responsibilitySetRef="0071" order="7">
@@ -11367,8 +11367,8 @@
                 <UsageValidityPeriodRef version="any" ref="YYYYYYY:2005-01-01:2099-12-31"/>
               </limitations>
               <validityParameters>
-                <OperatorRef ref="All"/>
                 <TypeOfProductCategoryRef version="any" ref="067"/>
+                <OperatorRef ref="All"/>
               </validityParameters>
             </GenericParameterAssignment>
           </accessRightParameterAssignments>

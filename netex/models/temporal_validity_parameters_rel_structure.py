@@ -25,7 +25,20 @@ class TemporalValidityParametersRelStructure(OneToManyRelationshipStructure):
     class Meta:
         name = "temporalValidityParameters_RelStructure"
 
-    day_type_ref: Sequence[FareDayTypeRef | DayTypeRef] = field(
+    choice: Sequence[
+        FareDayTypeRef
+        | DayTypeRef
+        | TimebandRef
+        | GroupOfTimebandsRef
+        | OperatingDayRef
+        | UicOperatingPeriodRef
+        | OperatingPeriodRef
+        | ServiceCalendarRef
+        | AvailabilityConditionRef
+        | ValidityRuleParameterRef
+        | ValidityTriggerRef
+        | ValidityConditionRef
+    ] = field(
         default_factory=list,
         metadata={
             "type": "Elements",
@@ -40,44 +53,21 @@ class TemporalValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": DayTypeRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    timeband_ref: Sequence[TimebandRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TimebandRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    group_of_timebands_ref: Sequence[GroupOfTimebandsRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "GroupOfTimebandsRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    operating_day_ref: Sequence[OperatingDayRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "OperatingDayRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    operating_period_ref: Sequence[
-        UicOperatingPeriodRef | OperatingPeriodRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "TimebandRef",
+                    "type": TimebandRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "GroupOfTimebandsRef",
+                    "type": GroupOfTimebandsRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "OperatingDayRef",
+                    "type": OperatingDayRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "UicOperatingPeriodRef",
                     "type": UicOperatingPeriodRef,
@@ -88,29 +78,11 @@ class TemporalValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": OperatingPeriodRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    service_calendar_ref: Sequence[ServiceCalendarRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "ServiceCalendarRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    validity_condition_ref: Sequence[
-        AvailabilityConditionRef
-        | ValidityRuleParameterRef
-        | ValidityTriggerRef
-        | ValidityConditionRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "ServiceCalendarRef",
+                    "type": ServiceCalendarRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "AvailabilityConditionRef",
                     "type": AvailabilityConditionRef,
@@ -132,6 +104,5 @@ class TemporalValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-            "sequence": 1,
         },
     )

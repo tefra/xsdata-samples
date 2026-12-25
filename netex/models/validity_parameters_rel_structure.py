@@ -225,9 +225,199 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
     class Meta:
         name = "validityParameters_RelStructure"
 
-    vehicle_modes_or_transport_modes: Sequence[
+    choice: Sequence[
         Sequence[AllPublicTransportModesEnumeration]
         | Sequence[AllModesEnumeration]
+        | TransportSubmode
+        | PersonalModeOfOperationRef
+        | VehiclePoolingRef
+        | VehicleSharingRef
+        | VehicleRentalRef
+        | FlexibleModeOfOperationRef
+        | ScheduledModeOfOperationRef
+        | GroupOfOperatorsRef
+        | AllAuthoritiesRef
+        | AllOperatorsRef
+        | AllPublicTransportOrganisationsRef
+        | AllTransportOrganisationsRef
+        | AllOrganisationsRef
+        | RetailConsortiumRef
+        | OnlineServiceOperatorRef
+        | GeneralOrganisationRef
+        | ManagementAgentRef
+        | ServicedOrganisationRef
+        | TravelAgentRef
+        | OtherOrganisationRef
+        | AuthorityRef
+        | OperatorRef
+        | OrganisationRef
+        | NetworkRef
+        | GroupOfLinesRef
+        | FlexibleLineRef
+        | LineRef
+        | TypeOfLineRef
+        | GroupOfTariffZonesRef
+        | TariffZoneRef
+        | FareZoneRef
+        | FareSectionRef
+        | FareScheduledStopPointRef
+        | ScheduledStopPointRef
+        | VehicleMeetingPointRef
+        | VehicleMeetingLinkRef
+        | VehiclePoolingMeetingPlaceRef
+        | VehicleMeetingPlaceRef
+        | PlaceUseEnumeration
+        | TopographicPlaceRef
+        | PostalAddressRef
+        | RoadAddressRef
+        | AddressRef
+        | GroupOfSitesRef
+        | VehicleStoppingPositionRef
+        | VehicleStoppingPlaceRef
+        | VehiclePoolingParkingBayRef
+        | MonitoredVehicleSharingParkingBayRef
+        | VehicleSharingParkingBayRef
+        | RechargingBayRef
+        | ParkingBayRef
+        | VehiclePoolingParkingAreaRef
+        | VehicleSharingParkingAreaRef
+        | TaxiParkingAreaRef
+        | ParkingAreaRef
+        | PointOfInterestSpaceRef
+        | BoardingPositionRef
+        | AccessSpaceRef
+        | TaxiStandRef
+        | QuayRef
+        | StopPlaceSpaceRef
+        | ParkingEntranceForVehiclesRef
+        | ParkingPassengerEntranceRef
+        | ParkingEntranceRef
+        | PointOfInterestVehicleEntranceRef
+        | PointOfInterestEntranceRef
+        | StopPlaceVehicleEntranceRef
+        | StopPlaceEntranceRef
+        | VehicleEntranceRef
+        | EntranceRef
+        | SiteComponentRef
+        | RechargingStationRef
+        | ParkingRef
+        | PointOfInterestRef
+        | TaxiRankRef
+        | StopPlaceRef
+        | ServiceSiteRef
+        | SiteRef
+        | SiteElementRef
+        | LevelRef
+        | PointOfInterestClassificationRef
+        | MobilityServiceConstraintZoneRef
+        | RoutingTypeEnumeration
+        | RelativeDirectionEnumeration
+        | BorderPointRef
+        | SeriesConstraintRef
+        | ServiceJourneyPatternRef
+        | SingleJourneyPathRef
+        | TransferRestrictionRef
+        | RoutingConstraintZoneRef
+        | ServiceExclusionRef
+        | ClassOfUseRef
+        | FareClass
+        | RestrictedServiceFacilitySetRef
+        | ServiceFacilitySetRef
+        | SiteFacilitySetRef
+        | FacilitySetRef
+        | TypeOfProductCategoryRef
+        | TemplateServiceJourneyRef
+        | ServiceJourneyRef
+        | DatedSpecialServiceRef
+        | SpecialServiceRef
+        | DatedVehicleJourneyRef
+        | NormalDatedVehicleJourneyRef
+        | TrainNumberRef
+        | GroupOfServicesRef
+        | SingleJourneyRef
+        | GroupOfSingleJourneysRef
+        | SimpleVehicleTypeRef
+        | CompoundTrainRef
+        | UnpoweredTrainRef
+        | PoweredTrainRef
+        | TrainRef
+        | VehicleTypeRef
+        | TransportTypeRef
+        | VehicleModelRef
+        | TypeOfServiceRef
+        | CycleModelProfileRef
+        | CarModelProfileRef
+        | OnlineServiceRef
+        | VehicleRentalServiceRef
+        | VehicleSharingServiceRef
+        | ChauffeuredVehicleServiceRef
+        | TaxiServiceRef
+        | CarPoolingServiceRef
+        | AssistanceBookingServiceRef
+        | CateringServiceRef
+        | RetailServiceRef
+        | MoneyServiceRef
+        | HireServiceRef
+        | CommunicationServiceRef
+        | MeetingPointServiceRef
+        | LeftLuggageServiceRef
+        | LuggageServiceRef
+        | LostPropertyServiceRef
+        | ComplaintsServiceRef
+        | CustomerServiceRef
+        | AssistanceServiceRef
+        | TicketingServiceRef
+        | TrainElementRef
+        | TrailingElementTypeRef
+        | TractiveElementTypeRef
+        | TrainComponentRef
+        | TrainComponentLabelAssignmentRef
+        | DeckPlanRef
+        | DeckRef
+        | OtherDeckSpaceRef
+        | PassengerSpaceRef
+        | SpotColumnRef
+        | SpotRowRef
+        | LuggageSpotRef
+        | PassengerVehicleSpotRef
+        | PassengerSpotRef
+        | TypeOfLocatableSpotRef
+        | PassengerSeatRef
+        | TrailingRollingStockItemRef
+        | TractiveRollingStockItemRef
+        | VehicleRef
+        | TypeOfFareStructureFactorRef
+        | TypeOfFareStructureElementRef
+        | TypeOfTariffRef
+        | ParkingTariffRef
+        | TariffRef
+        | LimitingRuleRef
+        | DiscountingRuleRef
+        | PricingRuleRef
+        | TypeOfPricingRuleRef
+        | ChargingMomentEnumeration
+        | ChargingMomentRef
+        | TypeOfFareProductRef
+        | TypeOfUsageParameterRef
+        | TypeOfConcessionRef
+        | TypeOfProofRef
+        | TypesOfProofRefsRelStructure
+        | PreassignedFareProductEnumeration
+        | SupplementProductEnumeration
+        | AmountOfPriceUnitEnumeration
+        | SaleDiscountRightEnumeration
+        | UsageDiscountRightEnumeration
+        | TypeOfSalesOfferPackageRef
+        | TypeOfTravelDocumentRef
+        | TypeOfMachineReadabilityRef
+        | TypeOfMediumAccessDeviceRef
+        | DistributionChannelTypeEnumeration
+        | DistributionChannelRef
+        | GroupOfDistributionChannelsRef
+        | Sequence[FulfilmentMethodTypeEnumeration]
+        | FulfilmentMethodRef
+        | PaymentMethodEnumeration
+        | TypeOfPaymentMethodRef
     ] = field(
         default_factory=list,
         metadata={
@@ -247,31 +437,11 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "default_factory": list,
                     "tokens": True,
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    transport_submode: Sequence[TransportSubmode] = field(
-        default_factory=list,
-        metadata={
-            "name": "TransportSubmode",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref: Sequence[
-        PersonalModeOfOperationRef
-        | VehiclePoolingRef
-        | VehicleSharingRef
-        | VehicleRentalRef
-        | FlexibleModeOfOperationRef
-        | ScheduledModeOfOperationRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "TransportSubmode",
+                    "type": TransportSubmode,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "PersonalModeOfOperationRef",
                     "type": PersonalModeOfOperationRef,
@@ -302,40 +472,11 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": ScheduledModeOfOperationRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    group_of_operators_ref: Sequence[GroupOfOperatorsRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "GroupOfOperatorsRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    choice: Sequence[
-        AllAuthoritiesRef
-        | AllOperatorsRef
-        | AllPublicTransportOrganisationsRef
-        | AllTransportOrganisationsRef
-        | AllOrganisationsRef
-        | RetailConsortiumRef
-        | OnlineServiceOperatorRef
-        | GeneralOrganisationRef
-        | ManagementAgentRef
-        | ServicedOrganisationRef
-        | TravelAgentRef
-        | OtherOrganisationRef
-        | AuthorityRef
-        | OperatorRef
-        | OrganisationRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "GroupOfOperatorsRef",
+                    "type": GroupOfOperatorsRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "AllAuthoritiesRef",
                     "type": AllAuthoritiesRef,
@@ -411,15 +552,6 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": OrganisationRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    group_of_lines_ref: Sequence[NetworkRef | GroupOfLinesRef] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
                 {
                     "name": "NetworkRef",
                     "type": NetworkRef,
@@ -430,15 +562,6 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": GroupOfLinesRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    line_ref: Sequence[FlexibleLineRef | LineRef] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
                 {
                     "name": "FlexibleLineRef",
                     "type": FlexibleLineRef,
@@ -449,62 +572,31 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": LineRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    type_of_line_ref: Sequence[TypeOfLineRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TypeOfLineRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    group_of_tariff_zones_ref: Sequence[GroupOfTariffZonesRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "GroupOfTariffZonesRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    tariff_zone_ref: Sequence[TariffZoneRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TariffZoneRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    fare_zone_ref: Sequence[FareZoneRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "FareZoneRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    fare_section_ref: Sequence[FareSectionRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "FareSectionRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    scheduled_stop_point_ref: Sequence[
-        FareScheduledStopPointRef | ScheduledStopPointRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "TypeOfLineRef",
+                    "type": TypeOfLineRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "GroupOfTariffZonesRef",
+                    "type": GroupOfTariffZonesRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TariffZoneRef",
+                    "type": TariffZoneRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FareZoneRef",
+                    "type": FareZoneRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FareSectionRef",
+                    "type": FareSectionRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "FareScheduledStopPointRef",
                     "type": FareScheduledStopPointRef,
@@ -515,35 +607,16 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": ScheduledStopPointRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    vehicle_meeting_point_ref: Sequence[VehicleMeetingPointRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "VehicleMeetingPointRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    vehicle_meeting_link_ref: Sequence[VehicleMeetingLinkRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "VehicleMeetingLinkRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    vehicle_meeting_place_ref: Sequence[
-        VehiclePoolingMeetingPlaceRef | VehicleMeetingPlaceRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "VehicleMeetingPointRef",
+                    "type": VehicleMeetingPointRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "VehicleMeetingLinkRef",
+                    "type": VehicleMeetingLinkRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "VehiclePoolingMeetingPlaceRef",
                     "type": VehiclePoolingMeetingPlaceRef,
@@ -554,104 +627,36 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": VehicleMeetingPlaceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    place_use: Sequence[PlaceUseEnumeration] = field(
-        default_factory=list,
-        metadata={
-            "name": "PlaceUse",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    topographic_place_ref: Sequence[TopographicPlaceRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TopographicPlaceRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    address_ref: Sequence[PostalAddressRef | RoadAddressRef | AddressRef] = (
-        field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "PostalAddressRef",
-                        "type": PostalAddressRef,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                    {
-                        "name": "RoadAddressRef",
-                        "type": RoadAddressRef,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                    {
-                        "name": "AddressRef",
-                        "type": AddressRef,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                ),
-                "sequence": 1,
-            },
-        )
-    )
-    group_of_sites_ref: Sequence[GroupOfSitesRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "GroupOfSitesRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    choice_1: Sequence[
-        VehicleStoppingPositionRef
-        | VehicleStoppingPlaceRef
-        | VehiclePoolingParkingBayRef
-        | MonitoredVehicleSharingParkingBayRef
-        | VehicleSharingParkingBayRef
-        | RechargingBayRef
-        | ParkingBayRef
-        | VehiclePoolingParkingAreaRef
-        | VehicleSharingParkingAreaRef
-        | TaxiParkingAreaRef
-        | ParkingAreaRef
-        | PointOfInterestSpaceRef
-        | BoardingPositionRef
-        | AccessSpaceRef
-        | TaxiStandRef
-        | QuayRef
-        | StopPlaceSpaceRef
-        | ParkingEntranceForVehiclesRef
-        | ParkingPassengerEntranceRef
-        | ParkingEntranceRef
-        | PointOfInterestVehicleEntranceRef
-        | PointOfInterestEntranceRef
-        | StopPlaceVehicleEntranceRef
-        | StopPlaceEntranceRef
-        | VehicleEntranceRef
-        | EntranceRef
-        | SiteComponentRef
-        | RechargingStationRef
-        | ParkingRef
-        | PointOfInterestRef
-        | TaxiRankRef
-        | StopPlaceRef
-        | ServiceSiteRef
-        | SiteRef
-        | SiteElementRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "PlaceUse",
+                    "type": PlaceUseEnumeration,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TopographicPlaceRef",
+                    "type": TopographicPlaceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PostalAddressRef",
+                    "type": PostalAddressRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RoadAddressRef",
+                    "type": RoadAddressRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "AddressRef",
+                    "type": AddressRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "GroupOfSitesRef",
+                    "type": GroupOfSitesRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "VehicleStoppingPositionRef",
                     "type": VehicleStoppingPositionRef,
@@ -827,151 +832,77 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": SiteElementRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    level_ref: Sequence[LevelRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "LevelRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    point_of_interest_classification_ref: Sequence[
-        PointOfInterestClassificationRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "PointOfInterestClassificationRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    mobility_service_constraint_zone_ref: Sequence[
-        MobilityServiceConstraintZoneRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "MobilityServiceConstraintZoneRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    routing_type: Sequence[RoutingTypeEnumeration] = field(
-        default_factory=list,
-        metadata={
-            "name": "RoutingType",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "empty_value": "both",
-            "sequence": 1,
-        },
-    )
-    directions: Sequence[RelativeDirectionEnumeration] = field(
-        default_factory=list,
-        metadata={
-            "name": "Directions",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    border_point_ref: Sequence[BorderPointRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "BorderPointRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    series_constraint_ref: Sequence[SeriesConstraintRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "SeriesConstraintRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    service_journey_pattern_ref: Sequence[ServiceJourneyPatternRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "ServiceJourneyPatternRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    single_journey_path_ref: Sequence[SingleJourneyPathRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "SingleJourneyPathRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    transfer_restriction_ref: Sequence[TransferRestrictionRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TransferRestrictionRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    routing_constraint_zone_ref: Sequence[RoutingConstraintZoneRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "RoutingConstraintZoneRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    service_exclusion_ref: Sequence[ServiceExclusionRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "ServiceExclusionRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    class_of_use_ref: Sequence[ClassOfUseRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "ClassOfUseRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    fare_class: Sequence[FareClass] = field(
-        default_factory=list,
-        metadata={
-            "name": "FareClass",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    service_facility_set_ref_or_facility_set_ref: Sequence[
-        RestrictedServiceFacilitySetRef
-        | ServiceFacilitySetRef
-        | SiteFacilitySetRef
-        | FacilitySetRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "LevelRef",
+                    "type": LevelRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PointOfInterestClassificationRef",
+                    "type": PointOfInterestClassificationRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "MobilityServiceConstraintZoneRef",
+                    "type": MobilityServiceConstraintZoneRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RoutingType",
+                    "type": RoutingTypeEnumeration,
+                    "namespace": "http://www.netex.org.uk/netex",
+                    "empty_value": "both",
+                },
+                {
+                    "name": "Directions",
+                    "type": RelativeDirectionEnumeration,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "BorderPointRef",
+                    "type": BorderPointRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SeriesConstraintRef",
+                    "type": SeriesConstraintRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ServiceJourneyPatternRef",
+                    "type": ServiceJourneyPatternRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SingleJourneyPathRef",
+                    "type": SingleJourneyPathRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TransferRestrictionRef",
+                    "type": TransferRestrictionRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "RoutingConstraintZoneRef",
+                    "type": RoutingConstraintZoneRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ServiceExclusionRef",
+                    "type": ServiceExclusionRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ClassOfUseRef",
+                    "type": ClassOfUseRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FareClass",
+                    "type": FareClass,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "RestrictedServiceFacilitySetRef",
                     "type": RestrictedServiceFacilitySetRef,
@@ -992,26 +923,11 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": FacilitySetRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    type_of_product_category_ref: Sequence[TypeOfProductCategoryRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TypeOfProductCategoryRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    service_journey_ref: Sequence[
-        TemplateServiceJourneyRef | ServiceJourneyRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "TypeOfProductCategoryRef",
+                    "type": TypeOfProductCategoryRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "TemplateServiceJourneyRef",
                     "type": TemplateServiceJourneyRef,
@@ -1022,17 +938,6 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": ServiceJourneyRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    special_service_ref: Sequence[
-        DatedSpecialServiceRef | SpecialServiceRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
                 {
                     "name": "DatedSpecialServiceRef",
                     "type": DatedSpecialServiceRef,
@@ -1043,79 +948,36 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": SpecialServiceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    dated_vehicle_journey_ref: Sequence[DatedVehicleJourneyRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "DatedVehicleJourneyRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    normal_dated_vehicle_journey_ref: Sequence[
-        NormalDatedVehicleJourneyRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "NormalDatedVehicleJourneyRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    train_number_ref: Sequence[TrainNumberRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TrainNumberRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    group_of_services_ref: Sequence[GroupOfServicesRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "GroupOfServicesRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    single_journey_ref: Sequence[SingleJourneyRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "SingleJourneyRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    group_of_single_journeys_ref: Sequence[GroupOfSingleJourneysRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "GroupOfSingleJourneysRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    transport_type_ref_or_vehicle_type_ref_or_train_ref: Sequence[
-        SimpleVehicleTypeRef
-        | CompoundTrainRef
-        | UnpoweredTrainRef
-        | PoweredTrainRef
-        | TrainRef
-        | VehicleTypeRef
-        | TransportTypeRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "DatedVehicleJourneyRef",
+                    "type": DatedVehicleJourneyRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "NormalDatedVehicleJourneyRef",
+                    "type": NormalDatedVehicleJourneyRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrainNumberRef",
+                    "type": TrainNumberRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "GroupOfServicesRef",
+                    "type": GroupOfServicesRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SingleJourneyRef",
+                    "type": SingleJourneyRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "GroupOfSingleJourneysRef",
+                    "type": GroupOfSingleJourneysRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "SimpleVehicleTypeRef",
                     "type": SimpleVehicleTypeRef,
@@ -1151,35 +1013,16 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": TransportTypeRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    vehicle_model_ref: Sequence[VehicleModelRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "VehicleModelRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    type_of_service_ref: Sequence[TypeOfServiceRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TypeOfServiceRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    vehicle_model_profile_ref: Sequence[
-        CycleModelProfileRef | CarModelProfileRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "VehicleModelRef",
+                    "type": VehicleModelRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfServiceRef",
+                    "type": TypeOfServiceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "CycleModelProfileRef",
                     "type": CycleModelProfileRef,
@@ -1190,36 +1033,6 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": CarModelProfileRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    choice_2: Sequence[
-        OnlineServiceRef
-        | VehicleRentalServiceRef
-        | VehicleSharingServiceRef
-        | ChauffeuredVehicleServiceRef
-        | TaxiServiceRef
-        | CarPoolingServiceRef
-        | AssistanceBookingServiceRef
-        | CateringServiceRef
-        | RetailServiceRef
-        | MoneyServiceRef
-        | HireServiceRef
-        | CommunicationServiceRef
-        | MeetingPointServiceRef
-        | LeftLuggageServiceRef
-        | LuggageServiceRef
-        | LostPropertyServiceRef
-        | ComplaintsServiceRef
-        | CustomerServiceRef
-        | AssistanceServiceRef
-        | TicketingServiceRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
                 {
                     "name": "OnlineServiceRef",
                     "type": OnlineServiceRef,
@@ -1320,17 +1133,6 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": TicketingServiceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    train_element_ref_or_trailing_element_type_ref_or_tractive_element_type_ref: Sequence[
-        TrainElementRef | TrailingElementTypeRef | TractiveElementTypeRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
                 {
                     "name": "TrainElementRef",
                     "type": TrainElementRef,
@@ -1346,53 +1148,26 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": TractiveElementTypeRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    train_component_ref: Sequence[TrainComponentRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TrainComponentRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    train_component_label_assignment_ref: Sequence[
-        TrainComponentLabelAssignmentRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "TrainComponentLabelAssignmentRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    deck_plan_ref: Sequence[DeckPlanRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "DeckPlanRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    deck_ref: Sequence[DeckRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "DeckRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    deck_space_ref: Sequence[OtherDeckSpaceRef | PassengerSpaceRef] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "TrainComponentRef",
+                    "type": TrainComponentRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TrainComponentLabelAssignmentRef",
+                    "type": TrainComponentLabelAssignmentRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckPlanRef",
+                    "type": DeckPlanRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DeckRef",
+                    "type": DeckRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "OtherDeckSpaceRef",
                     "type": OtherDeckSpaceRef,
@@ -1403,35 +1178,16 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": PassengerSpaceRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    spot_column_ref: Sequence[SpotColumnRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "SpotColumnRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    spot_row_ref: Sequence[SpotRowRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "SpotRowRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    locatable_spot_ref: Sequence[
-        LuggageSpotRef | PassengerVehicleSpotRef | PassengerSpotRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "SpotColumnRef",
+                    "type": SpotColumnRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SpotRowRef",
+                    "type": SpotRowRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "LuggageSpotRef",
                     "type": LuggageSpotRef,
@@ -1447,35 +1203,16 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": PassengerSpotRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    type_of_locatable_spot_ref: Sequence[TypeOfLocatableSpotRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TypeOfLocatableSpotRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    passenger_seat_ref: Sequence[PassengerSeatRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "PassengerSeatRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    rolling_stock_item_ref_or_vehicle_ref: Sequence[
-        TrailingRollingStockItemRef | TractiveRollingStockItemRef | VehicleRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "TypeOfLocatableSpotRef",
+                    "type": TypeOfLocatableSpotRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PassengerSeatRef",
+                    "type": PassengerSeatRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "TrailingRollingStockItemRef",
                     "type": TrailingRollingStockItemRef,
@@ -1491,46 +1228,21 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": VehicleRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    type_of_fare_structure_factor_ref: Sequence[
-        TypeOfFareStructureFactorRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "TypeOfFareStructureFactorRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    type_of_fare_structure_element_ref: Sequence[
-        TypeOfFareStructureElementRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "TypeOfFareStructureElementRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    type_of_tariff_ref: Sequence[TypeOfTariffRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TypeOfTariffRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    tariff_ref: Sequence[ParkingTariffRef | TariffRef] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "TypeOfFareStructureFactorRef",
+                    "type": TypeOfFareStructureFactorRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfFareStructureElementRef",
+                    "type": TypeOfFareStructureElementRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfTariffRef",
+                    "type": TypeOfTariffRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "ParkingTariffRef",
                     "type": ParkingTariffRef,
@@ -1541,17 +1253,6 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": TariffRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    discounting_rule_ref_or_pricing_rule_ref: Sequence[
-        LimitingRuleRef | DiscountingRuleRef | PricingRuleRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
                 {
                     "name": "LimitingRuleRef",
                     "type": LimitingRuleRef,
@@ -1567,191 +1268,96 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": PricingRuleRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
-            ),
-            "sequence": 1,
-        },
-    )
-    type_of_pricing_rule_ref: Sequence[TypeOfPricingRuleRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TypeOfPricingRuleRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    charging_moment_type: Sequence[ChargingMomentEnumeration] = field(
-        default_factory=list,
-        metadata={
-            "name": "ChargingMomentType",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    charging_moment_ref: Sequence[ChargingMomentRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "ChargingMomentRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    type_of_fare_product_ref: Sequence[TypeOfFareProductRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TypeOfFareProductRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    type_of_usage_parameter_ref: Sequence[TypeOfUsageParameterRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TypeOfUsageParameterRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    type_of_concession_ref: Sequence[TypeOfConcessionRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TypeOfConcessionRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    type_of_proof_ref: Sequence[TypeOfProofRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TypeOfProofRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    types_of_proof_accepted_ref: Sequence[TypesOfProofRefsRelStructure] = (
-        field(
-            default_factory=list,
-            metadata={
-                "name": "typesOfProofAcceptedRef",
-                "type": "Element",
-                "namespace": "http://www.netex.org.uk/netex",
-                "sequence": 1,
-            },
-        )
-    )
-    preassigned_fare_product_type: Sequence[
-        PreassignedFareProductEnumeration
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "PreassignedFareProductType",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    supplement_product_type: Sequence[SupplementProductEnumeration] = field(
-        default_factory=list,
-        metadata={
-            "name": "SupplementProductType",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    amount_of_price_unit_type: Sequence[AmountOfPriceUnitEnumeration] = field(
-        default_factory=list,
-        metadata={
-            "name": "AmountOfPriceUnitType",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    sale_discount_right_type: Sequence[SaleDiscountRightEnumeration] = field(
-        default_factory=list,
-        metadata={
-            "name": "SaleDiscountRightType",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    usage_discount_right_type: Sequence[UsageDiscountRightEnumeration] = field(
-        default_factory=list,
-        metadata={
-            "name": "UsageDiscountRightType",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    type_of_sales_offer_package_ref: Sequence[TypeOfSalesOfferPackageRef] = (
-        field(
-            default_factory=list,
-            metadata={
-                "name": "TypeOfSalesOfferPackageRef",
-                "type": "Element",
-                "namespace": "http://www.netex.org.uk/netex",
-                "sequence": 1,
-            },
-        )
-    )
-    type_of_travel_document_ref: Sequence[TypeOfTravelDocumentRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TypeOfTravelDocumentRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    type_of_machine_readability_ref: Sequence[TypeOfMachineReadabilityRef] = (
-        field(
-            default_factory=list,
-            metadata={
-                "name": "TypeOfMachineReadabilityRef",
-                "type": "Element",
-                "namespace": "http://www.netex.org.uk/netex",
-                "sequence": 1,
-            },
-        )
-    )
-    type_of_medium_access_device_ref: Sequence[TypeOfMediumAccessDeviceRef] = (
-        field(
-            default_factory=list,
-            metadata={
-                "name": "TypeOfMediumAccessDeviceRef",
-                "type": "Element",
-                "namespace": "http://www.netex.org.uk/netex",
-                "sequence": 1,
-            },
-        )
-    )
-    distribution_channel_type: Sequence[DistributionChannelTypeEnumeration] = (
-        field(
-            default_factory=list,
-            metadata={
-                "name": "DistributionChannelType",
-                "type": "Element",
-                "namespace": "http://www.netex.org.uk/netex",
-                "sequence": 1,
-            },
-        )
-    )
-    distribution_channel_ref_or_group_of_distribution_channels_ref: Sequence[
-        DistributionChannelRef | GroupOfDistributionChannelsRef
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
+                {
+                    "name": "TypeOfPricingRuleRef",
+                    "type": TypeOfPricingRuleRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ChargingMomentType",
+                    "type": ChargingMomentEnumeration,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "ChargingMomentRef",
+                    "type": ChargingMomentRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfFareProductRef",
+                    "type": TypeOfFareProductRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfUsageParameterRef",
+                    "type": TypeOfUsageParameterRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfConcessionRef",
+                    "type": TypeOfConcessionRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfProofRef",
+                    "type": TypeOfProofRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "typesOfProofAcceptedRef",
+                    "type": TypesOfProofRefsRelStructure,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PreassignedFareProductType",
+                    "type": PreassignedFareProductEnumeration,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SupplementProductType",
+                    "type": SupplementProductEnumeration,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "AmountOfPriceUnitType",
+                    "type": AmountOfPriceUnitEnumeration,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SaleDiscountRightType",
+                    "type": SaleDiscountRightEnumeration,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "UsageDiscountRightType",
+                    "type": UsageDiscountRightEnumeration,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfSalesOfferPackageRef",
+                    "type": TypeOfSalesOfferPackageRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfTravelDocumentRef",
+                    "type": TypeOfTravelDocumentRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfMachineReadabilityRef",
+                    "type": TypeOfMachineReadabilityRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfMediumAccessDeviceRef",
+                    "type": TypeOfMediumAccessDeviceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "DistributionChannelType",
+                    "type": DistributionChannelTypeEnumeration,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
                 {
                     "name": "DistributionChannelRef",
                     "type": DistributionChannelRef,
@@ -1762,46 +1368,28 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "type": GroupOfDistributionChannelsRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
+                {
+                    "name": "FulfilmentMethodType",
+                    "type": Sequence[FulfilmentMethodTypeEnumeration],
+                    "namespace": "http://www.netex.org.uk/netex",
+                    "default_factory": list,
+                    "tokens": True,
+                },
+                {
+                    "name": "FulfilmentMethodRef",
+                    "type": FulfilmentMethodRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "PaymentMethod",
+                    "type": PaymentMethodEnumeration,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "TypeOfPaymentMethodRef",
+                    "type": TypeOfPaymentMethodRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
             ),
-            "sequence": 1,
-        },
-    )
-    fulfilment_method_type: Sequence[
-        Sequence[FulfilmentMethodTypeEnumeration]
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "FulfilmentMethodType",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-            "tokens": True,
-        },
-    )
-    fulfilment_method_ref: Sequence[FulfilmentMethodRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "FulfilmentMethodRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    payment_method: Sequence[PaymentMethodEnumeration] = field(
-        default_factory=list,
-        metadata={
-            "name": "PaymentMethod",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
-        },
-    )
-    type_of_payment_method_ref: Sequence[TypeOfPaymentMethodRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "TypeOfPaymentMethodRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "sequence": 1,
         },
     )

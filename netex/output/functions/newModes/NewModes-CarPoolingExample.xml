@@ -1109,21 +1109,21 @@
                                 <VehiclePoolerProfileRef version="any" ref="non_smoker"/>
                               </limitations>
                               <validityParameters>
-                                <VehiclePoolingRef version="any" ref="ride_share"/>
                                 <OperatorRef version="any" ref="noc:XRYD"/>
+                                <CarPoolingServiceRef version="any" ref="ryde"/>
+                                <DistributionChannelRef version="any" ref="mobile_application"/>
+                                <FulfilmentMethodRef version="any" ref="mobile_device"/>
+                                <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
+                                <VehiclePoolingRef version="any" ref="ride_share"/>
+                                <CarPoolingServiceRef version="any" ref="ryde"/>
+                                <ServiceFacilitySetRef version="any" ref="no_smoking"/>
+                                <SingleJourneyRef version="any" ref="rydt:Cust777@trans001@ride1234"/>
+                                <VehicleRef version="any" ref="db54278"/>
                                 <VehicleMeetingPointRef version="any" ref="gamma_area"/>
                                 <VehiclePoolingMeetingPlaceRef version="any" ref="delta_park_and_ride"/>
                                 <VehiclePoolingParkingAreaRef version="any" ref="delta_park_and_ride@A1"/>
-                                <ServiceFacilitySetRef version="any" ref="no_smoking"/>
-                                <SingleJourneyRef version="any" ref="rydt:Cust777@trans001@ride1234"/>
-                                <CarPoolingServiceRef version="any" ref="ryde"/>
-                                <VehicleRef version="any" ref="db54278"/>
-                                <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
-                                <DistributionChannelRef version="any" ref="mobile_application"/>
-                                <FulfilmentMethodRef version="any" ref="mobile_device"/>
                                 <VehicleMeetingPointRef version="any" ref="alphaville_centre"/>
                                 <VehiclePoolingMeetingPlaceRef version="any" ref="town_hall"/>
-                                <CarPoolingServiceRef version="any" ref="ryde"/>
                               </validityParameters>
                             </SpecificParameterAssignment>
                           </specificParameterAssignments>
@@ -1245,16 +1245,16 @@
                                 <VehiclePoolerProfileRef version="any" ref="non_smoker"/>
                               </limitations>
                               <validityParameters>
-                                <VehiclePoolingRef version="any" ref="ride_share"/>
                                 <OperatorRef version="any" ref="noc:XRYD"/>
-                                <ServiceFacilitySetRef version="any" ref="no_smoking"/>
-                                <SingleJourneyRef version="any" ref="rydt:Cust777@trans001@ride1234"/>
                                 <CarPoolingServiceRef version="any" ref="ryde"/>
-                                <VehicleRef version="any" ref="db54278"/>
-                                <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                                 <DistributionChannelRef version="any" ref="mobile_application"/>
                                 <FulfilmentMethodRef version="any" ref="mobile_device"/>
+                                <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
+                                <VehiclePoolingRef version="any" ref="ride_share"/>
                                 <CarPoolingServiceRef version="any" ref="ryde"/>
+                                <ServiceFacilitySetRef version="any" ref="no_smoking"/>
+                                <SingleJourneyRef version="any" ref="rydt:Cust777@trans001@ride1234"/>
+                                <VehicleRef version="any" ref="db54278"/>
                               </validityParameters>
                             </SpecificParameterAssignment>
                           </specificParameterAssignments>
@@ -1306,21 +1306,21 @@
                                 <VehiclePoolerProfileRef version="any" ref="non_smoker"/>
                               </limitations>
                               <validityParameters>
-                                <VehiclePoolingRef version="any" ref="ride_share"/>
                                 <OperatorRef version="any" ref="noc:XRYD"/>
+                                <CarPoolingServiceRef version="any" ref="ryde"/>
+                                <DistributionChannelRef version="any" ref="mobile_application"/>
+                                <FulfilmentMethodRef version="any" ref="mobile_device"/>
+                                <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
+                                <VehiclePoolingRef version="any" ref="ride_share"/>
+                                <CarPoolingServiceRef version="any" ref="ryde"/>
+                                <ServiceFacilitySetRef version="any" ref="no_smoking"/>
+                                <SingleJourneyRef version="any" ref="rydt:Cust777@trans001@ride1234"/>
+                                <VehicleRef version="any" ref="db54278"/>
                                 <VehicleMeetingPointRef version="any" ref="gamma_area"/>
                                 <VehiclePoolingMeetingPlaceRef version="any" ref="delta_park_and_ride"/>
                                 <VehiclePoolingParkingAreaRef version="any" ref="delta_park_and_ride@A1"/>
-                                <ServiceFacilitySetRef version="any" ref="no_smoking"/>
-                                <SingleJourneyRef version="any" ref="rydt:Cust777@trans001@ride1234"/>
-                                <CarPoolingServiceRef version="any" ref="ryde"/>
-                                <VehicleRef version="any" ref="db54278"/>
-                                <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
-                                <DistributionChannelRef version="any" ref="mobile_application"/>
-                                <FulfilmentMethodRef version="any" ref="mobile_device"/>
                                 <VehicleMeetingPointRef version="any" ref="alphaville_centre"/>
                                 <VehiclePoolingMeetingPlaceRef version="any" ref="town_hall"/>
-                                <CarPoolingServiceRef version="any" ref="ryde"/>
                               </validityParameters>
                             </SpecificParameterAssignment>
                           </specificParameterAssignments>
@@ -1466,15 +1466,15 @@
                         <VehiclePoolerProfileRef version="any" ref="non_smoker"/>
                       </limitations>
                       <validityParameters>
-                        <VehiclePoolingRef version="any" ref="ride_share"/>
                         <OperatorRef version="any" ref="noc:XRYD"/>
-                        <ServiceFacilitySetRef version="any" ref="no_smoking"/>
-                        <SingleJourneyRef version="any" ref="rydt:Cust777@trans001@ride1234"/>
-                        <CarPoolingServiceRef version="any" ref="ryde"/>
-                        <VehicleRef version="any" ref="db54278"/>
-                        <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                         <DistributionChannelRef version="any" ref="mobile_application"/>
                         <FulfilmentMethodRef version="any" ref="mobile_device"/>
+                        <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
+                        <VehiclePoolingRef version="any" ref="ride_share"/>
+                        <CarPoolingServiceRef version="any" ref="ryde"/>
+                        <SingleJourneyRef version="any" ref="rydt:Cust777@trans001@ride1234"/>
+                        <ServiceFacilitySetRef version="any" ref="no_smoking"/>
+                        <VehicleRef version="any" ref="db54278"/>
                       </validityParameters>
                       <IndividualTravellerRef version="any" ref="rydt:Cust555"/>
                       <VehiclePoolingDriverInfoRef version="any" ref="rydt:Cust777-01"/>
@@ -1539,15 +1539,15 @@
                         <VehiclePoolerProfileRef version="any" ref="non_smoker"/>
                       </limitations>
                       <validityParameters>
-                        <VehiclePoolingRef version="any" ref="ride_share"/>
                         <OperatorRef version="any" ref="noc:XRYD"/>
-                        <ServiceFacilitySetRef version="any" ref="no_smoking"/>
-                        <SingleJourneyRef version="any" ref="rydt:Cust777@trans001@ride1234"/>
-                        <CarPoolingServiceRef version="any" ref="ryde"/>
-                        <VehicleRef version="any" ref="db54278"/>
-                        <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                         <DistributionChannelRef version="any" ref="mobile_application"/>
                         <FulfilmentMethodRef version="any" ref="mobile_device"/>
+                        <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
+                        <VehiclePoolingRef version="any" ref="ride_share"/>
+                        <CarPoolingServiceRef version="any" ref="ryde"/>
+                        <SingleJourneyRef version="any" ref="rydt:Cust777@trans001@ride1234"/>
+                        <ServiceFacilitySetRef version="any" ref="no_smoking"/>
+                        <VehicleRef version="any" ref="db54278"/>
                       </validityParameters>
                     </CustomerPurchaseParameterAssignment>
                   </validityParameterAssignments>

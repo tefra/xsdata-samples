@@ -388,7 +388,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            tariff_zone_ref=[
+                                                            choice=[
                                                                 TariffZoneRef(
                                                                     value='',
                                                                     version='any',

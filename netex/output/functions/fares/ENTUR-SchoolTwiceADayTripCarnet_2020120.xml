@@ -369,9 +369,9 @@
                                         <UsageValidityPeriodRef version="1" ref="ENT:school_carnet@trip@validity"/>
                                       </limitations>
                                       <validityParameters>
-                                        <OperatorRef ref="ENT:bergen_muni" versionRef="EXTERNAl"/>
                                         <StopPlaceRef ref="NSR:123" versionRef="EXTERNAl"/>
                                         <ServiceJourneyRef ref="ENT:ServiceJourney:1234578" versionRef="EXTERNAl"/>
+                                        <OperatorRef ref="ENT:bergen_muni" versionRef="EXTERNAl"/>
                                       </validityParameters>
                                     </CustomerPurchaseParameterAssignment>
                                   </validityParameterAssignments>
@@ -384,9 +384,9 @@
                                         <UsageValidityPeriodRef version="1" ref="ENT:school_carnet@trip@validity"/>
                                       </limitations>
                                       <validityParameters>
-                                        <OperatorRef ref="ENT:bergen_muni" versionRef="1.0"/>
                                         <StopPlaceRef ref="NSR:123" versionRef="EXTERNAl"/>
                                         <ServiceJourneyRef ref="ENT:ServiceJourney:12348" versionRef="EXTERNAl"/>
+                                        <OperatorRef ref="ENT:bergen_muni" versionRef="1.0"/>
                                       </validityParameters>
                                     </CustomerPurchaseParameterAssignment>
                                   </validityParameterAssignments>
@@ -399,9 +399,9 @@
                                         <UsageValidityPeriodRef version="1" ref="ENT:school_carnet@trip@validity"/>
                                       </limitations>
                                       <validityParameters>
-                                        <OperatorRef ref="ENT:bergen_muni" versionRef="1.0"/>
                                         <StopPlaceRef ref="NSR:123" versionRef="EXTERNAl"/>
                                         <ServiceJourneyRef ref="ENT:ServiceJourney:12347" versionRef="EXTERNAl"/>
+                                        <OperatorRef ref="ENT:bergen_muni" versionRef="1.0"/>
                                       </validityParameters>
                                     </CustomerPurchaseParameterAssignment>
                                   </validityParameterAssignments>
@@ -427,9 +427,9 @@
                                         <UsageValidityPeriodRef version="1" ref="ENT:school_carnet@trip@validity"/>
                                       </limitations>
                                       <validityParameters>
-                                        <OperatorRef ref="ENT:bergen_muni" versionRef="1.0"/>
                                         <StopPlaceRef ref="NSR:891" versionRef="EXTERNAl"/>
                                         <ServiceJourneyRef ref="ENT:ServiceJourney:123455438" versionRef="EXTERNAl"/>
+                                        <OperatorRef ref="ENT:bergen_muni" versionRef="1.0"/>
                                       </validityParameters>
                                     </CustomerPurchaseParameterAssignment>
                                   </validityParameterAssignments>
@@ -442,9 +442,9 @@
                                         <UsageValidityPeriodRef version="1" ref="ENT:school_carnet@trip@validity"/>
                                       </limitations>
                                       <validityParameters>
-                                        <OperatorRef ref="ENT:bergen_muni" versionRef="1.0"/>
                                         <StopPlaceRef ref="NSR:891" versionRef="EXTERNAl"/>
                                         <ServiceJourneyRef ref="ENT:ServiceJourney:123455438" versionRef="EXTERNAl"/>
+                                        <OperatorRef ref="ENT:bergen_muni" versionRef="1.0"/>
                                       </validityParameters>
                                     </CustomerPurchaseParameterAssignment>
                                   </validityParameterAssignments>

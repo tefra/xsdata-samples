@@ -3809,9 +3809,9 @@ Unfortunately not. As our discounts are genuine discounts off of the cost of the
                   </limitations>
                   <validityParameters>
                     <OperatorRef ref="atoc:GWR">EXTERNAL</OperatorRef>
-                    <DistributionChannelRef version="fxc:v1.0" ref="fxc:at_counter"/>
                     <OperatorRef ref="atoc:SWR">EXTERNAL</OperatorRef>
                     <OperatorRef ref="atoc:Southern">EXTERNAL</OperatorRef>
+                    <DistributionChannelRef version="fxc:v1.0" ref="fxc:at_counter"/>
                   </validityParameters>
                 </GenericParameterAssignment>
               </validityParameterAssignments>
@@ -5946,10 +5946,10 @@ E-mail: student.farecards@surreycc.gov.uk
                           </limitations>
                           <validityParameters>
                             <OperatorRef version="1.0" ref="noc:METR">137122</OperatorRef>
-                            <TariffZoneRef version="1.0" ref="mb:metrorider@Crawley"/>
                             <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@pass@day"/>
-                            <TypeOfTravelDocumentRef version="1.0" ref="mb:cash-ticket"/>
+                            <TariffZoneRef version="1.0" ref="mb:metrorider@Crawley"/>
                             <DistributionChannelRef version="fxc:v1.0" ref="fxc:on_board"/>
+                            <TypeOfTravelDocumentRef version="1.0" ref="mb:cash-ticket"/>
                           </validityParameters>
                           <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1day"/>
                         </SpecificParameterAssignment>
@@ -6003,11 +6003,11 @@ E-mail: student.farecards@surreycc.gov.uk
                           </limitations>
                           <validityParameters>
                             <OperatorRef version="1.0" ref="noc:METR">137122</OperatorRef>
-                            <TariffZoneRef version="1.0" ref="mb:metrovoyager"/>
-                            <PassengerSeatRef ref="mb:21A" versionRef="1.0"/>
                             <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@pass@period"/>
-                            <TypeOfTravelDocumentRef version="1.0" ref="mb:m-ticket"/>
+                            <TariffZoneRef version="1.0" ref="mb:metrovoyager"/>
                             <DistributionChannelRef version="fxc:v1.0" ref="fxc:online"/>
+                            <TypeOfTravelDocumentRef version="1.0" ref="mb:m-ticket"/>
+                            <PassengerSeatRef ref="mb:21A" versionRef="1.0"/>
                           </validityParameters>
                           <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@3day"/>
                         </SpecificParameterAssignment>
@@ -6045,10 +6045,10 @@ E-mail: student.farecards@surreycc.gov.uk
                               </limitations>
                               <validityParameters>
                                 <OperatorRef version="1.0" ref="noc:METR">137122</OperatorRef>
-                                <TariffZoneRef version="1.0" ref="mb:metrovoyager"/>
                                 <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@pass@period"/>
-                                <TypeOfTravelDocumentRef version="1.0" ref="mb:m-ticket"/>
+                                <TariffZoneRef version="1.0" ref="mb:metrovoyager"/>
                                 <DistributionChannelRef version="fxc:v1.0" ref="fxc:online"/>
+                                <TypeOfTravelDocumentRef version="1.0" ref="mb:m-ticket"/>
                               </validityParameters>
                               <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@3day"/>
                             </CustomerPurchaseParameterAssignment>
@@ -6100,10 +6100,10 @@ E-mail: student.farecards@surreycc.gov.uk
                           </limitations>
                           <validityParameters>
                             <OperatorRef version="1.0" ref="noc:METR">137122</OperatorRef>
-                            <TariffZoneRef version="1.0" ref="mb:metrorider@Horsham"/>
                             <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@pass@period"/>
-                            <TypeOfTravelDocumentRef version="1.0" ref="mb:the-key"/>
+                            <TariffZoneRef version="1.0" ref="mb:metrorider@Horsham"/>
                             <DistributionChannelRef version="1.0" ref="mb:travel_shop"/>
+                            <TypeOfTravelDocumentRef version="1.0" ref="mb:the-key"/>
                           </validityParameters>
                           <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1year"/>
                         </SpecificParameterAssignment>
@@ -6148,10 +6148,10 @@ E-mail: student.farecards@surreycc.gov.uk
                           </limitations>
                           <validityParameters>
                             <OperatorRef version="1.0" ref="noc:METR">137122</OperatorRef>
-                            <TariffZoneRef version="1.0" ref="mb:metrorider@RedhillAndReigate"/>
                             <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@carnet@trips"/>
-                            <TypeOfTravelDocumentRef version="1.0" ref="mb:the-key"/>
+                            <TariffZoneRef version="1.0" ref="mb:metrorider@RedhillAndReigate"/>
                             <DistributionChannelRef version="fxc:v1.0" ref="fxc:online"/>
+                            <TypeOfTravelDocumentRef version="1.0" ref="mb:the-key"/>
                           </validityParameters>
                           <QualityStructureFactorRef version="1.0" ref="mb:Tariff@multitrip@10"/>
                         </SpecificParameterAssignment>

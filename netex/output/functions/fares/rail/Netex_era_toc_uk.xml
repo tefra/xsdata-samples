@@ -1713,8 +1713,8 @@ Arriva Trains Wales, London Underground/DLR, Stansted Express
                         <IsAllowed>false</IsAllowed>
                         <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                         <validityParameters>
-                          <OperatorRef ref="atc:GW">Great Western Railway</OperatorRef>
                           <TypeOfServiceRef ref="atc:Night_Riviera">Night_Riviera</TypeOfServiceRef>
+                          <OperatorRef ref="atc:GW">Great Western Railway</OperatorRef>
                         </validityParameters>
                       </GenericParameterAssignment>
                       <GenericParameterAssignment id="atc:ATOC@Products@Trip@Standard@single@anytime@group_tickets@group_save@operators@not@HX" version="01" order="4">
@@ -2771,8 +2771,8 @@ Arriva Trains Wales, London Underground/DLR, Stansted Express
                           <IsAllowed>false</IsAllowed>
                           <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                           <validityParameters>
-                            <OperatorRef ref="atc:GW">Great Western Railway</OperatorRef>
                             <TypeOfServiceRef ref="atc:Night_Riviera">Night_Riviera</TypeOfServiceRef>
+                            <OperatorRef ref="atc:GW">Great Western Railway</OperatorRef>
                           </validityParameters>
                         </GenericParameterAssignment>
                         <GenericParameterAssignment id="atc:ATOC@Products@Trip@Standard@single@generic@group_tickets@group_save@operators@not@HX" version="01" order="4">
@@ -6103,8 +6103,8 @@ Virgin Trains and Virgin Trains East Coast services
 
 </Description>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="01" ref="atc:operatorGroup:gold_card"/>
                     <FareZoneRef ref="atc:ATOC@Products@Discount@Railcard@Annual_Gold_Card_Area" versionRef="TODO"/>
+                    <GroupOfOperatorsRef version="01" ref="atc:operatorGroup:gold_card"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="atc:ATOC@Products@Discount@Railcard@Annual_Gold_Card@eligibility" version="01" order="1">
@@ -7145,8 +7145,8 @@ https://www.greateranglia.co.uk/tickets-fares/daily-tickets/off-peak-and-super-o
                         <RoundTripRef version="any" ref="atc:ATOC@Tariff@Trip@trip_type@single"/>
                       </limitations>
                       <validityParameters>
-                        <FareScheduledStopPointRef version="01" ref="atc:Station:LST">London Liverpool Street</FareScheduledStopPointRef>
                         <Directions>both</Directions>
+                        <FareScheduledStopPointRef version="01" ref="atc:Station:LST">London Liverpool Street</FareScheduledStopPointRef>
                       </validityParameters>
                     </GenericParameterAssignment>
                     <GenericParameterAssignment id="abga:rail_trip@carnet@classes" version="01" order="2">
@@ -7295,16 +7295,16 @@ The price for each set of 10 tickets is based on 9 return ticket prices (so you 
                       <Name>Into London Liverpool Street</Name>
                       <TypeOfAccessRightAssignmentRef version="any" ref="eura:can_access"/>
                       <validityParameters>
-                        <FareScheduledStopPointRef version="01" ref="atc:Station:LST">London Liverpool Street</FareScheduledStopPointRef>
                         <Directions>backwards</Directions>
+                        <FareScheduledStopPointRef version="01" ref="atc:Station:LST">London Liverpool Street</FareScheduledStopPointRef>
                       </validityParameters>
                     </GenericParameterAssignment>
                     <GenericParameterAssignment id="abga:multi_trip@carnet@legs@from" version="01" order="2">
                       <Name>From London Liverpool Street</Name>
                       <TypeOfAccessRightAssignmentRef version="any" ref="eura:can_access"/>
                       <validityParameters>
-                        <FareScheduledStopPointRef version="01" ref="atc:Station:LST">London Liverpool Street</FareScheduledStopPointRef>
                         <Directions>forwards</Directions>
+                        <FareScheduledStopPointRef version="01" ref="atc:Station:LST">London Liverpool Street</FareScheduledStopPointRef>
                       </validityParameters>
                     </GenericParameterAssignment>
                   </includes>
@@ -11044,8 +11044,8 @@ West Midlands Railway
                           </limitations>
                           <validityParameters>
                             <ClassOfUseRef version="any" ref="eura:first"/>
-                            <TypeOfTravelDocumentRef version="01" ref="eura:printed_ticket"/>
                             <DistributionChannelRef version="01" ref="atc:ATOC@Tariff@General@self_service_ticket_machine"/>
+                            <TypeOfTravelDocumentRef version="01" ref="eura:printed_ticket"/>
                           </validityParameters>
                         </SpecificParameterAssignment>
                       </specificParameterAssignments>
@@ -11066,8 +11066,8 @@ West Midlands Railway
                           <validityParameters>
                             <TariffZoneRef version="01" ref="nptg:PlusBus_zone:IPSWICH"/>
                             <FareScheduledStopPointRef version="01" ref="atc:Station:IPS"/>
-                            <TypeOfTravelDocumentRef version="01" ref="eura:printed_ticket"/>
                             <DistributionChannelRef version="01" ref="atc:ATOC@Tariff@General@self_service_ticket_machine"/>
+                            <TypeOfTravelDocumentRef version="01" ref="eura:printed_ticket"/>
                           </validityParameters>
                           <TimeIntervalRef version="01" ref="jsp:JSP@Tariff@Pass@PlusBus@day_pass@1day"/>
                           <FareDemandFactorRef version="01" ref="jsp:JSP@Tariff@PlusBus@Demand@anytime"/>
@@ -11115,8 +11115,8 @@ West Midlands Railway
                           </limitations>
                           <validityParameters>
                             <ClassOfUseRef version="any" ref="eura:second"/>
-                            <TypeOfTravelDocumentRef version="01" ref="eura:pass"/>
                             <DistributionChannelRef version="01" ref="eura:at_counter"/>
+                            <TypeOfTravelDocumentRef version="01" ref="eura:pass"/>
                           </validityParameters>
                           <TimeIntervalRef version="01" ref="atc:ATOC@Tariff@Pass@Season@1year"/>
                         </SpecificParameterAssignment>

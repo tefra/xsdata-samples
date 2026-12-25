@@ -676,8 +676,6 @@ obj = PublicationDelivery(
                                                                     version='any',
                                                                     ref='mybus:DTA'
                                                                 ),
-                                                            ],
-                                                            group_of_lines_ref=[
                                                                 NetworkRef(
                                                                     value='',
                                                                     version='any',
@@ -818,14 +816,12 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                     temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                        day_type_ref=[
+                                                                        choice=[
                                                                             DayTypeRef(
                                                                                 value='',
                                                                                 version='any',
                                                                                 ref='myfares:DT_01-MF-NH'
                                                                             ),
-                                                                        ],
-                                                                        group_of_timebands_ref=[
                                                                             GroupOfTimebandsRef(
                                                                                 value='',
                                                                                 version='any',
@@ -854,7 +850,7 @@ obj = PublicationDelivery(
                                                                         ref='ntx:can_access_when'
                                                                     ),
                                                                     temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                        day_type_ref=[
+                                                                        choice=[
                                                                             DayTypeRef(
                                                                                 value='',
                                                                                 version='any',

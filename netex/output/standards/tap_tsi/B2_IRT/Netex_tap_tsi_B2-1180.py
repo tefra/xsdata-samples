@@ -1554,7 +1554,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -1684,7 +1684,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -1814,7 +1814,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -1944,7 +1944,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -2074,7 +2074,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -2204,7 +2204,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -2334,7 +2334,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -2464,7 +2464,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -2594,7 +2594,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -2724,7 +2724,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -2854,7 +2854,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -2984,7 +2984,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -3114,7 +3114,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -3244,7 +3244,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -3374,7 +3374,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -3504,7 +3504,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -3634,7 +3634,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -3764,7 +3764,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 version='any',
@@ -9767,15 +9767,11 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     ref='0025'
                                                 ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='000'
                                                 ),
-                                            ],
-                                            train_number_ref=[
                                                 TrainNumberRef(
                                                     value='',
                                                     version='any',
@@ -9820,15 +9816,11 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     ref='0025'
                                                 ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='000'
                                                 ),
-                                            ],
-                                            train_number_ref=[
                                                 TrainNumberRef(
                                                     value='',
                                                     version='any',
@@ -9873,15 +9865,11 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     ref='0025'
                                                 ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='000'
                                                 ),
-                                            ],
-                                            train_number_ref=[
                                                 TrainNumberRef(
                                                     value='',
                                                     version='any',
@@ -9926,15 +9914,11 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     ref='0025'
                                                 ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='000'
                                                 ),
-                                            ],
-                                            train_number_ref=[
                                                 TrainNumberRef(
                                                     value='',
                                                     version='any',
@@ -9979,15 +9963,11 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     ref='0025'
                                                 ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='000'
                                                 ),
-                                            ],
-                                            train_number_ref=[
                                                 TrainNumberRef(
                                                     value='',
                                                     version='any',
@@ -10032,8 +10012,6 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     ref='0024'
                                                 ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
@@ -10078,15 +10056,11 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     ref='0025'
                                                 ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='000'
                                                 ),
-                                            ],
-                                            train_number_ref=[
                                                 TrainNumberRef(
                                                     value='',
                                                     version='any',
@@ -10131,15 +10105,11 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     ref='0025'
                                                 ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='000'
                                                 ),
-                                            ],
-                                            train_number_ref=[
                                                 TrainNumberRef(
                                                     value='',
                                                     version='any',
@@ -10184,15 +10154,11 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     ref='0025'
                                                 ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='000'
                                                 ),
-                                            ],
-                                            train_number_ref=[
                                                 TrainNumberRef(
                                                     value='',
                                                     version='any',
@@ -55298,7 +55264,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],

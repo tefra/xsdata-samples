@@ -1946,7 +1946,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_meeting_link_ref=[
+                                                            choice=[
                                                                 VehicleMeetingLinkRef(
                                                                     value='',
                                                                     version='any',
@@ -2161,7 +2161,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         limitation_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            service_facility_set_ref_or_facility_set_ref=[
+                                                            choice=[
                                                                 ServiceFacilitySetRef(
                                                                     value='',
                                                                     version='any',
@@ -3391,60 +3391,46 @@ obj = PublicationDelivery(
                                                                                 ref='home_james@prepriced_trip-SOP@online'
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=[
-                                                                                    VehiclePoolingRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='chauffeured_car'
-                                                                                    ),
-                                                                                ],
                                                                                 choice=[
                                                                                     OperatorRef(
                                                                                         value='',
                                                                                         version='any',
                                                                                         ref='noc:HJM'
                                                                                     ),
-                                                                                ],
-                                                                                service_facility_set_ref_or_facility_set_ref=[
-                                                                                    ServiceFacilitySetRef(
+                                                                                    DistributionChannelRef(
                                                                                         value='',
                                                                                         version='any',
-                                                                                        ref='no_smoking'
+                                                                                        ref='online'
                                                                                     ),
-                                                                                ],
-                                                                                single_journey_ref=[
-                                                                                    SingleJourneyRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='hjmt:anon@trans005@ride5163'
-                                                                                    ),
-                                                                                ],
-                                                                                choice_2=[
-                                                                                    ChauffeuredVehicleServiceRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='hj_cars'
-                                                                                    ),
-                                                                                ],
-                                                                                rolling_stock_item_ref_or_vehicle_ref=[
-                                                                                    VehicleRef(
-                                                                                        value='',
-                                                                                        ref='CD886645',
-                                                                                        version_ref='external'
-                                                                                    ),
-                                                                                ],
-                                                                                type_of_travel_document_ref=[
                                                                                     TypeOfTravelDocumentRef(
                                                                                         value='',
                                                                                         version='any',
                                                                                         ref='email_confirmation'
                                                                                     ),
-                                                                                ],
-                                                                                distribution_channel_ref_or_group_of_distribution_channels_ref=[
-                                                                                    DistributionChannelRef(
+                                                                                    VehiclePoolingRef(
                                                                                         value='',
                                                                                         version='any',
-                                                                                        ref='online'
+                                                                                        ref='chauffeured_car'
+                                                                                    ),
+                                                                                    ChauffeuredVehicleServiceRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='hj_cars'
+                                                                                    ),
+                                                                                    ServiceFacilitySetRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='no_smoking'
+                                                                                    ),
+                                                                                    SingleJourneyRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='hjmt:anon@trans005@ride5163'
+                                                                                    ),
+                                                                                    VehicleRef(
+                                                                                        value='',
+                                                                                        ref='CD886645',
+                                                                                        version_ref='external'
                                                                                     ),
                                                                                 ]
                                                                             )

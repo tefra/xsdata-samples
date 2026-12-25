@@ -5720,8 +5720,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@Sheffield"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="Sheffield_CityBus-SOP@p-ticket@durations-2" version="1.0">
@@ -5739,8 +5739,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@Sheffield"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="Sheffield_CityBus-SOP@m-ticket@durations-2" version="1.0">
@@ -5758,8 +5758,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@Sheffield"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="Sheffield_CityBus-SOP@smartcard@durations-2" version="1.0">
@@ -5777,8 +5777,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@Sheffield"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="Sheffield_CityWide-SOP@p-ticket@durations-2" version="1.0">
@@ -5796,8 +5796,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@Sheffield"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="Sheffield_CityWide-SOP@m-ticket@durations-2" version="1.0">
@@ -5815,8 +5815,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@Sheffield"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="Sheffield_CityWide-SOP@smartcard@durations-2" version="1.0">
@@ -5834,8 +5834,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@Barnsley"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="Barnsley_BConnect-SOP@p-ticket@durations-2" version="1.0">
@@ -5853,8 +5853,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@Barnsley"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="Barnsley_BConnect-SOP@m-ticket@durations-2" version="1.0">
@@ -5872,8 +5872,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@Barnsley"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="Barnsley_BConnect-SOP@smartcard@durations-2" version="1.0">
@@ -5891,8 +5891,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@Doncaster"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="Doncaster_DConnect-SOP@p-ticket@durations-2" version="1.0">
@@ -5910,8 +5910,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@Doncaster"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="Doncaster_DConnect-SOP@m-ticket@durations-2" version="1.0">
@@ -5929,8 +5929,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@Doncaster"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="Pass@TravelMaster-SOP@smartcard@BDoncaster_BConnect@durations-2" version="1.0">
@@ -5948,8 +5948,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@Rotherham"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="Rotherham_RConnect-SOP@p-ticket@durations-2" version="1.0">
@@ -5967,8 +5967,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@Rotherham"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="Pass@TravelMaster-SOP@m-ticket@@durations-2" version="1.0">
@@ -5986,8 +5986,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@Rotherham"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="Rotherham_RConnect-SOP@smartcard@durations-2" version="1.0">
@@ -6005,8 +6005,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@South_Yorkshire"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="AllZones_SYConnect-SOP@p-ticket@durations-2" version="1.0">
@@ -6024,8 +6024,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@South_Yorkshire"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="AllZones_SYConnect-SOP@m-ticket@durations-2" version="1.0">
@@ -6043,8 +6043,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@South_Yorkshire"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="AllZones_SYConnect-SOP@smartcard@durations-2" version="1.0">
@@ -6062,8 +6062,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@all"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@South_Yorkshire"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@all"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="AllZones_SYConnect_plus-SOP@p-ticket@durations-2" version="1.0">
@@ -6081,8 +6081,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@all"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@South_Yorkshire"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@all"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="AllZones_SYConnect_plus-SOP@m-ticket@durations-2" version="1.0">
@@ -6100,8 +6100,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@all"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@South_Yorkshire"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@all"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="AllZones_SYConnect_plus-SOP@smartcard@durations-2" version="1.0">
@@ -6122,8 +6122,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   </limitations>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@South_Yorkshire"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="5-18Years_GetAbout-SOP@p-ticket@durations-2" version="1.0">
@@ -6147,8 +6147,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   </limitations>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@South_Yorkshire"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="5-18Years_GetAbout-SOP@m-ticket@durations-2" version="1.0">
@@ -6172,8 +6172,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   </limitations>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@South_Yorkshire"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@bus_tram"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="5-18Years_GetAbout-SOP@smartcard@durations-2" version="1.0">
@@ -6194,8 +6194,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   </limitations>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@all"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@South_Yorkshire"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@all"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="5-18Years_GetAbout_plus-SOP@p-ticket@durations-2" version="1.0">
@@ -6216,8 +6216,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   </limitations>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@all"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@South_Yorkshire"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@all"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="5-18Years_GetAbout_plus-SOP@m-ticket@durations-2" version="1.0">
@@ -6241,8 +6241,8 @@ These tickets are valid to the Sheffield City boundary, Fox House on services 27
                   </limitations>
                   <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                   <validityParameters>
-                    <GroupOfOperatorsRef version="1.0" ref="operators@all"/>
                     <FareZoneRef version="1.0" ref="Pass@TravelMaster@South_Yorkshire"/>
+                    <GroupOfOperatorsRef version="1.0" ref="operators@all"/>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="5-18Years_GetAbout_plus-SOP@smartcard@durations-2" version="1.0">

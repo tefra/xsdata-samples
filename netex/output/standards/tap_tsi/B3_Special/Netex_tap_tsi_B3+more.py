@@ -443,7 +443,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    fare_class=[
+                                                                    choice=[
                                                                         FareClass(
                                                                             value=FareClassEnumeration.FIRST_CLASS
                                                                         ),
@@ -587,7 +587,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],
@@ -631,7 +631,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],
@@ -666,15 +666,13 @@ obj = PublicationDelivery(
                                                         ref='tap:can_purchase'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
-                                                        ],
-                                                        fare_class=[
+                                                        choice=[
                                                             FareClass(
                                                                 value=FareClassEnumeration.ECONOMY_CLASS
                                                             ),
+                                                            [
+                                                                AllPublicTransportModesEnumeration.RAIL,
+                                                            ],
                                                         ]
                                                     )
                                                 ),
@@ -693,15 +691,13 @@ obj = PublicationDelivery(
                                                         ref='tap:can_purchase'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
-                                                        ],
-                                                        fare_class=[
+                                                        choice=[
                                                             FareClass(
                                                                 value=FareClassEnumeration.FIRST_CLASS
                                                             ),
+                                                            [
+                                                                AllPublicTransportModesEnumeration.RAIL,
+                                                            ],
                                                         ]
                                                     )
                                                 ),
@@ -1414,7 +1410,7 @@ obj = PublicationDelivery(
                                                                     ref='tap:can_access'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    type_of_product_category_ref=[
+                                                                    choice=[
                                                                         TypeOfProductCategoryRef(
                                                                             value='',
                                                                             version='any',
@@ -1439,7 +1435,7 @@ obj = PublicationDelivery(
                                                                     ref='tap:can_access'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    type_of_product_category_ref=[
+                                                                    choice=[
                                                                         TypeOfProductCategoryRef(
                                                                             value='',
                                                                             version='any',
@@ -1463,7 +1459,7 @@ obj = PublicationDelivery(
                                                     is_allowed=False,
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.NOT,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        train_number_ref=[
+                                                        choice=[
                                                             TrainNumberRef(
                                                                 value='',
                                                                 ref='tap:123'

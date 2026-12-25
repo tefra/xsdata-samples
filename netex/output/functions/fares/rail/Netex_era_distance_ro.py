@@ -4468,12 +4468,10 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllPublicTransportModesEnumeration.RAIL,
                                                                 ],
-                                                            ],
-                                                            service_journey_ref=[
                                                                 ServiceJourneyRef(
                                                                     value='',
                                                                     ref='netex:JOURNEY',
@@ -4510,7 +4508,7 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        type_of_product_category_ref=[
+                                                                        choice=[
                                                                             TypeOfProductCategoryRef(
                                                                                 value='',
                                                                                 version='any',
@@ -4545,7 +4543,7 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        type_of_product_category_ref=[
+                                                                        choice=[
                                                                             TypeOfProductCategoryRef(
                                                                                 value='',
                                                                                 version='any',
@@ -5388,7 +5386,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            class_of_use_ref=[
+                                                            choice=[
                                                                 ClassOfUseRef(
                                                                     value='',
                                                                     ref='eura:first'
@@ -5464,7 +5462,7 @@ obj = PublicationDelivery(
                                                                                     ref='eura:can_access'
                                                                                 ),
                                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                                    class_of_use_ref=[
+                                                                                    choice=[
                                                                                         ClassOfUseRef(
                                                                                             value='',
                                                                                             ref='eura:second'
@@ -5548,7 +5546,7 @@ obj = PublicationDelivery(
                                                                                 ),
                                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                                    class_of_use_ref=[
+                                                                                    choice=[
                                                                                         ClassOfUseRef(
                                                                                             value='',
                                                                                             ref='eura:first'
@@ -5586,7 +5584,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            class_of_use_ref=[
+                                                            choice=[
                                                                 ClassOfUseRef(
                                                                     value='',
                                                                     ref='eura:first'
@@ -6212,7 +6210,7 @@ obj = PublicationDelivery(
                                                             ref='eura:can_access_when'
                                                         ),
                                                         temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                            day_type_ref=[
+                                                            choice=[
                                                                 FareDayTypeRef(
                                                                     value='',
                                                                     version='any',
@@ -7098,7 +7096,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    type_of_travel_document_ref=[
+                                                                    choice=[
                                                                         TypeOfTravelDocumentRef(
                                                                             value='',
                                                                             version='01',
@@ -7128,7 +7126,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    type_of_travel_document_ref=[
+                                                                    choice=[
                                                                         TypeOfTravelDocumentRef(
                                                                             value='',
                                                                             version='01',
@@ -7806,7 +7804,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        class_of_use_ref=[
+                                                        choice=[
                                                             ClassOfUseRef(
                                                                 value='',
                                                                 ref='eura:second'
@@ -7970,14 +7968,12 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    line_ref=[
+                                                                    choice=[
                                                                         LineRef(
                                                                             value='',
                                                                             version='01',
                                                                             ref='tfc:TFC@Lines@Bucharest+Buzau'
                                                                         ),
-                                                                    ],
-                                                                    service_journey_ref=[
                                                                         ServiceJourneyRef(
                                                                             value='A specific journey must be specified',
                                                                             ref='netex:JOURNEY',
@@ -8025,14 +8021,12 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    line_ref=[
+                                                                    choice=[
                                                                         LineRef(
                                                                             value='',
                                                                             version='01',
                                                                             ref='tfc:TFC@Lines@Bucharest_North+Galati'
                                                                         ),
-                                                                    ],
-                                                                    service_journey_ref=[
                                                                         ServiceJourneyRef(
                                                                             value='A specific journey must be specified',
                                                                             ref='netex:JOURNEY',
@@ -8066,14 +8060,12 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    line_ref=[
+                                                                    choice=[
                                                                         LineRef(
                                                                             value='',
                                                                             version='01',
                                                                             ref='tfc:TFC@Lines@Cluj_Napoca+Oradea'
                                                                         ),
-                                                                    ],
-                                                                    service_journey_ref=[
                                                                         ServiceJourneyRef(
                                                                             value='A specific journey must be specified',
                                                                             ref='netex:JOURNEY',
@@ -8107,7 +8099,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    line_ref=[
+                                                                    choice=[
                                                                         LineRef(
                                                                             value='',
                                                                             version='01',
@@ -8153,8 +8145,6 @@ obj = PublicationDelivery(
                                                                             version='01',
                                                                             ref='tfc:TFC@Lines@Rosiori+Costesti'
                                                                         ),
-                                                                    ],
-                                                                    service_journey_ref=[
                                                                         ServiceJourneyRef(
                                                                             value='A specific journey may be specified',
                                                                             ref='netex:JOURNEY',
@@ -21089,7 +21079,7 @@ obj = PublicationDelivery(
                                                             ]
                                                         ),
                                                         temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                            day_type_ref=[
+                                                            choice=[
                                                                 FareDayTypeRef(
                                                                     value='',
                                                                     version='01',
@@ -22181,54 +22171,35 @@ obj = PublicationDelivery(
                                                                                                         ]
                                                                                                     ),
                                                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                                                        class_of_use_ref=[
+                                                                                                        choice=[
                                                                                                             ClassOfUseRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='eura:second'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        fare_class=[
                                                                                                             FareClass(
                                                                                                                 value=FareClassEnumeration.SECOND_CLASS
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        service_facility_set_ref_or_facility_set_ref=[
                                                                                                             ServiceFacilitySetRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='tfc:SFS-cw_2nd_class_facilities'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_product_category_ref=[
                                                                                                             TypeOfProductCategoryRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='eura:interregional'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        train_number_ref=[
-                                                                                                            TrainNumberRef(
-                                                                                                                value='',
-                                                                                                                version='01',
-                                                                                                                ref='tfc:E425'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        type_of_tariff_ref=[
                                                                                                             TypeOfTariffRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='eura:Distance_kilometers'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        charging_moment_ref=[
-                                                                                                            ChargingMomentRef(
+                                                                                                            TrainNumberRef(
                                                                                                                 value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:prepaid'
+                                                                                                                version='01',
+                                                                                                                ref='tfc:E425'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_fare_product_ref=[
                                                                                                             TypeOfFareProductRef(
                                                                                                                 value='',
                                                                                                                 version='any',
@@ -22239,42 +22210,35 @@ obj = PublicationDelivery(
                                                                                                                 version='any',
                                                                                                                 ref='eura:standard_product@single_toc'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_travel_document_ref=[
-                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                            ChargingMomentRef(
                                                                                                                 value='',
-                                                                                                                version='01',
-                                                                                                                ref='eura:printed_ticket'
+                                                                                                                version='any',
+                                                                                                                ref='eura:prepaid'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                                             DistributionChannelRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='tfc:TFC@Common@self_service_ticket_machine'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        fulfilment_method_type=[
                                                                                                             [
                                                                                                                 FulfilmentMethodTypeEnumeration.TICKET_MACHINE,
                                                                                                             ],
-                                                                                                        ],
-                                                                                                        fulfilment_method_ref=[
                                                                                                             FulfilmentMethodRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='eura:collect_from_machine'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        payment_method=[
                                                                                                             PaymentMethodEnumeration.CASH,
-                                                                                                        ],
-                                                                                                        type_of_payment_method_ref=[
                                                                                                             TypeOfPaymentMethodRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='tfc:vodka_bottles',
                                                                                                                 version_ref='EXTERNAL'
+                                                                                                            ),
+                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                                value='',
+                                                                                                                version='01',
+                                                                                                                ref='eura:printed_ticket'
                                                                                                             ),
                                                                                                         ]
                                                                                                     ),
@@ -22345,116 +22309,84 @@ obj = PublicationDelivery(
                                                                                                         ref='tfc:TFC@Trip_single-SOP'
                                                                                                     ),
                                                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                                                        fare_class=[
+                                                                                                        choice=[
                                                                                                             FareClass(
                                                                                                                 value=FareClassEnumeration.SECOND_CLASS
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        train_number_ref=[
                                                                                                             TrainNumberRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='tfc:E425'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        transport_type_ref_or_vehicle_type_ref_or_train_ref=[
                                                                                                             TrainRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='tfc:Tr-rail_train_1'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        train_element_ref_or_trailing_element_type_ref_or_tractive_element_type_ref=[
-                                                                                                            TrailingElementTypeRef(
-                                                                                                                value='',
-                                                                                                                version='any',
-                                                                                                                ref='tco:TriET-S645'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        train_component_ref=[
                                                                                                             TrainComponentRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='tco:TC-rail_train_1-2'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        deck_plan_ref=[
+                                                                                                            TrailingElementTypeRef(
+                                                                                                                value='',
+                                                                                                                version='any',
+                                                                                                                ref='tco:TriET-S645'
+                                                                                                            ),
                                                                                                             DeckPlanRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='tfc:DP-cw_standard_coach'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        deck_ref=[
                                                                                                             DeckRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='rc:DK-cw_standard_coach_1'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        deck_space_ref=[
                                                                                                             PassengerSpaceRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='rc:PS-bfc_deck_1@seating_area'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        locatable_spot_ref=[
                                                                                                             PassengerSpotRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='rc:PSp-bfc_deck_1@seating_area@row_01_col_C'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        passenger_seat_ref=[
                                                                                                             PassengerSeatRef(
                                                                                                                 value='DEPRECATED Seat Reservation',
                                                                                                                 ref='tfc:1234',
                                                                                                                 version_ref='EXTERNAL'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        charging_moment_ref=[
-                                                                                                            ChargingMomentRef(
-                                                                                                                value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:prepaid'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        type_of_fare_product_ref=[
                                                                                                             TypeOfFareProductRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='eura:standard_product@single_toc'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_travel_document_ref=[
-                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                            ChargingMomentRef(
                                                                                                                 value='',
-                                                                                                                version='01',
-                                                                                                                ref='eura:printed_ticket'
+                                                                                                                version='any',
+                                                                                                                ref='eura:prepaid'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                                             DistributionChannelRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='tfc:TFC@Common@self_service_ticket_machine'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        fulfilment_method_type=[
                                                                                                             [
                                                                                                                 FulfilmentMethodTypeEnumeration.TICKET_MACHINE,
                                                                                                             ],
-                                                                                                        ],
-                                                                                                        fulfilment_method_ref=[
                                                                                                             FulfilmentMethodRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='eura:collect_from_machine'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        payment_method=[
                                                                                                             PaymentMethodEnumeration.CASH,
+                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                                value='',
+                                                                                                                version='01',
+                                                                                                                ref='eura:printed_ticket'
+                                                                                                            ),
                                                                                                         ]
                                                                                                     )
                                                                                                 ),
@@ -22724,38 +22656,23 @@ obj = PublicationDelivery(
                                                                                                         ]
                                                                                                     ),
                                                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                                                        directions=[
+                                                                                                        choice=[
                                                                                                             RelativeDirectionEnumeration.BOTH,
-                                                                                                        ],
-                                                                                                        class_of_use_ref=[
                                                                                                             ClassOfUseRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='eura:second'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_product_category_ref=[
                                                                                                             TypeOfProductCategoryRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='eura:interregional'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_tariff_ref=[
                                                                                                             TypeOfTariffRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='eura:Distance_kilometers'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        charging_moment_ref=[
-                                                                                                            ChargingMomentRef(
-                                                                                                                value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:prepaid'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        type_of_fare_product_ref=[
                                                                                                             TypeOfFareProductRef(
                                                                                                                 value='',
                                                                                                                 version='any',
@@ -22766,34 +22683,31 @@ obj = PublicationDelivery(
                                                                                                                 version='any',
                                                                                                                 ref='eura:standard_product@single_toc'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_travel_document_ref=[
-                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                            ChargingMomentRef(
                                                                                                                 value='',
-                                                                                                                version='01',
-                                                                                                                ref='eura:pass'
+                                                                                                                version='any',
+                                                                                                                ref='eura:prepaid'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                                             DistributionChannelRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='eura:at_counter'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        fulfilment_method_ref=[
                                                                                                             FulfilmentMethodRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='eura:collect_at_counter'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_payment_method_ref=[
                                                                                                             TypeOfPaymentMethodRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='tfc:vodka_bottles',
                                                                                                                 version_ref='EXTERNAL'
+                                                                                                            ),
+                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                                value='',
+                                                                                                                version='01',
+                                                                                                                ref='eura:pass'
                                                                                                             ),
                                                                                                         ]
                                                                                                     ),
@@ -23039,7 +22953,7 @@ obj = PublicationDelivery(
                                                                                                         ]
                                                                                                     ),
                                                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                                                        choice=[
                                                                                                             DistributionChannelRef(
                                                                                                                 value='',
                                                                                                                 version='01',
@@ -23139,42 +23053,17 @@ obj = PublicationDelivery(
                                                                                                         ]
                                                                                                     ),
                                                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                                                        class_of_use_ref=[
-                                                                                                            ClassOfUseRef(
-                                                                                                                value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:first'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        service_journey_ref=[
+                                                                                                        choice=[
                                                                                                             ServiceJourneyRef(
                                                                                                                 value='Specific journey for reservation',
                                                                                                                 ref='tfc:train-IR1571',
                                                                                                                 version_ref='TODO'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        train_number_ref=[
-                                                                                                            TrainNumberRef(
-                                                                                                                value='',
-                                                                                                                ref='tfc:IR1571',
-                                                                                                                version_ref='EXTERNAL'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        type_of_tariff_ref=[
-                                                                                                            TypeOfTariffRef(
+                                                                                                            ClassOfUseRef(
                                                                                                                 value='',
                                                                                                                 version='any',
-                                                                                                                ref='eura:Distance_kilometers'
+                                                                                                                ref='eura:first'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        charging_moment_ref=[
-                                                                                                            ChargingMomentRef(
-                                                                                                                value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:prepaid'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        type_of_fare_product_ref=[
                                                                                                             TypeOfFareProductRef(
                                                                                                                 value='',
                                                                                                                 version='any',
@@ -23185,27 +23074,36 @@ obj = PublicationDelivery(
                                                                                                                 version='any',
                                                                                                                 ref='eura:product_type@return_trip'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_travel_document_ref=[
-                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                            TypeOfTariffRef(
                                                                                                                 value='',
-                                                                                                                version='01',
-                                                                                                                ref='eura:printed_ticket'
+                                                                                                                version='any',
+                                                                                                                ref='eura:Distance_kilometers'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                                                            TrainNumberRef(
+                                                                                                                value='',
+                                                                                                                ref='tfc:IR1571',
+                                                                                                                version_ref='EXTERNAL'
+                                                                                                            ),
+                                                                                                            ChargingMomentRef(
+                                                                                                                value='',
+                                                                                                                version='any',
+                                                                                                                ref='eura:prepaid'
+                                                                                                            ),
                                                                                                             DistributionChannelRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='eura:at_counter'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_payment_method_ref=[
                                                                                                             TypeOfPaymentMethodRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='tfc:vodka_bottles',
                                                                                                                 version_ref='EXTERNAL'
+                                                                                                            ),
+                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                                value='',
+                                                                                                                version='01',
+                                                                                                                ref='eura:printed_ticket'
                                                                                                             ),
                                                                                                         ]
                                                                                                     )
@@ -23249,99 +23147,69 @@ obj = PublicationDelivery(
                                                                                                         ]
                                                                                                     ),
                                                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                                                        class_of_use_ref=[
-                                                                                                            ClassOfUseRef(
-                                                                                                                value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:first'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        fare_class=[
-                                                                                                            FareClass(
-                                                                                                                value=FareClassEnumeration.FIRST_CLASS
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        type_of_product_category_ref=[
-                                                                                                            TypeOfProductCategoryRef(
-                                                                                                                value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:interregional'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        service_journey_ref=[
+                                                                                                        choice=[
                                                                                                             ServiceJourneyRef(
                                                                                                                 value='Specific journey for reservation',
                                                                                                                 ref='tfc:train-IR1571',
                                                                                                                 version_ref='TODO'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        train_number_ref=[
-                                                                                                            TrainNumberRef(
+                                                                                                            ClassOfUseRef(
                                                                                                                 value='',
-                                                                                                                ref='tfc:IR1571',
-                                                                                                                version_ref='EXTERNAL'
+                                                                                                                version='any',
+                                                                                                                ref='eura:first'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        train_element_ref_or_trailing_element_type_ref_or_tractive_element_type_ref=[
-                                                                                                            TrailingElementTypeRef(
+                                                                                                            FareClass(
+                                                                                                                value=FareClassEnumeration.FIRST_CLASS
+                                                                                                            ),
+                                                                                                            TypeOfProductCategoryRef(
                                                                                                                 value='',
-                                                                                                                ref='tfc:Carriage@6',
-                                                                                                                version_ref='EXTERNAL'
+                                                                                                                version='any',
+                                                                                                                ref='eura:interregional'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        passenger_seat_ref=[
-                                                                                                            PassengerSeatRef(
-                                                                                                                value='Seat Reservation',
-                                                                                                                ref='tfc:23',
-                                                                                                                version_ref='EXTERNAL'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        type_of_tariff_ref=[
                                                                                                             TypeOfTariffRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='eura:supplement'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        charging_moment_type=[
+                                                                                                            TrainNumberRef(
+                                                                                                                value='',
+                                                                                                                ref='tfc:IR1571',
+                                                                                                                version_ref='EXTERNAL'
+                                                                                                            ),
+                                                                                                            TrailingElementTypeRef(
+                                                                                                                value='',
+                                                                                                                ref='tfc:Carriage@6',
+                                                                                                                version_ref='EXTERNAL'
+                                                                                                            ),
+                                                                                                            PassengerSeatRef(
+                                                                                                                value='Seat Reservation',
+                                                                                                                ref='tfc:23',
+                                                                                                                version_ref='EXTERNAL'
+                                                                                                            ),
                                                                                                             ChargingMomentEnumeration.BEFORE_TRAVEL,
-                                                                                                        ],
-                                                                                                        charging_moment_ref=[
                                                                                                             ChargingMomentRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='eura:prepaid'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        preassigned_fare_product_type=[
                                                                                                             PreassignedFareProductEnumeration.SINGLE_TRIP,
-                                                                                                        ],
-                                                                                                        type_of_travel_document_ref=[
-                                                                                                            TypeOfTravelDocumentRef(
-                                                                                                                value='',
-                                                                                                                version='01',
-                                                                                                                ref='eura:printed_ticket'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        distribution_channel_type=[
                                                                                                             DistributionChannelTypeEnumeration.AT_STOP,
-                                                                                                        ],
-                                                                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                                             DistributionChannelRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='eura:at_counter'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        payment_method=[
                                                                                                             PaymentMethodEnumeration.CASH,
-                                                                                                        ],
-                                                                                                        type_of_payment_method_ref=[
                                                                                                             TypeOfPaymentMethodRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='tfc:vodka_bottles',
                                                                                                                 version_ref='EXTERNAL'
+                                                                                                            ),
+                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                                value='',
+                                                                                                                version='01',
+                                                                                                                ref='eura:printed_ticket'
                                                                                                             ),
                                                                                                         ]
                                                                                                     )
@@ -23385,74 +23253,56 @@ obj = PublicationDelivery(
                                                                                                         ]
                                                                                                     ),
                                                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                                                        class_of_use_ref=[
-                                                                                                            ClassOfUseRef(
-                                                                                                                value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:first'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        type_of_product_category_ref=[
-                                                                                                            TypeOfProductCategoryRef(
-                                                                                                                value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:interregional'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        service_journey_ref=[
+                                                                                                        choice=[
                                                                                                             ServiceJourneyRef(
                                                                                                                 value='Specific journey for reservation',
                                                                                                                 ref='tfc:train-IR1571',
                                                                                                                 version_ref='TODO'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        train_number_ref=[
-                                                                                                            TrainNumberRef(
+                                                                                                            ClassOfUseRef(
                                                                                                                 value='',
-                                                                                                                ref='tfc:IR1571',
-                                                                                                                version_ref='EXTERNAL'
+                                                                                                                version='any',
+                                                                                                                ref='eura:first'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        train_element_ref_or_trailing_element_type_ref_or_tractive_element_type_ref=[
-                                                                                                            TrailingElementTypeRef(
+                                                                                                            TypeOfProductCategoryRef(
                                                                                                                 value='',
-                                                                                                                ref='tfc:Carriage@8',
-                                                                                                                version_ref='EXTERNAL'
+                                                                                                                version='any',
+                                                                                                                ref='eura:interregional'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        passenger_seat_ref=[
-                                                                                                            PassengerSeatRef(
-                                                                                                                value='Seat Reservation',
-                                                                                                                ref='tfc:24',
-                                                                                                                version_ref='EXTERNAL'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        type_of_tariff_ref=[
                                                                                                             TypeOfTariffRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='eura:supplement'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        charging_moment_ref=[
+                                                                                                            TrainNumberRef(
+                                                                                                                value='',
+                                                                                                                ref='tfc:IR1571',
+                                                                                                                version_ref='EXTERNAL'
+                                                                                                            ),
+                                                                                                            TrailingElementTypeRef(
+                                                                                                                value='',
+                                                                                                                ref='tfc:Carriage@8',
+                                                                                                                version_ref='EXTERNAL'
+                                                                                                            ),
+                                                                                                            PassengerSeatRef(
+                                                                                                                value='Seat Reservation',
+                                                                                                                ref='tfc:24',
+                                                                                                                version_ref='EXTERNAL'
+                                                                                                            ),
                                                                                                             ChargingMomentRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='eura:prepaid'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_travel_document_ref=[
-                                                                                                            TypeOfTravelDocumentRef(
-                                                                                                                value='',
-                                                                                                                version='01',
-                                                                                                                ref='eura:printed_ticket'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                                             DistributionChannelRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='eura:at_counter'
+                                                                                                            ),
+                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                                value='',
+                                                                                                                version='01',
+                                                                                                                ref='eura:printed_ticket'
                                                                                                             ),
                                                                                                         ]
                                                                                                     )
@@ -23542,49 +23392,32 @@ obj = PublicationDelivery(
                                                                                                         ]
                                                                                                     ),
                                                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                                                        class_of_use_ref=[
-                                                                                                            ClassOfUseRef(
-                                                                                                                value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:first'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        type_of_product_category_ref=[
-                                                                                                            TypeOfProductCategoryRef(
-                                                                                                                value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:interregional'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        service_journey_ref=[
+                                                                                                        choice=[
                                                                                                             ServiceJourneyRef(
                                                                                                                 value='Specific journey for reservation',
                                                                                                                 ref='tfc:train-IR1950',
                                                                                                                 version_ref='TODO'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        train_number_ref=[
-                                                                                                            TrainNumberRef(
+                                                                                                            ClassOfUseRef(
                                                                                                                 value='',
-                                                                                                                ref='tfc:train-IR1950',
-                                                                                                                version_ref='EXTERNAL'
+                                                                                                                version='any',
+                                                                                                                ref='eura:first'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_tariff_ref=[
+                                                                                                            TypeOfProductCategoryRef(
+                                                                                                                value='',
+                                                                                                                version='any',
+                                                                                                                ref='eura:interregional'
+                                                                                                            ),
                                                                                                             TypeOfTariffRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='eura:Distance_kilometers'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        charging_moment_ref=[
-                                                                                                            ChargingMomentRef(
+                                                                                                            TrainNumberRef(
                                                                                                                 value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:prepaid'
+                                                                                                                ref='tfc:train-IR1950',
+                                                                                                                version_ref='EXTERNAL'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_fare_product_ref=[
                                                                                                             TypeOfFareProductRef(
                                                                                                                 value='',
                                                                                                                 version='any',
@@ -23595,34 +23428,31 @@ obj = PublicationDelivery(
                                                                                                                 version='any',
                                                                                                                 ref='eura:standard_product@single_toc'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_travel_document_ref=[
-                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                            ChargingMomentRef(
                                                                                                                 value='',
-                                                                                                                version='01',
-                                                                                                                ref='eura:printed_ticket'
+                                                                                                                version='any',
+                                                                                                                ref='eura:prepaid'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                                             DistributionChannelRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='tfc:TFC@Common@self_service_ticket_machine'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        fulfilment_method_ref=[
                                                                                                             FulfilmentMethodRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='eura:collect_at_counter'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_payment_method_ref=[
                                                                                                             TypeOfPaymentMethodRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='tfc:vodka_bottles',
                                                                                                                 version_ref='EXTERNAL'
+                                                                                                            ),
+                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                                value='',
+                                                                                                                version='01',
+                                                                                                                ref='eura:printed_ticket'
                                                                                                             ),
                                                                                                         ]
                                                                                                     )
@@ -23666,67 +23496,51 @@ obj = PublicationDelivery(
                                                                                                         ]
                                                                                                     ),
                                                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                                                        class_of_use_ref=[
-                                                                                                            ClassOfUseRef(
-                                                                                                                value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:first'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        type_of_product_category_ref=[
-                                                                                                            TypeOfProductCategoryRef(
-                                                                                                                value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:interregional'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        service_journey_ref=[
+                                                                                                        choice=[
                                                                                                             ServiceJourneyRef(
                                                                                                                 value='Specific journey for reservation',
                                                                                                                 ref='tfc:train-IR1950',
                                                                                                                 version_ref='TODO'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        train_number_ref=[
-                                                                                                            TrainNumberRef(
+                                                                                                            ClassOfUseRef(
                                                                                                                 value='',
-                                                                                                                ref='tfc:train-IR1950',
-                                                                                                                version_ref='EXTERNAL'
+                                                                                                                version='any',
+                                                                                                                ref='eura:first'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        train_element_ref_or_trailing_element_type_ref_or_tractive_element_type_ref=[
-                                                                                                            TrailingElementTypeRef(
+                                                                                                            TypeOfProductCategoryRef(
                                                                                                                 value='',
-                                                                                                                ref='tfc:Carriage@9',
-                                                                                                                version_ref='EXTERNAL'
+                                                                                                                version='any',
+                                                                                                                ref='eura:interregional'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        passenger_seat_ref=[
-                                                                                                            PassengerSeatRef(
-                                                                                                                value='Seat Reservation',
-                                                                                                                ref='tfc:12',
-                                                                                                                version_ref='EXTERNAL'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        type_of_tariff_ref=[
                                                                                                             TypeOfTariffRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='eura:supplement'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_travel_document_ref=[
-                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                            TrainNumberRef(
                                                                                                                 value='',
-                                                                                                                version='01',
-                                                                                                                ref='eura:printed_ticket'
+                                                                                                                ref='tfc:train-IR1950',
+                                                                                                                version_ref='EXTERNAL'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                                                            TrailingElementTypeRef(
+                                                                                                                value='',
+                                                                                                                ref='tfc:Carriage@9',
+                                                                                                                version_ref='EXTERNAL'
+                                                                                                            ),
+                                                                                                            PassengerSeatRef(
+                                                                                                                value='Seat Reservation',
+                                                                                                                ref='tfc:12',
+                                                                                                                version_ref='EXTERNAL'
+                                                                                                            ),
                                                                                                             DistributionChannelRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='eura:at_counter'
+                                                                                                            ),
+                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                                value='',
+                                                                                                                version='01',
+                                                                                                                ref='eura:printed_ticket'
                                                                                                             ),
                                                                                                         ]
                                                                                                     )
@@ -23770,67 +23584,51 @@ obj = PublicationDelivery(
                                                                                                         ]
                                                                                                     ),
                                                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                                                        class_of_use_ref=[
-                                                                                                            ClassOfUseRef(
-                                                                                                                value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:first'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        type_of_product_category_ref=[
-                                                                                                            TypeOfProductCategoryRef(
-                                                                                                                value='',
-                                                                                                                version='any',
-                                                                                                                ref='eura:interregional'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        dated_vehicle_journey_ref=[
+                                                                                                        choice=[
                                                                                                             DatedVehicleJourneyRef(
                                                                                                                 value='Specific journey for reservation',
                                                                                                                 ref='tfc:train-IR1950',
                                                                                                                 version_ref='External'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        train_number_ref=[
-                                                                                                            TrainNumberRef(
+                                                                                                            ClassOfUseRef(
                                                                                                                 value='',
-                                                                                                                ref='tfc:train-IR1950',
-                                                                                                                version_ref='EXTERNAL'
+                                                                                                                version='any',
+                                                                                                                ref='eura:first'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        train_element_ref_or_trailing_element_type_ref_or_tractive_element_type_ref=[
-                                                                                                            TrailingElementTypeRef(
+                                                                                                            TypeOfProductCategoryRef(
                                                                                                                 value='',
-                                                                                                                ref='tfc:Carriage@9',
-                                                                                                                version_ref='EXTERNAL'
+                                                                                                                version='any',
+                                                                                                                ref='eura:interregional'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        passenger_seat_ref=[
-                                                                                                            PassengerSeatRef(
-                                                                                                                value='Seat Reservation',
-                                                                                                                ref='tfc:12',
-                                                                                                                version_ref='EXTERNAL'
-                                                                                                            ),
-                                                                                                        ],
-                                                                                                        type_of_tariff_ref=[
                                                                                                             TypeOfTariffRef(
                                                                                                                 value='',
                                                                                                                 version='any',
                                                                                                                 ref='eura:supplement'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        type_of_travel_document_ref=[
-                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                            TrainNumberRef(
                                                                                                                 value='',
-                                                                                                                version='01',
-                                                                                                                ref='eura:printed_ticket'
+                                                                                                                ref='tfc:train-IR1950',
+                                                                                                                version_ref='EXTERNAL'
                                                                                                             ),
-                                                                                                        ],
-                                                                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                                                            TrailingElementTypeRef(
+                                                                                                                value='',
+                                                                                                                ref='tfc:Carriage@9',
+                                                                                                                version_ref='EXTERNAL'
+                                                                                                            ),
+                                                                                                            PassengerSeatRef(
+                                                                                                                value='Seat Reservation',
+                                                                                                                ref='tfc:12',
+                                                                                                                version_ref='EXTERNAL'
+                                                                                                            ),
                                                                                                             DistributionChannelRef(
                                                                                                                 value='',
                                                                                                                 version='01',
                                                                                                                 ref='eura:at_counter'
+                                                                                                            ),
+                                                                                                            TypeOfTravelDocumentRef(
+                                                                                                                value='',
+                                                                                                                version='01',
+                                                                                                                ref='eura:printed_ticket'
                                                                                                             ),
                                                                                                         ]
                                                                                                     )
@@ -24013,36 +23811,24 @@ obj = PublicationDelivery(
                                                                             version='any',
                                                                             ref='uic:3181'
                                                                         ),
-                                                                    ],
-                                                                    charging_moment_type=[
-                                                                        ChargingMomentEnumeration.BEFORE_TRAVEL,
-                                                                    ],
-                                                                    type_of_fare_product_ref=[
                                                                         TypeOfFareProductRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='eura:product_type@single_trip'
                                                                         ),
-                                                                    ],
-                                                                    type_of_travel_document_ref=[
-                                                                        TypeOfTravelDocumentRef(
-                                                                            value='',
-                                                                            version='01',
-                                                                            ref='eura:printed_ticket'
-                                                                        ),
-                                                                    ],
-                                                                    distribution_channel_type=[
+                                                                        ChargingMomentEnumeration.BEFORE_TRAVEL,
+                                                                        PaymentMethodEnumeration.CASH,
                                                                         DistributionChannelTypeEnumeration.AT_STOP,
-                                                                    ],
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='01',
                                                                             ref='tfc:TFC@Common@self_service_ticket_machine'
                                                                         ),
-                                                                    ],
-                                                                    payment_method=[
-                                                                        PaymentMethodEnumeration.CASH,
+                                                                        TypeOfTravelDocumentRef(
+                                                                            value='',
+                                                                            version='01',
+                                                                            ref='eura:printed_ticket'
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -24095,49 +23881,37 @@ obj = PublicationDelivery(
                                                                     ref='tfc:dme_50342+10108'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    train_number_ref=[
+                                                                    choice=[
                                                                         TrainNumberRef(
                                                                             value='',
                                                                             version='01',
                                                                             ref='tfc:E425'
                                                                         ),
-                                                                    ],
-                                                                    train_element_ref_or_trailing_element_type_ref_or_tractive_element_type_ref=[
                                                                         TrailingElementTypeRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='tco:TriET-S645'
                                                                         ),
-                                                                    ],
-                                                                    deck_plan_ref=[
                                                                         DeckPlanRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='tfc:DP-cw_standard_coach'
                                                                         ),
-                                                                    ],
-                                                                    deck_ref=[
                                                                         DeckRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='rc:DK-cw_standard_coach_1'
                                                                         ),
-                                                                    ],
-                                                                    deck_space_ref=[
                                                                         PassengerSpaceRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='rc:PS-bfc_deck_1@seating_area'
                                                                         ),
-                                                                    ],
-                                                                    locatable_spot_ref=[
                                                                         PassengerSpotRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='rc:PSp-bfc_deck_1@seating_area@row_01_col_C'
                                                                         ),
-                                                                    ],
-                                                                    passenger_seat_ref=[
                                                                         PassengerSeatRef(
                                                                             value='',
                                                                             ref='tfc:1234',

@@ -2115,12 +2115,10 @@ obj = PublicationDelivery(
                                                                                 order=1,
                                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                                    vehicle_modes_or_transport_modes=[
+                                                                                    choice=[
                                                                                         [
                                                                                             AllModesEnumeration.METRO,
                                                                                         ],
-                                                                                    ],
-                                                                                    choice=[
                                                                                         AuthorityRef(
                                                                                             value='',
                                                                                             version='any',
@@ -2145,19 +2143,15 @@ obj = PublicationDelivery(
                                                                                 order=2,
                                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                                    vehicle_modes_or_transport_modes=[
+                                                                                    choice=[
                                                                                         [
                                                                                             AllModesEnumeration.RAIL,
                                                                                         ],
-                                                                                    ],
-                                                                                    transport_submode=[
                                                                                         TransportSubmode(
                                                                                             choice=RailSubmode(
                                                                                                 value=RailSubmodeEnumeration.LOCAL
                                                                                             )
                                                                                         ),
-                                                                                    ],
-                                                                                    choice=[
                                                                                         AuthorityRef(
                                                                                             value='',
                                                                                             version='any',
@@ -2168,8 +2162,6 @@ obj = PublicationDelivery(
                                                                                             ref='idfm:RATP',
                                                                                             version_ref='EXTERNAL'
                                                                                         ),
-                                                                                    ],
-                                                                                    tariff_zone_ref=[
                                                                                         TariffZoneRef(
                                                                                             value='',
                                                                                             version='any',
@@ -2231,13 +2223,11 @@ obj = PublicationDelivery(
                                                                         ]
                                                                     ),
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        vehicle_modes_or_transport_modes=[
+                                                                        choice=[
                                                                             [
                                                                                 AllModesEnumeration.BUS,
                                                                                 AllModesEnumeration.TRAM,
                                                                             ],
-                                                                        ],
-                                                                        choice=[
                                                                             AuthorityRef(
                                                                                 value='',
                                                                                 version='any',
@@ -2263,19 +2253,7 @@ obj = PublicationDelivery(
                                                                                 order=1,
                                                                                 is_allowed=False,
                                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                                    group_of_lines_ref=[
-                                                                                        GroupOfLinesRef(
-                                                                                            value='',
-                                                                                            version='any',
-                                                                                            ref='idfm:express_tram'
-                                                                                        ),
-                                                                                        NetworkRef(
-                                                                                            value='Different rules apply',
-                                                                                            version='any',
-                                                                                            ref='tsln:noctilien'
-                                                                                        ),
-                                                                                    ],
-                                                                                    line_ref=[
+                                                                                    choice=[
                                                                                         LineRef(
                                                                                             value='',
                                                                                             version='any',
@@ -2285,6 +2263,16 @@ obj = PublicationDelivery(
                                                                                             value='',
                                                                                             version='any',
                                                                                             ref='idfm:roissy_bus'
+                                                                                        ),
+                                                                                        GroupOfLinesRef(
+                                                                                            value='',
+                                                                                            version='any',
+                                                                                            ref='idfm:express_tram'
+                                                                                        ),
+                                                                                        NetworkRef(
+                                                                                            value='Different rules apply',
+                                                                                            version='any',
+                                                                                            ref='tsln:noctilien'
                                                                                         ),
                                                                                     ]
                                                                                 )
@@ -2320,23 +2308,19 @@ obj = PublicationDelivery(
                                                                         ]
                                                                     ),
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        vehicle_modes_or_transport_modes=[
-                                                                            [
-                                                                                AllModesEnumeration.FUNICULAR,
-                                                                            ],
-                                                                        ],
                                                                         choice=[
-                                                                            AuthorityRef(
-                                                                                value='',
-                                                                                version='any',
-                                                                                ref='idfm:IDFM'
-                                                                            ),
-                                                                        ],
-                                                                        line_ref=[
                                                                             LineRef(
                                                                                 value='',
                                                                                 version='any',
                                                                                 ref='idfm:funi_de_Montmartre'
+                                                                            ),
+                                                                            [
+                                                                                AllModesEnumeration.FUNICULAR,
+                                                                            ],
+                                                                            AuthorityRef(
+                                                                                value='',
+                                                                                version='any',
+                                                                                ref='idfm:IDFM'
                                                                             ),
                                                                         ]
                                                                     )
@@ -2847,7 +2831,7 @@ obj = PublicationDelivery(
                                                             ]
                                                         ),
                                                         temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                            validity_condition_ref=[
+                                                            choice=[
                                                                 AvailabilityConditionRef(
                                                                     value='',
                                                                     version='any',
@@ -2856,26 +2840,20 @@ obj = PublicationDelivery(
                                                             ]
                                                         ),
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllModesEnumeration.BUS,
                                                                 ],
-                                                            ],
-                                                            transport_submode=[
                                                                 TransportSubmode(
                                                                     choice=BusSubmode(
                                                                         value=BusSubmodeEnumeration.NIGHT_BUS
                                                                     )
                                                                 ),
-                                                            ],
-                                                            choice=[
                                                                 OperatorRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='tsln:Noctilien'
                                                                 ),
-                                                            ],
-                                                            group_of_lines_ref=[
                                                                 NetworkRef(
                                                                     value='',
                                                                     version='any',
@@ -2914,7 +2892,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         order=1,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            group_of_lines_ref=[
+                                                            choice=[
                                                                 GroupOfLinesRef(
                                                                     value='',
                                                                     version='any',
@@ -2957,7 +2935,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         order=1,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            group_of_lines_ref=[
+                                                            choice=[
                                                                 GroupOfLinesRef(
                                                                     value='',
                                                                     version='any',
@@ -2996,26 +2974,20 @@ obj = PublicationDelivery(
                                                             version_ref='efp:v1.0'
                                                         ),
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllModesEnumeration.BUS,
                                                                 ],
-                                                            ],
-                                                            transport_submode=[
                                                                 TransportSubmode(
                                                                     choice=BusSubmode(
                                                                         value=BusSubmodeEnumeration.NIGHT_BUS
                                                                     )
                                                                 ),
-                                                            ],
-                                                            choice=[
                                                                 OperatorRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='tsln:Noctilien'
                                                                 ),
-                                                            ],
-                                                            group_of_lines_ref=[
                                                                 GroupOfLinesRef(
                                                                     value='',
                                                                     version='any',
@@ -3477,7 +3449,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 order=1,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllModesEnumeration.METRO,
                                                                             AllModesEnumeration.RAIL,
@@ -3500,7 +3472,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 order=2,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllModesEnumeration.BUS,
                                                                             AllModesEnumeration.TRAM,
@@ -3659,7 +3631,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllModesEnumeration.BUS,
                                                                 AllModesEnumeration.TRAM,

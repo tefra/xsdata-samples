@@ -23333,12 +23333,10 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllPublicTransportModesEnumeration.BUS,
                                                                 ],
-                                                            ],
-                                                            group_of_operators_ref=[
                                                                 GroupOfOperatorsRef(
                                                                     value='',
                                                                     version='1.0',
@@ -23376,12 +23374,10 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllPublicTransportModesEnumeration.BUS,
                                                                 ],
-                                                            ],
-                                                            group_of_operators_ref=[
                                                                 GroupOfOperatorsRef(
                                                                     value='',
                                                                     version='1.0',
@@ -23419,12 +23415,10 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllPublicTransportModesEnumeration.RAIL,
                                                                 ],
-                                                            ],
-                                                            group_of_operators_ref=[
                                                                 GroupOfOperatorsRef(
                                                                     value='',
                                                                     version='1.0',
@@ -23463,7 +23457,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_zone_ref=[
+                                                            choice=[
                                                                 FareZoneRef(
                                                                     value='',
                                                                     version='1.0',
@@ -23538,14 +23532,12 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        line_ref=[
+                                                                        choice=[
                                                                             LineRef(
                                                                                 value='',
                                                                                 version='1.0',
                                                                                 ref='fsyo:271'
                                                                             ),
-                                                                        ],
-                                                                        fare_section_ref=[
                                                                             FareSectionRef(
                                                                                 value='',
                                                                                 version='1.0',
@@ -23574,14 +23566,12 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        line_ref=[
+                                                                        choice=[
                                                                             LineRef(
                                                                                 value='',
                                                                                 version='1.0',
                                                                                 ref='fsyo:272'
                                                                             ),
-                                                                        ],
-                                                                        fare_section_ref=[
                                                                             FareSectionRef(
                                                                                 value='',
                                                                                 version='1.0',
@@ -23894,7 +23884,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                            choice=[
                                                                 GroupOfDistributionChannelsRef(
                                                                     value='',
                                                                     version='1.0',
@@ -23932,7 +23922,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                            choice=[
                                                                 GroupOfDistributionChannelsRef(
                                                                     value='',
                                                                     version='1.0',
@@ -24762,18 +24752,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@Sheffield'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus'
                                                             ),
                                                         ]
                                                     )
@@ -24825,18 +24813,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@Sheffield'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus'
                                                             ),
                                                         ]
                                                     )
@@ -24888,18 +24874,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@Sheffield'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus'
                                                             ),
                                                         ]
                                                     )
@@ -24951,18 +24935,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus_tram'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@Sheffield'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus_tram'
                                                             ),
                                                         ]
                                                     )
@@ -25014,18 +24996,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus_tram'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@Sheffield'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus_tram'
                                                             ),
                                                         ]
                                                     )
@@ -25077,18 +25057,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus_tram'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@Sheffield'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus_tram'
                                                             ),
                                                         ]
                                                     )
@@ -25140,18 +25118,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@Barnsley'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus'
                                                             ),
                                                         ]
                                                     )
@@ -25203,18 +25179,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@Barnsley'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus'
                                                             ),
                                                         ]
                                                     )
@@ -25266,18 +25240,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@Barnsley'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus'
                                                             ),
                                                         ]
                                                     )
@@ -25329,18 +25301,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@Doncaster'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus'
                                                             ),
                                                         ]
                                                     )
@@ -25392,18 +25362,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@Doncaster'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus'
                                                             ),
                                                         ]
                                                     )
@@ -25455,18 +25423,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@Doncaster'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus'
                                                             ),
                                                         ]
                                                     )
@@ -25518,18 +25484,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@Rotherham'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus'
                                                             ),
                                                         ]
                                                     )
@@ -25581,18 +25545,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@Rotherham'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus'
                                                             ),
                                                         ]
                                                     )
@@ -25644,18 +25606,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@Rotherham'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus'
                                                             ),
                                                         ]
                                                     )
@@ -25707,18 +25667,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus_tram'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@South_Yorkshire'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus_tram'
                                                             ),
                                                         ]
                                                     )
@@ -25770,18 +25728,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus_tram'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@South_Yorkshire'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus_tram'
                                                             ),
                                                         ]
                                                     )
@@ -25833,18 +25789,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus_tram'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@South_Yorkshire'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus_tram'
                                                             ),
                                                         ]
                                                     )
@@ -25896,18 +25850,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@all'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@South_Yorkshire'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@all'
                                                             ),
                                                         ]
                                                     )
@@ -25959,18 +25911,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@all'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@South_Yorkshire'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@all'
                                                             ),
                                                         ]
                                                     )
@@ -26022,18 +25972,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@all'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@South_Yorkshire'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@all'
                                                             ),
                                                         ]
                                                     )
@@ -26094,18 +26042,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus_tram'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@South_Yorkshire'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus_tram'
                                                             ),
                                                         ]
                                                     )
@@ -26175,18 +26121,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus_tram'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@South_Yorkshire'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus_tram'
                                                             ),
                                                         ]
                                                     )
@@ -26256,18 +26200,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@bus_tram'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@South_Yorkshire'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@bus_tram'
                                                             ),
                                                         ]
                                                     )
@@ -26328,18 +26270,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@all'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@South_Yorkshire'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@all'
                                                             ),
                                                         ]
                                                     )
@@ -26400,18 +26340,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@all'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@South_Yorkshire'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@all'
                                                             ),
                                                         ]
                                                     )
@@ -26481,18 +26419,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
-                                                            GroupOfOperatorsRef(
-                                                                value='',
-                                                                version='1.0',
-                                                                ref='operators@all'
-                                                            ),
-                                                        ],
-                                                        fare_zone_ref=[
+                                                        choice=[
                                                             FareZoneRef(
                                                                 value='',
                                                                 version='1.0',
                                                                 ref='Pass@TravelMaster@South_Yorkshire'
+                                                            ),
+                                                            GroupOfOperatorsRef(
+                                                                value='',
+                                                                version='1.0',
+                                                                ref='operators@all'
                                                             ),
                                                         ]
                                                     )
@@ -26754,7 +26690,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='fxc:v1.0',
@@ -26783,7 +26719,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         GroupOfDistributionChannelsRef(
                                                                             value='',
                                                                             ref='off_vehicle',
@@ -26999,7 +26935,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='fxc:v1.0',
@@ -27193,7 +27129,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='fxc:v1.0',
@@ -27222,7 +27158,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             ref='op:payzone',
@@ -27251,7 +27187,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='fxc:v1.0',

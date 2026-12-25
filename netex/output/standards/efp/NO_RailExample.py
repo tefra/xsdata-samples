@@ -688,7 +688,7 @@ obj = PublicationDelivery(
                                                                             id='2',
                                                                             is_allowed=False,
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                line_ref=[
+                                                                                choice=[
                                                                                     LineRef(
                                                                                         value='',
                                                                                         ref='NSB:Line:52'
@@ -726,7 +726,7 @@ obj = PublicationDelivery(
                                                                         GenericParameterAssignmentInContext(
                                                                             id='4',
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                line_ref=[
+                                                                                choice=[
                                                                                     LineRef(
                                                                                         value='',
                                                                                         ref='VYX:Line:125'
@@ -904,7 +904,7 @@ obj = PublicationDelivery(
                                                                 version='VYG:Version:FP-d1b00769-c496-47cf-8222-4e0b3421bd59',
                                                                 order=2,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    fare_class=[
+                                                                    choice=[
                                                                         FareClass(
                                                                             value=FareClassEnumeration.STANDARD_CLASS
                                                                         ),
@@ -1929,7 +1929,7 @@ obj = PublicationDelivery(
                                                     version='1.0',
                                                     order=3,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        line_ref=[
+                                                        choice=[
                                                             LineRef(
                                                                 value='',
                                                                 ref='NSB:Line:R10'

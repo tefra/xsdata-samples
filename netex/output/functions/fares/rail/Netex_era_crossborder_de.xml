@@ -2958,8 +2958,8 @@ An overview of the validity of EURO-NEISSE tickets can be found here. Further in
                           <validityParameters>
                             <FareSectionRef version="01" ref="tlx:Trilex@Dresden-to-Goerlitz"/>
                             <ClassOfUseRef version="any" ref="eura:second"/>
-                            <TypeOfTravelDocumentRef version="01" ref="eura:printed_ticket"/>
                             <DistributionChannelRef version="01" ref="eura:self_service_ticket_machine"/>
+                            <TypeOfTravelDocumentRef version="01" ref="eura:printed_ticket"/>
                           </validityParameters>
                         </SpecificParameterAssignment>
                       </specificParameterAssignments>
