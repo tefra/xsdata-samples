@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:siri="http://www.siri.org.uk/siri" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:core="http://www.govtalk.gov.uk/core" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ifopt="http://www.ifopt.org.uk/ifopt" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2016-05-30T12:00:00Z</PublicationTimestamp>
+  <ParticipantRef>RUT</ParticipantRef>
+  <Description>Generell PublicationDelivery</Description>
+  <dataObjects>
+    <CompositeFrame id="NSR:CompositeFrame:NUMBER" created="2016-05-30T12:00:00Z" version="any">
+      <validityConditions>
+        <AvailabilityCondition id="NSR:AvailabilityCondition:NUMBER" version="any"/>
+      </validityConditions>
+      <codespaces>
+        <Codespace id="nsr_data">
+          <Xmlns>NSR</Xmlns>
+          <XmlnsUrl>http://www.rutebanken.no/nasjonltstoppestedsregister</XmlnsUrl>
+        </Codespace>
+      </codespaces>
+      <frames>
+        <ResourceFrame id="NSR:ResourceFrame:NUMBER" version="any">
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="nsr_data"/>
+            <DefaultLocale>
+              <TimeZone>CET</TimeZone>
+              <SummerTimeZone>CEST</SummerTimeZone>
+              <DefaultLanguage>no</DefaultLanguage>
+            </DefaultLocale>
+            <DefaultLocationSystem>EPSG:4326</DefaultLocationSystem>
+          </FrameDefaults>
+          <organisations>
+            <Authority id="NSR:Authority" version="any">
+              <CompanyNumber>NUMBER</CompanyNumber>
+              <Name>Nasjonalt stoppestedsregister</Name>
+              <LegalName>RUTEBANKEN AS</LegalName>
+              <ContactDetails>
+                <Url>http://www.nasjonalreiseplanlegger.com/</Url>
+              </ContactDetails>
+              <OrganisationType>authority</OrganisationType>
+            </Authority>
+          </organisations>
+        </ResourceFrame>
+        <SiteFrame id="NSR:SiteFrame" version="any">
+          <stopPlaces>
+            <StopPlace id="NSR:StopPlace:NUMBER" version="any">
+              <Name>Navn</Name>
+              <quays>
+                <Quay id="NSR:Quay:NUMBER" version="any"/>
+              </quays>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="NSR:ServiceFrame" version="any">
+          <Network id="NSR:Network:NUMBER" version="any"/>
+          <routePoints>
+            <RoutePoint id="NSR:RoutePoint:NUMBER" version="any">
+              <projections>
+                <PointProjection id="NSR:PointProjection:NUMBER" version="any"/>
+              </projections>
+            </RoutePoint>
+          </routePoints>
+          <routes>
+            <Route id="NSR:Route:NUMBER" version="any">
+              <Name>NAME</Name>
+              <LineRef ref="NSR:Line:NUMBER"/>
+              <DirectionType>outbound</DirectionType>
+              <pointsInSequence>
+                <PointOnRoute id="NSR:PointOnRoute:NUMBER-1" version="any" order="1">
+                  <RoutePointRef version="any" ref="NSR:RoutePoint:NUMBER"/>
+                </PointOnRoute>
+                <PointOnRoute id="NSR:PointOnRoute:NUMBER-2" version="any" order="2">
+                  <RoutePointRef version="any" ref="NSR:RoutePoint:NUMBER"/>
+                </PointOnRoute>
+              </pointsInSequence>
+            </Route>
+          </routes>
+          <lines>
+            <Line id="NSR:Line:NUMBER" version="any">
+              <Name>LINJENAVN</Name>
+              <PublicCode>LINJENUMMER/KODE</PublicCode>
+              <OperatorRef ref="NSR:Authority"/>
+            </Line>
+          </lines>
+          <destinationDisplays>
+            <DestinationDisplay id="NSR:DestinationDisplay:NAME" version="any"/>
+          </destinationDisplays>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="NSR:ScheduledStopPoint:NUMBER" version="any"/>
+          </scheduledStopPoints>
+          <stopAssignments>
+            <PassengerStopAssignment id="NSR:PassengerStopAssignment:NUMBER" version="any" order="1">
+              <ScheduledStopPointRef version="any" ref="NSR:ScheduledStopPoint:NUMBER"/>
+              <StopPlaceRef version="any" ref="NSR:StopPlace:NUMBER"/>
+              <QuayRef version="any" ref="NSR:Quay:NUMBER"/>
+            </PassengerStopAssignment>
+          </stopAssignments>
+          <journeyPatterns>
+            <JourneyPattern id="NRH:JourneyPattern:NUMBER" version="any"/>
+          </journeyPatterns>
+        </ServiceFrame>
+        <ServiceCalendarFrame id="NRH:ServiceCalendarFrame" version="any">
+          <ServiceCalendar id="RUT:ServiceCalendar:NUMBER" version="any"/>
+          <dayTypes>
+            <DayType id="NSR:DayType:NAME" version="any"/>
+          </dayTypes>
+        </ServiceCalendarFrame>
+        <TimetableFrame id="NSR:TimetableFrame:NUMBER" version="any">
+          <vehicleJourneys>
+            <ServiceJourney id="NRH:ServiceJourney:NUMBER" version="any">
+              <dayTypes>
+                <DayTypeRef ref="NRH:JourneyPattern:NUMBER"/>
+              </dayTypes>
+              <JourneyPatternRef ref="NRH:JourneyPattern:NUMBER"/>
+            </ServiceJourney>
+          </vehicleJourneys>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

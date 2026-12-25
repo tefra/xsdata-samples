@@ -1,0 +1,937 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri" version="1.1">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2017-01-01T00:00:00Z</RequestTimestamp>
+    <Description>Request for  NaPTan  data  are </Description>
+    <topics>
+      <NetworkFrameTopic>
+        <Current/>
+        <TypeOfFrameRef ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP_OFFER:EIRE_NP" versionRef="any"/>
+        <NetworkFilterByValue>
+          <objectReferences>
+            <TransportAdministrativeZoneRef ref="nptgAdminArea:700"/>
+            <TransportAdministrativeZoneRef ref="nptgAdminArea:086"/>
+            <TransportAdministrativeZoneRef ref="nptgAdminArea:110"/>
+          </objectReferences>
+          <NetworkRef ref="NAPTAN" versionRef="napt:v2.4"/>
+        </NetworkFilterByValue>
+      </NetworkFrameTopic>
+    </topics>
+  </PublicationRequest>
+  <dataObjects>
+    <CompositeFrame id="epd:IE:NTA:CompositeFrame_IE_PI_STOP_OFFER:NAPTAN-700+086+110:napt" dataSourceRef="napt:NTA" version="1" responsibilitySetRef="napt:stop_data">
+      <Name>Sample extract of NaPTAn data encoded a in NeTEx</Name>
+      <TypeOfFrameRef version="eix:v1.0" ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP_OFFER:EIRE_NP"/>
+      <codespaces>
+        <CodespaceRef ref="eix_metadata"/>
+        <CodespaceRef ref="epd_data"/>
+        <CodespaceRef ref="napt_metadata"/>
+        <CodespaceRef ref="nptg_metadata"/>
+        <CodespaceRef ref="naptStop_data"/>
+      </codespaces>
+      <frames>
+        <SiteFrame id="epd:IE:NTA:SiteFr     ame_IE_PI_STOP:NAPTAN-700:napt" dataSourceRef="napt:NTA" version="9.6" responsibilitySetRef="nptgAdminArea:700">
+          <Name>Sample Stop and Stop Area data encoded NeTEx - Area 700</Name>
+          <TypeOfFrameRef version="eix:v1.0" ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP:EIRE_NP"/>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="naptStop_data"/>
+            <DefaultDataSourceRef version="napt:v2.4" ref="napt:NTA"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:700" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <stopPlaces>
+            <StopPlace id="naptStopArea:852G000052" created="2016-02-07T00:00:00" changed="2016-08-18T11:08:06" version="18" responsibilitySetRef="nptgAdminArea:852">
+              <Name lang="en">Belcoo</Name>
+              <ShortName lang="en">Belcoo</ShortName>
+              <types>
+                <TypeOfZoneRef version="napt:v2.1" ref="napt:StopAreaType@GPBS"/>
+              </types>
+              <Centroid>
+                <Location>
+                  <Longitude>-7.871715806</Longitude>
+                  <Latitude>54.29618952</Latitude>
+                  <gml:pos srsName="ITM">608351.0 838610.0</gml:pos>
+                </Location>
+              </Centroid>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:7000B6310001" version="11">
+                  <Name lang="en">Belcoo</Name>
+                  <ShortName lang="en">Belcoo</ShortName>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-7.87179252976785</Longitude>
+                      <Latitude>54.296216555426</Latitude>
+                      <gml:pos srsName="ITM">608346.0 838613.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <placeTypes>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@BCT"/>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@MKD"/>
+                  </placeTypes>
+                  <alternativeNames>
+                    <AlternativeName id="naptStop:260010966" created="2019-12-20T12:48:19.283573600+01:00" changed="2019-12-20T12:48:19.283573600+01:00" version="11">
+                      <Name lang="ga">Béal Cú</Name>
+                    </AlternativeName>
+                  </alternativeNames>
+                  <TransportMode>bus</TransportMode>
+                  <PublicCode>631001</PublicCode>
+                  <QuayType>busStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:700000009127-GBPS" created="2016-02-07T00:00:00" changed="2016-02-07T06:28:16" version="0" responsibilitySetRef="nptgAdminArea:700">
+              <Name lang="en">Dungannon</Name>
+              <types>
+                <TypeOfZoneRef version="napt:v2.1" ref="napt:StopAreaType@GPBS"/>
+              </types>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:700000009127" created="2016-02-07T00:00:00" changed="2016-02-07T06:28:16" version="0" responsibilitySetRef="nptgAdminArea:700">
+                  <Name lang="en">Dungannon</Name>
+                  <ShortName lang="en">Dungannon</ShortName>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-6.77414204945787</Longitude>
+                      <Latitude>-6.77414204945787</Latitude>
+                      <gml:pos srsName="ITM">679402.0 862088.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <placeTypes>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@BCT"/>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@MKD"/>
+                  </placeTypes>
+                  <alternativeNames>
+                    <AlternativeName id="naptStop:700000009127" created="2016-02-07T00:00:00" changed="2016-02-07T06:28:16" version="11">
+                      <Name lang="ga">Dún Geanain</Name>
+                    </AlternativeName>
+                  </alternativeNames>
+                  <TransportMode>bus</TransportMode>
+                  <QuayType>busStop</QuayType>
+                </Quay>
+                <Quay id="naptStop:700000009239" created="2016-02-07T00:00:00" changed="2017-03-14T16:36:41" version="14" responsibilitySetRef="nptgAdminArea:700">
+                  <Name lang="en">Dungannon</Name>
+                  <ShortName lang="en">Dungannon</ShortName>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-6.77414204945787</Longitude>
+                      <Latitude>54.5010015533382</Latitude>
+                      <gml:pos srsName="ITM">679402.0 862088.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <placeTypes>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@BCT"/>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@CUS"/>
+                  </placeTypes>
+                  <alternativeNames>
+                    <AlternativeName id="naptStop:700000009239" created="2016-02-07T00:00:00" changed="2016-02-07T06:28:16" version="11">
+                      <Name lang="ga">Dún Geanain</Name>
+                    </AlternativeName>
+                  </alternativeNames>
+                  <TransportMode>bus</TransportMode>
+                  <QuayType>busStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="epd:IE:NTA:ServiceFrame_IE_PI_STOP:NAPTAN-700:napt" dataSourceRef="napt:NTA" version="9.6" responsibilitySetRef="nptgAdminArea:700">
+          <Name>Sample Stop and Stop Area data encoded NeTEx - Area 700</Name>
+          <TypeOfFrameRef version="eix:v1.0" ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP:EIRE_NP"/>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="naptStop_data"/>
+            <DefaultDataSourceRef version="napt:v2.4" ref="napt:NTA"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:700" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="naptStop:7000B6310001" created="2106-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:700">
+              <alternativeTexts>
+                <AlternativeText id="naptStop:7000B6310001" created="2106-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11">
+                  <Text lang="ga">Béal Cú</Text>
+                </AlternativeText>
+              </alternativeTexts>
+              <Name lang="en">Belcoo</Name>
+              <Location>
+                <Longitude>-7.87179252976785</Longitude>
+                <Latitude>54.296216555426</Latitude>
+                <gml:pos srsName="ITM">608346.0 838613.0</gml:pos>
+              </Location>
+              <stopAreas>
+                <StopAreaRef version="18" ref="naptStopArea:852G000052"/>
+              </stopAreas>
+              <ShortName lang="en">Belcoo</ShortName>
+              <PublicCode>631001</PublicCode>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceRef ref="nptgLocality:E0822013"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:700000009127" created="2106-02-07T00:00:00" changed="2016-02-07T06:28:16" version="0" responsibilitySetRef="nptgAdminArea:700">
+              <alternativeTexts>
+                <AlternativeText id="naptStop:7000B6310001" created="2106-02-07T00:00:00" changed="2016-02-07T06:28:16" version="0">
+                  <Text lang="ga">Dún Geanain</Text>
+                </AlternativeText>
+              </alternativeTexts>
+              <Name lang="en">Dungannon</Name>
+              <Location>
+                <Longitude>-6.77414204945787</Longitude>
+                <Latitude>-6.77414204945787</Latitude>
+                <gml:pos srsName="ITM">679402.0 862088.0</gml:pos>
+              </Location>
+              <TimingPointStatus>notTimingPoint</TimingPointStatus>
+              <StopType>onstreetBus</StopType>
+              <RequestMethodType>noneRequired</RequestMethodType>
+              <AtCentre>false</AtCentre>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:700000009239" created="2106-02-07T00:00:00" changed="2016-02-07T06:28:16" version="11" responsibilitySetRef="nptgAdminArea:700">
+              <alternativeTexts>
+                <AlternativeText id="naptStop:700000009239" created="2106-02-07T00:00:00" changed="2016-02-07T06:28:16" version="11">
+                  <Text lang="ga">Dún Geanain</Text>
+                </AlternativeText>
+              </alternativeTexts>
+              <Name lang="en">Dungannon</Name>
+              <Location>
+                <Longitude>-6.77414204945787</Longitude>
+                <Latitude>54.5010015533382</Latitude>
+                <gml:pos srsName="ITM">679402.0 862088.0</gml:pos>
+              </Location>
+              <TimingPointStatus>notTimingPoint</TimingPointStatus>
+              <StopType>onstreetBus</StopType>
+              <RequestMethodType>handSignal</RequestMethodType>
+              <AtCentre>false</AtCentre>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <stopAreas>
+            <StopArea id="naptStopArea:852G000052" created="2016-02-07T00:00:00" changed="2016-08-18T11:08:06" version="18" responsibilitySetRef="nptgAdminArea:852">
+              <Name lang="en">Belcoo</Name>
+              <types>
+                <TypeOfZoneRef version="napt:v2.1" ref="napt:StopAreaType@GPBS"/>
+              </types>
+              <Centroid>
+                <Location>
+                  <Longitude>-7.871715806</Longitude>
+                  <Latitude>54.29618952</Latitude>
+                  <gml:pos srsName="ITM">608351.0 838610.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentStopAreaRef version="29" ref="naptStopArea:852G000056"/>
+            </StopArea>
+            <StopArea id="naptStopArea:852G000056" created="2016-02-07T00:00:00" changed="2016-08-18T11:08:06" version="29" responsibilitySetRef="nptgAdminArea:852">
+              <Name lang="en">Blacklion</Name>
+              <types>
+                <TypeOfZoneRef version="napt:v2.1" ref="napt:StopAreaType@GPBS"/>
+              </types>
+              <Centroid>
+                <Location>
+                  <Longitude>-7.876338685</Longitude>
+                  <Latitude>54.29137812</Latitude>
+                  <gml:pos srsName="ITM">608051.0 838074.0</gml:pos>
+                </Location>
+              </Centroid>
+            </StopArea>
+          </stopAreas>
+        </ServiceFrame>
+        <SiteFrame id="epd:IE:NTA:SiteFrame_IE_PI_STOP:NAPTAN-822:napt" dataSourceRef="napt:NTA" version="9.6" responsibilitySetRef="nptgAdminArea:822">
+          <Name>Sample Stop and Stop Area data encoded NeTEx - Area 822</Name>
+          <TypeOfFrameRef version="eix:v1.0" ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP:EIRE_NP"/>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="naptStop_data"/>
+            <DefaultDataSourceRef version="napt:v2.4" ref="napt:NTA"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:822" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <stopPlaces>
+            <StopPlace id="naptStopArea:822G000045" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:822">
+              <Name lang="en">Sean McDermott Street
+</Name>
+              <types>
+                <TypeOfZoneRef version="napt:v2.1" ref="napt:StopAreaType@GPBS"/>
+              </types>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.257016351</Longitude>
+                  <Latitude>53.35278473</Latitude>
+                  <gml:pos srsName="ITM">716037.0 735035.0</gml:pos>
+                </Location>
+              </Centroid>
+              <TopographicPlaceRef ref="nptgLocality:E0822013"/>
+              <quays>
+                <Quay id="naptStop:8220DB007608" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:822">
+                  <Name lang="en">Sean MacDermott Street</Name>
+                  <ShortName lang="en">Sean MacDermott Street</ShortName>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-6.257225072</Longitude>
+                      <Latitude>53.35282374</Latitude>
+                      <gml:pos srsName="ITM">716023.0 735039.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <placeTypes>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@BCT"/>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@MKD"/>
+                  </placeTypes>
+                  <TransportMode>bus</TransportMode>
+                  <PublicCode>7608</PublicCode>
+                  <QuayType>busStop</QuayType>
+                </Quay>
+                <Quay id="naptStop:8220DB007590" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11">
+                  <keyList>
+                    <KeyValue typeOfKey="nta:UDRating">
+                      <Key>UD</Key>
+                      <Value/>
+                    </KeyValue>
+                  </keyList>
+                  <Name lang="en">Marlborough Street</Name>
+                  <ShortName lang="en">Marlborough Stree</ShortName>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-6.257789724</Longitude>
+                      <Latitude>53.35260728</Latitude>
+                      <gml:pos srsName="ITM">715986.0 735014.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <placeTypes>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@BCT"/>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@MKD"/>
+                  </placeTypes>
+                  <AccessibilityAssessment id="naptStop:8220DB007590" version="11">
+                    <MobilityImpairedAccess>true</MobilityImpairedAccess>
+                    <limitations>
+                      <AccessibilityLimitation id="naptStop:8220DB007590" version="11">
+                        <WheelchairAccess>true</WheelchairAccess>
+                      </AccessibilityLimitation>
+                    </limitations>
+                  </AccessibilityAssessment>
+                  <alternativeNames>
+                    <AlternativeName id="naptStop:8220DB007590" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11">
+                      <Name lang="ga">Sráid Mhaoilbhríde</Name>
+                    </AlternativeName>
+                  </alternativeNames>
+                  <TransportMode>bus</TransportMode>
+                  <PublicCode>7590</PublicCode>
+                  <QuayType>busStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="epd:IE:NTA:ServiceFrame_IE_PI_STOP:NAPTAN-822:napt" dataSourceRef="napt:NTA" version="9.6" responsibilitySetRef="nptgAdminArea:822">
+          <Name>Sample Stop and Stop Area data encoded NeTEx - Area 822</Name>
+          <TypeOfFrameRef version="eix:v1.0" ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP:EIRE_NP"/>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="naptStop_data"/>
+            <DefaultDataSourceRef version="napt:v2.4" ref="napt:NTA"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:822" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="naptStop:8220DB007608" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:822">
+              <Name lang="en">Sean MacDermott Street</Name>
+              <Location>
+                <Longitude>-6.257225072</Longitude>
+                <Latitude>53.35282374</Latitude>
+                <gml:pos srsName="ITM">716023.0 735039.0</gml:pos>
+              </Location>
+              <stopAreas>
+                <StopAreaRef version="11" ref="naptStopArea:822G000045"/>
+              </stopAreas>
+              <ShortName lang="en">Sean MacDermott Street</ShortName>
+              <PublicCode>7608</PublicCode>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceRef ref="nptgLocality:E0822013"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:8220DB007590" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:822">
+              <alternativeTexts>
+                <AlternativeText id="naptStop:8220DB007590" version="11" attributeName="Name">
+                  <Text lang="ga">Sráid Mhaoilbhríde</Text>
+                </AlternativeText>
+              </alternativeTexts>
+              <Name lang="en">Marlborough Street</Name>
+              <Location>
+                <Longitude>-6.257789724</Longitude>
+                <Latitude>53.35260728</Latitude>
+                <gml:pos srsName="ITM">715986.0 735014.0</gml:pos>
+              </Location>
+              <stopAreas>
+                <StopAreaRef version="11" ref="naptStopArea:822G000045"/>
+              </stopAreas>
+              <ShortName lang="en">Marlborough Stree</ShortName>
+              <PublicCode>7590</PublicCode>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceRef ref="nptgLocality:E0822013"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <stopAreas>
+            <StopArea id="naptStopArea:822G000045" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:822">
+              <Name lang="en">Sean McDermott Street
+</Name>
+              <ShortName lang="en">Carlow</ShortName>
+              <types>
+                <TypeOfZoneRef version="napt:v2.1" ref="napt:StopAreaType@GPBS"/>
+              </types>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.257016351</Longitude>
+                  <Latitude>53.35278473</Latitude>
+                  <gml:pos srsName="ITM">716037.0 735035.0</gml:pos>
+                </Location>
+              </Centroid>
+            </StopArea>
+          </stopAreas>
+        </ServiceFrame>
+        <SiteFrame id="epd:IE:NTA:SiteFrame_IE_PI_STOP:NAPTAN-821:napt" dataSourceRef="napt:NTA" version="9.6" responsibilitySetRef="nptgAdminArea:821">
+          <Name>Sample Stop and Stop Area data encoded NeTEx - Area 821</Name>
+          <TypeOfFrameRef version="eix:v1.0" ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP:EIRE_NP"/>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="naptStop_data"/>
+            <DefaultDataSourceRef version="napt:v2.4" ref="napt:NTA"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:821" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <stopPlaces>
+            <StopPlace id="naptStop:821G000014" created="1970-01-01T00:00:00Z" changed="2016-03-16T16:04:53" version="8" responsibilitySetRef="nptgAdminArea:821">
+              <Name lang="en">Carlow Train Station</Name>
+              <ShortName lang="en">Carlow</ShortName>
+              <types>
+                <TypeOfZoneRef version="napt:v2.1" ref="napt:StopAreaType@GRLS"/>
+              </types>
+              <entrances>
+                <StopPlaceEntrance id="naptStop:260010966@entrance" version="11">
+                  <Name lang="en">Carlow</Name>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-6.92299054219178</Longitude>
+                      <Latitude>52.840739722848</Latitude>
+                      <gml:pos srsName="ITM">672559.0 677188.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <TransportMode>rail</TransportMode>
+                </StopPlaceEntrance>
+              </entrances>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="epd:IE:NTA:ServiceFrame_IE_PI_STOP:NAPTAN-821:napt" dataSourceRef="napt:NTA" version="9.6" responsibilitySetRef="nptgAdminArea:821">
+          <Name>Sample Stop and Stop Area data encoded NeTEx - Area 821</Name>
+          <TypeOfFrameRef version="eix:v1.0" ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP:EIRE_NP"/>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="naptStop_data"/>
+            <DefaultDataSourceRef version="napt:v2.4" ref="napt:NTA"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:821" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="naptStopArea:7000B6310001" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:821">
+              <Name lang="en">Carlow Train Station</Name>
+              <Location>
+                <Longitude>-6.92299054219178</Longitude>
+                <Latitude>52.840739722848</Latitude>
+                <gml:pos srsName="ITM">672559.0 677188.0</gml:pos>
+              </Location>
+              <stopAreas>
+                <StopAreaRef version="11" ref="naptStopArea:7000B6310001"/>
+              </stopAreas>
+              <ShortName lang="en">Carlow</ShortName>
+              <StopType>railStation</StopType>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <stopAreas>
+            <StopArea id="naptStopArea:7000B6310001" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:821">
+              <Name lang="en">Carlow Train Station</Name>
+              <ShortName lang="en">Carlow</ShortName>
+              <types/>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.92299054219178</Longitude>
+                  <Latitude>52.840739722848</Latitude>
+                  <gml:pos srsName="ITM">672559.0 677188.0</gml:pos>
+                </Location>
+              </Centroid>
+            </StopArea>
+          </stopAreas>
+        </ServiceFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_METADATA_OFFER:EIRENP:eix" dataSourceRef="eix:NTA" version="eix:v1.0" responsibilitySetRef="eix:EIX_metadata">
+      <ValidBetween>
+        <FromDate>2019-05-01T00:00:00</FromDate>
+        <ToDate>2022-12-31T12:00:00</ToDate>
+      </ValidBetween>
+      <Name>Irish EIRENP Passenger Information Profile common resources</Name>
+      <TypeOfFrameRef version="eix:v1.0" ref="eix:IE:NTA:TypeOfFrame_IE_PI_METADATA_OFFER:EIRE_NP"/>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="eix_metadata"/>
+        <DefaultDataSourceRef version="eix:v1.0" ref="eix:NTA"/>
+        <DefaultResponsibilitySetRef version="eix:v1.0" ref="eix:EIX_metadata"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="eix:IE:NTA:ResourceFrame_IE_PI_METADATA_FRAMES:EIREN_NP" dataSourceRef="eix:NTA" version="eix:v1.0" responsibilitySetRef="eix:EIX_metadata">
+          <Name>Irish EIRENP  Fare profile Frame types and codepaces</Name>
+          <codespaces>
+            <Codespace id="eix_metadata">
+              <Xmlns>eix</Xmlns>
+              <XmlnsUrl>netex.ie/eix</XmlnsUrl>
+              <Description>Irish  Profile metadata</Description>
+            </Codespace>
+            <Codespace id="epd_data">
+              <Xmlns>epd</Xmlns>
+              <XmlnsUrl>http://fnetex-cen.eu/epd</XmlnsUrl>
+              <Description>European Passenger Information profile data -use for Irish frame names</Description>
+            </Codespace>
+          </codespaces>
+          <dataSources>
+            <DataSource id="eix:NTA" version="eix:v1.0">
+              <Email>standards@netex.org.uk</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="eix:EIX_metadata" version="eix:v1.0">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="eix:EIX_metadata:NTA" version="eix:v1.0">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                  <ResponsibleOrganisationRef ref="nptg:NTA" versionRef="nptg:v2.1"/>
+                  <ResponsibleAreaRef ref="nptgRegion:EIRE" versionRef="nptg:v2.1"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="eix:Types_of_Specific_Frame_Basic" version="eix:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of EIRENP Specific  Frame Basic </Name>
+              <values>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_COMMON:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish EIRENP  common Local resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_CALENDAR:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish EIRENP  Service calendar</Name>
+                  <FrameClassRef nameOfClass="ServiceCalendarFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_STOP:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish EIRENP Stops: NapTAN Stop Place  and NPTG Locations Frame</Name>
+                  <FrameClassRef nameOfClass="SiteFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_NETWORK:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish EIRENP Network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_TIMETABLE:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish EIRENP Tietable: N</Name>
+                  <FrameClassRef nameOfClass="TimetableFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_METADATA:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish Bus Profile common resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="eix:Types_of_Offer_Frame_Basic" version="eix::v2.4" classOfValues="TypeOfFrame">
+              <Name>Types of Irish Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_STOP_OFFER:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish EIRENP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_LINE_OFFER:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish EIRENP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_NETWORK_OFFER:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish EIRENP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_METADATA_OFFER:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish EIRENP composite used to group other Irish metadta</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="eix:Types_of_Specific_Frame_for_Fares" version="eix:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of EIRENP Specific  Frame</Name>
+              <values>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_FARE_COMMON:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish Bus Profile fare common paramaters</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_FARE_NETWORK:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish Bus Profile fare network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_FARE_PRODUCT:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish EIRENP Fare Porducts Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_FARE_PRICE:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish EIRENP Fare Prices Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="eix:Types_of_Offer_Frame_for_Fares" version="eix:v1.0" classOfValues="TypeOfFrame">
+              <Name>Types of Irish Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_STOP_FARE_OFFER:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish EIRENP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_LINE_FARE_OFFER:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish EIRENP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_NETWORK_FARE_OFFER:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish EIRENP   composite container NETWORK OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="eix:Types_of_Transaction_Frame" version="eix:v1.0" classOfValues="TypeOfFrame">
+              <Name>Types of Irish Trasnaction  Frame</Name>
+              <values>
+                <TypeOfFrame id="eix:IE:NTA:TypeOfFrame_IE_PI_FARE_TRANSACTIONS:EIRE_NP" version="eix:v1.0">
+                  <Name>Irish Bus Profile Operator sample transactions</Name>
+                  <FrameClassRef nameOfClass="SalesTransactionFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+        <ResourceFrame id="eix:IE:NTA:ResourceFrame_IE_PI_METADATA:NaPTAN:napt" dataSourceRef="napt:NTA" version="napt:v2.4" responsibilitySetRef="napt:NaPTAN_metadata">
+          <ValidBetween>
+            <FromDate>2005-01-01T00:00:00</FromDate>
+          </ValidBetween>
+          <Name>Static NaPTAN code values</Name>
+          <Description>This frame contains code  values used to validate NaPTAN data.</Description>
+          <TypeOfFrameRef version="eix:v1.0" ref="eix:IE:NTA:TypeOfFrame_IE_PI_METADATA:EIRE_NP"/>
+          <codespaces>
+            <Codespace id="napt_metadata">
+              <Xmlns>napt</Xmlns>
+              <XmlnsUrl>http://www.naptan.org.uk</XmlnsUrl>
+              <Description>Irish National Public Transport Access Nodes     codes</Description>
+            </Codespace>
+            <Codespace id="naptStop_data">
+              <Xmlns>naptStop</Xmlns>
+              <XmlnsUrl>http://www.naptan.org.uk/stops</XmlnsUrl>
+              <Description>Irish National Public Transport Access Nodes: Stops.</Description>
+            </Codespace>
+          </codespaces>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="napt_metadata"/>
+            <DefaultDataSourceRef version="napt:v2.4" ref="napt:NTA"/>
+            <DefaultResponsibilitySetRef version="napt:v2.4" ref="napt:NaPTAN_metadata"/>
+          </FrameDefaults>
+          <dataSources>
+            <DataSource id="napt:NTA" version="napt:v2.4">
+              <Email>standards@nationaltransportauthority.ie</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="napt:NaPTAN_metadata" version="napt:v2.4">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="napt:NaPTAN_metadata" version="napt:v2.4">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:NTA"/>
+                  <ResponsibleAreaRef ref="nptgRegion:EIRE" versionRef="0" xsi:type="TransportAdministrativeZoneRefStructure">Irish </ResponsibleAreaRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="napt:stop_data" version="napt:v2.4">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="napt:naptan_data" version="napt:v2.4">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>other</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:NTA"/>
+                  <ResponsibleAreaRef ref="nptgRegion:EIRE" versionRef="0" xsi:type="TransportAdministrativeZoneRefStructure">Irish </ResponsibleAreaRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="napt:NaPTAN_Stop_Classifications_StopPlace" version="napt:v2.4" classOfValues="TypeOfPlace">
+              <Name>NaPTan Stop StopClassifications</Name>
+              <values>
+                <TypeOfPlace id="napt:StopType@BST" version="napt:v2.1">
+                  <Name> Bus Station Access ARea.</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@AIR" version="napt:v2.1">
+                  <Name>Airport   </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@FER" version="napt:v2.1">
+                  <Name>Ferry Terminal     </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@RLY" version="napt:v2.1">
+                  <Name>Rail Station  </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@MET" version="napt:v2.1">
+                  <Name>Metro Station</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@LCB" version="napt:v2.4">
+                  <Name>Lift Station</Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="napt:NaPTAN_Stop_Classifications_StopPlaceEntrance" version="napt:v2.4" classOfValues="TypeOfPlace">
+              <Name>NaPTan Stop StopClassifications</Name>
+              <values>
+                <TypeOfPlace id="napt:StopType@BSE" version="napt:v2.1">
+                  <Name>Bus Station Entrance</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@FTD" version="napt:v2.1">
+                  <Name>Ferry Terminal   Entrance </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@RSE" version="napt:v2.1">
+                  <Name>Rail Station Entrance</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@TMU" version="napt:v2.1">
+                  <Name>Metro Station Entrance</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@LSE" version="napt:v2.4">
+                  <Name>Lift Station Entrance</Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="napt:NaPTAN_Stop_Classifications_Quay" version="napt:v2.4" classOfValues="TypeOfPlace">
+              <Name>NaPTan Stop StopClassifications</Name>
+              <values>
+                <TypeOfPlace id="napt:StopType@BCT" version="napt:v2.1">
+                  <Name>Naptan Bus COach Tram stop on street </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@BCS" version="napt:v2.1">
+                  <Name> Bus / Coach bay / stand / stance within Bus / Coach Stations.</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@BCQ" version="napt:v2.1">
+                  <Name> Variabel Bay.</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@GAT" version="napt:v2.1">
+                  <Name>Airside Gate </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@FBT" version="napt:v2.1">
+                  <Name>Ferry Berth</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@RPL" version="napt:v2.1">
+                  <Name>Rail Platform</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@PLT" version="napt:v2.1">
+                  <Name>Metro Platform</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@LPL" version="napt:v2.4">
+                  <Name>Lift Station  Platform</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@TXR" version="napt:v2.1">
+                  <Name>Taxi Rank</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@STR" version="napt:v2.1">
+                  <Name>Shared Taxi Rank</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@SDA" version="napt:v2.4">
+                  <Name>Set Down Area</Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="napt:NaPTAN_Bus_Stop_Types" version="napt:v2.4" classOfValues="TypeOfPlace">
+              <Name>NapTAn STope Types   s</Name>
+              <values>
+                <TypeOfPlace id="napt:StopType@MKD" version="napt:v2.1">
+                  <Name>Marked stopr</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@HAR" version="napt:v2.1">
+                  <Name>Hail and Ride</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@CUS" version="napt:v2.1">
+                  <Name>stom (unmarked, or only marked on road).</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@FLX" version="napt:v2.1">
+                  <Name>Unmarked stop </Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="napt:NaPTAN_StopArea_Classifications" version="napt:v2.4" classOfValues="TypeOfZone">
+              <Name>NaPTan Stop StopClassifications</Name>
+              <values>
+                <TypeOfZone id="napt:StopAreaType@GPBS" version="napt:v2.1">
+                  <Name>Paired on-street Bus / Coach / Tram stops.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GCLS" version="napt:v2.1">
+                  <Name>Clustered on-street Bus / Coach / Tram stops.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GAIR" version="napt:v2.1">
+                  <Name>Airport Building.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GBCS" version="napt:v2.1">
+                  <Name>Bus / Coach Station.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GFTD" version="napt:v2.1">
+                  <Name>Ferry Terminal / Dock Building.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GTMU" version="napt:v2.1">
+                  <Name>Tram / Metro / Underground Station.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GRLS" version="napt:v2.1">
+                  <Name>Railway station.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GMLT" version="napt:v2.1">
+                  <Name>Multimode Interchange.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GOTH" version="napt:v2.1">
+                  <Name>Other Structure.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GCCH" version="napt:v2.1">
+                  <Name>Coach Service Coverage.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GLCB" version="napt:v2.4">
+                  <Name> Lift or Cablecar station (+NaPT v2.4)</Name>
+                </TypeOfZone>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+        <ResourceFrame id="eix:IE:NTA:ResourceFrame_IE_PI_METADATA:NPTG:nptg" dataSourceRef="nptg:NTA" version="nptg:v2.1" responsibilitySetRef="nptg:NPTG_metadata">
+          <ValidBetween>
+            <FromDate>2004-01-01T00:00:00</FromDate>
+          </ValidBetween>
+          <Name>Static code values for Irish NPTG data</Name>
+          <Description>This frame contains code  valuesused to validate the NPTG</Description>
+          <TypeOfFrameRef version="eix:v1.0" ref="eix:IE:NTA:TypeOfFrame_IE_PI_METADATA:EIRE_NP"/>
+          <codespaces>
+            <Codespace id="nptg_metadata">
+              <Xmlns>nptg</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/nptg</XmlnsUrl>
+              <Description>Irish National Public Transport gazetteer     fixed codes.   .</Description>
+            </Codespace>
+            <Codespace id="nptgLocality_data">
+              <Xmlns>nptgLocality</Xmlns>
+              <XmlnsUrl>http://nptg.org.uk/locations</XmlnsUrl>
+              <Description>National Public Transport gazetteer locations</Description>
+            </Codespace>
+            <Codespace id="nptgTariffZone_data">
+              <Xmlns>nptgTariffZone</Xmlns>
+              <XmlnsUrl>http://nptg.org.uk/tariffZones</XmlnsUrl>
+              <Description>National Public Transport gazetteer plus bus zones</Description>
+            </Codespace>
+            <Codespace id="nptgAdminArea_data">
+              <Xmlns>nptgAdminArea</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/adminAreas</XmlnsUrl>
+              <Description>Irish National Public Transport gazetteer. Codes of administrative areas, are unique within the Irish .</Description>
+            </Codespace>
+          </codespaces>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="nptg_metadata"/>
+            <DefaultDataSourceRef version="nptg:v2.1" ref="nptg:NTA"/>
+            <DefaultResponsibilitySetRef version="nptg:v2.1" ref="nptg:NPTG_metadata"/>
+          </FrameDefaults>
+          <dataSources>
+            <DataSource id="nptg:NTA" version="nptg:v2.1">
+              <Email>standards@nationtransportauthority.ie</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="nptg:NPTG_metadata" version="nptg:v2.1">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="nptg:NPTG_metadata" version="nptg:v2.1">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:NTA"/>
+                  <ResponsibleAreaRef ref="nptgRegion:IE" versionRef="0" xsi:type="TransportAdministrativeZoneRefStructure">Irish </ResponsibleAreaRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="nptg:NPTG_data" version="nptg:v2.1">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="nptg:NPTG_data" version="nptg:v2.1">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>entityLegalOwnership</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:NTA"/>
+                  <ResponsibleAreaRef ref="nptg:IE">TODO</ResponsibleAreaRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="nptg:IE_NPTG_profile@Types_of_frame" version="nptg:v2.1" classOfValues="TypeOfFrame">
+              <Name>Types of frame for Irish NKTG profile</Name>
+              <values>
+                <TypeOfFrame id="nptg:IE_NPTG_profile_payload" version="nptg:v2.1">
+                  <Name>NPTG Locations and  Tariff Zones Frame</Name>
+                  <FrameClassRef nameOfClass="SiteFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="nptg:IE_NPTG_profile_admin_context" version="nptg:v2.1">
+                  <Name>NPTG Admin areas for NPTG </Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                  <ModificationSet>all</ModificationSet>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="nptg:IE_NPTG_profile@Place_types" version="nptg:v2.1" classOfValues="TypeOfPlace">
+              <Name>NPTG Place Types   s</Name>
+              <values>
+                <TypeOfPlace id="nptg:SourceLocalityType@Lo" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Lo</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@Co" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Co</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@Pa" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Pa</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@ar" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = ar</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@Add" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Add</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@U" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = U</Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="nptg:IE_NPTG_profile@Organisation_part_types" version="nptg:v2.1" classOfValues="TypeOfZone">
+              <Name>NPTG Organisation Part Types   s</Name>
+              <values>
+                <TypeOfZone id="nptg:Region" version="nptg:v2.1">
+                  <Name>An NPTG Region</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:AdministrativeArea@National" version="nptg:v2.1">
+                  <Name>An NPTG Administrative Area with National scope (e.g. 910, 920 etc)</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:AdministrativeArea@Local" version="nptg:v2.1">
+                  <Name>An NPTG Administrative Area with Local scope</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:NptgDistrict" version="nptg:v2.1">
+                  <Name>An NPTG District</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:NptgLocality" version="nptg:v2.1">
+                  <Name>An NPTG Locality</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:PlusBusZone" version="nptg:v2.1">
+                  <Name>An PlusBus Tariff Zone</Name>
+                </TypeOfZone>
+              </values>
+            </ValueSet>
+            <ValueSet id="nptg:IE_NPTG_profile@Sms_codes" version="nptg:v2.1" classOfValues="TypeOfCodespaceAssignment">
+              <Name>NPTG Codespace Assignment Types</Name>
+              <values>
+                <TypeOfCodespaceAssignment id="nptg:naptan_prefix" version="nptg:v2.1">
+                  <Name>NPTG Stop prefix</Name>
+                </TypeOfCodespaceAssignment>
+                <TypeOfCodespaceAssignment id="nptg:naptan_sms" version="nptg:v2.1">
+                  <Name>NPTG  Stop SMS prefix</Name>
+                </TypeOfCodespaceAssignment>
+                <TypeOfCodespaceAssignment id="nptg:naptan_cleardown" version="nptg:v2.1">
+                  <Name>NPTG  stop cleardown range  </Name>
+                </TypeOfCodespaceAssignment>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <GeneralOrganisation id="nptg:NTA" version="nptg:v2.1" responsibilitySetRef="nptg:NPTG">
+              <Name>Irish National Transport Authority</Name>
+            </GeneralOrganisation>
+          </organisations>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

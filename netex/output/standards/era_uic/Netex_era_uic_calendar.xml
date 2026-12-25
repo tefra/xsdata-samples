@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:siri="http://www.siri.org.uk/siri" xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2009-02-24T16:32:00</PublicationTimestamp>
+  <ParticipantRef>TAP</ParticipantRef>
+  <dataObjects>
+    <CompositeFrame id="tap:Cf_01" version="any">
+      <validityConditions>
+        <AvailabilityCondition id="tap:2009-02-24T1632_CompositeFrame" version="any">
+          <FromDate>2009-02-24T00:00:00</FromDate>
+        </AvailabilityCondition>
+      </validityConditions>
+      <codespaces>
+        <Codespace id="tap">
+          <Xmlns>tap</Xmlns>
+          <XmlnsUrl>http://www.era.eu/codes</XmlnsUrl>
+          <Description>European Rail Authority</Description>
+        </Codespace>
+        <Codespace id="uic">
+          <Xmlns>uic</Xmlns>
+          <XmlnsUrl>http://www.uic.org/</XmlnsUrl>
+          <Description>UIC data</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="uic"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="tap:RessourceFrame:Rf_01" version="any">
+          <responsibilitySets>
+            <ResponsibilitySet id="tap:collects@0003" version="any">
+              <roles>
+                <ResponsibilityRoleAssignment id="tap:collects@0003" version="any">
+                  <DataRoleType>collects</DataRoleType>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="tap:distributes@0003" version="any">
+              <roles>
+                <ResponsibilityRoleAssignment id="tap:distributes@0003" version="any">
+                  <DataRoleType>distributes</DataRoleType>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="tap:operates@0019" version="any">
+              <roles>
+                <ResponsibilityRoleAssignment id="tap:operates@0019" version="any">
+                  <StakeholderRoleType>operation</StakeholderRoleType>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+        </ResourceFrame>
+        <ServiceCalendarFrame id="tap:SC_01" version="any">
+          <operatingPeriods>
+            <UicOperatingPeriod id="tap:UicOperatingPeriod:2011-02-07/2011-08-26_111110011111001111100111110011111001111100111110011111001111100111110011111000111100011110011111001111100111110001111001111100111110011111001111100111110011111001111100111110011111001111100111110011111" version="any">
+              <FromDate>2011-02-07T00:00:00</FromDate>
+              <ToDate>2011-08-26T00:00:00</ToDate>
+              <ValidDayBits>111110011111001111100111110011111001111100111110011111001111100111110011111000111100011110011111001111100111110001111001111100111110011111001111100111110011111001111100111110011111001111100111110011111</ValidDayBits>
+            </UicOperatingPeriod>
+          </operatingPeriods>
+        </ServiceCalendarFrame>
+        <TimetableFrame id="uic:TIM_001" version="any">
+          <validityConditions>
+            <AvailabilityCondition id="uicvj:393" version="any">
+              <FromDate>2006-11-04T12:00:00</FromDate>
+              <ToDate>2006-11-04T12:00:00</ToDate>
+              <dayTypes>
+                <DayTypeRef ref="uic:DT_01"/>
+              </dayTypes>
+            </AvailabilityCondition>
+          </validityConditions>
+          <Name>Uic Example of a very simple train timetable</Name>
+          <VehicleModes>rail</VehicleModes>
+          <vehicleJourneys>
+            <ServiceJourney id="tap:00199121_2011-02-07/2011-08-26" version="any">
+              <ShortName>EUROSTAR</ShortName>
+              <dayTypes>
+                <DayTypeRef ref="tap:UicOperatingPeriod:2011-02-07/2011-08-26_111110011111001111100111110011111001111100111110011111001111100111110011111000111100011110011111001111100111110001111001111100111110011111001111100111110011111001111100111110011111001111100111110011111"/>
+              </dayTypes>
+              <LineView>
+                <PublicCode>9121</PublicCode>
+                <TransportMode>rail</TransportMode>
+              </LineView>
+              <calls>
+                <Call id="tap:00199121_2011-02-07/2011-08-26-1" version="any">
+                  <ScheduledStopPointView>
+                    <ScheduledStopPointRef ref="tap:008814002"/>
+                    <Name>BRUXELLES MIDI EUROSTAR</Name>
+                  </ScheduledStopPointView>
+                  <Arrival/>
+                  <Departure>
+                    <Time>09:59:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="tap:00199121_2011-02-07/2011-08-26-2" version="any">
+                  <ScheduledStopPointView>
+                    <ScheduledStopPointRef ref="tap:008722326"/>
+                    <Name>LILLE EUROPE</Name>
+                  </ScheduledStopPointView>
+                  <Arrival>
+                    <Time>10:32:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>10:35:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="tap:00199121_2011-02-07/2011-08-26-3" version="any">
+                  <ScheduledStopPointView>
+                    <ScheduledStopPointRef ref="tap:007015400"/>
+                    <Name>ST PANCRAS</Name>
+                  </ScheduledStopPointView>
+                  <Arrival>
+                    <Time>10:56:00</Time>
+                  </Arrival>
+                  <Departure/>
+                </Call>
+              </calls>
+              <facilities>
+                <ServiceFacilitySet id="tap:00199121_2011-02-07/2011-08-26" version="any">
+                  <ProvidedByRef ref="tap:operates@0019"/>
+                </ServiceFacilitySet>
+              </facilities>
+            </ServiceJourney>
+          </vehicleJourneys>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

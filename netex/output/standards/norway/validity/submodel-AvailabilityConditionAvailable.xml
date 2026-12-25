@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AvailabilityCondition xmlns:siri="http://www.siri.org.uk/siri" xmlns="http://www.netex.org.uk/netex" xmlns:core="http://www.govtalk.gov.uk/core" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="1">
+  <IsAvailable>false</IsAvailable>
+  <operatingDays>
+    <OperatingDay id="1">
+      <CalendarDate>2016-09-05</CalendarDate>
+      <EarliestTime>05:00:00</EarliestTime>
+      <DayLength>PT20H</DayLength>
+    </OperatingDay>
+    <OperatingDay id="2">
+      <CalendarDate>2016-09-06</CalendarDate>
+      <EarliestTime>05:00:00</EarliestTime>
+      <DayLength>PT20H</DayLength>
+    </OperatingDay>
+    <OperatingDay id="3">
+      <CalendarDate>2016-09-07</CalendarDate>
+      <EarliestTime>05:00:00</EarliestTime>
+      <DayLength>PT20H</DayLength>
+    </OperatingDay>
+  </operatingDays>
+</AvailabilityCondition>
+

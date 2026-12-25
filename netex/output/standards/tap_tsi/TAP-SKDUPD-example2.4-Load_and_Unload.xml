@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2022-02-15T09:30:46Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2022-02-15T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <dataObjects>
+    <CompositeFrame id="SKDUPD_example_4_Load_and_Unload" version="any">
+      <Name>Example of Encoding for Simple SKDUPD Load and Unload example in NeTEx </Name>
+      <codespaces>
+        <Codespace id="op4_cs">
+          <Xmlns>op4</Xmlns>
+          <XmlnsUrl>http://www.operator.sl/</XmlnsUrl>
+          <Description>Operator's data</Description>
+        </Codespace>
+        <Codespace id="uic_cs">
+          <Xmlns>uic</Xmlns>
+          <XmlnsUrl>http://www.uic.org/</XmlnsUrl>
+          <Description>UIC data</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op4_cs"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="RF1" version="any">
+          <dataSources>
+            <DataSource id="uic:0060" version="any"/>
+          </dataSources>
+        </ResourceFrame>
+        <ServiceCalendarFrame id="uic:SKDUPD_example_2_4_Load_and_unload" version="any">
+          <operatingPeriods>
+            <UicOperatingPeriod id="uic:SKDUPD_example_2_4_Load_and_unload" version="any">
+              <FromDate>2022-01-01T00:00:00</FromDate>
+              <ToDate>2022-09-04T23:59:59</ToDate>
+              <ValidDayBits>111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+</ValidDayBits>
+            </UicOperatingPeriod>
+          </operatingPeriods>
+        </ServiceCalendarFrame>
+        <ServiceFrame id="SKDUPD_example_4_Load_and_Unload" version="any">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:007944700" version="any">
+              <Name lang="si">Nova Gorica</Name>
+              <StopType>railStation</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:007944704" version="any">
+              <Name lang="si">Anhovo</Name>
+              <StopType>railStation</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:007944707" version="any">
+              <Name lang="si">Most Na Soci</Name>
+              <StopType>railStation</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:007944711" version="any">
+              <Name lang="si">Podbrido</Name>
+              <StopType>railStation</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:007944712" version="any">
+              <Name lang="si">Bohinstra Bistrica</Name>
+              <StopType>railStation</StopType>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+        </ServiceFrame>
+        <TimetableFrame id="SKDUPD_example_4_Load_and_Unload" version="any">
+          <VehicleModes>rail</VehicleModes>
+          <vehicleJourneys>
+            <ServiceJourney id="850" dataSourceRef="uic:0060" changed="2022-01-26T09:51:00" version="any">
+              <Name>Classic Train</Name>
+              <TransportMode>rail</TransportMode>
+              <TransportSubmode>
+                <RailSubmode>regionalRail</RailSubmode>
+              </TransportSubmode>
+              <TypeOfProductCategoryRef ref="84" versionRef="EXTERNAL">Regional</TypeOfProductCategoryRef>
+              <TypeOfServiceRef ref="37" versionRef="EXTERNAL">train</TypeOfServiceRef>
+              <DepartureTime>06:32:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="uic:SKDUPD_example_2_4_Load_and_unload"/>
+              </dayTypes>
+              <OperatorRef ref="uic:1170" versionRef="EXTERNAL">SZ Pitzniski promet d.o.o</OperatorRef>
+              <trainNumbers>
+                <TrainNumberRef version="any" ref="850"/>
+              </trainNumbers>
+              <parts>
+                <JourneyPart id="850@007944700+007944712-1" version="any">
+                  <ParentJourneyRef version="any" ref="850"/>
+                  <MainPartRef version="any" ref="850@007944700+007944712-1"/>
+                  <FromStopPointRef version="any" ref="uic:007944700"/>
+                  <ToStopPointRef version="any" ref="uic:007944712"/>
+                  <StartTime>06:32:00</StartTime>
+                  <EndTime>08:27:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="facilities" versionRef="EXTERNAL"/>
+                  <facilities>
+                    <ServiceFacilitySet id="850@F106" version="any">
+                      <TypeOfFacilityRef ref="F106" versionRef="EXTERNAL"/>
+                      <LuggageCarriageFacilityList>vehicleTransport</LuggageCarriageFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="850@F20" version="any">
+                      <TypeOfFacilityRef ref="F20" versionRef="EXTERNAL"/>
+                      <NuisanceFacilityList>noSmoking</NuisanceFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="850@F26" version="any">
+                      <TypeOfFacilityRef ref="F26" versionRef="EXTERNAL"/>
+                      <LuggageCarriageFacilityList>cyclesAllowed</LuggageCarriageFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="850@F5" version="any">
+                      <TypeOfFacilityRef ref="F5" versionRef="EXTERNAL"/>
+                      <FareClasses>secondClass</FareClasses>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="850@F72" version="any">
+                      <TypeOfFacilityRef ref="F72" versionRef="EXTERNAL"/>
+                      <AccommodationFacilityList>familyCarriage</AccommodationFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="850@TSF" version="any">
+                      <TypeOfFacilityRef ref="TSF" versionRef="EXTERNAL"/>
+                      <UicTrainRate>specialFare</UicTrainRate>
+                    </ServiceFacilitySet>
+                  </facilities>
+                </JourneyPart>
+              </parts>
+              <calls>
+                <Call id="850-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:007944700">Nova Gorica</ScheduledStopPointRef>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:32:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="850-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:007944704">Anhovoi</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>06:51:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:52:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="850-3" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:007944707">Most Na Soci</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>07:11:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>07:45:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="850-4" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:007944711">Podbrido</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>08:12:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>08:17:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="850-5" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:007944712">Bohinstra Bistrica</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>08:27:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+              <facilities>
+                <ServiceFacilitySet id="850@reservation" version="any">
+                  <TypeOfFacilityRef ref="R19" versionRef="EXTERNAL"/>
+                  <ServiceReservationFacilityList>noReservationsPossible</ServiceReservationFacilityList>
+                </ServiceFacilitySet>
+              </facilities>
+              <checkConstraints>
+                <CheckConstraint id="850@007944700@vehicle_loading" version="any">
+                  <PlaceRef version="any" ref="uic:007944700"/>
+                  <CheckProcess>vehicleLoading</CheckProcess>
+                </CheckConstraint>
+                <CheckConstraint id="850@007944707@vehicle_loading" version="any">
+                  <PlaceRef version="any" ref="uic:007944707"/>
+                  <CheckProcess>vehicleLoading</CheckProcess>
+                </CheckConstraint>
+                <CheckConstraint id="850@007944707@vehicle_unloading" version="any">
+                  <PlaceRef version="any" ref="uic:007944707"/>
+                  <CheckProcess>vehicleUnloading</CheckProcess>
+                </CheckConstraint>
+                <CheckConstraint id="850@007944712@vehicle_unloading" version="any">
+                  <PlaceRef version="any" ref="uic:007944712"/>
+                  <CheckProcess>vehicleUnloading</CheckProcess>
+                </CheckConstraint>
+              </checkConstraints>
+            </ServiceJourney>
+          </vehicleJourneys>
+          <trainNumbers>
+            <TrainNumber id="850" version="any">
+              <ForAdvertisement>850</ForAdvertisement>
+              <ForProduction>850</ForProduction>
+            </TrainNumber>
+          </trainNumbers>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri" version="1.1">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <dataObjects>
+    <CompositeFrame id="napt:SampleData_02" version="1">
+      <Name>Sample extract of NaPTAn data encoded a in NeTEx </Name>
+      <TypeOfFrameRef ref="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_OFFER:FXCP" versionRef="fxcp:1.0"/>
+      <codespaces>
+        <Codespace id="nptgAdminArea">
+          <Xmlns>nptgAdminArea_data</Xmlns>
+          <XmlnsUrl>http://www.nptg.org.uk/adminAreas</XmlnsUrl>
+          <Description>UK National Public Transport gazetteer.  Codes of administrative areas,  are unique within the UK.</Description>
+        </Codespace>
+        <Codespace id="nptg_metadata">
+          <Xmlns>nptg</Xmlns>
+          <XmlnsUrl>http://www.nptg.org.uk/nptg</XmlnsUrl>
+          <Description>UK National Public Transport gazetteer and NPTG codes.   .</Description>
+        </Codespace>
+        <Codespace id="napt_metadata">
+          <Xmlns>napt</Xmlns>
+          <XmlnsUrl>http://www.naptan.org.uk/</XmlnsUrl>
+          <Description>UK Natptan metadata   .</Description>
+        </Codespace>
+        <Codespace id="naptStop_data">
+          <Xmlns>naptStop</Xmlns>
+          <XmlnsUrl>http://www.naptan.org.uk/stops</XmlnsUrl>
+          <Description>UK National stops   .</Description>
+        </Codespace>
+      </codespaces>
+      <frames>
+        <ServiceFrame id="epd:UK:NaPTAN:ServiceFrame_UK_PI_NETWORK:910:napt" version="2.4">
+          <Name>Stample STop and Stop Area data encoded NeTEx</Name>
+          <TypeOfFrameRef ref="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP" versionRef="fxcp:1.0"/>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="naptStop_data"/>
+            <DefaultResponsibilitySetRef ref="napt:stop_data"/>
+            <DefaultLocationSystem>UKOS</DefaultLocationSystem>
+          </FrameDefaults>
+          <stopAreas>
+            <StopArea id="naptStop:060G000001" created="2010-06-29T09:41:00" changed="2010-06-29T09:41:00" version="0" responsibilitySetRef="nptgAdminArea:086">
+              <Name>Longfield Academy</Name>
+              <types>
+                <TypeOfZoneRef ref="napt:StopAreaType@GCLS"/>
+              </types>
+              <Centroid>
+                <Location>
+                  <Longitude>0.3061188404</Longitude>
+                  <Latitude>51.3970678664</Latitude>
+                  <gml:pos srsName="UKOS">560525.0 168971.0</gml:pos>
+                </Location>
+              </Centroid>
+            </StopArea>
+            <StopArea id="naptStop:910GABDARE" created="2006-09-11T15:42:00" changed="2006-09-11T00:00:00" version="0" responsibilitySetRef="nptgAdminArea:110">
+              <Name>Aberdare Rail Station</Name>
+              <types>
+                <TypeOfZoneRef ref="napt:StopAreaType@GRLS"/>
+              </types>
+              <Centroid>
+                <Location>
+                  <Longitude>-3.4430991465</Longitude>
+                  <Latitude>51.715057473</Latitude>
+                  <gml:pos srsName="UKOS">300400.0 202800.0</gml:pos>
+                </Location>
+              </Centroid>
+            </StopArea>
+            <StopArea id="naptStop:910GABDO" created="2006-09-11T15:42:00" changed="2006-09-11T00:00:00" version="0" responsibilitySetRef="nptgAdminArea:110">
+              <Name>Aberdour Rail Station</Name>
+              <types>
+                <TypeOfZoneRef ref="napt:StopAreaType@GRLS"/>
+              </types>
+              <Centroid>
+                <Location>
+                  <Longitude>-3.30056001734</Longitude>
+                  <Latitude>56.05459191149</Latitude>
+                  <gml:pos srsName="UKOS">319100.0 685400.0</gml:pos>
+                </Location>
+              </Centroid>
+            </StopArea>
+          </stopAreas>
+          <stopAssignments>
+            <PassengerStopAssignment id="naptStop:260010966" created="2004-06-09T14:20:00-05:00" version="any" responsibilitySetRef="nptgAdminArea:060" order="1">
+              <ScheduledStopPoint id="naptStop:260010966" created="2004-06-09T14:20:00-05:00" version="any" responsibilitySetRef="nptgAdminArea:060">
+                <Name>Netherley Road</Name>
+                <TimingPointStatus>timingPoint</TimingPointStatus>
+                <AllowedForWaitTime>PT0M</AllowedForWaitTime>
+                <stopAreas>
+                  <StopAreaRef version="0" ref="naptStop:060G000001"/>
+                </stopAreas>
+                <StopType>onstreetBus</StopType>
+                <VehicleModes>bus</VehicleModes>
+                <TopographicPlaceRef ref="nptgLocality:E0000004"/>
+              </ScheduledStopPoint>
+              <StopPlace id="naptStop:260010966" version="any" responsibilitySetRef="nptgAdminArea:060">
+                <Name>Netherley Road</Name>
+                <quays>
+                  <Quay id="naptStop:260010966" version="1">
+                    <Centroid>
+                      <Location>
+                        <gml:pos srsName="UKOS">442914.0</gml:pos>
+                      </Location>
+                    </Centroid>
+                    <placeTypes>
+                      <TypeOfPlaceRef ref="napt:StopType@BCT"/>
+                      <TypeOfPlaceRef ref="napt:StopType@MKD"/>
+                    </placeTypes>
+                    <RoadAddress id="naptStop:260010966@address" version="any">
+                      <RoadName>Netherley Road</RoadName>
+                      <BearingCompass>N</BearingCompass>
+                    </RoadAddress>
+                    <TransportMode>bus</TransportMode>
+                    <QuayType>busStop</QuayType>
+                  </Quay>
+                </quays>
+              </StopPlace>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="naptStop:2400100348" version="any" responsibilitySetRef="nptgAdminArea:086" order="1">
+              <ScheduledStopPoint id="naptStop:2400100348" created="2008-03-10T15:20:00" changed="2008-12-09T15:29:00" modification="revise" version="1" responsibilitySetRef="nptgAdminArea:086">
+                <Name>White Deer Park Nursing Home</Name>
+                <TimingPointStatus>notTimingPoint</TimingPointStatus>
+                <ShortStopCode type="napt:NaptanCode">kntgwjdg</ShortStopCode>
+              </ScheduledStopPoint>
+              <StopPlace id="naptStop:2400100348@Place" version="1" responsibilitySetRef="nptgAdminArea:086">
+                <Name>White Deer Park Nursing Home</Name>
+                <TopographicPlaceRef ref="nptgLocality:E0015410"/>
+                <AtCentre>false</AtCentre>
+                <TransportMode>bus</TransportMode>
+                <tariffZones>
+                  <TariffZoneRef created="2010-10-07T14:27:15" changed="2010-10-07T14:27:15" modification="new" ref="THANET"/>
+                </tariffZones>
+                <StopPlaceType>onstreetBus</StopPlaceType>
+                <quays>
+                  <Quay id="naptStop:2400100348" version="1">
+                    <Centroid>
+                      <Location>
+                        <Longitude>1.4324975357</Longitude>
+                        <Latitude>51.3469852361</Latitude>
+                        <gml:pos srsName="UKOS">639127.0 166471.0</gml:pos>
+                      </Location>
+                    </Centroid>
+                    <placeTypes>
+                      <TypeOfPlaceRef ref="napt:StopType@BCT"/>
+                      <TypeOfPlaceRef ref="napt:StopType@MKD"/>
+                    </placeTypes>
+                    <RoadAddress id="naptStop:2400100348@address" version="any">
+                      <RoadName>Detling Avenue</RoadName>
+                      <BearingCompass>SE</BearingCompass>
+                    </RoadAddress>
+                    <NameSuffix>opp</NameSuffix>
+                    <Landmark>White Deer Park Nursing Home</Landmark>
+                    <TransportMode>bus</TransportMode>
+                    <PublicCode>kntgwjdg</PublicCode>
+                    <QuayType>busStop</QuayType>
+                  </Quay>
+                </quays>
+              </StopPlace>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="naptStop:9100ABDARE" version="1" responsibilitySetRef="nptgAdminArea:110" order="1">
+              <ScheduledStopPoint id="naptStop:9100ABDARE" created="2006-09-08T14:30:00" changed="2007-09-26T13:00:00" modification="revise" version="1" responsibilitySetRef="nptgAdminArea:110">
+                <Name>Aberdare Rail Station</Name>
+                <stopAreas>
+                  <StopAreaRef created="2006-12-08T00:00:00" changed="2006-12-08T00:00:00" version="0" modification="new" ref="naptStop:910GABDARE"/>
+                </stopAreas>
+                <ShortStopCode>ABA</ShortStopCode>
+                <PublicCode type="napt:TIPLOC">ABDARE</PublicCode>
+              </ScheduledStopPoint>
+              <StopPlace id="naptStop:9100ABDARE" version="1" responsibilitySetRef="nptgAdminArea:110">
+                <Name>Aberdare Rail Station</Name>
+                <Centroid>
+                  <Location>
+                    <Longitude>-3.4430991465</Longitude>
+                    <Latitude>51.715057473</Latitude>
+                    <gml:pos srsName="UKOS">300400.0 202800.0</gml:pos>
+                  </Location>
+                </Centroid>
+                <placeTypes>
+                  <TypeOfPlaceRef ref="napt:StopType@RLY"/>
+                </placeTypes>
+                <PostalAddress id="naptStop:9100ABDARE@address" version="1">
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-WLS"/>
+                  <BuildingName>Aberdare station</BuildingName>
+                  <Street>Abernant Road</Street>
+                  <Town>Aberdare</Town>
+                  <PostCode>CF44 0PU</PostCode>
+                  <Province>Mid Glamorgan</Province>
+                </PostalAddress>
+                <TopographicPlaceRef ref="nptgLocality:E0054662" versionRef="1">Aberdare</TopographicPlaceRef>
+                <AtCentre>true</AtCentre>
+                <entrances>
+                  <StopPlaceEntrance id="naptStop:9100ABDARE0A" version="1">
+                    <Name>Aberdare Rail Station - Main Entrance</Name>
+                    <Centroid>
+                      <Location>
+                        <Longitude>-3.4430991462</Longitude>
+                        <Latitude>51.715057474</Latitude>
+                        <gml:pos srsName="UKOS">300400.0 202800.0</gml:pos>
+                      </Location>
+                    </Centroid>
+                    <placeTypes>
+                      <TypeOfPlaceRef ref="napt:StopType@RSE"/>
+                    </placeTypes>
+                    <RoadAddress id="naptStop:9100ABDARE0A" version="any">
+                      <RoadName>Station Road  Avenue</RoadName>
+                      <BearingCompass>SE</BearingCompass>
+                    </RoadAddress>
+                  </StopPlaceEntrance>
+                </entrances>
+                <TransportMode>rail</TransportMode>
+                <tariffZones>
+                  <TariffZoneRef created="2009-10-29T16:30:45" changed="2009-10-29T16:30:45" modification="new" ref="nptg:TariffZone:ABDARE"/>
+                </tariffZones>
+                <StopPlaceType>railStation</StopPlaceType>
+                <quays>
+                  <Quay id="naptStop:9100ABDARE01" version="1">
+                    <Name>Platform 1</Name>
+                    <Centroid>
+                      <Location>
+                        <Longitude>-3.4430991462</Longitude>
+                        <Latitude>51.715057474</Latitude>
+                        <gml:pos srsName="UKOS">300400.0 202800.0</gml:pos>
+                      </Location>
+                    </Centroid>
+                    <placeTypes>
+                      <TypeOfPlaceRef ref="napt:StopType@PLT"/>
+                    </placeTypes>
+                    <TransportMode>rail</TransportMode>
+                    <QuayType>railPlatform</QuayType>
+                  </Quay>
+                  <Quay id="naptStop:9100ABDARE02" version="1">
+                    <Name>Platform 2</Name>
+                    <Centroid>
+                      <Location>
+                        <Longitude>-3.4430991462</Longitude>
+                        <Latitude>51.715057474</Latitude>
+                        <gml:pos srsName="UKOS">300400.0 202800.0</gml:pos>
+                      </Location>
+                    </Centroid>
+                    <placeTypes>
+                      <TypeOfPlaceRef ref="napt:StopType@PLT"/>
+                    </placeTypes>
+                    <TransportMode>rail</TransportMode>
+                    <QuayType>railPlatform</QuayType>
+                  </Quay>
+                </quays>
+              </StopPlace>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="naptStop:9100ABDO" version="1" responsibilitySetRef="nptgAdminArea:110" order="1">
+              <ScheduledStopPoint id="naptStop:9100ABDO" created="2006-09-08T14:30:00" changed="2007-09-26T13:00:00" modification="revise" version="1" responsibilitySetRef="nptgAdminArea:110">
+                <Name>Aberdour Rail Station</Name>
+                <stopAreas>
+                  <StopAreaRef created="2006-12-08T00:00:00" changed="2006-12-08T00:00:00" version="0" modification="new" ref="naptStop:910GABDO"/>
+                </stopAreas>
+                <ShortStopCode>AUR</ShortStopCode>
+                <PublicCode type="napt:TIPLOC">ABDO</PublicCode>
+              </ScheduledStopPoint>
+              <StopPlace id="naptStop:9100ABDO" version="1" responsibilitySetRef="nptgAdminArea:110">
+                <Name>Aberdour Rail Station</Name>
+                <Centroid>
+                  <Location>
+                    <Longitude>-3.30056001734</Longitude>
+                    <Latitude>56.05459191149</Latitude>
+                    <gml:pos srsName="UKOS">319100.0 685400.0</gml:pos>
+                  </Location>
+                </Centroid>
+                <placeTypes>
+                  <TypeOfPlaceRef ref="napt:StopType@RLY"/>
+                </placeTypes>
+                <PostalAddress id="naptStop:9100ABDO@address" version="1">
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-SCT"/>
+                  <BuildingName>Aberdour station</BuildingName>
+                  <Street>Station Place</Street>
+                  <Town>Aberdour</Town>
+                  <PostCode> KY3 0SN</PostCode>
+                  <Province>Fife,</Province>
+                </PostalAddress>
+                <TopographicPlaceRef ref="nptgLocality:ES000016" versionRef="EXTERNAL">Aberdour</TopographicPlaceRef>
+                <AtCentre>true</AtCentre>
+                <entrances>
+                  <StopPlaceEntrance id="naptStop:9100ABDO0A" version="1">
+                    <Name>Aberdour Rail Station - Main Entrance</Name>
+                    <Centroid>
+                      <Location>
+                        <Longitude>-3.4430991462</Longitude>
+                        <Latitude>51.715057474</Latitude>
+                        <gml:pos srsName="UKOS">300400.0 202800.0</gml:pos>
+                      </Location>
+                    </Centroid>
+                    <placeTypes>
+                      <TypeOfPlaceRef ref="napt:StopType@RSE" versionRef="EXTERNAL"/>
+                    </placeTypes>
+                    <RoadAddress id="naptStop:9100ABDO0A" version="any">
+                      <RoadName>Station Road  Avenue</RoadName>
+                      <BearingCompass>SE</BearingCompass>
+                    </RoadAddress>
+                  </StopPlaceEntrance>
+                </entrances>
+                <TransportMode>rail</TransportMode>
+                <tariffZones>
+                  <TariffZoneRef created="2009-10-29T16:30:45" changed="2009-10-29T16:30:45" modification="new" ref="nptg:TariffZone:ABDO" versionRef="0"/>
+                </tariffZones>
+                <StopPlaceType>railStation</StopPlaceType>
+                <mainTerminusForPlaces>
+                  <TopographicPlaceRef created="2004-01-13T00:00:00" changed="2004-01-13T00:00:00" ref="ES000016" versionRef="0"/>
+                  <TopographicPlaceRef created="2004-01-13T00:00:00" changed="2004-01-13T00:00:00" ref="ES000892" versionRef="0"/>
+                  <TopographicPlaceRef created="2004-01-13T00:00:00" changed="2004-01-13T00:00:00" ref="N0067072" versionRef="0"/>
+                  <TopographicPlaceRef created="2004-01-13T00:00:00" changed="2004-01-13T00:00:00" ref="N0071887" versionRef="0"/>
+                  <TopographicPlaceRef created="2004-01-13T00:00:00" changed="2004-01-13T00:00:00" ref="N0071892" versionRef="0"/>
+                  <TopographicPlaceRef created="2004-01-13T00:00:00" changed="2004-01-13T00:00:00" ref="N0071897" versionRef="0"/>
+                  <TopographicPlaceRef created="2004-01-13T00:00:00" changed="2004-01-13T00:00:00" ref="N0071898" versionRef="0"/>
+                </mainTerminusForPlaces>
+                <quays>
+                  <Quay id="naptStop:9100ABDO01" version="1">
+                    <Name>Platform 1</Name>
+                    <Centroid>
+                      <Location>
+                        <Longitude>-3.4430991462</Longitude>
+                        <Latitude>51.715057474</Latitude>
+                        <gml:pos srsName="UKOS">300400.0 202800.0</gml:pos>
+                      </Location>
+                    </Centroid>
+                    <placeTypes>
+                      <TypeOfPlaceRef ref="napt:StopType@PLT"/>
+                    </placeTypes>
+                    <TransportMode>rail</TransportMode>
+                    <QuayType>railPlatform</QuayType>
+                  </Quay>
+                  <Quay id="naptStop:9100ABDO02" version="1">
+                    <Name>Platform 2</Name>
+                    <Centroid>
+                      <Location>
+                        <Longitude>-3.4430991462</Longitude>
+                        <Latitude>51.715057474</Latitude>
+                        <gml:pos srsName="UKOS">300400.0 202800.0</gml:pos>
+                      </Location>
+                    </Centroid>
+                    <placeTypes>
+                      <TypeOfPlaceRef ref="napt:StopType@PLT"/>
+                    </placeTypes>
+                    <TransportMode>rail</TransportMode>
+                    <QuayType>railPlatform</QuayType>
+                  </Quay>
+                </quays>
+              </StopPlace>
+            </PassengerStopAssignment>
+          </stopAssignments>
+        </ServiceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2022-02-15T09:30:46Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2022-02-15T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <dataObjects>
+    <CompositeFrame id="SKDUPD_example_3_Leo_Express" version="any">
+      <Name>Example of Encoding for   SKDUPD example Leo_Express in NeTEx</Name>
+      <codespaces>
+        <Codespace id="op_cs">
+          <Xmlns>op</Xmlns>
+          <XmlnsUrl>http://www.operator.fi/</XmlnsUrl>
+          <Description>Operator's data</Description>
+        </Codespace>
+        <Codespace id="uic_cs">
+          <Xmlns>uic</Xmlns>
+          <XmlnsUrl>http://www.uic.org/</XmlnsUrl>
+          <Description>UIC data</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op_cs"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="RF1" version="any">
+          <dataSources>
+            <DataSource id="uic:0060" version="any"/>
+          </dataSources>
+        </ResourceFrame>
+        <ServiceCalendarFrame id="uic:SKDUPD_example_2_3_Leo_Express" version="any">
+          <operatingPeriods>
+            <UicOperatingPeriod id="uic:SKDUPD_example_2_3_Leo_Express" version="any">
+              <FromDate>2022-04-01T00:00:00</FromDate>
+              <ToDate>2022-12-10T23:59:59</ToDate>
+              <ValidDayBits>11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111</ValidDayBits>
+            </UicOperatingPeriod>
+          </operatingPeriods>
+        </ServiceCalendarFrame>
+        <ServiceFrame id="SKDUPD_example_3_Leo_Express" version="any">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:005434124" version="any">
+              <Name lang="cz">Bohumin</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005434364" version="any">
+              <Name lang="cz">Ostrava Hlavni Nadrazi</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005434434" version="any">
+              <Name lang="cz">Ostrava Svinov</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005434694" version="any">
+              <Name lang="cz">Studenka</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005434804" version="any">
+              <Name lang="cz">Suchdol Nad Ordrou</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005433722" version="any">
+              <Name lang="cz">Hranice Na Morave</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005434662" version="any">
+              <Name lang="cz">Prerov</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005434362" version="any">
+              <Name lang="cz">Olomouc Hlavni Nadrazi</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005433312" version="any">
+              <Name lang="cz">Cervenka</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005434282" version="any">
+              <Name lang="cz">Mohelnice</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005435502" version="any">
+              <Name lang="cz">Zabreh Na Morave</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005453613" version="any">
+              <Name lang="cz">Pardubice Hlavni Nadrazi</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005453414" version="any">
+              <Name lang="cz">Kolin</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005457176" version="any">
+              <Name lang="cz">Praha-Libin</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005457076" version="any">
+              <Name lang="cz">Praha Hlavni Nadrazin</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <serviceLinks>
+            <ServiceLink id="005434124+005434364" version="any">
+              <Distance>8700</Distance>
+              <FromPointRef version="any" ref="uic:005434124">Bohumin</FromPointRef>
+              <ToPointRef version="any" ref="uic:005434364">Ostrava Hlavni Nadrazi</ToPointRef>
+            </ServiceLink>
+            <ServiceLink id="005434364+005434434" version="any">
+              <Distance>5300</Distance>
+              <FromPointRef version="any" ref="uic:005434364">Ostrava Hlavni Nadrazi</FromPointRef>
+              <ToPointRef version="any" ref="uic:005434434">Ostrava Svinov</ToPointRef>
+            </ServiceLink>
+            <ServiceLink id="005434434+005434694" version="any">
+              <Distance>17200</Distance>
+              <FromPointRef version="any" ref="uic:005434434">Ostrava Svinov</FromPointRef>
+              <ToPointRef version="any" ref="uic:005434694">Studenka</ToPointRef>
+            </ServiceLink>
+            <ServiceLink id="005434694+005434804" version="any">
+              <Distance>12000</Distance>
+              <FromPointRef version="any" ref="uic:005434694">Studenka</FromPointRef>
+              <ToPointRef version="any" ref="uic:005434804">Suchdol Nad Ordrou</ToPointRef>
+            </ServiceLink>
+            <ServiceLink id="005434804+005433722" version="any">
+              <Distance>20900</Distance>
+              <FromPointRef version="any" ref="uic:005434804">Suchdol Nad Ordrou</FromPointRef>
+              <ToPointRef version="any" ref="uic:005433722">Hranice Na Morave</ToPointRef>
+            </ServiceLink>
+            <ServiceLink id="005433722+005434662" version="any">
+              <Distance>28300</Distance>
+              <FromPointRef version="any" ref="uic:005433722">Hranice Na Morave</FromPointRef>
+              <ToPointRef version="any" ref="uic:005434662">Prerov</ToPointRef>
+            </ServiceLink>
+            <ServiceLink id="005434662+005434362" version="any">
+              <Distance>22300</Distance>
+              <FromPointRef version="any" ref="uic:005434662">Prerov</FromPointRef>
+              <ToPointRef version="any" ref="uic:005434362">Olomouc Hlavni Nadrazi</ToPointRef>
+            </ServiceLink>
+            <ServiceLink id="005434362+005433312" version="any">
+              <Distance>21000</Distance>
+              <FromPointRef version="any" ref="uic:005434362">Olomouc Hlavni Nadrazi</FromPointRef>
+              <ToPointRef version="any" ref="uic:005433312">Cervenka</ToPointRef>
+            </ServiceLink>
+            <ServiceLink id="005433312+005434282" version="any">
+              <Distance>12700</Distance>
+              <FromPointRef version="any" ref="uic:005433312">Cervenka</FromPointRef>
+              <ToPointRef version="any" ref="uic:005434282">Mohelnice</ToPointRef>
+            </ServiceLink>
+            <ServiceLink id="005434282+005435502" version="any">
+              <Distance>11800</Distance>
+              <FromPointRef version="any" ref="uic:005434282">Mohelnice</FromPointRef>
+              <ToPointRef version="any" ref="uic:005435502">Zabreh Na Morave</ToPointRef>
+            </ServiceLink>
+            <ServiceLink id="005435502+005453613" version="any">
+              <Distance>99100</Distance>
+              <FromPointRef version="any" ref="uic:005435502">Zabreh Na Morave</FromPointRef>
+              <ToPointRef ref="uic:005453613">Pardubice Hlavni Nadrazi</ToPointRef>
+            </ServiceLink>
+            <ServiceLink id="005453613+005453414" version="any">
+              <Distance>42000</Distance>
+              <FromPointRef version="any" ref="uic:005453613">Pardubice Hlavni Nadrazi</FromPointRef>
+              <ToPointRef ref="uic:005453414">Kolin</ToPointRef>
+            </ServiceLink>
+            <ServiceLink id="005453414+005457176" version="any">
+              <Distance>56700</Distance>
+              <FromPointRef version="any" ref="uic:005453414">Kolin</FromPointRef>
+              <ToPointRef version="any" ref="uic:005457176">Praha-Libin</ToPointRef>
+            </ServiceLink>
+            <ServiceLink id="005457176+005457076" version="any">
+              <Distance>5700</Distance>
+              <FromPointRef version="any" ref="uic:005457176">Praha-Libin</FromPointRef>
+              <ToPointRef version="any" ref="uic:005457076">Praha Hlavni Nadrazin</ToPointRef>
+            </ServiceLink>
+          </serviceLinks>
+        </ServiceFrame>
+        <TimetableFrame id="SKDUPD_example_3_Leo_Express" version="any">
+          <vehicleJourneys>
+            <ServiceJourney id="41" dataSourceRef="uic:0060" changed="2022-01-26T09:51:00" version="any">
+              <Name>Classic Train</Name>
+              <TransportMode>rail</TransportMode>
+              <TransportSubmode>
+                <RailSubmode>longDistance</RailSubmode>
+              </TransportSubmode>
+              <TypeOfProductCategoryRef ref="63" versionRef="EXTERNAL">Intercity</TypeOfProductCategoryRef>
+              <TypeOfServiceRef ref="9" versionRef="EXTERNAL">Intercity</TypeOfServiceRef>
+              <DepartureTime>06:36:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="uic:SKDUPD_example_2_3_Leo_Express"/>
+              </dayTypes>
+              <OperatorRef ref="uic:3244" versionRef="EXTERNAL">LE</OperatorRef>
+              <trainNumbers>
+                <TrainNumberRef version="any" ref="410"/>
+              </trainNumbers>
+              <parts>
+                <JourneyPart id="41@005434124+005434124-1" version="any">
+                  <ParentJourneyRef version="any" ref="41"/>
+                  <MainPartRef version="any" ref="41@005434124+005434124-1"/>
+                  <FromStopPointRef version="any" ref="uic:005434124"/>
+                  <ToStopPointRef version="any" ref="uic:005434124"/>
+                  <StartTime>06:57:00</StartTime>
+                  <EndTime>09:55:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="facilities" versionRef="EXTERNAL"/>
+                  <facilities>
+                    <ServiceFacilitySet id="41@005434124+005434124@F47" version="any">
+                      <TypeOfFacilityRef ref="F47" versionRef="EXTERNAL"/>
+                      <PassengerCommsFacilityList>powerSupplySockets</PassengerCommsFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="41@005434124+005434124@F21" version="any">
+                      <TypeOfFacilityRef ref="F21" versionRef="EXTERNAL"/>
+                      <MobilityFacilityList>suitableForHeaviliyDisabled</MobilityFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="41@005434124+005434124@28" version="any">
+                      <TypeOfFacilityRef ref="F28" versionRef="EXTERNAL"/>
+                      <MobilityFacilityList>suitableForWheelchairs</MobilityFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="41@005434124+005434124@F4" version="any">
+                      <TypeOfFacilityRef ref="F4" versionRef="EXTERNAL"/>
+                      <FareClasses>firstClass</FareClasses>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="41@005434124+005434124@F45" version="any">
+                      <TypeOfFacilityRef ref="F45" versionRef="EXTERNAL"/>
+                      <PassengerCommsFacilityList>powerSupplySockets</PassengerCommsFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="41@005434124+005434124@F5" version="any">
+                      <TypeOfFacilityRef ref="F5" versionRef="EXTERNAL"/>
+                      <FareClasses>secondClass</FareClasses>
+                    </ServiceFacilitySet>
+                  </facilities>
+                </JourneyPart>
+              </parts>
+              <calls>
+                <Call id="41-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005434124">Bohumin</ScheduledStopPointRef>
+                  <OnwardServiceLinkRef version="any" ref="005434124+005434364"/>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:36:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="41-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005434364">Ostrava Hlavni Nadrazi</ScheduledStopPointRef>
+                  <OnwardServiceLinkRef version="any" ref="005434364+005434434"/>
+                  <Arrival>
+                    <Time>06:42:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:44:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="41-41" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005434434">Ostrava Svinov</ScheduledStopPointRef>
+                  <OnwardServiceLinkRef version="any" ref="005434434+005434694"/>
+                  <Arrival>
+                    <Time>06:50:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:52:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="41-4" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005434694">Studenka</ScheduledStopPointRef>
+                  <OnwardServiceLinkRef version="any" ref="005434694+005434804"/>
+                  <Arrival>
+                    <Time>07:01:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>07:02:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="41-5" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005434804">Suchdol Nad Ordrou</ScheduledStopPointRef>
+                  <OnwardServiceLinkRef version="any" ref="005434804+005433722"/>
+                  <Arrival>
+                    <Time>07:08:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>07:09:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="41-6" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005433722">Hranice Na Morave</ScheduledStopPointRef>
+                  <OnwardServiceLinkRef version="any" ref="005433722+005434662"/>
+                  <Arrival>
+                    <Time>07:22:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>07:23:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="41-7" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005434662">Prerov</ScheduledStopPointRef>
+                  <OnwardServiceLinkRef version="any" ref="005434662+005434362"/>
+                  <Arrival>
+                    <Time>07:39:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>07:44:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="41-8" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005434362">Olomouc Hlavni Nadrazi</ScheduledStopPointRef>
+                  <OnwardServiceLinkRef version="any" ref="005434362+005433312"/>
+                  <Arrival>
+                    <Time>07:58:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>08:00:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="41-9" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005433312">Cervenka</ScheduledStopPointRef>
+                  <OnwardServiceLinkRef version="any" ref="005433312+005434282"/>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+                <Call id="41-10" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005434282">Mohelnice</ScheduledStopPointRef>
+                  <OnwardServiceLinkRef version="any" ref="005434282+005435502"/>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+                <Call id="41-11" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005435502">Zabreh Na Morave</ScheduledStopPointRef>
+                  <OnwardServiceLinkRef version="any" ref="005435502+005453613"/>
+                  <Arrival>
+                    <Time>08:21:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>08:22:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="41-12" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005453613">Pardubice Hlavni Nadrazi</ScheduledStopPointRef>
+                  <OnwardServiceLinkRef version="any" ref="005453613+005453414"/>
+                  <Arrival>
+                    <Time>09:34:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>09:35:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="41-14" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005453414">Kolin</ScheduledStopPointRef>
+                  <OnwardServiceLinkRef version="any" ref="005453414+005457176"/>
+                  <Arrival>
+                    <Time>09:54:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>09:55:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="41-15" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005457176">Praha-Libin</ScheduledStopPointRef>
+                  <OnwardServiceLinkRef version="any" ref="005457176+005457076"/>
+                  <Arrival>
+                    <Time>10:32:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>10:32:00</Time>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+                <Call id="41-16" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005457076">Praha Hlavni Nadrazin</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>10:39:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+              <facilities>
+                <ServiceFacilitySet id="41@reservation" version="any">
+                  <TypeOfFacilityRef ref="R11" versionRef="EXTERNAL"/>
+                  <ServiceReservationFacilityList>reservationsPossible</ServiceReservationFacilityList>
+                  <UicProductCharacteristicList>tariffCommunVoyageurs</UicProductCharacteristicList>
+                </ServiceFacilitySet>
+              </facilities>
+            </ServiceJourney>
+          </vehicleJourneys>
+          <trainNumbers>
+            <TrainNumber id="410" version="any">
+              <ForAdvertisement>410</ForAdvertisement>
+              <ForProduction>410</ForProduction>
+            </TrainNumber>
+          </trainNumbers>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

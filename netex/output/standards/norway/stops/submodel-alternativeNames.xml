@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2016-07-07T16:07:07Z</PublicationTimestamp>
+  <ParticipantRef>RUT</ParticipantRef>
+  <Description>Example of alternative stop names</Description>
+  <dataObjects>
+    <CompositeFrame id="RUT:CompositeFrame" created="2016-07-07T16:07:07Z" version="any">
+      <ValidBetween>
+        <FromDate>2013-04-07T00:00:00</FromDate>
+      </ValidBetween>
+      <codespaces>
+        <Codespace id="nhr">
+          <Xmlns>NHR</Xmlns>
+          <XmlnsUrl>http://www.rutebanken.no/stoppestedregister</XmlnsUrl>
+        </Codespace>
+      </codespaces>
+      <frames>
+        <ResourceFrame id="RUT:ResourceFrame" version="any">
+          <organisations>
+            <Authority id="RUT:Company:Ruter" version="any">
+              <CompanyNumber>00000000</CompanyNumber>
+              <Name>Nasjonalt stoppestedregister</Name>
+              <LegalName>RUTER AS</LegalName>
+              <OrganisationType>authority</OrganisationType>
+            </Authority>
+          </organisations>
+        </ResourceFrame>
+        <SiteFrame id="RUT:SiteFrame" version="any">
+          <stopPlaces>
+            <StopPlace id="NHR:StopPlace:Nationaltheatret" version="any">
+              <Name lang="nob">Nationaltheatret</Name>
+              <alternativeNames>
+                <AlternativeName>
+                  <NameType>alias</NameType>
+                  <Name lang="nob">Nasjonalteateret</Name>
+                </AlternativeName>
+                <AlternativeName>
+                  <NameType>translation</NameType>
+                  <Name lang="eng">National theatre</Name>
+                </AlternativeName>
+              </alternativeNames>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

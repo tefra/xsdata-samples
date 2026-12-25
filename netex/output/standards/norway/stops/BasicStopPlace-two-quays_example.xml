@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2016-04-29T12:30:00Z</PublicationTimestamp>
+  <ParticipantRef>NSR</ParticipantRef>
+  <dataObjects>
+    <CompositeFrame id="NSR:CompositeFrame:1" version="any">
+      <validityConditions>
+        <AvailabilityCondition id="NSR:AvailabilityCondition:1" version="any">
+          <FromDate>2017-03-08T12:12:00Z</FromDate>
+        </AvailabilityCondition>
+      </validityConditions>
+      <codespaces>
+        <Codespace id="NRS">
+          <Xmlns>NSR</Xmlns>
+          <XmlnsUrl>http://www.rutebanken.org/ns/nsr</XmlnsUrl>
+        </Codespace>
+      </codespaces>
+      <frames>
+        <SiteFrame id="NSR:SiteFrame:1" version="any">
+          <stopPlaces>
+            <StopPlace id="NSR:StopPlace:12345678" version="any">
+              <Centroid>
+                <Location id="NSR:Location:1" srsName="WGS84">
+                  <Longitude>10.824609</Longitude>
+                  <Latitude>59.913915</Latitude>
+                </Location>
+              </Centroid>
+              <AccessibilityAssessment id="NSR:AccessibilityAssessment:1" version="any">
+                <MobilityImpairedAccess>true</MobilityImpairedAccess>
+                <limitations>
+                  <AccessibilityLimitation id="NSR:AccessibilityAssessment:1" version="any">
+                    <WheelchairAccess>true</WheelchairAccess>
+                    <StepFreeAccess>true</StepFreeAccess>
+                  </AccessibilityLimitation>
+                </limitations>
+              </AccessibilityAssessment>
+              <placeEquipments>
+                <GeneralSign id="NSR:GeneralSign:1" version="any">
+                  <privateCodes>
+                    <PrivateCode>512</PrivateCode>
+                  </privateCodes>
+                  <SignContentType>transportMode</SignContentType>
+                </GeneralSign>
+              </placeEquipments>
+              <TransportMode>bus</TransportMode>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+              <quays>
+                <Quay id="NSR:Quay:12345679" version="any">
+                  <Centroid>
+                    <Location>
+                      <Longitude>10.8244793</Longitude>
+                      <Latitude>59.9138612</Latitude>
+                    </Location>
+                  </Centroid>
+                  <Lighting>poorlyLit</Lighting>
+                  <facilities>
+                    <SiteFacilitySetRef ref="NSR:SiteFacilitySet:timetablePoster"/>
+                    <SiteFacilitySetRef ref="NSR:SiteFacilitySet:fareInformation"/>
+                  </facilities>
+                  <PublicCode>Sør</PublicCode>
+                  <CompassBearing>200.0</CompassBearing>
+                </Quay>
+                <Quay id="NSR:Quay:12345670" version="any">
+                  <Centroid>
+                    <Location>
+                      <Longitude>10.8247039</Longitude>
+                      <Latitude>59.9139819</Latitude>
+                    </Location>
+                  </Centroid>
+                  <Lighting>wellLit</Lighting>
+                  <facilities>
+                    <SiteFacilitySetRef ref="NSR:SiteFacilitySet:timetablePoster"/>
+                  </facilities>
+                  <PublicCode>Nord</PublicCode>
+                  <CompassBearing>20.0</CompassBearing>
+                </Quay>
+              </quays>
+            </StopPlace>
+          </stopPlaces>
+          <siteFacilitySets>
+            <SiteFacilitySet id="NSR:SiteFacilitySet:timetablePoster" version="any">
+              <PassengerInformationEquipmentList>timetablePoster</PassengerInformationEquipmentList>
+            </SiteFacilitySet>
+            <SiteFacilitySet id="NSR:SiteFacilitySet:lineNetworkPlan" version="any">
+              <PassengerInformationEquipmentList>lineNetworkPlan</PassengerInformationEquipmentList>
+            </SiteFacilitySet>
+            <SiteFacilitySet id="NSR:SiteFacilitySet:realTimeDepartures" version="any">
+              <PassengerInformationEquipmentList>realTimeDepartures</PassengerInformationEquipmentList>
+            </SiteFacilitySet>
+            <SiteFacilitySet id="NSR:SiteFacilitySet:fareInformation" version="any">
+              <PassengerInformationEquipmentList>fareInformation</PassengerInformationEquipmentList>
+            </SiteFacilitySet>
+          </siteFacilitySets>
+        </SiteFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

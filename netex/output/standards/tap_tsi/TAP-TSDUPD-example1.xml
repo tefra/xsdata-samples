@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2022-12-17T09:30:46Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2022-12-17T09:30:47Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <Description>UIC Location data example</Description>
+  <dataObjects>
+    <CompositeFrame id="TSDUPD-example" version="1">
+      <Description>Draft example to map a TSDUPD location data set into NeTEx.</Description>
+      <codespaces>
+        <Codespace id="op_cs">
+          <Xmlns>op</Xmlns>
+          <XmlnsUrl>http://www.operator.gr/</XmlnsUrl>
+          <Description>Operator's data - specific to operator</Description>
+        </Codespace>
+        <Codespace id="uic_cs">
+          <Xmlns>uic</Xmlns>
+          <XmlnsUrl>http://www.uic.org/</XmlnsUrl>
+          <Description>UIC stop  and RU/operator data - standardised across companies</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op_cs"/>
+      </FrameDefaults>
+      <frames>
+        <SiteFrame id="TSDUPD-example" version="any">
+          <topographicPlaces>
+            <TopographicPlace id="gr@piraeus’" version="1">
+              <Descriptor>
+                <Name>Piraeus</Name>
+              </Descriptor>
+            </TopographicPlace>
+          </topographicPlaces>
+          <stopPlaces>
+            <StopPlace id="uic:007300101" version="any">
+              <validityConditions>
+                <AvailabilityCondition id="uic:007300101" version="any">
+                  <FromDate>2021-08-12T12:00:00</FromDate>
+                  <ToDate>2999-12-31T12:00:00</ToDate>
+                </AvailabilityCondition>
+              </validityConditions>
+              <Name>Piraeus</Name>
+              <ShortName>Piraeus</ShortName>
+              <Centroid>
+                <Location>
+                  <Longitude>23.3833</Longitude>
+                  <Latitude>37.5656</Latitude>
+                </Location>
+              </Centroid>
+              <AccessibilityAssessment id="uic:007300101" version="any">
+                <MobilityImpairedAccess>true</MobilityImpairedAccess>
+                <limitations>
+                  <AccessibilityLimitation id="uic:007300101" version="any">
+                    <WheelchairAccess>true</WheelchairAccess>
+                  </AccessibilityLimitation>
+                </limitations>
+              </AccessibilityAssessment>
+              <alternativeNames>
+                <AlternativeName id="uic:6000036_fr" version="any">
+                  <Lang>fr</Lang>
+                  <NameType>translation</NameType>
+                  <Name lang="fr">Pir_Frenc</Name>
+                </AlternativeName>
+                <AlternativeName id="uic:6000036_it" version="any">
+                  <Lang>it</Lang>
+                  <NameType>translation</NameType>
+                  <Name lang="it">Pir_Italian’--</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <facilities>
+                <SiteFacilitySet id="uic:007300101" version="any">
+                  <AssistanceFacilityList>wheelchairUse boardingAssistance</AssistanceFacilityList>
+                  <MobilityFacilityList>suitableForHeaviliyDisabled</MobilityFacilityList>
+                </SiteFacilitySet>
+              </facilities>
+              <TopographicPlaceRef version="1" ref="gr@piraeus’">Added info to   into Place </TopographicPlaceRef>
+              <Locale>
+                <TimeZoneOffset>1</TimeZoneOffset>
+              </Locale>
+              <OperatorRef ref="uic:0073" versionRef="EXTERNAL"/>
+              <TransportMode>rail</TransportMode>
+              <StopPlaceType>railStation</StopPlaceType>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="TSDUPD-example" version="any">
+          <Name>Location / STation TSDUPD example </Name>
+          <directions>
+            <Direction id="54" version="uic"/>
+            <Direction id="68" version="uic"/>
+            <Direction id="84" version="uic"/>
+          </directions>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:007300101" version="any">
+              <alternativeTexts>
+                <AlternativeText id="uic:007300101" version="any" attributeName="Name" useForLanguage="fr" order="1">
+                  <Text lang="fr">Pir_French</Text>
+                </AlternativeText>
+                <AlternativeText id="uic:007300101" version="any" attributeName="Name" useForLanguage="it" order="2">
+                  <Text lang="it">Pir_Italian</Text>
+                </AlternativeText>
+              </alternativeTexts>
+              <Name lang="en">Piraeus</Name>
+              <Location>
+                <Longitude>23.3833</Longitude>
+                <Latitude>37.5656</Latitude>
+              </Location>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:007300101_tariff"/>
+              </tariffZones>
+              <ShortName>Piraeus</ShortName>
+              <PublicCode>PIR</PublicCode>
+              <StopType>railStation</StopType>
+              <CountryRef ref="gr"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <connections>
+            <SiteConnection id="007300101" version="any">
+              <Name>Default internal transfer duration for Piraeus</Name>
+              <TransferDuration>
+                <DefaultDuration>PT5M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <ScheduledStopPointRef version="any" ref="uic:007300101"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef version="any" ref="uic:007300101"/>
+              </To>
+            </SiteConnection>
+            <DefaultConnection id="007300101@intercity_rail" version="any">
+              <Name>Default internal transfer duration for Piraeus for intercity</Name>
+              <Description>CHECK - MAY BE WRONG INTERPRETATION: SEE INTERACHNAGE RULE </Description>
+              <TransferDuration>
+                <DefaultDuration>PT8M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+              </From>
+              <To>
+                <TransportMode>intercityRail</TransportMode>
+              </To>
+            </DefaultConnection>
+            <DefaultConnection id="007300101@urban_rail" version="any">
+              <Name>Default internal transfer duration for   for intercity</Name>
+              <Description>CHECK - MAY BE WRONG INTERPRETATION</Description>
+              <TransferDuration>
+                <DefaultDuration>PT7M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>all</TransportMode>
+              </From>
+              <To>
+                <TransportMode>urbanRail</TransportMode>
+              </To>
+            </DefaultConnection>
+            <Connection id="007300101+007350001’" version="any">
+              <Name>  Possibility of transfer and duration for from  Piraeus to other stop  007350001’</Name>
+              <TransferDuration>
+                <DefaultDuration>PT8M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:007300101"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef ref="uic:007350001’" versionRef="EXTERNAL"/>
+              </To>
+            </Connection>
+          </connections>
+          <tariffZones>
+            <TariffZone id="uic:007300101_tariff" version="any">
+              <Name> Piraeus Tariff Zone</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="uic:007300101">Piraeus</ScheduledStopPointRef>
+              </members>
+            </TariffZone>
+          </tariffZones>
+          <stopAssignments>
+            <PassengerStopAssignment id="uic:007300101" version="any" order="1">
+              <Name>Piraeus</Name>
+              <Description>Assign Timetable Station to Physical station. </Description>
+              <ScheduledStopPointRef version="any" ref="uic:007300101"/>
+              <StopPlaceRef version="any" ref="uic:007300101"/>
+            </PassengerStopAssignment>
+          </stopAssignments>
+        </ServiceFrame>
+        <TimetableFrame id="TSDUPD-example" version="any">
+          <interchangeRules>
+            <InterchangeRule id="007300101@54" version="any">
+              <Name>Transfer to service type  54</Name>
+              <MinimumTransferTime>PT8M</MinimumTransferTime>
+              <DistributorFilter>
+                <OperatorRef ref="uic:54" versionRef="EXTERNAL"/>
+                <linesInDirectionRefs>
+                  <LineInDirectionRef>
+                    <DirectionRef version="uic" ref="54"/>
+                  </LineInDirectionRef>
+                </linesInDirectionRefs>
+                <ScheduledStopPointRef version="any" ref="uic:007300101"/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="007300101@any+1073’" version="any">
+              <Name>Transfer to operator 1073 </Name>
+              <MinimumTransferTime>PT6M</MinimumTransferTime>
+              <DistributorFilter>
+                <TransportMode>rail</TransportMode>
+                <OperatorRef ref="uic:1073" versionRef="EXTERNAL"/>
+                <AllLines/>
+                <ScheduledStopPointRef version="any" ref="uic:007300101"/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="007300101@1073+any" version="any">
+              <Name>Transfer from operator 1073 </Name>
+              <MinimumTransferTime>PT5M</MinimumTransferTime>
+              <FeederFilter>
+                <TransportMode>rail</TransportMode>
+                <OperatorRef ref="uic:1073" versionRef="EXTERNAL"/>
+                <AllLines/>
+                <ScheduledStopPointRef version="any" ref="uic:007300101"/>
+              </FeederFilter>
+            </InterchangeRule>
+            <InterchangeRule id="007300101@1073+1180" version="any">
+              <Name>Transfer between operator 1073  and operator 1180</Name>
+              <MinimumTransferTime>PT9M</MinimumTransferTime>
+              <FeederFilter>
+                <TransportMode>rail</TransportMode>
+                <OperatorRef ref="uic:1073" versionRef="EXTERNAL"/>
+                <LineInDirectionRef>
+                  <DirectionRef version="uic" ref="68"/>
+                </LineInDirectionRef>
+                <ScheduledStopPointRef version="any" ref="uic:007300101"/>
+              </FeederFilter>
+              <DistributorFilter>
+                <TransportMode>rail</TransportMode>
+                <OperatorRef ref="uic:1180" versionRef="EXTERNAL"/>
+                <LineInDirectionRef>
+                  <DirectionRef version="uic" ref="84"/>
+                </LineInDirectionRef>
+                <ScheduledStopPointRef version="any" ref="uic:007300101"/>
+              </DistributorFilter>
+            </InterchangeRule>
+          </interchangeRules>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

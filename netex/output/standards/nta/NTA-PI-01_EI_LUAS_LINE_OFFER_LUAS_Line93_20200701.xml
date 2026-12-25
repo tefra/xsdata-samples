@@ -1,0 +1,3520 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2019-12-17T09:30:46Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2019-12-17T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+    <Description>Request for Luas Line 92</Description>
+    <topics>
+      <NetworkFrameTopic>
+        <selectionValidityConditions>
+          <AvailabilityCondition id="r1" version="any">
+            <FromDate>2020-01-01T00:00:00Z</FromDate>
+          </AvailabilityCondition>
+        </selectionValidityConditions>
+        <TypeOfFrameRef ref="eix:EI:NTA:TypeOfFrame_EI_PI_LINE_OFFER:EIRE_NP"/>
+        <NetworkFilterByValue>
+          <objectReferences>
+            <LineRef ref="93-RED-y11-1" versionRef="any"/>
+            <LineRef ref="93-RED-y11-2" versionRef="any"/>
+            <LineRef ref="93-RED-y11-3" versionRef="any"/>
+          </objectReferences>
+        </NetworkFilterByValue>
+      </NetworkFrameTopic>
+    </topics>
+    <RequestPolicy>
+      <RequestDetail>AllWithXref</RequestDetail>
+    </RequestPolicy>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <dataObjects>
+    <CompositeFrame id="epd:EI:LUAS:TypeOfFrame_EI_PI_LINE_OFFER:93-RED-y11" version="any">
+      <Name>Data for Luas</Name>
+      <TypeOfFrameRef ref="eix:EI:NTA:TypeOfFrame_EI_PI_LINE_OFFER:EIRE_NP"/>
+      <codespaces>
+        <Codespace id="operator_cs">
+          <Xmlns>op</Xmlns>
+          <XmlnsUrl>http://www.transportforireland.ie</XmlnsUrl>
+        </Codespace>
+        <Codespace id="gtfs_cs">
+          <Xmlns>gtfs</Xmlns>
+          <XmlnsUrl>http://google.com</XmlnsUrl>
+          <Description>Google Transit Specification</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="gtfs_cs"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="epd:EI:LUAS:TypeOfFrame_EI_PI_COMMON:93-RED-y11" version="any">
+          <Name>Luas - NeTEx Authority</Name>
+          <TypeOfFrameRef ref="eix:EI:NTA:TypeOfFrame_EI_PI_COMMON:EIRE_NP"/>
+          <responsibilitySets>
+            <ResponsibilitySet id="attribution001" version="any">
+              <Name>Transport For Ireland</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="attribution001" version="any">
+                  <StakeholderRoleType>planning</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="any" ref="noc:10000"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="attribution002" version="any">
+              <Name>Transdev</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="attribution002" version="any">
+                  <StakeholderRoleType>operation</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="any" ref="noc:12345"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <organisations>
+            <Authority id="noc:10000" version="any">
+              <Name>Luas</Name>
+              <Locale>
+                <TimeZone>Europe/Dublin</TimeZone>
+                <DefaultLanguage>EN</DefaultLanguage>
+              </Locale>
+              <ContactDetails>
+                <Url>http://www.transportforireland.ie</Url>
+              </ContactDetails>
+            </Authority>
+            <Operator id="noc:12345" version="any">
+              <Name>Transdev</Name>
+              <Locale>
+                <TimeZone>Europe/Dublin</TimeZone>
+                <DefaultLanguage>EN</DefaultLanguage>
+              </Locale>
+              <ContactDetails>
+                <Url>http://www.transdev.ie</Url>
+              </ContactDetails>
+            </Operator>
+          </organisations>
+        </ResourceFrame>
+        <ServiceFrame id="epd:EI:LUAS:TypeOfFrame_EI_PI_NETWORK:93-RED-y11" version="any">
+          <Name>Luas - NeTEx Line</Name>
+          <TypeOfFrameRef ref="eix:EI:NTA:TypeOfFrame_EI_PI_NETWORK:EIRE_NP"/>
+          <routeLinks>
+            <RouteLink id="10.MF-BH.93-RED@y11-1.104.I" version="any">
+              <Name>Shape for Link</Name>
+              <projections>
+                <LinkSequenceProjection id="10.MF-BH.93-RED@y11-1.104.I@0" version="any">
+                  <ProjectedLinkSequenceRef version="any" ref="10.MF-BH.93-RED@y11-1.104.I" xsi:type="ServicePatternRefStructure"/>
+                </LinkSequenceProjection>
+              </projections>
+              <passingThrough>
+                <PointOnLink id="93-RED-y11-1.104.I@1" version="any" order="1">
+                  <DistanceFromStart>0</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@1" version="any">
+                    <Location>
+                      <Longitude>-6.369841244</Longitude>
+                      <Latitude>53.31672882</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@2" version="any" order="2">
+                  <DistanceFromStart>44.14748011</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@2" version="any">
+                    <Location>
+                      <Longitude>-6.369976538</Longitude>
+                      <Latitude>53.31711715</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@3" version="any" order="3">
+                  <DistanceFromStart>94.63510235</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@3" version="any">
+                    <Location>
+                      <Longitude>-6.370064432</Longitude>
+                      <Latitude>53.31756775</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@4" version="any" order="4">
+                  <DistanceFromStart>108.6707712</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@4" version="any">
+                    <Location>
+                      <Longitude>-6.370074642</Longitude>
+                      <Latitude>53.31769372</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@5" version="any" order="5">
+                  <DistanceFromStart>131.8655982</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@5" version="any">
+                    <Location>
+                      <Longitude>-6.370021762</Longitude>
+                      <Latitude>53.31789973</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@6" version="any" order="6">
+                  <DistanceFromStart>147.9901137</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@6" version="any">
+                    <Location>
+                      <Longitude>-6.369896953</Longitude>
+                      <Latitude>53.31802385</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@7" version="any" order="7">
+                  <DistanceFromStart>166.9637797</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@7" version="any">
+                    <Location>
+                      <Longitude>-6.369800778</Longitude>
+                      <Latitude>53.31818432</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@8" version="any" order="8">
+                  <DistanceFromStart>198.3484893</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@8" version="any">
+                    <Location>
+                      <Longitude>-6.369551499</Longitude>
+                      <Latitude>53.31842359</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@9" version="any" order="9">
+                  <DistanceFromStart>213.9048385</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@9" version="any">
+                    <Location>
+                      <Longitude>-6.369382708</Longitude>
+                      <Latitude>53.31852015</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@10" version="any" order="10">
+                  <DistanceFromStart>243.3157208</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@10" version="any">
+                    <Location>
+                      <Longitude>-6.369016833</Longitude>
+                      <Latitude>53.31866795</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@11" version="any" order="11">
+                  <DistanceFromStart>292.0702078</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@11" version="any">
+                    <Location>
+                      <Longitude>-6.368349539</Longitude>
+                      <Latitude>53.31884757</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@12" version="any" order="12">
+                  <DistanceFromStart>347.8555105</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@12" version="any">
+                    <Location>
+                      <Longitude>-6.367534617</Longitude>
+                      <Latitude>53.31896225</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@13" version="any" order="13">
+                  <DistanceFromStart>385.0710987</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@13" version="any">
+                    <Location>
+                      <Longitude>-6.36697816</Longitude>
+                      <Latitude>53.31899058</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@14" version="any" order="14">
+                  <DistanceFromStart>429.0824608</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@14" version="any">
+                    <Location>
+                      <Longitude>-6.366318403</Longitude>
+                      <Latitude>53.31897256</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@15" version="any" order="15">
+                  <DistanceFromStart>452.2772879</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@15" version="any">
+                    <Location>
+                      <Longitude>-6.365972321</Longitude>
+                      <Latitude>53.31899479</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@16" version="any" order="16">
+                  <DistanceFromStart>472.6733659</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@16" version="any">
+                    <Location>
+                      <Longitude>-6.365670902</Longitude>
+                      <Latitude>53.31902661</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@17" version="any" order="17">
+                  <DistanceFromStart>515.3933846</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@17" version="any">
+                    <Location>
+                      <Longitude>-6.365065659</Longitude>
+                      <Latitude>53.31915313</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@18" version="any" order="18">
+                  <DistanceFromStart>1301.839823</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@18" version="any">
+                    <Location>
+                      <Longitude>-6.354972985</Longitude>
+                      <Latitude>53.3228163</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@19" version="any" order="19">
+                  <DistanceFromStart>1795.695065</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@19" version="any">
+                    <Location>
+                      <Longitude>-6.348610279</Longitude>
+                      <Latitude>53.32509224</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@20" version="any" order="20">
+                  <DistanceFromStart>1926.72178</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@20" version="any">
+                    <Location>
+                      <Longitude>-6.346906182</Longitude>
+                      <Latitude>53.32567982</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@21" version="any" order="21">
+                  <DistanceFromStart>2034.633781</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@21" version="any">
+                    <Location>
+                      <Longitude>-6.345477337</Longitude>
+                      <Latitude>53.32613638</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@22" version="any" order="22">
+                  <DistanceFromStart>2155.831966</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@22" version="any">
+                    <Location>
+                      <Longitude>-6.343837699</Longitude>
+                      <Latitude>53.32660796</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@23" version="any" order="23">
+                  <DistanceFromStart>2160.304101</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@23" version="any">
+                    <Location>
+                      <Longitude>-6.343806298</Longitude>
+                      <Latitude>53.32664348</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@24" version="any" order="24">
+                  <DistanceFromStart>2160.304101</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@24" version="any">
+                    <Location>
+                      <Longitude>-6.343806298</Longitude>
+                      <Latitude>53.32664348</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@25" version="any" order="25">
+                  <DistanceFromStart>2168.366359</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@25" version="any">
+                    <Location>
+                      <Longitude>-6.343685911</Longitude>
+                      <Latitude>53.3266508</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@26" version="any" order="26">
+                  <DistanceFromStart>2451.244425</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@26" version="any">
+                    <Location>
+                      <Longitude>-6.339774214</Longitude>
+                      <Latitude>53.32763903</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@27" version="any" order="27">
+                  <DistanceFromStart>2665.552614</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@27" version="any">
+                    <Location>
+                      <Longitude>-6.336774547</Longitude>
+                      <Latitude>53.32833426</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@28" version="any" order="28">
+                  <DistanceFromStart>2839.615821</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@28" version="any">
+                    <Location>
+                      <Longitude>-6.334449684</Longitude>
+                      <Latitude>53.32904783</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@29" version="any" order="29">
+                  <DistanceFromStart>2885.222838</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@29" version="any">
+                    <Location>
+                      <Longitude>-6.333899681</Longitude>
+                      <Latitude>53.32929182</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@30" version="any" order="30">
+                  <DistanceFromStart>2888.385116</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@30" version="any">
+                    <Location>
+                      <Longitude>-6.333883625</Longitude>
+                      <Latitude>53.32931856</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@31" version="any" order="31">
+                  <DistanceFromStart>2888.385116</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@31" version="any">
+                    <Location>
+                      <Longitude>-6.333883625</Longitude>
+                      <Latitude>53.32931856</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@32" version="any" order="32">
+                  <DistanceFromStart>3020.665122</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@32" version="any">
+                    <Location>
+                      <Longitude>-6.332308957</Longitude>
+                      <Latitude>53.33004256</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@33" version="any" order="33">
+                  <DistanceFromStart>3070.182795</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@33" version="any">
+                    <Location>
+                      <Longitude>-6.331786137</Longitude>
+                      <Latitude>53.33035882</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@34" version="any" order="34">
+                  <DistanceFromStart>3133.190731</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@34" version="any">
+                    <Location>
+                      <Longitude>-6.33121303</Longitude>
+                      <Latitude>53.3308092</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@35" version="any" order="35">
+                  <DistanceFromStart>3205.301757</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@35" version="any">
+                    <Location>
+                      <Longitude>-6.330591735</Longitude>
+                      <Latitude>53.33133979</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@36" version="any" order="36">
+                  <DistanceFromStart>3284.073579</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@36" version="any">
+                    <Location>
+                      <Longitude>-6.32999728</Longitude>
+                      <Latitude>53.33195164</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@37" version="any" order="37">
+                  <DistanceFromStart>3346.105829</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@37" version="any">
+                    <Location>
+                      <Longitude>-6.329646776</Longitude>
+                      <Latitude>53.33246804</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@38" version="any" order="38">
+                  <DistanceFromStart>3453.623269</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@38" version="any">
+                    <Location>
+                      <Longitude>-6.329100731</Longitude>
+                      <Latitude>53.33337717</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@39" version="any" order="39">
+                  <DistanceFromStart>3544.000258</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@39" version="any">
+                    <Location>
+                      <Longitude>-6.328501659</Longitude>
+                      <Latitude>53.3341058</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@40" version="any" order="40">
+                  <DistanceFromStart>3553.899753</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@40" version="any">
+                    <Location>
+                      <Longitude>-6.328394149</Longitude>
+                      <Latitude>53.33416721</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@41" version="any" order="41">
+                  <DistanceFromStart>3611.179766</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@41" version="any">
+                    <Location>
+                      <Longitude>-6.327563122</Longitude>
+                      <Latitude>53.33429937</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@42" version="any" order="42">
+                  <DistanceFromStart>3611.179766</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@42" version="any">
+                    <Location>
+                      <Longitude>-6.327563122</Longitude>
+                      <Latitude>53.33429937</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@43" version="any" order="43">
+                  <DistanceFromStart>3614.342044</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@43" version="any">
+                    <Location>
+                      <Longitude>-6.327518451</Longitude>
+                      <Latitude>53.33428976</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@44" version="any" order="44">
+                  <DistanceFromStart>4241.488757</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@44" version="any">
+                    <Location>
+                      <Longitude>-6.318285559</Longitude>
+                      <Latitude>53.33539132</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@45" version="any" order="45">
+                  <DistanceFromStart>4241.488757</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@45" version="any">
+                    <Location>
+                      <Longitude>-6.318285559</Longitude>
+                      <Latitude>53.33539132</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@46" version="any" order="46">
+                  <DistanceFromStart>4517.235018</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@46" version="any">
+                    <Location>
+                      <Longitude>-6.314213651</Longitude>
+                      <Latitude>53.33583718</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@47" version="any" order="47">
+                  <DistanceFromStart>4577.143281</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@47" version="any">
+                    <Location>
+                      <Longitude>-6.313337881</Longitude>
+                      <Latitude>53.33595962</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@48" version="any" order="48">
+                  <DistanceFromStart>4577.143281</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@48" version="any">
+                    <Location>
+                      <Longitude>-6.313337881</Longitude>
+                      <Latitude>53.33595962</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@49" version="any" order="49">
+                  <DistanceFromStart>4582.2423</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@49" version="any">
+                    <Location>
+                      <Longitude>-6.313263196</Longitude>
+                      <Latitude>53.33594958</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@50" version="any" order="50">
+                  <DistanceFromStart>4751.788754</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@50" version="any">
+                    <Location>
+                      <Longitude>-6.310773059</Longitude>
+                      <Latitude>53.33626488</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@51" version="any" order="51">
+                  <DistanceFromStart>4989.481834</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@51" version="any">
+                    <Location>
+                      <Longitude>-6.307259495</Longitude>
+                      <Latitude>53.33663752</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@52" version="any" order="52">
+                  <DistanceFromStart>4989.481834</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@52" version="any">
+                    <Location>
+                      <Longitude>-6.307259495</Longitude>
+                      <Latitude>53.33663752</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@53" version="any" order="53">
+                  <DistanceFromStart>4992.644111</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@53" version="any">
+                    <Location>
+                      <Longitude>-6.307214827</Longitude>
+                      <Latitude>53.3366279</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@54" version="any" order="54">
+                  <DistanceFromStart>5045.036859</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@54" version="any">
+                    <Location>
+                      <Longitude>-6.306445146</Longitude>
+                      <Latitude>53.33672483</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@55" version="any" order="55">
+                  <DistanceFromStart>5096.930982</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@55" version="any">
+                    <Location>
+                      <Longitude>-6.305731933</Longitude>
+                      <Latitude>53.33691244</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@56" version="any" order="56">
+                  <DistanceFromStart>5167.811162</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@56" version="any">
+                    <Location>
+                      <Longitude>-6.304704255</Longitude>
+                      <Latitude>53.3370776</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@57" version="any" order="57">
+                  <DistanceFromStart>5660.352531</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@57" version="any">
+                    <Location>
+                      <Longitude>-6.297447417</Longitude>
+                      <Latitude>53.33792699</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@58" version="any" order="58">
+                  <DistanceFromStart>5663.180958</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@58" version="any">
+                    <Location>
+                      <Longitude>-6.297416684</Longitude>
+                      <Latitude>53.33794453</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@59" version="any" order="59">
+                  <DistanceFromStart>5663.180958</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@59" version="any">
+                    <Location>
+                      <Longitude>-6.297416684</Longitude>
+                      <Latitude>53.33794453</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@60" version="any" order="60">
+                  <DistanceFromStart>5970.500011</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@60" version="any">
+                    <Location>
+                      <Longitude>-6.292876913</Longitude>
+                      <Latitude>53.33843692</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@61" version="any" order="61">
+                  <DistanceFromStart>5977.208215</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@61" version="any">
+                    <Location>
+                      <Longitude>-6.292785785</Longitude>
+                      <Latitude>53.33846258</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@62" version="any" order="62">
+                  <DistanceFromStart>5977.208215</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@62" version="any">
+                    <Location>
+                      <Longitude>-6.292785785</Longitude>
+                      <Latitude>53.33846258</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@63" version="any" order="63">
+                  <DistanceFromStart>6038.396449</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@63" version="any">
+                    <Location>
+                      <Longitude>-6.291880963</Longitude>
+                      <Latitude>53.33855748</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@64" version="any" order="64">
+                  <DistanceFromStart>6067.188809</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@64" version="any">
+                    <Location>
+                      <Longitude>-6.29147214</Longitude>
+                      <Latitude>53.33864151</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@65" version="any" order="65">
+                  <DistanceFromStart>6090.210538</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@65" version="any">
+                    <Location>
+                      <Longitude>-6.291182307</Longitude>
+                      <Latitude>53.3387542</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@66" version="any" order="66">
+                  <DistanceFromStart>6102.93846</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@66" version="any">
+                    <Location>
+                      <Longitude>-6.291043996</Longitude>
+                      <Latitude>53.33883312</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@67" version="any" order="67">
+                  <DistanceFromStart>6135.588115</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@67" version="any">
+                    <Location>
+                      <Longitude>-6.290808448</Longitude>
+                      <Latitude>53.3390904</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@68" version="any" order="68">
+                  <DistanceFromStart>6161.298036</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@68" version="any">
+                    <Location>
+                      <Longitude>-6.290709413</Longitude>
+                      <Latitude>53.33931368</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@69" version="any" order="69">
+                  <DistanceFromStart>6176.331332</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@69" version="any">
+                    <Location>
+                      <Longitude>-6.290704024</Longitude>
+                      <Latitude>53.33944842</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@70" version="any" order="70">
+                  <DistanceFromStart>6197.70889</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@70" version="any">
+                    <Location>
+                      <Longitude>-6.290756514</Longitude>
+                      <Latitude>53.33963792</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@71" version="any" order="71">
+                  <DistanceFromStart>6410.170652</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@71" version="any">
+                    <Location>
+                      <Longitude>-6.291916877</Longitude>
+                      <Latitude>53.34141621</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@72" version="any" order="72">
+                  <DistanceFromStart>6426.449472</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@72" version="any">
+                    <Location>
+                      <Longitude>-6.292093043</Longitude>
+                      <Latitude>53.3415176</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@73" version="any" order="73">
+                  <DistanceFromStart>6439.449472</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@73" version="any">
+                    <Location>
+                      <Longitude>-6.292271363</Longitude>
+                      <Latitude>53.34156509</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@74" version="any" order="74">
+                  <DistanceFromStart>6449.499348</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@74" version="any">
+                    <Location>
+                      <Longitude>-6.29242146</Longitude>
+                      <Latitude>53.34156724</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@75" version="any" order="75">
+                  <DistanceFromStart>6476.702289</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@75" version="any">
+                    <Location>
+                      <Longitude>-6.292814582</Longitude>
+                      <Latitude>53.34150096</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@76" version="any" order="76">
+                  <DistanceFromStart>6489.855235</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@76" version="any">
+                    <Location>
+                      <Longitude>-6.293008989</Longitude>
+                      <Latitude>53.34152172</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@77" version="any" order="77">
+                  <DistanceFromStart>6500.150865</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@77" version="any">
+                    <Location>
+                      <Longitude>-6.293142282</Longitude>
+                      <Latitude>53.34156857</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@78" version="any" order="78">
+                  <DistanceFromStart>6526.983681</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@78" version="any">
+                    <Location>
+                      <Longitude>-6.293313787</Longitude>
+                      <Latitude>53.34178673</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@79" version="any" order="79">
+                  <DistanceFromStart>6526.983681</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@79" version="any">
+                    <Location>
+                      <Longitude>-6.293313787</Longitude>
+                      <Latitude>53.34178673</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@80" version="any" order="80">
+                  <DistanceFromStart>6532.082701</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@80" version="any">
+                    <Location>
+                      <Longitude>-6.293311993</Longitude>
+                      <Latitude>53.34183165</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@81" version="any" order="81">
+                  <DistanceFromStart>6600.624659</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@81" version="any">
+                    <Location>
+                      <Longitude>-6.293694659</Longitude>
+                      <Latitude>53.34240337</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@82" version="any" order="82">
+                  <DistanceFromStart>6615.657955</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@82" version="any">
+                    <Location>
+                      <Longitude>-6.293674268</Longitude>
+                      <Latitude>53.3425379</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@83" version="any" order="83">
+                  <DistanceFromStart>6625.953585</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@83" version="any">
+                    <Location>
+                      <Longitude>-6.29359599</Longitude>
+                      <Latitude>53.34261767</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@84" version="any" order="84">
+                  <DistanceFromStart>6642.953585</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@84" version="any">
+                    <Location>
+                      <Longitude>-6.293367969</Longitude>
+                      <Latitude>53.34268632</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@85" version="any" order="85">
+                  <DistanceFromStart>6791.014383</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@85" version="any">
+                    <Location>
+                      <Longitude>-6.291263254</Longitude>
+                      <Latitude>53.34311458</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@86" version="any" order="86">
+                  <DistanceFromStart>6799.076641</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@86" version="any">
+                    <Location>
+                      <Longitude>-6.291156746</Longitude>
+                      <Latitude>53.34314901</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@87" version="any" order="87">
+                  <DistanceFromStart>6804.907593</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@87" version="any">
+                    <Location>
+                      <Longitude>-6.291109919</Longitude>
+                      <Latitude>53.34319328</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@88" version="any" order="88">
+                  <DistanceFromStart>7196.379176</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@88" version="any">
+                    <Location>
+                      <Longitude>-6.291856547</Longitude>
+                      <Latitude>53.34668236</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@89" version="any" order="89">
+                  <DistanceFromStart>7196.379176</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@89" version="any">
+                    <Location>
+                      <Longitude>-6.291856547</Longitude>
+                      <Latitude>53.34668236</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@90" version="any" order="90">
+                  <DistanceFromStart>7199.984727</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@90" version="any">
+                    <Location>
+                      <Longitude>-6.291825447</Longitude>
+                      <Latitude>53.34670887</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@91" version="any" order="91">
+                  <DistanceFromStart>7215.018023</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@91" version="any">
+                    <Location>
+                      <Longitude>-6.291835071</Longitude>
+                      <Latitude>53.34684383</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@92" version="any" order="92">
+                  <DistanceFromStart>7295.417028</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@92" version="any">
+                    <Location>
+                      <Longitude>-6.291926432</Longitude>
+                      <Latitude>53.34756419</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@93" version="any" order="93">
+                  <DistanceFromStart>7332.295206</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@93" version="any">
+                    <Location>
+                      <Longitude>-6.291793408</Longitude>
+                      <Latitude>53.34788585</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@94" version="any" order="94">
+                  <DistanceFromStart>7346.717411</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@94" version="any">
+                    <Location>
+                      <Longitude>-6.291610392</Longitude>
+                      <Latitude>53.34795514</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@95" version="any" order="95">
+                  <DistanceFromStart>7412.724987</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@95" version="any">
+                    <Location>
+                      <Longitude>-6.290619248</Longitude>
+                      <Latitude>53.34794993</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@96" version="any" order="96">
+                  <DistanceFromStart>7447.438096</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@96" version="any">
+                    <Location>
+                      <Longitude>-6.290106328</Longitude>
+                      <Latitude>53.3480055</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@97" version="any" order="97">
+                  <DistanceFromStart>7626.538627</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@97" version="any">
+                    <Location>
+                      <Longitude>-6.287421363</Longitude>
+                      <Latitude>53.34791306</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@98" version="any" order="98">
+                  <DistanceFromStart>7657.603076</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@98" version="any">
+                    <Location>
+                      <Longitude>-6.286955276</Longitude>
+                      <Latitude>53.34792434</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@99" version="any" order="99">
+                  <DistanceFromStart>7657.603076</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@99" version="any">
+                    <Location>
+                      <Longitude>-6.286955276</Longitude>
+                      <Latitude>53.34792434</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@100" version="any" order="100">
+                  <DistanceFromStart>7663.434028</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@100" version="any">
+                    <Location>
+                      <Longitude>-6.286881297</Longitude>
+                      <Latitude>53.34789632</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@101" version="any" order="101">
+                  <DistanceFromStart>7766.453444</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@101" version="any">
+                    <Location>
+                      <Longitude>-6.285335801</Longitude>
+                      <Latitude>53.34785614</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@102" version="any" order="102">
+                  <DistanceFromStart>7968.091734</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@102" version="any">
+                    <Location>
+                      <Longitude>-6.282394009</Longitude>
+                      <Latitude>53.34742734</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@103" version="any" order="103">
+                  <DistanceFromStart>8149.684685</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@103" version="any">
+                    <Location>
+                      <Longitude>-6.2797006</Longitude>
+                      <Latitude>53.34717282</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@104" version="any" order="104">
+                  <DistanceFromStart>8256.689358</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@104" version="any">
+                    <Location>
+                      <Longitude>-6.278094368</Longitude>
+                      <Latitude>53.34714965</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@105" version="any" order="105">
+                  <DistanceFromStart>8256.689358</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@105" version="any">
+                    <Location>
+                      <Longitude>-6.278094368</Longitude>
+                      <Latitude>53.34714965</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@106" version="any" order="106">
+                  <DistanceFromStart>8459.711524</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@106" version="any">
+                    <Location>
+                      <Longitude>-6.275048126</Longitude>
+                      <Latitude>53.34707868</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@107" version="any" order="107">
+                  <DistanceFromStart>8555.612515</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@107" version="any">
+                    <Location>
+                      <Longitude>-6.273643948</Longitude>
+                      <Latitude>53.3468876</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@108" version="any" order="108">
+                  <DistanceFromStart>8555.612515</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@108" version="any">
+                    <Location>
+                      <Longitude>-6.273643948</Longitude>
+                      <Latitude>53.3468876</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@109" version="any" order="109">
+                  <DistanceFromStart>8563.858726</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@109" version="any">
+                    <Location>
+                      <Longitude>-6.273524583</Longitude>
+                      <Latitude>53.3468679</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@110" version="any" order="110">
+                  <DistanceFromStart>8632.865972</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@110" version="any">
+                    <Location>
+                      <Longitude>-6.272488799</Longitude>
+                      <Latitude>53.3468529</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@111" version="any" order="111">
+                  <DistanceFromStart>8769.365056</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@111" version="any">
+                    <Location>
+                      <Longitude>-6.270467825</Longitude>
+                      <Latitude>53.34705732</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@112" version="any" order="112">
+                  <DistanceFromStart>9123.003289</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@112" version="any">
+                    <Location>
+                      <Longitude>-6.265274005</Longitude>
+                      <Latitude>53.34771894</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@113" version="any" order="113">
+                  <DistanceFromStart>9123.003289</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@113" version="any">
+                    <Location>
+                      <Longitude>-6.265274005</Longitude>
+                      <Latitude>53.34771894</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@114" version="any" order="114">
+                  <DistanceFromStart>9274.347268</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@114" version="any">
+                    <Location>
+                      <Longitude>-6.263054155</Longitude>
+                      <Latitude>53.34801021</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@115" version="any" order="115">
+                  <DistanceFromStart>9453.640325</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@115" version="any">
+                    <Location>
+                      <Longitude>-6.260412849</Longitude>
+                      <Latitude>53.34832227</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@116" version="any" order="116">
+                  <DistanceFromStart>9584.857702</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@116" version="any">
+                    <Location>
+                      <Longitude>-6.258494272</Longitude>
+                      <Latitude>53.34859089</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@117" version="any" order="117">
+                  <DistanceFromStart>9584.857702</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@117" version="any">
+                    <Location>
+                      <Longitude>-6.258494272</Longitude>
+                      <Latitude>53.34859089</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@118" version="any" order="118">
+                  <DistanceFromStart>9678.26541</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@118" version="any">
+                    <Location>
+                      <Longitude>-6.257134044</Longitude>
+                      <Latitude>53.34879573</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@119" version="any" order="119">
+                  <DistanceFromStart>9841.779935</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@119" version="any">
+                    <Location>
+                      <Longitude>-6.254774207</Longitude>
+                      <Latitude>53.34920165</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@120" version="any" order="120">
+                  <DistanceFromStart>9890.606158</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@120" version="any">
+                    <Location>
+                      <Longitude>-6.254163447</Longitude>
+                      <Latitude>53.34944438</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@121" version="any" order="121">
+                  <DistanceFromStart>9922.386655</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@121" version="any">
+                    <Location>
+                      <Longitude>-6.253723323</Longitude>
+                      <Latitude>53.34955479</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@122" version="any" order="122">
+                  <DistanceFromStart>9939.503898</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@122" version="any">
+                    <Location>
+                      <Longitude>-6.253467382</Longitude>
+                      <Latitude>53.34956902</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@123" version="any" order="123">
+                  <DistanceFromStart>9972.564448</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@123" version="any">
+                    <Location>
+                      <Longitude>-6.252972715</Longitude>
+                      <Latitude>53.3495438</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@124" version="any" order="124">
+                  <DistanceFromStart>9979.844558</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@124" version="any">
+                    <Location>
+                      <Longitude>-6.252866896</Longitude>
+                      <Latitude>53.34956023</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@125" version="any" order="125">
+                  <DistanceFromStart>9985.501412</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@125" version="any">
+                    <Location>
+                      <Longitude>-6.252805377</Longitude>
+                      <Latitude>53.34959528</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@126" version="any" order="126">
+                  <DistanceFromStart>10045.91664</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@126" version="any">
+                    <Location>
+                      <Longitude>-6.252409862</Longitude>
+                      <Latitude>53.35008383</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@127" version="any" order="127">
+                  <DistanceFromStart>10058.64456</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@127" version="any">
+                    <Location>
+                      <Longitude>-6.252271444</Longitude>
+                      <Latitude>53.3501627</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@128" version="any" order="128">
+                  <DistanceFromStart>10073.51063</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@128" version="any">
+                    <Location>
+                      <Longitude>-6.252059433</Longitude>
+                      <Latitude>53.35020453</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@129" version="any" order="129">
+                  <DistanceFromStart>10087.5463</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@129" version="any">
+                    <Location>
+                      <Longitude>-6.25184926</Longitude>
+                      <Latitude>53.35020145</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@130" version="any" order="130">
+                  <DistanceFromStart>10109.13334</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@130" version="any">
+                    <Location>
+                      <Longitude>-6.251535839</Longitude>
+                      <Latitude>53.35015192</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@131" version="any" order="131">
+                  <DistanceFromStart>10109.13334</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@131" version="any">
+                    <Location>
+                      <Longitude>-6.251535839</Longitude>
+                      <Latitude>53.35015192</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@132" version="any" order="132">
+                  <DistanceFromStart>10131.49401</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@132" version="any">
+                    <Location>
+                      <Longitude>-6.251239269</Longitude>
+                      <Latitude>53.35005769</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@133" version="any" order="133">
+                  <DistanceFromStart>10156.49401</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@133" version="any">
+                    <Location>
+                      <Longitude>-6.250881549</Longitude>
+                      <Latitude>53.34998953</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@134" version="any" order="134">
+                  <DistanceFromStart>10164.74023</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@134" version="any">
+                    <Location>
+                      <Longitude>-6.250760715</Longitude>
+                      <Latitude>53.35000574</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@135" version="any" order="135">
+                  <DistanceFromStart>10173.34255</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@135" version="any">
+                    <Location>
+                      <Longitude>-6.25065379</Longitude>
+                      <Latitude>53.35004911</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@136" version="any" order="136">
+                  <DistanceFromStart>10202.20429</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@136" version="any">
+                    <Location>
+                      <Longitude>-6.250236021</Longitude>
+                      <Latitude>53.34998007</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@137" version="any" order="137">
+                  <DistanceFromStart>10261.02606</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@137" version="any">
+                    <Location>
+                      <Longitude>-6.249527947</Longitude>
+                      <Latitude>53.34966409</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@138" version="any" order="138">
+                  <DistanceFromStart>10283.38674</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@138" version="any">
+                    <Location>
+                      <Longitude>-6.249231386</Longitude>
+                      <Latitude>53.34956985</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@139" version="any" order="139">
+                  <DistanceFromStart>10394.67465</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@139" version="any">
+                    <Location>
+                      <Longitude>-6.24756799</Longitude>
+                      <Latitude>53.34947353</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@140" version="any" order="140">
+                  <DistanceFromStart>10394.67465</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@140" version="any">
+                    <Location>
+                      <Longitude>-6.24756799</Longitude>
+                      <Latitude>53.34947353</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@141" version="any" order="141">
+                  <DistanceFromStart>10397.50308</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@141" version="any">
+                    <Location>
+                      <Longitude>-6.247538702</Longitude>
+                      <Latitude>53.34945512</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@142" version="any" order="142">
+                  <DistanceFromStart>10595.15176</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@142" version="any">
+                    <Location>
+                      <Longitude>-6.244587235</Longitude>
+                      <Latitude>53.34926792</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@143" version="any" order="143">
+                  <DistanceFromStart>10683.29369</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@143" version="any">
+                    <Location>
+                      <Longitude>-6.243268029</Longitude>
+                      <Latitude>53.34920357</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@144" version="any" order="144">
+                  <DistanceFromStart>10683.29369</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@144" version="any">
+                    <Location>
+                      <Longitude>-6.243268029</Longitude>
+                      <Latitude>53.34920357</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@145" version="any" order="145">
+                  <DistanceFromStart>10753.64282</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@145" version="any">
+                    <Location>
+                      <Longitude>-6.242219781</Longitude>
+                      <Latitude>53.34912521</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@146" version="any" order="146">
+                  <DistanceFromStart>11094.56069</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@146" version="any">
+                    <Location>
+                      <Longitude>-6.237125012</Longitude>
+                      <Latitude>53.34882534</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@147" version="any" order="147">
+                  <DistanceFromStart>11094.56069</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@147" version="any">
+                    <Location>
+                      <Longitude>-6.237125012</Longitude>
+                      <Latitude>53.34882534</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+                <PointOnLink id="93-RED-y11-1.104.I@148" version="any" order="148">
+                  <DistanceFromStart>11626.06799</DistanceFromStart>
+                  <Point id="93-RED-y11-1.104.I@148" version="any">
+                    <Location>
+                      <Longitude>-6.229183701</Longitude>
+                      <Latitude>53.34834821</Latitude>
+                    </Location>
+                  </Point>
+                </PointOnLink>
+              </passingThrough>
+              <FromPointRef version="any" ref="naptStop:823GA00354"/>
+              <ToPointRef version="any" ref="naptStop:822GA00437"/>
+            </RouteLink>
+          </routeLinks>
+          <lines>
+            <Line id="93-RED-y11-1" version="any">
+              <Name>Red Line 2</Name>
+              <TransportMode>tram</TransportMode>
+            </Line>
+          </lines>
+          <destinationDisplays>
+            <DestinationDisplay id="253450203" version="any">
+              <Name>93-RED-y11-4.45.I</Name>
+            </DestinationDisplay>
+            <DestinationDisplay id="59168868" version="any">
+              <Name>93-RED-y11-1.104.I</Name>
+            </DestinationDisplay>
+          </destinationDisplays>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="naptStop:822GA00356" version="any">
+              <Name>Kylemore</Name>
+              <Location>
+                <Longitude>-6.34376337103717</Longitude>
+                <Latitude>53.3265889562716</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00357" version="any">
+              <Name>Kylemore</Name>
+              <Location>
+                <Longitude>-6.34380664554678</Longitude>
+                <Latitude>53.3266344972522</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00360" version="any">
+              <Name>Bluebell</Name>
+              <Location>
+                <Longitude>-6.33382500275916</Longitude>
+                <Latitude>53.3292817872831</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00361" version="any">
+              <Name>Bluebell</Name>
+              <Location>
+                <Longitude>-6.33388362503054</Longitude>
+                <Latitude>53.3293185582209</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00363" version="any">
+              <Name>Blackhorse</Name>
+              <Location>
+                <Longitude>-6.32753451321294</Longitude>
+                <Latitude>53.3342630170598</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00364" version="any">
+              <Name>Blackhorse</Name>
+              <Location>
+                <Longitude>-6.32756312200434</Longitude>
+                <Latitude>53.334299370295</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00366" version="any">
+              <Name>Drimnagh</Name>
+              <Location>
+                <Longitude>-6.31827231820978</Longitude>
+                <Latitude>53.3353461945075</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00367" version="any">
+              <Name>Drimnagh</Name>
+              <Location>
+                <Longitude>-6.31828555865667</Longitude>
+                <Latitude>53.3353913214121</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00369" version="any">
+              <Name>Goldenbridge</Name>
+              <Location>
+                <Longitude>-6.31330963762211</Longitude>
+                <Latitude>53.335914285121</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00370" version="any">
+              <Name>Goldenbridge</Name>
+              <Location>
+                <Longitude>-6.31333788082316</Longitude>
+                <Latitude>53.3359596247164</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00372" version="any">
+              <Name>Suir Road</Name>
+              <Location>
+                <Longitude>-6.30723125795765</Longitude>
+                <Latitude>53.3365921771526</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00373" version="any">
+              <Name>Suir Road</Name>
+              <Location>
+                <Longitude>-6.30725949511103</Longitude>
+                <Latitude>53.3366375181349</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00375" version="any">
+              <Name>Rialto</Name>
+              <Location>
+                <Longitude>-6.29738845667397</Longitude>
+                <Latitude>53.3378991889509</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00376" version="any">
+              <Name>Rialto</Name>
+              <Location>
+                <Longitude>-6.29741668416631</Longitude>
+                <Latitude>53.3379445321773</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00378" version="any">
+              <Name>Fatima</Name>
+              <Location>
+                <Longitude>-6.29277257068148</Longitude>
+                <Latitude>53.338417448678</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00379" version="any">
+              <Name>Fatima</Name>
+              <Location>
+                <Longitude>-6.29278578501988</Longitude>
+                <Latitude>53.3384625781829</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00386" version="any">
+              <Name>Heuston</Name>
+              <Location>
+                <Longitude>-6.29178148979066</Longitude>
+                <Latitude>53.3466812805465</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00381" version="any">
+              <Name>James's</Name>
+              <Location>
+                <Longitude>-6.29323766222323</Longitude>
+                <Latitude>53.3418126087839</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00382" version="any">
+              <Name>James's</Name>
+              <Location>
+                <Longitude>-6.29331414603487</Longitude>
+                <Latitude>53.3417777506224</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00387" version="any">
+              <Name>Heuston</Name>
+              <Location>
+                <Longitude>-6.29185654699596</Longitude>
+                <Latitude>53.346682355141</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00389" version="any">
+              <Name>Museum</Name>
+              <Location>
+                <Longitude>-6.2869420647211</Longitude>
+                <Latitude>53.3478792135209</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00390" version="any">
+              <Name>Museum</Name>
+              <Location>
+                <Longitude>-6.28695563578207</Longitude>
+                <Latitude>53.3479153606727</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00398" version="any">
+              <Name>Smithfield</Name>
+              <Location>
+                <Longitude>-6.27808080493658</Longitude>
+                <Latitude>53.3471135023683</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00399" version="any">
+              <Name>Smithfield</Name>
+              <Location>
+                <Longitude>-6.27809436824868</Longitude>
+                <Latitude>53.3471496504704</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00401" version="any">
+              <Name>Four Courts</Name>
+              <Location>
+                <Longitude>-6.27366041080432</Longitude>
+                <Latitude>53.3468518865013</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00402" version="any">
+              <Name>Four Courts</Name>
+              <Location>
+                <Longitude>-6.27364394754559</Longitude>
+                <Latitude>53.3468876006695</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00404" version="any">
+              <Name>Jervis</Name>
+              <Location>
+                <Longitude>-6.26527546402985</Longitude>
+                <Latitude>53.3476830068047</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00405" version="any">
+              <Name>Jervis</Name>
+              <Location>
+                <Longitude>-6.2652743697936</Longitude>
+                <Latitude>53.3477099552112</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00408" version="any">
+              <Name>Abbey Street</Name>
+              <Location>
+                <Longitude>-6.2584803582757</Longitude>
+                <Latitude>53.3485637203993</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00409" version="any">
+              <Name>Abbey Street</Name>
+              <Location>
+                <Longitude>-6.25849427156772</Longitude>
+                <Latitude>53.3485908878216</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00420" version="any">
+              <Name>Busáras</Name>
+              <Location>
+                <Longitude>-6.25158234663218</Longitude>
+                <Latitude>53.3501166497177</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00421" version="any">
+              <Name>Busáras</Name>
+              <Location>
+                <Longitude>-6.25153583898207</Longitude>
+                <Latitude>53.3501519206725</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00423" version="any">
+              <Name>Connolly</Name>
+              <Location>
+                <Longitude>-6.25001465932888</Longitude>
+                <Latitude>53.3509834907561</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00424" version="any">
+              <Name>Connolly</Name>
+              <Location>
+                <Longitude>-6.25011901173232</Longitude>
+                <Latitude>53.3510029974836</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00427" version="any">
+              <Name>George's Dock</Name>
+              <Location>
+                <Longitude>-6.24756983199852</Longitude>
+                <Latitude>53.3494286142281</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00428" version="any">
+              <Name>George's Dock</Name>
+              <Location>
+                <Longitude>-6.24756798954513</Longitude>
+                <Latitude>53.3494735278029</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00430" version="any">
+              <Name>Mayor Square - NCI</Name>
+              <Location>
+                <Longitude>-6.24326950689034</Longitude>
+                <Latitude>53.3491676359234</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00431" version="any">
+              <Name>Mayor Square - NCI</Name>
+              <Location>
+                <Longitude>-6.24326802932619</Longitude>
+                <Latitude>53.3492035667022</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00433" version="any">
+              <Name>Spencer Dock</Name>
+              <Location>
+                <Longitude>-6.23712686504906</Longitude>
+                <Latitude>53.3487804260116</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00434" version="any">
+              <Name>Spencer Dock</Name>
+              <Location>
+                <Longitude>-6.2371250116634</Longitude>
+                <Latitude>53.3488253393399</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00436" version="any">
+              <Name>The Point</Name>
+              <Location>
+                <Longitude>-6.22918667965209</Longitude>
+                <Latitude>53.3482763518136</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:822GA00437" version="any">
+              <Name>The Point</Name>
+              <Location>
+                <Longitude>-6.22918370093491</Longitude>
+                <Latitude>53.3483482128374</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:823GA00353" version="any">
+              <Name>Red Cow</Name>
+              <Location>
+                <Longitude>-6.36978055275248</Longitude>
+                <Latitude>53.3167459644448</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:823GA00354" version="any">
+              <Name>Red Cow</Name>
+              <Location>
+                <Longitude>-6.36984124363596</Longitude>
+                <Latitude>53.3167288179034</Latitude>
+              </Location>
+              <StopType>onstreetTram</StopType>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <serviceLinks>
+            <ServiceLink id="823GA00354+822GA00357" version="any">
+              <Distance>2160.304101</Distance>
+              <FromPointRef version="any" ref="naptStop:823GA00354"/>
+              <ToPointRef version="any" ref="naptStop:822GA00357"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00357+822GA00361" version="any">
+              <Distance>2888.385116</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00357"/>
+              <ToPointRef version="any" ref="naptStop:822GA00361"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00361+822GA00364" version="any">
+              <Distance>3611.179766</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00361"/>
+              <ToPointRef version="any" ref="naptStop:822GA00364"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00364+822GA00367" version="any">
+              <Distance>4241.488757</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00364"/>
+              <ToPointRef version="any" ref="naptStop:822GA00367"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00367+822GA00370" version="any">
+              <Distance>4577.143281</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00367"/>
+              <ToPointRef version="any" ref="naptStop:822GA00370"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00370+822GA00373" version="any">
+              <Distance>4989.481834</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00370"/>
+              <ToPointRef version="any" ref="naptStop:822GA00373"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00373+822GA00376" version="any">
+              <Distance>5663.180958</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00373"/>
+              <ToPointRef version="any" ref="naptStop:822GA00376"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00376+822GA00379" version="any">
+              <Distance>5977.208215</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00376"/>
+              <ToPointRef version="any" ref="naptStop:822GA00379"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00379+822GA00382" version="any">
+              <Distance>6526.983681</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00379"/>
+              <ToPointRef version="any" ref="naptStop:822GA00382"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00382+822GA00387" version="any">
+              <Distance>7196.379176</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00382"/>
+              <ToPointRef version="any" ref="naptStop:822GA00387"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00387+822GA00390" version="any">
+              <Distance>7657.603076</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00387"/>
+              <ToPointRef version="any" ref="naptStop:822GA00390"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00390+822GA00399" version="any">
+              <Distance>8256.689358</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00390"/>
+              <ToPointRef version="any" ref="naptStop:822GA00399"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00399+822GA00402" version="any">
+              <Distance>8555.612515</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00399"/>
+              <ToPointRef version="any" ref="naptStop:822GA00402"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00402+822GA00405" version="any">
+              <Distance>9123.003289</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00402"/>
+              <ToPointRef version="any" ref="naptStop:822GA00405"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00405+822GA00409" version="any">
+              <Distance>9584.857702</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00405"/>
+              <ToPointRef version="any" ref="naptStop:822GA00409"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00409+822GA00421" version="any">
+              <Distance>10109.13334</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00409"/>
+              <ToPointRef version="any" ref="naptStop:822GA00421"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00421+822GA00428" version="any">
+              <Distance>10394.67465</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00421"/>
+              <ToPointRef version="any" ref="naptStop:822GA00428"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00428+822GA00431" version="any">
+              <Distance>10683.29369</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00428"/>
+              <ToPointRef version="any" ref="naptStop:822GA00431"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00431+822GA00434" version="any">
+              <Distance>11094.56069</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00431"/>
+              <ToPointRef version="any" ref="naptStop:822GA00434"/>
+            </ServiceLink>
+            <ServiceLink id="822GA00434+822GA00437" version="any">
+              <Distance>11626.06799</Distance>
+              <FromPointRef version="any" ref="naptStop:822GA00434"/>
+              <ToPointRef version="any" ref="naptStop:822GA00437"/>
+            </ServiceLink>
+          </serviceLinks>
+          <servicePatterns>
+            <ServicePattern id="10.MF-BH.93-RED@y11-1.104.I" version="any">
+              <pointsInSequence>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@01" version="any" order="1">
+                  <ScheduledStopPointRef version="any" ref="naptStop:823GA00354"/>
+                  <OnwardServiceLinkRef version="any" ref="823GA00354+822GA00357"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@02" version="any" order="2">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00357"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00357+822GA00361"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@03" version="any" order="3">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00361"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00361+822GA00364"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@04" version="any" order="4">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00364"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00364+822GA00367"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@05" version="any" order="5">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00367"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00367+822GA00370"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@06" version="any" order="6">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00370"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00370+822GA00373"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@07" version="any" order="7">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00373"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00373+822GA00376"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@08" version="any" order="8">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00376"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00376+822GA00379"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@09" version="any" order="9">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00379"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00379+822GA00382"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@10" version="any" order="10">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00382"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00382+822GA00387"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@11" version="any" order="11">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00387"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00387+822GA00390"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@12" version="any" order="12">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00390"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00390+822GA00399"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@13" version="any" order="13">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00399"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00399+822GA00402"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@14" version="any" order="14">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00402"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00402+822GA00405"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@15" version="any" order="15">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00405"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00405+822GA00409"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@16" version="any" order="16">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00409"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00409+822GA00421"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@17" version="any" order="17">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00421"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00421+822GA00428"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@18" version="any" order="18">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00428"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00428+822GA00431"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@19" version="any" order="19">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00431"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00431+822GA00434"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@20" version="any" order="20">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00434"/>
+                  <OnwardServiceLinkRef version="any" ref="822GA00434+822GA00437"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="10.MF-BH.93-RED@21" version="any" order="21">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00437"/>
+                </StopPointInJourneyPattern>
+              </pointsInSequence>
+            </ServicePattern>
+          </servicePatterns>
+          <stopAssignments>
+            <PassengerStopAssignment id="822GA00356@822GA00356-Q" version="any" order="1">
+              <Name>Assignment for Kylemore</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00356"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00356"/>
+              <QuayRef version="any" ref="naptStop:822GA00356-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00357@822GA00357-Q" version="any" order="1">
+              <Name>Assignment for Kylemore</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00357"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00357"/>
+              <QuayRef version="any" ref="naptStop:822GA00357-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00360@822GA00360-Q" version="any" order="1">
+              <Name>Assignment for Bluebell</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00360"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00360"/>
+              <QuayRef version="any" ref="naptStop:822GA00360-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00361@822GA00361-Q" version="any" order="1">
+              <Name>Assignment for Bluebell</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00361"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00361"/>
+              <QuayRef version="any" ref="naptStop:822GA00361-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00363@822GA00363-Q" version="any" order="1">
+              <Name>Assignment for Blackhorse</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00363"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00363"/>
+              <QuayRef version="any" ref="naptStop:822GA00363-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00364@822GA00364-Q" version="any" order="1">
+              <Name>Assignment for Blackhorse</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00364"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00364"/>
+              <QuayRef version="any" ref="naptStop:822GA00364-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00366@822GA00366-Q" version="any" order="1">
+              <Name>Assignment for Drimnagh</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00366"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00366"/>
+              <QuayRef version="any" ref="naptStop:822GA00366-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00367@822GA00367-Q" version="any" order="1">
+              <Name>Assignment for Drimnagh</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00367"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00367"/>
+              <QuayRef version="any" ref="naptStop:822GA00367-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00369@822GA00369-Q" version="any" order="1">
+              <Name>Assignment for Goldenbridge</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00369"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00369"/>
+              <QuayRef version="any" ref="naptStop:822GA00369-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00370@822GA00370-Q" version="any" order="1">
+              <Name>Assignment for Goldenbridge</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00370"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00370"/>
+              <QuayRef version="any" ref="naptStop:822GA00370-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00372@822GA00372-Q" version="any" order="1">
+              <Name>Assignment for Suir Road</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00372"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00372"/>
+              <QuayRef version="any" ref="naptStop:822GA00372-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00373@822GA00373-Q" version="any" order="1">
+              <Name>Assignment for Suir Road</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00373"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00373"/>
+              <QuayRef version="any" ref="naptStop:822GA00373-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00375@822GA00375-Q" version="any" order="1">
+              <Name>Assignment for Rialto</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00375"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00375"/>
+              <QuayRef version="any" ref="naptStop:822GA00375-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00376@822GA00376-Q" version="any" order="1">
+              <Name>Assignment for Rialto</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00376"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00376"/>
+              <QuayRef version="any" ref="naptStop:822GA00376-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00378@822GA00378-Q" version="any" order="1">
+              <Name>Assignment for Fatima</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00378"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00378"/>
+              <QuayRef version="any" ref="naptStop:822GA00378-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00379@822GA00379-Q" version="any" order="1">
+              <Name>Assignment for Fatima</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00379"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00379"/>
+              <QuayRef version="any" ref="naptStop:822GA00379-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00386@822GA00386-Q" version="any" order="1">
+              <Name>Assignment for Heuston</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00386"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00386"/>
+              <QuayRef version="any" ref="naptStop:822GA00386-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00387@822GA00387-Q" version="any" order="1">
+              <Name>Assignment for Heuston</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00387"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00387"/>
+              <QuayRef version="any" ref="naptStop:822GA00387-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00389@822GA00389-Q" version="any" order="1">
+              <Name>Assignment for Museum</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00389"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00389"/>
+              <QuayRef version="any" ref="naptStop:822GA00389-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00390@822GA00390-Q" version="any" order="1">
+              <Name>Assignment for Museum</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00390"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00390"/>
+              <QuayRef version="any" ref="naptStop:822GA00390-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00398@822GA00398-Q" version="any" order="1">
+              <Name>Assignment for Smithfield</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00398"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00398"/>
+              <QuayRef version="any" ref="naptStop:822GA00398-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00399@822GA00399-Q" version="any" order="1">
+              <Name>Assignment for Smithfield</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00399"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00399"/>
+              <QuayRef version="any" ref="naptStop:822GA00399-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00401@822GA00401-Q" version="any" order="1">
+              <Name>Assignment for Four Courts</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00401"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00401"/>
+              <QuayRef version="any" ref="naptStop:822GA00401-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00402@822GA00402-Q" version="any" order="1">
+              <Name>Assignment for Four Courts</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00402"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00402"/>
+              <QuayRef version="any" ref="naptStop:822GA00402-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00404@822GA00404-Q" version="any" order="1">
+              <Name>Assignment for Jervis</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00404"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00404"/>
+              <QuayRef version="any" ref="naptStop:822GA00404-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00405@822GA00405-Q" version="any" order="1">
+              <Name>Assignment for Jervis</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00405"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00405"/>
+              <QuayRef version="any" ref="naptStop:822GA00405-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00408@822GA00408-Q" version="any" order="1">
+              <Name>Assignment for Abbey Street</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00408"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00408"/>
+              <QuayRef version="any" ref="naptStop:822GA00408-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00409@822GA00409-Q" version="any" order="1">
+              <Name>Assignment for Abbey Street</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00409"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00409"/>
+              <QuayRef version="any" ref="naptStop:822GA00409-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00420@822GA00420-Q" version="any" order="1">
+              <Name>Assignment for Busáras</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00420"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00420"/>
+              <QuayRef version="any" ref="naptStop:822GA00420-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00421@822GA00421-Q" version="any" order="1">
+              <Name>Assignment for Busáras</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00421"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00421"/>
+              <QuayRef version="any" ref="naptStop:822GA00421-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00423@822GA00423-Q" version="any" order="1">
+              <Name>Assignment for Connolly</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00423"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00423"/>
+              <QuayRef version="any" ref="naptStop:822GA00423-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00424@822GA00424-Q" version="any" order="1">
+              <Name>Assignment for Connolly</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00424"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00424"/>
+              <QuayRef version="any" ref="naptStop:822GA00424-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00427@822GA00427-Q" version="any" order="1">
+              <Name>Assignment for George's Dock</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00427"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00427"/>
+              <QuayRef version="any" ref="naptStop:822GA00427-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00428@822GA00428-Q" version="any" order="1">
+              <Name>Assignment for George's Dock</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00428"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00428"/>
+              <QuayRef version="any" ref="naptStop:822GA00428-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00430@822GA00430-Q" version="any" order="1">
+              <Name>Assignment for Mayor Square - NCI</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00430"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00430"/>
+              <QuayRef version="any" ref="naptStop:822GA00430-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00431@822GA00431-Q" version="any" order="1">
+              <Name>Assignment for Mayor Square - NCI</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00431"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00431"/>
+              <QuayRef version="any" ref="naptStop:822GA00431-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00433@822GA00433-Q" version="any" order="1">
+              <Name>Assignment for Spencer Dock</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00433"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00433"/>
+              <QuayRef version="any" ref="naptStop:822GA00433-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00434@822GA00434-Q" version="any" order="1">
+              <Name>Assignment for Spencer Dock</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00434"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00434"/>
+              <QuayRef version="any" ref="naptStop:822GA00434-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00436@822GA00436-Q" version="any" order="1">
+              <Name>Assignment for The Point</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00436"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00436"/>
+              <QuayRef version="any" ref="naptStop:822GA00436-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="822GA00437@822GA00437-Q" version="any" order="1">
+              <Name>Assignment for The Point</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:822GA00437"/>
+              <StopPlaceRef version="any" ref="naptStop:822GA00437"/>
+              <QuayRef version="any" ref="naptStop:822GA00437-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="823GA00353@823GA00353-Q" version="any" order="1">
+              <Name>Assignment for Red Cow</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:823GA00353"/>
+              <StopPlaceRef version="any" ref="naptStop:823GA00353"/>
+              <QuayRef version="any" ref="naptStop:823GA00353-Q"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="823GA00354@823GA00354-Q" version="any" order="1">
+              <Name>Assignment for Red Cow</Name>
+              <ScheduledStopPointRef version="any" ref="naptStop:823GA00354"/>
+              <StopPlaceRef version="any" ref="naptStop:823GA00354"/>
+              <QuayRef version="any" ref="naptStop:823GA00354-Q"/>
+            </PassengerStopAssignment>
+          </stopAssignments>
+        </ServiceFrame>
+        <SiteFrame id="epd:EI:LUAS:TypeOfFrame_EI_PI_NETWORK:93-RED-y11" version="any">
+          <Name>Luas - NeTEx Level</Name>
+          <TypeOfFrameRef ref="eix:EI:NTA:TypeOfFrame_EI_PI_NETWORK:EIRE_NP"/>
+          <stopPlaces>
+            <StopPlace id="levels" version="any">
+              <Name>DUmmy stop place to hold levels</Name>
+              <levels>
+                <Level id="L0" version="any">
+                  <keyList>
+                    <KeyValue typeOfKey="gtfs">
+                      <Key>gtfs_elevation</Key>
+                      <Value>0</Value>
+                    </KeyValue>
+                  </keyList>
+                  <Name>Street</Name>
+                  <PublicCode>1</PublicCode>
+                </Level>
+              </levels>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00356" version="any">
+              <Name>Kylemore</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.34376337103717</Longitude>
+                  <Latitude>53.3265889562716</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00356-Q" version="any">
+                  <Name>Added Quay for Kylemore</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00357" version="any">
+              <Name>Kylemore</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.34380664554678</Longitude>
+                  <Latitude>53.3266344972522</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00357-Q" version="any">
+                  <Name>Added Quay for Kylemore</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00360" version="any">
+              <Name>Bluebell</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.33382500275916</Longitude>
+                  <Latitude>53.3292817872831</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00360-Q" version="any">
+                  <Name>Added Quay for Bluebell</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00361" version="any">
+              <Name>Bluebell</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.33388362503054</Longitude>
+                  <Latitude>53.3293185582209</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00361-Q" version="any">
+                  <Name>Added Quay for Bluebell</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00363" version="any">
+              <Name>Blackhorse</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.32753451321294</Longitude>
+                  <Latitude>53.3342630170598</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00363-Q" version="any">
+                  <Name>Added Quay for Blackhorse</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00364" version="any">
+              <Name>Blackhorse</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.32756312200434</Longitude>
+                  <Latitude>53.334299370295</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00364-Q" version="any">
+                  <Name>Added Quay for Blackhorse</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00366" version="any">
+              <Name>Drimnagh</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.31827231820978</Longitude>
+                  <Latitude>53.3353461945075</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00366-Q" version="any">
+                  <Name>Added Quay for Drimnagh</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00367" version="any">
+              <Name>Drimnagh</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.31828555865667</Longitude>
+                  <Latitude>53.3353913214121</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00367-Q" version="any">
+                  <Name>Added Quay for Drimnagh</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00369" version="any">
+              <Name>Goldenbridge</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.31330963762211</Longitude>
+                  <Latitude>53.335914285121</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00369-Q" version="any">
+                  <Name>Added Quay for Goldenbridge</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00370" version="any">
+              <Name>Goldenbridge</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.31333788082316</Longitude>
+                  <Latitude>53.3359596247164</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00370-Q" version="any">
+                  <Name>Added Quay for Goldenbridge</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00372" version="any">
+              <Name>Suir Road</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.30723125795765</Longitude>
+                  <Latitude>53.3365921771526</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00372-Q" version="any">
+                  <Name>Added Quay for Suir Road</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00373" version="any">
+              <Name>Suir Road</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.30725949511103</Longitude>
+                  <Latitude>53.3366375181349</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00373-Q" version="any">
+                  <Name>Added Quay for Suir Road</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00375" version="any">
+              <Name>Rialto</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.29738845667397</Longitude>
+                  <Latitude>53.3378991889509</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00375-Q" version="any">
+                  <Name>Added Quay for Rialto</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00376" version="any">
+              <Name>Rialto</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.29741668416631</Longitude>
+                  <Latitude>53.3379445321773</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00376-Q" version="any">
+                  <Name>Added Quay for Rialto</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00378" version="any">
+              <Name>Fatima</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.29277257068148</Longitude>
+                  <Latitude>53.338417448678</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00378-Q" version="any">
+                  <Name>Added Quay for Fatima</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00379" version="any">
+              <Name>Fatima</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.29278578501988</Longitude>
+                  <Latitude>53.3384625781829</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00379-Q" version="any">
+                  <Name>Added Quay for Fatima</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00386" version="any">
+              <Name>Heuston</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.29178148979066</Longitude>
+                  <Latitude>53.3466812805465</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00386-Q" version="any">
+                  <Name>Added Quay for Heuston</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00387" version="any">
+              <Name>Heuston</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.29185654699596</Longitude>
+                  <Latitude>53.346682355141</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00387-Q" version="any">
+                  <Name>Added Quay for Heuston</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00389" version="any">
+              <Name>Museum</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.2869420647211</Longitude>
+                  <Latitude>53.3478792135209</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00389-Q" version="any">
+                  <Name>Added Quay for Museum</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00390" version="any">
+              <Name>Museum</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.28695563578207</Longitude>
+                  <Latitude>53.3479153606727</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00390-Q" version="any">
+                  <Name>Added Quay for Museum</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00398" version="any">
+              <Name>Smithfield</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.27808080493658</Longitude>
+                  <Latitude>53.3471135023683</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00398-Q" version="any">
+                  <Name>Added Quay for Smithfield</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00399" version="any">
+              <Name>Smithfield</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.27809436824868</Longitude>
+                  <Latitude>53.3471496504704</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00399-Q" version="any">
+                  <Name>Added Quay for Smithfield</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00401" version="any">
+              <Name>Four Courts</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.27366041080432</Longitude>
+                  <Latitude>53.3468518865013</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00401-Q" version="any">
+                  <Name>Added Quay for Four Courts</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00402" version="any">
+              <Name>Four Courts</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.27364394754559</Longitude>
+                  <Latitude>53.3468876006695</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00402-Q" version="any">
+                  <Name>Added Quay for Four Courts</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00404" version="any">
+              <Name>Jervis</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.26527546402985</Longitude>
+                  <Latitude>53.3476830068047</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00404-Q" version="any">
+                  <Name>Added Quay for Jervis</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00405" version="any">
+              <Name>Jervis</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.2652743697936</Longitude>
+                  <Latitude>53.3477099552112</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00405-Q" version="any">
+                  <Name>Added Quay for Jervis</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00408" version="any">
+              <Name>Abbey Street</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.2584803582757</Longitude>
+                  <Latitude>53.3485637203993</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00408-Q" version="any">
+                  <Name>Added Quay for Abbey Street</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00409" version="any">
+              <Name>Abbey Street</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.25849427156772</Longitude>
+                  <Latitude>53.3485908878216</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00409-Q" version="any">
+                  <Name>Added Quay for Abbey Street</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00420" version="any">
+              <Name>Busáras</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.25158234663218</Longitude>
+                  <Latitude>53.3501166497177</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00420-Q" version="any">
+                  <Name>Added Quay for Busáras</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00421" version="any">
+              <Name>Busáras</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.25153583898207</Longitude>
+                  <Latitude>53.3501519206725</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00421-Q" version="any">
+                  <Name>Added Quay for Busáras</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00423" version="any">
+              <Name>Connolly</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.25001465932888</Longitude>
+                  <Latitude>53.3509834907561</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00423-Q" version="any">
+                  <Name>Added Quay for Connolly</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00424" version="any">
+              <Name>Connolly</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.25011901173232</Longitude>
+                  <Latitude>53.3510029974836</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00424-Q" version="any">
+                  <Name>Added Quay for Connolly</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00427" version="any">
+              <Name>George's Dock</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.24756983199852</Longitude>
+                  <Latitude>53.3494286142281</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00427-Q" version="any">
+                  <Name>Added Quay for George's Dock</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00428" version="any">
+              <Name>George's Dock</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.24756798954513</Longitude>
+                  <Latitude>53.3494735278029</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00428-Q" version="any">
+                  <Name>Added Quay for George's Dock</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00430" version="any">
+              <Name>Mayor Square - NCI</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.24326950689034</Longitude>
+                  <Latitude>53.3491676359234</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00430-Q" version="any">
+                  <Name>Added Quay for Mayor Square - NCI</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00431" version="any">
+              <Name>Mayor Square - NCI</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.24326802932619</Longitude>
+                  <Latitude>53.3492035667022</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00431-Q" version="any">
+                  <Name>Added Quay for Mayor Square - NCI</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00433" version="any">
+              <Name>Spencer Dock</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.23712686504906</Longitude>
+                  <Latitude>53.3487804260116</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00433-Q" version="any">
+                  <Name>Added Quay for Spencer Dock</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00434" version="any">
+              <Name>Spencer Dock</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.2371250116634</Longitude>
+                  <Latitude>53.3488253393399</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00434-Q" version="any">
+                  <Name>Added Quay for Spencer Dock</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00436" version="any">
+              <Name>The Point</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.22918667965209</Longitude>
+                  <Latitude>53.3482763518136</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00436-Q" version="any">
+                  <Name>Added Quay for The Point</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:822GA00437" version="any">
+              <Name>The Point</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.22918370093491</Longitude>
+                  <Latitude>53.3483482128374</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:822GA00437-Q" version="any">
+                  <Name>Added Quay for The Point</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:823GA00353" version="any">
+              <Name>Red Cow</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.36978055275248</Longitude>
+                  <Latitude>53.3167459644448</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:823GA00353-Q" version="any">
+                  <Name>Added Quay for Red Cow</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:823GA00354" version="any">
+              <Name>Red Cow</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.36984124363596</Longitude>
+                  <Latitude>53.3167288179034</Latitude>
+                </Location>
+              </Centroid>
+              <TransportMode>tram</TransportMode>
+              <StopPlaceType>onstreetTram</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:823GA00354-Q" version="any">
+                  <Name>Added Quay for Red Cow</Name>
+                  <QuayType>tramStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceCalendarFrame id="epd:EI:LUAS:TypeOfFrame_EI_PI_CALENDAR:93-RED-y11" version="any">
+          <Name>GTFS Calendar data</Name>
+          <TypeOfFrameRef ref="eix:EI:NTA:TypeOfFrame_EI_PI_CALENDAR:EIRE_NP"/>
+          <ServiceCalendar id="noc:10000" version="any">
+            <Name>GTFS Calendar for Luas</Name>
+            <dayTypes>
+              <DayType id="Sat" version="any">
+                <Name>Default day type for Sat</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>none</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+              <DayType id="MF-BH" version="any">
+                <Name>Default day type for MF-BH</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>Monday Tuesday Friday</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+              <DayType id="SuBH" version="any">
+                <Name>Default day type for SuBH</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>none</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+              <DayType id="MF-BH#1" version="any">
+                <Name>Default day type for MF-BH#1</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>Tuesday</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+              <DayType id="SuBH#1" version="any">
+                <Name>Default day type for SuBH#1</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>none</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+              <DayType id="Tues" version="any">
+                <Name>Default day type for Tues</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>Tuesday</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+              <DayType id="Fri" version="any">
+                <Name>Default day type for Fri</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>Friday</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+              <DayType id="Sat#1" version="any">
+                <Name>Default day type for Sat#1</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>none</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+              <DayType id="Mon" version="any">
+                <Name>Default day type for Mon</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>Monday</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+              <DayType id="SuBH#2" version="any">
+                <Name>Default day type for SuBH#2</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>none</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+              <DayType id="MF-BH#2" version="any">
+                <Name>Default day type for MF-BH#2</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>Monday Tuesday Friday</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+              <DayType id="Sat#2" version="any">
+                <Name>Default day type for Sat#2</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>none</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+              <DayType id="MF-BH#3" version="any">
+                <Name>Default day type for MF-BH#3</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>Monday Tuesday Friday</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+              <DayType id="Sat#3" version="any">
+                <Name>Default day type for Sat#3</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>none</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+              <DayType id="SuBH#3" version="any">
+                <Name>Default day type for SuBH#3</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>none</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+            </dayTypes>
+            <operatingPeriods>
+              <OperatingPeriod id="Sat" version="any">
+                <Name>Operating Period for Sat</Name>
+                <FromDate>2019-12-10T00:00:00+01:00</FromDate>
+                <ToDate>2019-12-23T00:00:00+01:00</ToDate>
+              </OperatingPeriod>
+              <OperatingPeriod id="MF-BH" version="any">
+                <Name>Operating Period for MF-BH</Name>
+                <FromDate>2019-12-10T00:00:00+01:00</FromDate>
+                <ToDate>2019-12-23T00:00:00+01:00</ToDate>
+              </OperatingPeriod>
+              <OperatingPeriod id="SuBH" version="any">
+                <Name>Operating Period for SuBH</Name>
+                <FromDate>2019-12-10T00:00:00+01:00</FromDate>
+                <ToDate>2019-12-23T00:00:00+01:00</ToDate>
+              </OperatingPeriod>
+              <OperatingPeriod id="MF-BH#1" version="any">
+                <Name>Operating Period for MF-BH#1</Name>
+                <FromDate>2019-12-24T00:00:00+01:00</FromDate>
+                <ToDate>2019-12-24T00:00:00+01:00</ToDate>
+              </OperatingPeriod>
+              <OperatingPeriod id="SuBH#1" version="any">
+                <Name>Operating Period for SuBH#1</Name>
+                <FromDate>2019-12-27T00:00:00+01:00</FromDate>
+                <ToDate>2019-12-31T00:00:00+01:00</ToDate>
+              </OperatingPeriod>
+              <OperatingPeriod id="Tues" version="any">
+                <Name>Operating Period for Tues</Name>
+                <FromDate>2019-12-27T00:00:00+01:00</FromDate>
+                <ToDate>2019-12-31T00:00:00+01:00</ToDate>
+              </OperatingPeriod>
+              <OperatingPeriod id="Fri" version="any">
+                <Name>Operating Period for Fri</Name>
+                <FromDate>2019-12-27T00:00:00+01:00</FromDate>
+                <ToDate>2019-12-31T00:00:00+01:00</ToDate>
+              </OperatingPeriod>
+              <OperatingPeriod id="Sat#1" version="any">
+                <Name>Operating Period for Sat#1</Name>
+                <FromDate>2019-12-27T00:00:00+01:00</FromDate>
+                <ToDate>2019-12-31T00:00:00+01:00</ToDate>
+              </OperatingPeriod>
+              <OperatingPeriod id="Mon" version="any">
+                <Name>Operating Period for Mon</Name>
+                <FromDate>2019-12-27T00:00:00+01:00</FromDate>
+                <ToDate>2019-12-31T00:00:00+01:00</ToDate>
+              </OperatingPeriod>
+              <OperatingPeriod id="SuBH#2" version="any">
+                <Name>Operating Period for SuBH#2</Name>
+                <FromDate>2020-01-01T00:00:00+01:00</FromDate>
+                <ToDate>2020-12-23T00:00:00+01:00</ToDate>
+              </OperatingPeriod>
+              <OperatingPeriod id="MF-BH#2" version="any">
+                <Name>Operating Period for MF-BH#2</Name>
+                <FromDate>2020-01-01T00:00:00+01:00</FromDate>
+                <ToDate>2020-12-23T00:00:00+01:00</ToDate>
+              </OperatingPeriod>
+              <OperatingPeriod id="Sat#2" version="any">
+                <Name>Operating Period for Sat#2</Name>
+                <FromDate>2020-01-01T00:00:00+01:00</FromDate>
+                <ToDate>2020-12-23T00:00:00+01:00</ToDate>
+              </OperatingPeriod>
+              <OperatingPeriod id="MF-BH#3" version="any">
+                <Name>Operating Period for MF-BH#3</Name>
+                <FromDate>2020-01-01T00:00:00+01:00</FromDate>
+                <ToDate>2020-10-23T00:00:00+01:00</ToDate>
+              </OperatingPeriod>
+              <OperatingPeriod id="Sat#3" version="any">
+                <Name>Operating Period for Sat#3</Name>
+                <FromDate>2020-01-01T00:00:00+01:00</FromDate>
+                <ToDate>2020-10-23T00:00:00+01:00</ToDate>
+              </OperatingPeriod>
+              <OperatingPeriod id="SuBH#3" version="any">
+                <Name>Operating Period for SuBH#3</Name>
+                <FromDate>2020-01-01T00:00:00+01:00</FromDate>
+                <ToDate>2020-10-23T00:00:00+01:00</ToDate>
+              </OperatingPeriod>
+            </operatingPeriods>
+            <dayTypeAssignments>
+              <DayTypeAssignment id="Sat" version="any" order="1">
+                <Name>Sat</Name>
+                <OperatingPeriodRef version="any" ref="Sat"/>
+                <DayTypeRef version="any" ref="Sat"/>
+              </DayTypeAssignment>
+              <DayTypeAssignment id="MF-BH" version="any" order="2">
+                <Name>MF-BH</Name>
+                <OperatingPeriodRef version="any" ref="MF-BH"/>
+                <DayTypeRef version="any" ref="MF-BH"/>
+              </DayTypeAssignment>
+              <DayTypeAssignment id="SuBH" version="any" order="3">
+                <Name>SuBH</Name>
+                <OperatingPeriodRef version="any" ref="SuBH"/>
+                <DayTypeRef version="any" ref="SuBH"/>
+              </DayTypeAssignment>
+              <DayTypeAssignment id="MF-BH#1" version="any" order="4">
+                <Name>MF-BH#1</Name>
+                <OperatingPeriodRef version="any" ref="MF-BH#1"/>
+                <DayTypeRef version="any" ref="MF-BH#1"/>
+              </DayTypeAssignment>
+              <DayTypeAssignment id="SuBH#1" version="any" order="5">
+                <Name>SuBH#1</Name>
+                <OperatingPeriodRef version="any" ref="SuBH#1"/>
+                <DayTypeRef version="any" ref="SuBH#1"/>
+              </DayTypeAssignment>
+              <DayTypeAssignment id="Tues" version="any" order="6">
+                <Name>Tues</Name>
+                <OperatingPeriodRef version="any" ref="Tues"/>
+                <DayTypeRef version="any" ref="Tues"/>
+              </DayTypeAssignment>
+              <DayTypeAssignment id="Fri" version="any" order="7">
+                <Name>Fri</Name>
+                <OperatingPeriodRef version="any" ref="Fri"/>
+                <DayTypeRef version="any" ref="Fri"/>
+              </DayTypeAssignment>
+              <DayTypeAssignment id="Sat#1" version="any" order="8">
+                <Name>Sat#1</Name>
+                <OperatingPeriodRef version="any" ref="Sat#1"/>
+                <DayTypeRef version="any" ref="Sat#1"/>
+              </DayTypeAssignment>
+              <DayTypeAssignment id="Mon" version="any" order="9">
+                <Name>Mon</Name>
+                <OperatingPeriodRef version="any" ref="Mon"/>
+                <DayTypeRef version="any" ref="Mon"/>
+              </DayTypeAssignment>
+              <DayTypeAssignment id="SuBH#2" version="any" order="10">
+                <Name>SuBH#2</Name>
+                <OperatingPeriodRef version="any" ref="SuBH#2"/>
+                <DayTypeRef version="any" ref="SuBH#2"/>
+              </DayTypeAssignment>
+              <DayTypeAssignment id="MF-BH#2" version="any" order="11">
+                <Name>MF-BH#2</Name>
+                <OperatingPeriodRef version="any" ref="MF-BH#2"/>
+                <DayTypeRef version="any" ref="MF-BH#2"/>
+              </DayTypeAssignment>
+              <DayTypeAssignment id="Sat#2" version="any" order="12">
+                <Name>Sat#2</Name>
+                <OperatingPeriodRef version="any" ref="Sat#2"/>
+                <DayTypeRef version="any" ref="Sat#2"/>
+              </DayTypeAssignment>
+              <DayTypeAssignment id="MF-BH#3" version="any" order="13">
+                <Name>MF-BH#3</Name>
+                <OperatingPeriodRef version="any" ref="MF-BH#3"/>
+                <DayTypeRef version="any" ref="MF-BH#3"/>
+              </DayTypeAssignment>
+              <DayTypeAssignment id="Sat#3" version="any" order="14">
+                <Name>Sat#3</Name>
+                <OperatingPeriodRef version="any" ref="Sat#3"/>
+                <DayTypeRef version="any" ref="Sat#3"/>
+              </DayTypeAssignment>
+              <DayTypeAssignment id="SuBH#3" version="any" order="15">
+                <Name>SuBH#3</Name>
+                <OperatingPeriodRef version="any" ref="SuBH#3"/>
+                <DayTypeRef version="any" ref="SuBH#3"/>
+              </DayTypeAssignment>
+            </dayTypeAssignments>
+          </ServiceCalendar>
+        </ServiceCalendarFrame>
+        <TimetableFrame id="epd:EI:LUAS:TypeOfFrame_EI_PI_TIMETABLE:93-RED-y1" version="any">
+          <Name>Luas - NeTEx ServiceJourney</Name>
+          <TypeOfFrameRef ref="eix:EI:NTA:TypeOfFrame_EI_PI_TIMETABLE:EIRE_NP"/>
+          <prerequisites>
+            <ServiceFrameRef version="any" ref="epd:EI:LUAS:TypeOfFrame_EI_PI_NETWORK:93-RED-y11">Luas - NeTEx Line</ServiceFrameRef>
+          </prerequisites>
+          <vehicleJourneys>
+            <ServiceJourney id="10.MF-BH.93-RED@y11-1.104.I" version="any">
+              <dayTypes>
+                <DayTypeRef version="any" ref="MF-BH">Default day type for MF-BH</DayTypeRef>
+              </dayTypes>
+              <LineRef version="any" ref="93-RED-y11-1"/>
+              <DirectionType>outbound</DirectionType>
+              <Destination>
+                <Name>93-RED-y11-1.104.I</Name>
+                <DestinationDisplayRef version="any" ref="59168868"/>
+              </Destination>
+              <calls>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@01" version="any" order="1">
+                  <ScheduledStopPointRef version="any" ref="naptStop:823GA00354"/>
+                  <Departure>
+                    <Time>06:30:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@02" version="any" order="2">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00357"/>
+                  <Departure>
+                    <Time>06:35:28</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@03" version="any" order="3">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00361"/>
+                  <Departure>
+                    <Time>06:37:23</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@04" version="any" order="4">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00364"/>
+                  <Departure>
+                    <Time>06:39:14</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@05" version="any" order="5">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00367"/>
+                  <Departure>
+                    <Time>06:40:55</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@06" version="any" order="6">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00370"/>
+                  <Departure>
+                    <Time>06:41:49</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@07" version="any" order="7">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00373"/>
+                  <Departure>
+                    <Time>06:42:54</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@08" version="any" order="8">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00376"/>
+                  <Departure>
+                    <Time>06:44:42</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@09" version="any" order="9">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00379"/>
+                  <Departure>
+                    <Time>06:45:32</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@10" version="any" order="10">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00382"/>
+                  <Departure>
+                    <Time>06:46:31</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@11" version="any" order="11">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00387"/>
+                  <Departure>
+                    <Time>06:48:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@12" version="any" order="12">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00390"/>
+                  <Departure>
+                    <Time>06:49:42</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@13" version="any" order="13">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00399"/>
+                  <Departure>
+                    <Time>06:52:35</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@14" version="any" order="14">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00402"/>
+                  <Departure>
+                    <Time>06:54:02</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@15" version="any" order="15">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00405"/>
+                  <Departure>
+                    <Time>06:56:45</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@16" version="any" order="16">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00409"/>
+                  <Departure>
+                    <Time>06:59:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@17" version="any" order="17">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00421"/>
+                  <Departure>
+                    <Time>07:01:28</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@18" version="any" order="18">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00428"/>
+                  <Departure>
+                    <Time>07:02:50</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@19" version="any" order="19">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00431"/>
+                  <Departure>
+                    <Time>07:04:17</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@20" version="any" order="20">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00434"/>
+                  <Departure>
+                    <Time>07:06:20</Time>
+                  </Departure>
+                </Call>
+                <Call id="10.MF-BH.93-RED@y11-1.104.I@21" version="any" order="21">
+                  <ScheduledStopPointRef version="any" ref="naptStop:822GA00437"/>
+                  <Arrival>
+                    <Time>07:09:00</Time>
+                  </Arrival>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="178.Sat.93-RED-y11-1.45.I" version="any">
+              <ServicePatternRef version="any" ref="10.MF-BH.93-RED@y11-1.104.I"/>
+              <LineRef version="any" ref="93-RED-y11-1"/>
+              <DirectionType>outbound</DirectionType>
+              <passingTimes>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@1" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@01" order="1"/>
+                  <DepartureTime>06:30:00</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@2" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@02" order="2"/>
+                  <DepartureTime>06:35:28</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@3" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@03" order="3"/>
+                  <DepartureTime>06:37:23</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@4" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@04" order="4"/>
+                  <DepartureTime>06:39:14</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@5" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@05" order="5"/>
+                  <DepartureTime>06:40:55</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@6" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@06" order="6"/>
+                  <DepartureTime>06:41:49</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@7" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@07" order="7"/>
+                  <DepartureTime>06:42:54</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@8" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@08" order="8"/>
+                  <DepartureTime>06:44:42</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@9" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@09" order="9"/>
+                  <DepartureTime>06:45:32</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@10" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@10" order="10"/>
+                  <DepartureTime>06:46:31</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@11" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@11" order="11"/>
+                  <DepartureTime>06:48:00</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@12" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@12" order="12"/>
+                  <DepartureTime>06:49:42</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@13" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@13" order="13"/>
+                  <DepartureTime>06:52:35</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@14" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@14" order="14"/>
+                  <DepartureTime>06:54:02</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@15" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@15" order="15"/>
+                  <DepartureTime>06:56:45</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@16" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@16" order="16"/>
+                  <DepartureTime>06:59:00</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@17" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@17" order="17"/>
+                  <DepartureTime>07:01:28</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@18" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@18" order="18"/>
+                  <DepartureTime>07:02:50</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@19" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@19" order="19"/>
+                  <DepartureTime>07:04:17</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@20" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@20" order="20"/>
+                  <DepartureTime>07:06:20</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="10.MF-BH.93-RED@y11-1.104.I@21" version="any">
+                  <PointInJourneyPatternRef version="any" ref="10.MF-BH.93-RED@21" order="21"/>
+                  <ArrivalTime>07:09:00</ArrivalTime>
+                </TimetabledPassingTime>
+              </passingTimes>
+            </ServiceJourney>
+          </vehicleJourneys>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

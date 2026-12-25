@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:siri="http://www.siri.org.uk/siri" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.2.2">
+  <PublicationTimestamp>2020-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2020-12-17T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P1M</PublicationRefreshInterval>
+  <dataObjects>
+    <ResourceFrame id="tbd:SVC01" version="any">
+      <vehicles>
+        <Vehicle id="test" version="any">
+          <Name>SL78</Name>
+          <RegistrationNumber>unknown</RegistrationNumber>
+          <OperationalNumber>X4533</OperationalNumber>
+          <OperatorRef ref="or:ruter">Ruter</OperatorRef>
+          <VehicleTypeRef ref="vtr:SL78">SL78</VehicleTypeRef>
+          <actualVehicleEquipments>
+            <AccessVehicleEquipmentRef ref="aver:tramSL78"/>
+            <PassengerEquipmentRef ref="per:wheelchair" xsi:type="WheelchairVehicleRefStructure"/>
+          </actualVehicleEquipments>
+        </Vehicle>
+      </vehicles>
+    </ResourceFrame>
+  </dataObjects>
+</PublicationDelivery>
+

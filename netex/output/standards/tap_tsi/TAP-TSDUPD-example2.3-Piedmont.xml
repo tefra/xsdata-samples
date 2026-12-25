@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2022-01-17T09:30:46Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2022-12-17T09:30:47Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <Description>UIC Location data example</Description>
+  <dataObjects>
+    <ResourceFrame id="TSDUPD-example_UIC- Operators)" version="1">
+      <Name>Operators referenced in this data set.  NOte this could be dropped an external references used</Name>
+      <codespaces>
+        <Codespace id="uic_cs">
+          <Xmlns>uic</Xmlns>
+          <XmlnsUrl>http://www.uic.org/</XmlnsUrl>
+          <Description>UIC data</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="uic_cs"/>
+      </FrameDefaults>
+      <dataSources>
+        <DataSource id="uic:1183" version="any"/>
+      </dataSources>
+      <organisations>
+        <Operator id="uic:0064" version="any"/>
+        <Operator id="uic:0083" version="any"/>
+        <Operator id="uic:0086" version="any"/>
+        <Operator id="uic:1180" version="any"/>
+        <Operator id="uic:1187" version="any"/>
+      </organisations>
+    </ResourceFrame>
+    <CompositeFrame id="TSDUPD-example_PIEDIMULERA" version="1">
+      <Description>Draft example to map a TSDUPD location  PIEDIMULERA   into NeTEx.</Description>
+      <codespaces>
+        <Codespace id="op4_cs">
+          <Xmlns>op4_cs</Xmlns>
+          <XmlnsUrl>http://www.operator.it/</XmlnsUrl>
+          <Description>Operator data</Description>
+        </Codespace>
+        <CodespaceRef ref="uic_cs"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op4_cs"/>
+      </FrameDefaults>
+      <frames>
+        <SiteFrame id="TSDUPD-example_PIEDIMULERA" version="1">
+          <stopPlaces>
+            <StopPlace id="uic:008300003" version="any">
+              <ValidBetween>
+                <FromDate>2021-10-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>PIEDIMULERA</Name>
+              <ShortName>PIEDIMULERA </ShortName>
+              <Centroid>
+                <Location>
+                  <Longitude>46.0128</Longitude>
+                  <Latitude>8.1540</Latitude>
+                </Location>
+              </Centroid>
+              <PostalAddress id="uic:008600683" version="any">
+                <CountryRef ref="it"/>
+              </PostalAddress>
+              <Locale>
+                <TimeZoneOffset>-1</TimeZoneOffset>
+                <TimeZone>CET</TimeZone>
+              </Locale>
+              <OperatorRef version="any" ref="uic:0083"/>
+              <TransportMode>rail</TransportMode>
+              <tariffZones>
+                <TariffZoneRef ref="008300014" versionRef="EXTERNAL"/>
+              </tariffZones>
+              <StopPlaceType>railStation</StopPlaceType>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="TSDUPD-example_PIEDIMULERA" version="any">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:008300003" version="any">
+              <ValidBetween>
+                <FromDate>2021-08-06T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="it">PIEDIMULERA</Name>
+              <Location>
+                <Longitude>46.0128</Longitude>
+                <Latitude>8.1540</Latitude>
+              </Location>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300014"/>
+              </tariffZones>
+              <ShortName>PIEDIMULERA</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008300004" version="any">
+              <ValidBetween>
+                <FromDate>2016-04-29T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="it">PIEVE VERGONTE</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300014"/>
+              </tariffZones>
+              <ShortName>PIEVE VERGONTE</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <connections>
+            <SiteConnection id="uic:008300003+uic:008300003" version="any">
+              <Name>Default Transfer time</Name>
+              <TransferDuration>
+                <DefaultDuration>PT15M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <ScheduledStopPointRef version="any" ref="uic:008300003"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef version="any" ref="uic:008300003"/>
+              </To>
+            </SiteConnection>
+            <Connection id="008300003+008300004" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2016-04-29T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>Default internal transfers  Piedimulera</Name>
+              <TransferDuration>
+                <DefaultDuration>PT40M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008300003">Piedimulera</ScheduledStopPointRef>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008300004">Pieve Vergonte</ScheduledStopPointRef>
+              </To>
+            </Connection>
+          </connections>
+          <tariffZones>
+            <TariffZone id="uic:008300014" version="any">
+              <Name>PIEDIMULERA</Name>
+            </TariffZone>
+          </tariffZones>
+        </ServiceFrame>
+        <TimetableFrame id="TSDUPD-example_PIEDIMULERA" version="1">
+          <interchangeRules>
+            <InterchangeRule id="008300003+008300004" version="any">
+              <ConnectionRef version="any" ref="008300003+008300004"/>
+              <Planned>true</Planned>
+              <MinimumTransferTime>PT34M</MinimumTransferTime>
+              <MaximumTransferTime>PT40M</MaximumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:1187"/>
+                <LineInDirectionRef>
+                  <LineRef ref="101" versionRef="EXTERNAL"/>
+                </LineInDirectionRef>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:1180"/>
+                <LineInDirectionRef>
+                  <LineRef ref="71" versionRef="EXTERNAL"/>
+                </LineInDirectionRef>
+              </DistributorFilter>
+            </InterchangeRule>
+          </interchangeRules>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

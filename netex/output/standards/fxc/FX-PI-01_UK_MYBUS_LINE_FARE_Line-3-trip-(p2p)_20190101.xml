@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:siri="http://www.siri.org.uk/siri" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1">
+  <PublicationTimestamp>2019-01-01T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2019-01-01T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+    <Description>Request for Mybus 1  tariff</Description>
+    <topics>
+      <NetworkFrameTopic>
+        <selectionValidityConditions>
+          <AvailabilityCondition id="r1" version="1.0">
+            <FromDate>2019-01-01T00:00:00Z</FromDate>
+          </AvailabilityCondition>
+        </selectionValidityConditions>
+        <TypeOfFrameRef ref="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_FARE_OFFER:FXCP" versionRef="fxc:v1.0"/>
+        <NetworkFilterByValue>
+          <LayerRef ref="fxc:fareNetwork_fareProducts_farePrices"/>
+          <objectReferences>
+            <OperatorRef version="1.0" ref="noc:MYBUS"/>
+            <LineRef ref="myb:Line_3"/>
+          </objectReferences>
+        </NetworkFilterByValue>
+      </NetworkFrameTopic>
+    </topics>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P1M</PublicationRefreshInterval>
+  <Description>Example  of simple point to point fares</Description>
+  <dataObjects>
+    <CompositeFrame id="epd:UK:myb:CompositeFrame_UK_PI_LINE_FARE_OFFER:Trip@Line_3" dataSourceRef="myb:Mybus" version="1.0" responsibilitySetRef="myb:tariffs">
+      <ValidBetween>
+        <FromDate>2019-01-01T00:00:00</FromDate>
+        <ToDate>2020-12-31T12:00:00</ToDate>
+      </ValidBetween>
+      <Name>Mybus 1 0 - Fares Example</Name>
+      <Description>This is a basic example of point to point fares for e</Description>
+      <TypeOfFrameRef ref="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_FARE_OFFER:FXCP" versionRef="fxc:v1.0"/>
+      <codespaces>
+        <CodespaceRef ref="fxc_metadata"/>
+        <CodespaceRef ref="noc_data"/>
+        <CodespaceRef ref="naptStop_data"/>
+        <CodespaceRef ref="myb_data"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="myb_data"/>
+        <DefaultDataSourceRef version="1.0" ref="myb:Mybus"/>
+        <DefaultCurrency>GBP</DefaultCurrency>
+      </FrameDefaults>
+      <frames>
+        <ServiceFrame id="epd:UK:myb:ServiceFrame_UK_PI_NETWORK:Line_3:myb" dataSourceRef="myb:Mybus" version="1.0" responsibilitySetRef="myb:tariffs">
+          <Name>Stops for Mybus Line  3</Name>
+          <Description>This frame contains the stop and line definitions for the service. It could also be exchanged separately.</Description>
+          <TypeOfFrameRef ref="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP" versionRef="fxc:v1.0"/>
+          <codespaces>
+            <CodespaceRef ref="naptStop_data"/>
+          </codespaces>
+          <prerequisites>
+            <ResourceFrameRef version="1.0" ref="epd:UK:MYBUS:ResourceFrame_UK_PI_COMMON:MYBUS:myb"/>
+          </prerequisites>
+          <lines>
+            <Line id="myb:Line_3" version="1.0">
+              <privateCodes>
+                <PrivateCode type="noc_data">METR_1</PrivateCode>
+              </privateCodes>
+              <Name>Mybus 3</Name>
+              <Description>Alpha - -Gamma</Description>
+              <PublicCode>3</PublicCode>
+              <OperatorRef version="1.0" ref="noc:MYBUS">137122</OperatorRef>
+              <LineType>local</LineType>
+              <PaymentMethods>cash</PaymentMethods>
+            </Line>
+          </lines>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="naptStop:4400CY0037" version="naptStop:any">
+              <Name>Alpha</Name>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0056633" versionRef="nptg:any"/>
+                <Name>Barchester</Name>
+                <QualifierName>Barsetshire</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:4400CY0038" version="naptStop:any">
+              <Name>Beta</Name>
+              <TopographicPlaceRef ref="nptgLocality:E0056633" versionRef="nptg:any"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:4400CY0039" version="naptStop:any">
+              <Name>Gama</Name>
+              <TopographicPlaceRef ref="nptgLocality:E0056633" versionRef="nptg:any"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+        </ServiceFrame>
+        <FareFrame id="epd:UK:myb:FareFrame_UK_PI_FARE_PRODUCT:Trip@Line_3:myb" dataSourceRef="myb:Mybus" version="1.0" responsibilitySetRef="myb:tariffs">
+          <Name>Mybus 1</Name>
+          <TypeOfFrameRef ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRODUCT:FXCP" versionRef="fxc:v1.0"/>
+          <prerequisites>
+            <ServiceFrameRef version="1.0" ref="epd:UK:myb:ServiceFrame_UK_PI_NETWORK:Line_3:myb"/>
+          </prerequisites>
+          <tariffs>
+            <Tariff id="myb:Tariff@single@Line_3" version="1.0">
+              <validityConditions>
+                <ValidBetween>
+                  <FromDate>2017-01-01T00:00:00Z</FromDate>
+                  <ToDate>2018-01-01T00:00:00Z</ToDate>
+                </ValidBetween>
+              </validityConditions>
+              <Name>Mybus 1 - Single  Fares</Name>
+              <Description>Alpha - Gamma</Description>
+              <OperatorRef version="1.0" ref="noc:MYBUS">137122</OperatorRef>
+              <LineRef version="1.0" ref="myb:Line_3"/>
+              <fareStructureElements>
+                <FareStructureElement id="myb:Tariff@single@access" version="1.0">
+                  <Name>O/d pairs for Line 3</Name>
+                  <TypeOfFareStructureElementRef ref="fxc:access" versionRef="fxc:v1.0"/>
+                  <distanceMatrixElements>
+                    <DistanceMatrixElement id="myb:4400CY0037+4400CY0038" version="1.0">
+                      <StartStopPointRef version="naptStop:any" ref="naptStop:4400CY0037">Alpha</StartStopPointRef>
+                      <EndStopPointRef version="naptStop:any" ref="naptStop:4400CY0038">Beta</EndStopPointRef>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="myb:4400CY0037+4400CY0039" version="1.0">
+                      <StartStopPointRef version="naptStop:any" ref="naptStop:4400CY0037">Alpha</StartStopPointRef>
+                      <EndStopPointRef version="naptStop:any" ref="naptStop:4400CY0039">Gamma</EndStopPointRef>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="myb:4400CY0038+4400CY0039" version="1.0">
+                      <StartStopPointRef version="naptStop:any" ref="naptStop:4400CY0038">Beta</StartStopPointRef>
+                      <EndStopPointRef version="naptStop:any" ref="naptStop:4400CY0039">Gamma</EndStopPointRef>
+                    </DistanceMatrixElement>
+                  </distanceMatrixElements>
+                  <GenericParameterAssignment id="myb:Tariff@single@access" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef ref="fxc:can_access" versionRef="fxc:v1.0"/>
+                    <ValidityParameterAssignmentType>EQ</ValidityParameterAssignmentType>
+                    <validityParameters>
+                      <LineRef version="1.0" ref="myb:Line_3"/>
+                    </validityParameters>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="myb:Tariff@single@eligibility" version="1.0">
+                  <Name>eligible user types</Name>
+                  <TypeOfFareStructureElementRef ref="fxc:eligibility" versionRef="fxc:v1.0"/>
+                  <GenericParameterAssignment id="myb:Tariff@single@eligibility" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef ref="fxc:eligible" versionRef="fxc:v1.0"/>
+                    <LimitationGroupingType>XOR</LimitationGroupingType>
+                    <limitations>
+                      <UserProfile id="myb:adult" version="1.0">
+                        <Name>Adult</Name>
+                      </UserProfile>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="myb:Tariff@single@conditions_of_travel" version="1.0">
+                  <Name>COnditions on travel</Name>
+                  <TypeOfFareStructureElementRef ref="fxc:travel_conditions" versionRef="fxc:v1.0"/>
+                  <GenericParameterAssignment id="myb:Tariff@single@travel_conditions" version="1.0" order="1">
+                    <Name>Conditions of travel</Name>
+                    <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_use" versionRef="fxc:v1.0"/>
+                    <LimitationGroupingType>AND</LimitationGroupingType>
+                    <limitations>
+                      <RoundTrip id="myb:Trip@travel@condition@direction" version="1.0">
+                        <TripType>single</TripType>
+                      </RoundTrip>
+                      <Interchanging id="myb:Trip@single@NoTransfers" version="1.0">
+                        <MaximumNumberOfInterchanges>0</MaximumNumberOfInterchanges>
+                      </Interchanging>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+              </fareStructureElements>
+            </Tariff>
+          </tariffs>
+          <fareProducts>
+            <PreassignedFareProduct id="myb:Trip@single" version="1.0">
+              <Name> Single Ticket</Name>
+              <ChargingMomentRef ref="fxc:prepayment" versionRef="fxc:v1.0"/>
+              <ChargingMomentType>beforeTravel</ChargingMomentType>
+              <TypeOfFareProductRef ref="fxc:standard_product@trip@single" versionRef="fxc:v1.0"/>
+              <OperatorRef version="1.0" ref="noc:MYBUS">137122</OperatorRef>
+              <ConditionSummary>
+                <FareStructureType>pointToPointFare</FareStructureType>
+                <TariffBasis>pointToPoint</TariffBasis>
+                <IsPersonal>false</IsPersonal>
+                <IsRefundable>true</IsRefundable>
+                <HasDiscountedFares>true</HasDiscountedFares>
+              </ConditionSummary>
+              <validableElements>
+                <ValidableElement id="myb:Trip@single@travel" version="1.0">
+                  <Name>Single  ride</Name>
+                  <fareStructureElements>
+                    <FareStructureElementRef version="1.0" ref="myb:Tariff@single@access"/>
+                    <FareStructureElementRef version="1.0" ref="myb:Tariff@single@eligibility"/>
+                    <FareStructureElementRef version="1.0" ref="myb:Tariff@single@conditions_of_travel"/>
+                  </fareStructureElements>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="myb:Trip@single" version="1.0" order="1">
+                  <ValidableElementRef version="1.0" ref="myb:Trip@single@travel"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+              <ProductType>singleTrip</ProductType>
+            </PreassignedFareProduct>
+          </fareProducts>
+          <salesOfferPackages>
+            <SalesOfferPackage id="myb:Trip@single-SOP@p-ticket" version="1.0">
+              <BrandingRef version="1.0" ref="myb:Mybus@brand"/>
+              <Name>Mybus Cash</Name>
+              <TypeOfSalesOfferPackageRef ref="fxc:standard_product@operator" versionRef="fxc:v1.0"/>
+              <distributionAssignments>
+                <DistributionAssignment id="myb:Trip@single-SOP@p-ticket@onBoard" version="1.0" order="2">
+                  <Name>Onboard</Name>
+                  <DistributionChannelType>onBoard</DistributionChannelType>
+                  <TicketingServiceFacilityList>purchase</TicketingServiceFacilityList>
+                  <PaymentMethods>cashAndCard</PaymentMethods>
+                  <FulfilmentMethodRef ref="fxc:collect_on_board" versionRef="fxc:v1.0"/>
+                </DistributionAssignment>
+              </distributionAssignments>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="myb:Trip@single-SOP@p-ticket" version="1.0" order="1">
+                  <TypeOfTravelDocumentRef ref="fxc:printed_ticket" versionRef="fxc:v1.0"/>
+                  <PreassignedFareProductRef version="1.0" ref="myb:Trip@single"/>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+          </salesOfferPackages>
+        </FareFrame>
+        <FareFrame id="epd:UK:myb:FareFrame_UK_PI_FARE_PRICE:Trip@Line_3:myb" dataSourceRef="myb:Mybus" version="1.0" responsibilitySetRef="myb:tariffs">
+          <TypeOfFrameRef ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRICE:FXCP" versionRef="fxc:v1.0"/>
+          <FrameDefaults>
+            <DefaultCurrency>GBP</DefaultCurrency>
+          </FrameDefaults>
+          <prerequisites>
+            <FareFrameRef version="1.0" ref="epd:UK:myb:FareFrame_UK_PI_FARE_PRODUCT:Trip@Line_3:myb"/>
+          </prerequisites>
+          <fareTables>
+            <FareTable id="myb:Trip@single-SOP@p-ticket@Line_3@adult" version="1.0">
+              <Description>Adult Single Fares - Organised as a fare triangle</Description>
+              <pricesFor>
+                <PreassignedFareProductRef version="1.0" ref="myb:Trip@single"/>
+                <SalesOfferPackageRef version="1.0" ref="myb:Trip@single-SOP@p-ticket"/>
+                <UserProfileRef version="1.0" ref="myb:adult"/>
+              </pricesFor>
+              <usedIn>
+                <TariffRef version="1.0" ref="myb:Tariff@single@Line_3"/>
+              </usedIn>
+              <specifics>
+                <LineRef version="1.0" ref="myb:Line_3"/>
+                <TypeOfTravelDocumentRef ref="fxc:printed_ticket" versionRef="fxc:v1.0"/>
+              </specifics>
+              <prices>
+                <DistanceMatrixElementPrice id="myb:Trip@single-SOP@p-ticket@Line_3@adult@4400CY0037+4400CY0038" version="1.0">
+                  <Amount>1.60</Amount>
+                  <DistanceMatrixElementRef version="1.0" ref="myb:4400CY0037+4400CY0038"/>
+                </DistanceMatrixElementPrice>
+                <DistanceMatrixElementPrice id="myb:Trip@single-SOP@p-ticket@Line_3@adult@4400CY0037+4400CY0039" version="1.0">
+                  <Amount>2.40</Amount>
+                  <DistanceMatrixElementRef version="1.0" ref="myb:4400CY0037+4400CY0039"/>
+                </DistanceMatrixElementPrice>
+                <DistanceMatrixElementPrice id="myb:Trip@single-SOP@p-ticket@Line_3@adult@4400CY0038+4400CY0039" version="1.0">
+                  <Amount>1.80</Amount>
+                  <DistanceMatrixElementRef version="1.0" ref="myb:4400CY0038+4400CY0039"/>
+                </DistanceMatrixElementPrice>
+              </prices>
+            </FareTable>
+          </fareTables>
+        </FareFrame>
+        <ResourceFrame id="epd:UK:MYBUS:ResourceFrame_UK_PI_COMMON:MYBUS:myb" dataSourceRef="myb:Mybus" version="1.0" responsibilitySetRef="myb:network_data">
+          <Name>Mybus Operator specific  common resources</Name>
+          <TypeOfFrameRef ref="fxc:UK:DFT:TypeOfFrame_UK_PI_COMMON:FXCP" versionRef="fxc:v1.0"/>
+          <codespaces>
+            <Codespace id="myb_data">
+              <Xmlns>myb</Xmlns>
+              <XmlnsUrl>http://www.Mybus.co.uk/</XmlnsUrl>
+              <Description>Mybus data</Description>
+            </Codespace>
+          </codespaces>
+          <dataSources>
+            <DataSource id="myb:Mybus" version="1.0">
+              <Email>feedback@Mybus.co.uk</Email>
+            </DataSource>
+            <DataSource id="fxc:dft" version="fxc:v1.0"/>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="myb:tariffs" version="1.0">
+              <Name>Operator Tariffs</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="myb:tariff_data@creates" version="1.0">
+                  <DataRoleType>creates</DataRoleType>
+                  <StakeholderRoleType>fareManagement</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="1.0" ref="noc:MYBUS">Mybus</ResponsibleOrganisationRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="myb:Branding" version="1.0" classOfValues="Branding">
+              <Name>Operator Branding</Name>
+              <values>
+                <Branding id="myb:Mybus@brand" version="1.0">
+                  <Name>Mybus</Name>
+                  <Url>https://www.Mybus.co.uk/static/images/colorways/Mybus/logo.png</Url>
+                </Branding>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <Operator id="noc:MYBUS" version="1.0">
+              <privateCodes>
+                <PrivateCode type="nocn">nocn:987122</PrivateCode>
+              </privateCodes>
+              <PublicCode>MYBU</PublicCode>
+              <Name>Mybus</Name>
+              <ShortName>Mybus</ShortName>
+              <TradingName>Mybus Ltd</TradingName>
+              <ContactDetails>
+                <Phone>01283 449191</Phone>
+              </ContactDetails>
+              <OrganisationType>operator</OrganisationType>
+              <Address>
+                <Street>The Close</Street>
+                <Town>Barchester</Town>
+                <PostCode>BT10 9XA</PostCode>
+                <PostalRegion>Barsetshire</PostalRegion>
+              </Address>
+              <PrimaryMode>bus</PrimaryMode>
+            </Operator>
+          </organisations>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+    <ResourceFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA:FXCP:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+      <Name>UK FXCP COdepaces only</Name>
+      <codespaces>
+        <Codespace id="naptStop_data">
+          <Xmlns>naptStop</Xmlns>
+          <XmlnsUrl>http://www.naptan.org.uk/stops</XmlnsUrl>
+          <Description>UK National Public Transport Access Nodes: Stops.</Description>
+        </Codespace>
+        <Codespace id="fxc_metadata">
+          <Xmlns>fxc</Xmlns>
+          <XmlnsUrl>netex.org.uk/fxc</XmlnsUrl>
+          <Description>UK FareXChange Profile metadata</Description>
+        </Codespace>
+        <Codespace id="noc_data">
+          <Xmlns>noc</Xmlns>
+          <XmlnsUrl>http://www.traveline.co.uk/noc</XmlnsUrl>
+          <Description>UK national operator codes</Description>
+        </Codespace>
+      </codespaces>
+    </ResourceFrame>
+  </dataObjects>
+</PublicationDelivery>
+

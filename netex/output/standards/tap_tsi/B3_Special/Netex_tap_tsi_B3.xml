@@ -1,0 +1,640 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:siri="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <Description>Simple B.3 example</Description>
+  <dataObjects>
+    <CompositeFrame id="tap:CF001" version="1">
+      <codespaces>
+        <Codespace id="tap:tap:tap">
+          <Xmlns>http://www.era.europa.eu/schemes/TAPTSI</Xmlns>
+          <XmlnsUrl>http://www.era.europa.eu/schemes/TAPTSI</XmlnsUrl>
+          <Description>TAP TSI location </Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="tap:tap:tap"/>
+        <DefaultCurrency>EUR</DefaultCurrency>
+      </FrameDefaults>
+      <frames>
+        <ServiceFrame id="tap:SpecialFareExample" modification="revise" version="any">
+          <tariffZones>
+            <TariffZone id="tap:zone_Brussels_Agglo" version="01">
+              <members>
+                <FareScheduledStopPointRef version="01" ref="tap:008814001"/>
+                <FareScheduledStopPointRef version="01" ref="tap:008812005"/>
+              </members>
+            </TariffZone>
+          </tariffZones>
+        </ServiceFrame>
+        <TimetableFrame id="tap:SpecialFareExample" version="any">
+          <vehicleJourneys>
+            <ServiceJourney id="tap:Train01" version="01" responsibilitySetRef="B3RespSet">
+              <Name>Example of OFFS Fare and supplement file parameters</Name>
+              <trainNumbers>
+                <TrainNumberRef version="any" ref="tap:2345"/>
+              </trainNumbers>
+              <facilities>
+                <ServiceFacilitySet id="tap:Train01@available" version="01">
+                  <TypeOfFacilityRef version="any" ref="tap:available_classes"/>
+                  <FareClasses>firstClass secondClass businessClass</FareClasses>
+                </ServiceFacilitySet>
+                <ServiceFacilitySet id="tap:Train01@for_fare_calculation" version="01">
+                  <TypeOfFacilityRef version="any" ref="tap:available_classes"/>
+                  <FareClasses>firstClass secondClass</FareClasses>
+                </ServiceFacilitySet>
+                <ServiceFacilitySet id="tap:Train01@for_supplement_calculation" version="01">
+                  <TypeOfFacilityRef version="any" ref="tap:available_classes"/>
+                  <FareClasses>secondClass</FareClasses>
+                </ServiceFacilitySet>
+              </facilities>
+            </ServiceJourney>
+          </vehicleJourneys>
+          <trainNumbers>
+            <TrainNumber id="tap:2345" version="any"/>
+          </trainNumbers>
+        </TimetableFrame>
+        <FareFrame id="tap:SpecialFareExample" version="any">
+          <PricingParameterSet id="tap:tapway" version="any">
+            <roundings>
+              <Rounding id="tap:split" version="any">
+                <RoundingMethod>split</RoundingMethod>
+                <RoundingModulus>0.10</RoundingModulus>
+              </Rounding>
+            </roundings>
+          </PricingParameterSet>
+          <fareScheduledStopPoints>
+            <FareScheduledStopPoint id="tap:008814001" version="01">
+              <Name lang="fr">Bruxelles Midi</Name>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:008812005" version="01">
+              <Name lang="fr">Bruxelles-Noord</Name>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:008015750" version="01">
+              <Name lang="de">Köln Hbf</Name>
+            </FareScheduledStopPoint>
+          </fareScheduledStopPoints>
+          <tariffs>
+            <Tariff id="tap:Europa_Special_Belgien" version="01">
+              <Name lang="fr">EuropaSpezialBelgien</Name>
+              <Description lang="fr">EuropaSpezialBelgien</Description>
+              <OperatorRef version="any" ref="tap:0080"/>
+              <TariffBasis>route</TariffBasis>
+              <ReturnFareTwiceSingle>false</ReturnFareTwiceSingle>
+              <fareStructureElements>
+                <FareStructureElement id="tap:Europa_Spezial_Belgien" version="01">
+                  <Name lang="fr">Flex</Name>
+                  <validityParameterAssignments>
+                    <GenericParameterAssignment id="tap:Adult@First_Class" version="01" order="1">
+                      <limitations>
+                        <UserProfileRef ref="tap:adult"/>
+                      </limitations>
+                      <validityParameters>
+                        <FareClass>firstClass</FareClass>
+                      </validityParameters>
+                    </GenericParameterAssignment>
+                  </validityParameterAssignments>
+                </FareStructureElement>
+              </fareStructureElements>
+              <groupsOfDistanceMatrixElements>
+                <GroupOfDistanceMatrixElements id="tap:Europa_Spezial_Belgien" version="01">
+                  <members>
+                    <DistanceMatrixElement id="tap:Flex@zone_Brussels_Agglo:008015750" version="01">
+                      <Name>Brussels - Köln</Name>
+                      <StartTariffZoneRef version="01" ref="tap:zone_Brussels_Agglo"/>
+                      <EndStopPointRef version="01" ref="tap:008015750"/>
+                      <prices>
+                        <DistanceMatrixElementPrice id="tap:Europa_Spezial_Belgien@zone_Brussels_Agglo@008015750:1" version="01">
+                          <Amount>29</Amount>
+                        </DistanceMatrixElementPrice>
+                        <DistanceMatrixElementPrice id="tap:Europa_Spezial_Belgien@zone_Brussels_Agglo@008015750:2" version="01">
+                          <Amount>39</Amount>
+                        </DistanceMatrixElementPrice>
+                        <DistanceMatrixElementPrice id="tap:Europa_Spezial_Belgien@zone_Brussels_Agglo@008015750:3" version="01">
+                          <Amount>49</Amount>
+                        </DistanceMatrixElementPrice>
+                      </prices>
+                    </DistanceMatrixElement>
+                  </members>
+                </GroupOfDistanceMatrixElements>
+              </groupsOfDistanceMatrixElements>
+            </Tariff>
+          </tariffs>
+          <validableElements>
+            <ValidableElement id="tap:domestic_train_ride" version="01">
+              <Name>trainRide</Name>
+              <validityParameterAssignments>
+                <GenericParameterAssignment id="tap:domestic_train_ride" version="01" order="1">
+                  <Name>Domestic&gt;</Name>
+                  <TypeOfAccessRightAssignmentRef version="any" ref="tap:can_access"/>
+                  <limitations>
+                    <RoutingRef version="any" ref="tap:domestic"/>
+                  </limitations>
+                  <validityParameters>
+                    <VehicleModes>rail</VehicleModes>
+                  </validityParameters>
+                </GenericParameterAssignment>
+              </validityParameterAssignments>
+            </ValidableElement>
+            <ValidableElement id="tap:international_train_ride" version="01">
+              <Name>trainRide</Name>
+              <validityParameterAssignments>
+                <GenericParameterAssignment id="tap:international_train_ride" version="01" order="1">
+                  <Name>International&gt;</Name>
+                  <TypeOfAccessRightAssignmentRef version="any" ref="tap:can_access"/>
+                  <limitations>
+                    <RoutingRef version="any" ref="tap:international"/>
+                  </limitations>
+                  <validityParameters>
+                    <VehicleModes>rail</VehicleModes>
+                  </validityParameters>
+                </GenericParameterAssignment>
+              </validityParameterAssignments>
+            </ValidableElement>
+            <ValidableElement id="tap:upgrade@second-first" version="01">
+              <Name>trainRide</Name>
+              <validityParameterAssignments>
+                <GenericParameterAssignment id="tap:upgrade@economy_first@From" version="01" order="1">
+                  <Name>Upgradefrom economy first&gt;</Name>
+                  <TypeOfAccessRightAssignmentRef version="any" ref="tap:can_purchase"/>
+                  <validityParameters>
+                    <VehicleModes>rail</VehicleModes>
+                    <FareClass>economyClass</FareClass>
+                  </validityParameters>
+                </GenericParameterAssignment>
+                <GenericParameterAssignment id="tap:upgrade@economy_first@To" version="01" order="2">
+                  <Name>Upgrade to first </Name>
+                  <TypeOfAccessRightAssignmentRef version="any" ref="tap:can_purchase"/>
+                  <validityParameters>
+                    <VehicleModes>rail</VehicleModes>
+                    <FareClass>firstClass</FareClass>
+                  </validityParameters>
+                </GenericParameterAssignment>
+              </validityParameterAssignments>
+            </ValidableElement>
+          </validableElements>
+          <usageParameters>
+            <UserProfile id="tap:adult" version="any">
+              <Name>Adult Fare - 17 or over</Name>
+              <TypeOfConcessionRef version="any" ref="tap:adult"/>
+              <MinimumAge>16</MinimumAge>
+              <companionProfiles>
+                <CompanionProfile id="tap:infant" version="any">
+                  <Name>Infants with an adult  under 5 are free max 3</Name>
+                  <UserProfileRef version="any" ref="tap:infant"/>
+                  <MinimumNumberOfPersons>0</MinimumNumberOfPersons>
+                  <MaximumNumberOfPersons>3</MaximumNumberOfPersons>
+                  <DiscountBasis>free</DiscountBasis>
+                </CompanionProfile>
+              </companionProfiles>
+            </UserProfile>
+            <UserProfile id="tap:child" version="any">
+              <Name>Child Fare</Name>
+              <TypeOfConcessionRef version="any" ref="tap:child"/>
+              <MaximumAge>15</MaximumAge>
+              <DiscountBasis>discount</DiscountBasis>
+            </UserProfile>
+            <UserProfile id="tap:infant" version="any">
+              <Name>Child Fare</Name>
+              <TypeOfConcessionRef version="any" ref="tap:child"/>
+              <MaximumAge>5</MaximumAge>
+              <DiscountBasis>free</DiscountBasis>
+              <companionProfiles>
+                <CompanionProfile id="tap:child" version="any">
+                  <Name>Infants must have paying adult with them</Name>
+                  <UserProfileRef version="any" ref="tap:adult"/>
+                  <MinimumNumberOfPersons>1</MinimumNumberOfPersons>
+                  <DiscountBasis>none</DiscountBasis>
+                </CompanionProfile>
+              </companionProfiles>
+            </UserProfile>
+            <RoundTrip id="tap:single" version="any">
+              <Name>Single</Name>
+              <TripType>single</TripType>
+            </RoundTrip>
+            <RoundTrip id="tap:return" version="any">
+              <Name>Return</Name>
+              <TripType>return</TripType>
+            </RoundTrip>
+            <RoundTrip id="tap:return_double" version="any">
+              <Name>Single</Name>
+              <TripType>return</TripType>
+              <DoubleSingleFare>true</DoubleSingleFare>
+            </RoundTrip>
+            <Reserving id="tap:group_required" version="any">
+              <Name>Single</Name>
+              <ReservingRequirements>reservationsPossible</ReservingRequirements>
+              <MinimumNumberToReserve>1</MinimumNumberToReserve>
+              <MaximumNumberToReserve>5</MaximumNumberToReserve>
+              <ReservationChargeType>singleFeeForReturnTrip</ReservationChargeType>
+              <FeeBasis>perPerson</FeeBasis>
+              <HasFreeConnectingReservations>true</HasFreeConnectingReservations>
+              <NumberOfFreeConnectingReservations>0</NumberOfFreeConnectingReservations>
+              <BookingArrangements>
+                <BookingMethods>other</BookingMethods>
+                <LatestBookingTime>12:00:00</LatestBookingTime>
+                <MinimumBookingPeriod>PT1H</MinimumBookingPeriod>
+                <BookingUrl>www.bahn.de</BookingUrl>
+                <BookingNote>blah</BookingNote>
+              </BookingArrangements>
+            </Reserving>
+            <Exchanging id="tap:can_exchange" version="any">
+              <Name>Can Exchange</Name>
+              <prices>
+                <UsageParameterPrice id="tap:exchanging" version="any">
+                  <Amount>15.00</Amount>
+                </UsageParameterPrice>
+              </prices>
+              <Allowed>full</Allowed>
+              <UnusedTicketsOnly>true</UnusedTicketsOnly>
+              <ResellWhen>beforeFirstUse</ResellWhen>
+              <ExchangableFromDuration>P91D</ExchangableFromDuration>
+              <ExchangableUntilDuration>-P1D</ExchangableUntilDuration>
+              <HasFee>true</HasFee>
+              <RefundBasis>perPerson</RefundBasis>
+              <NumberOfExchangesAllowed>2</NumberOfExchangesAllowed>
+            </Exchanging>
+            <Refunding id="tap:can_refund" version="any">
+              <Name>Can Refund</Name>
+              <Allowed>full</Allowed>
+              <UnusedTicketsOnly>true</UnusedTicketsOnly>
+              <ResellWhen>beforeFirstUse</ResellWhen>
+              <ExchangableFromDuration>P91D</ExchangableFromDuration>
+              <ExchangableUntilDuration>-P1D</ExchangableUntilDuration>
+              <HasFee>true</HasFee>
+              <RefundBasis>perPerson</RefundBasis>
+            </Refunding>
+            <PurchaseWindow id="tap:buy_within" version="any">
+              <Name>Buy at least one day, up to 91 days before</Name>
+              <MinimumPeriodBeforeDeparture>P1D</MinimumPeriodBeforeDeparture>
+              <MaximumPeriodBeforeDeparture>P91D</MaximumPeriodBeforeDeparture>
+            </PurchaseWindow>
+            <Transferability id="tap:can_transfer" version="any">
+              <Name>Cannot give  to someone else</Name>
+              <CanTransfer>false</CanTransfer>
+            </Transferability>
+            <Routing id="tap:return_same_way" version="any">
+              <Name>Can give  to someone else</Name>
+              <IsRestricted>true</IsRestricted>
+              <ReturnRouteIdentical>true</ReturnRouteIdentical>
+            </Routing>
+            <Routing id="tap:unrestricted" version="any">
+              <Name>Can give  to someone else</Name>
+              <IsRestricted>false</IsRestricted>
+              <ReturnRouteIdentical>false</ReturnRouteIdentical>
+            </Routing>
+            <Routing id="tap:international" version="any">
+              <Name>Can give  to someone else</Name>
+              <CrossBorder>true</CrossBorder>
+            </Routing>
+            <Routing id="tap:domestic" version="any">
+              <Name>Can give  to someone else</Name>
+              <CrossBorder>false</CrossBorder>
+            </Routing>
+            <Interchanging id="tap:limited" version="any">
+              <Name>Can give  to someone else</Name>
+              <FromMode>rail</FromMode>
+              <ToMode>rail</ToMode>
+              <MaximumNumberOfInterchanges>5</MaximumNumberOfInterchanges>
+              <MaximumTimeToMakeATransfer>PT30M</MaximumTimeToMakeATransfer>
+              <CanBreakJourney>false</CanBreakJourney>
+            </Interchanging>
+            <UsageValidityPeriod id="tap:monthly" version="any">
+              <ValidityPeriodType>monthlyPass</ValidityPeriodType>
+              <StandardDuration>PT1M</StandardDuration>
+            </UsageValidityPeriod>
+            <UsageValidityPeriod id="tap:single" version="any">
+              <ValidityPeriodType>singleTrip</ValidityPeriodType>
+              <StandardDuration>PT6M</StandardDuration>
+            </UsageValidityPeriod>
+            <UsageValidityPeriod id="tap:return" version="any">
+              <ValidityPeriodType>returnTrip</ValidityPeriodType>
+              <UsageTrigger>endOutboundRide</UsageTrigger>
+              <StandardDuration>PT6M</StandardDuration>
+            </UsageValidityPeriod>
+            <MinimumStay id="tap:3nightsAway" version="any">
+              <Name>Minimum stay for three nights</Name>
+              <MinimumStayType>countNightsAway</MinimumStayType>
+              <MinimumNumberOfNightsAway>3</MinimumNumberOfNightsAway>
+            </MinimumStay>
+            <MinimumStay id="tap:weeekend" version="any">
+              <Name>Minimum stay for weekend</Name>
+              <MinimumStayType>specifiedNightsAway</MinimumStayType>
+              <RequiresNightsAway>Saturday</RequiresNightsAway>
+              <MinimumNumberOfNightsAway>1</MinimumNumberOfNightsAway>
+              <MaximumNumberOfNightsAway>7</MaximumNumberOfNightsAway>
+            </MinimumStay>
+          </usageParameters>
+          <fareProducts>
+            <PreassignedFareProduct id="tap:Irt_Product" version="01">
+              <Name>Standard    </Name>
+              <ConditionSummary>
+                <ProvidesCard>true</ProvidesCard>
+                <HasTravelTimeRestrictions>true</HasTravelTimeRestrictions>
+                <HasRouteRestrictions>true</HasRouteRestrictions>
+                <TrainRestrictions>specifiedTrainsOnly</TrainRestrictions>
+                <CanBreakJourney>false</CanBreakJourney>
+                <IsRefundable>true</IsRefundable>
+                <IsExchangable>true</IsExchangable>
+                <AllowAdditionalDiscounts>true</AllowAdditionalDiscounts>
+                <AllowCompanionDiscounts>true</AllowCompanionDiscounts>
+                <HasPurchaseConditions>true</HasPurchaseConditions>
+                <RequiresReservation>false</RequiresReservation>
+                <HasReservationFee>true</HasReservationFee>
+              </ConditionSummary>
+              <validableElements>
+                <ValidableElementRef version="01" ref="tap:international_train_ride"/>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="tap:Nrt_Product@01" version="01" order="1">
+                  <Name>Product covers domestic trips</Name>
+                  <ValidableElementRef version="01" ref="tap:domestic_train_ride"/>
+                </AccessRightInProduct>
+                <AccessRightInProduct id="tap:Nrt_Product@02" version="01" order="2">
+                  <Name>Product covers international trips</Name>
+                  <ValidableElementRef version="01" ref="tap:international_train_ride"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+            </PreassignedFareProduct>
+          </fareProducts>
+          <distributionChannels>
+            <DistributionChannel id="tap:internet_sales" version="01">
+              <ShortName>Internet sales</ShortName>
+              <alternativeNames>
+                <AlternativeName id="tap:internet_sales@de" version="01" order="1">
+                  <Name lang="de">Internetverkauf</Name>
+                </AlternativeName>
+                <AlternativeName id="tap:internet_sales@fr" version="01" order="2">
+                  <Name lang="fr">A vendre par l'internet</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="tap:ticket_counter" version="01">
+              <ShortName>Ticket counter sale</ShortName>
+              <alternativeNames>
+                <AlternativeName id="tap:ticket_counter@de" version="01" order="1">
+                  <Name lang="de">Schalter</Name>
+                </AlternativeName>
+                <AlternativeName id="tap:ticket_counter@fr" version="01" order="2">
+                  <Name lang="fr">A vendre par le guichet</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+          </distributionChannels>
+          <salesOfferPackages>
+            <SalesOfferPackage id="tap:Irt_Product-SOP" version="01">
+              <validityConditions>
+                <AvailabilityCondition id="tap:Standard" version="01">
+                  <dayTypes>
+                    <DayType id="tap:Standard" version="01">
+                      <properties>
+                        <PropertyOfDay>
+                          <DaysOfWeek>Everyday</DaysOfWeek>
+                        </PropertyOfDay>
+                      </properties>
+                    </DayType>
+                  </dayTypes>
+                </AvailabilityCondition>
+              </validityConditions>
+              <Name>Standard Fare</Name>
+              <validityParameterAssignments>
+                <GenericParameterAssignment id="tap:Irt_Product-SOP@conditions" version="01" order="1">
+                  <TypeOfAccessRightAssignmentRef version="any" ref="tap:condition_of_use"/>
+                  <limitations>
+                    <ExchangingRef version="any" ref="tap:can_exchange"/>
+                    <InterchangingRef version="any" ref="tap:limited"/>
+                    <MinimumStayRef version="any" ref="tap:3nightsAway"/>
+                    <PurchaseWindowRef version="any" ref="tap:buy_within"/>
+                    <RefundingRef version="any" ref="tap:can_refund"/>
+                    <TransferabilityRef version="any" ref="tap:can_transfer"/>
+                  </limitations>
+                </GenericParameterAssignment>
+                <GenericParameterAssignment id="tap:Irt_Product@train_categories" version="01" order="2">
+                  <IncludesGroupingType>NOT</IncludesGroupingType>
+                  <includes>
+                    <GenericParameterAssignment id="tap:Irt_Product-SOP@access@ice" version="01" order="1">
+                      <IsAllowed>true</IsAllowed>
+                      <TypeOfAccessRightAssignmentRef version="any" ref="tap:can_access"/>
+                      <validityParameters>
+                        <TypeOfProductCategoryRef version="any" ref="tap:ice"/>
+                      </validityParameters>
+                    </GenericParameterAssignment>
+                    <GenericParameterAssignment id="tap:Irt_Product-SOP@access@tha" version="01" order="2">
+                      <Name>Not allowed on Thalys</Name>
+                      <IsAllowed>false</IsAllowed>
+                      <TypeOfAccessRightAssignmentRef version="any" ref="tap:can_access"/>
+                      <validityParameters>
+                        <TypeOfProductCategoryRef version="any" ref="tap:tha"/>
+                      </validityParameters>
+                    </GenericParameterAssignment>
+                  </includes>
+                </GenericParameterAssignment>
+                <GenericParameterAssignment id="tap:Irt_Product@trains" version="01" order="3">
+                  <Name>Not allowed on train 123</Name>
+                  <ValidityParameterGroupingType>NOT</ValidityParameterGroupingType>
+                  <validityParameters>
+                    <TrainNumberRef ref="tap:123"/>
+                    <TrainNumberRef ref="tap:155"/>
+                  </validityParameters>
+                </GenericParameterAssignment>
+              </validityParameterAssignments>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="tap:Standard_01" version="01" order="1">
+                  <PreassignedFareProductRef version="01" ref="tap:Irt_Product"/>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+          </salesOfferPackages>
+          <groupsOfSalesOfferPackages>
+            <GroupOfSalesOfferPackages id="tap:B2TariffRange01" version="01">
+              <distributionAssignments>
+                <DistributionAssignment id="tap:B2TariffRange01@01" version="01" order="1">
+                  <Name>Can sell in France</Name>
+                  <DistributionRights>sell</DistributionRights>
+                  <CountryRef ref="fr"/>
+                  <AllowedInCountry>true</AllowedInCountry>
+                  <DistributionChannelRef version="01" ref="tap:internet_sales"/>
+                  <DistributionChannelType>online</DistributionChannelType>
+                  <AllowedInChannel>true</AllowedInChannel>
+                  <OperatorRef version="any" ref="tap:0087"/>
+                </DistributionAssignment>
+                <DistributionAssignment id="tap:B2TariffRange01@02" version="01" order="2">
+                  <Name>Can sell in Belgium</Name>
+                  <DistributionRights>sell</DistributionRights>
+                  <CountryRef ref="fr"/>
+                  <AllowedInCountry>true</AllowedInCountry>
+                  <DistributionChannelRef version="01" ref="tap:internet_sales"/>
+                  <DistributionChannelType>online</DistributionChannelType>
+                  <AllowedInChannel>true</AllowedInChannel>
+                  <OperatorRef version="any" ref="tap:0088"/>
+                </DistributionAssignment>
+                <DistributionAssignment id="tap:B2TariffRange01@03" version="01" order="3">
+                  <Name>Can sell in Germany</Name>
+                  <DistributionRights>sell</DistributionRights>
+                  <CountryRef ref="fr"/>
+                  <AllowedInCountry>true</AllowedInCountry>
+                  <DistributionChannelRef version="01" ref="tap:internet_sales"/>
+                  <DistributionChannelType>online</DistributionChannelType>
+                  <AllowedInChannel>true</AllowedInChannel>
+                  <OperatorRef version="any" ref="tap:0080"/>
+                </DistributionAssignment>
+              </distributionAssignments>
+            </GroupOfSalesOfferPackages>
+          </groupsOfSalesOfferPackages>
+        </FareFrame>
+        <ResourceFrame id="tap:res01" version="any">
+          <responsibilitySets>
+            <ResponsibilitySet id="tap:res01" version="any">
+              <roles>
+                <ResponsibilityRoleAssignment id="tap:res01@transferor_RU" version="any">
+                  <Description>Company code of transferor RU</Description>
+                  <StakeholderRoleType>planning</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="any" ref="tap:0087"/>
+                </ResponsibilityRoleAssignment>
+                <ResponsibilityRoleAssignment id="tap:res01@participating_RU" version="any">
+                  <Description>Company code of participating RU</Description>
+                  <StakeholderRoleType>operation</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="any" ref="tap:0087"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="tap:Types_of_ProductCategory" version="any" classOfValues="TypeOfProductCategory">
+              <Name>Types of Product Category</Name>
+              <values>
+                <TypeOfProductCategory id="tap:tha" version="any">
+                  <Name>Adult</Name>
+                </TypeOfProductCategory>
+                <TypeOfProductCategory id="tap:ice" version="any">
+                  <Name>Child</Name>
+                </TypeOfProductCategory>
+              </values>
+            </ValueSet>
+            <ValueSet id="tap:Purposes_of_Grouping" version="any" classOfValues="PurposeOfGrouping">
+              <Name>Fare Table Types </Name>
+              <values>
+                <PurposeOfGrouping id="tap:distance" version="any">
+                  <Name>H DistanceRoute Fare Price Table</Name>
+                </PurposeOfGrouping>
+                <PurposeOfGrouping id="tap:route" version="any">
+                  <Name>I Route Fare Price Table</Name>
+                </PurposeOfGrouping>
+                <PurposeOfGrouping id="tap:set" version="any">
+                  <Name>J Set  Fare Price Table</Name>
+                </PurposeOfGrouping>
+              </values>
+            </ValueSet>
+            <ValueSet id="tap:Types_of_Concession" version="any" classOfValues="TypeOfConcession">
+              <Name>Types of concession</Name>
+              <values>
+                <TypeOfConcession id="tap:adult" version="any">
+                  <Name>Adult</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="tap:child" version="any">
+                  <Name>Child</Name>
+                </TypeOfConcession>
+              </values>
+            </ValueSet>
+            <ValueSet id="tap:B.1.1:0" version="any" classOfValues="TypeOfTariff">
+              <Name>Types of Tariff</Name>
+              <values>
+                <TypeOfTariff id="tap:B.1.1:01" version="any">
+                  <Name>TCV Full Fare</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="tap:B.1.1:02" version="any">
+                  <Name>Distance based Fare</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="tap:B.1.1:03" version="any">
+                  <Name>MarketFare</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="tap:B.1.1:04" version="any">
+                  <Name>Group Fare</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="tap:B.1.1:05" version="any">
+                  <Name>Surcharges</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="tap:B.1.1:06" version="any">
+                  <Name>Supplements</Name>
+                </TypeOfTariff>
+              </values>
+            </ValueSet>
+            <ValueSet id="tap:Types_of_AccessRightAssignment" version="any" classOfValues="TypeOfAccessRightAssignment">
+              <Name>Types of  Access right Assignment</Name>
+              <values>
+                <TypeOfAccessRightAssignment id="tap:eligible" version="any">
+                  <Name>Eligible for  a product or discount</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="tap:can_access" version="any">
+                  <Name>Grants access rights  to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="tap:can_access_if_purchased" version="any">
+                  <Name>Right defines a property that may be Accesssed if pourchased</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="tap:condition_of_use" version="any">
+                  <Name>Defines a condition or restriction on use</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="tap:condition_of_sale" version="any">
+                  <Name>Defines a condition or restriction on purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="tap:can_purchase" version="any">
+                  <Name>Gives right to purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="tap:can_use_to_pay_for" version="any">
+                  <Name>Gives ability  to purchase automatically using smartcard</Name>
+                </TypeOfAccessRightAssignment>
+              </values>
+            </ValueSet>
+            <ValueSet id="tap:Classes_for_tap_fares" version="any" classOfValues="TypeOfFacility">
+              <Name>Types of Facility for fare calculation</Name>
+              <values>
+                <TypeOfFacility id="tap:available_classes" version="any">
+                  <Name>Class available on the train</Name>
+                </TypeOfFacility>
+                <TypeOfFacility id="tap:for_Fare_Calculation" version="any">
+                  <Name>Classes required for fare calculation</Name>
+                </TypeOfFacility>
+                <TypeOfFacility id="tap:for_Supplement_Calculation" version="any">
+                  <Name>Classes required for supplement calculation</Name>
+                </TypeOfFacility>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <Operator id="tap:0003" version="any">
+              <PublicCode>UIC</PublicCode>
+              <Name>International Union of Railways</Name>
+              <ShortName>UIC</ShortName>
+              <ValidityPeriod>
+                <FromDate>2001-01-01T00:00:00Z</FromDate>
+                <ToDate>2020-01-01T00:00:00Z</ToDate>
+              </ValidityPeriod>
+            </Operator>
+            <Operator id="tap:0019" version="any">
+              <PublicCode>THA</PublicCode>
+              <Name>Thalys</Name>
+              <ShortName>Thalys</ShortName>
+            </Operator>
+            <Operator id="tap:0080" version="any">
+              <PublicCode>DB</PublicCode>
+              <Name>Deutsche Bahn</Name>
+            </Operator>
+            <Operator id="tap:0087" version="any">
+              <PublicCode>SNCF</PublicCode>
+              <Name>SNCF</Name>
+              <ShortName>SNCF</ShortName>
+            </Operator>
+            <Operator id="tap:0088" version="any">
+              <PublicCode>SNCB/NMBS</PublicCode>
+              <Name>Belgium Railways</Name>
+              <ShortName>Belgium Railways</ShortName>
+            </Operator>
+          </organisations>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

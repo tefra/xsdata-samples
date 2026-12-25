@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <Description>Example of GTFS Service Journey data  (trips.txt file)</Description>
+  <dataObjects>
+    <CompositeFrame id="mygtfsxm:DTA" version="1">
+      <codespaces>
+        <Codespace id="mygtfsxm">
+          <Xmlns>mygtfsxm</Xmlns>
+          <XmlnsUrl>http://www.demoagency.com/</XmlnsUrl>
+          <Description>Demo Agency</Description>
+        </Codespace>
+        <Codespace id="gtfs">
+          <Xmlns>gtfs</Xmlns>
+          <XmlnsUrl>http://www.google.com/transit/gtfs</XmlnsUrl>
+          <Description>GTFS code values</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mygtfsxm"/>
+      </FrameDefaults>
+      <frames>
+        <TimetableFrame id="mygtfsxm:DTA" version="any">
+          <vehicleJourneys>
+            <ServiceJourney id="mygtfsxm:AB1" version="any">
+              <dayTypes>
+                <DayTypeRef ref="mygtfsxm:FULLW"/>
+              </dayTypes>
+              <BlockRef ref="mygtfsxm:1"/>
+              <LineRef ref="mygtfsxm:AB"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:0"/>
+                <DestinationDisplayView>
+                  <Name>to Bullfrog</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:AB2" version="any">
+              <dayTypes>
+                <DayTypeRef ref="mygtfsxm:FULLW"/>
+              </dayTypes>
+              <BlockRef ref="mygtfsxm:2"/>
+              <LineRef ref="mygtfsxm:AB"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:1"/>
+                <DestinationDisplayView>
+                  <Name>to Airport</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:STBA" version="any">
+              <dayTypes>
+                <DayTypeRef ref="mygtfsxm:FULLW"/>
+              </dayTypes>
+              <LineRef ref="mygtfsxm:STBA"/>
+              <JourneyPatternView>
+                <DestinationDisplayView>
+                  <Name>Shuttle</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:CITY1" version="any">
+              <dayTypes>
+                <DayTypeRef ref="mygtfsxm:FULLW"/>
+              </dayTypes>
+              <LineRef ref="mygtfsxm:CITY"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:0"/>
+                <DestinationDisplayView>
+                  <Name>None</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:CITY2" version="any">
+              <dayTypes>
+                <DayTypeRef ref="mygtfsxm:FULLW"/>
+              </dayTypes>
+              <LineRef ref="mygtfsxm:CITY"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:1"/>
+              </JourneyPatternView>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:BFC1" version="any">
+              <dayTypes>
+                <DayTypeRef ref="mygtfsxm:FULLW"/>
+              </dayTypes>
+              <BlockRef ref="mygtfsxm:1"/>
+              <LineRef ref="mygtfsxm:BFC"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:0"/>
+                <DestinationDisplayView>
+                  <Name>to Furnace Creek Resort</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:BFC2" version="any">
+              <dayTypes>
+                <DayTypeRef ref="mygtfsxm:FULLW"/>
+              </dayTypes>
+              <BlockRef ref="mygtfsxm:2"/>
+              <LineRef ref="mygtfsxm:BFC"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:1"/>
+                <DestinationDisplayView>
+                  <Name>to Bullfrog</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:AAMV1" version="any">
+              <dayTypes>
+                <DayTypeRef ref="mygtfsxm:WE"/>
+              </dayTypes>
+              <LineRef ref="mygtfsxm:AAMV"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:0"/>
+                <DestinationDisplayView>
+                  <Name>to Amargosa Valley</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:AAMV2" version="any">
+              <dayTypes>
+                <DayTypeRef ref="mygtfsxm:WE"/>
+              </dayTypes>
+              <LineRef ref="mygtfsxm:AAMV"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:1"/>
+                <DestinationDisplayView>
+                  <Name>to Airport</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:AAMV3" version="any">
+              <dayTypes>
+                <DayTypeRef ref="mygtfsxm:WE"/>
+              </dayTypes>
+              <LineRef ref="mygtfsxm:AAMV"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:0"/>
+                <DestinationDisplayView>
+                  <Name>to Amargosa Valley</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:AAMV4" version="any">
+              <dayTypes>
+                <DayTypeRef ref="mygtfsxm:WE"/>
+              </dayTypes>
+              <LineRef ref="mygtfsxm:AAMV"/>
+              <JourneyPatternView>
+                <RouteView>
+                  <LinkSequenceProjectionRef ref="mygtfsxm:SequenceProjection:16.76218"/>
+                </RouteView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:1"/>
+                <DestinationDisplayView>
+                  <Name>to Airport</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+            </ServiceJourney>
+          </vehicleJourneys>
+        </TimetableFrame>
+        <ResourceFrame id="gtfs:GTFS" version="gtfs:1.5">
+          <Name>GTFS Built in values</Name>
+          <typesOfValue>
+            <ValueSet id="gtfs:GTFS_Directions" version="gtfs:1.5" classOfValues="Direction">
+              <Name>GTFS Built in Directions</Name>
+              <values>
+                <Direction id="gtfs:0" version="gtfs:1.5">
+                  <Name>GTFS Direction 0</Name>
+                </Direction>
+                <Direction id="gtfs:1" version="gtfs:1.5">
+                  <Name>GTFS Direction 1</Name>
+                </Direction>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

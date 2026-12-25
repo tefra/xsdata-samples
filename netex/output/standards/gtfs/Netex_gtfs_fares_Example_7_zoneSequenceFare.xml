@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <Description>Example 7 of GTFS Agency Fare  data</Description>
+  <dataObjects>
+    <CompositeFrame id="mygtfsxm:CompositeFrame:DTA" version="1">
+      <Name>GTFS Example 7 : Zonal  fare  structure</Name>
+      <TypeOfFrameRef version="gtfs:1.5" ref="gtfs:GTFS_profile@composite"/>
+      <codespaces>
+        <Codespace id="mygtfsxm">
+          <Xmlns>mygtfsxm</Xmlns>
+          <XmlnsUrl>http://www.demoagency.com/</XmlnsUrl>
+          <Description>Demo Agency</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mygtfsxm"/>
+        <DefaultCurrency>USD</DefaultCurrency>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="mygtfsxm:DTA@agency" version="1.0">
+          <organisations>
+            <Authority id="mygtfsxm:DTA" version="any">
+              <Name>Demo Transit Authority</Name>
+              <ContactDetails>
+                <Url>http://code.google.com/p/googletransitdatafeed/wiki/FareExamples</Url>
+              </ContactDetails>
+            </Authority>
+          </organisations>
+        </ResourceFrame>
+        <ServiceFrame id="mygtfsxm:DTA@network" version="1.0">
+          <Name>TARIFF ZONEs - these could be external references but are declared explicitly here for  clarity </Name>
+          <tariffZones>
+            <TariffZone id="mygtfsxm:1" version="any">
+              <Name>Zone 1</Name>
+            </TariffZone>
+            <TariffZone id="mygtfsxm:2" version="any">
+              <Name>Zone 2</Name>
+            </TariffZone>
+            <TariffZone id="mygtfsxm:3" version="any">
+              <Name>Zone 3</Name>
+            </TariffZone>
+          </tariffZones>
+        </ServiceFrame>
+        <FareFrame id="mygtfsxm:DTA" version="1.0">
+          <validityConditions>
+            <ValidBetween>
+              <FromDate>2011-12-30T00:00:00Z</FromDate>
+            </ValidBetween>
+          </validityConditions>
+          <prerequisites>
+            <ResourceFrameRef version="1.0" ref="mygtfsxm:DTA@agency"/>
+            <ServiceFrameRef version="1.0" ref="mygtfsxm:DTA@network"/>
+          </prerequisites>
+          <AuthorityRef ref="mygtfsxm:Authority:DTA"/>
+          <tariffs>
+            <Tariff id="mygtfsxm:BOILERPLATE_ZS" version="any">
+              <TypeOfTariffRef version="gtfs:1.5" ref="gtfs:zone_sequence"/>
+              <fareStructureElements>
+                <FareStructureElement id="myfares:BOILERPLATE_ZS@access" version="1.0">
+                  <GenericParameterAssignment id="myfares:BOILERPLATE_ZS@access-1" version="1.0">
+                    <TypeOfAccessRightAssignmentRef ref="fxc:can_access" versionRef="fxc:v1.0"/>
+                    <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
+                    <validityParameters>
+                      <VehicleModes>bus</VehicleModes>
+                      <AuthorityRef ref="mygtfsxm:Authority:DTA"/>
+                    </validityParameters>
+                    <IncludesGroupingType>XOR</IncludesGroupingType>
+                    <includes>
+                      <GenericParameterAssignment id="mygtfsxm:BOILERPLATE_ZS@access@details-1" version="any">
+                        <FareStructureElementRef version="any" ref="mygtfsxm:F1"/>
+                      </GenericParameterAssignment>
+                      <GenericParameterAssignment id="mygtfsxm:BOILERPLATE_ZS@access@details-2" version="any">
+                        <FareStructureElementRef version="any" ref="mygtfsxm:F2"/>
+                      </GenericParameterAssignment>
+                      <GenericParameterAssignment id="mygtfsxm:BOILERPLATE_ZS@access@details-3" version="any">
+                        <FareStructureElementRef version="any" ref="mygtfsxm:F3"/>
+                      </GenericParameterAssignment>
+                      <GenericParameterAssignment id="mygtfsxm:BOILERPLATE_ZS@access@details-4" version="any">
+                        <FareStructureElementRef version="any" ref="mygtfsxm:F4"/>
+                      </GenericParameterAssignment>
+                      <GenericParameterAssignment id="mygtfsxm:BOILERPLATE_ZS@access@details-5" version="any">
+                        <FareStructureElementRef version="any" ref="mygtfsxm:F5"/>
+                      </GenericParameterAssignment>
+                      <GenericParameterAssignment id="mygtfsxm:BOILERPLATE_ZS@access@details-6" version="any">
+                        <FareStructureElementRef version="any" ref="mygtfsxm:F6"/>
+                      </GenericParameterAssignment>
+                      <GenericParameterAssignment id="mygtfsxm:BOILERPLATE_ZS@access@details-7" version="any">
+                        <FareStructureElementRef version="any" ref="mygtfsxm:F7"/>
+                      </GenericParameterAssignment>
+                    </includes>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="myfares:BOILERPLATE_ZS@conditions_of_travel" version="1.0">
+                  <Name>Conditions of travel</Name>
+                  <GenericParameterAssignment id="myfares:BOILERPLATE_ZS@conditions_of_travel-1" version="1.0">
+                    <Name>Conditions of travel</Name>
+                    <TypeOfAccessRightAssignmentRef ref="fxc:condition_of_use" versionRef="fxc:v1.0"/>
+                    <LimitationGroupingType>AND</LimitationGroupingType>
+                    <limitations>
+                      <FrequencyOfUse id="mygtfsxm:BOILERPLATE_ZS@frequency" version="any">
+                        <Name>Unlimited transfers</Name>
+                        <FrequencyOfUseType>unlimited</FrequencyOfUseType>
+                      </FrequencyOfUse>
+                      <Interchanging id="mygtfsxm:BOILERPLATE_ZS@interchanging" version="any">
+                        <CanInterchange>true</CanInterchange>
+                      </Interchanging>
+                      <PurchaseWindow id="mygtfsxm:BOILERPLATE_ZS@purchase" version="any">
+                        <PurchaseMoment>beforeBoarding</PurchaseMoment>
+                      </PurchaseWindow>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="mygtfsxm:1" version="any">
+                  <Name>Zone 1</Name>
+                  <validityParameterAssignments>
+                    <GenericParameterAssignment id="mygtfsxm:1-1" version="any">
+                      <Name>Use of Zone 1</Name>
+                      <validityParameters>
+                        <TariffZoneRef version="any" ref="mygtfsxm:1"/>
+                      </validityParameters>
+                    </GenericParameterAssignment>
+                  </validityParameterAssignments>
+                </FareStructureElement>
+                <FareStructureElement id="mygtfsxm:2" version="any">
+                  <Name>Zone 2</Name>
+                  <validityParameterAssignments>
+                    <GenericParameterAssignment id="mygtfsxm:2-1" version="any">
+                      <Name>Use of Zone 2</Name>
+                      <validityParameters>
+                        <TariffZoneRef version="any" ref="mygtfsxm:2"/>
+                      </validityParameters>
+                    </GenericParameterAssignment>
+                  </validityParameterAssignments>
+                </FareStructureElement>
+                <FareStructureElement id="mygtfsxm:3" version="any">
+                  <Name>Zone 3</Name>
+                  <validityParameterAssignments>
+                    <GenericParameterAssignment id="mygtfsxm:3-1" version="any">
+                      <Name>Use of Zone 3</Name>
+                      <validityParameters>
+                        <TariffZoneRef version="any" ref="mygtfsxm:3"/>
+                      </validityParameters>
+                    </GenericParameterAssignment>
+                  </validityParameterAssignments>
+                </FareStructureElement>
+                <FareStructureElement id="mygtfsxm:F1" version="any">
+                  <Name>F1 = Sequence 1,2,3</Name>
+                  <fareStructureElementsInSequence>
+                    <FareStructureElementInSequence id="mygtfsxm:F1-1" version="any">
+                      <IsFirstInSequence>true</IsFirstInSequence>
+                      <FareStructureElementRef version="any" ref="mygtfsxm:1"/>
+                    </FareStructureElementInSequence>
+                    <FareStructureElementInSequence id="mygtfsxm:F1-2" version="any">
+                      <FareStructureElementRef version="any" ref="mygtfsxm:2"/>
+                    </FareStructureElementInSequence>
+                    <FareStructureElementInSequence id="mygtfsxm:F1-3" version="any">
+                      <IsLastInSequence>true</IsLastInSequence>
+                      <FareStructureElementRef version="any" ref="mygtfsxm:3"/>
+                    </FareStructureElementInSequence>
+                  </fareStructureElementsInSequence>
+                </FareStructureElement>
+                <FareStructureElement id="mygtfsxm:F2" version="any">
+                  <Name>F2 = Sequence 1,2 </Name>
+                  <fareStructureElementsInSequence>
+                    <FareStructureElementInSequence id="mygtfsxm:F2-1" version="any">
+                      <IsFirstInSequence>true</IsFirstInSequence>
+                      <FareStructureElementRef version="any" ref="mygtfsxm:1"/>
+                    </FareStructureElementInSequence>
+                    <FareStructureElementInSequence id="mygtfsxm:F2-2" version="any">
+                      <IsLastInSequence>true</IsLastInSequence>
+                      <FareStructureElementRef version="any" ref="mygtfsxm:2"/>
+                    </FareStructureElementInSequence>
+                  </fareStructureElementsInSequence>
+                </FareStructureElement>
+                <FareStructureElement id="mygtfsxm:F3" version="any">
+                  <Name>F3 = Sequence 1,3 </Name>
+                  <fareStructureElementsInSequence>
+                    <FareStructureElementInSequence id="mygtfsxm:F3-1" version="any">
+                      <IsFirstInSequence>true</IsFirstInSequence>
+                      <FareStructureElementRef version="any" ref="mygtfsxm:1"/>
+                    </FareStructureElementInSequence>
+                    <FareStructureElementInSequence id="mygtfsxm:F3-2" version="any">
+                      <IsLastInSequence>true</IsLastInSequence>
+                      <FareStructureElementRef version="any" ref="mygtfsxm:3"/>
+                    </FareStructureElementInSequence>
+                  </fareStructureElementsInSequence>
+                </FareStructureElement>
+                <FareStructureElement id="mygtfsxm:F4" version="any">
+                  <Name>F4 = Sequence 2,3 </Name>
+                  <fareStructureElementsInSequence>
+                    <FareStructureElementInSequence id="mygtfsxm:F4-1" version="any">
+                      <IsFirstInSequence>true</IsFirstInSequence>
+                      <FareStructureElementRef version="any" ref="mygtfsxm:1"/>
+                    </FareStructureElementInSequence>
+                    <FareStructureElementInSequence id="mygtfsxm:F4-2" version="any">
+                      <IsLastInSequence>true</IsLastInSequence>
+                      <FareStructureElementRef version="any" ref="mygtfsxm:3"/>
+                    </FareStructureElementInSequence>
+                  </fareStructureElementsInSequence>
+                </FareStructureElement>
+                <FareStructureElement id="mygtfsxm:F5" version="any">
+                  <Name>F5 = Zone 1  only </Name>
+                  <fareStructureElementsInSequence>
+                    <FareStructureElementInSequence id="mygtfsxm:F5-1" version="any">
+                      <IsFirstInSequence>true</IsFirstInSequence>
+                      <IsLastInSequence>true</IsLastInSequence>
+                      <FareStructureElementRef version="any" ref="mygtfsxm:1"/>
+                    </FareStructureElementInSequence>
+                  </fareStructureElementsInSequence>
+                </FareStructureElement>
+                <FareStructureElement id="mygtfsxm:F6" version="any">
+                  <Name>F6 =   Zone 2  only </Name>
+                  <fareStructureElementsInSequence>
+                    <FareStructureElementInSequence id="mygtfsxm:F6-1" version="any">
+                      <IsFirstInSequence>true</IsFirstInSequence>
+                      <IsLastInSequence>true</IsLastInSequence>
+                      <FareStructureElementRef version="any" ref="mygtfsxm:2"/>
+                    </FareStructureElementInSequence>
+                  </fareStructureElementsInSequence>
+                </FareStructureElement>
+                <FareStructureElement id="mygtfsxm:F7" version="any">
+                  <Name>F7 =     Zone 3  only </Name>
+                  <fareStructureElementsInSequence>
+                    <FareStructureElementInSequence id="mygtfsxm:F7-1" version="any">
+                      <IsFirstInSequence>true</IsFirstInSequence>
+                      <IsLastInSequence>true</IsLastInSequence>
+                      <FareStructureElementRef version="any" ref="mygtfsxm:3"/>
+                    </FareStructureElementInSequence>
+                  </fareStructureElementsInSequence>
+                </FareStructureElement>
+              </fareStructureElements>
+              <fareTables>
+                <FareTableRef version="any" ref="mygtfsxm:BOILERPLATE_ZS"/>
+              </fareTables>
+            </Tariff>
+          </tariffs>
+          <fareProducts>
+            <PreassignedFareProduct id="mygtfsxm:BOILERPLATE_ZS" version="any">
+              <validableElements>
+                <ValidableElement id="mygtfsxm:trip" version="any">
+                  <fareStructureElements>
+                    <FareStructureElementRef version="1.0" ref="myfares:BOILERPLATE_ZS@access"/>
+                    <FareStructureElementRef version="1.0" ref="myfares:BOILERPLATE_ZS@conditions_of_travel"/>
+                  </fareStructureElements>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="mygtfsxm:BOILERPLATE_ZS-1" version="any">
+                  <Name>A trip on the network</Name>
+                  <ValidableElementRef version="any" ref="mygtfsxm:trip"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+            </PreassignedFareProduct>
+          </fareProducts>
+          <fareTables>
+            <FareTable id="mygtfsxm:BOILERPLATE_ZS" version="any">
+              <pricesFor>
+                <PreassignedFareProductRef version="any" ref="mygtfsxm:BOILERPLATE_ZS"/>
+              </pricesFor>
+              <cells>
+                <FareStructureElementPrice id="mygtfsxm:F1" version="any">
+                  <Amount>4.15</Amount>
+                  <Currency>USD</Currency>
+                  <FareStructureElementRef version="any" ref="mygtfsxm:F1"/>
+                </FareStructureElementPrice>
+                <FareStructureElementPrice id="mygtfsxm:F2" version="any">
+                  <Amount>2.20</Amount>
+                  <Currency>USD</Currency>
+                  <FareStructureElementRef version="any" ref="mygtfsxm:F2"/>
+                </FareStructureElementPrice>
+                <FareStructureElementPrice id="mygtfsxm:F3" version="any">
+                  <Amount>2.20</Amount>
+                  <Currency>USD</Currency>
+                  <FareStructureElementRef version="any" ref="mygtfsxm:F3"/>
+                </FareStructureElementPrice>
+                <FareStructureElementPrice id="mygtfsxm:F4" version="any">
+                  <Amount>2.95</Amount>
+                  <Currency>USD</Currency>
+                  <FareStructureElementRef version="any" ref="mygtfsxm:F4"/>
+                </FareStructureElementPrice>
+                <FareStructureElementPrice id="mygtfsxm:F5" version="any">
+                  <Amount>1.25</Amount>
+                  <Currency>USD</Currency>
+                  <FareStructureElementRef version="any" ref="mygtfsxm:F5"/>
+                </FareStructureElementPrice>
+                <FareStructureElementPrice id="mygtfsxm:F6" version="any">
+                  <Amount>1.95</Amount>
+                  <Currency>USD</Currency>
+                  <FareStructureElementRef version="any" ref="mygtfsxm:F6"/>
+                </FareStructureElementPrice>
+                <FareStructureElementPrice id="mygtfsxm:F7" version="any">
+                  <Amount>1.95</Amount>
+                  <Currency>USD</Currency>
+                  <FareStructureElementRef version="any" ref="mygtfsxm:F7"/>
+                </FareStructureElementPrice>
+              </cells>
+            </FareTable>
+          </fareTables>
+        </FareFrame>
+      </frames>
+    </CompositeFrame>
+    <ResourceFrame id="gtfs:ResourceFrame:GTFS" version="gtfs:1.5">
+      <Name>Built-in GTFS Code Values</Name>
+      <codespaces>
+        <Codespace id="gtfs">
+          <Xmlns>gtfs</Xmlns>
+          <XmlnsUrl>http://www.google.com/transit/gtfs</XmlnsUrl>
+          <Description>GTFS code values</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="gtfs"/>
+      </FrameDefaults>
+      <typesOfValue>
+        <ValueSet id="gtfs:Charging_Moments" version="gtfs:1.5" classOfValues="ChargingMoment">
+          <Name>GTFS Built in  Charging Methods: FareAttribute@payment_method</Name>
+          <values>
+            <ChargingMoment id="gtfs:0" version="gtfs:1.5">
+              <Name>Pay on Boarding</Name>
+            </ChargingMoment>
+            <ChargingMoment id="gtfs:1" version="gtfs:1.5">
+              <Name>Fare must be paid before boarding</Name>
+            </ChargingMoment>
+          </values>
+        </ValueSet>
+        <ValueSet id="gtfs:GTFS_Types_of_Frame" version="gtfs:1.5" classOfValues="TypeOfFrame">
+          <Name>GTFS Built in Types of Frame</Name>
+          <values>
+            <TypeOfFrame id="gtfs:GTFS_profile@composite" changed="2011-01-20T00:00:00" version="gtfs:1.5">
+              <Name>GTFS Built in Types of Frame - flat fare structure</Name>
+            </TypeOfFrame>
+          </values>
+        </ValueSet>
+        <ValueSet id="gtfs:GTFS_Types_of_Tariff" version="gtfs:1.5" classOfValues="TypeOfTariff">
+          <Name>GTFS Built in Types of Frame</Name>
+          <values>
+            <TypeOfTariff id="gtfs:flat" changed="2011-01-20T00:00:00" version="gtfs:1.5">
+              <Name>GTFS Built in Types of Tariff - flat fare  </Name>
+            </TypeOfTariff>
+            <TypeOfTariff id="gtfs:point_to_point" changed="2011-01-20T00:00:00" version="gtfs:1.5">
+              <Name>GTFS Built in Types of Tariff - fpoint to point</Name>
+            </TypeOfTariff>
+            <TypeOfTariff id="gtfs:zone_sequence" changed="2011-01-20T00:00:00" version="gtfs:1.5">
+              <Name>GTFS Built in Types of Tariff - zone sequence </Name>
+            </TypeOfTariff>
+          </values>
+        </ValueSet>
+      </typesOfValue>
+    </ResourceFrame>
+  </dataObjects>
+</PublicationDelivery>
+

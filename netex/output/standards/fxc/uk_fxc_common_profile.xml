@@ -1,0 +1,2106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:siri="http://www.siri.org.uk/siri" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1">
+  <PublicationTimestamp>2017-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2017-12-17T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <dataObjects>
+    <CompositeFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+      <ValidBetween>
+        <FromDate>2019-05-01T00:00:00</FromDate>
+        <ToDate>2022-12-31T12:00:00</ToDate>
+      </ValidBetween>
+      <Name>UK FXCP Passenger Information Profile common resources</Name>
+      <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc"/>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="fxc_metadata"/>
+        <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+        <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA_FRAMES:FXCP:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>UK FXCP  Fare profile Frame types and codepaces</Name>
+          <codespaces>
+            <Codespace id="fxc_metadata">
+              <Xmlns>fxc</Xmlns>
+              <XmlnsUrl>netex.org.uk/fxc</XmlnsUrl>
+              <Description>UK FareXChange Profile metadata</Description>
+            </Codespace>
+            <Codespace id="epd_data">
+              <Xmlns>epd</Xmlns>
+              <XmlnsUrl>http://fnetex-cen.eu/epd</XmlnsUrl>
+              <Description>European Passenger Information profile data -use for UK frame names</Description>
+            </Codespace>
+          </codespaces>
+          <dataSources>
+            <DataSource id="fxc:dft" version="fxc:v1.0">
+              <Email>standards@netex.org.uk</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="fxc:FXC_metadata" version="fxc:v1.0">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="fxc:FXC_metadata:DfT" version="fxc:v1.0">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                  <ResponsibleOrganisationRef ref="nptg:DfT" versionRef="nptg:v2.1"/>
+                  <ResponsibleAreaRef ref="nptgUkRegion:GB" versionRef="nptg:v2.1"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="fxc:Types_of_Specific_Frame_Basic" version="fxc:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of FXC Specific  Frame Basic </Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_COMMON:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP  common Local resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_CALENDAR:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP  Service calendar</Name>
+                  <FrameClassRef nameOfClass="ServiceCalendarFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Stops: NapTAN Stop Place  and NPTG Locations Frame</Name>
+                  <FrameClassRef nameOfClass="SiteFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_TIMETABLE:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Tietable: N</Name>
+                  <FrameClassRef nameOfClass="TimetableFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile common resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Offer_Frame_Basic" version="fxc::v2.4" classOfValues="TypeOfFrame">
+              <Name>Types of UK Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc" version="fxc:v1.0">
+                  <Name>UK FXCP composite used to group other UKmetadta</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Specific_Frame_for_Fares" version="fxc:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of FXC Specific  Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_COMMON:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile fare common paramaters</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_NETWORK:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile fare network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRODUCT:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Fare Porducts Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRICE:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Fare Prices Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Offer_Frame_for_Fares" version="fxc:v1.0" classOfValues="TypeOfFrame">
+              <Name>Types of UK Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container NETWORK OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Transaction_Frame" version="fxc:v1.0" classOfValues="TypeOfFrame">
+              <Name>Types of UK Trasnaction  Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_TRANSACTIONS:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile Operator sample transactions</Name>
+                  <FrameClassRef nameOfClass="SalesTransactionFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+        <FareFrame id="fxc:UK:DFT:FareFrame_UK_PI_METADATA:FareXChange:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>FXCP Values for Farexchange</Name>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="fxc_metadata"/>
+            <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+            <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+          </FrameDefaults>
+          <PricingParameterSet id="fxc:Common_Resources" version="fxc:v1.0">
+            <priceUnits>
+              <PriceUnit id="fxc:GBP" version="fxc:v1.0">
+                <privateCodes>
+                  <PrivateCode>£</PrivateCode>
+                </privateCodes>
+                <Name>Pound Sterling</Name>
+                <Precision>2</Precision>
+              </PriceUnit>
+              <PriceUnit id="fxc:EUR" version="fxc:v1.0">
+                <privateCodes>
+                  <PrivateCode>€</PrivateCode>
+                </privateCodes>
+                <Name>Euro</Name>
+                <Precision>2</Precision>
+              </PriceUnit>
+            </priceUnits>
+          </PricingParameterSet>
+          <geographicalUnits>
+            <GeographicalUnit id="fxc:mi" version="fxc:v1.0">
+              <Name>Distance Unit Miles</Name>
+            </GeographicalUnit>
+            <GeographicalUnit id="fxc:km" version="fxc:v1.0">
+              <Name>Distance Unit Kilometres</Name>
+            </GeographicalUnit>
+            <GeographicalUnit id="fxc:unit_stage" version="fxc:v1.0">
+              <Name>Distance Unit Stage</Name>
+            </GeographicalUnit>
+          </geographicalUnits>
+          <usageParameters>
+            <UserProfile id="fxc:adult" version="fxc:v1.0">
+              <Name>Adult</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:none"/>
+              <UserType>adult</UserType>
+              <DiscountBasis>none</DiscountBasis>
+              <companionProfiles>
+                <CompanionProfile id="fxc:adult@infant" version="fxc:v1.0">
+                  <UserProfileRef version="fxc:v1.0" ref="fxc:infant"/>
+                  <MinimumNumberOfPersons>0</MinimumNumberOfPersons>
+                  <MaximumNumberOfPersons>3</MaximumNumberOfPersons>
+                </CompanionProfile>
+              </companionProfiles>
+            </UserProfile>
+            <UserProfile id="fxc:child" version="fxc:v1.0">
+              <Name>Child</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:child"/>
+              <UserType>child</UserType>
+              <MinimumAge>5</MinimumAge>
+              <MaximumAge>15</MaximumAge>
+            </UserProfile>
+            <UserProfile id="fxc:infant" version="fxc:v1.0">
+              <Name>Infant</Name>
+              <Description>Up to three children under 5 years of age, accompanied by a fare paying adult or child passenger, and not occupying a seat, may travel free of charge on the Company’s services.</Description>
+              <prices>
+                <UsageParameterPrice id="fxc:infant" version="fxc:v1.0">
+                  <Amount>0</Amount>
+                </UsageParameterPrice>
+              </prices>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:infant"/>
+              <UserType>infant</UserType>
+              <MinimumAge>0</MinimumAge>
+              <MaximumAge>4</MaximumAge>
+              <DiscountBasis>free</DiscountBasis>
+              <companionProfiles>
+                <CompanionProfile id="fxc:infant@adult" version="fxc:v1.0">
+                  <UserProfileRef version="fxc:v1.0" ref="fxc:adult"/>
+                  <MinimumNumberOfPersons>1</MinimumNumberOfPersons>
+                  <MaximumNumberOfPersons>1</MaximumNumberOfPersons>
+                  <DiscountBasis>none</DiscountBasis>
+                </CompanionProfile>
+              </companionProfiles>
+            </UserProfile>
+            <UserProfile id="fxc:student" version="fxc:v1.0">
+              <Name>Student</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:student"/>
+              <UserType>student</UserType>
+              <ProofRequired>membershipCard</ProofRequired>
+              <DiscountBasis>discount</DiscountBasis>
+            </UserProfile>
+            <UserProfile id="fxc:senior" version="fxc:v1.0">
+              <Name>Senior</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:child"/>
+              <UserType>senior</UserType>
+              <MinimumAge>60</MinimumAge>
+            </UserProfile>
+          </usageParameters>
+          <distributionChannels>
+            <DistributionChannel id="fxc:online" version="fxc:v1.0">
+              <ShortName>Internet sales</ShortName>
+              <alternativeNames>
+                <AlternativeName id="fxc:online_de" version="fxc:v1.0" order="1">
+                  <Name lang="de">Internetverkauf</Name>
+                </AlternativeName>
+                <AlternativeName id="fxc:online_fr" version="fxc:v1.0" order="1">
+                  <Name lang="fr">A vendre par l'internet</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <DistributionChannelType>online</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:online_subscription" version="fxc:v1.0">
+              <ShortName>online autonatic subscription to renew</ShortName>
+              <DistributionChannelType>online</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:at_stop" version="fxc:v1.0">
+              <ShortName>In station sale by machine, counter or payg</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:self_service_ticket_machine" version="fxc:v1.0">
+              <ShortName>Automatic Ticket Machine</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:pay_as_you_go_device" version="fxc:v1.0">
+              <ShortName>Pay as you go device - eg smartcard</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:at_counter" version="fxc:v1.0">
+              <ShortName>Ticket counter sale</ShortName>
+              <alternativeNames>
+                <AlternativeName id="fxc:at_counter_de" version="fxc:v1.0" order="1">
+                  <Name lang="de">Schalter</Name>
+                </AlternativeName>
+                <AlternativeName id="fxc:at_counter_fr" version="fxc:v1.0" order="1">
+                  <Name lang="fr">A vendre par le guichet</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <DistributionChannelType>atStop</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:on_board" version="fxc:v1.0">
+              <ShortName>on_board</ShortName>
+              <DistributionChannelType>onBoard</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:call_centre" version="fxc:v1.0">
+              <ShortName>Call Centre</ShortName>
+              <DistributionChannelType>telephone</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:operator_travel_shop" version="fxc:v1.0">
+              <ShortName>Operator Travel Shop</ShortName>
+              <DistributionChannelType>telephone</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:travel_agent" version="fxc:v1.0">
+              <ShortName>Travel Agent</ShortName>
+              <DistributionChannelType>agency</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:employee_organisation" version="fxc:v1.0">
+              <ShortName>Employee Organisation</ShortName>
+              <DistributionChannelType>other</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:statutory_organisation" version="fxc:v1.0">
+              <ShortName>Statutory Organisation</ShortName>
+              <DistributionChannelType>other</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+          </distributionChannels>
+          <fulfilmentMethods>
+            <FulfilmentMethod id="fxc:collect_on_board" version="fxc:v1.0">
+              <Name>Collect on board</Name>
+              <FulfilmentMethodType>conductor</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:hand_written_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_from_machine" version="fxc:v1.0">
+              <Name>Collect from machine</Name>
+              <FulfilmentMethodType>ticketMachine</FulfilmentMethodType>
+              <RequiresBookingReference>true</RequiresBookingReference>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_at_counter" version="fxc:v1.0">
+              <Name>Collect at counter</Name>
+              <FulfilmentMethodType>ticketOffice</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:hand_written_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_from_agent" version="fxc:v1.0">
+              <Name>Travel agent issues ticket directly</Name>
+              <FulfilmentMethodType>agent</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:electronic_document"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:mobile_app" version="fxc:v1.0">
+              <Name>Mobile App</Name>
+              <FulfilmentMethodType>mobileApp</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:mobile_app_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:self_print" version="fxc:v1.0">
+              <Name>Self Print</Name>
+              <FulfilmentMethodType>selfprint</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:self_print_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:electronic_document"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:online_propagation" version="fxc:v1.0">
+              <Name>Online propagation</Name>
+              <FulfilmentMethodType>validator</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:mobile_app_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:email" version="fxc:v1.0">
+              <Name>EMAIL</Name>
+              <FulfilmentMethodType>email</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:self_print_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:post" version="fxc:v1.0">
+              <Name>Send ticket by post</Name>
+              <FulfilmentMethodType>post</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:courier" version="fxc:v1.0">
+              <Name>Send ticket by courier</Name>
+              <FulfilmentMethodType>other</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+          </fulfilmentMethods>
+          <typesOfTravelDocuments>
+            <TypeOfTravelDocument id="fxc:distribution_channel_dependent" version="fxc:v1.0">
+              <Name>Depends on channel used</Name>
+              <MediaType>other</MediaType>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:printed_ticket" version="fxc:v1.0">
+              <Name>Printed Ticket</Name>
+              <MediaType>paperTicket</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:hand_written_ticket" version="fxc:v1.0">
+              <Name>Hand written ticket</Name>
+              <MediaType>paperTicket</MediaType>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:magstripe_printed_ticket" version="fxc:v1.0">
+              <Name>Printed Ticket with magnetic Stripe</Name>
+              <MediaType>paperTicket</MediaType>
+              <MachineReadable>magneticStrip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:self_print_ticket" version="fxc:v1.0">
+              <MediaType>selfPrintPaperTicket</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:pass" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>barCode</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:mobile_app_ticket" version="fxc:v1.0">
+              <MediaType>mobileApp</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:smart_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>nfc chip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:contactless_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>nfc chip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:electronic_document" version="fxc:v1.0">
+              <MediaType>none</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:membership_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>none</MachineReadable>
+            </TypeOfTravelDocument>
+          </typesOfTravelDocuments>
+        </FareFrame>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA:FareXChange:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>FXCP - Fare profile  metadata</Name>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="fxc_metadata"/>
+            <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+            <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+            <DefaultLocale>
+              <TimeZoneOffset>0</TimeZoneOffset>
+              <TimeZone>GMT</TimeZone>
+              <SummerTimeZoneOffset>1</SummerTimeZoneOffset>
+              <SummerTimeZone>BST</SummerTimeZone>
+              <DefaultLanguage>en</DefaultLanguage>
+            </DefaultLocale>
+            <DefaultLocationSystem>WGS84</DefaultLocationSystem>
+            <DefaultSystemOfUnits>SiKilometresAndMetres</DefaultSystemOfUnits>
+            <DefaultCurrency>GBP</DefaultCurrency>
+          </FrameDefaults>
+          <typesOfValue>
+            <ValueSet id="fxc:PointsOfInterest_Classifications" version="fxc:v1.0" classOfValues="PointOfInterestClassification">
+              <Name>Types of POI</Name>
+              <values>
+                <PointOfInterestClassification id="fxc:operator_travel_shop" version="fxc:v1.0">
+                  <Name>Travel Shop</Name>
+                </PointOfInterestClassification>
+                <PointOfInterestClassification id="fxc:tourist_information_centre" version="fxc:v1.0">
+                  <Name>Tourist Information Centre</Name>
+                </PointOfInterestClassification>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareZone" version="fxc:v1.0" classOfValues="TypeOfZone">
+              <Name>Types of FARE ZONE</Name>
+              <values>
+                <TypeOfZone id="fxc:fare_zone@operator" version="fxc:v1.0">
+                  <Name>Operator defined zone</Name>
+                </TypeOfZone>
+                <TypeOfZone id="fxc:fare_zone@multi_operator" version="fxc:v1.0">
+                  <Name>MultiOperator defined zone</Name>
+                </TypeOfZone>
+                <TypeOfZone id="fxc:fare_zone@concessionary" version="fxc:v1.0">
+                  <Name>Concessionary scheme zone</Name>
+                </TypeOfZone>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_ProductCategory" version="fxc:v1.0" classOfValues="TypeOfProductCategory">
+              <Name>Types of PRODUCT CATEGORY</Name>
+              <values>
+                <TypeOfProductCategory id="fxc:urban_bus" version="fxc:v1.0">
+                  <Name>Urban Bus</Name>
+                </TypeOfProductCategory>
+                <TypeOfProductCategory id="fxc:rural_bus" version="fxc:v1.0">
+                  <Name>Rural Bus</Name>
+                </TypeOfProductCategory>
+                <TypeOfProductCategory id="fxc:park_and_ride" version="fxc:v1.0">
+                  <Name>Rural Bus</Name>
+                </TypeOfProductCategory>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:PurposesOfGrouping" version="fxc:v1.0" classOfValues="PurposeOfGrouping">
+              <Name>Purposes of Grouping</Name>
+              <values>
+                <PurposeOfGrouping id="fxc:route_exclusion" version="fxc:v1.0">
+                  <Name>Routes to be ommitted</Name>
+                </PurposeOfGrouping>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:ChargingMoments" version="fxc:v1.0" classOfValues="ChargingMoment">
+              <Name>Types of CHARGING MOMENT</Name>
+              <values>
+                <ChargingMoment id="fxc:prepayment" version="fxc:v1.0">
+                  <Name>Prepaid</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@pay_as_you_go" version="fxc:v1.0">
+                  <Name>Prepaid - pay as you go</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@bundled" version="fxc:v1.0">
+                  <Name>Prepaid - paid along with a base product</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@free" version="fxc:v1.0">
+                  <Name>Prepaid - free issue</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc::post_payment" version="fxc:v1.0">
+                  <Name>Postpaid</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc::post_payment_periodic" version="fxc:v1.0">
+                  <Name>Postpaid</Name>
+                </ChargingMoment>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@trip" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types of FARE PRODUCT - Trip</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@trip@short_hop" version="fxc:v1.0">
+                  <Name>Short hop fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@trip@single" version="fxc:v1.0">
+                  <Name>Single fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:era:standard_product@trip@time_limited" version="fxc:v1.0">
+                  <Name>Time Limited fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:special_product@trip@period_return" version="fxc:v1.0">
+                  <Name>Period return fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:era:special_product@trip@day_return" version="fxc:v1.0">
+                  <Name>Day retirn fare</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@pass" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types of FARE PRODUCT - Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@pass@day" version="fxc:v1.0">
+                  <Name>day pass - till end of fare day</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@pass@24H" version="fxc:v1.0">
+                  <Name>24H from time of activation</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@pass@period" version="fxc:v1.0">
+                  <Name>Pass for a specifed period</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@carnet" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types Of FARE PRODUC- Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@carnet@trips" version="fxc:v1.0">
+                  <Name>Carnet of trips.</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@carnet@days" version="fxc:v1.0">
+                  <Name>Carnet of 1 day' passes.</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@discount" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types Of FARE PRODUCT - Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@discount@sales" version="fxc:v1.0">
+                  <Name>Sales discount righty</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@discount@usage" version="fxc:v1.0">
+                  <Name>Usage discount rights</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@stored_value" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types of FARE PRODUCT - Epurse</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@stored_value@epurse" version="fxc:v1.0">
+                  <Name>Epurse</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_SalesOfferPackage" version="fxc:v1.0" classOfValues="TypeOfSalesOfferPackage">
+              <Name>Types of SALES OFFER PACKAGE.</Name>
+              <values>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@all_operators" version="fxc:v1.0">
+                  <Name>Product is standard and supported by all operators</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@multi_operator" version="fxc:v1.0">
+                  <Name>Product is standrad and supported by all operators</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@operator" version="fxc:v1.0">
+                  <Name>Single operator standard product</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:special_product@operator" version="fxc:v1.0">
+                  <Name>Single operator special product</Name>
+                </TypeOfSalesOfferPackage>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Classes_of_Use" version="fxc:v1.0" classOfValues="ClassOfUse">
+              <Name>Types of CLASS OF USE.</Name>
+              <values>
+                <ClassOfUse id="fxc:first" version="fxc:v1.0">
+                  <Name>First Class</Name>
+                </ClassOfUse>
+                <ClassOfUse id="fxc:second" version="fxc:v1.0">
+                  <Name>Second Class</Name>
+                </ClassOfUse>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Projection" version="fxc:v1.0" classOfValues="TypeOfProjection">
+              <Name>Types of PROJECTION</Name>
+              <values>
+                <TypeOfProjection id="fxc:tariff_zone_border" version="fxc:v1.0">
+                  <Name>The boundary stops for a fare_zone</Name>
+                </TypeOfProjection>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareContractEntry" version="fxc:v1.0" classOfValues="TypeOfFareContractEntry">
+              <Name>Types of FARE CONTRACT ENTRY</Name>
+              <values>
+                <TypeOfFareContractEntry id="fxc:product_purchase" version="fxc:v1.0">
+                  <Name>Purchase</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:product_refund" version="fxc:v1.0">
+                  <Name>Refund</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:online_purchase" version="fxc:v1.0">
+                  <Name>Online Purchase</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:on_board_purchase" version="fxc:v1.0">
+                  <Name>Cash Purchase</Name>
+                </TypeOfFareContractEntry>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Concession" version="fxc:v1.0" classOfValues="TypeOfConcession">
+              <Name>Types of CONCESSION</Name>
+              <values>
+                <TypeOfConcession id="fxc:none" version="fxc:v1.0">
+                  <Name>Adult</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:infant" version="fxc:v1.0">
+                  <Name>Infant</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:child" version="fxc:v1.0">
+                  <Name>Child</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:youth" version="fxc:v1.0">
+                  <Name>Youth</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:school_pupil" version="fxc:v1.0">
+                  <Name>School pupil</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:student" version="fxc:v1.0">
+                  <Name>Student</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:young_adult" version="fxc:v1.0">
+                  <Name>Youth</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:senior" version="fxc:v1.0">
+                  <Name>Senior</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:registered_disabled" version="fxc:v1.0">
+                  <Name>Registered disabled</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:animal" version="fxc:v1.0">
+                  <Name>Animal</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:social" version="fxc:v1.0">
+                  <Name>Social</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:statutory" version="fxc:v1.0">
+                  <Name>Statutory</Name>
+                </TypeOfConcession>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Tariff" version="fxc:v1.0" classOfValues="TypeOfTariff">
+              <Name>Spatial Types of Tariff</Name>
+              <values>
+                <TypeOfTariff id="fxc:Distance_kilometers" version="fxc:v1.0">
+                  <Name>Kilometer Distance Kilometers</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:flat" version="fxc:v1.0">
+                  <Name>Flat</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:point_to_point" version="fxc:v1.0">
+                  <Name>Point to point</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:zone_to_zone" version="fxc:v1.0">
+                  <Name>Zone to Zone</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:zonal" version="fxc:v1.0">
+                  <Name>Zonal</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:section" version="fxc:v1.0">
+                  <Name>Section</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:banded" version="fxc:v1.0">
+                  <Name>Section</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:stored_value" version="fxc:v1.0">
+                  <Name>Stored value</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:discount" version="fxc:v1.0">
+                  <Name>Discount value</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:multitrip" version="fxc:v1.0">
+                  <Name>Multitrip carnet</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:identity_card" version="fxc:v1.0">
+                  <Name>SIdentity</Name>
+                </TypeOfTariff>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareStructureElement" version="fxc:v1.0" classOfValues="TypeOfFareStructureElement">
+              <Name>FXCP: Types of FARE STRUCTURE ELEMENT.</Name>
+              <values>
+                <TypeOfFareStructureElement id="fxc:access" version="fxc:v1.0">
+                  <Name>Defines Access rights.</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:access_when" version="fxc:v1.0">
+                  <Name>Avalable Fare demand periods::peak /off peak etc access rights to use or travel during some period</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:accepted_by" version="fxc:v1.0">
+                  <Name>Accepted by operator.</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:eligibility" version="fxc:v1.0">
+                  <Name>Eligibility to purchase</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:groups" version="fxc:v1.0">
+                  <Name>Available Group tickets.e</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:durations" version="fxc:v1.0">
+                  <Name>AvailableTime intervals</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:intervals" version="fxc:v1.0">
+                  <Name>Available Geographic intervals</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:prerequisites" version="fxc:v1.0">
+                  <Name>Defines required entitlements</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:entitles" version="fxc:v1.0">
+                  <Name>Defines right to other products</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:sale_conditions" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on purchase</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:travel_conditions" version="fxc:v1.0">
+                  <Name>Condition on use</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:media" version="fxc:v1.0">
+                  <Name>Condition on media usage</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:use_before" version="fxc:v1.0">
+                  <Name>Condition on reservation</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:validity" version="fxc:v1.0">
+                  <Name>Validity</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:carnet_units" version="fxc:v1.0">
+                  <Name>Available units for purchase</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:outlets" version="fxc:v1.0">
+                  <Name>Specifies where a purchase can be made</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:quotas" version="fxc:v1.0">
+                  <Name>Available Quotas</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:steps" version="fxc:v1.0">
+                  <Name>Steps in sequence</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:payment_schedules" version="fxc:v1.0">
+                  <Name>Payment Schedules</Name>
+                </TypeOfFareStructureElement>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_AccessRightAssignment" version="fxc:v1.0" classOfValues="TypeOfAccessRightAssignment">
+              <Name>Types of Access Right Assignment</Name>
+              <values>
+                <TypeOfAccessRightAssignment id="fxc:eligible" version="fxc:v1.0">
+                  <Name>Eligible for a product or discount</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access" version="fxc:v1.0">
+                  <Name>Grants access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:cannot_access" version="fxc:v1.0">
+                  <Name>Revokes access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:must_access" version="fxc:v1.0">
+                  <Name>Requires access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access_when" version="fxc:v1.0">
+                  <Name>Grants access rights to use or travel during some period</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access_if_purchased" version="fxc:v1.0">
+                  <Name>Right defines a property that may be Accessed if purchased</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_use_with_type_of_travel_document" version="fxc:v1.0">
+                  <Name>Right defines tyoe travel document condition</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:condition_of_use" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on use</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:condition_of_sale" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase" version="fxc:v1.0">
+                  <Name>Gives right to purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase_when" version="fxc:v1.0">
+                  <Name>Specifies when a purchase can be made</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase_where" version="fxc:v1.0">
+                  <Name>Specifies where a purchase can be made</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:gives_entitlement" version="fxc:v1.0">
+                  <Name>Gives right to other products</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:otherprerequisites" version="fxc:v1.0">
+                  <Name>Requires right to other products</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:penalties" version="fxc:v1.0">
+                  <Name>Penalties for misuuse</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_use_to_pay_for" version="fxc:v1.0">
+                  <Name>Gives ability to purchase automatically using</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:sub_or_single_payment_schedules" version="fxc:v1.0">
+                  <Name>Specifies if subscription or single payment</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:reservation_condition" version="fxc:v1.0">
+                  <Name>Indicates need for reservation</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:distribution_channel_restriction" version="fxc:v1.0">
+                  <Name>Constrains availability for distribution by a channel</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:condition_reserviation" version="fxc:v1.0">
+                  <Name>Condition for reservation</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:quota_applies" version="fxc:v1.0">
+                  <Name>Quota applies</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:promotion_applies" version="fxc:v1.0">
+                  <Name>Promotion applies</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:validity_chaining" version="fxc:v1.0">
+                  <Name>Quota applies</Name>
+                </TypeOfAccessRightAssignment>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <GeneralOrganisation id="fxc:DfT" version="fxc:v1.0">
+              <Name>Department for Transport</Name>
+              <ShortName>DfT</ShortName>
+              <OrganisationType>statutoryBody</OrganisationType>
+            </GeneralOrganisation>
+            <Operator id="uic:operator:1170" version="fxc:v1.0">
+              <PublicCode>ATOC</PublicCode>
+              <Name>Association of Train Operating Companies Limited</Name>
+              <ShortName>UIC</ShortName>
+              <ValidityPeriod>
+                <FromDate>2001-01-01T00:00:00Z</FromDate>
+                <ToDate>2020-01-01T00:00:00Z</ToDate>
+              </ValidityPeriod>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-UKM"/>
+            </Operator>
+            <Operator id="uicStation_Management:0070" version="fxc:v1.0">
+              <PublicCode>NR</PublicCode>
+              <Name>Network Rail Limited</Name>
+              <ShortName>Network Rail</ShortName>
+              <ValidityPeriod>
+                <FromDate>2003-09-22T00:00:00Z</FromDate>
+                <ToDate>2020-01-01T00:00:00Z</ToDate>
+              </ValidityPeriod>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-UKM"/>
+            </Operator>
+          </organisations>
+          <groupsOfEntities>
+            <Layer id="fxc:fare_network+fare_products+fare_prices" version="fxc:v1.0">
+              <Name>Fares and fare prices</Name>
+            </Layer>
+            <Layer id="fxc:fare_network" version="fxc:v1.0">
+              <Name>Fares networks</Name>
+            </Layer>
+            <Layer id="fxc:fare_products" version="fxc:v1.0">
+              <Name>Fares ad fare prices</Name>
+            </Layer>
+            <Layer id="fxc:fare_prices" version="fxc:v1.0">
+              <Name>Fares and fare prices</Name>
+            </Layer>
+          </groupsOfEntities>
+        </ResourceFrame>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA:TransXChange:txc" dataSourceRef="txc:dft" version="txc:v2.1" responsibilitySetRef="txc:TransXChange_metadata">
+          <ValidBetween>
+            <FromDate>2005-01-01T00:00:00</FromDate>
+          </ValidBetween>
+          <Name>Static TransXchange  code values</Name>
+          <Description>This frame contains code  values used to validate   TransXChange  data  </Description>
+          <codespaces>
+            <Codespace id="txc_metadata">
+              <Xmlns>txc</Xmlns>
+              <XmlnsUrl>http://www.transxchange.org.uk/</XmlnsUrl>
+              <Description>TransXChange</Description>
+            </Codespace>
+            <Codespace id="txcOperator">
+              <Xmlns>txcOperator</Xmlns>
+              <XmlnsUrl>http://www.traveline.org.uk/noc</XmlnsUrl>
+              <Description>Operator codes in TransXchange</Description>
+            </Codespace>
+            <Codespace id="noc_data">
+              <Xmlns>noc</Xmlns>
+              <XmlnsUrl>http://www.traveline.co.uk/noc</XmlnsUrl>
+              <Description>UK national operator codes</Description>
+            </Codespace>
+            <Codespace id="vosa_data">
+              <Xmlns>vosa</Xmlns>
+              <XmlnsUrl>http://www.vosa.gov.uk/licences</XmlnsUrl>
+              <Description>UK Operator licence codes</Description>
+            </Codespace>
+          </codespaces>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="txc_metadata"/>
+            <DefaultDataSourceRef version="txc:v2.1" ref="txc:dft"/>
+            <DefaultResponsibilitySetRef version="txc:v2.1" ref="txc:TransXChange_metadata"/>
+          </FrameDefaults>
+          <dataSources>
+            <DataSource id="txc:dft" version="txc:v2.1">
+              <Email>standards@transxchange.org.uk</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="txc:TransXChange_metadata" version="txc:v2.1">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="txc:TransXChange_metadata" version="txc:v2.1">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                  <ResponsibleOrganisationRef ref="nptg:DfT" versionRef="nptg:v2.1"/>
+                  <ResponsibleAreaRef ref="nptgUkRegion:GB" versionRef="0" xsi:type="TransportAdministrativeZoneRefStructure">UK</ResponsibleAreaRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="txc:Version_Frames" version="txc:v2.1" classOfValues="TypeOfFrame">
+              <Name>TXC Frames</Name>
+              <values>
+                <TypeOfFrame id="txc:UK_TXC_DFT_TransXChange-LINE_OFFER:txc" version="txc:v2.4">
+                  <Name>UK Transxchange  Data </Name>
+                  <LocatingSystemRef>WGS84</LocatingSystemRef>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="txc:Operator_Licence_Types" version="txc:v2.1" classOfValues="TypeOfOrganisation">
+              <Name>TXC licence types  s</Name>
+              <values>
+                <TypeOfOrganisation id="txc:LicenceClassification@StandardNational" version="txc:v2.1">
+                  <Name>Standard National </Name>
+                </TypeOfOrganisation>
+                <TypeOfOrganisation id="txc:LicenceClassification@standardInternational" version="txc:v2.1">
+                  <Name>Standard International </Name>
+                </TypeOfOrganisation>
+                <TypeOfOrganisation id="txc:LicenceClassification@restricted" version="txc:v2.1">
+                  <Name>restricted </Name>
+                </TypeOfOrganisation>
+                <TypeOfOrganisation id="txc:LicenceClassification@specialRestricted" version="txc:v2.1">
+                  <Name>Sspecia lRestricted </Name>
+                </TypeOfOrganisation>
+                <TypeOfOrganisation id="txc:LicenceClassification@communityBusPermit" version="txc:v2.1">
+                  <Name>Community Bus Permit </Name>
+                </TypeOfOrganisation>
+              </values>
+            </ValueSet>
+            <ValueSet id="txc:Purpose_of_Grouping_for_Routes" version="txc:v2.1" classOfValues="PurposeOfGrouping">
+              <Name>Purpose of Grouping e</Name>
+              <values>
+                <PurposeOfGrouping id="txc:Type_of_Section@RouteSection" version="txc:v2.1"/>
+                <PurposeOfGrouping id="txc:Type_of_Section@JourneyPatternSection" version="txc:v2.1"/>
+              </values>
+            </ValueSet>
+            <ValueSet id="txc:Groups of Services" version="txc:v2.1" classOfValues="PurposeOfGrouping">
+              <Name>Purpose of Grouping e</Name>
+              <values>
+                <PurposeOfGrouping id="txc:Type_of_Section@outbound_services" version="txc:v2.1"/>
+                <PurposeOfGrouping id="txc:Type_of_Section@inbound_services" version="txc:v2.1"/>
+              </values>
+            </ValueSet>
+            <ValueSet id="txc:Types_of_JourneyPattern" version="txc:v2.1" classOfValues="TypeOfJourneyPattern">
+              <Name>TXC Route</Name>
+              <values>
+                <TypeOfJourneyPattern id="txc:Type_of_JourneyPattern@Route" version="txc:v2.1"/>
+                <TypeOfJourneyPattern id="txc:Type_of_JourneyPattern@JourneyPattern" version="txc:v2.1"/>
+              </values>
+            </ValueSet>
+            <ValueSet id="txc:Types_of_Point" version="txc:v2.1" classOfValues="TypeOfPoint">
+              <Name>TXC Route</Name>
+              <values>
+                <TypeOfJourneyPattern id="txc:TypeOfPoint@LayoverPoint" version="txc:v2.1"/>
+              </values>
+            </ValueSet>
+            <ValueSet id="txc:Service_Classifications" version="txc:v2.4" classOfValues="TypeOfService">
+              <Name>TXC ServiceClassification</Name>
+              <values>
+                <TypeOfService id="txc:ServiceClassification@NormalStopping" version="txc:v2.1">
+                  <Name>TXC Normal Stopping Service.</Name>
+                </TypeOfService>
+                <TypeOfService id="txc:ServiceClassification@LimitedStopping" version="txc:v2.1">
+                  <Name>TXC Limited Stopping Service.</Name>
+                </TypeOfService>
+                <TypeOfService id="txc:ServiceClassification@HailAndRide" version="txc:v2.1">
+                  <Name>TXC Hail and ride Service.</Name>
+                </TypeOfService>
+                <TypeOfService id="txc:ServiceClassification@Flexible" version="txc:v2.1">
+                  <Name>TXC Flexible Service.</Name>
+                </TypeOfService>
+                <TypeOfService id="txc:ServiceClassification@ExcursioOrTour" version="txc:v2.1">
+                  <Name>TXC Flexible Service.</Name>
+                </TypeOfService>
+                <TypeOfService id="txc:ServiceClassification@SchoolOrWorks" version="txc:v2.1">
+                  <Name>TXC Schoold or Works Service.</Name>
+                </TypeOfService>
+                <TypeOfService id="txc:ServiceClassification@RuralService" version="txc:v2.1">
+                  <Name>TXC Rural Service.</Name>
+                </TypeOfService>
+                <TypeOfService id="txc:ServiceClassification@Other" version="txc:v2.1">
+                  <Name>TXC Other Service.</Name>
+                </TypeOfService>
+              </values>
+            </ValueSet>
+            <ValueSet id="txc:NaPTAN_Stop_Classifications_StopPoint" version="txc:v2.4" classOfValues="TypeOfPoint">
+              <Name>NaPTan Stop StopClassifications</Name>
+              <values>
+                <TypeOfPoint id="txc:StopType@BST" version="txc:v2.1">
+                  <Name> Bus Station Access ARea.</Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@AIR" version="txc:v2.1">
+                  <Name>Airport   </Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@FER" version="txc:v2.1">
+                  <Name>Ferry Terminal     </Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@RLY" version="txc:v2.1">
+                  <Name>Rail Station  </Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@MET" version="txc:v2.1">
+                  <Name>Metro Station</Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@LCB" version="txc:v2.4">
+                  <Name>Lift Station</Name>
+                </TypeOfPoint>
+              </values>
+            </ValueSet>
+            <ValueSet id="txc:NaPTAN_Stop_Classifications_StopPoint_Entrance" version="txc:v2.4" classOfValues="TypeOfPoint">
+              <Name>NaPTan Stop StopClassifications</Name>
+              <values>
+                <TypeOfPoint id="txc:StopType@BSE" version="txc:v2.1">
+                  <Name>Bus Station Entrance</Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@FTD" version="txc:v2.1">
+                  <Name>Ferry Terminal   Entrance </Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@RSE" version="txc:v2.1">
+                  <Name>Rail Station Entrance</Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@TMU" version="txc:v2.1">
+                  <Name>Metro Station Entrance</Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@LSE" version="txc:v2.4">
+                  <Name>Lift Station Entrance</Name>
+                </TypeOfPoint>
+              </values>
+            </ValueSet>
+            <ValueSet id="txc:NaPTAN_Stop_Classifications_StopPoint_Quay" version="txc:v2.4" classOfValues="TypeOfPoint">
+              <Name>NaPTan Stop StopClassifications</Name>
+              <values>
+                <TypeOfPoint id="txc:StopType@BCT" version="txc:v2.1">
+                  <Name>Naptan Bus COach Tram stop on street </Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@BCS" version="txc:v2.1">
+                  <Name> Bus / Coach bay / stand / stance within Bus / Coach Stations.</Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@BCQ" version="txc:v2.1">
+                  <Name> Variabel Bay.</Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@GAT" version="txc:v2.1">
+                  <Name>Airside Gate </Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@FBT" version="txc:v2.1">
+                  <Name>Ferry Berth</Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@RPL" version="txc:v2.1">
+                  <Name>Rail Platform</Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@PLT" version="txc:v2.1">
+                  <Name>Metro Platform</Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@LPL" version="txc:v2.4">
+                  <Name>Lift Station  Platform</Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@TXR" version="txc:v2.1">
+                  <Name>Taxi Rank</Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@STR" version="txc:v2.1">
+                  <Name>Shared Taxi Rank</Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="txc:StopType@SDA" version="txc:v2.4">
+                  <Name>Set Down Area</Name>
+                </TypeOfPoint>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+        <ServiceCalendarFrame id="fxc:UK:DFT:ServiceCalendarFrame_UK_PI_CALENDAR:TXC:txc" dataSourceRef="txc:dft" version="txc:v2.1" responsibilitySetRef="txc:TransXChange_metadata">
+          <Name>Built in day types fo rTransXChange</Name>
+          <codespaces>
+            <CodespaceRef ref="txc_metadata"/>
+          </codespaces>
+          <dayTypes>
+            <DayType id="txc:RegularDayType@monday+friday" version="txc:v2.1">
+              <Name>Weekdays</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Monday Tuesday Wednesday Thursday Friday</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:RegularDayType@saturday" version="txc:v2.1">
+              <Name>Saturday</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Saturday</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:RegularDayType@sunday" version="txc:v2.1">
+              <Name>Sunday</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Sunday</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:RegularDayType@everyday" version="txc:v2.1">
+              <Name>Everyday</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Everyday</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@Christmas_eve" version="txc:v2.1">
+              <Name>Christmas Day</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DayOfYear>--12-24</DayOfYear>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-GBN"/>
+                  <HolidayTypes>EveOfHoliday</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@Christmas_day" version="txc:v2.1">
+              <Name>Christmas Day</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DayOfYear>--12-25</DayOfYear>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-GBN"/>
+                  <HolidayTypes>NationalHoliday</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@Christmas_day_displacement" version="txc:v2.1">
+              <Name>Christmas Day</Name>
+              <properties>
+                <PropertyOfDay>
+                  <MonthOfYear>--12</MonthOfYear>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-GBN"/>
+                  <HolidayTypes>HolidayDisplacementDay</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@Boxing_day" version="txc:v2.1">
+              <Name>Boxing Day</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DayOfYear>--12-26</DayOfYear>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-GBN"/>
+                  <HolidayTypes>NationalHoliday</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@Boxing_day_displacement" version="txc:v2.1">
+              <Name>Boxing Day Displacement</Name>
+              <properties>
+                <PropertyOfDay>
+                  <MonthOfYear>--12</MonthOfYear>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-GBN"/>
+                  <HolidayTypes>HolidayDisplacementDay</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@New_years_eve" version="txc:v2.1">
+              <Name>New Year's Eve</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DayOfYear>--12-31</DayOfYear>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-GBN"/>
+                  <HolidayTypes>EveOfHoliday</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@New_years_day" version="txc:v2.1">
+              <Name>New Year's Day</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DayOfYear>--01-01</DayOfYear>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-GBN"/>
+                  <HolidayTypes>NationalHoliday</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@2nd_January" version="txc:v2.1">
+              <Name>2nd January - Scotland</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DayOfYear>--01-02</DayOfYear>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-SCT"/>
+                  <HolidayTypes>RegionalHoliday</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@2nd_January_displacement" version="txc:v2.1">
+              <Name>2nd January - Scotland Displacement </Name>
+              <properties>
+                <PropertyOfDay>
+                  <MonthOfYear>--01</MonthOfYear>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-SCT"/>
+                  <HolidayTypes>HolidayDisplacementDay</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@Good_Fiday" version="txc:v2.1">
+              <Name>Good Friday</Name>
+              <properties>
+                <PropertyOfDay>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-GBN"/>
+                  <HolidayTypes>NationalHoliday</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@Easter_Sunday" version="txc:v2.1">
+              <Name>Easter Sunday</Name>
+              <properties>
+                <PropertyOfDay>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-GBN"/>
+                  <HolidayTypes>NationalHoliday</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@Easter_Monday" version="txc:v2.1">
+              <Name>Easter Monday</Name>
+              <properties>
+                <PropertyOfDay>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-EAW"/>
+                  <HolidayTypes>NationalHoliday</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@UK_Early_May_bank_holiday" version="txc:v2.1">
+              <Name>Early May Bank Holiday</Name>
+              <properties>
+                <PropertyOfDay>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-GBN"/>
+                  <HolidayTypes>NationalHoliday</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@UK_Spring_bank_holiday" version="txc:v2.1">
+              <Name>"Spring bank Bank Holiday</Name>
+              <properties>
+                <PropertyOfDay>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-GBN"/>
+                  <HolidayTypes>NationalHoliday</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@UK_August_bank_holiday_NS" version="txc:v2.1">
+              <Name>Summer bank Bank Holiday</Name>
+              <properties>
+                <PropertyOfDay>
+                  <MonthOfYear>--08</MonthOfYear>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-EAW"/>
+                  <HolidayTypes>NationalHoliday</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:BankHolidayOperation@UK_August_bank_holiday_Scotland" version="txc:v2.1">
+              <Name>Summer bank Bank Holiday - Scotland</Name>
+              <properties>
+                <PropertyOfDay>
+                  <MonthOfYear>--08</MonthOfYear>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-SCT"/>
+                  <HolidayTypes>NationalHoliday</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="txc:RegularDayType@St_Andrews_day" version="txc:v2.1">
+              <Name>St Andrews day - Scotland</Name>
+              <properties>
+                <PropertyOfDay>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-SCT"/>
+                  <HolidayTypes>RegionalHoliday</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+          </dayTypes>
+        </ServiceCalendarFrame>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA:NaPTAN:napt" dataSourceRef="napt:dft" version="napt:v2.4" responsibilitySetRef="napt:NaPTAN_metadata">
+          <ValidBetween>
+            <FromDate>2005-01-01T00:00:00</FromDate>
+          </ValidBetween>
+          <Name>Static Naptan  code values</Name>
+          <Description>This frame contains code  values used to validate NaPTAN data.</Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA:FXCP"/>
+          <codespaces>
+            <Codespace id="napt_metadata">
+              <Xmlns>napt</Xmlns>
+              <XmlnsUrl>http://www.naptan.org.uk</XmlnsUrl>
+              <Description>UK National Public Transport Access Nodes     codes</Description>
+            </Codespace>
+            <Codespace id="naptStop_data">
+              <Xmlns>naptStop</Xmlns>
+              <XmlnsUrl>http://www.naptan.org.uk/stops</XmlnsUrl>
+              <Description>UK National Public Transport Access Nodes: Stops.</Description>
+            </Codespace>
+            <Codespace id="naptPoi_data">
+              <Xmlns>naptPoi</Xmlns>
+              <XmlnsUrl>http://www.naptan.org.uk/pois</XmlnsUrl>
+              <Description>UK NaPTAN Points Of Interest</Description>
+            </Codespace>
+          </codespaces>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="napt_metadata"/>
+            <DefaultDataSourceRef version="napt:v2.4" ref="napt:dft"/>
+            <DefaultResponsibilitySetRef version="napt:v2.4" ref="napt:NaPTAN_metadata"/>
+          </FrameDefaults>
+          <dataSources>
+            <DataSource id="napt:dft" version="napt:v2.4">
+              <Email>standards@naptan.org.uk</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="napt:NaPTAN_metadata" version="napt:v2.4">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="napt:NaPTAN_metadata" version="napt:v2.4">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:DfT"/>
+                  <ResponsibleAreaRef ref="nptgUkRegion:GB" versionRef="0" xsi:type="TransportAdministrativeZoneRefStructure">UK</ResponsibleAreaRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="napt:stop_data" version="napt:v2.4">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="napt:naptan_data" version="napt:v2.4">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>other</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:DfT"/>
+                  <ResponsibleAreaRef ref="nptgUkRegion:GB" versionRef="0" xsi:type="TransportAdministrativeZoneRefStructure">UK</ResponsibleAreaRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="napt:NaPTAN_Stop_Classifications_StopPlace" version="napt:v2.4" classOfValues="TypeOfPlace">
+              <Name>NaPTan Stop StopClassifications</Name>
+              <values>
+                <TypeOfPlace id="napt:StopType@BST" version="napt:v2.1">
+                  <Name> Bus Station Access ARea.</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@AIR" version="napt:v2.1">
+                  <Name>Airport.</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@FER" version="napt:v2.1">
+                  <Name>Ferry Terminal.</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@RLY" version="napt:v2.1">
+                  <Name>Rail Station  </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@MET" version="napt:v2.1">
+                  <Name>Metro Station</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@LCB" version="napt:v2.4">
+                  <Name>Lift Station</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@POI" version="napt:v2.5">
+                  <Name>Point of Interest Interest</Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="napt:NaPTAN_Stop_Classifications_StopPlaceEntrance" version="napt:v2.4" classOfValues="TypeOfPlace">
+              <Name>NaPTan Stop StopClassifications</Name>
+              <values>
+                <TypeOfPlace id="napt:StopType@BSE" version="napt:v2.1">
+                  <Name>Bus Station Entrance</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@FTD" version="napt:v2.1">
+                  <Name>Ferry Terminal   Entrance </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@RSE" version="napt:v2.1">
+                  <Name>Rail Station Entrance</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@TMU" version="napt:v2.1">
+                  <Name>Metro Station Entrance</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@LSE" version="napt:v2.4">
+                  <Name>Lift Station Entrance</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@PIE" version="napt:v2.5">
+                  <Name>Point of Interest Interest Entrance</Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="napt:NaPTAN_Stop_Classifications_Quay" version="napt:v2.4" classOfValues="TypeOfPlace">
+              <Name>NaPTan Stop StopClassifications</Name>
+              <values>
+                <TypeOfPlace id="napt:StopType@BCT" version="napt:v2.1">
+                  <Name>Naptan Bus COach Tram stop on street </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@BCS" version="napt:v2.1">
+                  <Name> Bus / Coach bay / stand / stance within Bus / Coach Stations.</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@BCQ" version="napt:v2.1">
+                  <Name> Variabel Bay.</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@GAT" version="napt:v2.1">
+                  <Name>Airside Gate </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@FBT" version="napt:v2.1">
+                  <Name>Ferry Berth</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@RPL" version="napt:v2.1">
+                  <Name>Rail Platform</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@PLT" version="napt:v2.1">
+                  <Name>Metro Platform</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@LPL" version="napt:v2.4">
+                  <Name>Lift Station  Platform</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@TXR" version="napt:v2.1">
+                  <Name>Taxi Rank</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@STR" version="napt:v2.1">
+                  <Name>Shared Taxi Rank</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@SDA" version="napt:v2.4">
+                  <Name>Set Down Area</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@PSP" version="napt:v2.4">
+                  <Name>Point of Interest Interest end area</Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="napt:NaPTAN_Bus_Stop_Types" version="napt:v2.4" classOfValues="TypeOfPlace">
+              <Name>NapTAn STope Types   s</Name>
+              <values>
+                <TypeOfPlace id="napt:StopType@MKD" version="napt:v2.1">
+                  <Name>Marked stopr</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@HAR" version="napt:v2.1">
+                  <Name>Hail and Ride</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@CUS" version="napt:v2.1">
+                  <Name>stom (unmarked, or only marked on road).</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@FLX" version="napt:v2.1">
+                  <Name>Unmarked stop </Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="napt:NaPTAN_StopArea_Classifications" version="napt:v2.4" classOfValues="TypeOfZone">
+              <Name>NaPTan Stop StopClassifications</Name>
+              <values>
+                <TypeOfZone id="napt:StopAreaType@GPBS" version="napt:v2.1">
+                  <Name>Paired on-street Bus / Coach / Tram stops.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GCLS" version="napt:v2.1">
+                  <Name>Clustered on-street Bus / Coach / Tram stops.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GAIR" version="napt:v2.1">
+                  <Name>Airport Building.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GBCS" version="napt:v2.1">
+                  <Name>Bus / Coach Station.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GFTD" version="napt:v2.1">
+                  <Name>Ferry Terminal / Dock Building.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GTMU" version="napt:v2.1">
+                  <Name>Tram / Metro / Underground Station.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GRLS" version="napt:v2.1">
+                  <Name>Railway station.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GMLT" version="napt:v2.1">
+                  <Name>Multimode Interchange.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GOTH" version="napt:v2.1">
+                  <Name>Other Structure.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GCCH" version="napt:v2.1">
+                  <Name>Coach Service Coverage.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GLCB" version="napt:v2.4">
+                  <Name> Lift or Cablecar station (+NaPT v2.4)</Name>
+                </TypeOfZone>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+        <SiteFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA:UKM:nptg" dataSourceRef="nptg:dft" version="nptg:v2.1" responsibilitySetRef="nptg:NPTG_metadata">
+          <Name>NPTG GB countrie and principalities</Name>
+          <codespaces>
+            <Codespace id="iso3166-2_data">
+              <Xmlns>iso3166-2</Xmlns>
+              <XmlnsUrl>http://www.iso.org/country_codes/</XmlnsUrl>
+              <Description>ISO 316602 3 character Principality &amp; county codes. Use to subdivide IANA countries, e.g. gb:ENG, gb:WLS </Description>
+            </Codespace>
+          </codespaces>
+          <countries>
+            <Country id="uk" version="nptg:v2.1">
+              <Name>United Kingdom</Name>
+            </Country>
+          </countries>
+        </SiteFrame>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA:NPTG:nptg" dataSourceRef="nptg:dft" version="nptg:v2.1" responsibilitySetRef="nptg:NPTG_metadata">
+          <ValidBetween>
+            <FromDate>2004-01-01T00:00:00</FromDate>
+          </ValidBetween>
+          <Name>Static code values for UK NPTG data</Name>
+          <Description>This frame contains code  valuesused to validate the NPTG  </Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA:FXCP"/>
+          <codespaces>
+            <Codespace id="nptg_metadata">
+              <Xmlns>nptg</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/nptg</XmlnsUrl>
+              <Description>UK National Public Transport gazetteer     fixed codes.   .</Description>
+            </Codespace>
+            <Codespace id="nptgLocality_data">
+              <Xmlns>nptgLocality</Xmlns>
+              <XmlnsUrl>http://nptg.org.uk/locations</XmlnsUrl>
+              <Description>National Public Transport gazetteer locations</Description>
+            </Codespace>
+            <Codespace id="nptgTariffZone_data">
+              <Xmlns>nptgTariffZone</Xmlns>
+              <XmlnsUrl>http://nptg.org.uk/tariffZones</XmlnsUrl>
+              <Description>National Public Transport gazetteer plus bus zones</Description>
+            </Codespace>
+            <Codespace id="nptgAdminArea_data">
+              <Xmlns>nptgAdminArea</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/adminAreas</XmlnsUrl>
+              <Description>UK National Public Transport gazetteer. Codes of administrative areas, are unique within the UK.</Description>
+            </Codespace>
+            <Codespace id="nptgAtcoPrefix_data">
+              <Xmlns>nptgAtco</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/atcoAreas</XmlnsUrl>
+              <Description>UK National Public Transport gazetteer. Codes of Atco prefixes are unique within the UK.</Description>
+            </Codespace>
+          </codespaces>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="nptg_metadata"/>
+            <DefaultDataSourceRef version="nptg:v2.1" ref="nptg:dft"/>
+            <DefaultResponsibilitySetRef version="nptg:v2.1" ref="nptg:NPTG_metadata"/>
+          </FrameDefaults>
+          <dataSources>
+            <DataSource id="nptg:dft" version="nptg:v2.1">
+              <Email>standards@nptg.org.uk</Email>
+            </DataSource>
+          </dataSources>
+          <typesOfValue>
+            <ValueSet id="nptg:UK_NPTG_profile@Place_types" version="nptg:v2.1" classOfValues="TypeOfPlace">
+              <Name>NPTG Place Types   s</Name>
+              <values>
+                <TypeOfPlace id="nptg:SourceLocalityType@Lo" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Lo</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@Co" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Co</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@Pa" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Pa</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@ar" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = ar</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@Add" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Add</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@U" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = U</Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="nptg:UK_NPTG_profile@Organisation_part_types" version="nptg:v2.1" classOfValues="TypeOfZone">
+              <Name>NPTG Organisation Part Types   s</Name>
+              <values>
+                <TypeOfZone id="nptg:UkRegion" version="nptg:v2.1">
+                  <Name>An NPTG Region</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:AdministrativeArea@National" version="nptg:v2.1">
+                  <Name>An NPTG Administrative Area with National scope (e.g. 910, 920 etc)</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:AdministrativeArea@Local" version="nptg:v2.1">
+                  <Name>An NPTG Administrative Area with Local scope</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:UkDistrict" version="nptg:v2.1">
+                  <Name>An NPTG District</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:UkLocality" version="nptg:v2.1">
+                  <Name>An NPTG Locality</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:PlusBusZone" version="nptg:v2.1">
+                  <Name>An PlusBus Tariff Zone</Name>
+                </TypeOfZone>
+              </values>
+            </ValueSet>
+            <ValueSet id="nptg:UK_NPTG_profile@Sms_codes" version="nptg:v2.1" classOfValues="TypeOfCodespaceAssignment">
+              <Name>NPTG Codespace Assignment Types</Name>
+              <values>
+                <TypeOfCodespaceAssignment id="nptg:naptan_prefix" version="nptg:v2.1">
+                  <Name>NPTG Stop prefix</Name>
+                </TypeOfCodespaceAssignment>
+                <TypeOfCodespaceAssignment id="nptg:naptan_sms" version="nptg:v2.1">
+                  <Name>NPTG  Stop SMS prefix</Name>
+                </TypeOfCodespaceAssignment>
+                <TypeOfCodespaceAssignment id="nptg:naptan_cleardown" version="nptg:v2.1">
+                  <Name>NPTG  stop cleardown range  </Name>
+                </TypeOfCodespaceAssignment>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <GeneralOrganisation id="nptg:DfT" version="nptg:v2.1" responsibilitySetRef="nptg:NPTG">
+              <Name>Department for Transport</Name>
+              <ShortName>DfT</ShortName>
+              <parts>
+                <OrganisationPart id="nptg:DfT" version="any">
+                  <Name>Transport Direct</Name>
+                  <administrativeZones>
+                    <TransportAdministrativeZone id="nptgAdminArea:UK" version="nptg:v2.1">
+                      <Name>UK NPTG Admin Area  - entire UK administrative zone  </Name>
+                      <codespaceAssignments>
+                        <CodespaceAssignment id="tbd:NA_000@01">
+                          <CodespaceRef ref="nptgAtcoPrefix_data"/>
+                          <Description>UK NPTG Admin Area codes  </Description>
+                        </CodespaceAssignment>
+                      </codespaceAssignments>
+                    </TransportAdministrativeZone>
+                    <TransportAdministrativeZone id="nptgAdminArea:110" version="nptg:v2.1">
+                      <Name>UK Rail  - entire UK administrative zone   </Name>
+                      <codespaceAssignments>
+                        <CodespaceAssignment id="tbd:NA_110@01">
+                          <CodespaceRef ref="nptgAtcoPrefix_data"/>
+                          <CodePrefix>910</CodePrefix>
+                          <Description>UK Rail  </Description>
+                        </CodespaceAssignment>
+                      </codespaceAssignments>
+                    </TransportAdministrativeZone>
+                    <TransportAdministrativeZone id="nptgAdminArea:144" version="nptg:v2.1">
+                      <Name>UK Rail  - entire UK administrative zone  </Name>
+                      <codespaceAssignments>
+                        <CodespaceAssignment id="tbd:NA_144@01">
+                          <CodespaceRef ref="nptgAtcoPrefix_data"/>
+                          <CodePrefix>910</CodePrefix>
+                          <Description>UK Rail Alias</Description>
+                        </CodespaceAssignment>
+                      </codespaceAssignments>
+                    </TransportAdministrativeZone>
+                    <TransportAdministrativeZone id="nptgAdminArea:147" version="nptg:v2.1">
+                      <Name>UK Metro  - entire UK administrative zone  </Name>
+                      <codespaceAssignments>
+                        <CodespaceAssignment id="tbd:NA_147@01">
+                          <CodespaceRef ref="nptgAtcoPrefix_data"/>
+                          <CodePrefix>940</CodePrefix>
+                          <Description>UK Metro and Tram</Description>
+                        </CodespaceAssignment>
+                      </codespaceAssignments>
+                    </TransportAdministrativeZone>
+                  </administrativeZones>
+                  <ownResponsibilitySets>
+                    <ResponsibilitySet id="nptg:NPTG_metadata" created="2010-05-17T09:30:47Z" version="nptg:v2.1">
+                      <Name>Common</Name>
+                      <roles>
+                        <ResponsibilityRoleAssignment id="nptg:NPTG_metadata" version="nptg:v2.1">
+                          <DataRoleType>creates distributes</DataRoleType>
+                          <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                          <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:DfT"/>
+                          <ResponsibleAreaRef ref="nptgUkRegion:GB" versionRef="0" xsi:type="TransportAdministrativeZoneRefStructure">UK</ResponsibleAreaRef>
+                        </ResponsibilityRoleAssignment>
+                      </roles>
+                    </ResponsibilitySet>
+                    <ResponsibilitySet id="nptg:NPTG_data" version="nptg:v2.1">
+                      <Name>Common</Name>
+                      <roles>
+                        <ResponsibilityRoleAssignment id="nptg:NPTG_data" version="nptg:v2.1">
+                          <DataRoleType>creates distributes</DataRoleType>
+                          <StakeholderRoleType>entityLegalOwnership</StakeholderRoleType>
+                          <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:DfT"/>
+                          <ResponsibleAreaRef ref="nptg:UK">TODO</ResponsibleAreaRef>
+                        </ResponsibilityRoleAssignment>
+                      </roles>
+                    </ResponsibilitySet>
+                  </ownResponsibilitySets>
+                </OrganisationPart>
+              </parts>
+            </GeneralOrganisation>
+          </organisations>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+    <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA:NPTG-WIP:nptg" dataSourceRef="nptg:dft" version="nptg:v2.1" responsibilitySetRef="nptg:NPTG_metadata">
+      <ValidBetween>
+        <FromDate>2004-01-01T00:00:00</FromDate>
+      </ValidBetween>
+      <Name>Static code values for UK NPTG data</Name>
+      <Description>This frame has a WIP version of a full Type of Frame definition for the NPTG metadata   </Description>
+      <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA:FXCP"/>
+      <typesOfValue>
+        <ValueSet id="nptg:UK_NPTG_profile_payload@Types_of_frame" version="nptg:v2.1" classOfValues="TypeOfFrame">
+          <Name>Types of frame for UK NKTG profile</Name>
+          <values>
+            <TypeOfFrame id="nptg:UK_NPTG_profile_payload" version="nptg:v2.1">
+              <Name>NPTG Locations and  Tariff Zones Frame</Name>
+              <FrameClassRef nameOfClass="SiteFrame"/>
+              <classes>
+                <ClassInFrame nameOfClass="TopographicPlace">
+                  <Mandatory>required</Mandatory>
+                  <attributes>
+                    <ClassAttributeInFrame name="_id">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_version">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_created">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_changed">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_modification">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_status">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Name">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Name.lang">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Centroid.Location.Longitude">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Centroid.Location.Latitude">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Centroid.Location.gml.pos">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Centroid.Location.Precision">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Descriptor.Name">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Descriptor.Name._lang">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Descriptor.ShortName">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Descriptor.ShortName._lang">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Descriptor.Qualifier">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Descriptor.Qualifier.Name._lang">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="TypeOfTopographicPlace">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                  </attributes>
+                  <relationships>
+                    <ClassRelationshipInFrame name="responsibilitySet">
+                      <RelationshipRef nameOfClass="ResponsibilitySetRef"/>
+                      <Mandatory>required</Mandatory>
+                      <Containment>byReference</Containment>
+                    </ClassRelationshipInFrame>
+                    <ClassRelationshipInFrame name="parentZone">
+                      <RelationshipRef nameOfClass="ParentZoneRef"/>
+                      <Mandatory>optional</Mandatory>
+                      <Containment>byVersionedReference</Containment>
+                    </ClassRelationshipInFrame>
+                    <ClassRelationshipInFrame name="placeTypes">
+                      <RelationshipRef nameOfClass="TypeOfPlaceRef"/>
+                      <Mandatory>required</Mandatory>
+                      <Containment>byVersionedReference</Containment>
+                    </ClassRelationshipInFrame>
+                    <ClassRelationshipInFrame name="country">
+                      <RelationshipRef nameOfClass="CountryRef"/>
+                      <Mandatory>optional</Mandatory>
+                      <Containment>byReference</Containment>
+                    </ClassRelationshipInFrame>
+                    <ClassRelationshipInFrame name="parentTopographicPlace">
+                      <RelationshipRef nameOfClass="ParentTopographicPlaceRef"/>
+                      <Mandatory>optional</Mandatory>
+                      <Containment>byVersionedReference</Containment>
+                    </ClassRelationshipInFrame>
+                    <ClassRelationshipInFrame name="alternativeDescriptors">
+                      <RelationshipRef nameOfClass="TopographicPlaceDescriptor"/>
+                      <Mandatory>optional</Mandatory>
+                      <Containment>byVersionedReference</Containment>
+                    </ClassRelationshipInFrame>
+                    <ClassRelationshipInFrame name="adjacentLocalities">
+                      <RelationshipRef nameOfClass="TopographicPlaceRef"/>
+                      <Mandatory>optional</Mandatory>
+                      <Containment>byVersionedReference</Containment>
+                    </ClassRelationshipInFrame>
+                    <ClassRelationshipInFrame name="containedIn">
+                      <RelationshipRef nameOfClass="TopographicPlaceRef"/>
+                      <Mandatory>optional</Mandatory>
+                      <Containment>byVersionedReference</Containment>
+                    </ClassRelationshipInFrame>
+                  </relationships>
+                </ClassInFrame>
+                <ClassInFrame nameOfClass="TopographicPlaceDescriptor">
+                  <Mandatory>required</Mandatory>
+                  <attributes>
+                    <ClassAttributeInFrame name="_id">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_version">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_created">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_changed">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_modification">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Name">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="ShortName">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Qualifier">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                  </attributes>
+                  <relationships>
+                    <ClassRelationshipInFrame name="responsibilitySet">
+                      <RelationshipRef nameOfClass="ResponsibilitySetRef"/>
+                      <Mandatory>required</Mandatory>
+                      <Containment>byReference</Containment>
+                    </ClassRelationshipInFrame>
+                    <ClassRelationshipInFrame name="containedIn">
+                      <RelationshipRef nameOfClass="TopographicPlaceRef"/>
+                      <Mandatory>optional</Mandatory>
+                      <Containment>byVersionedReference</Containment>
+                    </ClassRelationshipInFrame>
+                  </relationships>
+                </ClassInFrame>
+                <ClassInFrame nameOfClass="TariffZone">
+                  <Mandatory>required</Mandatory>
+                  <attributes>
+                    <ClassAttributeInFrame name="_id">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_version">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_created">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_changed">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_modification">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Name">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Name._lang">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="PrivateCode">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                  </attributes>
+                  <relationships>
+                    <ClassRelationshipInFrame name="types">
+                      <RelationshipRef nameOfClass="TypeOfZoneRef"/>
+                      <Mandatory>required</Mandatory>
+                      <Containment>byVersionedReference</Containment>
+                    </ClassRelationshipInFrame>
+                    <ClassRelationshipInFrame name="country">
+                      <RelationshipRef nameOfClass="CountryRef"/>
+                      <Mandatory>optional</Mandatory>
+                      <Containment>byReference</Containment>
+                    </ClassRelationshipInFrame>
+                    <ClassRelationshipInFrame name="projection">
+                      <RelationshipRef nameOfClass="gml:Polygon"/>
+                      <Mandatory>required</Mandatory>
+                      <Containment>inline</Containment>
+                    </ClassRelationshipInFrame>
+                  </relationships>
+                </ClassInFrame>
+                <ClassInFrame nameOfClass="gml:Polygon">
+                  <Mandatory>required</Mandatory>
+                  <attributes>
+                    <ClassAttributeInFrame name="_gml.id">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_srsName">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="gml.exterior.LinearRIng.pos">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                  </attributes>
+                </ClassInFrame>
+              </classes>
+              <ModificationSet>all</ModificationSet>
+            </TypeOfFrame>
+            <TypeOfFrame id="nptg:UK_NPTG_profile_admin_context" version="nptg:v2.1">
+              <Name>NPTG Admin areas for NPTG </Name>
+              <classes>
+                <ClassInFrame nameOfClass="GeneralOrganisation">
+                  <Mandatory>required</Mandatory>
+                  <attributes>
+                    <ClassAttributeInFrame name="Name">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                  </attributes>
+                  <relationships>
+                    <ClassRelationshipInFrame name="parts">
+                      <RelationshipRef nameOfClass="OrganisationPart"/>
+                      <Mandatory>required</Mandatory>
+                      <Containment>inline</Containment>
+                    </ClassRelationshipInFrame>
+                  </relationships>
+                </ClassInFrame>
+                <ClassInFrame nameOfClass="OrganisationPart">
+                  <Mandatory>required</Mandatory>
+                  <attributes>
+                    <ClassAttributeInFrame name="Name">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="PublicCode">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                  </attributes>
+                  <relationships>
+                    <ClassRelationshipInFrame name="administrativeZones">
+                      <RelationshipRef nameOfClass="TransportAdministrativeZone"/>
+                      <Mandatory>required</Mandatory>
+                      <Containment>inline</Containment>
+                    </ClassRelationshipInFrame>
+                  </relationships>
+                </ClassInFrame>
+                <ClassInFrame nameOfClass="TransportAdministrativeZone">
+                  <Mandatory>required</Mandatory>
+                  <attributes>
+                    <ClassAttributeInFrame name="_id">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_version">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_created">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_changed">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_modification">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="Name">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="ShortName">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="PrivateCode">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                  </attributes>
+                  <relationships>
+                    <ClassRelationshipInFrame name="types">
+                      <RelationshipRef nameOfClass="TypeOfZoneRef"/>
+                      <Mandatory>required</Mandatory>
+                      <Containment>byVersionedReference</Containment>
+                    </ClassRelationshipInFrame>
+                    <ClassRelationshipInFrame name="projections">
+                      <RelationshipRef nameOfClass="TopographicProjection"/>
+                      <Mandatory>optional</Mandatory>
+                      <Containment>inline</Containment>
+                    </ClassRelationshipInFrame>
+                    <ClassRelationshipInFrame name="subzones">
+                      <RelationshipRef nameOfClass="TransportAdministrativeZone"/>
+                      <Mandatory>optional</Mandatory>
+                      <Containment>inline</Containment>
+                    </ClassRelationshipInFrame>
+                    <ClassRelationshipInFrame name="codespaceAssignments">
+                      <RelationshipRef nameOfClass="CodespaceAssignment"/>
+                      <Mandatory>optional</Mandatory>
+                      <Containment>inline</Containment>
+                    </ClassRelationshipInFrame>
+                  </relationships>
+                </ClassInFrame>
+                <ClassInFrame nameOfClass="CodespaceAssignment">
+                  <Mandatory>optional</Mandatory>
+                  <attributes>
+                    <ClassAttributeInFrame name="_id">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="_version">
+                      <Mandatory>required</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="CodePrefix">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="StartValue">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                    <ClassAttributeInFrame name="EndValue">
+                      <Mandatory>optional</Mandatory>
+                    </ClassAttributeInFrame>
+                  </attributes>
+                  <relationships>
+                    <ClassRelationshipInFrame name="codespace">
+                      <RelationshipRef nameOfClass="CodespaceRef"/>
+                      <Mandatory>required</Mandatory>
+                      <Containment>byReference</Containment>
+                    </ClassRelationshipInFrame>
+                    <ClassRelationshipInFrame name="typeOfCodespaceAssignment">
+                      <RelationshipRef nameOfClass="TypeOfCodespaceAssignmentRef"/>
+                      <Mandatory>required</Mandatory>
+                      <Containment>byVersionedReference</Containment>
+                    </ClassRelationshipInFrame>
+                  </relationships>
+                </ClassInFrame>
+              </classes>
+              <ModificationSet>all</ModificationSet>
+            </TypeOfFrame>
+          </values>
+        </ValueSet>
+      </typesOfValue>
+    </ResourceFrame>
+  </dataObjects>
+</PublicationDelivery>
+
