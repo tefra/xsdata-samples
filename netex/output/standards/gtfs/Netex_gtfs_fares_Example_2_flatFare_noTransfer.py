@@ -133,12 +133,10 @@ obj = PublicationDelivery(
                                                         order=1,
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllPublicTransportModesEnumeration.BUS,
                                                                 ],
-                                                            ],
-                                                            choice=[
                                                                 AuthorityRef(
                                                                     value='',
                                                                     ref='mygtfsxm:DTA',

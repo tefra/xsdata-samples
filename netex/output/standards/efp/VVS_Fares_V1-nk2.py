@@ -2160,7 +2160,7 @@ obj = PublicationDelivery(
                                                         order=1,
                                                         is_allowed=True,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            line_ref=[
+                                                            choice=[
                                                                 LineRef(
                                                                     value='',
                                                                     version='any',
@@ -3736,12 +3736,10 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     order=1,
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        vehicle_modes_or_transport_modes=[
+                                                                        choice=[
                                                                             [
                                                                                 AllModesEnumeration.RAIL,
                                                                             ],
-                                                                        ],
-                                                                        transport_submode=[
                                                                             TransportSubmode(
                                                                                 choice=RailSubmode(
                                                                                     value=RailSubmodeEnumeration.REGIONAL_RAIL
@@ -3770,21 +3768,17 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     order=2,
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        vehicle_modes_or_transport_modes=[
+                                                                        choice=[
                                                                             [
                                                                                 AllModesEnumeration.BUS,
                                                                                 AllModesEnumeration.METRO,
                                                                                 AllModesEnumeration.RAIL,
                                                                             ],
-                                                                        ],
-                                                                        transport_submode=[
                                                                             TransportSubmode(
                                                                                 choice=RailSubmode(
                                                                                     value=RailSubmodeEnumeration.LOCAL
                                                                                 )
                                                                             ),
-                                                                        ],
-                                                                        type_of_product_category_ref=[
                                                                             TypeOfProductCategoryRef(
                                                                                 value='',
                                                                                 ref='de:vvs:TypeOfProductCategory:SBahn',
@@ -3814,12 +3808,10 @@ obj = PublicationDelivery(
                                                                     order=1,
                                                                     is_allowed=False,
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        vehicle_modes_or_transport_modes=[
+                                                                        choice=[
                                                                             [
                                                                                 AllModesEnumeration.RAIL,
                                                                             ],
-                                                                        ],
-                                                                        transport_submode=[
                                                                             TransportSubmode(
                                                                                 choice=RailSubmode(
                                                                                     value=RailSubmodeEnumeration.INTERREGIONAL_RAIL
@@ -5135,7 +5127,7 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     order=1,
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        vehicle_modes_or_transport_modes=[
+                                                                        choice=[
                                                                             [
                                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                                                 AllPublicTransportModesEnumeration.METRO,
@@ -5156,23 +5148,19 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     order=2,
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        vehicle_modes_or_transport_modes=[
+                                                                        choice=[
                                                                             [
                                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                                             ],
-                                                                        ],
-                                                                        line_ref=[
-                                                                            LineRef(
-                                                                                value='',
-                                                                                version='any',
-                                                                                ref='de:vvs:Line:Stuttgart-Bondorf'
-                                                                            ),
-                                                                        ],
-                                                                        type_of_product_category_ref=[
                                                                             TypeOfProductCategoryRef(
                                                                                 value='',
                                                                                 ref='de:vvs:ProductCategory:ICE',
                                                                                 version_ref='efp'
+                                                                            ),
+                                                                            LineRef(
+                                                                                value='',
+                                                                                version='any',
+                                                                                ref='de:vvs:Line:Stuttgart-Bondorf'
                                                                             ),
                                                                         ]
                                                                     )

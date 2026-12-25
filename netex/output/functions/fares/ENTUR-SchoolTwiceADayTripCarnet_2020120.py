@@ -276,7 +276,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_zone_ref=[
+                                                            choice=[
                                                                 FareZoneRef(
                                                                     value='',
                                                                     ref='ENT:Bergen@X',
@@ -925,7 +925,7 @@ obj = PublicationDelivery(
                                                                                             ref='ENT:school_carnet'
                                                                                         ),
                                                                                         validity_parameters=ValidityParametersRelStructure(
-                                                                                            fare_zone_ref=[
+                                                                                            choice=[
                                                                                                 FareZoneRef(
                                                                                                     value='',
                                                                                                     ref='ENT:Bergen@X',
@@ -975,7 +975,7 @@ obj = PublicationDelivery(
                                                                                                         ref='ENT:school_carnet'
                                                                                                     ),
                                                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                                                        fare_zone_ref=[
+                                                                                                        choice=[
                                                                                                             FareZoneRef(
                                                                                                                 value='',
                                                                                                                 ref='ENT:Bergen@X',
@@ -1024,23 +1024,19 @@ obj = PublicationDelivery(
                                                                                                                 ),
                                                                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                                                                     choice=[
-                                                                                                                        OperatorRef(
-                                                                                                                            value='',
-                                                                                                                            ref='ENT:bergen_muni',
-                                                                                                                            version_ref='EXTERNAl'
-                                                                                                                        ),
-                                                                                                                    ],
-                                                                                                                    choice_1=[
                                                                                                                         StopPlaceRef(
                                                                                                                             value='',
                                                                                                                             ref='NSR:123',
                                                                                                                             version_ref='EXTERNAl'
                                                                                                                         ),
-                                                                                                                    ],
-                                                                                                                    service_journey_ref=[
                                                                                                                         ServiceJourneyRef(
                                                                                                                             value='',
                                                                                                                             ref='ENT:ServiceJourney:1234578',
+                                                                                                                            version_ref='EXTERNAl'
+                                                                                                                        ),
+                                                                                                                        OperatorRef(
+                                                                                                                            value='',
+                                                                                                                            ref='ENT:bergen_muni',
                                                                                                                             version_ref='EXTERNAl'
                                                                                                                         ),
                                                                                                                     ]
@@ -1071,24 +1067,20 @@ obj = PublicationDelivery(
                                                                                                                 ),
                                                                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                                                                     choice=[
-                                                                                                                        OperatorRef(
-                                                                                                                            value='',
-                                                                                                                            ref='ENT:bergen_muni',
-                                                                                                                            version_ref='1.0'
-                                                                                                                        ),
-                                                                                                                    ],
-                                                                                                                    choice_1=[
                                                                                                                         StopPlaceRef(
                                                                                                                             value='',
                                                                                                                             ref='NSR:123',
                                                                                                                             version_ref='EXTERNAl'
                                                                                                                         ),
-                                                                                                                    ],
-                                                                                                                    service_journey_ref=[
                                                                                                                         ServiceJourneyRef(
                                                                                                                             value='',
                                                                                                                             ref='ENT:ServiceJourney:12348',
                                                                                                                             version_ref='EXTERNAl'
+                                                                                                                        ),
+                                                                                                                        OperatorRef(
+                                                                                                                            value='',
+                                                                                                                            ref='ENT:bergen_muni',
+                                                                                                                            version_ref='1.0'
                                                                                                                         ),
                                                                                                                     ]
                                                                                                                 )
@@ -1118,24 +1110,20 @@ obj = PublicationDelivery(
                                                                                                                 ),
                                                                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                                                                     choice=[
-                                                                                                                        OperatorRef(
-                                                                                                                            value='',
-                                                                                                                            ref='ENT:bergen_muni',
-                                                                                                                            version_ref='1.0'
-                                                                                                                        ),
-                                                                                                                    ],
-                                                                                                                    choice_1=[
                                                                                                                         StopPlaceRef(
                                                                                                                             value='',
                                                                                                                             ref='NSR:123',
                                                                                                                             version_ref='EXTERNAl'
                                                                                                                         ),
-                                                                                                                    ],
-                                                                                                                    service_journey_ref=[
                                                                                                                         ServiceJourneyRef(
                                                                                                                             value='',
                                                                                                                             ref='ENT:ServiceJourney:12347',
                                                                                                                             version_ref='EXTERNAl'
+                                                                                                                        ),
+                                                                                                                        OperatorRef(
+                                                                                                                            value='',
+                                                                                                                            ref='ENT:bergen_muni',
+                                                                                                                            version_ref='1.0'
                                                                                                                         ),
                                                                                                                     ]
                                                                                                                 )
@@ -1194,24 +1182,20 @@ obj = PublicationDelivery(
                                                                                                                 ),
                                                                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                                                                     choice=[
-                                                                                                                        OperatorRef(
-                                                                                                                            value='',
-                                                                                                                            ref='ENT:bergen_muni',
-                                                                                                                            version_ref='1.0'
-                                                                                                                        ),
-                                                                                                                    ],
-                                                                                                                    choice_1=[
                                                                                                                         StopPlaceRef(
                                                                                                                             value='',
                                                                                                                             ref='NSR:891',
                                                                                                                             version_ref='EXTERNAl'
                                                                                                                         ),
-                                                                                                                    ],
-                                                                                                                    service_journey_ref=[
                                                                                                                         ServiceJourneyRef(
                                                                                                                             value='',
                                                                                                                             ref='ENT:ServiceJourney:123455438',
                                                                                                                             version_ref='EXTERNAl'
+                                                                                                                        ),
+                                                                                                                        OperatorRef(
+                                                                                                                            value='',
+                                                                                                                            ref='ENT:bergen_muni',
+                                                                                                                            version_ref='1.0'
                                                                                                                         ),
                                                                                                                     ]
                                                                                                                 )
@@ -1241,24 +1225,20 @@ obj = PublicationDelivery(
                                                                                                                 ),
                                                                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                                                                     choice=[
-                                                                                                                        OperatorRef(
-                                                                                                                            value='',
-                                                                                                                            ref='ENT:bergen_muni',
-                                                                                                                            version_ref='1.0'
-                                                                                                                        ),
-                                                                                                                    ],
-                                                                                                                    choice_1=[
                                                                                                                         StopPlaceRef(
                                                                                                                             value='',
                                                                                                                             ref='NSR:891',
                                                                                                                             version_ref='EXTERNAl'
                                                                                                                         ),
-                                                                                                                    ],
-                                                                                                                    service_journey_ref=[
                                                                                                                         ServiceJourneyRef(
                                                                                                                             value='',
                                                                                                                             ref='ENT:ServiceJourney:123455438',
                                                                                                                             version_ref='EXTERNAl'
+                                                                                                                        ),
+                                                                                                                        OperatorRef(
+                                                                                                                            value='',
+                                                                                                                            ref='ENT:bergen_muni',
+                                                                                                                            version_ref='1.0'
                                                                                                                         ),
                                                                                                                     ]
                                                                                                                 )

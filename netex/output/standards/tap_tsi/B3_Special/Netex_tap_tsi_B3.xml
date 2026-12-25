@@ -158,16 +158,16 @@
                   <Name>Upgradefrom economy first&gt;</Name>
                   <TypeOfAccessRightAssignmentRef version="any" ref="tap:can_purchase"/>
                   <validityParameters>
-                    <VehicleModes>rail</VehicleModes>
                     <FareClass>economyClass</FareClass>
+                    <VehicleModes>rail</VehicleModes>
                   </validityParameters>
                 </GenericParameterAssignment>
                 <GenericParameterAssignment id="tap:upgrade@economy_first@To" version="01" order="2">
                   <Name>Upgrade to first </Name>
                   <TypeOfAccessRightAssignmentRef version="any" ref="tap:can_purchase"/>
                   <validityParameters>
-                    <VehicleModes>rail</VehicleModes>
                     <FareClass>firstClass</FareClass>
+                    <VehicleModes>rail</VehicleModes>
                   </validityParameters>
                 </GenericParameterAssignment>
               </validityParameterAssignments>

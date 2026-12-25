@@ -69,8 +69,8 @@
                         <TypeOfAccessRightAssignmentRef ref="ntx:can_access" versionRef="ntx:v1.0"/>
                         <ValidityParameterGroupingType>XOR</ValidityParameterGroupingType>
                         <validityParameters>
-                          <Directions>both</Directions>
                           <SeriesConstraintRef version="1.0" ref="tap:Lille+Valenciennes" order="1"/>
+                          <Directions>both</Directions>
                         </validityParameters>
                       </GenericParameterAssignment>
                     </includes>

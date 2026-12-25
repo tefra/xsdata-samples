@@ -5469,7 +5469,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -5497,7 +5497,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -5525,7 +5525,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -5581,7 +5581,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -5609,7 +5609,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -5637,7 +5637,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -5693,7 +5693,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -5721,7 +5721,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -5749,7 +5749,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -5805,7 +5805,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -5833,7 +5833,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -5861,7 +5861,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -5917,7 +5917,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -5945,7 +5945,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -5973,7 +5973,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6029,7 +6029,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6057,7 +6057,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6085,7 +6085,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6141,7 +6141,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6169,7 +6169,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6197,7 +6197,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6253,7 +6253,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6281,7 +6281,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6309,7 +6309,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6365,7 +6365,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6393,7 +6393,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6421,7 +6421,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6477,7 +6477,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6505,7 +6505,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6533,7 +6533,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6589,7 +6589,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6617,7 +6617,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6645,7 +6645,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6701,7 +6701,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6729,7 +6729,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6757,7 +6757,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6813,7 +6813,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6841,7 +6841,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6869,7 +6869,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6925,7 +6925,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6953,7 +6953,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -6981,7 +6981,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -9088,7 +9088,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.METRO,
                                                             ],
@@ -9124,7 +9124,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.BUS,
                                                                 AllPublicTransportModesEnumeration.TRAM,
@@ -9222,7 +9222,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],
@@ -9463,7 +9463,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                                 AllPublicTransportModesEnumeration.METRO,
@@ -9875,19 +9875,15 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_access_if_purchased'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.RAIL,
                                                                         ],
-                                                                    ],
-                                                                    transport_submode=[
                                                                         TransportSubmode(
                                                                             choice=RailSubmode(
                                                                                 value=RailSubmodeEnumeration.SUBURBAN_RAILWAY
                                                                             )
                                                                         ),
-                                                                    ],
-                                                                    fare_zone_ref=[
                                                                         FareZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -9911,7 +9907,7 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_access_if_purchased'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.METRO,
                                                                         ],
@@ -9933,7 +9929,7 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_access_if_purchased'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.BUS,
                                                                             AllPublicTransportModesEnumeration.TRAM,
@@ -9956,7 +9952,7 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_access_if_purchased'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.WATER,
                                                                         ],
@@ -9978,7 +9974,7 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_access_if_purchased'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.CABLEWAY,
                                                                         ],
@@ -10121,7 +10117,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -10164,7 +10160,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         GroupOfDistributionChannelsRef(
                                                                             value='',
                                                                             version='any',
@@ -10417,12 +10413,10 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.WATER,
                                                                         ],
-                                                                    ],
-                                                                    group_of_lines_ref=[
                                                                         GroupOfLinesRef(
                                                                             value='',
                                                                             version='any',
@@ -10442,7 +10436,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.CABLEWAY,
                                                                         ],
@@ -10568,19 +10562,15 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_access_if_purchased'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.RAIL,
                                                                         ],
-                                                                    ],
-                                                                    transport_submode=[
                                                                         TransportSubmode(
                                                                             choice=RailSubmode(
                                                                                 value=RailSubmodeEnumeration.SUBURBAN_RAILWAY
                                                                             )
                                                                         ),
-                                                                    ],
-                                                                    fare_zone_ref=[
                                                                         FareZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -10604,7 +10594,7 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_access_if_purchased'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.BUS,
                                                                             AllPublicTransportModesEnumeration.METRO,
@@ -10804,7 +10794,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -10847,7 +10837,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -10890,7 +10880,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -10933,7 +10923,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         GroupOfDistributionChannelsRef(
                                                                             value='',
                                                                             version='any',
@@ -10976,7 +10966,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         GroupOfDistributionChannelsRef(
                                                                             value='',
                                                                             version='any',
@@ -11019,7 +11009,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         GroupOfDistributionChannelsRef(
                                                                             value='',
                                                                             version='any',
@@ -11257,7 +11247,7 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_use_to_pay_for'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.METRO,
                                                                             AllPublicTransportModesEnumeration.TRAM,
@@ -11282,12 +11272,10 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_use_to_pay_for'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.RAIL,
                                                                         ],
-                                                                    ],
-                                                                    fare_zone_ref=[
                                                                         FareZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -11311,12 +11299,10 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_use_to_pay_for'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.RAIL,
                                                                         ],
-                                                                    ],
-                                                                    fare_zone_ref=[
                                                                         FareZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -11346,7 +11332,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.WATER,
                                                                         ],
@@ -12129,7 +12115,7 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     order=2,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],
@@ -12383,12 +12369,10 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.BUS,
                                                                         ],
-                                                                    ],
-                                                                    type_of_service_ref=[
                                                                         TypeOfServiceRef(
                                                                             value='',
                                                                             version='any',
@@ -12417,12 +12401,10 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.METRO,
                                                                         ],
-                                                                    ],
-                                                                    group_of_lines_ref=[
                                                                         NetworkRef(
                                                                             value='',
                                                                             version='any',
@@ -12446,7 +12428,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.TRAM,
                                                                         ],
@@ -12478,12 +12460,10 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.WATER,
                                                                         ],
-                                                                    ],
-                                                                    group_of_lines_ref=[
                                                                         GroupOfLinesRef(
                                                                             value='',
                                                                             version='any',
@@ -12517,7 +12497,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.CABLEWAY,
                                                                         ],
@@ -12544,7 +12524,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -12553,12 +12533,10 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.RAIL,
                                                                         ],
-                                                                    ],
-                                                                    fare_zone_ref=[
                                                                         FareZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -12578,7 +12556,7 @@ obj = PublicationDelivery(
                                                                 order=7,
                                                                 charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -12587,12 +12565,10 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.RAIL,
                                                                         ],
-                                                                    ],
-                                                                    fare_zone_ref=[
                                                                         FareZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -12617,7 +12593,7 @@ obj = PublicationDelivery(
                                                                 order=8,
                                                                 charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -12626,12 +12602,10 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.RAIL,
                                                                         ],
-                                                                    ],
-                                                                    group_of_operators_ref=[
                                                                         GroupOfOperatorsRef(
                                                                             value='',
                                                                             version='any',
@@ -12656,19 +12630,15 @@ obj = PublicationDelivery(
                                                                 order=9,
                                                                 charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.RAIL,
                                                                         ],
-                                                                    ],
-                                                                    choice=[
                                                                         OperatorRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='nr:toc_se'
                                                                         ),
-                                                                    ],
-                                                                    type_of_product_category_ref=[
                                                                         TypeOfProductCategoryRef(
                                                                             value='',
                                                                             version='any',
@@ -12710,7 +12680,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.BUS,
                                                                             AllPublicTransportModesEnumeration.TRAM,
@@ -12733,7 +12703,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.CABLEWAY,
                                                                         ],
@@ -13007,7 +12977,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.METRO,
                                                                         ],
@@ -13030,7 +13000,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.BUS,
                                                                             AllPublicTransportModesEnumeration.TRAM,
@@ -13054,12 +13024,10 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.RAIL,
                                                                         ],
-                                                                    ],
-                                                                    group_of_lines_ref=[
                                                                         GroupOfLinesRef(
                                                                             value='',
                                                                             version='any',
@@ -13242,7 +13210,7 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_access'
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -13261,7 +13229,7 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_access'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.METRO,
                                                                             AllPublicTransportModesEnumeration.BUS,
@@ -13279,7 +13247,7 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_access'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.TRAM,
                                                                         ],
@@ -13296,7 +13264,7 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_access'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    vehicle_modes_or_transport_modes=[
+                                                                    choice=[
                                                                         [
                                                                             AllPublicTransportModesEnumeration.RAIL,
                                                                         ],
@@ -13468,7 +13436,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -13485,7 +13453,7 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     order=3,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.BUS,
                                                             ],
@@ -15551,7 +15519,7 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.METRO,
                                                                                     ],
@@ -15588,7 +15556,7 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.METRO,
                                                                                     ],
@@ -15616,7 +15584,7 @@ obj = PublicationDelivery(
                                                                 version='any',
                                                                 order=1,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    group_of_lines_ref=[
+                                                                    choice=[
                                                                         NetworkRef(
                                                                             value='',
                                                                             version='any',
@@ -15704,7 +15672,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -15737,7 +15705,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -15775,7 +15743,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -15813,7 +15781,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -15856,7 +15824,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -15894,7 +15862,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -15942,7 +15910,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -15980,7 +15948,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16033,7 +16001,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16071,7 +16039,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16129,7 +16097,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16167,7 +16135,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16230,7 +16198,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16268,7 +16236,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16336,7 +16304,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16409,7 +16377,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16447,7 +16415,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16520,7 +16488,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16598,7 +16566,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16676,7 +16644,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16714,7 +16682,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16747,7 +16715,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16785,7 +16753,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16828,7 +16796,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16876,7 +16844,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16929,7 +16897,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -16987,7 +16955,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17050,7 +17018,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17118,7 +17086,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17191,7 +17159,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17264,7 +17232,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17297,7 +17265,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17335,7 +17303,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17378,7 +17346,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17426,7 +17394,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17479,7 +17447,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17537,7 +17505,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17600,7 +17568,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17668,7 +17636,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17736,7 +17704,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17769,7 +17737,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17807,7 +17775,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17850,7 +17818,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17898,7 +17866,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -17951,7 +17919,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18009,7 +17977,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18072,7 +18040,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18135,7 +18103,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18168,7 +18136,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18206,7 +18174,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18249,7 +18217,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18297,7 +18265,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18350,7 +18318,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18408,7 +18376,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18466,7 +18434,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18499,7 +18467,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18537,7 +18505,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18580,7 +18548,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18628,7 +18596,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18681,7 +18649,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18734,7 +18702,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18767,7 +18735,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18805,7 +18773,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18848,7 +18816,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18896,7 +18864,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18929,7 +18897,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -18967,7 +18935,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -19000,7 +18968,7 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    tariff_zone_ref=[
+                                                                    choice=[
                                                                         TariffZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -28014,7 +27982,7 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.METRO,
                                                             ],
@@ -28068,7 +28036,7 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.METRO,
                                                             ],
@@ -28619,12 +28587,10 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.RAIL,
                                                                                     ],
-                                                                                ],
-                                                                                fare_zone_ref=[
                                                                                     FareZoneRef(
                                                                                         value='',
                                                                                         version='any',
@@ -28679,12 +28645,10 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.RAIL,
                                                                                     ],
-                                                                                ],
-                                                                                fare_zone_ref=[
                                                                                     FareZoneRef(
                                                                                         value='',
                                                                                         version='any',
@@ -28721,12 +28685,10 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.METRO,
                                                                                     ],
-                                                                                ],
-                                                                                fare_zone_ref=[
                                                                                     FareZoneRef(
                                                                                         value='',
                                                                                         version='any',
@@ -28786,7 +28748,7 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.RAIL,
                                                                                     ],
@@ -28826,12 +28788,10 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.METRO,
                                                                                     ],
-                                                                                ],
-                                                                                tariff_zone_ref=[
                                                                                     TariffZoneRef(
                                                                                         value='',
                                                                                         version='any',
@@ -28881,12 +28841,10 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.RAIL,
                                                                                     ],
-                                                                                ],
-                                                                                fare_zone_ref=[
                                                                                     FareZoneRef(
                                                                                         value='',
                                                                                         version='any',
@@ -32911,7 +32869,7 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],
@@ -32936,12 +32894,10 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],
-                                                        ],
-                                                        transport_submode=[
                                                             TransportSubmode(
                                                                 choice=RailSubmode(
                                                                     value=RailSubmodeEnumeration.LOCAL
@@ -32977,7 +32933,7 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.METRO,
                                                                 AllPublicTransportModesEnumeration.RAIL,
@@ -33362,7 +33318,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],
@@ -33394,7 +33350,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.METRO,
                                                             ],
@@ -33536,7 +33492,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],
@@ -33568,7 +33524,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.METRO,
                                                             ],
@@ -33688,7 +33644,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],
@@ -33720,7 +33676,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.METRO,
                                                             ],
@@ -33928,7 +33884,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],
@@ -33960,7 +33916,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.METRO,
                                                             ],
@@ -34102,7 +34058,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],
@@ -34134,7 +34090,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.METRO,
                                                             ],
@@ -34276,7 +34232,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],
@@ -34308,7 +34264,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.METRO,
                                                             ],
@@ -35242,7 +35198,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.BUS,
                                                                 AllPublicTransportModesEnumeration.TRAM,
@@ -35303,7 +35259,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.BUS,
                                                             ],
@@ -35437,7 +35393,7 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.WATER,
                                                                                     ],
@@ -35485,7 +35441,7 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.WATER,
                                                                                     ],
@@ -35533,7 +35489,7 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.WATER,
                                                                                     ],
@@ -35607,7 +35563,7 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.WATER,
                                                                                     ],
@@ -35626,7 +35582,7 @@ obj = PublicationDelivery(
                                                                 version='any',
                                                                 order=1,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    line_ref=[
+                                                                    choice=[
                                                                         LineRef(
                                                                             value='',
                                                                             version='any',
@@ -36252,7 +36208,7 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.WATER,
                                                                                     ],
@@ -36271,7 +36227,7 @@ obj = PublicationDelivery(
                                                                 version='any',
                                                                 order=1,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    line_ref=[
+                                                                    choice=[
                                                                         LineRef(
                                                                             value='',
                                                                             version='any',
@@ -37245,12 +37201,10 @@ obj = PublicationDelivery(
                                                                                 ref='tfl:can_access'
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.WATER,
                                                                                     ],
-                                                                                ],
-                                                                                group_of_lines_ref=[
                                                                                     GroupOfLinesRef(
                                                                                         value='',
                                                                                         ref='ea:RiverBus'
@@ -37482,7 +37436,7 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                                validity_condition_ref=[
+                                                                                choice=[
                                                                                     AvailabilityConditionRef(
                                                                                         value='',
                                                                                         version='any',
@@ -37491,7 +37445,7 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.WATER,
                                                                                     ],
@@ -37515,7 +37469,7 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_access'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    line_ref=[
+                                                                    choice=[
                                                                         LineRef(
                                                                             value='',
                                                                             version='any',
@@ -37802,7 +37756,7 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.WATER,
                                                                                     ],
@@ -37826,7 +37780,7 @@ obj = PublicationDelivery(
                                                                     ref='tfl:can_access'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    line_ref=[
+                                                                    choice=[
                                                                         LineRef(
                                                                             value='',
                                                                             version='any',
@@ -38134,12 +38088,10 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.WATER,
                                                             ],
-                                                        ],
-                                                        transport_submode=[
                                                             TransportSubmode(
                                                                 choice=WaterSubmode(
                                                                     value=WaterSubmodeEnumeration.RIVER_BUS
@@ -38222,12 +38174,10 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.WATER,
                                                             ],
-                                                        ],
-                                                        transport_submode=[
                                                             TransportSubmode(
                                                                 choice=WaterSubmode(
                                                                     value=WaterSubmodeEnumeration.SIGHTSEEING_SERVICE
@@ -38263,19 +38213,15 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.WATER,
                                                             ],
-                                                        ],
-                                                        transport_submode=[
                                                             TransportSubmode(
                                                                 choice=WaterSubmode(
                                                                     value=WaterSubmodeEnumeration.SHUTTLE_FERRY_SERVICE
                                                                 )
                                                             ),
-                                                        ],
-                                                        choice=[
                                                             OperatorRef(
                                                                 value='',
                                                                 version='any',
@@ -38304,7 +38250,7 @@ obj = PublicationDelivery(
                                                         ref='tfl:can_access'
                                                     ),
                                                     temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                        validity_condition_ref=[
+                                                        choice=[
                                                             AvailabilityConditionRef(
                                                                 value='',
                                                                 version='any',
@@ -38319,8 +38265,6 @@ obj = PublicationDelivery(
                                                                 version='any',
                                                                 ref='lrs:Kpmg_Thames_Clippers'
                                                             ),
-                                                        ],
-                                                        group_of_lines_ref=[
                                                             GroupOfLinesRef(
                                                                 value='',
                                                                 version='any',
@@ -38694,7 +38638,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.WATER,
                                                             ],
@@ -38864,7 +38808,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -38897,7 +38841,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                                    validity_condition_ref=[
+                                                                    choice=[
                                                                         AvailabilityConditionRef(
                                                                             value='',
                                                                             version='any',
@@ -39027,7 +38971,7 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_modes_or_transport_modes=[
+                                                                                choice=[
                                                                                     [
                                                                                         AllPublicTransportModesEnumeration.CABLEWAY,
                                                                                     ],
@@ -39446,12 +39390,10 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.CABLEWAY,
                                                             ],
-                                                        ],
-                                                        transport_submode=[
                                                             TransportSubmode(
                                                                 choice=TelecabinSubmode(
                                                                     value=TelecabinSubmodeEnumeration.TELECABIN
@@ -39483,7 +39425,7 @@ obj = PublicationDelivery(
                                                     version='any',
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.CABLEWAY,
                                                             ],
@@ -39962,14 +39904,12 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    scheduled_stop_point_ref=[
+                                                                    choice=[
                                                                         ScheduledStopPointRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='tfl:Kings_Cross'
                                                                         ),
-                                                                    ],
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -40106,14 +40046,12 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    scheduled_stop_point_ref=[
+                                                                    choice=[
                                                                         ScheduledStopPointRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='tfl:Kings_Cross'
                                                                         ),
-                                                                    ],
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -40192,14 +40130,12 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    scheduled_stop_point_ref=[
+                                                                    choice=[
                                                                         ScheduledStopPointRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='tfl:Kings_Cross'
                                                                         ),
-                                                                    ],
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -40327,21 +40263,17 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    line_ref=[
+                                                                    choice=[
                                                                         LineRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='lrs:RB2'
                                                                         ),
-                                                                    ],
-                                                                    scheduled_stop_point_ref=[
                                                                         ScheduledStopPointRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='lrs:Millbank'
                                                                         ),
-                                                                    ],
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -40439,7 +40371,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -40588,7 +40520,7 @@ obj = PublicationDelivery(
                                                                     ref='tfl:Oyster_Top_Up-SOP'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -40677,14 +40609,12 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    scheduled_stop_point_ref=[
+                                                                    choice=[
                                                                         ScheduledStopPointRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='tfl:Kings_Cross'
                                                                         ),
-                                                                    ],
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -40817,7 +40747,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    scheduled_stop_point_ref=[
+                                                                    choice=[
                                                                         ScheduledStopPointRef(
                                                                             value='',
                                                                             version='any',
@@ -40915,7 +40845,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    scheduled_stop_point_ref=[
+                                                                    choice=[
                                                                         ScheduledStopPointRef(
                                                                             value='',
                                                                             version='any',
@@ -41024,7 +40954,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    scheduled_stop_point_ref=[
+                                                                    choice=[
                                                                         ScheduledStopPointRef(
                                                                             value='',
                                                                             version='any',
@@ -41099,14 +41029,12 @@ obj = PublicationDelivery(
                                                                     ref='tfl:Oyster_Auto_Top_Up-SOP'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    scheduled_stop_point_ref=[
+                                                                    choice=[
                                                                         ScheduledStopPointRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='tfl:Kings_Cross'
                                                                         ),
-                                                                    ],
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -41160,21 +41088,17 @@ obj = PublicationDelivery(
                                                                     ref='tfl:Oyster_Auto_Top_Up-SOP'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    scheduled_stop_point_ref=[
+                                                                    choice=[
                                                                         ScheduledStopPointRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='tfl:Kings_Cross'
                                                                         ),
-                                                                    ],
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='tfl:Oyster_Online'
                                                                         ),
-                                                                    ],
-                                                                    fulfilment_method_ref=[
                                                                         FulfilmentMethodRef(
                                                                             value='',
                                                                             version='any',
@@ -41244,14 +41168,12 @@ obj = PublicationDelivery(
                                                                     ref='tfl:Oyster_Auto_Top_Up-SOP'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    scheduled_stop_point_ref=[
+                                                                    choice=[
                                                                         ScheduledStopPointRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='tfl:Kings_Cross'
                                                                         ),
-                                                                    ],
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -41305,14 +41227,12 @@ obj = PublicationDelivery(
                                                                     ref='tfl:Oyster_Top_Up-SOP'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    scheduled_stop_point_ref=[
+                                                                    choice=[
                                                                         ScheduledStopPointRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='tfl:Kings_Cross'
                                                                         ),
-                                                                    ],
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -41410,7 +41330,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -41464,7 +41384,7 @@ obj = PublicationDelivery(
                                                                     ref='tfl:Oyster_Top_Up-SOP'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
@@ -41562,7 +41482,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    scheduled_stop_point_ref=[
+                                                                    choice=[
                                                                         ScheduledStopPointRef(
                                                                             value='',
                                                                             version='any',
@@ -41671,7 +41591,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    scheduled_stop_point_ref=[
+                                                                    choice=[
                                                                         ScheduledStopPointRef(
                                                                             value='',
                                                                             version='any',

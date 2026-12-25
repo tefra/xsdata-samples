@@ -1827,12 +1827,10 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllPublicTransportModesEnumeration.BUS,
                                                                 ],
-                                                            ],
-                                                            choice=[
                                                                 OperatorRef(
                                                                     value='AMSY',
                                                                     version='1.0',
@@ -1871,7 +1869,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_zone_ref=[
+                                                            choice=[
                                                                 FareZoneRef(
                                                                     value='',
                                                                     version='1.0',
@@ -2122,7 +2120,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            type_of_travel_document_ref=[
+                                                            choice=[
                                                                 TypeOfTravelDocumentRef(
                                                                     value='',
                                                                     version='1.0',
@@ -2995,7 +2993,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_zone_ref=[
+                                                            choice=[
                                                                 FareZoneRef(
                                                                     value='',
                                                                     version='1.0',
@@ -3912,7 +3910,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_zone_ref=[
+                                                            choice=[
                                                                 FareZoneRef(
                                                                     value='',
                                                                     version='1.0',

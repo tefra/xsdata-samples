@@ -601,7 +601,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllPublicTransportModesEnumeration.BUS,
                                                                 ],
@@ -663,7 +663,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    group_of_lines_ref=[
+                                                                    choice=[
                                                                         NetworkRef(
                                                                             value='',
                                                                             ref='jsp:PlusBus@Day@zones'
@@ -684,7 +684,7 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                group_of_operators_ref=[
+                                                                                choice=[
                                                                                     GroupOfOperatorsRef(
                                                                                         value='',
                                                                                         version='any',
@@ -704,7 +704,7 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameter_grouping_type=LogicalOperationEnumeration.NOT,
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                group_of_operators_ref=[
+                                                                                choice=[
                                                                                     GroupOfOperatorsRef(
                                                                                         value='',
                                                                                         version='any',
@@ -724,7 +724,7 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameter_grouping_type=LogicalOperationEnumeration.NOT,
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                group_of_lines_ref=[
+                                                                                choice=[
                                                                                     NetworkRef(
                                                                                         value='',
                                                                                         version='any',
@@ -1173,7 +1173,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    group_of_lines_ref=[
+                                                                    choice=[
                                                                         NetworkRef(
                                                                             value='',
                                                                             version='any',
@@ -1195,7 +1195,7 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                group_of_lines_ref=[
+                                                                                choice=[
                                                                                     NetworkRef(
                                                                                         value='',
                                                                                         version='any',
@@ -1430,7 +1430,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                        choice=[
                                                             DistributionChannelRef(
                                                                 value='',
                                                                 version='fxc:v1.0',
@@ -1643,7 +1643,7 @@ obj = PublicationDelivery(
                                                         version_ref='01'
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='atc:Railcard',
@@ -1894,14 +1894,12 @@ obj = PublicationDelivery(
                                                                     ref='fxc:can_purchase_where'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    scheduled_stop_point_ref=[
+                                                                    choice=[
                                                                         FareScheduledStopPointRef(
                                                                             value='Must be origin or destination',
                                                                             ref='netex:ORIGINorDESTINATION',
                                                                             version_ref='any'
                                                                         ),
-                                                                    ],
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='fxc:v1.0',
@@ -1930,7 +1928,7 @@ obj = PublicationDelivery(
                                                                     ref='fxc:can_purchase_where'
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                                    choice=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='fxc:v1.0',
@@ -2117,14 +2115,12 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
+                                                        choice=[
                                                             GroupOfOperatorsRef(
                                                                 value='',
                                                                 version='any',
                                                                 ref='jsp:PlusBus@smartcard_operators'
                                                             ),
-                                                        ],
-                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                             DistributionChannelRef(
                                                                 value='',
                                                                 version='fxc:v1.0',
@@ -2149,7 +2145,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
+                                                        choice=[
                                                             GroupOfOperatorsRef(
                                                                 value='',
                                                                 version='any',
@@ -2539,7 +2535,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
+                                                        choice=[
                                                             DistributionChannelRef(
                                                                 value='',
                                                                 version='fxc:v1.0',
@@ -2564,14 +2560,12 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
+                                                        choice=[
                                                             GroupOfOperatorsRef(
                                                                 value='EXTERNAL TODO',
                                                                 ref='online pusbusseason',
                                                                 version_ref='TODO'
                                                             ),
-                                                        ],
-                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                             DistributionChannelRef(
                                                                 value='EXTERNAL Where ',
                                                                 ref='atc:ATOC@gold_card@online',
@@ -2694,14 +2688,12 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
+                                                        choice=[
                                                             GroupOfOperatorsRef(
                                                                 value='',
                                                                 version='any',
                                                                 ref='jsp:PlusBus@smartcard_operators@self_service'
                                                             ),
-                                                        ],
-                                                        distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                             DistributionChannelRef(
                                                                 value='',
                                                                 version='fxc:v1.0',
@@ -2726,7 +2718,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        group_of_operators_ref=[
+                                                        choice=[
                                                             GroupOfOperatorsRef(
                                                                 value='',
                                                                 version='any',
@@ -2824,7 +2816,7 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    group_of_operators_ref=[
+                                                                    choice=[
                                                                         GroupOfOperatorsRef(
                                                                             value='',
                                                                             version='any',

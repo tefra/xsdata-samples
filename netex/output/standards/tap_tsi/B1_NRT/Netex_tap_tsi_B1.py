@@ -358,7 +358,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllPublicTransportModesEnumeration.RAIL,
                                                                 ],
@@ -1020,7 +1020,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         temporal_validity_parameters=TemporalValidityParametersRelStructure(
-                                                            day_type_ref=[
+                                                            choice=[
                                                                 DayTypeRef(
                                                                     value='',
                                                                     version='1.0',
@@ -1029,7 +1029,7 @@ obj = PublicationDelivery(
                                                             ]
                                                         ),
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllPublicTransportModesEnumeration.RAIL,
                                                                 ],
@@ -1057,7 +1057,7 @@ obj = PublicationDelivery(
                                                                         ref='tap:series_list'
                                                                     ),
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        directions=[
+                                                                        choice=[
                                                                             RelativeDirectionEnumeration.BOTH,
                                                                         ]
                                                                     )
@@ -1288,7 +1288,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            class_of_use_ref=[
+                                                            choice=[
                                                                 ClassOfUseRef(
                                                                     value='',
                                                                     version='any',

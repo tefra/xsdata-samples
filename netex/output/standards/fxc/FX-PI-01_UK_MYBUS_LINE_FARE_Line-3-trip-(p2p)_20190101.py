@@ -513,7 +513,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_assignment_type=RelativeOperatorEnumeration.EQ,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            line_ref=[
+                                                            choice=[
                                                                 LineRef(
                                                                     value='',
                                                                     version='1.0',

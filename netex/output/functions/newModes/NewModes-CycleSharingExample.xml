@@ -1686,13 +1686,13 @@
                               <FareStructureElementRef version="any" ref="metrobike@day_pass@access"/>
                               <SalesOfferPackageRef version="any" ref="metrobike@day_pass-SOP@mobileApp"/>
                               <validityParameters>
-                                <VehicleSharingRef version="any" ref="cycle_share"/>
                                 <OperatorRef version="any" ref="noc:MBIKE"/>
                                 <VehicleSharingServiceRef version="any" ref="metrobike"/>
-                                <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
+                                <OnlineServiceOperatorRef version="any" ref="floggit"/>
                                 <DistributionChannelRef version="any" ref="mobile_application"/>
                                 <FulfilmentMethodRef version="any" ref="mobile_device"/>
-                                <OnlineServiceOperatorRef version="any" ref="floggit"/>
+                                <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
+                                <VehicleSharingRef version="any" ref="cycle_share"/>
                                 <VehicleSharingServiceRef version="any" ref="metrobike"/>
                               </validityParameters>
                               <TimeIntervalRef version="any" ref="metrobike@1D"/>
@@ -1749,20 +1749,20 @@
                             <UserProfileRef version="any" ref="notATot"/>
                           </limitations>
                           <validityParameters>
-                            <VehicleSharingRef version="any" ref="cycle_share"/>
                             <OperatorRef version="any" ref="noc:MBIKE"/>
+                            <VehicleSharingServiceRef version="any" ref="metrobike"/>
                             <TariffZoneRef version="any" ref="all_metropolis"/>
                             <MonitoredVehicleSharingParkingBayRef version="any" ref="bike_station_alpha_A1@02"/>
+                            <DistributionChannelRef version="any" ref="ticket_machine"/>
+                            <FulfilmentMethodRef version="any" ref="collect_from_machine"/>
+                            <TypeOfTravelDocumentRef version="any" ref="printed_ticket"/>
+                            <VehicleSharingRef version="any" ref="cycle_share"/>
                             <SimpleVehicleTypeRef version="any" ref="electric_cycle"/>
                             <VehicleModelRef version="any" ref="electric_boneshaker"/>
                             <CycleModelProfileRef version="any" ref="boneKitB"/>
                             <VehicleSharingServiceRef version="any" ref="metrobike"/>
                             <VehicleRef version="any" ref="C01"/>
-                            <TypeOfTravelDocumentRef version="any" ref="printed_ticket"/>
-                            <DistributionChannelRef version="any" ref="ticket_machine"/>
-                            <FulfilmentMethodRef version="any" ref="collect_from_machine"/>
                             <VehicleSharingParkingAreaRef version="any" ref="bike_station_alpha_A1"/>
-                            <VehicleSharingServiceRef version="any" ref="metrobike"/>
                             <MonitoredVehicleSharingParkingBayRef version="any" ref="bike_station_alpha_A1@10"/>
                           </validityParameters>
                           <TimeIntervalRef version="any" ref="metrobike@M0+M45"/>
@@ -1829,18 +1829,18 @@
                           <FareStructureElementRef version="any" ref="metrobike@single_session@access"/>
                           <SalesOfferPackageRef version="any" ref="metrobike@single_session-SOP@p-ticket"/>
                           <validityParameters>
-                            <VehicleSharingRef version="any" ref="cycle_share"/>
                             <OperatorRef version="any" ref="noc:MBIKE"/>
+                            <VehicleSharingServiceRef version="any" ref="metrobike"/>
                             <TariffZoneRef version="any" ref="all_metropolis"/>
-                            <VehicleSharingParkingAreaRef version="any" ref="bike_station_beta_B1"/>
+                            <DistributionChannelRef version="any" ref="online"/>
+                            <VehicleSharingRef version="any" ref="cycle_share"/>
                             <SimpleVehicleTypeRef version="any" ref="electric_cycle"/>
                             <VehicleModelRef version="any" ref="electric_boneshaker"/>
                             <CycleModelProfileRef version="any" ref="boneKitB"/>
                             <VehicleSharingServiceRef version="any" ref="metrobike"/>
                             <VehicleRef version="any" ref="C01"/>
-                            <DistributionChannelRef version="any" ref="online"/>
+                            <VehicleSharingParkingAreaRef version="any" ref="bike_station_beta_B1"/>
                             <MonitoredVehicleSharingParkingBayRef version="any" ref="bike_station_beta_B1@04"/>
-                            <VehicleSharingServiceRef version="any" ref="metrobike"/>
                           </validityParameters>
                           <TimeIntervalRef version="any" ref="metrobike@M90-eachM60"/>
                         </SpecificParameterAssignment>
@@ -1897,12 +1897,12 @@
                   <validityParameterAssignments>
                     <CustomerPurchaseParameterAssignment id="mbt:Good@Cust444@005-1" version="any">
                       <validityParameters>
-                        <VehicleSharingRef version="any" ref="cycle_share"/>
                         <OperatorRef version="any" ref="noc:MBIKE"/>
-                        <VehicleSharingServiceRef version="any" ref="metrobike"/>
-                        <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                         <DistributionChannelRef version="any" ref="mobile_application"/>
                         <FulfilmentMethodRef version="any" ref="mobile_device"/>
+                        <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
+                        <VehicleSharingRef version="any" ref="cycle_share"/>
+                        <VehicleSharingServiceRef version="any" ref="metrobike"/>
                       </validityParameters>
                     </CustomerPurchaseParameterAssignment>
                   </validityParameterAssignments>
@@ -1967,12 +1967,12 @@
                   <validityParameterAssignments>
                     <CustomerPurchaseParameterAssignment id="mbt:Anon001@027-1" version="any">
                       <validityParameters>
-                        <VehicleSharingRef version="any" ref="cycle_share"/>
                         <OperatorRef version="any" ref="noc:MBIKE"/>
-                        <VehicleSharingServiceRef version="any" ref="metrobike"/>
-                        <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
                         <DistributionChannelRef version="any" ref="mobile_application"/>
                         <FulfilmentMethodRef version="any" ref="mobile_device"/>
+                        <TypeOfTravelDocumentRef version="any" ref="mobile_application_data"/>
+                        <VehicleSharingRef version="any" ref="cycle_share"/>
+                        <VehicleSharingServiceRef version="any" ref="metrobike"/>
                       </validityParameters>
                     </CustomerPurchaseParameterAssignment>
                   </validityParameterAssignments>

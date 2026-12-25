@@ -1688,8 +1688,6 @@ obj = PublicationDelivery(
                                                                     version='any',
                                                                     ref='noc:XRYD'
                                                                 ),
-                                                            ],
-                                                            choice_2=[
                                                                 CarPoolingServiceRef(
                                                                     value='',
                                                                     version='any',
@@ -1922,7 +1920,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         limitation_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            service_facility_set_ref_or_facility_set_ref=[
+                                                            choice=[
                                                                 ServiceFacilitySetRef(
                                                                     value='',
                                                                     version='any',
@@ -2293,7 +2291,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        choice_2=[
+                                                        choice=[
                                                             OnlineServiceRef(
                                                                 value='',
                                                                 version='any',
@@ -3074,7 +3072,7 @@ obj = PublicationDelivery(
                                                                                             ref='ryde_online@membership'
                                                                                         ),
                                                                                         validity_parameters=ValidityParametersRelStructure(
-                                                                                            choice_2=[
+                                                                                            choice=[
                                                                                                 CarPoolingServiceRef(
                                                                                                     value='',
                                                                                                     version='any',
@@ -3221,103 +3219,81 @@ obj = PublicationDelivery(
                                                                                             ]
                                                                                         ),
                                                                                         validity_parameters=ValidityParametersRelStructure(
-                                                                                            mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=[
-                                                                                                VehiclePoolingRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='ride_share'
-                                                                                                ),
-                                                                                            ],
                                                                                             choice=[
                                                                                                 OperatorRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='noc:XRYD'
                                                                                                 ),
-                                                                                            ],
-                                                                                            vehicle_meeting_point_ref=[
+                                                                                                CarPoolingServiceRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='ryde'
+                                                                                                ),
+                                                                                                DistributionChannelRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='mobile_application'
+                                                                                                ),
+                                                                                                FulfilmentMethodRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='mobile_device'
+                                                                                                ),
+                                                                                                TypeOfTravelDocumentRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='mobile_application_data'
+                                                                                                ),
+                                                                                                VehiclePoolingRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='ride_share'
+                                                                                                ),
+                                                                                                CarPoolingServiceRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='ryde'
+                                                                                                ),
+                                                                                                ServiceFacilitySetRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='no_smoking'
+                                                                                                ),
+                                                                                                SingleJourneyRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='rydt:Cust777@trans001@ride1234'
+                                                                                                ),
+                                                                                                VehicleRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='db54278'
+                                                                                                ),
                                                                                                 VehicleMeetingPointRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='gamma_area'
+                                                                                                ),
+                                                                                                VehiclePoolingMeetingPlaceRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='delta_park_and_ride'
+                                                                                                ),
+                                                                                                VehiclePoolingParkingAreaRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='delta_park_and_ride@A1'
                                                                                                 ),
                                                                                                 VehicleMeetingPointRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='alphaville_centre'
                                                                                                 ),
-                                                                                            ],
-                                                                                            vehicle_meeting_place_ref=[
-                                                                                                VehiclePoolingMeetingPlaceRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='delta_park_and_ride'
-                                                                                                ),
                                                                                                 VehiclePoolingMeetingPlaceRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='town_hall'
-                                                                                                ),
-                                                                                            ],
-                                                                                            choice_1=[
-                                                                                                VehiclePoolingParkingAreaRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='delta_park_and_ride@A1'
-                                                                                                ),
-                                                                                            ],
-                                                                                            service_facility_set_ref_or_facility_set_ref=[
-                                                                                                ServiceFacilitySetRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='no_smoking'
-                                                                                                ),
-                                                                                            ],
-                                                                                            single_journey_ref=[
-                                                                                                SingleJourneyRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='rydt:Cust777@trans001@ride1234'
-                                                                                                ),
-                                                                                            ],
-                                                                                            choice_2=[
-                                                                                                CarPoolingServiceRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='ryde'
-                                                                                                ),
-                                                                                                CarPoolingServiceRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='ryde'
-                                                                                                ),
-                                                                                            ],
-                                                                                            rolling_stock_item_ref_or_vehicle_ref=[
-                                                                                                VehicleRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='db54278'
-                                                                                                ),
-                                                                                            ],
-                                                                                            type_of_travel_document_ref=[
-                                                                                                TypeOfTravelDocumentRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='mobile_application_data'
-                                                                                                ),
-                                                                                            ],
-                                                                                            distribution_channel_ref_or_group_of_distribution_channels_ref=[
-                                                                                                DistributionChannelRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='mobile_application'
-                                                                                                ),
-                                                                                            ],
-                                                                                            fulfilment_method_ref=[
-                                                                                                FulfilmentMethodRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='mobile_device'
                                                                                                 ),
                                                                                             ]
                                                                                         )
@@ -3508,7 +3484,7 @@ obj = PublicationDelivery(
                                                                                             ref='ryde_online@membership'
                                                                                         ),
                                                                                         validity_parameters=ValidityParametersRelStructure(
-                                                                                            choice_2=[
+                                                                                            choice=[
                                                                                                 CarPoolingServiceRef(
                                                                                                     value='',
                                                                                                     version='any',
@@ -3631,72 +3607,56 @@ obj = PublicationDelivery(
                                                                                             ]
                                                                                         ),
                                                                                         validity_parameters=ValidityParametersRelStructure(
-                                                                                            mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=[
-                                                                                                VehiclePoolingRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='ride_share'
-                                                                                                ),
-                                                                                            ],
                                                                                             choice=[
                                                                                                 OperatorRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='noc:XRYD'
                                                                                                 ),
-                                                                                            ],
-                                                                                            service_facility_set_ref_or_facility_set_ref=[
-                                                                                                ServiceFacilitySetRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='no_smoking'
-                                                                                                ),
-                                                                                            ],
-                                                                                            single_journey_ref=[
-                                                                                                SingleJourneyRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='rydt:Cust777@trans001@ride1234'
-                                                                                                ),
-                                                                                            ],
-                                                                                            choice_2=[
                                                                                                 CarPoolingServiceRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='ryde'
                                                                                                 ),
-                                                                                                CarPoolingServiceRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='ryde'
-                                                                                                ),
-                                                                                            ],
-                                                                                            rolling_stock_item_ref_or_vehicle_ref=[
-                                                                                                VehicleRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='db54278'
-                                                                                                ),
-                                                                                            ],
-                                                                                            type_of_travel_document_ref=[
-                                                                                                TypeOfTravelDocumentRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='mobile_application_data'
-                                                                                                ),
-                                                                                            ],
-                                                                                            distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                                 DistributionChannelRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='mobile_application'
                                                                                                 ),
-                                                                                            ],
-                                                                                            fulfilment_method_ref=[
                                                                                                 FulfilmentMethodRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='mobile_device'
+                                                                                                ),
+                                                                                                TypeOfTravelDocumentRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='mobile_application_data'
+                                                                                                ),
+                                                                                                VehiclePoolingRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='ride_share'
+                                                                                                ),
+                                                                                                CarPoolingServiceRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='ryde'
+                                                                                                ),
+                                                                                                ServiceFacilitySetRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='no_smoking'
+                                                                                                ),
+                                                                                                SingleJourneyRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='rydt:Cust777@trans001@ride1234'
+                                                                                                ),
+                                                                                                VehicleRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='db54278'
                                                                                                 ),
                                                                                             ]
                                                                                         )
@@ -3833,103 +3793,81 @@ obj = PublicationDelivery(
                                                                                             ]
                                                                                         ),
                                                                                         validity_parameters=ValidityParametersRelStructure(
-                                                                                            mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=[
-                                                                                                VehiclePoolingRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='ride_share'
-                                                                                                ),
-                                                                                            ],
                                                                                             choice=[
                                                                                                 OperatorRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='noc:XRYD'
                                                                                                 ),
-                                                                                            ],
-                                                                                            vehicle_meeting_point_ref=[
+                                                                                                CarPoolingServiceRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='ryde'
+                                                                                                ),
+                                                                                                DistributionChannelRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='mobile_application'
+                                                                                                ),
+                                                                                                FulfilmentMethodRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='mobile_device'
+                                                                                                ),
+                                                                                                TypeOfTravelDocumentRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='mobile_application_data'
+                                                                                                ),
+                                                                                                VehiclePoolingRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='ride_share'
+                                                                                                ),
+                                                                                                CarPoolingServiceRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='ryde'
+                                                                                                ),
+                                                                                                ServiceFacilitySetRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='no_smoking'
+                                                                                                ),
+                                                                                                SingleJourneyRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='rydt:Cust777@trans001@ride1234'
+                                                                                                ),
+                                                                                                VehicleRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='db54278'
+                                                                                                ),
                                                                                                 VehicleMeetingPointRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='gamma_area'
+                                                                                                ),
+                                                                                                VehiclePoolingMeetingPlaceRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='delta_park_and_ride'
+                                                                                                ),
+                                                                                                VehiclePoolingParkingAreaRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='delta_park_and_ride@A1'
                                                                                                 ),
                                                                                                 VehicleMeetingPointRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='alphaville_centre'
                                                                                                 ),
-                                                                                            ],
-                                                                                            vehicle_meeting_place_ref=[
-                                                                                                VehiclePoolingMeetingPlaceRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='delta_park_and_ride'
-                                                                                                ),
                                                                                                 VehiclePoolingMeetingPlaceRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='town_hall'
-                                                                                                ),
-                                                                                            ],
-                                                                                            choice_1=[
-                                                                                                VehiclePoolingParkingAreaRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='delta_park_and_ride@A1'
-                                                                                                ),
-                                                                                            ],
-                                                                                            service_facility_set_ref_or_facility_set_ref=[
-                                                                                                ServiceFacilitySetRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='no_smoking'
-                                                                                                ),
-                                                                                            ],
-                                                                                            single_journey_ref=[
-                                                                                                SingleJourneyRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='rydt:Cust777@trans001@ride1234'
-                                                                                                ),
-                                                                                            ],
-                                                                                            choice_2=[
-                                                                                                CarPoolingServiceRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='ryde'
-                                                                                                ),
-                                                                                                CarPoolingServiceRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='ryde'
-                                                                                                ),
-                                                                                            ],
-                                                                                            rolling_stock_item_ref_or_vehicle_ref=[
-                                                                                                VehicleRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='db54278'
-                                                                                                ),
-                                                                                            ],
-                                                                                            type_of_travel_document_ref=[
-                                                                                                TypeOfTravelDocumentRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='mobile_application_data'
-                                                                                                ),
-                                                                                            ],
-                                                                                            distribution_channel_ref_or_group_of_distribution_channels_ref=[
-                                                                                                DistributionChannelRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='mobile_application'
-                                                                                                ),
-                                                                                            ],
-                                                                                            fulfilment_method_ref=[
-                                                                                                FulfilmentMethodRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='mobile_device'
                                                                                                 ),
                                                                                             ]
                                                                                         )
@@ -4277,21 +4215,17 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_meeting_point_ref=[
+                                                                                choice=[
                                                                                     VehicleMeetingPointRef(
                                                                                         value='',
                                                                                         version='any',
                                                                                         ref='gamma_area'
                                                                                     ),
-                                                                                ],
-                                                                                vehicle_meeting_place_ref=[
                                                                                     VehiclePoolingMeetingPlaceRef(
                                                                                         value='',
                                                                                         version='any',
                                                                                         ref='delta_park_and_ride'
                                                                                     ),
-                                                                                ],
-                                                                                choice_1=[
                                                                                     VehiclePoolingParkingAreaRef(
                                                                                         value='',
                                                                                         version='any',
@@ -4319,14 +4253,12 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                vehicle_meeting_point_ref=[
+                                                                                choice=[
                                                                                     VehicleMeetingPointRef(
                                                                                         value='',
                                                                                         version='any',
                                                                                         ref='alphaville_centre'
                                                                                     ),
-                                                                                ],
-                                                                                vehicle_meeting_place_ref=[
                                                                                     VehiclePoolingMeetingPlaceRef(
                                                                                         value='',
                                                                                         version='any',
@@ -4355,67 +4287,51 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=[
-                                                                        VehiclePoolingRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='ride_share'
-                                                                        ),
-                                                                    ],
                                                                     choice=[
                                                                         OperatorRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='noc:XRYD'
                                                                         ),
-                                                                    ],
-                                                                    service_facility_set_ref_or_facility_set_ref=[
-                                                                        ServiceFacilitySetRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='no_smoking'
-                                                                        ),
-                                                                    ],
-                                                                    single_journey_ref=[
-                                                                        SingleJourneyRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='rydt:Cust777@trans001@ride1234'
-                                                                        ),
-                                                                    ],
-                                                                    choice_2=[
-                                                                        CarPoolingServiceRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='ryde'
-                                                                        ),
-                                                                    ],
-                                                                    rolling_stock_item_ref_or_vehicle_ref=[
-                                                                        VehicleRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='db54278'
-                                                                        ),
-                                                                    ],
-                                                                    type_of_travel_document_ref=[
-                                                                        TypeOfTravelDocumentRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='mobile_application_data'
-                                                                        ),
-                                                                    ],
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='mobile_application'
                                                                         ),
-                                                                    ],
-                                                                    fulfilment_method_ref=[
                                                                         FulfilmentMethodRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='mobile_device'
+                                                                        ),
+                                                                        TypeOfTravelDocumentRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='mobile_application_data'
+                                                                        ),
+                                                                        VehiclePoolingRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='ride_share'
+                                                                        ),
+                                                                        CarPoolingServiceRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='ryde'
+                                                                        ),
+                                                                        SingleJourneyRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='rydt:Cust777@trans001@ride1234'
+                                                                        ),
+                                                                        ServiceFacilitySetRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='no_smoking'
+                                                                        ),
+                                                                        VehicleRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='db54278'
                                                                         ),
                                                                     ]
                                                                 ),
@@ -4612,67 +4528,51 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=[
-                                                                        VehiclePoolingRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='ride_share'
-                                                                        ),
-                                                                    ],
                                                                     choice=[
                                                                         OperatorRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='noc:XRYD'
                                                                         ),
-                                                                    ],
-                                                                    service_facility_set_ref_or_facility_set_ref=[
-                                                                        ServiceFacilitySetRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='no_smoking'
-                                                                        ),
-                                                                    ],
-                                                                    single_journey_ref=[
-                                                                        SingleJourneyRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='rydt:Cust777@trans001@ride1234'
-                                                                        ),
-                                                                    ],
-                                                                    choice_2=[
-                                                                        CarPoolingServiceRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='ryde'
-                                                                        ),
-                                                                    ],
-                                                                    rolling_stock_item_ref_or_vehicle_ref=[
-                                                                        VehicleRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='db54278'
-                                                                        ),
-                                                                    ],
-                                                                    type_of_travel_document_ref=[
-                                                                        TypeOfTravelDocumentRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='mobile_application_data'
-                                                                        ),
-                                                                    ],
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='mobile_application'
                                                                         ),
-                                                                    ],
-                                                                    fulfilment_method_ref=[
                                                                         FulfilmentMethodRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='mobile_device'
+                                                                        ),
+                                                                        TypeOfTravelDocumentRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='mobile_application_data'
+                                                                        ),
+                                                                        VehiclePoolingRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='ride_share'
+                                                                        ),
+                                                                        CarPoolingServiceRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='ryde'
+                                                                        ),
+                                                                        SingleJourneyRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='rydt:Cust777@trans001@ride1234'
+                                                                        ),
+                                                                        ServiceFacilitySetRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='no_smoking'
+                                                                        ),
+                                                                        VehicleRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='db54278'
                                                                         ),
                                                                     ]
                                                                 )

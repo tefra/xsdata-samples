@@ -1597,8 +1597,8 @@
                             <OperatorRef version="1.0" ref="noc:METR">137122</OperatorRef>
                             <LineRef version="1.0" ref="mb:Line_1"/>
                             <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@trip@single"/>
-                            <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
                             <DistributionChannelRef version="fxc:v1.0" ref="fxc:on_board"/>
+                            <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
                           </validityParameters>
                         </SpecificParameterAssignment>
                       </specificParameterAssignments>
@@ -1667,8 +1667,8 @@
                             <OperatorRef version="1.0" ref="noc:METR">137122</OperatorRef>
                             <LineRef version="1.0" ref="mb:Line_1"/>
                             <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@trip@single"/>
-                            <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
                             <DistributionChannelRef version="fxc:v1.0" ref="fxc:self_service_ticket_machine"/>
+                            <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
                           </validityParameters>
                         </SpecificParameterAssignment>
                       </specificParameterAssignments>

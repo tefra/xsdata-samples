@@ -4572,7 +4572,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllPublicTransportModesEnumeration.BUS,
                                                                 ],
@@ -4611,7 +4611,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            fare_zone_ref=[
+                                                            choice=[
                                                                 FareZoneRef(
                                                                     value='EXTERNAL',
                                                                     ref='frst:WoE@Bath',
@@ -6978,33 +6978,25 @@ obj = PublicationDelivery(
                                                                                         version='1.0',
                                                                                         ref='noc:FBRI'
                                                                                     ),
-                                                                                ],
-                                                                                line_ref=[
                                                                                     LineRef(
                                                                                         value='',
                                                                                         version='1.0',
                                                                                         ref='frst:WoE@Bristol@48'
                                                                                     ),
-                                                                                ],
-                                                                                type_of_fare_product_ref=[
                                                                                     TypeOfFareProductRef(
                                                                                         value='',
                                                                                         version='fxc:v1.0',
                                                                                         ref='fxc:standard_product@trip@single'
                                                                                     ),
-                                                                                ],
-                                                                                type_of_travel_document_ref=[
-                                                                                    TypeOfTravelDocumentRef(
-                                                                                        value='',
-                                                                                        version='1.0',
-                                                                                        ref='frst:paper-ticket'
-                                                                                    ),
-                                                                                ],
-                                                                                distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                     DistributionChannelRef(
                                                                                         value='',
                                                                                         version='fxc:v1.0',
                                                                                         ref='fxc:on_board'
+                                                                                    ),
+                                                                                    TypeOfTravelDocumentRef(
+                                                                                        value='',
+                                                                                        version='1.0',
+                                                                                        ref='frst:paper-ticket'
                                                                                     ),
                                                                                 ]
                                                                             ),
@@ -7136,33 +7128,25 @@ obj = PublicationDelivery(
                                                                                         version='1.0',
                                                                                         ref='noc:FBRI'
                                                                                     ),
-                                                                                ],
-                                                                                line_ref=[
                                                                                     LineRef(
                                                                                         value='',
                                                                                         version='1.0',
                                                                                         ref='frst:WoE@Bristol@48'
                                                                                     ),
-                                                                                ],
-                                                                                type_of_fare_product_ref=[
                                                                                     TypeOfFareProductRef(
                                                                                         value='',
                                                                                         version='fxc:v1.0',
                                                                                         ref='fxc:standard_product@trip@single'
                                                                                     ),
-                                                                                ],
-                                                                                type_of_travel_document_ref=[
-                                                                                    TypeOfTravelDocumentRef(
-                                                                                        value='',
-                                                                                        version='1.0',
-                                                                                        ref='frst:m-ticket'
-                                                                                    ),
-                                                                                ],
-                                                                                distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                     DistributionChannelRef(
                                                                                         value='',
                                                                                         version='fxc:v1.0',
                                                                                         ref='fxc:online'
+                                                                                    ),
+                                                                                    TypeOfTravelDocumentRef(
+                                                                                        value='',
+                                                                                        version='1.0',
+                                                                                        ref='frst:m-ticket'
                                                                                     ),
                                                                                 ]
                                                                             ),

@@ -673432,7 +673432,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],

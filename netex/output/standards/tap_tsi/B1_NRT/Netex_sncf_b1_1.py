@@ -283,7 +283,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            vehicle_modes_or_transport_modes=[
+                                                            choice=[
                                                                 [
                                                                     AllPublicTransportModesEnumeration.RAIL,
                                                                 ],
@@ -307,16 +307,14 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                                     validity_parameters=ValidityParametersRelStructure(
-                                                                        directions=[
-                                                                            RelativeDirectionEnumeration.BOTH,
-                                                                        ],
-                                                                        series_constraint_ref=[
+                                                                        choice=[
                                                                             SeriesConstraintRef(
                                                                                 value='',
                                                                                 version='1.0',
                                                                                 ref='tap:Lille+Valenciennes',
                                                                                 order=1
                                                                             ),
+                                                                            RelativeDirectionEnumeration.BOTH,
                                                                         ]
                                                                     )
                                                                 ),
@@ -426,7 +424,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            class_of_use_ref=[
+                                                            choice=[
                                                                 ClassOfUseRef(
                                                                     value='',
                                                                     version='any',

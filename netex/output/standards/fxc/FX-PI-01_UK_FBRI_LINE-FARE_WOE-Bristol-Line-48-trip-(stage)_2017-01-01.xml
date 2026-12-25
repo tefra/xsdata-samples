@@ -2285,8 +2285,8 @@ BS5 0DZ or email your details to ticketssww@firstgroup</Description>
                             <OperatorRef version="1.0" ref="noc:FBRI">First Somerset &amp; Avon Ltd nocn:136361</OperatorRef>
                             <LineRef version="1.0" ref="frst:WoE@Bristol@48"/>
                             <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@trip@single"/>
-                            <TypeOfTravelDocumentRef version="1.0" ref="frst:paper-ticket"/>
                             <DistributionChannelRef version="fxc:v1.0" ref="fxc:on_board"/>
+                            <TypeOfTravelDocumentRef version="1.0" ref="frst:paper-ticket"/>
                           </validityParameters>
                           <GeographicalIntervalRef version="1.0" ref="frst:Tariff@WoE_Distance@03_to_06"/>
                         </SpecificParameterAssignment>
@@ -2332,8 +2332,8 @@ BS5 0DZ or email your details to ticketssww@firstgroup</Description>
                             <OperatorRef version="1.0" ref="noc:FBRI">First Somerset &amp; Avon Ltd nocn:136361</OperatorRef>
                             <LineRef version="1.0" ref="frst:WoE@Bristol@48"/>
                             <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@trip@single"/>
-                            <TypeOfTravelDocumentRef version="1.0" ref="frst:m-ticket"/>
                             <DistributionChannelRef version="fxc:v1.0" ref="fxc:online"/>
+                            <TypeOfTravelDocumentRef version="1.0" ref="frst:m-ticket"/>
                           </validityParameters>
                           <GeographicalIntervalRef version="1.0" ref="frst:Tariff@WoE_Distance@06_to_09"/>
                         </SpecificParameterAssignment>

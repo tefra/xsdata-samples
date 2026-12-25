@@ -602,8 +602,6 @@ obj = PublicationDelivery(
                                                                     version='1.0',
                                                                     ref='mybus:DTA'
                                                                 ),
-                                                            ],
-                                                            group_of_lines_ref=[
                                                                 NetworkRef(
                                                                     value='',
                                                                     version='any',

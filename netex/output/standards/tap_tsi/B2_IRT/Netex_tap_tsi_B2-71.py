@@ -2929,7 +2929,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -3063,7 +3063,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -3197,7 +3197,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -3331,7 +3331,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -3465,7 +3465,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -3599,7 +3599,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -3733,7 +3733,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -3867,7 +3867,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -4001,7 +4001,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -4135,7 +4135,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -4269,7 +4269,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -4403,7 +4403,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -4537,7 +4537,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -4671,7 +4671,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -4805,7 +4805,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -4939,7 +4939,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -5073,7 +5073,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -5207,7 +5207,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -5341,7 +5341,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -5475,7 +5475,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -5609,7 +5609,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -5743,7 +5743,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -5877,7 +5877,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -6011,7 +6011,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='052'
@@ -6145,7 +6145,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -6279,7 +6279,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -6413,7 +6413,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -6547,7 +6547,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -6681,7 +6681,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -6815,7 +6815,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -6949,7 +6949,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -7083,7 +7083,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -7217,7 +7217,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -7351,7 +7351,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -7485,7 +7485,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -7619,7 +7619,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -7753,7 +7753,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -7887,7 +7887,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -8021,7 +8021,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -8155,7 +8155,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -8289,7 +8289,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -8423,7 +8423,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -8557,7 +8557,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -8691,7 +8691,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -8825,7 +8825,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -8959,7 +8959,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -9093,7 +9093,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -9227,7 +9227,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='113'
@@ -9361,7 +9361,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -9495,7 +9495,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -9629,7 +9629,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -9763,7 +9763,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -9897,7 +9897,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -10031,7 +10031,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -10165,7 +10165,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -10299,7 +10299,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -10433,7 +10433,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -10567,7 +10567,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -10701,7 +10701,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -10835,7 +10835,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -10969,7 +10969,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='116'
@@ -11103,7 +11103,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='116'
@@ -11237,7 +11237,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='116'
@@ -11371,7 +11371,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='116'
@@ -11505,7 +11505,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='116'
@@ -11639,7 +11639,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='116'
@@ -11773,7 +11773,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='116'
@@ -11907,7 +11907,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='054'
@@ -12041,7 +12041,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='054'
@@ -12175,7 +12175,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='054'
@@ -12309,7 +12309,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='054'
@@ -12443,7 +12443,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='054'
@@ -12577,7 +12577,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='054'
@@ -12711,7 +12711,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='054'
@@ -12845,7 +12845,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='055'
@@ -12979,7 +12979,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='055'
@@ -13113,7 +13113,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='055'
@@ -13247,7 +13247,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='055'
@@ -13381,7 +13381,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='055'
@@ -13515,7 +13515,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='055'
@@ -13649,7 +13649,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='055'
@@ -13783,7 +13783,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='063'
@@ -13917,7 +13917,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='063'
@@ -14051,7 +14051,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='063'
@@ -14185,7 +14185,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='063'
@@ -14319,7 +14319,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='063'
@@ -14453,7 +14453,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='063'
@@ -14587,7 +14587,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='063'
@@ -14721,7 +14721,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='101'
@@ -14855,7 +14855,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='101'
@@ -14989,7 +14989,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='101'
@@ -15123,7 +15123,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='101'
@@ -15257,7 +15257,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='101'
@@ -15391,7 +15391,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='101'
@@ -15525,7 +15525,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='101'
@@ -15659,7 +15659,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='081'
@@ -15793,7 +15793,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='081'
@@ -15927,7 +15927,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='081'
@@ -16061,7 +16061,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='081'
@@ -16195,7 +16195,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='081'
@@ -16329,7 +16329,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='081'
@@ -16463,7 +16463,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='081'
@@ -16597,7 +16597,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='117'
@@ -16731,7 +16731,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='117'
@@ -16865,7 +16865,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='117'
@@ -16999,7 +16999,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='117'
@@ -17133,7 +17133,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='117'
@@ -17267,7 +17267,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='117'
@@ -17401,7 +17401,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='117'
@@ -17535,7 +17535,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='115'
@@ -17669,7 +17669,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='115'
@@ -17803,7 +17803,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='115'
@@ -17937,7 +17937,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='115'
@@ -18071,7 +18071,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='115'
@@ -18205,7 +18205,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='115'
@@ -18339,7 +18339,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='115'
@@ -18473,7 +18473,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='114'
@@ -18607,7 +18607,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='114'
@@ -18741,7 +18741,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='114'
@@ -18875,7 +18875,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='114'
@@ -19009,7 +19009,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='114'
@@ -19143,7 +19143,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='114'
@@ -19277,7 +19277,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='114'
@@ -19411,7 +19411,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -19545,7 +19545,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -19679,7 +19679,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -19813,7 +19813,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -19947,7 +19947,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -20081,7 +20081,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -20215,7 +20215,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -20349,7 +20349,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='116'
@@ -20483,7 +20483,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='116'
@@ -20617,7 +20617,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='054'
@@ -20751,7 +20751,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='054'
@@ -20885,7 +20885,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='055'
@@ -21019,7 +21019,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='055'
@@ -21153,7 +21153,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='063'
@@ -21287,7 +21287,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='063'
@@ -21421,7 +21421,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='101'
@@ -21555,7 +21555,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='101'
@@ -21689,7 +21689,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='081'
@@ -21823,7 +21823,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='081'
@@ -21957,7 +21957,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='117'
@@ -22091,7 +22091,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='117'
@@ -22225,7 +22225,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='115'
@@ -22359,7 +22359,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='115'
@@ -22493,7 +22493,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='114'
@@ -22627,7 +22627,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='114'
@@ -22761,7 +22761,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -22895,7 +22895,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='064'
@@ -23029,7 +23029,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='037'
@@ -23163,7 +23163,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='037'
@@ -23297,7 +23297,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='037'
@@ -23431,7 +23431,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='037'
@@ -23565,7 +23565,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='037'
@@ -23699,7 +23699,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='037'
@@ -23833,7 +23833,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='037'
@@ -23967,7 +23967,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='037'
@@ -24101,7 +24101,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='067'
@@ -24235,7 +24235,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='067'
@@ -24369,7 +24369,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='067'
@@ -24503,7 +24503,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='067'
@@ -24637,7 +24637,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='067'
@@ -24771,7 +24771,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='067'
@@ -24905,7 +24905,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='067'
@@ -25039,7 +25039,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='067'
@@ -25173,7 +25173,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='067'
@@ -25307,7 +25307,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        type_of_product_category_ref=[
+                                                        choice=[
                                                             TypeOfProductCategoryRef(
                                                                 value='',
                                                                 ref='067'
@@ -28759,16 +28759,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -28804,16 +28802,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -28849,16 +28845,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -28894,16 +28888,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -28939,16 +28931,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -28984,16 +28974,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29029,16 +29017,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29074,16 +29060,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29119,16 +29103,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29164,16 +29146,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29209,16 +29189,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29254,16 +29232,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29299,16 +29275,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29344,16 +29318,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29389,16 +29361,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29434,16 +29404,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29479,16 +29447,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29524,16 +29490,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29569,16 +29533,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29614,16 +29576,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29659,16 +29619,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29704,16 +29662,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29749,16 +29705,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29794,16 +29748,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29839,16 +29791,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29884,16 +29834,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29929,16 +29877,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -29974,16 +29920,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30019,16 +29963,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30064,16 +30006,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30109,16 +30049,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30154,16 +30092,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30199,16 +30135,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30244,16 +30178,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30289,16 +30221,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30334,16 +30264,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30379,16 +30307,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30424,16 +30350,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30469,16 +30393,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30514,16 +30436,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30559,16 +30479,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30604,16 +30522,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30649,16 +30565,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30694,16 +30608,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30739,16 +30651,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30784,16 +30694,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30829,16 +30737,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30874,16 +30780,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30919,16 +30823,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -30964,16 +30866,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -31009,16 +30909,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -31054,16 +30952,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -31099,16 +30995,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -31144,16 +31038,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -31189,16 +31081,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -31234,16 +31124,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -31279,16 +31167,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -31324,16 +31210,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -31369,16 +31253,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -31414,16 +31296,14 @@ obj = PublicationDelivery(
                                         ),
                                         validity_parameters=ValidityParametersRelStructure(
                                             choice=[
-                                                OperatorRef(
-                                                    value='',
-                                                    ref='All'
-                                                ),
-                                            ],
-                                            type_of_product_category_ref=[
                                                 TypeOfProductCategoryRef(
                                                     value='',
                                                     version='any',
                                                     ref='067'
+                                                ),
+                                                OperatorRef(
+                                                    value='',
+                                                    ref='All'
                                                 ),
                                             ]
                                         )
@@ -85789,7 +85669,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],

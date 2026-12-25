@@ -2362,8 +2362,8 @@ You'll need to scan the QR when you board the bus or show the ticket to the driv
                           <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:cannot_access"/>
                           <ValidityParameterGroupingType>OR</ValidityParameterGroupingType>
                           <validityParameters>
-                            <LineRef version="1.0" ref="frst:WoE@Bath@U1">Entire route</LineRef>
                             <TypeOfProductCategoryRef version="fxc:v1.0" ref="fxc:park_and_ride">Park and Ride services</TypeOfProductCategoryRef>
+                            <LineRef version="1.0" ref="frst:WoE@Bath@U1">Entire route</LineRef>
                             <LineRef version="1.0" ref="frst:WoE@Bath@U2">Entire route</LineRef>
                             <LineRef version="1.0" ref="frst:WoE@Bath@21">Entire route</LineRef>
                             <LineRef version="1.0" ref="frst:WoE@Bath@41">Entire route</LineRef>
@@ -2374,8 +2374,8 @@ You'll need to scan the QR when you board the bus or show the ticket to the driv
                           <ValidityParameterAssignmentType>NE</ValidityParameterAssignmentType>
                           <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                           <validityParameters>
-                            <LineRef version="1.0" ref="frst:WoE@Bath@31">From Park &amp; Ride site</LineRef>
                             <TypeOfProductCategoryRef version="fxc:v1.0" ref="fxc:park_and_ride">Park and Ride services</TypeOfProductCategoryRef>
+                            <LineRef version="1.0" ref="frst:WoE@Bath@31">From Park &amp; Ride site</LineRef>
                           </validityParameters>
                         </GenericParameterAssignment>
                         <GenericParameterAssignment id="frst:Tariff@WoE_Zone@Short_hop@exclusions@Bath@section@U5@Twerton_Fork#The_Globe-1" version="1.0">
@@ -2446,9 +2446,9 @@ You'll need to scan the QR when you board the bus or show the ticket to the driv
                           <ValidityParameterAssignmentType>NE</ValidityParameterAssignmentType>
                           <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                           <validityParameters>
+                            <TypeOfProductCategoryRef version="fxc:v1.0" ref="fxc:park_and_ride">Park and Ride services</TypeOfProductCategoryRef>
                             <LineRef version="1.0" ref="frst:WoE@Bath@D3">Between Lambridge and Westwoods</LineRef>
                             <FareSectionRef version="1.0" ref="frst:WoE@Bath@Lambridge#Westwoods">Between Lambridge X31 and Westwoods</FareSectionRef>
-                            <TypeOfProductCategoryRef version="fxc:v1.0" ref="fxc:park_and_ride">Park and Ride services</TypeOfProductCategoryRef>
                           </validityParameters>
                         </GenericParameterAssignment>
                         <GenericParameterAssignment id="frst:Tariff@WoE_Zone@Short_hop@exclusions@Bath@section@X31@Lambridge#Westwoods-1" version="1.0">
@@ -2456,9 +2456,9 @@ You'll need to scan the QR when you board the bus or show the ticket to the driv
                           <ValidityParameterAssignmentType>NE</ValidityParameterAssignmentType>
                           <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
                           <validityParameters>
+                            <TypeOfProductCategoryRef version="fxc:v1.0" ref="fxc:park_and_ride">Park and Ride services</TypeOfProductCategoryRef>
                             <LineRef ref="frst:@Bath@X31">Between Lambridge X31 and Westwoods</LineRef>
                             <FareSectionRef version="1.0" ref="frst:WoE@Bath@Lambridge#Westwoods">Between Lambridge X31 and Westwoods</FareSectionRef>
-                            <TypeOfProductCategoryRef version="fxc:v1.0" ref="fxc:park_and_ride">Park and Ride services</TypeOfProductCategoryRef>
                           </validityParameters>
                         </GenericParameterAssignment>
                       </includes>
@@ -2476,8 +2476,8 @@ You'll need to scan the QR when you board the bus or show the ticket to the driv
                           <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:cannot_access"/>
                           <ValidityParameterGroupingType>OR</ValidityParameterGroupingType>
                           <validityParameters>
-                            <LineRef version="1.0" ref="frst:WoE@Bristol@A1">Entire route</LineRef>
                             <TypeOfProductCategoryRef version="fxc:v1.0" ref="fxc:park_and_ride">Park and Ride services</TypeOfProductCategoryRef>
+                            <LineRef version="1.0" ref="frst:WoE@Bristol@A1">Entire route</LineRef>
                             <LineRef version="1.0" ref="frst:WoE@Bristol@X5">Entire route</LineRef>
                             <LineRef version="1.0" ref="frst:WoE@Bristol@Y1">Entire route</LineRef>
                             <LineRef version="1.0" ref="frst:WoE@Bristol@m2">Entire route</LineRef>
@@ -10063,8 +10063,8 @@ A photocard is required for the monthly Freedom Travelpass
                           </limitations>
                           <validityParameters>
                             <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@Trip@Single"/>
-                            <TypeOfTravelDocumentRef version="1.0" ref="frst:paper-ticket"/>
                             <DistributionChannelRef version="fxc:v1.0" ref="fxc:on_board"/>
+                            <TypeOfTravelDocumentRef version="1.0" ref="frst:paper-ticket"/>
                           </validityParameters>
                           <GeographicalIntervalRef version="1.0" ref="frst:Tariff@WoE_Distance@03_to_06"/>
                         </SpecificParameterAssignment>
@@ -10111,8 +10111,8 @@ A photocard is required for the monthly Freedom Travelpass
                           <validityParameters>
                             <FareZoneRef version="1.0" ref="frst:WoE@Bristol"/>
                             <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@pass@period"/>
-                            <TypeOfTravelDocumentRef version="1.0" ref="frst:m-ticket"/>
                             <DistributionChannelRef version="fxc:v1.0" ref="fxc:online"/>
+                            <TypeOfTravelDocumentRef version="1.0" ref="frst:m-ticket"/>
                           </validityParameters>
                           <TimeIntervalRef version="1.0" ref="frst:Tariff@WoE_Zone@Pass@1day"/>
                         </SpecificParameterAssignment>
@@ -10157,8 +10157,8 @@ A photocard is required for the monthly Freedom Travelpass
                           <validityParameters>
                             <FareZoneRef version="1.0" ref="frst:WoE@West_of_England"/>
                             <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@pass@period"/>
-                            <TypeOfTravelDocumentRef version="1.0" ref="frst:m-ticket"/>
                             <DistributionChannelRef version="fxc:v1.0" ref="fxc:self_service_ticket_machine"/>
+                            <TypeOfTravelDocumentRef version="1.0" ref="frst:m-ticket"/>
                           </validityParameters>
                           <TimeIntervalRef version="1.0" ref="frst:Tariff@WoE_Zone@Pass@1year"/>
                         </SpecificParameterAssignment>
@@ -10198,8 +10198,8 @@ A photocard is required for the monthly Freedom Travelpass
                           <validityParameters>
                             <TariffZoneRef version="1.0" ref="trw:TravelwestRider@Weston_super_mare"/>
                             <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@pass@day"/>
-                            <TypeOfTravelDocumentRef version="1.0" ref="trw:smartcard"/>
                             <DistributionChannelRef version="fxc:v1.0" ref="fxc:online"/>
+                            <TypeOfTravelDocumentRef version="1.0" ref="trw:smartcard"/>
                           </validityParameters>
                           <TimeIntervalRef version="1.0" ref="frst:Tariff@WoE_Zone@Pass@1day"/>
                         </SpecificParameterAssignment>

@@ -467,7 +467,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    fare_class=[
+                                                                    choice=[
                                                                         FareClass(
                                                                             value=FareClassEnumeration.FIRST_CLASS
                                                                         ),
@@ -724,7 +724,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    fare_class=[
+                                                                    choice=[
                                                                         FareClass(
                                                                             value=FareClassEnumeration.FIRST_CLASS
                                                                         ),
@@ -825,7 +825,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    fare_class=[
+                                                                    choice=[
                                                                         FareClass(
                                                                             value=FareClassEnumeration.FIRST_CLASS
                                                                         ),
@@ -926,7 +926,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    fare_class=[
+                                                                    choice=[
                                                                         FareClass(
                                                                             value=FareClassEnumeration.FIRST_CLASS
                                                                         ),
@@ -1027,7 +1027,7 @@ obj = PublicationDelivery(
                                                                     ]
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    fare_class=[
+                                                                    choice=[
                                                                         FareClass(
                                                                             value=FareClassEnumeration.FIRST_CLASS
                                                                         ),
@@ -1118,7 +1118,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],
@@ -1162,7 +1162,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        vehicle_modes_or_transport_modes=[
+                                                        choice=[
                                                             [
                                                                 AllPublicTransportModesEnumeration.RAIL,
                                                             ],

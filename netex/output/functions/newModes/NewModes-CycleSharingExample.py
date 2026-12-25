@@ -2586,14 +2586,12 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            tariff_zone_ref=[
+                                                            choice=[
                                                                 TariffZoneRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='all_metropolis'
                                                                 ),
-                                                            ],
-                                                            choice_2=[
                                                                 VehicleSharingServiceRef(
                                                                     value='',
                                                                     version='any',
@@ -3309,7 +3307,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        choice_2=[
+                                                        choice=[
                                                             OnlineServiceRef(
                                                                 value='',
                                                                 version='any',
@@ -3470,14 +3468,12 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
-                                                            tariff_zone_ref=[
+                                                            choice=[
                                                                 TariffZoneRef(
                                                                     value='',
                                                                     version='any',
                                                                     ref='all_metropolis'
                                                                 ),
-                                                            ],
-                                                            choice_2=[
                                                                 VehicleSharingServiceRef(
                                                                     value='',
                                                                     version='any',
@@ -3741,7 +3737,7 @@ obj = PublicationDelivery(
                                                         ]
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
-                                                        choice_2=[
+                                                        choice=[
                                                             OnlineServiceRef(
                                                                 value='',
                                                                 version='any',
@@ -4675,7 +4671,7 @@ obj = PublicationDelivery(
                                                                                             ref='metrobike_online@membership'
                                                                                         ),
                                                                                         validity_parameters=ValidityParametersRelStructure(
-                                                                                            choice_2=[
+                                                                                            choice=[
                                                                                                 VehicleSharingServiceRef(
                                                                                                     value='',
                                                                                                     version='any',
@@ -4768,56 +4764,46 @@ obj = PublicationDelivery(
                                                                                             ref='metrobike@day_pass-SOP@mobileApp'
                                                                                         ),
                                                                                         validity_parameters=ValidityParametersRelStructure(
-                                                                                            mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=[
-                                                                                                VehicleSharingRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='cycle_share'
-                                                                                                ),
-                                                                                            ],
                                                                                             choice=[
                                                                                                 OperatorRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='noc:MBIKE'
                                                                                                 ),
+                                                                                                VehicleSharingServiceRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='metrobike'
+                                                                                                ),
                                                                                                 OnlineServiceOperatorRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='floggit'
                                                                                                 ),
-                                                                                            ],
-                                                                                            choice_2=[
-                                                                                                VehicleSharingServiceRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='metrobike'
-                                                                                                ),
-                                                                                                VehicleSharingServiceRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='metrobike'
-                                                                                                ),
-                                                                                            ],
-                                                                                            type_of_travel_document_ref=[
-                                                                                                TypeOfTravelDocumentRef(
-                                                                                                    value='',
-                                                                                                    version='any',
-                                                                                                    ref='mobile_application_data'
-                                                                                                ),
-                                                                                            ],
-                                                                                            distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                                                 DistributionChannelRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='mobile_application'
                                                                                                 ),
-                                                                                            ],
-                                                                                            fulfilment_method_ref=[
                                                                                                 FulfilmentMethodRef(
                                                                                                     value='',
                                                                                                     version='any',
                                                                                                     ref='mobile_device'
+                                                                                                ),
+                                                                                                TypeOfTravelDocumentRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='mobile_application_data'
+                                                                                                ),
+                                                                                                VehicleSharingRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='cycle_share'
+                                                                                                ),
+                                                                                                VehicleSharingServiceRef(
+                                                                                                    value='',
+                                                                                                    version='any',
+                                                                                                    ref='metrobike'
                                                                                                 ),
                                                                                             ]
                                                                                         ),
@@ -4966,32 +4952,71 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=[
-                                                                                    VehicleSharingRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='cycle_share'
-                                                                                    ),
-                                                                                ],
                                                                                 choice=[
                                                                                     OperatorRef(
                                                                                         value='',
                                                                                         version='any',
                                                                                         ref='noc:MBIKE'
                                                                                     ),
-                                                                                ],
-                                                                                tariff_zone_ref=[
+                                                                                    VehicleSharingServiceRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='metrobike'
+                                                                                    ),
                                                                                     TariffZoneRef(
                                                                                         value='',
                                                                                         version='any',
                                                                                         ref='all_metropolis'
                                                                                     ),
-                                                                                ],
-                                                                                choice_1=[
                                                                                     MonitoredVehicleSharingParkingBayRef(
                                                                                         value='',
                                                                                         version='any',
                                                                                         ref='bike_station_alpha_A1@02'
+                                                                                    ),
+                                                                                    DistributionChannelRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='ticket_machine'
+                                                                                    ),
+                                                                                    FulfilmentMethodRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='collect_from_machine'
+                                                                                    ),
+                                                                                    TypeOfTravelDocumentRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='printed_ticket'
+                                                                                    ),
+                                                                                    VehicleSharingRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='cycle_share'
+                                                                                    ),
+                                                                                    SimpleVehicleTypeRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='electric_cycle'
+                                                                                    ),
+                                                                                    VehicleModelRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='electric_boneshaker'
+                                                                                    ),
+                                                                                    CycleModelProfileRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='boneKitB'
+                                                                                    ),
+                                                                                    VehicleSharingServiceRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='metrobike'
+                                                                                    ),
+                                                                                    VehicleRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='C01'
                                                                                     ),
                                                                                     VehicleSharingParkingAreaRef(
                                                                                         value='',
@@ -5002,67 +5027,6 @@ obj = PublicationDelivery(
                                                                                         value='',
                                                                                         version='any',
                                                                                         ref='bike_station_alpha_A1@10'
-                                                                                    ),
-                                                                                ],
-                                                                                transport_type_ref_or_vehicle_type_ref_or_train_ref=[
-                                                                                    SimpleVehicleTypeRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='electric_cycle'
-                                                                                    ),
-                                                                                ],
-                                                                                vehicle_model_ref=[
-                                                                                    VehicleModelRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='electric_boneshaker'
-                                                                                    ),
-                                                                                ],
-                                                                                vehicle_model_profile_ref=[
-                                                                                    CycleModelProfileRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='boneKitB'
-                                                                                    ),
-                                                                                ],
-                                                                                choice_2=[
-                                                                                    VehicleSharingServiceRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='metrobike'
-                                                                                    ),
-                                                                                    VehicleSharingServiceRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='metrobike'
-                                                                                    ),
-                                                                                ],
-                                                                                rolling_stock_item_ref_or_vehicle_ref=[
-                                                                                    VehicleRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='C01'
-                                                                                    ),
-                                                                                ],
-                                                                                type_of_travel_document_ref=[
-                                                                                    TypeOfTravelDocumentRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='printed_ticket'
-                                                                                    ),
-                                                                                ],
-                                                                                distribution_channel_ref_or_group_of_distribution_channels_ref=[
-                                                                                    DistributionChannelRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='ticket_machine'
-                                                                                    ),
-                                                                                ],
-                                                                                fulfilment_method_ref=[
-                                                                                    FulfilmentMethodRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='collect_from_machine'
                                                                                     ),
                                                                                 ]
                                                                             ),
@@ -5236,28 +5200,57 @@ obj = PublicationDelivery(
                                                                                 ref='metrobike@single_session-SOP@p-ticket'
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=[
-                                                                                    VehicleSharingRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='cycle_share'
-                                                                                    ),
-                                                                                ],
                                                                                 choice=[
                                                                                     OperatorRef(
                                                                                         value='',
                                                                                         version='any',
                                                                                         ref='noc:MBIKE'
                                                                                     ),
-                                                                                ],
-                                                                                tariff_zone_ref=[
+                                                                                    VehicleSharingServiceRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='metrobike'
+                                                                                    ),
                                                                                     TariffZoneRef(
                                                                                         value='',
                                                                                         version='any',
                                                                                         ref='all_metropolis'
                                                                                     ),
-                                                                                ],
-                                                                                choice_1=[
+                                                                                    DistributionChannelRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='online'
+                                                                                    ),
+                                                                                    VehicleSharingRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='cycle_share'
+                                                                                    ),
+                                                                                    SimpleVehicleTypeRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='electric_cycle'
+                                                                                    ),
+                                                                                    VehicleModelRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='electric_boneshaker'
+                                                                                    ),
+                                                                                    CycleModelProfileRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='boneKitB'
+                                                                                    ),
+                                                                                    VehicleSharingServiceRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='metrobike'
+                                                                                    ),
+                                                                                    VehicleRef(
+                                                                                        value='',
+                                                                                        version='any',
+                                                                                        ref='C01'
+                                                                                    ),
                                                                                     VehicleSharingParkingAreaRef(
                                                                                         value='',
                                                                                         version='any',
@@ -5267,53 +5260,6 @@ obj = PublicationDelivery(
                                                                                         value='',
                                                                                         version='any',
                                                                                         ref='bike_station_beta_B1@04'
-                                                                                    ),
-                                                                                ],
-                                                                                transport_type_ref_or_vehicle_type_ref_or_train_ref=[
-                                                                                    SimpleVehicleTypeRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='electric_cycle'
-                                                                                    ),
-                                                                                ],
-                                                                                vehicle_model_ref=[
-                                                                                    VehicleModelRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='electric_boneshaker'
-                                                                                    ),
-                                                                                ],
-                                                                                vehicle_model_profile_ref=[
-                                                                                    CycleModelProfileRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='boneKitB'
-                                                                                    ),
-                                                                                ],
-                                                                                choice_2=[
-                                                                                    VehicleSharingServiceRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='metrobike'
-                                                                                    ),
-                                                                                    VehicleSharingServiceRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='metrobike'
-                                                                                    ),
-                                                                                ],
-                                                                                rolling_stock_item_ref_or_vehicle_ref=[
-                                                                                    VehicleRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='C01'
-                                                                                    ),
-                                                                                ],
-                                                                                distribution_channel_ref_or_group_of_distribution_channels_ref=[
-                                                                                    DistributionChannelRef(
-                                                                                        value='',
-                                                                                        version='any',
-                                                                                        ref='online'
                                                                                     ),
                                                                                 ]
                                                                             ),
@@ -5465,46 +5411,36 @@ obj = PublicationDelivery(
                                                                 id='mbt:Good@Cust444@005-1',
                                                                 version='any',
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=[
-                                                                        VehicleSharingRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='cycle_share'
-                                                                        ),
-                                                                    ],
                                                                     choice=[
                                                                         OperatorRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='noc:MBIKE'
                                                                         ),
-                                                                    ],
-                                                                    choice_2=[
-                                                                        VehicleSharingServiceRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='metrobike'
-                                                                        ),
-                                                                    ],
-                                                                    type_of_travel_document_ref=[
-                                                                        TypeOfTravelDocumentRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='mobile_application_data'
-                                                                        ),
-                                                                    ],
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='mobile_application'
                                                                         ),
-                                                                    ],
-                                                                    fulfilment_method_ref=[
                                                                         FulfilmentMethodRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='mobile_device'
+                                                                        ),
+                                                                        TypeOfTravelDocumentRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='mobile_application_data'
+                                                                        ),
+                                                                        VehicleSharingRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='cycle_share'
+                                                                        ),
+                                                                        VehicleSharingServiceRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='metrobike'
                                                                         ),
                                                                     ]
                                                                 )
@@ -5626,7 +5562,7 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                choice_1=[
+                                                                                choice=[
                                                                                     MonitoredVehicleSharingParkingBayRef(
                                                                                         value='',
                                                                                         version='any',
@@ -5655,7 +5591,7 @@ obj = PublicationDelivery(
                                                                                 ]
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
-                                                                                choice_1=[
+                                                                                choice=[
                                                                                     MonitoredVehicleSharingParkingBayRef(
                                                                                         value='',
                                                                                         version='any',
@@ -5675,46 +5611,36 @@ obj = PublicationDelivery(
                                                                 id='mbt:Anon001@027-1',
                                                                 version='any',
                                                                 validity_parameters=ValidityParametersRelStructure(
-                                                                    mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref=[
-                                                                        VehicleSharingRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='cycle_share'
-                                                                        ),
-                                                                    ],
                                                                     choice=[
                                                                         OperatorRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='noc:MBIKE'
                                                                         ),
-                                                                    ],
-                                                                    choice_2=[
-                                                                        VehicleSharingServiceRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='metrobike'
-                                                                        ),
-                                                                    ],
-                                                                    type_of_travel_document_ref=[
-                                                                        TypeOfTravelDocumentRef(
-                                                                            value='',
-                                                                            version='any',
-                                                                            ref='mobile_application_data'
-                                                                        ),
-                                                                    ],
-                                                                    distribution_channel_ref_or_group_of_distribution_channels_ref=[
                                                                         DistributionChannelRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='mobile_application'
                                                                         ),
-                                                                    ],
-                                                                    fulfilment_method_ref=[
                                                                         FulfilmentMethodRef(
                                                                             value='',
                                                                             version='any',
                                                                             ref='mobile_device'
+                                                                        ),
+                                                                        TypeOfTravelDocumentRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='mobile_application_data'
+                                                                        ),
+                                                                        VehicleSharingRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='cycle_share'
+                                                                        ),
+                                                                        VehicleSharingServiceRef(
+                                                                            value='',
+                                                                            version='any',
+                                                                            ref='metrobike'
                                                                         ),
                                                                     ]
                                                                 )
