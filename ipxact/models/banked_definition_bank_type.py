@@ -100,7 +100,7 @@ class BankedDefinitionBankType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    bank: list[BankedDefinitionBankType.Bank] = field(
+    bank: list[BankedDefinitionBankTypeBank] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -172,13 +172,17 @@ class BankedDefinitionBankType:
             }
         )
 
-    @dataclass(kw_only=True)
-    class Bank:
-        vendor_extensions: VendorExtensions | None = field(
-            default=None,
-            metadata={
-                "name": "vendorExtensions",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
-        )
+
+@dataclass(kw_only=True)
+class BankedDefinitionBankTypeBank(BankedDefinitionBankType):
+    class Meta:
+        global_type = False
+
+    vendor_extensions: VendorExtensions | None = field(
+        default=None,
+        metadata={
+            "name": "vendorExtensions",
+            "type": "Element",
+            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+        },
+    )
