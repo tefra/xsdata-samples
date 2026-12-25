@@ -80,9 +80,7 @@ class PropertiesWithSchedulePropertyType(AbstractAixmpropertyType):
         | AltimeterSourceStatus
         | AirportHeliportResponsibilityOrganisation
         | AirportHeliportAvailability
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -222,5 +220,5 @@ class PropertiesWithSchedulePropertyType(AbstractAixmpropertyType):
                     "namespace": "http://www.aixm.aero/schema/5.1.1",
                 },
             ),
-        },
+        }
     )

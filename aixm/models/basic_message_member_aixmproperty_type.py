@@ -289,9 +289,7 @@ class BasicMessageMemberAixmpropertyType(AbstractFeatureMemberType):
         | AirportHeliportCollocation
         | AirportHeliport
         | AerialRefuelling
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -921,7 +919,7 @@ class BasicMessageMemberAixmpropertyType(AbstractFeatureMemberType):
                     "namespace": "http://www.aixm.aero/schema/5.1.1",
                 },
             ),
-        },
+        }
     )
     type_value: TypeType = field(
         init=False,

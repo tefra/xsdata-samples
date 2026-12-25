@@ -81,9 +81,7 @@ class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
         FareScheduledStopPointRef
         | ScheduledStopPointRef
         | ScheduledStopPointView
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -103,7 +101,7 @@ class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     onward_timing_link_view: OnwardTimingLinkView | None = field(
         default=None,

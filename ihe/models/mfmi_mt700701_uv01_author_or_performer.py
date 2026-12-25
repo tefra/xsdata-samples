@@ -93,7 +93,6 @@ class MfmiMt700701Uv01AuthorOrPerformer:
     assigned_device_or_assigned_person: (
         CoctMt090300Uv01AssignedDevice | CoctMt090100Uv01AssignedPerson | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -110,7 +109,7 @@ class MfmiMt700701Uv01AuthorOrPerformer:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

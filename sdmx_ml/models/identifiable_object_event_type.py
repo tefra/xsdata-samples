@@ -23,9 +23,7 @@ class IdentifiableObjectEventType:
         EmptyType
         | IdentifiableObjectEventType.Urn
         | IdentifiableObjectEventType.Id
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -45,7 +43,7 @@ class IdentifiableObjectEventType:
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/registry",
                 },
             ),
-        },
+        }
     )
 
     @dataclass(frozen=True, kw_only=True)

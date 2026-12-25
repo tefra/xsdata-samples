@@ -14,8 +14,7 @@ class ZoneInSeriesVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "ZoneInSeries_VersionedChildStructure"
 
-    tariff_zone_ref_dummy: FareZoneRef | TariffZoneRef | None = field(
-        default=None,
+    tariff_zone_ref_dummy: FareZoneRef | TariffZoneRef = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -30,7 +29,7 @@ class ZoneInSeriesVersionedChildStructure(VersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     interchange_allowed: bool | None = field(
         default=None,

@@ -18,8 +18,7 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class TransformationType(AbstractGeneralTransformationType):
-    uses_method_or_method: UsesMethod | Method | None = field(
-        default=None,
+    uses_method_or_method: UsesMethod | Method = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -34,7 +33,7 @@ class TransformationType(AbstractGeneralTransformationType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
     includes_value_or_uses_value_or_parameter_value: list[
         IncludesValue | UsesValue | ParameterValue2

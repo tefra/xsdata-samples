@@ -104,9 +104,7 @@ class PassingTimeVersionedChildStructure(VersionedChildStructure):
         | StopPointInJourneyPatternRef
         | TimingPointInJourneyPatternRef
         | PointInJourneyPatternRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -136,5 +134,5 @@ class PassingTimeVersionedChildStructure(VersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )

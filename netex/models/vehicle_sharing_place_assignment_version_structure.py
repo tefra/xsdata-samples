@@ -35,9 +35,7 @@ class VehicleSharingPlaceAssignmentVersionStructure(
         | ChauffeuredVehicleServiceRef
         | TaxiServiceRef
         | CarPoolingServiceRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -67,7 +65,7 @@ class VehicleSharingPlaceAssignmentVersionStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     vehicle_sharing_parking_area_ref: VehicleSharingParkingAreaRef = field(
         metadata={

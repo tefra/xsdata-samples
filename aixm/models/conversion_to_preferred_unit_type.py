@@ -35,8 +35,7 @@ class ConversionToPreferredUnitType(UnitOfMeasureType):
     numerator and denominator parameters.
     """
 
-    factor_or_formula: float | FormulaType | None = field(
-        default=None,
+    factor_or_formula: float | FormulaType = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -51,5 +50,5 @@ class ConversionToPreferredUnitType(UnitOfMeasureType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )

@@ -32,9 +32,7 @@ class ErrorConditionStructure:
         | UnknownExtensionsError
         | AllowedResourceUsageExceededError
         | OtherError
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -89,7 +87,7 @@ class ErrorConditionStructure:
                     "namespace": "http://www.siri.org.uk/siri",
                 },
             ),
-        },
+        }
     )
     description: NaturalLanguageStringStructure | None = field(
         default=None,

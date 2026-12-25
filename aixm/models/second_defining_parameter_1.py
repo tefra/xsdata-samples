@@ -15,9 +15,8 @@ class SecondDefiningParameter1:
         namespace = "http://www.opengis.net/gml/3.2"
 
     inverse_flattening_or_semi_minor_axis_or_is_sphere: (
-        MeasureType | LengthType | bool | None
+        MeasureType | LengthType | bool
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -35,5 +34,5 @@ class SecondDefiningParameter1:
                     "empty_value": "true",
                 },
             ),
-        },
+        }
     )

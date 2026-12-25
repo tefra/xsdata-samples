@@ -14,8 +14,7 @@ class RentalAvailabilityVersionStructure(LogEntryVersionStructure):
     class Meta:
         name = "RentalAvailability_VersionStructure"
 
-    parking_ref: RechargingStationRef | ParkingRef | None = field(
-        default=None,
+    parking_ref: RechargingStationRef | ParkingRef = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -30,7 +29,7 @@ class RentalAvailabilityVersionStructure(LogEntryVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     is_operational: bool | None = field(
         default=None,

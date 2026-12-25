@@ -68,7 +68,6 @@ class CoctMt080000UvSpecimen:
         | CoctMt080000UvPerson
         | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -93,7 +92,7 @@ class CoctMt080000UvSpecimen:
                     "namespace": "urn:hl7-org:v3",
                 },
             ),
-        },
+        }
     )
     choice_1: (
         CoctMt080000UvNatural

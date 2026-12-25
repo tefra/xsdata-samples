@@ -21,5 +21,6 @@ class SubscriptionRequestStructure(AbstractSubscriptionRequestStructure):
             "name": "DataObjectSubscriptionRequest",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
+            "min_occurs": 1,
         },
     )

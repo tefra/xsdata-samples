@@ -47,7 +47,6 @@ class CoctMt530000UvConsumable:
     administerable_material_or_medication: (
         CoctMt530000UvAdministerableMaterial | CoctMt230100UvMedication | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -64,7 +63,7 @@ class CoctMt530000UvConsumable:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

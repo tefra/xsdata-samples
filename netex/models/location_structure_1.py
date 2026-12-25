@@ -40,6 +40,7 @@ class LocationStructure1:
                     "namespace": "http://www.siri.org.uk/siri",
                 },
             ),
+            "min_occurs": 1,
             "max_occurs": 2,
         },
     )

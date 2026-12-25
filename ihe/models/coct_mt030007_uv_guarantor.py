@@ -109,7 +109,6 @@ class CoctMt030007UvGuarantor:
     guarantor_person_or_guarantor_organization: (
         CoctMt030202Uv01Person | CoctMt150002Uv01Organization | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -126,7 +125,7 @@ class CoctMt030007UvGuarantor:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

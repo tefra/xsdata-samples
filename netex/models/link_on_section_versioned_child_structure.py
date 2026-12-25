@@ -69,9 +69,7 @@ class LinkOnSectionVersionedChildStructure(
         | PathLink
         | SitePathLink
         | OffSitePathLink
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -206,7 +204,7 @@ class LinkOnSectionVersionedChildStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     reverse: bool | None = field(
         default=None,

@@ -12,9 +12,8 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 @dataclass(kw_only=True)
 class LocatableSpotRangeRefStructure:
     locatable_spot_ref: (
-        LuggageSpotRef | PassengerVehicleSpotRef | PassengerSpotRef | None
+        LuggageSpotRef | PassengerVehicleSpotRef | PassengerSpotRef
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -34,5 +33,5 @@ class LocatableSpotRangeRefStructure:
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )

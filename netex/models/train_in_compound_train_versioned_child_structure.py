@@ -46,9 +46,7 @@ class TrainInCompoundTrainVersionedChildStructure(VersionedChildStructure):
         | PoweredTrain
         | Train
         | TrainElementTypeDummy
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -88,7 +86,7 @@ class TrainInCompoundTrainVersionedChildStructure(VersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     label: MultilingualString | None = field(
         default=None,

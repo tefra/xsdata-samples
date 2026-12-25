@@ -4845,6 +4845,7 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "min_occurs": 1,
         },
     )
 
@@ -4945,6 +4946,7 @@ class FramesRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "min_occurs": 1,
         },
     )
 
@@ -8511,5 +8513,6 @@ class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "min_occurs": 1,
         },
     )

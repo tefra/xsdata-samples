@@ -19,9 +19,7 @@ class PathLinkEndStructure:
         | PathJunctionRef
         | SitePathJunctionRef
         | GenericPathJunctionRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -51,5 +49,5 @@ class PathLinkEndStructure:
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )

@@ -41,9 +41,7 @@ class TimingPointInJourneyPatternVersionedChildStructure(
         | ParkingPointRef
         | ReliefPointRef
         | TimingPointRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -83,7 +81,7 @@ class TimingPointInJourneyPatternVersionedChildStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     onward_timing_link_ref: TimingLinkRefStructure | None = field(
         default=None,

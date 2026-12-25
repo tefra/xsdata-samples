@@ -66,9 +66,7 @@ class TrainComponentVersionStructure(DataManagedObjectStructure):
         | TractiveElementTypeRef
         | TrainElementRef
         | TrainElement
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -93,7 +91,7 @@ class TrainComponentVersionStructure(DataManagedObjectStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     operational_orientation: VehicleOrientationEnumeration | None = field(
         default=None,

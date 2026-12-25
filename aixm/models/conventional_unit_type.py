@@ -15,9 +15,8 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 @dataclass(kw_only=True)
 class ConventionalUnitType(UnitDefinitionType):
     conversion_to_preferred_unit_or_rough_conversion_to_preferred_unit: (
-        ConversionToPreferredUnit | RoughConversionToPreferredUnit | None
+        ConversionToPreferredUnit | RoughConversionToPreferredUnit
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -32,7 +31,7 @@ class ConventionalUnitType(UnitDefinitionType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
     derivation_unit_term: list[DerivationUnitTerm] = field(
         default_factory=list,

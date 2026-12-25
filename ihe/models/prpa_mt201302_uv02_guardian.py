@@ -119,7 +119,6 @@ class PrpaMt201302Uv02Guardian:
     guardian_person_or_guardian_organization: (
         CoctMt030207UvPerson | CoctMt150007UvOrganization | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -136,7 +135,7 @@ class PrpaMt201302Uv02Guardian:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

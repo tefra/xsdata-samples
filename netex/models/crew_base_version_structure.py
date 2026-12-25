@@ -19,9 +19,8 @@ class CrewBaseVersionStructure(GroupOfEntitiesVersionStructure):
         name = "CrewBase_VersionStructure"
 
     parking_point_ref_or_relief_point_ref: (
-        GaragePointRef | ParkingPointRef | ReliefPointRef | None
+        GaragePointRef | ParkingPointRef | ReliefPointRef
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -41,7 +40,7 @@ class CrewBaseVersionStructure(GroupOfEntitiesVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     garages: GarageRefsRelStructure | None = field(
         default=None,

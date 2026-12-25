@@ -32,9 +32,7 @@ class VehicleAccessCredentialsAssignmentVersionStructure(
         | ChauffeuredVehicleServiceRef
         | TaxiServiceRef
         | CarPoolingServiceRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -64,7 +62,7 @@ class VehicleAccessCredentialsAssignmentVersionStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     rolling_stock_item_ref_or_vehicle_ref: (
         TrailingRollingStockItemRef

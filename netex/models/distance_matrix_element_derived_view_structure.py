@@ -16,9 +16,8 @@ class DistanceMatrixElementDerivedViewStructure(DerivedViewStructure):
         name = "DistanceMatrixElement_DerivedViewStructure"
 
     start_stop_point_ref_or_start_tariff_zone_ref: (
-        ScheduledStopPointRefStructure | TariffZoneRefStructure | None
+        ScheduledStopPointRefStructure | TariffZoneRefStructure
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -33,7 +32,7 @@ class DistanceMatrixElementDerivedViewStructure(DerivedViewStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     start_name: MultilingualString | None = field(
         default=None,
@@ -44,9 +43,8 @@ class DistanceMatrixElementDerivedViewStructure(DerivedViewStructure):
         },
     )
     end_stop_point_ref_or_end_tariff_zone_ref: (
-        ScheduledStopPointRefStructure | TariffZoneRefStructure | None
+        ScheduledStopPointRefStructure | TariffZoneRefStructure
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -61,7 +59,7 @@ class DistanceMatrixElementDerivedViewStructure(DerivedViewStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     end_name: MultilingualString | None = field(
         default=None,

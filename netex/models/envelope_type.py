@@ -36,6 +36,7 @@ class EnvelopeType:
                     "max_occurs": 2,
                 },
             ),
+            "min_occurs": 2,
             "max_occurs": 2,
         },
     )

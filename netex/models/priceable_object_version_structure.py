@@ -632,6 +632,7 @@ class FarePricesRelStructure(StrictContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "min_occurs": 1,
         },
     )
 
@@ -678,6 +679,7 @@ class FareTablesRelStructure(StrictContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "min_occurs": 1,
         },
     )
 
@@ -1064,6 +1066,7 @@ class PriceGroupsRelStructure(StrictContainmentAggregationStructure):
                         "namespace": "http://www.netex.org.uk/netex",
                     },
                 ),
+                "min_occurs": 1,
             },
         )
     )
@@ -1179,9 +1182,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
         | GeographicalUnitPrice
         | SeriesConstraintPrice
         | PriceGroupRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -1371,7 +1372,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     choice_1: Sequence[
         CustomerPurchasePackageElementRef
@@ -2946,6 +2947,7 @@ class CellsRelStructure(StrictContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

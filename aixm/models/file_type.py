@@ -18,25 +18,24 @@ class FileType:
             "namespace": "http://www.opengis.net/gml/3.2",
         }
     )
-    file_name_or_file_reference: (
-        FileType.FileName | FileType.FileReference | None
-    ) = field(
-        default=None,
-        metadata={
-            "type": "Elements",
-            "choices": (
-                {
-                    "name": "fileName",
-                    "type": ForwardRef("FileType.FileName"),
-                    "namespace": "http://www.opengis.net/gml/3.2",
-                },
-                {
-                    "name": "fileReference",
-                    "type": ForwardRef("FileType.FileReference"),
-                    "namespace": "http://www.opengis.net/gml/3.2",
-                },
-            ),
-        },
+    file_name_or_file_reference: FileType.FileName | FileType.FileReference = (
+        field(
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "fileName",
+                        "type": ForwardRef("FileType.FileName"),
+                        "namespace": "http://www.opengis.net/gml/3.2",
+                    },
+                    {
+                        "name": "fileReference",
+                        "type": ForwardRef("FileType.FileReference"),
+                        "namespace": "http://www.opengis.net/gml/3.2",
+                    },
+                ),
+            }
+        )
     )
     file_structure: CodeType = field(
         metadata={

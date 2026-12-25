@@ -10,13 +10,10 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class CapabilitiesResponseStructure(ProducerResponseStructure):
-    data_object_capabilities_response: (
-        DataObjectCapabilitiesResponse | None
-    ) = field(
-        default=None,
+    data_object_capabilities_response: DataObjectCapabilitiesResponse = field(
         metadata={
             "name": "DataObjectCapabilitiesResponse",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
-        },
+        }
     )

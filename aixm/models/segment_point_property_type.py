@@ -18,7 +18,6 @@ class SegmentPointPropertyType(AbstractAixmpropertyType):
         | AerialRefuellingPoint
         | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -38,5 +37,5 @@ class SegmentPointPropertyType(AbstractAixmpropertyType):
                     "namespace": "http://www.aixm.aero/schema/5.1.1",
                 },
             ),
-        },
+        }
     )

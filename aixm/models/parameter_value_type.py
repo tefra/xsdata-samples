@@ -30,9 +30,7 @@ class ParameterValueType(AbstractGeneralParameterValueType):
         | ValueList
         | IntegerValueList
         | ValueFile
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -77,12 +75,11 @@ class ParameterValueType(AbstractGeneralParameterValueType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
     value_of_parameter_or_operation_parameter: (
-        ValueOfParameter | OperationParameter2 | None
+        ValueOfParameter | OperationParameter2
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -97,5 +94,5 @@ class ParameterValueType(AbstractGeneralParameterValueType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )

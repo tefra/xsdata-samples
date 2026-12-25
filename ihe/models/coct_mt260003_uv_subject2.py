@@ -81,7 +81,6 @@ class CoctMt260003UvSubject2:
     other_medication_or_other_supply: (
         CoctMt260003UvOtherMedication | CoctMt260003UvOtherSupply | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -98,7 +97,7 @@ class CoctMt260003UvSubject2:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

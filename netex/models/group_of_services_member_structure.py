@@ -50,9 +50,7 @@ class GroupOfServicesMemberStructure(
         | TrainNumberRef
         | JourneyDesignator
         | ServiceDesignator
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -117,7 +115,7 @@ class GroupOfServicesMemberStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     notice_assignments: NoticeAssignmentViewsRelStructure | None = field(
         default=None,

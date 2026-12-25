@@ -26,9 +26,7 @@ class MovingObjectStatusType(AbstractTimeSliceType):
         | LocationReference
         | PriorityLocation
         | Location
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -63,7 +61,7 @@ class MovingObjectStatusType(AbstractTimeSliceType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
     speed: MeasureType | None = field(
         default=None,

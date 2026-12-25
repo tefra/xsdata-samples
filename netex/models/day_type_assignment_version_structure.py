@@ -31,13 +31,8 @@ class DayTypeAssignmentVersionStructure(AssignmentVersionStructure):
         },
     )
     choice: (
-        UicOperatingPeriodRef
-        | OperatingPeriodRef
-        | OperatingDayRef
-        | XmlDate
-        | None
+        UicOperatingPeriodRef | OperatingPeriodRef | OperatingDayRef | XmlDate
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -62,10 +57,9 @@ class DayTypeAssignmentVersionStructure(AssignmentVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
-    day_type_ref: FareDayTypeRef | DayTypeRef | None = field(
-        default=None,
+    day_type_ref: FareDayTypeRef | DayTypeRef = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -80,7 +74,7 @@ class DayTypeAssignmentVersionStructure(AssignmentVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     timeband_ref: Sequence[TimebandRef] = field(
         default_factory=list,

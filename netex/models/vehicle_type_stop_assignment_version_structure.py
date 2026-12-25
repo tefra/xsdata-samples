@@ -68,9 +68,7 @@ class VehicleTypeStopAssignmentVersionStructure(
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -110,5 +108,5 @@ class VehicleTypeStopAssignmentVersionStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )

@@ -116,7 +116,6 @@ class PrpaMt201303Uv02PersonalRelationship:
     relationship_holder1_or_relationship_holder2: (
         CoctMt030007UvPerson | CoctMt030007UvNonPersonLivingSubject | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -133,7 +132,7 @@ class PrpaMt201303Uv02PersonalRelationship:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

@@ -18,25 +18,24 @@ class FixedValueMapType(AnnotableType):
     :ivar value: The fixed value for the component.
     """
 
-    source_or_target: (
-        FixedValueMapType.Source | FixedValueMapType.Target | None
-    ) = field(
-        default=None,
-        metadata={
-            "type": "Elements",
-            "choices": (
-                {
-                    "name": "Source",
-                    "type": ForwardRef("FixedValueMapType.Source"),
-                    "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-                },
-                {
-                    "name": "Target",
-                    "type": ForwardRef("FixedValueMapType.Target"),
-                    "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-                },
-            ),
-        },
+    source_or_target: FixedValueMapType.Source | FixedValueMapType.Target = (
+        field(
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "Source",
+                        "type": ForwardRef("FixedValueMapType.Source"),
+                        "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+                    },
+                    {
+                        "name": "Target",
+                        "type": ForwardRef("FixedValueMapType.Target"),
+                        "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+                    },
+                ),
+            }
+        )
     )
     value: tuple[str, ...] = field(
         default_factory=tuple,

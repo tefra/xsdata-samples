@@ -17,7 +17,6 @@ class CurvePropertyType2(AbstractAixmpropertyType):
         name = "CurvePropertyType"
 
     elevated_curve_or_curve: ElevatedCurve | Curve2 | None = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -32,5 +31,5 @@ class CurvePropertyType2(AbstractAixmpropertyType):
                     "namespace": "http://www.aixm.aero/schema/5.1.1",
                 },
             ),
-        },
+        }
     )

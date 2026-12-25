@@ -23,8 +23,7 @@ class VehicleQuayAlignmentVersionStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    quay_ref: TaxiStandRef | QuayRef | None = field(
-        default=None,
+    quay_ref: TaxiStandRef | QuayRef = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -39,7 +38,7 @@ class VehicleQuayAlignmentVersionStructure(VersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     order: int | None = field(
         default=None,

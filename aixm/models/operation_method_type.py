@@ -21,9 +21,8 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 @dataclass(kw_only=True)
 class OperationMethodType(IdentifiedObjectType):
     formula_citation_or_method_formula_or_formula: (
-        FormulaCitation | MethodFormula | Formula | None
+        FormulaCitation | MethodFormula | Formula
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -43,7 +42,7 @@ class OperationMethodType(IdentifiedObjectType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
     source_dimensions: SourceDimensions | None = field(
         default=None,

@@ -1347,7 +1347,6 @@ class CoctMt530000UvComponent:
         | CoctMt530000UvActReference
         | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -1402,7 +1401,7 @@ class CoctMt530000UvComponent:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,
@@ -1754,7 +1753,6 @@ class CoctMt530000UvSourceOf2:
         | CoctMt530000UvOrganizer
         | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -1803,7 +1801,7 @@ class CoctMt530000UvSourceOf2:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,
@@ -1935,7 +1933,6 @@ class CoctMt530000UvSourceOf3:
         | CoctMt530000UvOrganizer
         | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -1984,7 +1981,7 @@ class CoctMt530000UvSourceOf3:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

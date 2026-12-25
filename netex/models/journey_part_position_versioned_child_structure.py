@@ -42,6 +42,7 @@ class JourneyPartPositionVersionedChildStructure(VersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "min_occurs": 1,
         },
     )
     position_in_train: int = field(

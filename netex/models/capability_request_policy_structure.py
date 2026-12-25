@@ -27,23 +27,20 @@ class CapabilityRequestPolicyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    gml_coordinate_format_or_wgs_decimal_degrees: str | EmptyType1 | None = (
-        field(
-            default=None,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "GmlCoordinateFormat",
-                        "type": str,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                    {
-                        "name": "WgsDecimalDegrees",
-                        "type": EmptyType1,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                ),
-            },
-        )
+    gml_coordinate_format_or_wgs_decimal_degrees: str | EmptyType1 = field(
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "GmlCoordinateFormat",
+                    "type": str,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "WgsDecimalDegrees",
+                    "type": EmptyType1,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )

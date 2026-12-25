@@ -46,9 +46,7 @@ class ErrorConditionElementStructure:
         | AllowedResourceUsageExceededError
         | OtherError
         | UnknownSubscriptionError
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -133,7 +131,7 @@ class ErrorConditionElementStructure:
                     "namespace": "http://www.siri.org.uk/siri",
                 },
             ),
-        },
+        }
     )
     description: ErrorDescriptionStructure | None = field(
         default=None,

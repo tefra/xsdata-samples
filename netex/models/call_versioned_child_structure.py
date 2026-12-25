@@ -58,9 +58,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
         FareScheduledStopPointRef
         | ScheduledStopPointRef
         | ScheduledStopPointView
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -80,7 +78,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     onward_timing_link_view: OnwardTimingLinkView | None = field(
         default=None,

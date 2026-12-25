@@ -69,7 +69,6 @@ class CoctMt530000UvSubject2:
         | CoctMt080000UvSpecimen
         | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -92,7 +91,7 @@ class CoctMt530000UvSubject2:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

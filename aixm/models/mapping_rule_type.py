@@ -9,8 +9,7 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class MappingRuleType:
-    rule_definition_or_rule_reference: str | ReferenceType | None = field(
-        default=None,
+    rule_definition_or_rule_reference: str | ReferenceType = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -25,5 +24,5 @@ class MappingRuleType:
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )

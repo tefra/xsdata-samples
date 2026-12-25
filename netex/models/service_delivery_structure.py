@@ -46,6 +46,7 @@ class ServiceDeliveryStructure(ProducerResponseStructure):
             "name": "DataObjectDelivery",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
+            "min_occurs": 1,
         },
     )
     srs_name: str | None = field(
@@ -59,9 +60,8 @@ class ServiceDeliveryStructure(ProducerResponseStructure):
     @dataclass(kw_only=True)
     class ErrorCondition:
         capability_not_supported_error_or_other_error: (
-            CapabilityNotSupportedError | OtherError | None
+            CapabilityNotSupportedError | OtherError
         ) = field(
-            default=None,
             metadata={
                 "type": "Elements",
                 "choices": (
@@ -76,7 +76,7 @@ class ServiceDeliveryStructure(ProducerResponseStructure):
                         "namespace": "http://www.siri.org.uk/siri",
                     },
                 ),
-            },
+            }
         )
         description: ErrorDescriptionStructure | None = field(
             default=None,

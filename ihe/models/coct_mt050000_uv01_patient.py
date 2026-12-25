@@ -129,7 +129,6 @@ class CoctMt050000Uv01Patient:
     patient_person_or_patient_non_person_living_subject: (
         CoctMt030000Uv04Person | CoctMt030000Uv04NonPersonLivingSubject | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -146,7 +145,7 @@ class CoctMt050000Uv01Patient:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     provider_organization: CoctMt150000Uv02Organization | None = field(
         default=None,

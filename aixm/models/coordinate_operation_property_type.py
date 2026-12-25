@@ -200,6 +200,7 @@ class ConcatenatedOperationType(AbstractCoordinateOperationType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
+            "min_occurs": 2,
         },
     )
     aggregation_type: AggregationType | None = field(
@@ -223,9 +224,8 @@ class PassThroughOperationType(AbstractCoordinateOperationType):
         },
     )
     uses_operation_or_uses_single_operation_or_coord_operation: (
-        UsesOperation | UsesSingleOperation | CoordOperation | None
+        UsesOperation | UsesSingleOperation | CoordOperation
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -245,7 +245,7 @@ class PassThroughOperationType(AbstractCoordinateOperationType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
     aggregation_type: AggregationType | None = field(
         default=None,

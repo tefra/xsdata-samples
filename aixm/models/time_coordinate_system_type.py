@@ -12,25 +12,24 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class TimeCoordinateSystemType(TimeReferenceSystemType):
-    origin_position_or_origin: (
-        TimePositionType | TimeInstantPropertyType | None
-    ) = field(
-        default=None,
-        metadata={
-            "type": "Elements",
-            "choices": (
-                {
-                    "name": "originPosition",
-                    "type": TimePositionType,
-                    "namespace": "http://www.opengis.net/gml/3.2",
-                },
-                {
-                    "name": "origin",
-                    "type": TimeInstantPropertyType,
-                    "namespace": "http://www.opengis.net/gml/3.2",
-                },
-            ),
-        },
+    origin_position_or_origin: TimePositionType | TimeInstantPropertyType = (
+        field(
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "originPosition",
+                        "type": TimePositionType,
+                        "namespace": "http://www.opengis.net/gml/3.2",
+                    },
+                    {
+                        "name": "origin",
+                        "type": TimeInstantPropertyType,
+                        "namespace": "http://www.opengis.net/gml/3.2",
+                    },
+                ),
+            }
+        )
     )
     interval: TimeIntervalLengthType = field(
         metadata={

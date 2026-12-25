@@ -22,8 +22,7 @@ class CodespaceAssignmentVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "CodespaceAssignment_VersionedChildStructure"
 
-    codespace_ref_or_codespace: CodespaceRef | Codespace | None = field(
-        default=None,
+    codespace_ref_or_codespace: CodespaceRef | Codespace = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -38,7 +37,7 @@ class CodespaceAssignmentVersionedChildStructure(VersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     administrative_zone_ref: AdministrativeZoneRef | None = field(
         default=None,

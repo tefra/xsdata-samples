@@ -16,9 +16,8 @@ class SurfaceType1(AbstractSurfaceType):
         name = "SurfaceType"
 
     triangle_patches_or_polygon_patches_or_patches: (
-        TrianglePatches | PolygonPatches | Patches | None
+        TrianglePatches | PolygonPatches | Patches
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -38,5 +37,5 @@ class SurfaceType1(AbstractSurfaceType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )

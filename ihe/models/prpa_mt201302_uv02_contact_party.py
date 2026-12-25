@@ -96,7 +96,6 @@ class PrpaMt201302Uv02ContactParty:
     contact_person_or_contact_organization: (
         CoctMt030207UvPerson | CoctMt150007UvOrganization | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -113,7 +112,7 @@ class PrpaMt201302Uv02ContactParty:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

@@ -1243,9 +1243,7 @@ class GeneralFrameMemberStructure(VersionedChildStructure):
         | DataSourceRef
         | VersionRef
         | VersionOfObjectRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -4190,5 +4188,5 @@ class GeneralFrameMemberStructure(VersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )

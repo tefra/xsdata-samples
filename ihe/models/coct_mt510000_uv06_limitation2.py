@@ -85,7 +85,6 @@ class CoctMt510000Uv06Limitation2:
         | CoctMt510000Uv06FinancialParticipationCharge
         | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -102,7 +101,7 @@ class CoctMt510000Uv06Limitation2:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

@@ -35,9 +35,8 @@ class DisplayAssignmentVersionStructure(AssignmentVersionStructure):
         },
     )
     scheduled_stop_point_ref: (
-        FareScheduledStopPointRef | ScheduledStopPointRef | None
+        FareScheduledStopPointRef | ScheduledStopPointRef
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -52,7 +51,7 @@ class DisplayAssignmentVersionStructure(AssignmentVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     vehicle_mode: VehicleMode | None = field(
         default=None,

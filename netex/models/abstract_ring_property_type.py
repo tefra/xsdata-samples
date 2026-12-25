@@ -9,11 +9,10 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class AbstractRingPropertyType:
-    linear_ring: LinearRing | None = field(
-        default=None,
+    linear_ring: LinearRing = field(
         metadata={
             "name": "LinearRing",
             "type": "Element",
             "namespace": "http://www.opengis.net/gml/3.2",
-        },
+        }
     )

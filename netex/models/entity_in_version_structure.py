@@ -544,6 +544,7 @@ class ValidityRuleParameterVersionStructure(ValidityConditionVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "min_occurs": 1,
             "max_occurs": 3,
         },
     )
@@ -615,6 +616,7 @@ class TimebandsRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "min_occurs": 1,
         },
     )
 
@@ -909,6 +911,7 @@ class OperatingDaysRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "min_occurs": 1,
         },
     )
 
@@ -1080,6 +1083,7 @@ class DayTypesRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "min_occurs": 1,
         },
     )
 
@@ -1235,5 +1239,6 @@ class ValidityConditionsRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "min_occurs": 1,
         },
     )

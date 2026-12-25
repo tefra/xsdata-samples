@@ -22,9 +22,8 @@ class AbstractGeneralParameterValuePropertyType:
     """
 
     parameter_value_group_or_parameter_value: (
-        ParameterValueGroup | ParameterValue1 | None
+        ParameterValueGroup | ParameterValue1
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -39,7 +38,7 @@ class AbstractGeneralParameterValuePropertyType:
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
 
 
@@ -94,10 +93,10 @@ class ParameterValueGroupType(AbstractGeneralParameterValueType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
+            "min_occurs": 2,
         },
     )
-    values_of_group_or_group: ValuesOfGroup | Group | None = field(
-        default=None,
+    values_of_group_or_group: ValuesOfGroup | Group = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -112,7 +111,7 @@ class ParameterValueGroupType(AbstractGeneralParameterValueType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
 
 

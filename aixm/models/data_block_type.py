@@ -21,9 +21,8 @@ class DataBlockType:
         }
     )
     tuple_list_or_double_or_nil_reason_tuple_list: (
-        TupleList | DoubleOrNilReasonTupleList | None
+        TupleList | DoubleOrNilReasonTupleList
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -38,5 +37,5 @@ class DataBlockType:
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )

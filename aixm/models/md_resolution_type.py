@@ -16,9 +16,8 @@ class MdResolutionType:
         name = "MD_Resolution_Type"
 
     equivalent_scale_or_distance: (
-        MdRepresentativeFractionPropertyType | DistancePropertyType | None
+        MdRepresentativeFractionPropertyType | DistancePropertyType
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -33,5 +32,5 @@ class MdResolutionType:
                     "namespace": "http://www.isotc211.org/2005/gmd",
                 },
             ),
-        },
+        }
     )

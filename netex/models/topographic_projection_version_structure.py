@@ -23,23 +23,22 @@ class TopographicProjectionVersionStructure(ProjectionVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    country_ref_or_topographic_place_ref: (
-        CountryRef | TopographicPlaceRef | None
-    ) = field(
-        default=None,
-        metadata={
-            "type": "Elements",
-            "choices": (
-                {
-                    "name": "CountryRef",
-                    "type": CountryRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TopographicPlaceRef",
-                    "type": TopographicPlaceRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-            ),
-        },
+    country_ref_or_topographic_place_ref: CountryRef | TopographicPlaceRef = (
+        field(
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CountryRef",
+                        "type": CountryRef,
+                        "namespace": "http://www.netex.org.uk/netex",
+                    },
+                    {
+                        "name": "TopographicPlaceRef",
+                        "type": TopographicPlaceRef,
+                        "namespace": "http://www.netex.org.uk/netex",
+                    },
+                ),
+            }
+        )
     )

@@ -36,9 +36,8 @@ class DataReceivedResponseStructure(ConsumerResponseEndpointStructure):
     @dataclass(kw_only=True)
     class ErrorCondition:
         unknown_subscription_error_or_other_error: (
-            UnknownSubscriptionError | OtherError | None
+            UnknownSubscriptionError | OtherError
         ) = field(
-            default=None,
             metadata={
                 "type": "Elements",
                 "choices": (
@@ -53,7 +52,7 @@ class DataReceivedResponseStructure(ConsumerResponseEndpointStructure):
                         "namespace": "http://www.siri.org.uk/siri",
                     },
                 ),
-            },
+            }
         )
         description: ErrorDescriptionStructure | None = field(
             default=None,

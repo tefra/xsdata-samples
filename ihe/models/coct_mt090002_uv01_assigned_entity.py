@@ -77,7 +77,6 @@ class CoctMt090002Uv01AssignedEntity:
         | CoctMt090002Uv01Organization
         | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -100,7 +99,7 @@ class CoctMt090002Uv01AssignedEntity:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     represented_organization: CoctMt150002Uv01Organization | None = field(
         metadata={

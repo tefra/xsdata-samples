@@ -196,7 +196,7 @@ class SiteConnectionEndStructure:
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-            "max_occurs": 9,
+            "max_occurs": 3,
         },
     )
     authority_ref_or_operator_ref_or_operator_view: (

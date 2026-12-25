@@ -77,6 +77,7 @@ class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "min_occurs": 1,
             "max_occurs": 4,
         },
     )

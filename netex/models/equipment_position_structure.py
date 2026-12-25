@@ -156,9 +156,7 @@ class EquipmentPositionStructure(DataManagedObjectStructure):
         | VehicleEquipmentRef
         | PassengerEquipmentRef
         | EquipmentRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -513,7 +511,7 @@ class EquipmentPositionStructure(DataManagedObjectStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     description: MultilingualString | None = field(
         default=None,

@@ -29,9 +29,8 @@ class QueryResultType:
     """
 
     data_result_or_metadata_result: (
-        QueryResultType.DataResult | QueryResultType.MetadataResult | None
+        QueryResultType.DataResult | QueryResultType.MetadataResult
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -46,7 +45,7 @@ class QueryResultType:
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/registry",
                 },
             ),
-        },
+        }
     )
     time_series_match: bool = field(
         metadata={

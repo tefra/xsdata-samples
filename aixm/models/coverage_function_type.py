@@ -12,9 +12,8 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 @dataclass(kw_only=True)
 class CoverageFunctionType:
     mapping_rule_or_coverage_mapping_rule_or_grid_function: (
-        MappingRule | CoverageMappingRule | GridFunction | None
+        MappingRule | CoverageMappingRule | GridFunction
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -34,5 +33,5 @@ class CoverageFunctionType:
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )

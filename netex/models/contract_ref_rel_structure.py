@@ -16,9 +16,8 @@ class ContractRefRelStructure(ContainmentAggregationStructure):
         name = "ContractRef_RelStructure"
 
     supply_contract_ref_or_contract_ref_or_contract: (
-        SupplyContractRef | ContractRef | Contract | None
+        SupplyContractRef | ContractRef | Contract
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -38,5 +37,5 @@ class ContractRefRelStructure(ContainmentAggregationStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )

@@ -78,7 +78,6 @@ class CoctMt530000UvInformant:
         | CoctMt090000Uv01AssignedEntity
         | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -101,7 +100,7 @@ class CoctMt530000UvInformant:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

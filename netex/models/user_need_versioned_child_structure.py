@@ -21,9 +21,7 @@ class UserNeedVersionedChildStructure(VersionedChildStructure):
         | PsychosensoryNeedEnumeration
         | MedicalNeedEnumeration
         | EncumbranceEnumeration
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -48,7 +46,7 @@ class UserNeedVersionedChildStructure(VersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     excluded: bool | None = field(
         default=None,

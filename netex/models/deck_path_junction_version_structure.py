@@ -117,9 +117,7 @@ class DeckPathJunctionVersionStructure(GenericPathJunctionVersionStructure):
         | LuggageSpotRef
         | PassengerVehicleSpotRef
         | PassengerSpotRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -169,5 +167,5 @@ class DeckPathJunctionVersionStructure(GenericPathJunctionVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )

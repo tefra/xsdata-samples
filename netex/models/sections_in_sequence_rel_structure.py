@@ -640,9 +640,7 @@ class SectionInSequenceVersionedChildStructure(
         | CommonSection
         | LineSection
         | GeneralSection
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -697,7 +695,7 @@ class SectionInSequenceVersionedChildStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
 
 

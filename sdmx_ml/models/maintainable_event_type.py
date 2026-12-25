@@ -15,8 +15,7 @@ class MaintainableEventType:
     potentially wild-carded reference fields.
     """
 
-    urn_or_ref: str | MaintainableQueryType | None = field(
-        default=None,
+    urn_or_ref: str | MaintainableQueryType = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -31,5 +30,5 @@ class MaintainableEventType:
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/registry",
                 },
             ),
-        },
+        }
     )

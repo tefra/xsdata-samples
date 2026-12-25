@@ -173,12 +173,8 @@ class DeckEntranceAssignmentVersionStructure(
         name = "DeckEntranceAssignment_VersionStructure"
 
     deck_entrance_ref: (
-        OtherDeckEntranceRef
-        | DeckVehicleEntranceRef
-        | PassengerEntranceRef
-        | None
+        OtherDeckEntranceRef | DeckVehicleEntranceRef | PassengerEntranceRef
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -198,7 +194,7 @@ class DeckEntranceAssignmentVersionStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     entrance_setting: EntranceSettingEnumeration | None = field(
         default=None,

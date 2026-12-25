@@ -42,9 +42,7 @@ class DeckPointStructure:
         | OtherDeckSpaceRef
         | PassengerSpaceRef
         | DeckPathJunctionRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -79,7 +77,7 @@ class DeckPointStructure:
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     locatable_spot_ref: (
         LuggageSpotRef | PassengerVehicleSpotRef | PassengerSpotRef | None
