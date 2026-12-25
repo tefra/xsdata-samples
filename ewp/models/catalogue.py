@@ -164,7 +164,7 @@ class OtherHeiId:
         target_namespace = "https://github.com/erasmus-without-paper/ewp-specs-api-registry/tree/stable-v1"
 
     value: str = field()
-    type_value: OtherHeiIdType = field(
+    type_value: str | OtherHeiIdType = field(
         metadata={
             "name": "type",
             "type": "Attribute",

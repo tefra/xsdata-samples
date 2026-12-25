@@ -22038,10 +22038,11 @@ class Mstyle(ImpliedMrow):
             "type": "Attribute",
         },
     )
-    columnwidth: list[MstyleGeneralattributesColumnwidth] = field(
+    columnwidth: list[str | MstyleGeneralattributesColumnwidth] = field(
         default_factory=list,
         metadata={
             "type": "Attribute",
+            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
             "tokens": True,
         },
     )
@@ -22107,11 +22108,12 @@ class Mstyle(ImpliedMrow):
             "type": "Attribute",
         },
     )
-    framespacing: list[object] = field(
+    framespacing: list[str] = field(
         default_factory=list,
         metadata={
             "type": "Attribute",
             "length": 2,
+            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
             "tokens": True,
         },
     )
@@ -22847,10 +22849,11 @@ class Mtable:
             "tokens": True,
         },
     )
-    columnwidth: list[MtableAttributesColumnwidth] = field(
+    columnwidth: list[str | MtableAttributesColumnwidth] = field(
         default_factory=list,
         metadata={
             "type": "Attribute",
+            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
             "tokens": True,
         },
     )
@@ -22899,11 +22902,12 @@ class Mtable:
             "type": "Attribute",
         },
     )
-    framespacing: list[object] = field(
+    framespacing: list[str] = field(
         default_factory=list,
         metadata={
             "type": "Attribute",
             "length": 2,
+            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
             "tokens": True,
         },
     )
