@@ -3095,6 +3095,7 @@ class ApplyContent:
         metadata={
             "type": "Element",
             "namespace": "http://www.w3.org/1998/Math/MathML",
+            "sequence": 1,
         },
     )
     condition: list[Condition] = field(
@@ -3102,6 +3103,7 @@ class ApplyContent:
         metadata={
             "type": "Element",
             "namespace": "http://www.w3.org/1998/Math/MathML",
+            "sequence": 1,
         },
     )
     lowlimit: list[Lowlimit] = field(
@@ -3109,6 +3111,7 @@ class ApplyContent:
         metadata={
             "type": "Element",
             "namespace": "http://www.w3.org/1998/Math/MathML",
+            "sequence": 1,
         },
     )
     uplimit: list[Uplimit] = field(
@@ -3116,6 +3119,7 @@ class ApplyContent:
         metadata={
             "type": "Element",
             "namespace": "http://www.w3.org/1998/Math/MathML",
+            "sequence": 1,
         },
     )
     degree: list[Degree] = field(
@@ -10579,12 +10583,14 @@ class LambdaType:
         default_factory=list,
         metadata={
             "type": "Element",
+            "sequence": 1,
         },
     )
     uplimit: list[Uplimit] = field(
         default_factory=list,
         metadata={
             "type": "Element",
+            "sequence": 1,
         },
     )
     apply: Apply | None = field(
@@ -11505,24 +11511,28 @@ class Set:
         default_factory=list,
         metadata={
             "type": "Element",
+            "sequence": 1,
         },
     )
     condition: list[Condition] = field(
         default_factory=list,
         metadata={
             "type": "Element",
+            "sequence": 1,
         },
     )
     lowlimit: list[Lowlimit] = field(
         default_factory=list,
         metadata={
             "type": "Element",
+            "sequence": 1,
         },
     )
     uplimit: list[Uplimit] = field(
         default_factory=list,
         metadata={
             "type": "Element",
+            "sequence": 1,
         },
     )
     apply: list[Apply] = field(
@@ -12443,24 +12453,28 @@ class List:
         default_factory=list,
         metadata={
             "type": "Element",
+            "sequence": 1,
         },
     )
     condition: list[Condition] = field(
         default_factory=list,
         metadata={
             "type": "Element",
+            "sequence": 1,
         },
     )
     lowlimit: list[Lowlimit] = field(
         default_factory=list,
         metadata={
             "type": "Element",
+            "sequence": 1,
         },
     )
     uplimit: list[Uplimit] = field(
         default_factory=list,
         metadata={
             "type": "Element",
+            "sequence": 1,
         },
     )
     apply: list[Apply] = field(
@@ -13392,12 +13406,14 @@ class NaryConstructorType:
         default_factory=list,
         metadata={
             "type": "Element",
+            "sequence": 1,
         },
     )
     uplimit: list[Uplimit] = field(
         default_factory=list,
         metadata={
             "type": "Element",
+            "sequence": 1,
         },
     )
     apply: list[Apply] = field(

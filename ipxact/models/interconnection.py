@@ -69,7 +69,6 @@ class Interconnection:
             "name": "activeInterface",
             "type": "Element",
             "min_occurs": 1,
-            "sequence": 1,
         },
     )
     hier_interface: list[HierInterfaceType] = field(
