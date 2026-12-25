@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <Description>Example of GTFS Service Journey data  (trips.txt file)</Description>
+  <dataObjects>
+    <CompositeFrame id="gtfs:GTFS_metadata" version="1">
+      <codespaces>
+        <Codespace id="mygtfsxm">
+          <Xmlns>mygtfsxm</Xmlns>
+          <XmlnsUrl>http://www.demoagency.com/</XmlnsUrl>
+          <Description>Demo Agency</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mygtfsxm"/>
+        <DefaultCurrency>USD</DefaultCurrency>
+      </FrameDefaults>
+      <frames>
+        <ServiceFrame id="mygtfsexm:DTA" version="any">
+          <connections>
+            <Connection id="mygtfsexm:NADAV+BOONDOCK" version="any">
+              <TypeOfTransferRef version="gtfs:1.5" ref="gtfs:0"/>
+              <TransferDuration>
+                <DefaultDuration>PT6M</DefaultDuration>
+              </TransferDuration>
+              <From>
+                <ScheduledStopPointRef ref="mygtfsexm:NADAV"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef ref="mygtfsexm:BOONDOCK"/>
+              </To>
+            </Connection>
+            <Connection id="mygtfsexm:STAGECOACH+HOLDUP" version="any">
+              <TypeOfTransferRef version="gtfs:1.5" ref="gtfs:1"/>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <From>
+                <ScheduledStopPointRef ref="mygtfsexm:STAGECOACH"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef ref="mygtfsexm:HOLDUP"/>
+              </To>
+            </Connection>
+            <Connection id="mygtfsexm:DADAN+DARAH" version="any">
+              <TypeOfTransferRef version="gtfs:1.5" ref="gtfs:2"/>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <From>
+                <ScheduledStopPointRef ref="mygtfsexm:DADAN"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef ref="mygtfsexm:DARAH"/>
+              </To>
+            </Connection>
+            <Connection id="mygtfsexm:BULLFROG+POND" version="any">
+              <TypeOfTransferRef version="gtfs:1.5" ref="gtfs:3"/>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <From>
+                <ScheduledStopPointRef ref="mygtfsexm:BULLFROG"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef ref="mygtfsexm:POND"/>
+              </To>
+            </Connection>
+          </connections>
+          <transferRestrictions>
+            <TransferRestriction id="mygtfsexm:NADAV+BOONDOCK" version="any" order="1">
+              <Name>No Transfer</Name>
+              <TypeOfTransferRef version="gtfs:1.5" ref="gtfs:0"/>
+              <RestrictionType>cannotTransfer</RestrictionType>
+              <FromPointRef ref="mygtfsexm:NADAV"/>
+              <ToPointRef ref="mygtfsexm:BOONDOCK"/>
+            </TransferRestriction>
+            <TransferRestriction id="mygtfsexm:BULLFROG+POND" version="any" order="1">
+              <TypeOfTransferRef version="gtfs:1.5" ref="gtfs:3"/>
+              <BothWays>true</BothWays>
+              <RestrictionType>cannotTransfer</RestrictionType>
+              <FromPointRef ref="mygtfsexm:BULLFROG"/>
+              <ToPointRef ref="mygtfsexm:POND"/>
+            </TransferRestriction>
+          </transferRestrictions>
+        </ServiceFrame>
+        <TimetableFrame id="mygtfsexm:TimetableFrame:DTA" version="any">
+          <interchangeRules>
+            <InterchangeRule id="mygtfsexm:NADAV+BOONDOCK" version="any">
+              <ConnectionRef ref="mygtfsexm:NADAV+BOONDOCK"/>
+              <Priority>1</Priority>
+              <Advertised>true</Advertised>
+            </InterchangeRule>
+            <InterchangeRule id="mygtfsexm:DADAN+DARAH" version="any">
+              <ConnectionRef ref="DADAN+DARAH"/>
+              <Priority>2</Priority>
+              <Guaranteed>true</Guaranteed>
+            </InterchangeRule>
+          </interchangeRules>
+        </TimetableFrame>
+        <ResourceFrame id="gtfs:GTFS_BuiltIn_Codes" version="gtfs:1.5">
+          <Name>GTFS Built in values: Metadata defining Google values:  Stop@Location_type,</Name>
+          <typesOfValue>
+            <ValueSet id="gtfs:GTFS_TransferTypes" version="any">
+              <Name>GTFS Built in Transfer Types transfer@transfer_type</Name>
+              <values>
+                <TypeOfTransfer id="gtfs:0" version="gtfs:1.5">
+                  <Name>0	Recommended transfer : GTFS Transfer Type  for use on Connection</Name>
+                </TypeOfTransfer>
+                <TypeOfTransfer id="gtfs:1" version="gtfs:1.5">
+                  <Name>1	Timed transfer, waits	GTFS Station Type for use on Connection</Name>
+                </TypeOfTransfer>
+                <TypeOfTransfer id="gtfs:2" version="gtfs:1.5">
+                  <Name>	2	min transfer tme GTFS Stop Type for use on Connection</Name>
+                </TypeOfTransfer>
+                <TypeOfTransfer id="gtfs:3" version="gtfs:1.5">
+                  <Name>3	No transfer	 GTFS Station Type for use on Connection </Name>
+                </TypeOfTransfer>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

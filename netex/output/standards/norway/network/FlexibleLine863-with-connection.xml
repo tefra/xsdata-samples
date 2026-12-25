@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml/3.2" version="1.04:NO-NeTEx-networktimetable:1.0">
+  <PublicationTimestamp>2016-07-07T16:07:07Z</PublicationTimestamp>
+  <ParticipantRef>RUT</ParticipantRef>
+  <Description>Bestillingslinje 863</Description>
+  <dataObjects>
+    <CompositeFrame id="RUT:CompositeFrame:0863" created="2016-07-07T16:07:07Z" version="any">
+      <ValidBetween>
+        <FromDate>2013-04-07T00:00:00</FromDate>
+      </ValidBetween>
+      <codespaces>
+        <Codespace id="ruter">
+          <Xmlns>RUT</Xmlns>
+          <XmlnsUrl>http://www.ruter.no/</XmlnsUrl>
+        </Codespace>
+        <Codespace id="nhr">
+          <Xmlns>NHR</Xmlns>
+          <XmlnsUrl>http://www.rutebanken.no/nasjonltstoppestedregister</XmlnsUrl>
+        </Codespace>
+      </codespaces>
+      <frames>
+        <ResourceFrame id="RUT:ResourceFrame:1" version="any">
+          <organisations>
+            <Authority id="RUT:Company:Ruter" version="any">
+              <CompanyNumber>991609407</CompanyNumber>
+              <Name>Ruter#</Name>
+              <LegalName>RUTER AS</LegalName>
+              <OrganisationType>authority</OrganisationType>
+            </Authority>
+            <Operator id="RUT:Company:Unibuss" version="any">
+              <CompanyNumber>985615616</CompanyNumber>
+              <Name>Unibuss</Name>
+              <LegalName>UNIBUSS AS</LegalName>
+              <CustomerServiceContactDetails>
+                <Phone>0047 177</Phone>
+                <Url>http://www.ruter.no</Url>
+              </CustomerServiceContactDetails>
+            </Operator>
+            <Operator id="RUT:Company:NSB" version="any">
+              <CompanyNumber>0000000</CompanyNumber>
+              <Name>Norges Statsbaner</Name>
+              <LegalName>NSB AS</LegalName>
+              <CustomerServiceContactDetails>
+                <Phone>815 00 888</Phone>
+                <Url>http://www.nsb.no</Url>
+              </CustomerServiceContactDetails>
+            </Operator>
+          </organisations>
+        </ResourceFrame>
+        <SiteFrame id="RUT:SiteFrame:1" version="any">
+          <stopPlaces>
+            <StopPlace id="NHR:StopPlace:ID-HANABORG_ST" version="any">
+              <Name lang="NO-NB">Hanaborg stasjon</Name>
+              <quays>
+                <Quay id="NHR:Quay:ID-HANABORG_ST-QUAY" version="any"/>
+              </quays>
+            </StopPlace>
+            <StopPlace id="NHR:StopPlace:ID-LORENSKOGSENTRUM" version="any">
+              <Name>Lørenskog sentrum</Name>
+              <quays>
+                <Quay id="NHR:Quay:ID-LORENSKOGSENTRUM-QUAY" version="any"/>
+              </quays>
+            </StopPlace>
+            <StopPlace id="NHR:StopPlace:ID-TRIADEN-ENTRANCE" version="any">
+              <Name>Triaden</Name>
+              <quays>
+                <Quay id="NHR:Quay:ID-TRIADEN-ENTRANCE-QUAY" version="any"/>
+              </quays>
+            </StopPlace>
+          </stopPlaces>
+          <flexibleStopPlaces>
+            <FlexibleStopPlace id="NHR:FlexibleStopPlace:ID-HANABORG-NORD" version="any">
+              <Name>Fleksisone for linje 863</Name>
+              <Description>
+								Bestillingslinjen kjøres i områdene nord for toglinjen i Lørenskog; 
+								Øvre Grønlia, Hanaborglia, Fridjof Nansens vei og Steinbekkveien 
+								men har ikke fast trasé.
+							</Description>
+              <TransportMode>bus</TransportMode>
+              <areas>
+                <FlexibleArea id="NHR:FlexibleArea:ID-HANABORG-NORD-AREA" version="any">
+                  <gml:Polygon gml:id="hanaborg" srsName="wgs84">
+                    <gml:exterior>
+                      <gml:LinearRing>
+                        <gml:pos>59.938831 10.966611</gml:pos>
+                        <gml:pos>59.943369 10.952606</gml:pos>
+                        <gml:pos>59.944642 10.962742</gml:pos>
+                        <gml:pos>59.950631 10.984097</gml:pos>
+                        <gml:pos>59.945957 10.989036</gml:pos>
+                        <gml:pos>59.940764 10.981718</gml:pos>
+                      </gml:LinearRing>
+                    </gml:exterior>
+                  </gml:Polygon>
+                </FlexibleArea>
+              </areas>
+            </FlexibleStopPlace>
+          </flexibleStopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="RUT:ServiceFrame:863" version="any">
+          <Network id="RUT:Network:RuterBestillingslinjer" version="any">
+            <Name>Ruter# bestillingslinjer</Name>
+          </Network>
+          <directions>
+            <Direction id="NHR:Direction:TilLorenskog" version="any">
+              <Name>Til Lørenskog sentrum</Name>
+              <DirectionType>inbound</DirectionType>
+            </Direction>
+            <Direction id="NHR:Direction:FraLorenskog" version="any">
+              <Name>Til Hanaborg nord</Name>
+              <DirectionType>outbound</DirectionType>
+            </Direction>
+          </directions>
+          <routePoints>
+            <RoutePoint id="RUT:RoutePoint:ID-HANABORG-NORD" version="any">
+              <projections>
+                <ZoneProjection id="NHR:ZoneProjection:ID-HANABORG-NORD-ZONE" version="any">
+                  <ProjectedZoneRef ref="NHR:FlexibleArea:ID-HANABORG-NORD-AREA"/>
+                </ZoneProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RUT:RoutePoint:ID-HANABORG" version="any">
+              <projections>
+                <PointProjection id="RUT:PointProjection:ID-HANABORG" version="any">
+                  <ProjectToPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RUT:RoutePoint:ID-LORENSKOGSENTRUM" version="any">
+              <projections>
+                <PointProjection id="RUT:PointProjection:ID-LORENSKOGSENTRUM" version="any">
+                  <ProjectToPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RUT:RoutePoint:ID-TRIADEN" version="any">
+              <projections>
+                <PointProjection id="RUT:PointProjection:ID-TRIADEN" version="any">
+                  <ProjectToPointRef version="any" ref="RUT:ScheduledStopPoint:ID-TRIADEN"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+          </routePoints>
+          <routes>
+            <Route id="RUT:Route:863-TilLorenskog" version="any">
+              <Name>863 til Lørenskog sentrum</Name>
+              <DirectionRef version="any" ref="NHR:Direction:TilLorenskog"/>
+              <pointsInSequence>
+                <PointOnRoute id="RUT:PointOnRoute:ID-HANABORG-NORD-HENTING" version="any" order="1">
+                  <RoutePointRef version="any" ref="RUT:RoutePoint:ID-HANABORG-NORD"/>
+                </PointOnRoute>
+                <PointOnRoute id="RUT:PointOnRoute:ID-HANABORG-TIL" version="any" order="2">
+                  <RoutePointRef version="any" ref="RUT:RoutePoint:ID-HANABORG"/>
+                </PointOnRoute>
+                <PointOnRoute id="RUT:PointOnRoute:ID-LORENSKOGSENTRUM-TIL" version="any" order="3">
+                  <RoutePointRef version="any" ref="RUT:RoutePoint:ID-LORENSKOGSENTRUM"/>
+                </PointOnRoute>
+                <PointOnRoute id="RUT:PointOnRoute:ID-TRIADEN-TIL" version="any" order="4">
+                  <RoutePointRef version="any" ref="RUT:RoutePoint:ID-TRIADEN"/>
+                </PointOnRoute>
+              </pointsInSequence>
+              <InverseRouteRef ref="RUT:Route:863-FraLorenskog"/>
+            </Route>
+            <Route id="RUT:Route:863-FraLorenskog" version="any">
+              <Name>863 til Lørenskog sentrum</Name>
+              <DirectionRef version="any" ref="NHR:Direction:FraLorenskog"/>
+              <pointsInSequence>
+                <PointOnRoute id="RUT:PointOnRoute:ID-TRIADEN-FRA" version="any" order="1">
+                  <RoutePointRef version="any" ref="RUT:RoutePoint:ID-TRIADEN"/>
+                </PointOnRoute>
+                <PointOnRoute id="RUT:PointOnRoute:ID-LORENSKOGSENTRUM-FRA" version="any" order="2">
+                  <RoutePointRef version="any" ref="RUT:RoutePoint:ID-LORENSKOGSENTRUM"/>
+                </PointOnRoute>
+                <PointOnRoute id="RUT:PointOnRoute:ID-HANABORG-FRA" version="any" order="3">
+                  <RoutePointRef version="any" ref="RUT:RoutePoint:ID-HANABORG"/>
+                </PointOnRoute>
+                <PointOnRoute id="RUT:PointOnRoute:ID-HANABORG-NORD-LEVERING" version="any" order="4">
+                  <RoutePointRef version="any" ref="RUT:RoutePoint:ID-HANABORG-NORD"/>
+                </PointOnRoute>
+              </pointsInSequence>
+              <InverseRouteRef ref="RUT:Route:863-TilLorenskog"/>
+            </Route>
+          </routes>
+          <lines>
+            <FlexibleLine id="RUT:FlexibleLine:863" version="any">
+              <Name>Bestillingslinje 863: Øvre Grønlia - Hanaborg - Lørenskog sentrum</Name>
+              <TransportMode>bus</TransportMode>
+              <PublicCode>863</PublicCode>
+              <OperatorRef ref="RUT:Company:Unibuss"/>
+              <routes>
+                <RouteRef version="any" ref="RUT:Route:863-TilLorenskog"/>
+                <RouteRef version="any" ref="RUT:Route:863-FraLorenskog"/>
+              </routes>
+              <FlexibleLineType>mixedFlexibleAndFixed</FlexibleLineType>
+              <BookingContact>
+                <Phone>04144</Phone>
+              </BookingContact>
+              <BookingMethods>callOffice</BookingMethods>
+              <BookWhen>untilPreviousDay</BookWhen>
+              <LatestBookingTime>12:00:00</LatestBookingTime>
+              <BookingNote>
+								Slik bestiller du transport med linje 863:
+								Bestill transport på tlf. 04144 innen kl. 12 hverdagen i forveien.
+								Prisene er som på vanlig rutebuss, og Ruters kort og billetter gjelder.
+								Har du tilgang til internett, kan du lese mer om bestillingslinjene på ruter.no.
+							</BookingNote>
+            </FlexibleLine>
+          </lines>
+          <destinationDisplays>
+            <DestinationDisplay id="RUT:DestinationDisplay:Triaden" version="any">
+              <FrontText>Triaden</FrontText>
+            </DestinationDisplay>
+            <DestinationDisplay id="RUT:DestinationDisplay:HanaborgSt" version="any">
+              <FrontText>Hanaborg stasjon</FrontText>
+            </DestinationDisplay>
+          </destinationDisplays>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="RUT:ScheduledStopPoint:ID-HANABORG_ST-NORD" version="any">
+              <Name>Fleksi-sone Hanaborg nord</Name>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RUT:ScheduledStopPoint:ID-HANABORG_ST" version="any">
+              <Name>Hanaborg stasjon</Name>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RUT:ScheduledStopPoint:ID-LORENSKOG" version="any">
+              <Name>Lørenskog sentrum</Name>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RUT:ScheduledStopPoint:ID-TRIADEN" version="any">
+              <Name>Triaden</Name>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <connections>
+            <Connection id="RUT:Connection:ID-HANABORG-tilLorenskog-ID-TOG-L1-A" version="any">
+              <Name>Overgang tog mot Oslo kl 1019</Name>
+              <From>
+                <TransportMode>bus</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              </To>
+            </Connection>
+            <Connection id="RUT:Connection:ID-HANABORG-tilLorenskog-ID-TOG-L1-B" version="any">
+              <Name>Overgang tog mot Lillestrøm kl 1031</Name>
+              <From>
+                <TransportMode>bus</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              </To>
+            </Connection>
+            <Connection id="RUT:Connection:ID-HANABORG-fraLorenskog-ID-TOG-L1-C" version="any">
+              <Name>Overgang tog fra Oslo kl 1219</Name>
+              <From>
+                <TransportMode>bus</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              </To>
+            </Connection>
+            <Connection id="RUT:Connection:ID-HANABORG-fraLorenskog-ID-TOG-L1-D" version="any">
+              <Name>Overgang tog fra Lillestrøm kl 1231</Name>
+              <From>
+                <TransportMode>bus</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              </To>
+            </Connection>
+            <Connection id="RUT:Connection:ID-LORENSKOG-tilLorenskog-ID-BUSS-401-A" version="any">
+              <Name>Overgang buss 401 mot Oslo kl 1022</Name>
+              <From>
+                <TransportMode>bus</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              </From>
+              <To>
+                <TransportMode>bus</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              </To>
+            </Connection>
+            <Connection id="RUT:Connection:ID-LORENSKOG-tilLorenskog-ID-BUSS-401-B" version="any">
+              <Name>Overgang buss 401 mot Lillestrøm kl 1024</Name>
+              <From>
+                <TransportMode>bus</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              </From>
+              <To>
+                <TransportMode>bus</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              </To>
+            </Connection>
+            <Connection id="RUT:Connection:ID-LORENSKOG-fraLorenskog-ID-BUSS-401-C" version="any">
+              <Name>Overgang buss 401 fra Oslo kl 1224</Name>
+              <From>
+                <TransportMode>bus</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              </From>
+              <To>
+                <TransportMode>bus</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              </To>
+            </Connection>
+            <Connection id="RUT:Connection:ID-LORENSKOG-fraLorenskog-ID-BUSS-401-D" version="any">
+              <Name>Overgang buss 401 fra Lillestrøm kl 1222</Name>
+              <From>
+                <TransportMode>bus</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              </From>
+              <To>
+                <TransportMode>bus</TransportMode>
+                <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              </To>
+            </Connection>
+          </connections>
+          <stopAssignments>
+            <FlexibleStopAssignment id="RUT:PassengerStopAssignment:ID-HANABORG" version="any" order="1">
+              <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST-NORD"/>
+              <FlexibleStopPlaceRef version="any" ref="NHR:FlexibleStopPlace:ID-HANABORG-NORD"/>
+            </FlexibleStopAssignment>
+            <PassengerStopAssignment id="RUT:PassengerStopAssignment:ID-HANABORG" version="any" order="1">
+              <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              <StopPlaceRef version="any" ref="NHR:StopPlace:ID-HANABORG_ST"/>
+              <QuayRef version="any" ref="NHR:Quay:ID-HANABORG_ST-QUAY"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RUT:PassengerStopAssignment:ID-LORENSKOG" version="any" order="1">
+              <ScheduledStopPointRef ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              <StopPlaceRef version="any" ref="NHR:StopPlace:ID-LORENSKOGSENTRUM"/>
+              <QuayRef version="any" ref="NHR:Quay:ID-LORENSKOGSENTRUM-QUAY"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RUT:PassengerStopAssignment:ID-TRIADEN" version="any" order="1">
+              <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-TRIADEN"/>
+              <StopPlaceRef version="any" ref="NHR:StopPlace:ID-TRIADEN-ENTRANCE"/>
+              <QuayRef version="any" ref="NHR:Quay:ID-TRIADEN-ENTRANCE-QUAY"/>
+            </PassengerStopAssignment>
+          </stopAssignments>
+          <journeyPatterns>
+            <JourneyPattern id="RUT:JourneyPattern:863-TilLorenskog" version="any">
+              <Name>863 til Lørenskog</Name>
+              <RouteRef version="any" ref="RUT:Route:863-TilLorenskog"/>
+              <pointsInSequence>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:ID-HANABORG-NORD-tilLorenskog" version="any" order="1">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST-NORD"/>
+                  <ForAlighting>false</ForAlighting>
+                  <DestinationDisplayRef ref="RUT:DestinationDisplay:Triaden"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:ID-HANABORG_ST-tilLorenskog" version="any" order="2">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:ID-LORENSKOG-tilLorenskog" version="any" order="3">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:ID-TRIADEN-tilLorenskog" version="any" order="4">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-TRIADEN"/>
+                </StopPointInJourneyPattern>
+              </pointsInSequence>
+            </JourneyPattern>
+            <JourneyPattern id="RUT:JourneyPattern:863-FraLorenskog" version="any">
+              <Name>863 fra Lørenskog</Name>
+              <RouteRef version="any" ref="RUT:Route:863-FraLorenskog"/>
+              <pointsInSequence>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:ID-TRIADEN-fraLorenskog" version="any" order="1">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-TRIADEN"/>
+                  <DestinationDisplayRef ref="RUT:DestinationDisplay:HanaborgSt"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:ID-LORENSKOG-fraLorenskog" version="any" order="2">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:ID-HANABORG_ST-fraLorenskog" version="any" order="3">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:ID-HANABORG-NORD-fraLorenskog" version="any" order="4">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST-NORD"/>
+                  <ForBoarding>false</ForBoarding>
+                </StopPointInJourneyPattern>
+              </pointsInSequence>
+            </JourneyPattern>
+          </journeyPatterns>
+          <notices>
+            <Notice id="RUT:Notice:863" version="any">
+              <Text>
+								Bestillingslinje 863 er for alle som har behov for transport på dagtid for å komme seg til tog på Hanaborg stasjon, buss i Lørenskog sentrum eller tilbudene i området.
+								
+								Linjen kjøres mandag-fredag hele året og vanlige Ruterbilletter og -takster gjelder.
+								
+								Bestillingslinjen kjøres i områdene nord for toglinjen i Lørenskog; Øvre Grønlia, Hanaborglia, Fridjof Nansens vei og Steinbekkveien men har ikke fast trasé.
+								
+								Linjen korresponderer med:
+								• Tog på Hanaborg stasjon mot Lillestrøm og Oslo
+								• Linje 401 mot Lillestrøm og Oslo ved Lørenskog sentrum
+							</Text>
+            </Notice>
+            <Notice id="RUT:Notice:863-Henting" version="any">
+              <Text>Eksakt hentested og -tidspunkt avtales ved bestilling</Text>
+            </Notice>
+            <Notice id="RUT:Notice:863-Levering" version="any">
+              <Text>Eksakt leveringssted avtales ved bestilling</Text>
+            </Notice>
+          </notices>
+          <noticeAssignments>
+            <NoticeAssignment id="RUT:NoticeAssignment:863" version="any" order="1">
+              <NoticeRef ref="RUT:Notice:863"/>
+              <NoticedObjectRef version="any" ref="RUT:StopPointInJourneyPattern:ID-TRIADEN-fraLorenskog"/>
+            </NoticeAssignment>
+            <NoticeAssignment id="RUT:NoticeAssignment:863-TilLorenskog" version="any" order="1">
+              <NoticeRef ref="RUT:Notice:863-Henting"/>
+              <NoticedObjectRef ref="RUT:Route:863-TilLorenskog"/>
+            </NoticeAssignment>
+            <NoticeAssignment id="RUT:NoticeAssignment:863-FraLorenskog" version="any" order="1">
+              <NoticeRef ref="RUT:Notice:863-Levering"/>
+              <NoticedObjectRef ref="RUT:Route:863-FraLorenskog"/>
+            </NoticeAssignment>
+          </noticeAssignments>
+        </ServiceFrame>
+        <ServiceCalendarFrame id="RUT:ServiceCalendarFrame" version="any">
+          <dayTypes>
+            <DayType id="RUT:DayType:weekdays" version="any">
+              <Name>Weekdays</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Monday Tuesday Wednesday Thursday Friday</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+          </dayTypes>
+        </ServiceCalendarFrame>
+        <TimetableFrame id="RUT:TimetableFrame:863-TilLorenskog" version="any">
+          <validityConditions>
+            <AvailabilityCondition id="availability" version="any">
+              <FromDate>2016-01-01T00:00:00</FromDate>
+              <ToDate>2016-12-31T00:00:00</ToDate>
+              <ValidDayBits>0001001110011100011</ValidDayBits>
+            </AvailabilityCondition>
+            <ValidBetween>
+              <FromDate>2016-01-01T00:00:00</FromDate>
+              <ToDate>2016-12-31T00:00:00</ToDate>
+            </ValidBetween>
+          </validityConditions>
+          <Name>Rute for 2016</Name>
+          <DefaultMode>bus</DefaultMode>
+          <bookingTimes>
+            <AvailabilityCondition id="RUT:AvailabilityCondition:bookingTimes" version="any">
+              <Description>Åpningstider for bookingkontor</Description>
+              <IsAvailable>true</IsAvailable>
+              <dayTypes>
+                <DayTypeRef version="any" ref="RUT:DayType:weekdays"/>
+              </dayTypes>
+              <timebands>
+                <Timeband id="RUT:Timeband:0700-1700" version="any">
+                  <StartTime>07:00:00</StartTime>
+                  <EndTime>17:00:00</EndTime>
+                </Timeband>
+              </timebands>
+            </AvailabilityCondition>
+          </bookingTimes>
+          <vehicleJourneys>
+            <ServiceJourney id="RUT:ServiceJourney:0863-TilLorenskog" version="any">
+              <dayTypes>
+                <DayTypeRef version="any" ref="RUT:DayType:weekdays"/>
+              </dayTypes>
+              <JourneyPatternRef ref="RUT:JourneyPattern:863-TilLorenskog"/>
+              <FlexibleLineRef ref="RUT:FlexibleLine:863"/>
+              <passingTimes>
+                <TimetabledPassingTime id="RUT:ServiceJourney:0863-TilLorenskog_1" version="any">
+                  <StopPointInJourneyPatternRef version="any" ref="RUT:StopPointInJourneyPattern:ID-HANABORG-NORD-tilLorenskog"/>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="RUT:ServiceJourney:0863-TilLorenskog_2" version="any">
+                  <StopPointInJourneyPatternRef version="any" ref="RUT:StopPointInJourneyPattern:ID-HANABORG_ST-tilLorenskog"/>
+                  <ArrivalTime>10:15:00</ArrivalTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="RUT:ServiceJourney:0863-TilLorenskog_3" version="any">
+                  <StopPointInJourneyPatternRef version="any" ref="RUT:StopPointInJourneyPattern:ID-LORENSKOG-tilLorenskog"/>
+                  <ArrivalTime>10:20:00</ArrivalTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="RUT:ServiceJourney:0863-TilLorenskog_4" version="any">
+                  <StopPointInJourneyPatternRef version="any" ref="RUT:StopPointInJourneyPattern:ID-TRIADEN-tilLorenskog"/>
+                  <ArrivalTime>10:25:00</ArrivalTime>
+                </TimetabledPassingTime>
+              </passingTimes>
+            </ServiceJourney>
+            <ServiceJourney id="RUT:ServiceJourney:0863-FraLorenskog" version="any">
+              <dayTypes>
+                <DayTypeRef version="any" ref="RUT:DayType:weekdays"/>
+              </dayTypes>
+              <JourneyPatternRef ref="RUT:JourneyPattern:863-FraLorenskog"/>
+              <FlexibleLineRef ref="RUT:FlexibleLine:863"/>
+              <passingTimes>
+                <TimetabledPassingTime id="RUT:ServiceJourney:0863-FraLorenskog_01" version="any">
+                  <StopPointInJourneyPatternRef version="any" ref="RUT:StopPointInJourneyPattern:ID-TRIADEN-fraLorenskog"/>
+                  <DepartureTime>12:25:00</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="RUT:ServiceJourney:0863-FraLorenskog_02" version="any">
+                  <StopPointInJourneyPatternRef version="any" ref="RUT:StopPointInJourneyPattern:ID-LORENSKOG-fraLorenskog"/>
+                  <DepartureTime>12:30:00</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="RUT:ServiceJourney:0863-FraLorenskog_03" version="any">
+                  <StopPointInJourneyPatternRef version="any" ref="RUT:StopPointInJourneyPattern:ID-HANABORG_ST-fraLorenskog"/>
+                  <DepartureTime>12:35:00</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="RUT:ServiceJourney:0863-FraLorenskog_04" version="any">
+                  <StopPointInJourneyPatternRef version="any" ref="RUT:StopPointInJourneyPattern:ID-HANABORG-NORD-fraLorenskog"/>
+                </TimetabledPassingTime>
+              </passingTimes>
+            </ServiceJourney>
+          </vehicleJourneys>
+          <journeyInterchanges>
+            <ServiceJourneyInterchange id="RUT:ServiceJourneyInterchange:ID-HANABORG_ST-863-to-L1-A" version="any">
+              <Description>2Ø Tog mot Lillestrøm 1019</Description>
+              <ConnectionRef version="any" ref="RUT:Connection:ID-HANABORG-tilLorenskog-ID-TOG-L1-A"/>
+              <Planned>true</Planned>
+              <Guaranteed>false</Guaranteed>
+              <Advertised>true</Advertised>
+              <Controlled>false</Controlled>
+              <StandardWaitTime>PT16M</StandardWaitTime>
+              <FromPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              <ToPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              <FromJourneyRef version="any" ref="RUT:ServiceJourney:0863-TilLorenskog"/>
+              <ToJourneyRef ref="NSB:ServiceJourney:L1-Spikkestad-1-ExternalRef"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="RUT:ServiceJourneyInterchange:ID-HANABORG_ST-863-to-L1-B" version="any">
+              <Description>2Ø Tog mot Lillestrøm 1031</Description>
+              <ConnectionRef version="any" ref="RUT:Connection:ID-HANABORG-tilLorenskog-ID-TOG-L1-B"/>
+              <Planned>true</Planned>
+              <Guaranteed>false</Guaranteed>
+              <Advertised>true</Advertised>
+              <Controlled>false</Controlled>
+              <StandardWaitTime>PT16M</StandardWaitTime>
+              <FromPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              <ToPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              <FromJourneyRef version="any" ref="RUT:ServiceJourney:0863-TilLorenskog"/>
+              <ToJourneyRef ref="NSB:ServiceJourney:L1-Lillestrom-1-ExtenalRef"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="RUT:ServiceJourneyInterchange:ID-HANABORG_ST-863-to-L1-C" version="any">
+              <Description>2Ø Tog fra Oslo 1219</Description>
+              <ConnectionRef version="any" ref="RUT:Connection:ID-HANABORG-fraLorenskog-ID-TOG-L1-C"/>
+              <Planned>true</Planned>
+              <Guaranteed>false</Guaranteed>
+              <Advertised>true</Advertised>
+              <Controlled>false</Controlled>
+              <StandardWaitTime>PT16M</StandardWaitTime>
+              <FromPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              <ToPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              <FromJourneyRef version="any" ref="RUT:ServiceJourney:0863-FraLorenskog"/>
+              <ToJourneyRef ref="NSB:ServiceJourney:L1-Lillestrom-2-ExtenalRef"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="RUT:ServiceJourneyInterchange:ID-HANABORG_ST-863-to-L1-D" version="any">
+              <Description>2Ø Tog fra Lillestrøm 1231</Description>
+              <ConnectionRef version="any" ref="RUT:Connection:ID-HANABORG-fraLorenskog-ID-TOG-L1-D"/>
+              <Planned>true</Planned>
+              <Guaranteed>false</Guaranteed>
+              <Advertised>true</Advertised>
+              <Controlled>false</Controlled>
+              <StandardWaitTime>PT4M</StandardWaitTime>
+              <FromPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              <ToPointRef version="any" ref="RUT:ScheduledStopPoint:ID-HANABORG_ST"/>
+              <FromJourneyRef version="any" ref="RUT:ServiceJourney:0863-FraLorenskog"/>
+              <ToJourneyRef ref="NSB:ServiceJourney:L1-Spikkestad-2-ExtenalRef"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="RUT:ServiceJourneyInterchange:ID-LORENSKOG-863-to-401-A" version="any">
+              <Description>2Ø Buss 401 mot Oslo 1022</Description>
+              <ConnectionRef version="any" ref="RUT:Connection:ID-LORENSKOG-tilLorenskog-ID-BUSS-401-A"/>
+              <Planned>true</Planned>
+              <Guaranteed>false</Guaranteed>
+              <Advertised>true</Advertised>
+              <Controlled>false</Controlled>
+              <StandardWaitTime>PT2M</StandardWaitTime>
+              <FromPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              <ToPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              <FromJourneyRef version="any" ref="RUT:ServiceJourney:0863-TilLorenskog"/>
+              <ToJourneyRef ref="RUT:ServiceJourney:401-Oslo-1-ExtenalRef"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="RUT:ServiceJourneyInterchange:ID-LORENSKOG-863-to-401-B" version="any">
+              <Description>2Ø Buss 401 mot Oslo 1022</Description>
+              <ConnectionRef version="any" ref="RUT:Connection:ID-LORENSKOG-tilLorenskog-ID-BUSS-401-B"/>
+              <Planned>true</Planned>
+              <Guaranteed>false</Guaranteed>
+              <Advertised>true</Advertised>
+              <Controlled>false</Controlled>
+              <StandardWaitTime>PT4M</StandardWaitTime>
+              <FromPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              <ToPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              <FromJourneyRef version="any" ref="RUT:ServiceJourney:0863-TilLorenskog"/>
+              <ToJourneyRef ref="RUT:ServiceJourney:401-Lillestrom-1-ExtenalRef"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="RUT:ServiceJourneyInterchange:ID-LORENSKOG-863-to-401-C" version="any">
+              <Description>2Ø Buss 401 fra Oslo 1224</Description>
+              <ConnectionRef version="any" ref="RUT:Connection:ID-LORENSKOG-fraLorenskog-ID-BUSS-401-C"/>
+              <Planned>true</Planned>
+              <Guaranteed>false</Guaranteed>
+              <Advertised>true</Advertised>
+              <Controlled>false</Controlled>
+              <StandardWaitTime>PT6M</StandardWaitTime>
+              <FromPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              <ToPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              <FromJourneyRef version="any" ref="RUT:ServiceJourney:0863-TilLorenskog"/>
+              <ToJourneyRef ref="RUT:ServiceJourney:401-Lillestrom-1-ExtenalRef"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="RUT:ServiceJourneyInterchange:ID-LORENSKOG-863-to-401-D" version="any">
+              <Description>2Ø Buss 401 fra Lillestrøm 1222</Description>
+              <ConnectionRef version="any" ref="RUT:Connection:ID-LORENSKOG-fraLorenskog-ID-BUSS-401-D"/>
+              <Planned>true</Planned>
+              <Guaranteed>false</Guaranteed>
+              <Advertised>true</Advertised>
+              <Controlled>false</Controlled>
+              <StandardWaitTime>PT8M</StandardWaitTime>
+              <FromPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              <ToPointRef version="any" ref="RUT:ScheduledStopPoint:ID-LORENSKOG"/>
+              <FromJourneyRef version="any" ref="RUT:ServiceJourney:0863-TilLorenskog"/>
+              <ToJourneyRef ref="RUT:ServiceJourney:401-Oslo-2-ExtenalRef"/>
+            </ServiceJourneyInterchange>
+          </journeyInterchanges>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

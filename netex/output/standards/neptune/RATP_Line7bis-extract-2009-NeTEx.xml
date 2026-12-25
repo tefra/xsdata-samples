@@ -1,0 +1,1892 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns:acsb="http://www.ifopt.org.uk/acsb" xmlns:ifopt="http://www.ifopt.org.uk/ifopt" xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:siri="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2009-08-01T09:30:00Z</RequestTimestamp>
+    <ParticipantRef>RATP110</ParticipantRef>
+    <topics>
+      <NetworkFrameTopic>
+        <Current/>
+        <CompositeFrameRef ref="RATP_PIVI:Neptune:ServiceAndTimetableFrame:100110107"/>
+      </NetworkFrameTopic>
+    </topics>
+    <RequestPolicy>
+      <RequestDetail>NoGeometry</RequestDetail>
+    </RequestPolicy>
+  </PublicationRequest>
+  <Description>RATP Line 7b NeTEx example - based on reall 2009 data</Description>
+  <dataObjects>
+    <CompositeFrame id="RATP:Neptune:CompositeFrame:100110107" created="2009-12-02T00:00:00Z" version="1">
+      <Name>NEPTUNE Mapping Frame</Name>
+      <TypeOfFrameRef version="01" ref="Neptune:TypeOfFrame:CompositeFrame"/>
+      <codespaces>
+        <Codespace id="ratp_pivi_data">
+          <Xmlns>RATP_PIVI</Xmlns>
+          <XmlnsUrl>http://www.ratp.fr/ratp</XmlnsUrl>
+          <Description>RATP datas</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="ratp_pivi_data"/>
+        <DefaultLocale>
+          <TimeZoneOffset>-1</TimeZoneOffset>
+          <SummerTimeZoneOffset>-2</SummerTimeZoneOffset>
+          <DefaultLanguage>fr</DefaultLanguage>
+        </DefaultLocale>
+        <DefaultLocationSystem>EPSG:4326</DefaultLocationSystem>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="Neptune:ResourceFrame:FrameProfile01" version="any">
+          <Name>RATP--Neptune-Line Profile </Name>
+          <codespaces>
+            <Codespace id="neptune_data">
+              <Xmlns>Neptune</Xmlns>
+              <XmlnsUrl>http://www.Neptune.fr/Neptune</XmlnsUrl>
+              <Description>Neptune data </Description>
+            </Codespace>
+          </codespaces>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="neptune_data"/>
+          </FrameDefaults>
+          <typesOfValue>
+            <TypeOfValidity id="Neptune:TypeOfValidity:WeeklyPlanned" version="01">
+              <Name>Weekley export of Neptune  Planned data</Name>
+              <Periodicity>P7D</Periodicity>
+              <Nature>planned</Nature>
+            </TypeOfValidity>
+            <TypeOfFrame id="Neptune:TypeOfFrame:CompositeFrame" version="01">
+              <Name>Neptune Profile:  Composite Frame </Name>
+              <Description>RATP--Neptune-Line-xxxxxx  frames will be composite frame containing Service, Timetable (and Service Calendar) and Resource frames with all the usual NEPTUNE attributes filled in, for a given line xxxxx.</Description>
+              <TypeOfValidityRef version="01" ref="Neptune:TypeOfValidity:WeeklyPlanned"/>
+              <FrameClassRef nameOfClass="CompositeFrame"/>
+              <classes>
+                <ClassInFrameRef nameOfClass="AvailabilityCondition" classRefType="memberReferences"/>
+              </classes>
+              <includes>
+                <TypeOfFrame id="Neptune:TypeOfFrame:TimetableFrame" version="01">
+                  <Name>Neptune Profile:ServiceCalendar  Frame </Name>
+                  <FrameClassRef nameOfClass="TimetableFrame"/>
+                  <classes>
+                    <ClassInFrameRef nameOfClass="TimetableFrame"/>
+                    <ClassInFrameRef nameOfClass="ServiceJourney"/>
+                    <ClassInFrameRef nameOfClass="JourneyPart"/>
+                  </classes>
+                </TypeOfFrame>
+                <TypeOfFrame id="Neptune:TypeOfFrame:ServiceFrame" version="01">
+                  <Name>Neptune Profile:  Service  Frame </Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                  <classes>
+                    <ClassInFrameRef nameOfClass="ScheduledStopPoint" classRefType="memberReferences"/>
+                    <ClassInFrameRef nameOfClass="ServicePattern" classRefType="memberReferences"/>
+                    <ClassInFrameRef nameOfClass="Network" classRefType="memberReferences"/>
+                    <ClassInFrame>
+                      <attributes>
+                        <ClassAttributeInFrame name="Name">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="lines">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                    </ClassInFrame>
+                    <ClassInFrameRef nameOfClass="RoutePoint" classRefType="memberReferences"/>
+                    <ClassInFrameRef nameOfClass="RouteLink" classRefType="memberReferences"/>
+                    <ClassInFrameRef nameOfClass="Line" classRefType="memberReferences"/>
+                    <ClassInFrameRef nameOfClass="Route" classRefType="memberReferences"/>
+                    <ClassInFrameRef nameOfClass="Direction" classRefType="memberReferences"/>
+                    <ClassInFrameRef nameOfClass="TariffZone" classRefType="memberReferences"/>
+                    <ClassInFrameRef nameOfClass="PassengerStopAssignment" classRefType="memberReferences"/>
+                  </classes>
+                </TypeOfFrame>
+                <TypeOfFrame id="Neptune:TypeOfFrame:SiteFrame" version="01">
+                  <Name>Neptune Profile:  Site  Frame </Name>
+                  <FrameClassRef nameOfClass="SiteFrame"/>
+                  <classes>
+                    <ClassInFrameRef nameOfClass="StopPlace" classRefType="memberReferences"/>
+                  </classes>
+                </TypeOfFrame>
+                <TypeOfFrame id="Neptune:TypeOfFrame:ServiceCalendarFrame" version="01">
+                  <Name>Neptune Profile:ServceCalendar  Frame </Name>
+                  <FrameClassRef nameOfClass="ServiceCalendarFrame"/>
+                  <classes>
+                    <ClassInFrameRef nameOfClass="ServiceCalendar" classRefType="memberReferences"/>
+                    <ClassInFrameRef nameOfClass="DayType" classRefType="memberReferences"/>
+                    <ClassInFrameRef nameOfClass="DayTypeAssignment" classRefType="memberReferences"/>
+                  </classes>
+                </TypeOfFrame>
+                <TypeOfFrame id="Neptune:TypeOfFrame:ResourceFrame" version="01">
+                  <Name>Neptune Profile:  Resource Frame </Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                  <classes>
+                    <ClassInFrameRef nameOfClass="TypeOfFrame" classRefType="memberReferences"/>
+                    <ClassInFrameRef nameOfClass="Operator" classRefType="memberReferences"/>
+                    <ClassInFrameRef nameOfClass="Authority" classRefType="memberReferences"/>
+                  </classes>
+                </TypeOfFrame>
+              </includes>
+            </TypeOfFrame>
+          </typesOfValue>
+          <organisations>
+            <Operator id="RATP_PIVI:Company:100" version="1">
+              <CompanyNumber>100</CompanyNumber>
+              <Name>RATP</Name>
+            </Operator>
+          </organisations>
+        </ResourceFrame>
+        <ServiceFrame id="RATP_PIVI:ServiceFrame:100110107" version="any">
+          <Network id="RATP_PIVI:PTNetwork:110" changed="2009-12-02T00:00:00Z" version="1">
+            <privateCodes>
+              <PrivateCode>110</PrivateCode>
+            </privateCodes>
+            <Name>METRO</Name>
+            <Description>Réseau de métro de la RATP</Description>
+          </Network>
+          <directions>
+            <Direction id="RATP_PIVI:Route:317452:Direction" version="any">
+              <Name>7B (PRE-SAINT-GERVAIS &lt;-&gt; LOUIS BLANC)</Name>
+              <DirectionType>outbound</DirectionType>
+            </Direction>
+            <Direction id="RATP_PIVI:Route:317453:Direction" version="any">
+              <Name>7B (PRE-SAINT-GERVAIS &lt;-&gt; LOUIS BLANC)</Name>
+              <DirectionType>inbound</DirectionType>
+            </Direction>
+          </directions>
+          <routePoints>
+            <RoutePoint id="RATP_PIVI:RoutePoint:317452A0A5246063" version="1">
+              <Name>Pré-Saint-Gervais</Name>
+              <Location>
+                <Longitude>2.3985600000000000</Longitude>
+                <Latitude>48.8803670000000000</Latitude>
+              </Location>
+              <projections>
+                <PointProjection id="RATP_PIVI:PointProjection:317452A0A5246063" version="any">
+                  <ProjectedPointRef version="1" ref="RATP_PIVI:StopPoint:5246063"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RATP_PIVI:RoutePoint:317452A1A5246062" version="1">
+              <Name>Danube</Name>
+              <Location>
+                <Longitude>2.3930700000000000</Longitude>
+                <Latitude>48.8820050000000000</Latitude>
+              </Location>
+              <projections>
+                <PointProjection id="RATP_PIVI:PointProjection:317452A1A5246062" version="any">
+                  <ProjectedPointRef version="1" ref="RATP_PIVI:StopPoint:5246062"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RATP_PIVI:RoutePoint:317452A2A5246067" version="1">
+              <Name>Botzaris</Name>
+              <Location>
+                <Longitude>2.3891290000000000</Longitude>
+                <Latitude>48.8792840000000000</Latitude>
+              </Location>
+              <projections>
+                <PointProjection id="RATP_PIVI:PointProjection:317452A2A5246067" version="any">
+                  <ProjectedPointRef version="1" ref="RATP_PIVI:StopPoint:5246067"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RATP_PIVI:RoutePoint:317452A3A5246068" version="1">
+              <Name>Buttes-Chaumont</Name>
+              <Location>
+                <Longitude>2.3812380000000000</Longitude>
+                <Latitude>48.8774980000000000</Latitude>
+              </Location>
+              <projections>
+                <PointProjection id="RATP_PIVI:PointProjection:317452A3A5246068" version="any">
+                  <ProjectedPointRef version="1" ref="RATP_PIVI:StopPoint:5246068"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RATP_PIVI:RoutePoint:317452A4A5246069" version="1">
+              <Name>Bolivar</Name>
+              <Location>
+                <Longitude>2.3739370000000000</Longitude>
+                <Latitude>48.8808080000000000</Latitude>
+              </Location>
+              <projections>
+                <PointProjection id="RATP_PIVI:PointProjection:317452A4A5246069" version="any">
+                  <ProjectedPointRef version="1" ref="RATP_PIVI:StopPoint:5246069"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RATP_PIVI:RoutePoint:317452A5A5246066" version="1">
+              <Name>Jaurès</Name>
+              <Location>
+                <Longitude>2.3703270000000000</Longitude>
+                <Latitude>48.8824990000000000</Latitude>
+              </Location>
+              <projections>
+                <PointProjection id="RATP_PIVI:PointProjection:317452A5A5246066" version="any">
+                  <ProjectedPointRef version="1" ref="RATP_PIVI:StopPoint:5246066"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RATP_PIVI:RoutePoint:317452A6A5246065" version="1">
+              <Name>Louis Blanc</Name>
+              <Location>
+                <Longitude>2.3654890000000000</Longitude>
+                <Latitude>48.8812240000000000</Latitude>
+              </Location>
+              <projections>
+                <PointProjection id="RATP_PIVI:PointProjection:317452A6A5246065" version="any">
+                  <ProjectedPointRef version="1" ref="RATP_PIVI:StopPoint:5246065"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RATP_PIVI:RoutePoint:317453A0A5246074" version="1">
+              <Name>Louis Blanc</Name>
+              <Location>
+                <Longitude>2.3654890000000000</Longitude>
+                <Latitude>48.8812240000000000</Latitude>
+              </Location>
+              <projections>
+                <PointProjection id="RATP_PIVI:PointProjection:317453A0A5246074" version="any">
+                  <ProjectedPointRef version="1" ref="RATP_PIVI:StopPoint:5246074"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RATP_PIVI:RoutePoint:317453A1A5246073" version="1">
+              <Name>Jaurès</Name>
+              <Location>
+                <Longitude>2.3703270000000000</Longitude>
+                <Latitude>48.8824990000000000</Latitude>
+              </Location>
+              <projections>
+                <PointProjection id="RATP_PIVI:PointProjection:317453A1A5246073" version="any">
+                  <ProjectedPointRef version="1" ref="RATP_PIVI:StopPoint:5246073"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RATP_PIVI:RoutePoint:317453A2A5246070" version="1">
+              <Name>Bolivar</Name>
+              <Location>
+                <Longitude>2.3739370000000000</Longitude>
+                <Latitude>48.8808080000000000</Latitude>
+              </Location>
+              <projections>
+                <PointProjection id="RATP_PIVI:PointProjection:317453A2A5246070" version="any">
+                  <ProjectedPointRef version="1" ref="RATP_PIVI:StopPoint:5246070"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RATP_PIVI:RoutePoint:317453A3A5246071" version="1">
+              <Name>Buttes-Chaumont</Name>
+              <Location>
+                <Longitude>2.3812380000000000</Longitude>
+                <Latitude>48.8774980000000000</Latitude>
+              </Location>
+              <projections>
+                <PointProjection id="RATP_PIVI:PointProjection:317453A3A5246071" version="any">
+                  <ProjectedPointRef version="1" ref="RATP_PIVI:StopPoint:5246071"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RATP_PIVI:RoutePoint:317453A4A5246072" version="1">
+              <Name>Botzaris</Name>
+              <Location>
+                <Longitude>2.3891290000000000</Longitude>
+                <Latitude>48.8792840000000000</Latitude>
+              </Location>
+              <projections>
+                <PointProjection id="RATP_PIVI:PointProjection:317453A4A5246072" version="any">
+                  <ProjectedPointRef version="1" ref="RATP_PIVI:StopPoint:5246072"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RATP_PIVI:RoutePoint:317453A5A5246064" version="1">
+              <Name>Place des Fêtes</Name>
+              <Location>
+                <Longitude>2.3929560000000000</Longitude>
+                <Latitude>48.8772240000000000</Latitude>
+              </Location>
+              <projections>
+                <PointProjection id="RATP_PIVI:PointProjection:317453A5A5246064" version="any">
+                  <ProjectedPointRef version="1" ref="RATP_PIVI:StopPoint:5246064"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RATP_PIVI:RoutePoint:317453A6A5246075" version="1">
+              <Name>Pré-Saint-Gervais</Name>
+              <Location>
+                <Longitude>2.3985600000000000</Longitude>
+                <Latitude>48.8803670000000000</Latitude>
+              </Location>
+              <projections>
+                <PointProjection id="RATP_PIVI:PointProjection:317453A6A5246075" version="any">
+                  <ProjectedPointRef version="1" ref="RATP_PIVI:StopPoint:5246075"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+          </routePoints>
+          <routeLinks>
+            <RouteLink id="RATP_PIVI:RouteLink:363A367" version="any">
+              <FromPointRef version="1" ref="RATP_PIVI:RoutePoint:317452A1A5246062"/>
+              <ToPointRef version="1" ref="RATP_PIVI:RoutePoint:317452A2A5246067"/>
+            </RouteLink>
+            <RouteLink id="RATP_PIVI:RouteLink:375A369" version="any">
+              <FromPointRef version="1" ref="RATP_PIVI:RoutePoint:317453A4A5246072"/>
+              <ToPointRef version="1" ref="RATP_PIVI:RoutePoint:317453A5A5246064"/>
+            </RouteLink>
+            <RouteLink id="RATP_PIVI:RouteLink:362A368" version="any">
+              <FromPointRef version="1" ref="RATP_PIVI:RoutePoint:317453A0A5246074"/>
+              <ToPointRef version="1" ref="RATP_PIVI:RoutePoint:317453A1A5246073"/>
+            </RouteLink>
+            <RouteLink id="RATP_PIVI:RouteLink:371A375" version="any">
+              <FromPointRef version="1" ref="RATP_PIVI:RoutePoint:317453A3A5246071"/>
+              <ToPointRef version="1" ref="RATP_PIVI:RoutePoint:317453A4A5246072"/>
+            </RouteLink>
+            <RouteLink id="RATP_PIVI:RouteLink:374A366" version="any">
+              <FromPointRef version="1" ref="RATP_PIVI:RoutePoint:317452A3A5246068"/>
+              <ToPointRef version="1" ref="RATP_PIVI:RoutePoint:317452A4A5246069"/>
+            </RouteLink>
+            <RouteLink id="RATP_PIVI:RouteLink:369A370" version="any">
+              <FromPointRef version="1" ref="RATP_PIVI:RoutePoint:317453A5A5246064"/>
+              <ToPointRef version="1" ref="RATP_PIVI:RoutePoint:317453A6A5246075"/>
+            </RouteLink>
+            <RouteLink id="RATP_PIVI:RouteLink:367A374" version="any">
+              <FromPointRef version="1" ref="RATP_PIVI:RoutePoint:317452A2A5246067"/>
+              <ToPointRef version="1" ref="RATP_PIVI:RoutePoint:317452A3A5246068"/>
+            </RouteLink>
+            <RouteLink id="RATP_PIVI:RouteLink:373A364" version="any">
+              <FromPointRef version="1" ref="RATP_PIVI:RoutePoint:317452A5A5246066"/>
+              <ToPointRef version="1" ref="RATP_PIVI:RoutePoint:317452A6A5246065"/>
+            </RouteLink>
+            <RouteLink id="RATP_PIVI:RouteLink:372A363" version="any">
+              <FromPointRef version="1" ref="RATP_PIVI:RoutePoint:317452A0A5246063"/>
+              <ToPointRef version="1" ref="RATP_PIVI:RoutePoint:317452A1A5246062"/>
+            </RouteLink>
+            <RouteLink id="RATP_PIVI:RouteLink:366A373" version="any">
+              <FromPointRef version="1" ref="RATP_PIVI:RoutePoint:317452A4A5246069"/>
+              <ToPointRef version="1" ref="RATP_PIVI:RoutePoint:317452A5A5246066"/>
+            </RouteLink>
+            <RouteLink id="RATP_PIVI:RouteLink:368A365" version="any">
+              <FromPointRef version="1" ref="RATP_PIVI:RoutePoint:317453A1A5246073"/>
+              <ToPointRef version="1" ref="RATP_PIVI:RoutePoint:317453A2A5246070"/>
+            </RouteLink>
+            <RouteLink id="RATP_PIVI:RouteLink:365A371" version="any">
+              <FromPointRef version="1" ref="RATP_PIVI:RoutePoint:317453A2A5246070"/>
+              <ToPointRef version="1" ref="RATP_PIVI:RoutePoint:317453A3A5246071"/>
+            </RouteLink>
+          </routeLinks>
+          <routes>
+            <Route id="RATP_PIVI:Route:317452" version="1">
+              <Name>1001101070001</Name>
+              <DirectionRef version="any" ref="RATP_PIVI:Route:317452:Direction"/>
+              <pointsInSequence>
+                <PointOnRoute id="RATP_PIVI:Route:317452-01-1" version="any">
+                  <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317452A0A5246063"/>
+                </PointOnRoute>
+                <PointOnRoute id="RATP_PIVI:PointOnRoute:317452-02-2" version="any">
+                  <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317452A1A5246062"/>
+                </PointOnRoute>
+                <PointOnRoute id="RATP_PIVI:PointOnRoute:317452-03-3" version="any">
+                  <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317452A2A5246067"/>
+                </PointOnRoute>
+                <PointOnRoute id="RATP_PIVI:PointOnRoute:317452-04-4" version="any">
+                  <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317452A3A5246068"/>
+                </PointOnRoute>
+                <PointOnRoute id="RATP_PIVI:PointOnRoute:317452-05-5" version="any">
+                  <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317452A4A5246069"/>
+                </PointOnRoute>
+                <PointOnRoute id="RATP_PIVI:PointOnRoute:317452-06-6" version="any">
+                  <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317452A5A5246066"/>
+                </PointOnRoute>
+                <PointOnRoute id="RATP_PIVI:PointOnRoute:317452-07-7" version="any">
+                  <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317452A6A5246065"/>
+                </PointOnRoute>
+              </pointsInSequence>
+            </Route>
+            <Route id="RATP_PIVI:Route:317453" version="1">
+              <Name>1001101070001</Name>
+              <DirectionRef version="any" ref="RATP_PIVI:Route:317453:Direction"/>
+              <pointsInSequence>
+                <PointOnRoute id="RATP_PIVI:PointOnRoute:317453-01-1" version="any">
+                  <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317453A0A5246074"/>
+                </PointOnRoute>
+                <PointOnRoute id="RATP_PIVI:PointOnRoute:317453-02-2" version="any">
+                  <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317453A1A5246073"/>
+                </PointOnRoute>
+                <PointOnRoute id="RATP_PIVI:PointOnRoute:317453-03-3" version="any">
+                  <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317453A2A5246070"/>
+                </PointOnRoute>
+                <PointOnRoute id="RATP_PIVI:PointOnRoute:317453-04-4" version="any">
+                  <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317453A3A5246071"/>
+                </PointOnRoute>
+                <PointOnRoute id="RATP_PIVI:PointOnRoute:317453-05-5" version="any">
+                  <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317453A4A5246072"/>
+                </PointOnRoute>
+                <PointOnRoute id="RATP_PIVI:PointOnRoute:317453-06-6" version="any">
+                  <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317453A5A5246064"/>
+                </PointOnRoute>
+                <PointOnRoute id="RATP_PIVI:PointOnRoute:317453-07-7" version="any">
+                  <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317453A6A5246075"/>
+                </PointOnRoute>
+              </pointsInSequence>
+            </Route>
+          </routes>
+          <lines>
+            <Line id="RATP_PIVI:Line:100110107" version="1">
+              <Name>7B</Name>
+              <TransportMode>metro</TransportMode>
+              <PublicCode>100110107</PublicCode>
+              <routes>
+                <RouteRef version="1" ref="RATP_PIVI:Route:317452"/>
+                <RouteRef version="1" ref="RATP_PIVI:Route:317453"/>
+              </routes>
+            </Line>
+          </lines>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="RATP_PIVI:StopPoint:5246069" version="1">
+              <Name>Bolivar</Name>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RATP_PIVI:StopPoint:317453A1A5246073" version="1">
+              <Name>MISSING POINT.</Name>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RATP_PIVI:StopPoint:5246072" version="1">
+              <Name>Botzaris</Name>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RATP_PIVI:StopPoint:5246067" version="1">
+              <Name>Botzaris</Name>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RATP_PIVI:StopPoint:5246070" version="1">
+              <Name>MISSING</Name>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RATP_PIVI:StopPoint:5246071" version="1">
+              <Name>Buttes-Chaumont</Name>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RATP_PIVI:StopPoint:5246068" version="1">
+              <Name>Buttes-Chaumont</Name>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RATP_PIVI:StopPoint:5246062" version="1">
+              <Name>Danube</Name>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RATP_PIVI:StopPoint:5246066" version="1">
+              <Name>Jaurès</Name>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RATP_PIVI:StopPoint:5246073" version="1">
+              <Name>Jaurès</Name>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RATP_PIVI:StopPoint:5246074" version="1">
+              <Name>Louis Blanc</Name>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RATP_PIVI:StopPoint:5246065" version="1">
+              <Name>Louis Blanc</Name>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RATP_PIVI:StopPoint:5246064" version="1">
+              <Name>Place des Fêtes</Name>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RATP_PIVI:StopPoint:5246075" version="1">
+              <Name>Pré-Saint-Gervais</Name>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RATP_PIVI:StopPoint:5246063" version="1">
+              <Name>Pré-Saint-Gervais</Name>
+              <TimingPointStatus>timingPoint</TimingPointStatus>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <servicePatterns>
+            <ServicePattern id="RATP_PIVI:ServicePattern:514339" version="1">
+              <Name>101</Name>
+              <RouteRef version="1" ref="RATP_PIVI:Route:317452"/>
+              <pointsInSequence>
+                <StopPointInJourneyPattern id="RATP_PIVI:Route:317452-1-1" version="1">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246063"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RATP_PIVI:Route:317452-2-2" version="1">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246062"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RATP_PIVI:Route:317452-3-3" version="1">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246067"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RATP_PIVI:Route:317452-4-4" version="1">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246068"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RATP_PIVI:Route:317452-5-5" version="1">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246069"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RATP_PIVI:Route:317452-6-6" version="1">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246066"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RATP_PIVI:Route:317452-7-7" version="1">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246065"/>
+                </StopPointInJourneyPattern>
+              </pointsInSequence>
+            </ServicePattern>
+            <ServicePattern id="RATP_PIVI:ServicePattern:514340" version="1">
+              <Name>201</Name>
+              <RouteRef version="1" ref="RATP_PIVI:Route:317453"/>
+              <pointsInSequence>
+                <StopPointInJourneyPattern id="RATP_PIVI:Route:514340-1-1" version="1">
+                  <ScheduledStopPointRef ref="RATP_PIVI:RoutePoint:317453A0A5246074"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RATP_PIVI:Route:514340-2-2" version="1">
+                  <ScheduledStopPointRef ref="RATP_PIVI:RoutePoint:317453A1A5246073"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RATP_PIVI:Route:514340-3-3" version="1">
+                  <ScheduledStopPointRef ref="RATP_PIVI:RoutePoint:317453A2A5246070"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RATP_PIVI:Route:514340-4-4" version="1">
+                  <ScheduledStopPointRef ref="RATP_PIVI:RoutePoint:317453A3A5246071"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RATP_PIVI:Route:514340-5-5" version="1">
+                  <ScheduledStopPointRef ref="RATP_PIVI:RoutePoint:317453A4A5246072"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RATP_PIVI:Route:514340-6-6" version="1">
+                  <ScheduledStopPointRef ref="RATP_PIVI:RoutePoint:317453A5A5246064"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RATP_PIVI:Route:514340-7-7" version="1">
+                  <ScheduledStopPointRef ref="RATP_PIVI:RoutePoint:317453A6A5246075"/>
+                </StopPointInJourneyPattern>
+              </pointsInSequence>
+            </ServicePattern>
+          </servicePatterns>
+          <tariffZones>
+            <TariffZone id="RATP_PIVI:TariffZone:1" version="any">
+              <Name>Zone 1</Name>
+              <members>
+                <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317452A0A5246063"/>
+                <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317452A1A5246062"/>
+                <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317452A2A5246067"/>
+                <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317452A3A5246068"/>
+                <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317452A4A5246069"/>
+                <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317452A5A5246066"/>
+                <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317452A6A5246065"/>
+                <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317453A0A5246074"/>
+                <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317453A1A5246073"/>
+                <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317453A2A5246070"/>
+                <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317453A3A5246071"/>
+                <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317453A4A5246072"/>
+                <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317453A5A5246064"/>
+                <RoutePointRef version="1" ref="RATP_PIVI:RoutePoint:317453A6A5246075"/>
+              </members>
+            </TariffZone>
+          </tariffZones>
+          <stopAssignments>
+            <PassengerStopAssignment id="RATP_PIVI:PassengerStopAssignment:5246067-1" version="any">
+              <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246067"/>
+              <StopPlaceRef version="1" ref="RATP_PIVI:StopArea:430399"/>
+              <QuayRef version="1" ref="RATP_PIVI:Quay:5246067"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RATP_PIVI:PassengerStopAssignment:5246072-1" version="any">
+              <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246072"/>
+              <StopPlaceRef version="1" ref="RATP_PIVI:StopArea:430399"/>
+              <QuayRef version="1" ref="RATP_PIVI:Quay:5246072"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RATP_PIVI:PassengerStopAssignment:5246069-1" version="any">
+              <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246069"/>
+              <StopPlaceRef version="1" ref="RATP_PIVI:StopArea:430398"/>
+              <QuayRef version="1" ref="RATP_PIVI:Quay:5246069"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RATP_PIVI:PassengerStopAssignment:5246070-1" version="any">
+              <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246070"/>
+              <StopPlaceRef version="1" ref="RATP_PIVI:StopArea:430398"/>
+              <QuayRef version="1" ref="RATP_PIVI:Quay:5246070"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RATP_PIVI:PassengerStopAssignment:5246068-1" version="any">
+              <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246068"/>
+              <StopPlaceRef version="1" ref="RATP_PIVI:StopArea:430397"/>
+              <QuayRef version="1" ref="RATP_PIVI:Quay:5246068"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RATP_PIVI:PassengerStopAssignment:5246071-1" version="any">
+              <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246071"/>
+              <StopPlaceRef version="1" ref="RATP_PIVI:StopArea:430397"/>
+              <QuayRef version="1" ref="RATP_PIVI:Quay:5246071"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RATP_PIVI:PassengerStopAssignment:5246062-1" version="any">
+              <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246062"/>
+              <StopPlaceRef version="1" ref="RATP_PIVI:StopArea:430396"/>
+              <QuayRef version="1" ref="RATP_PIVI:Quay:5246062"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RATP_PIVI:PassengerStopAssignment:5246063-1" version="any">
+              <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246063"/>
+              <StopPlaceRef version="1" ref="RATP_PIVI:StopArea:430395"/>
+              <QuayRef version="1" ref="RATP_PIVI:Quay:5246063"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RATP_PIVI:PassengerStopAssignment:5246075-1" version="any">
+              <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246075"/>
+              <StopPlaceRef version="1" ref="RATP_PIVI:StopArea:430395"/>
+              <QuayRef version="1" ref="RATP_PIVI:Quay:5246075"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RATP_PIVI:PassengerStopAssignment:5246065-1" version="any">
+              <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246065"/>
+              <StopPlaceRef version="1" ref="RATP_PIVI:StopArea:5988"/>
+              <QuayRef version="1" ref="RATP_PIVI:Quay:5246065"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RATP_PIVI:PassengerStopAssignment:5246074-1" version="any">
+              <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246074"/>
+              <StopPlaceRef version="1" ref="RATP_PIVI:StopArea:5988"/>
+              <QuayRef version="1" ref="RATP_PIVI:Quay:5246074"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RATP_PIVI:PassengerStopAssignment:5246066-1" version="any">
+              <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246066"/>
+              <StopPlaceRef version="1" ref="RATP_PIVI:StopArea:5766"/>
+              <QuayRef version="1" ref="RATP_PIVI:Quay:5246066"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RATP_PIVI:PassengerStopAssignment:5246073-1" version="any">
+              <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246073"/>
+              <StopPlaceRef version="1" ref="RATP_PIVI:StopArea:5766"/>
+              <QuayRef version="1" ref="RATP_PIVI:Quay:5246073"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RATP_PIVI:PassengerStopAssignment:5246064-1" version="any">
+              <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246064"/>
+              <StopPlaceRef version="1" ref="RATP_PIVI:StopArea:768"/>
+              <QuayRef version="1" ref="RATP_PIVI:Quay:5246064"/>
+            </PassengerStopAssignment>
+          </stopAssignments>
+        </ServiceFrame>
+        <SiteFrame id="RATP_PIVI:SiteFrame:SF01" version="any">
+          <stopPlaces>
+            <StopPlace id="RATP_PIVI:StopArea:430399" version="1">
+              <TopographicPlaceView>
+                <Name>Botzaris</Name>
+              </TopographicPlaceView>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+              </tariffZones>
+              <quays>
+                <Quay id="RATP_PIVI:Quay:5246072" version="1">
+                  <Centroid>
+                    <Location id="GML_Quay_5246072">
+                      <Longitude>2.3891290000000000</Longitude>
+                      <Latitude>48.8792840000000000</Latitude>
+                      <gml:pos srsName="EPSG:9801">603862.0 2431221.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <PostalAddress id="RATP_PIVI:PostalAddress:5246072" version="any">
+                    <CountryRef ref="fr"/>
+                    <AddressLine1>Botzaris (80 rue)</AddressLine1>
+                    <PostCode>75119</PostCode>
+                  </PostalAddress>
+                  <TransportMode>metro</TransportMode>
+                  <tariffZones>
+                    <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+                  </tariffZones>
+                  <Label>Botzaris</Label>
+                  <QuayType>metroPlatform</QuayType>
+                </Quay>
+                <Quay id="RATP_PIVI:Quay:5246067" version="1">
+                  <Centroid>
+                    <Location id="GML_Quay_5246067">
+                      <Longitude>2.3891290000000000</Longitude>
+                      <Latitude>48.8792840000000000</Latitude>
+                      <gml:pos srsName="EPSG:9801">603862.0 2431221.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <PostalAddress id="RATP_PIVI:PostalAddress:5246067" version="any">
+                    <CountryRef ref="fr"/>
+                    <AddressLine1>Botzaris (80 rue)</AddressLine1>
+                    <PostCode>75119</PostCode>
+                  </PostalAddress>
+                  <TransportMode>metro</TransportMode>
+                  <tariffZones>
+                    <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+                  </tariffZones>
+                  <Label>Botzaris</Label>
+                  <QuayType>metroPlatform</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="RATP_PIVI:StopArea:430398" version="1">
+              <TopographicPlaceView>
+                <Name>Bolivar</Name>
+              </TopographicPlaceView>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+              </tariffZones>
+              <quays>
+                <Quay id="RATP_PIVI:Quay:5246069" version="1">
+                  <Centroid>
+                    <Location id="GML_Quay_5246069">
+                      <Longitude>2.3739370000000000</Longitude>
+                      <Latitude>48.8808080000000000</Latitude>
+                      <gml:pos srsName="EPSG:9801">602747.0 2431390.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <PostalAddress id="RATP_PIVI:PostalAddress:5246069" version="any">
+                    <CountryRef ref="fr"/>
+                    <AddressLine1>Simon Bolivar (125 avenue)</AddressLine1>
+                    <PostCode>75119</PostCode>
+                  </PostalAddress>
+                  <TransportMode>metro</TransportMode>
+                  <tariffZones>
+                    <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+                  </tariffZones>
+                  <Label>Bolivar</Label>
+                  <QuayType>metroPlatform</QuayType>
+                </Quay>
+                <Quay id="RATP_PIVI:Quay:5246070" version="1">
+                  <Centroid>
+                    <Location id="GML_Quay_5246070">
+                      <Longitude>2.3739370000000000</Longitude>
+                      <Latitude>48.8808080000000000</Latitude>
+                      <gml:pos srsName="EPSG:9801">602747.0 2431390.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <PostalAddress id="RATP_PIVI:PostalAddress:5246070" version="any">
+                    <CountryRef ref="fr"/>
+                    <AddressLine1>Simon Bolivar (125 avenue)</AddressLine1>
+                    <PostCode>75119</PostCode>
+                  </PostalAddress>
+                  <TransportMode>metro</TransportMode>
+                  <tariffZones>
+                    <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+                  </tariffZones>
+                  <Label>Bolivar</Label>
+                  <QuayType>metroPlatform</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="RATP_PIVI:StopArea:430397" version="1">
+              <TopographicPlaceView>
+                <Name>Buttes-Chaumont</Name>
+              </TopographicPlaceView>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+              </tariffZones>
+              <quays>
+                <Quay id="RATP_PIVI:Quay:5246071" version="1">
+                  <Centroid>
+                    <Location id="GML_Quay_5246071">
+                      <Longitude>2.3812380000000000</Longitude>
+                      <Latitude>48.8774980000000000</Latitude>
+                      <gml:pos srsName="EPSG:9801">603283.0 2431022.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <PostalAddress id="RATP_PIVI:PostalAddress:5246071" version="any">
+                    <CountryRef ref="fr"/>
+                    <AddressLine1>Botzaris (28 rue)</AddressLine1>
+                    <PostCode>75119</PostCode>
+                  </PostalAddress>
+                  <TransportMode>metro</TransportMode>
+                  <tariffZones>
+                    <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+                  </tariffZones>
+                  <Label>Buttes-Chaumont</Label>
+                  <QuayType>metroPlatform</QuayType>
+                </Quay>
+                <Quay id="RATP_PIVI:Quay:5246068" version="1">
+                  <Centroid>
+                    <Location id="GML_Quay_5246068">
+                      <Longitude>2.3812380000000000</Longitude>
+                      <Latitude>48.8774980000000000</Latitude>
+                      <gml:pos srsName="EPSG:9801">603283.0 2431022.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <PostalAddress id="RATP_PIVI:PostalAddress:5246068" version="any">
+                    <CountryRef ref="fr"/>
+                    <AddressLine1>Botzaris (28 rue)</AddressLine1>
+                    <PostCode>75119</PostCode>
+                  </PostalAddress>
+                  <TransportMode>metro</TransportMode>
+                  <tariffZones>
+                    <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+                  </tariffZones>
+                  <Label>Buttes-Chaumont</Label>
+                  <QuayType>metroPlatform</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="RATP_PIVI:StopArea:430396" version="1">
+              <TopographicPlaceView>
+                <Name>Danube</Name>
+              </TopographicPlaceView>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+              </tariffZones>
+              <quays>
+                <Quay id="RATP_PIVI:Quay:5246062" version="1">
+                  <Centroid>
+                    <Location id="GML_Quay_5246062">
+                      <Longitude>2.3930700000000000</Longitude>
+                      <Latitude>48.8820050000000000</Latitude>
+                      <gml:pos srsName="EPSG:9801">604151.0 2431524.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <PostalAddress id="RATP_PIVI:PostalAddress:5246062" version="any">
+                    <CountryRef ref="fr"/>
+                    <AddressLine1>Rhin et Danube (9 place de)</AddressLine1>
+                    <PostCode>75119</PostCode>
+                  </PostalAddress>
+                  <TransportMode>metro</TransportMode>
+                  <tariffZones>
+                    <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+                  </tariffZones>
+                  <Label>Danube</Label>
+                  <QuayType>metroPlatform</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="RATP_PIVI:StopArea:430395" version="1">
+              <TopographicPlaceView>
+                <Name>Pré-Saint-Gervais</Name>
+              </TopographicPlaceView>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+              </tariffZones>
+              <quays>
+                <Quay id="RATP_PIVI:Quay:5246075" version="1">
+                  <Centroid>
+                    <Location id="GML_Quay_5246075">
+                      <Longitude>2.3985600000000000</Longitude>
+                      <Latitude>48.8803670000000000</Latitude>
+                      <gml:pos srsName="EPSG:9801">604554.0 2431342.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <PostalAddress id="RATP_PIVI:PostalAddress:5246075" version="any">
+                    <CountryRef ref="fr"/>
+                    <AddressLine1>Serrurier (52 boulevard)</AddressLine1>
+                    <PostCode>75119</PostCode>
+                  </PostalAddress>
+                  <TransportMode>metro</TransportMode>
+                  <tariffZones>
+                    <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+                  </tariffZones>
+                  <Label>Pré-Saint-Gervais</Label>
+                  <QuayType>metroPlatform</QuayType>
+                </Quay>
+                <Quay id="RATP_PIVI:Quay:5246063" version="1">
+                  <Centroid>
+                    <Location id="GML_Quay_5246063">
+                      <Longitude>2.3985600000000000</Longitude>
+                      <Latitude>48.8803670000000000</Latitude>
+                      <gml:pos srsName="EPSG:9801">604554.0 2431342.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <PostalAddress id="RATP_PIVI:PostalAddress:5246063" version="any">
+                    <CountryRef ref="fr"/>
+                    <AddressLine1>Serrurier (52 boulevard)</AddressLine1>
+                    <PostCode>75119</PostCode>
+                  </PostalAddress>
+                  <TransportMode>metro</TransportMode>
+                  <tariffZones>
+                    <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+                  </tariffZones>
+                  <Label>Pré-Saint-Gervais</Label>
+                  <QuayType>metroPlatform</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="RATP_PIVI:StopArea:5988" version="1">
+              <TopographicPlaceView>
+                <Name>Louis Blanc</Name>
+              </TopographicPlaceView>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+              </tariffZones>
+              <quays>
+                <Quay id="RATP_PIVI:Quay:5246074" version="1">
+                  <Centroid>
+                    <Location id="GML_Quay_5246074">
+                      <Longitude>2.3654890000000000</Longitude>
+                      <Latitude>48.8812240000000000</Latitude>
+                      <gml:pos srsName="EPSG:9801">602127.0 2431436.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <PostalAddress id="RATP_PIVI:PostalAddress:5246074" version="any">
+                    <CountryRef ref="fr"/>
+                    <AddressLine1>Faubourg Saint-Martin (234 rue du)</AddressLine1>
+                    <PostCode>75110</PostCode>
+                  </PostalAddress>
+                  <TransportMode>metro</TransportMode>
+                  <tariffZones>
+                    <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+                  </tariffZones>
+                  <Label>Louis Blanc</Label>
+                  <QuayType>metroPlatform</QuayType>
+                </Quay>
+                <Quay id="RATP_PIVI:Quay:5246065" version="1">
+                  <Centroid>
+                    <Location id="GML_Quay_5246065">
+                      <Longitude>2.3654890000000000</Longitude>
+                      <Latitude>48.8812240000000000</Latitude>
+                      <gml:pos srsName="EPSG:9801">602127.0 2431436.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <PostalAddress id="RATP_PIVI:PostalAddress:5246065" version="any">
+                    <CountryRef ref="fr"/>
+                    <AddressLine1>Faubourg Saint-Martin (234 rue du)</AddressLine1>
+                    <PostCode>75110</PostCode>
+                  </PostalAddress>
+                  <TransportMode>metro</TransportMode>
+                  <tariffZones>
+                    <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+                  </tariffZones>
+                  <Label>Louis Blanc</Label>
+                  <QuayType>metroPlatform</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="RATP_PIVI:StopArea:5766" version="1">
+              <TopographicPlaceView>
+                <Name>Jaurès</Name>
+              </TopographicPlaceView>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+              </tariffZones>
+              <quays>
+                <Quay id="RATP_PIVI:Quay:5246066" version="1">
+                  <Centroid>
+                    <Location id="GML_Quay_5246066">
+                      <Longitude>2.3703270000000000</Longitude>
+                      <Latitude>48.8824990000000000</Latitude>
+                      <gml:pos srsName="EPSG:9801">602482.0 2431578.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <PostalAddress id="RATP_PIVI:PostalAddress:5246066" version="any">
+                    <CountryRef ref="fr"/>
+                    <AddressLine1>Villette (entrée sous viaduc face au 196 boulevard de la)</AddressLine1>
+                    <PostCode>75119</PostCode>
+                  </PostalAddress>
+                  <TransportMode>metro</TransportMode>
+                  <tariffZones>
+                    <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+                  </tariffZones>
+                  <Label>Jaurès</Label>
+                  <QuayType>metroPlatform</QuayType>
+                </Quay>
+                <Quay id="RATP_PIVI:Quay:5246073" version="1">
+                  <Centroid>
+                    <Location id="GML_Quay_5246073">
+                      <Longitude>2.3703270000000000</Longitude>
+                      <Latitude>48.8824990000000000</Latitude>
+                      <gml:pos srsName="EPSG:9801">602482.0 2431578.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <PostalAddress id="RATP_PIVI:PostalAddress:5246073" version="any">
+                    <CountryRef ref="fr"/>
+                    <AddressLine1>Villette (entrée sous viaduc face au 196 boulevard de la)</AddressLine1>
+                    <PostCode>75119</PostCode>
+                  </PostalAddress>
+                  <TransportMode>metro</TransportMode>
+                  <tariffZones>
+                    <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+                  </tariffZones>
+                  <Label>Jaurès</Label>
+                  <QuayType>metroPlatform</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="RATP_PIVI:StopArea:768" version="1">
+              <TopographicPlaceView>
+                <Name>Place des Fêtes</Name>
+              </TopographicPlaceView>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+              </tariffZones>
+              <quays>
+                <Quay id="RATP_PIVI:Quay:5246064" version="1">
+                  <Centroid>
+                    <Location id="GML_Quay_5246064">
+                      <Longitude>2.3929560000000000</Longitude>
+                      <Latitude>48.8772240000000000</Latitude>
+                      <gml:pos srsName="EPSG:9801">604143.0 2430992.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <PostalAddress id="RATP_PIVI:PostalAddress:5246064" version="any">
+                    <CountryRef ref="fr"/>
+                    <AddressLine1>Fêtes (place des, rue Compans)</AddressLine1>
+                    <PostCode>75119</PostCode>
+                  </PostalAddress>
+                  <TransportMode>metro</TransportMode>
+                  <tariffZones>
+                    <TariffZoneRef version="any" ref="RATP_PIVI:TariffZone:1"/>
+                  </tariffZones>
+                  <Label>Place des Fêtes</Label>
+                  <QuayType>metroPlatform</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceCalendarFrame id="RATP_PIVI:ServiceCalendarFrame:SFC01" version="any">
+          <ServiceCalendar id="RATP_PIVI:ServiceCalendar:SFC01" version="any">
+            <FromDate>2009-08-31</FromDate>
+            <ToDate>2009-12-17</ToDate>
+          </ServiceCalendar>
+          <dayTypes>
+            <DayType id="RATP_PIVI:DayType:385159" version="1">
+              <Name>Monday to Thursday</Name>
+              <ShortName>7bJO05W215 hiver</ShortName>
+            </DayType>
+          </dayTypes>
+          <dayTypeAssignments>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090831" version="any">
+              <Date>2009-08-31</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090901" version="any">
+              <Date>2009-09-01</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090902" version="any">
+              <Date>2009-09-02</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090903" version="any">
+              <Date>2009-09-03</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090907" version="any">
+              <Date>2009-09-07</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090908" version="any">
+              <Date>2009-09-08</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090909" version="any">
+              <Date>2009-09-09</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090910" version="any">
+              <Date>2009-09-10</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090914" version="any">
+              <Date>2009-09-14</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090915" version="any">
+              <Date>2009-09-15</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090916" version="any">
+              <Date>2009-09-16</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090917" version="any">
+              <Date>2009-09-17</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090921" version="any">
+              <Date>2009-09-21</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090922" version="any">
+              <Date>2009-09-22</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090923" version="any">
+              <Date>2009-09-23</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090924" version="any">
+              <Date>2009-09-24</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090928" version="any">
+              <Date>2009-09-28</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090929" version="any">
+              <Date>2009-09-29</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20090930" version="any">
+              <Date>2009-09-30</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091001" version="any">
+              <Date>2009-10-01</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091005" version="any">
+              <Date>2009-10-05</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091006" version="any">
+              <Date>2009-10-06</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091007" version="any">
+              <Date>2009-10-07</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091008" version="any">
+              <Date>2009-10-08</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091012" version="any">
+              <Date>2009-10-12</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091013" version="any">
+              <Date>2009-10-13</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091014" version="any">
+              <Date>2009-10-14</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091015" version="any">
+              <Date>2009-10-15</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091019" version="any">
+              <Date>2009-10-19</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091020" version="any">
+              <Date>2009-10-20</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091021" version="any">
+              <Date>2009-10-21</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091022" version="any">
+              <Date>2009-10-22</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091026" version="any">
+              <Date>2009-10-26</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091027" version="any">
+              <Date>2009-10-27</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091028" version="any">
+              <Date>2009-10-28</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091029" version="any">
+              <Date>2009-10-29</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091102" version="any">
+              <Date>2009-11-02</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091103" version="any">
+              <Date>2009-11-03</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091104" version="any">
+              <Date>2009-11-04</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091105" version="any">
+              <Date>2009-11-05</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091109" version="any">
+              <Date>2009-11-09</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091112" version="any">
+              <Date>2009-11-12</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091116" version="any">
+              <Date>2009-11-16</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091117" version="any">
+              <Date>2009-11-17</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091118" version="any">
+              <Date>2009-11-18</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091119" version="any">
+              <Date>2009-11-19</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091123" version="any">
+              <Date>2009-11-23</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091124" version="any">
+              <Date>2009-11-24</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091125" version="any">
+              <Date>2009-11-25</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091126" version="any">
+              <Date>2009-11-26</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091130" version="any">
+              <Date>2009-11-30</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091201" version="any">
+              <Date>2009-12-01</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091202" version="any">
+              <Date>2009-12-02</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091203" version="any">
+              <Date>2009-12-03</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091207" version="any">
+              <Date>2009-12-07</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091208" version="any">
+              <Date>2009-12-08</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091209" version="any">
+              <Date>2009-12-09</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091210" version="any">
+              <Date>2009-12-10</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091214" version="any">
+              <Date>2009-12-14</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091215" version="any">
+              <Date>2009-12-15</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091216" version="any">
+              <Date>2009-12-16</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:DayType:385159-20091217" version="any">
+              <Date>2009-12-17</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+            </DayTypeAssignment>
+          </dayTypeAssignments>
+        </ServiceCalendarFrame>
+        <ServiceCalendarFrame id="RATP_PIVI:ServiceCalendarFrame:SFC02" version="any">
+          <ServiceCalendar id="RATP_PIVI:ServiceCalendar:SFC02" version="any">
+            <FromDate>2009-09-13</FromDate>
+            <ToDate>2009-12-27</ToDate>
+          </ServiceCalendar>
+          <dayTypes>
+            <DayType id="RATP_PIVI:Timetable:385160" version="1">
+              <Name>Sundays</Name>
+              <ShortName>7bDI04M160 hiver</ShortName>
+            </DayType>
+          </dayTypes>
+          <dayTypeAssignments>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20090913" version="any">
+              <Date>2009-09-13</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20090920" version="any">
+              <Date>2009-09-20</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20090927" version="any">
+              <Date>2009-09-27</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20091004" version="any">
+              <Date>2009-10-04</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20091011" version="any">
+              <Date>2009-10-11</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20091018" version="any">
+              <Date>2009-10-18</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20091025" version="any">
+              <Date>2009-10-25</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20091101" version="any">
+              <Date>2009-11-01</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20091108" version="any">
+              <Date>2009-11-08</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20091111" version="any">
+              <Date>2009-11-11</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20091115" version="any">
+              <Date>2009-11-15</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20091122" version="any">
+              <Date>2009-11-22</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20091129" version="any">
+              <Date>2009-11-29</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20091206" version="any">
+              <Date>2009-12-06</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20091213" version="any">
+              <Date>2009-12-13</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20091220" version="any">
+              <Date>2009-12-20</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385160-20091227" version="any">
+              <Date>2009-12-27</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385160"/>
+            </DayTypeAssignment>
+          </dayTypeAssignments>
+        </ServiceCalendarFrame>
+        <ServiceCalendarFrame id="RATP_PIVI:ServiceCalendarFrame:SCF03" version="any">
+          <ServiceCalendar id="RATP_PIVI:ServiceCalendar:SCF03" version="any">
+            <FromDate>2010-01-01</FromDate>
+            <ToDate>2010-12-18</ToDate>
+          </ServiceCalendar>
+          <dayTypes>
+            <DayType id="RATP_PIVI:Timetable:385170" version="1">
+              <Name>Saturdays and public holidays</Name>
+              <ShortName>7bSA04S176 hiverr</ShortName>
+            </DayType>
+          </dayTypes>
+          <dayTypeAssignments>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100101" version="any">
+              <Date>2010-01-01</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100102" version="any">
+              <Date>2010-01-02</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100109" version="any">
+              <Date>2010-01-09</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100116" version="any">
+              <Date>2010-01-16</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100123" version="any">
+              <Date>2010-01-23</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100130" version="any">
+              <Date>2010-01-30</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100206" version="any">
+              <Date>2010-02-06</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100213" version="any">
+              <Date>2010-02-13</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100220" version="any">
+              <Date>2010-02-20</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100227" version="any">
+              <Date>2010-02-27</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100306" version="any">
+              <Date>2010-03-06</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100313" version="any">
+              <Date>2010-03-13</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100320" version="any">
+              <Date>2010-03-20</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100327" version="any">
+              <Date>2010-03-27</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100403" version="any">
+              <Date>2010-04-03</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100404" version="any">
+              <Date>2010-04-04</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100410" version="any">
+              <Date>2010-04-10</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100417" version="any">
+              <Date>2010-04-17</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100424" version="any">
+              <Date>2010-04-24</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100501" version="any">
+              <Date>2010-05-01</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100508" version="any">
+              <Date>2010-05-08</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100515" version="any">
+              <Date>2010-05-15</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100522" version="any">
+              <Date>2010-05-22</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100529" version="any">
+              <Date>2010-05-29</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100605" version="any">
+              <Date>2010-06-05</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100612" version="any">
+              <Date>2010-06-12</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100619" version="any">
+              <Date>2010-06-19</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100626" version="any">
+              <Date>2010-06-26</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100703" version="any">
+              <Date>2010-07-03</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100710" version="any">
+              <Date>2010-07-10</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100714" version="any">
+              <Date>2010-07-14</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100717" version="any">
+              <Date>2010-07-17</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100724" version="any">
+              <Date>2010-07-24</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100731" version="any">
+              <Date>2010-07-31</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100807" version="any">
+              <Date>2010-08-07</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100814" version="any">
+              <Date>2010-08-14</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100821" version="any">
+              <Date>2010-08-21</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100828" version="any">
+              <Date>2010-08-28</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100904" version="any">
+              <Date>2010-09-04</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100911" version="any">
+              <Date>2010-09-11</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100918" version="any">
+              <Date>2010-09-18</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20100925" version="any">
+              <Date>2010-09-25</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20101002" version="any">
+              <Date>2010-10-02</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20101009" version="any">
+              <Date>2010-10-09</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20101016" version="any">
+              <Date>2010-10-16</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20101023" version="any">
+              <Date>2010-10-23</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20101030" version="any">
+              <Date>2010-10-30</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20101106" version="any">
+              <Date>2010-11-06</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20101113" version="any">
+              <Date>2010-11-13</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20101120" version="any">
+              <Date>2010-11-20</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20101127" version="any">
+              <Date>2010-11-27</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20101204" version="any">
+              <Date>2010-12-04</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20101211" version="any">
+              <Date>2010-12-11</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RATP_PIVI:Timetable:385170-20101218" version="any">
+              <Date>2010-12-18</Date>
+              <DayTypeRef version="1" ref="RATP_PIVI:Timetable:385170"/>
+            </DayTypeAssignment>
+          </dayTypeAssignments>
+        </ServiceCalendarFrame>
+        <TimetableFrame id="RATP_PIVI:TimetableFrame:TF02" version="any">
+          <vehicleJourneys>
+            <ServiceJourney id="RATP_PIVI:VehicleJourney:18798666" version="1">
+              <Name>1</Name>
+              <dayTypes>
+                <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+              </dayTypes>
+              <RouteRef version="1" ref="RATP_PIVI:Route:317452"/>
+              <ServiceJourneyPatternRef ref="RATP_PIVI:ServiceJourneyPattern:514339">EXTERNAL</ServiceJourneyPatternRef>
+              <calls>
+                <Call id="RATP_PIVI:VehicleJourney:18798666-1" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246063"/>
+                  <Arrival>
+                    <Time>05:31:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:31:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798666-2" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246062"/>
+                  <Arrival>
+                    <Time>05:32:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:32:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798666-3" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246067"/>
+                  <Arrival>
+                    <Time>05:33:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:33:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798666-4" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246068"/>
+                  <Arrival>
+                    <Time>05:34:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:34:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798666-5" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246069"/>
+                  <Arrival>
+                    <Time>05:36:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:36:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798666-6" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246066"/>
+                  <Arrival>
+                    <Time>05:37:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:37:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798666-7" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246065"/>
+                  <Arrival>
+                    <Time>05:38:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:38:00</Time>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="RATP_PIVI:VehicleJourney:18798667" version="1">
+              <Name>1</Name>
+              <dayTypes>
+                <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+              </dayTypes>
+              <RouteRef version="1" ref="RATP_PIVI:Route:317453"/>
+              <ServiceJourneyPatternRef ref="RATP_PIVI:ServiceJourneyPattern:514340">EXTERNAL</ServiceJourneyPatternRef>
+              <calls>
+                <Call id="RATP_PIVI:VehicleJourney:18798667-1" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246074"/>
+                  <Arrival>
+                    <Time>05:43:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:43:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798667-2" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246073"/>
+                  <Arrival>
+                    <Time>05:44:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:44:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798667-3" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246070"/>
+                  <Arrival>
+                    <Time>05:45:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:45:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798667-4" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246071"/>
+                  <Arrival>
+                    <Time>05:46:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:46:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798667-5" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246072"/>
+                  <Arrival>
+                    <Time>05:48:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:48:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798667-6" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246064"/>
+                  <Arrival>
+                    <Time>05:49:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:49:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798667-7" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246075"/>
+                  <Arrival>
+                    <Time>05:51:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:51:00</Time>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="RATP_PIVI:VehicleJourney:18798668" version="1">
+              <Name>1</Name>
+              <dayTypes>
+                <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+              </dayTypes>
+              <RouteRef version="1" ref="RATP_PIVI:Route:317452"/>
+              <ServiceJourneyPatternRef ref="RATP_PIVI:ServiceJourneyPattern:514339">EXTRENAL</ServiceJourneyPatternRef>
+              <calls>
+                <Call id="RATP_PIVI:VehicleJourney:18798668-1" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246063"/>
+                  <Arrival>
+                    <Time>05:31:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:31:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798668-2" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246062"/>
+                  <Arrival>
+                    <Time>05:32:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:32:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798668-3" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246067"/>
+                  <Arrival>
+                    <Time>05:33:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:33:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798668-4" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246068"/>
+                  <Arrival>
+                    <Time>05:34:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:34:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798668-5" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246069"/>
+                  <Arrival>
+                    <Time>05:36:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:36:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798668-6" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246066"/>
+                  <Arrival>
+                    <Time>05:37:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:37:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798668-7" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246065"/>
+                  <Arrival>
+                    <Time>05:38:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:38:00</Time>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="RATP_PIVI:VehicleJourney:18798689" version="1">
+              <Name>1</Name>
+              <dayTypes>
+                <DayTypeRef version="1" ref="RATP_PIVI:DayType:385159"/>
+              </dayTypes>
+              <RouteRef version="1" ref="RATP_PIVI:Route:317453"/>
+              <ServiceJourneyPatternRef ref="RATP_PIVI:ServiceJourneyPattern:514340">EXTERNAL</ServiceJourneyPatternRef>
+              <calls>
+                <Call id="RATP_PIVI:VehicleJourney:18798689-1" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246074"/>
+                  <Arrival>
+                    <Time>05:47:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:47:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798689-2" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246073"/>
+                  <Arrival>
+                    <Time>05:48:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:48:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798689-3" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246070"/>
+                  <Arrival>
+                    <Time>05:49:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:49:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798689-4" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246071"/>
+                  <Arrival>
+                    <Time>05:50:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:50:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798689-5" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246072"/>
+                  <Arrival>
+                    <Time>05:51:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:51:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798689-6" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246064"/>
+                  <Arrival>
+                    <Time>05:53:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:53:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="RATP_PIVI:VehicleJourney:18798689-7" version="any">
+                  <ScheduledStopPointRef version="1" ref="RATP_PIVI:StopPoint:5246075"/>
+                  <Arrival>
+                    <Time>05:54:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:54:00</Time>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+          </vehicleJourneys>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

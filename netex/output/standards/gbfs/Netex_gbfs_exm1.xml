@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml/3.2">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <Description>Example of GBFS   data</Description>
+  <dataObjects>
+    <CompositeFrame id="EXM01" version="any">
+      <codespaces>
+        <Codespace id="mygtfsxm">
+          <Xmlns>mygtfsxm_cs</Xmlns>
+          <XmlnsUrl>http://www.demoagency.com/</XmlnsUrl>
+          <Description>Demo Agency</Description>
+        </Codespace>
+        <Codespace id="gbfs">
+          <Xmlns>gbfs_cs</Xmlns>
+          <XmlnsUrl>http://www.gbfs.org/</XmlnsUrl>
+          <Description>GBFS metadatay</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mygtfsxm"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="EXM01" version="any">
+          <dataSources>
+            <DataSource id="EXM01" version="any">
+              <Email>datafeed@exampleride.org</Email>
+              <DataLicenceCode type="SPX" ref="GSCYQ"/>
+              <DataLicenceUrl>https://exampleride.org/data-license.html</DataLicenceUrl>
+            </DataSource>
+          </dataSources>
+          <typesOfValue>
+            <Branding id="EXM01" version="any">
+              <Name>feed licence attribution organization name</Name>
+              <Url>https://exampleride.org/data-license-attribution.html</Url>
+            </Branding>
+          </typesOfValue>
+          <organisations>
+            <Operator id="EXM01" version="any">
+              <BrandingRef version="any" ref="EXM01"/>
+              <Name>Example Sharing, Inc</Name>
+              <ContactDetails>
+                <Email>customerservice@exampleride.org</Email>
+                <Phone>1-800-555-1234</Phone>
+                <Url>http://www.exampleride.org</Url>
+              </ContactDetails>
+              <OrganisationType>operator</OrganisationType>
+            </Operator>
+          </organisations>
+          <modesOfOperation>
+            <VehicleSharing id="EXM01" version="any">
+              <Name>Example Ride</Name>
+              <Description>Vehicle sharing</Description>
+              <VehicleSharingType>vehicleSharing</VehicleSharingType>
+            </VehicleSharing>
+          </modesOfOperation>
+          <vehicleTypes>
+            <SimpleVehicleType id="abc123" version="any">
+              <Name>Example Basic Bike</Name>
+              <PropulsionTypes>human</PropulsionTypes>
+              <VehicleCategory>cycle</VehicleCategory>
+            </SimpleVehicleType>
+            <SimpleVehicleType id="def456" version="any">
+              <Name>E-scooter</Name>
+              <PropulsionTypes>electric</PropulsionTypes>
+              <MaximumRange>12345</MaximumRange>
+              <MaximumVelocity>14</MaximumVelocity>
+              <VehicleCategory>scooter</VehicleCategory>
+              <NumberOfWheels>2</NumberOfWheels>
+            </SimpleVehicleType>
+            <SimpleVehicleType id="cargo2" version="any">
+              <Name>Cargo bike</Name>
+              <PropulsionTypes>electric</PropulsionTypes>
+              <MaximumRange>12345</MaximumRange>
+              <MaximumVelocity>30</MaximumVelocity>
+              <VehicleCategory>cargoCycle</VehicleCategory>
+              <NumberOfWheels>2</NumberOfWheels>
+            </SimpleVehicleType>
+            <SimpleVehicleType id="car1" version="any">
+              <Name>Foor-door Sedan</Name>
+              <PropulsionTypes>combustion</PropulsionTypes>
+              <MaximumRange>523992</MaximumRange>
+              <VehicleCategory>car</VehicleCategory>
+            </SimpleVehicleType>
+          </vehicleTypes>
+        </ResourceFrame>
+        <MobilityServiceFrame id="EXM01" version="any">
+          <prerequisites>
+            <ResourceFrameRef version="any" ref="EXM01"/>
+          </prerequisites>
+          <mobilityServices>
+            <VehicleSharingService id="EXM01" version="any">
+              <Name lang="en">Example Ride</Name>
+              <infoLinks>
+                <InfoLink typeOfInfoLink="info">coma.bcrent.android//</InfoLink>
+                <InfoLink typeOfInfoLink="info" targetPlatform="ios">coma.bcrent.ios</InfoLink>
+                <InfoLink typeOfInfoLink="mobileAppDownload" targetPlatform="ios">https://apps.apple.com/apps/apple-stire/id123456</InfoLink>
+                <InfoLink typeOfInfoLink="info" targetPlatform="android">https://play.google.com/store/apps/details?id=com.abcrent.ios</InfoLink>
+                <InfoLink typeOfInfoLink="mobileAppDownload" targetPlatform="android">coma.bcrent.android</InfoLink>
+              </infoLinks>
+              <ShortName>Example ride</ShortName>
+              <StartDate>2010-06-10</StartDate>
+              <VehicleSharingRef version="any" ref="EXM01"/>
+            </VehicleSharingService>
+          </mobilityServices>
+          <mobilityServiceConstraintZones>
+            <MobilityServiceConstraintZone id="mscz_01" version="any">
+              <validityConditions>
+                <AvailabilityCondition id="mscz_01" version="any">
+                  <Name>NE 24th/NE Knott</Name>
+                  <FromDate>2020-01-01T00:00:00Z</FromDate>
+                  <ToDate>2021-01-01T00:00:00Z</ToDate>
+                </AvailabilityCondition>
+              </validityConditions>
+              <Name>Use of zone</Name>
+              <types>
+                <TypeOfZoneRef ref="tzr_FeatureCollection"/>
+              </types>
+              <gml:Polygon gml:id="mscz_01">
+                <gml:name>Polygon1</gml:name>
+                <gml:interior>
+                  <gml:LinearRing>
+                    <gml:pos srsName="wgs84" srsDimension="2">-122.578067 45.562982</gml:pos>
+                    <gml:pos srsName="wgs84" srsDimension="2">-122.661838 45.562741</gml:pos>
+                    <gml:pos srsName="wgs84" srsDimension="2">-122.661151 45.504542</gml:pos>
+                    <gml:pos srsName="wgs84" srsDimension="2">-122.578926 45.5046625</gml:pos>
+                    <gml:pos srsName="wgs84" srsDimension="2">-122.578067 45.562982</gml:pos>
+                  </gml:LinearRing>
+                </gml:interior>
+                <gml:interior>
+                  <gml:LinearRing>
+                    <gml:pos srsName="wgs84" srsDimension="2">-122.65068 45.548197</gml:pos>
+                    <gml:pos srsName="wgs84" srsDimension="2">-122.650852 45.534731</gml:pos>
+                    <gml:pos srsName="wgs84" srsDimension="2">-122.630939 45.504542</gml:pos>
+                    <gml:pos srsName="wgs84" srsDimension="2">-122.630424 45.548197</gml:pos>
+                    <gml:pos srsName="wgs84" srsDimension="2">-122.65068 45.548197</gml:pos>
+                  </gml:LinearRing>
+                </gml:interior>
+              </gml:Polygon>
+              <vehicleRestrictions>
+                <VehicleTypeZoneRestriction id="1">
+                  <ZoneUse>forbiddenZone</ZoneUse>
+                </VehicleTypeZoneRestriction>
+                <VehicleTypeZoneRestriction id="2">
+                  <ZoneUse>allUsesAllowed</ZoneUse>
+                </VehicleTypeZoneRestriction>
+                <VehicleTypeZoneRestriction id="3">
+                  <MaximumSpeed>10</MaximumSpeed>
+                </VehicleTypeZoneRestriction>
+                <VehicleTypeZoneRestriction id="4">
+                  <SimpleVehicleTypeRef ref="moped1"/>
+                </VehicleTypeZoneRestriction>
+                <VehicleTypeZoneRestriction id="5">
+                  <SimpleVehicleTypeRef ref="car1"/>
+                </VehicleTypeZoneRestriction>
+                <VehicleTypeZoneRestriction id="6">
+                  <ZoneUse>mustPickUpAndDropOffAtSameStop</ZoneUse>
+                  <FloatingVehicles>true</FloatingVehicles>
+                </VehicleTypeZoneRestriction>
+              </vehicleRestrictions>
+            </MobilityServiceConstraintZone>
+          </mobilityServiceConstraintZones>
+        </MobilityServiceFrame>
+        <SiteFrame id="sf_01" version="1.0">
+          <parkings>
+            <Parking id="pga" version="any">
+              <Name lang="en">Parking garage A</Name>
+              <Description>Physical station</Description>
+              <Centroid>
+                <Location id="l_01">
+                  <Longitude>12.345678</Longitude>
+                  <Latitude>45.678901</Latitude>
+                </Location>
+              </Centroid>
+              <parkingProperties>
+                <ParkingProperties id="pga" version="any">
+                  <ParkingVehicleTypes>cycle motorScooter</ParkingVehicleTypes>
+                </ParkingProperties>
+                <ParkingProperties id="pga_avail_01" version="any">
+                  <validityConditions>
+                    <AvailabilityCondition id="pga_avail_01" version="any">
+                      <dayTypes>
+                        <DayType id="dt_01" version="any">
+                          <properties>
+                            <PropertyOfDay>
+                              <DaysOfWeek>Saturday Sunday</DaysOfWeek>
+                            </PropertyOfDay>
+                          </properties>
+                        </DayType>
+                      </dayTypes>
+                      <timebands>
+                        <Timeband id="tb_01" version="any">
+                          <StartTime>00:00:00</StartTime>
+                          <EndTime>23:59:59</EndTime>
+                        </Timeband>
+                      </timebands>
+                    </AvailabilityCondition>
+                  </validityConditions>
+                  <ParkingUserTypes>registered</ParkingUserTypes>
+                </ParkingProperties>
+                <ParkingProperties id="pga_avail_02" version="any">
+                  <validityConditions>
+                    <AvailabilityCondition id="pga_avail_22" version="any">
+                      <dayTypes>
+                        <DayType id="dt_02" version="any">
+                          <properties>
+                            <PropertyOfDay>
+                              <DaysOfWeek>Saturday Sunday</DaysOfWeek>
+                            </PropertyOfDay>
+                          </properties>
+                        </DayType>
+                      </dayTypes>
+                      <timebands>
+                        <Timeband id="tb_02" version="any">
+                          <StartTime>05:00:00</StartTime>
+                          <EndTime>23:59:59</EndTime>
+                        </Timeband>
+                      </timebands>
+                    </AvailabilityCondition>
+                  </validityConditions>
+                  <ParkingUserTypes>other</ParkingUserTypes>
+                </ParkingProperties>
+                <ParkingProperties id="pga_avail_03" version="any">
+                  <validityConditions>
+                    <AvailabilityCondition id="pga_avail_03" version="any">
+                      <dayTypes>
+                        <DayType id="dt_03" version="any">
+                          <properties>
+                            <PropertyOfDay>
+                              <DaysOfWeek>Monday Tuesday Wednesday Thursday Friday</DaysOfWeek>
+                            </PropertyOfDay>
+                          </properties>
+                        </DayType>
+                      </dayTypes>
+                      <timebands>
+                        <Timeband id="tb_03" version="any">
+                          <StartTime>00:00:00</StartTime>
+                          <EndTime>23:59:59</EndTime>
+                        </Timeband>
+                      </timebands>
+                    </AvailabilityCondition>
+                  </validityConditions>
+                  <ParkingUserTypes>allUsers</ParkingUserTypes>
+                </ParkingProperties>
+              </parkingProperties>
+              <parkingAreas>
+                <VehicleSharingParkingArea id="pga_01" version="any">
+                  <TotalCapacity>7</TotalCapacity>
+                  <ParkingProperties id="pga_01" version="any">
+                    <vehicleTypes>
+                      <SimpleVehicleTypeRef ref="abc123"/>
+                    </vehicleTypes>
+                  </ParkingProperties>
+                </VehicleSharingParkingArea>
+                <VehicleSharingParkingArea id="pga_02" version="any">
+                  <TotalCapacity>9</TotalCapacity>
+                  <ParkingProperties id="pga_02" version="any">
+                    <vehicleTypes>
+                      <SimpleVehicleTypeRef ref="def456"/>
+                    </vehicleTypes>
+                  </ParkingProperties>
+                </VehicleSharingParkingArea>
+              </parkingAreas>
+            </Parking>
+            <Parking id="station12" version="any">
+              <Name lang="en">SE Belmont and SE 10 th</Name>
+              <Description>Virtual station</Description>
+              <gml:Polygon gml:id="polygon_01">
+                <gml:name>MultiPolygon</gml:name>
+                <gml:interior>
+                  <gml:LinearRing>
+                    <gml:pos srsName="wgs84" srsDimension="2">-122.578067 45.562982</gml:pos>
+                    <gml:pos srsName="wgs84" srsDimension="2">-122.661838 45.562741</gml:pos>
+                    <gml:pos srsName="wgs84" srsDimension="2">-122.661151 45.504542</gml:pos>
+                    <gml:pos srsName="wgs84" srsDimension="2">-122.578926 45.504662</gml:pos>
+                    <gml:pos srsName="wgs84" srsDimension="2">-122.578067 45.562982</gml:pos>
+                  </gml:LinearRing>
+                </gml:interior>
+              </gml:Polygon>
+              <Covered>outdoors</Covered>
+              <facilities>
+                <SiteFacilitySet id="station12" version="any">
+                  <Staffing>unmanned</Staffing>
+                </SiteFacilitySet>
+              </facilities>
+              <TotalCapacity>16</TotalCapacity>
+              <parkingProperties>
+                <ParkingProperties id="station12" version="any">
+                  <ParkingVehicleTypes>cycle motorScooter car</ParkingVehicleTypes>
+                  <ParkingVisibility>unmarked</ParkingVisibility>
+                </ParkingProperties>
+              </parkingProperties>
+              <parkingAreas>
+                <VehicleSharingParkingArea id="station12_01" version="any">
+                  <TotalCapacity>8</TotalCapacity>
+                  <ParkingProperties id="station12_01" version="any">
+                    <vehicleTypes>
+                      <SimpleVehicleTypeRef ref="abc123"/>
+                    </vehicleTypes>
+                  </ParkingProperties>
+                </VehicleSharingParkingArea>
+                <VehicleSharingParkingArea id="station12_02" version="any">
+                  <TotalCapacity>8</TotalCapacity>
+                  <ParkingProperties id="station12_02" version="any">
+                    <vehicleTypes>
+                      <SimpleVehicleTypeRef ref="def456"/>
+                    </vehicleTypes>
+                  </ParkingProperties>
+                </VehicleSharingParkingArea>
+                <VehicleSharingParkingArea id="station12_03" version="any">
+                  <TotalCapacity>16</TotalCapacity>
+                  <ParkingProperties id="station12_03" version="any">
+                    <vehicleTypes>
+                      <SimpleVehicleTypeRef ref="ghi789"/>
+                    </vehicleTypes>
+                  </ParkingProperties>
+                </VehicleSharingParkingArea>
+              </parkingAreas>
+            </Parking>
+          </parkings>
+        </SiteFrame>
+        <ServiceCalendarFrame id="EXM01" version="1.0">
+          <ServiceCalendar id="EXM01" version="any">
+            <FromDate>2021-01-01</FromDate>
+            <ToDate>2021-12-31</ToDate>
+          </ServiceCalendar>
+        </ServiceCalendarFrame>
+        <FareFrame id="plan2" version="any">
+          <tariffs>
+            <Tariff id="plan2" version="any">
+              <VehicleSharingServiceRef version="any" ref="EXM01"/>
+              <geographicalIntervals>
+                <GeographicalInterval id="gi_01" version="any">
+                  <StartGeographicalValue>10</StartGeographicalValue>
+                  <EndGeographicalValue>25</EndGeographicalValue>
+                  <NumberOfUnits>1</NumberOfUnits>
+                </GeographicalInterval>
+                <GeographicalInterval id="gi_02" version="any">
+                  <StartGeographicalValue>25</StartGeographicalValue>
+                  <NumberOfUnits>1</NumberOfUnits>
+                </GeographicalInterval>
+                <GeographicalInterval id="gi_03" version="any">
+                  <StartGeographicalValue>25</StartGeographicalValue>
+                  <NumberOfUnits>5</NumberOfUnits>
+                </GeographicalInterval>
+              </geographicalIntervals>
+              <fareStructureElements>
+                <FareStructureElement id="plan2_access" version="any">
+                  <TypeOfFareStructureElementRef ref="fxc:access"/>
+                  <geographicalIntervals>
+                    <GeographicalIntervalRef version="any" ref="gi_01"/>
+                    <GeographicalIntervalRef version="any" ref="gi_02"/>
+                    <GeographicalIntervalRef version="any" ref="gi_03"/>
+                  </geographicalIntervals>
+                </FareStructureElement>
+              </fareStructureElements>
+            </Tariff>
+          </tariffs>
+          <fareProducts>
+            <PreassignedFareProduct id="plan2" version="any">
+              <Name>One-Way</Name>
+              <Description>Includes 10km, overage fees apply after 10km.</Description>
+              <validableElements>
+                <ValidableElement id="plan2_travel" version="any">
+                  <Name>Single ride</Name>
+                  <fareStructureElements>
+                    <FareStructureElementRef version="any" ref="plan2_access"/>
+                  </fareStructureElements>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="plan2" version="any" order="1">
+                  <ValidableElementRef version="any" ref="plan2_travel"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+              <ProductType>singleTrip</ProductType>
+            </PreassignedFareProduct>
+          </fareProducts>
+          <salesOfferPackages>
+            <SalesOfferPackage id="plan2" version="any">
+              <BrandingRef version="any" ref="EXM01"/>
+              <Name>One-Way</Name>
+              <distributionAssignments>
+                <DistributionAssignment id="plan2" version="any" order="1">
+                  <DistributionChannelType>atStop</DistributionChannelType>
+                  <TicketingServiceFacilityList>purchase</TicketingServiceFacilityList>
+                  <PaymentMethods>debitCard creditCard epayDevice</PaymentMethods>
+                </DistributionAssignment>
+              </distributionAssignments>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="plan2" version="any" order="1">
+                  <TypeOfTravelDocumentRef ref="etoken"/>
+                  <PreassignedFareProductRef version="any" ref="plan2"/>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+          </salesOfferPackages>
+        </FareFrame>
+        <FareFrame id="plan2_prices" version="any">
+          <FrameDefaults>
+            <DefaultCurrency>EUR</DefaultCurrency>
+          </FrameDefaults>
+          <fareTables>
+            <FareTable id="plan2" version="any">
+              <pricesFor>
+                <PreassignedFareProductRef version="any" ref="plan2"/>
+              </pricesFor>
+              <prices>
+                <GeographicalIntervalPrice id="gi_01" version="any">
+                  <Amount>1.00</Amount>
+                  <GeographicalIntervalRef version="any" ref="gi_01"/>
+                </GeographicalIntervalPrice>
+                <GeographicalIntervalPrice id="gi_02" version="any">
+                  <Amount>0.50</Amount>
+                  <GeographicalIntervalRef version="any" ref="gi_02"/>
+                </GeographicalIntervalPrice>
+                <GeographicalIntervalPrice id="gi_03" version="any">
+                  <Amount>3.00</Amount>
+                  <GeographicalIntervalRef version="any" ref="gi_03"/>
+                </GeographicalIntervalPrice>
+                <FareProductPrice id="plan2_01" version="any">
+                  <Amount>2.00</Amount>
+                  <PreassignedFareProductRef version="any" ref="plan2"/>
+                </FareProductPrice>
+              </prices>
+            </FareTable>
+          </fareTables>
+        </FareFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+
