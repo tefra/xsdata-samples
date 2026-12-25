@@ -17,11 +17,10 @@ class IndividualRoleType:
     :ivar individual: A contact person for the organisation.
     """
 
-    individual: ContactPersonType | None = field(
-        default=None,
+    individual: ContactPersonType = field(
         metadata={
             "name": "Individual",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
-        },
+        }
     )

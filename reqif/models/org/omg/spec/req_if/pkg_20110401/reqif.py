@@ -47,13 +47,12 @@ class AttributeValueBoolean:
 
     @dataclass(kw_only=True)
     class Definition:
-        attribute_definition_boolean_ref: str | None = field(
-            default=None,
+        attribute_definition_boolean_ref: str = field(
             metadata={
                 "name": "ATTRIBUTE-DEFINITION-BOOLEAN-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -78,13 +77,12 @@ class AttributeValueDate:
 
     @dataclass(kw_only=True)
     class Definition:
-        attribute_definition_date_ref: str | None = field(
-            default=None,
+        attribute_definition_date_ref: str = field(
             metadata={
                 "name": "ATTRIBUTE-DEFINITION-DATE-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -111,13 +109,12 @@ class AttributeValueEnumeration:
 
     @dataclass(kw_only=True)
     class Definition:
-        attribute_definition_enumeration_ref: str | None = field(
-            default=None,
+        attribute_definition_enumeration_ref: str = field(
             metadata={
                 "name": "ATTRIBUTE-DEFINITION-ENUMERATION-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
     @dataclass(kw_only=True)
@@ -153,13 +150,12 @@ class AttributeValueInteger:
 
     @dataclass(kw_only=True)
     class Definition:
-        attribute_definition_integer_ref: str | None = field(
-            default=None,
+        attribute_definition_integer_ref: str = field(
             metadata={
                 "name": "ATTRIBUTE-DEFINITION-INTEGER-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -184,13 +180,12 @@ class AttributeValueReal:
 
     @dataclass(kw_only=True)
     class Definition:
-        attribute_definition_real_ref: str | None = field(
-            default=None,
+        attribute_definition_real_ref: str = field(
             metadata={
                 "name": "ATTRIBUTE-DEFINITION-REAL-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -215,13 +210,12 @@ class AttributeValueString:
 
     @dataclass(kw_only=True)
     class Definition:
-        attribute_definition_string_ref: str | None = field(
-            default=None,
+        attribute_definition_string_ref: str = field(
             metadata={
                 "name": "ATTRIBUTE-DEFINITION-STRING-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -410,13 +404,12 @@ class AttributeDefinitionBoolean:
 
     @dataclass(kw_only=True)
     class Type:
-        datatype_definition_boolean_ref: str | None = field(
-            default=None,
+        datatype_definition_boolean_ref: str = field(
             metadata={
                 "name": "DATATYPE-DEFINITION-BOOLEAN-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -506,13 +499,12 @@ class AttributeDefinitionDate:
 
     @dataclass(kw_only=True)
     class Type:
-        datatype_definition_date_ref: str | None = field(
-            default=None,
+        datatype_definition_date_ref: str = field(
             metadata={
                 "name": "DATATYPE-DEFINITION-DATE-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -610,13 +602,12 @@ class AttributeDefinitionEnumeration:
 
     @dataclass(kw_only=True)
     class Type:
-        datatype_definition_enumeration_ref: str | None = field(
-            default=None,
+        datatype_definition_enumeration_ref: str = field(
             metadata={
                 "name": "DATATYPE-DEFINITION-ENUMERATION-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -706,13 +697,12 @@ class AttributeDefinitionInteger:
 
     @dataclass(kw_only=True)
     class Type:
-        datatype_definition_integer_ref: str | None = field(
-            default=None,
+        datatype_definition_integer_ref: str = field(
             metadata={
                 "name": "DATATYPE-DEFINITION-INTEGER-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -802,13 +792,12 @@ class AttributeDefinitionReal:
 
     @dataclass(kw_only=True)
     class Type:
-        datatype_definition_real_ref: str | None = field(
-            default=None,
+        datatype_definition_real_ref: str = field(
             metadata={
                 "name": "DATATYPE-DEFINITION-REAL-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -898,13 +887,12 @@ class AttributeDefinitionString:
 
     @dataclass(kw_only=True)
     class Type:
-        datatype_definition_string_ref: str | None = field(
-            default=None,
+        datatype_definition_string_ref: str = field(
             metadata={
                 "name": "DATATYPE-DEFINITION-STRING-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -1316,13 +1304,12 @@ class EnumValue:
 
     @dataclass(kw_only=True)
     class Properties:
-        embedded_value: EmbeddedValue | None = field(
-            default=None,
+        embedded_value: EmbeddedValue = field(
             metadata={
                 "name": "EMBEDDED-VALUE",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -1408,13 +1395,12 @@ class RelationGroup:
 
     @dataclass(kw_only=True)
     class SourceSpecification:
-        specification_ref: str | None = field(
-            default=None,
+        specification_ref: str = field(
             metadata={
                 "name": "SPECIFICATION-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
     @dataclass(kw_only=True)
@@ -1430,24 +1416,22 @@ class RelationGroup:
 
     @dataclass(kw_only=True)
     class TargetSpecification:
-        specification_ref: str | None = field(
-            default=None,
+        specification_ref: str = field(
             metadata={
                 "name": "SPECIFICATION-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
     @dataclass(kw_only=True)
     class Type:
-        relation_group_type_ref: str | None = field(
-            default=None,
+        relation_group_type_ref: str = field(
             metadata={
                 "name": "RELATION-GROUP-TYPE-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -1611,13 +1595,12 @@ class SpecHierarchy:
 
     @dataclass(kw_only=True)
     class Object:
-        spec_object_ref: str | None = field(
-            default=None,
+        spec_object_ref: str = field(
             metadata={
                 "name": "SPEC-OBJECT-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -1679,13 +1662,12 @@ class AttributeValueXhtml:
 
     @dataclass(kw_only=True)
     class Definition:
-        attribute_definition_xhtml_ref: str | None = field(
-            default=None,
+        attribute_definition_xhtml_ref: str = field(
             metadata={
                 "name": "ATTRIBUTE-DEFINITION-XHTML-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -1848,13 +1830,12 @@ class AttributeDefinitionXhtml:
 
     @dataclass(kw_only=True)
     class Type:
-        datatype_definition_xhtml_ref: str | None = field(
-            default=None,
+        datatype_definition_xhtml_ref: str = field(
             metadata={
                 "name": "DATATYPE-DEFINITION-XHTML-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -1985,13 +1966,12 @@ class SpecObject:
 
     @dataclass(kw_only=True)
     class Type:
-        spec_object_type_ref: str | None = field(
-            default=None,
+        spec_object_type_ref: str = field(
             metadata={
                 "name": "SPEC-OBJECT-TYPE-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -2136,35 +2116,32 @@ class SpecRelation:
 
     @dataclass(kw_only=True)
     class Source:
-        spec_object_ref: str | None = field(
-            default=None,
+        spec_object_ref: str = field(
             metadata={
                 "name": "SPEC-OBJECT-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
     @dataclass(kw_only=True)
     class Target:
-        spec_object_ref: str | None = field(
-            default=None,
+        spec_object_ref: str = field(
             metadata={
                 "name": "SPEC-OBJECT-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
     @dataclass(kw_only=True)
     class Type:
-        spec_relation_type_ref: str | None = field(
-            default=None,
+        spec_relation_type_ref: str = field(
             metadata={
                 "name": "SPEC-RELATION-TYPE-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -2314,13 +2291,12 @@ class Specification:
 
     @dataclass(kw_only=True)
     class Type:
-        specification_type_ref: str | None = field(
-            default=None,
+        specification_type_ref: str = field(
             metadata={
                 "name": "SPECIFICATION-TYPE-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
-            },
+            }
         )
 
 
@@ -3038,22 +3014,20 @@ class ReqIf:
 
     @dataclass(kw_only=True)
     class TheHeader:
-        req_if_header: ReqIfHeader | None = field(
-            default=None,
+        req_if_header: ReqIfHeader = field(
             metadata={
                 "name": "REQ-IF-HEADER",
                 "type": "Element",
-            },
+            }
         )
 
     @dataclass(kw_only=True)
     class CoreContent:
-        req_if_content: ReqIfContent | None = field(
-            default=None,
+        req_if_content: ReqIfContent = field(
             metadata={
                 "name": "REQ-IF-CONTENT",
                 "type": "Element",
-            },
+            }
         )
 
     @dataclass(kw_only=True)

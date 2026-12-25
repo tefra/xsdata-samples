@@ -226,6 +226,7 @@ class CompoundKwd:
         metadata={
             "name": "compound-kwd-part",
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     assigning_authority: str | None = field(
@@ -299,6 +300,7 @@ class CompoundSubject:
         metadata={
             "name": "compound-subject-part",
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     assigning_authority: str | None = field(
@@ -696,6 +698,7 @@ class Annotation:
         default_factory=list,
         metadata={
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     content_type: str | None = field(
@@ -754,6 +757,7 @@ class AuthorComment:
         default_factory=list,
         metadata={
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     content_type: str | None = field(
@@ -1125,6 +1129,7 @@ class Def:
         default_factory=list,
         metadata={
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     id: str | None = field(
@@ -1253,6 +1258,7 @@ class Fn:
         default_factory=list,
         metadata={
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     custom_type: str | None = field(
@@ -1650,6 +1656,7 @@ class OpenAccess:
         default_factory=list,
         metadata={
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     id: str | None = field(
@@ -3102,6 +3109,7 @@ class FnGroup:
         default_factory=list,
         metadata={
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     content_type: str | None = field(
@@ -4830,6 +4838,7 @@ class AffAlternatives:
         default_factory=list,
         metadata={
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     id: str | None = field(
@@ -9794,6 +9803,7 @@ class CollabAlternatives:
         default_factory=list,
         metadata={
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     id: str | None = field(
@@ -10434,6 +10444,7 @@ class List:
         metadata={
             "name": "list-item",
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     continued_from: str | None = field(
@@ -12725,6 +12736,7 @@ class ContribGroup:
         default_factory=list,
         metadata={
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     address: list[Address] = field(
@@ -15574,6 +15586,7 @@ class Speech:
         default_factory=list,
         metadata={
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     content_type: str | None = field(
@@ -17296,6 +17309,7 @@ class QuestionWrapGroup:
         metadata={
             "name": "question-wrap",
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     audience: str | None = field(
@@ -24469,6 +24483,7 @@ class Tbody:
         default_factory=list,
         metadata={
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     align: TbodyAlign | None = field(
@@ -24533,6 +24548,7 @@ class Tfoot:
         default_factory=list,
         metadata={
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     align: TfootAlign | None = field(
@@ -24597,6 +24613,7 @@ class Thead:
         default_factory=list,
         metadata={
             "type": "Element",
+            "min_occurs": 1,
         },
     )
     align: TheadAlign | None = field(
