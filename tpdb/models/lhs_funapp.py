@@ -92,7 +92,6 @@ class LhsApplication:
         metadata={
             "type": "Element",
             "max_occurs": 2,
-            "sequence": 1,
         },
     )
     var: list[Var] = field(
@@ -100,7 +99,6 @@ class LhsApplication:
         metadata={
             "type": "Element",
             "max_occurs": 2,
-            "sequence": 1,
         },
     )
     lambda_value: list[LhsLambda] = field(
@@ -109,7 +107,6 @@ class LhsApplication:
             "name": "lambda",
             "type": "Element",
             "max_occurs": 2,
-            "sequence": 1,
         },
     )
     application: list[LhsApplication] = field(
@@ -117,7 +114,6 @@ class LhsApplication:
         metadata={
             "type": "Element",
             "max_occurs": 2,
-            "sequence": 1,
         },
     )
 
