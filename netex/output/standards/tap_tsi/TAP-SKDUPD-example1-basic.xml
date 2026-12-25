@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2022-12-17T09:30:46Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2022-12-17T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <dataObjects>
+    <CompositeFrame id="SKDUPD_basic_example" version="any">
+      <Name>Data for Simple SKDUPD example</Name>
+      <codespaces>
+        <Codespace id="op_cs">
+          <Xmlns>op</Xmlns>
+          <XmlnsUrl>http://www.operator.gr/</XmlnsUrl>
+          <Description>Operator's data - specific to operator</Description>
+        </Codespace>
+        <Codespace id="uic_cs">
+          <Xmlns>uic</Xmlns>
+          <XmlnsUrl>http://www.uic.org/</XmlnsUrl>
+          <Description>UIC stop  and RU/operator data - standardised across companies within UIC scope</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op_cs"/>
+      </FrameDefaults>
+      <frames>
+        <ServiceCalendarFrame id="ServiceCalendarFrame:1" version="any">
+          <operatingPeriods>
+            <UicOperatingPeriod id="3" version="any">
+              <FromDate>2006-11-04T12:00:00</FromDate>
+              <ToDate>2006-11-04T12:00:00</ToDate>
+              <ValidDayBits>1</ValidDayBits>
+            </UicOperatingPeriod>
+          </operatingPeriods>
+        </ServiceCalendarFrame>
+        <TimetableFrame id="SKDUPD_basic_example" version="any">
+          <Name>Uic Example of a very simple train timetable</Name>
+          <VehicleModes>rail</VehicleModes>
+          <vehicleJourneys>
+            <ServiceJourney id="3" version="any">
+              <Name>ALPHA TANGO</Name>
+              <TypeOfProductCategoryRef ref="84" versionRef="EXTERNAL"/>
+              <TypeOfServiceRef ref="3" versionRef="EXTERNAL"/>
+              <DepartureTime>05:03:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="3"/>
+              </dayTypes>
+              <OperatorRef ref="uic:0060" versionRef="EXTERNAL"/>
+              <trainNumbers>
+                <TrainNumberRef version="any" ref="3">Advertised as 33</TrainNumberRef>
+              </trainNumbers>
+              <parts>
+                <JourneyPart id="3@006070001+006070016-1" version="any">
+                  <ParentJourneyRef version="any" ref="3">Alpha Tango</ParentJourneyRef>
+                  <MainPartRef version="any" ref="3@006070001+006070016-1"/>
+                  <FromStopPointRef ref="006070001" versionRef="EXTERNAL"/>
+                  <ToStopPointRef ref="006070016" versionRef="EXTERNAL"/>
+                  <StartTime>05:03:00</StartTime>
+                  <EndTime>05:00:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="facilities" versionRef="EXTERNAL"/>
+                  <facilities>
+                    <ServiceFacilitySet id="Facilities-006070001+00607001-1*3" version="any">
+                      <FamilyFacilityList>nurseryService</FamilyFacilityList>
+                      <FareClasses>firstClass secondClass</FareClasses>
+                      <MealFacilityList>breakfast</MealFacilityList>
+                      <LuggageCarriageFacilityList>cyclesAllowed</LuggageCarriageFacilityList>
+                      <accommodations>
+                        <Accommodation id="Facilities-006070001+00607001-1*3" version="any">
+                          <AccommodationFacility>pullmanCoach</AccommodationFacility>
+                        </Accommodation>
+                      </accommodations>
+                    </ServiceFacilitySet>
+                  </facilities>
+                </JourneyPart>
+                <JourneyPart id="3@006070001+006070013-1" version="any">
+                  <ParentJourneyRef version="any" ref="3">Alpha Tango</ParentJourneyRef>
+                  <MainPartRef version="any" ref="3@006070001+006070013-1"/>
+                  <FromStopPointRef ref="006070001" versionRef="EXTERNAL"/>
+                  <ToStopPointRef ref="006070013" versionRef="EXTERNAL"/>
+                  <StartTime>05:03:00</StartTime>
+                  <EndTime>04:45:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="facilities" versionRef="EXTERNAL"/>
+                </JourneyPart>
+                <JourneyPart id="3@006070013+006070016-1" version="any">
+                  <ParentJourneyRef version="any" ref="3">Alpha Tango</ParentJourneyRef>
+                  <MainPartRef version="any" ref="3@006070001+006070016-1"/>
+                  <FromStopPointRef ref="006070013" versionRef="EXTERNAL"/>
+                  <ToStopPointRef ref="006070016" versionRef="EXTERNAL"/>
+                  <StartTime>04:45:00</StartTime>
+                  <EndTime>04:00:00</EndTime>
+                  <EndTimeDayOffset>1</EndTimeDayOffset>
+                  <PurposeOfJourneyPartitionRef ref="facilities" versionRef="EXTERNAL"/>
+                  <facilities>
+                    <ServiceFacilitySet id="Facilities" version="any">
+                      <CateringFacilityList>restaurant</CateringFacilityList>
+                      <PassengerCommsFacilityList>powerSupplySockets telephone</PassengerCommsFacilityList>
+                    </ServiceFacilitySet>
+                  </facilities>
+                </JourneyPart>
+              </parts>
+              <calls>
+                <Call id="3-1" version="any">
+                  <ScheduledStopPointRef ref="006070001" versionRef="EXTERNAL"/>
+                  <OnwardServiceLinkView>
+                    <ToPointRef ref="006070013" versionRef="EXTERNAL"/>
+                    <Distance>190</Distance>
+                  </OnwardServiceLinkView>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <Time>05:03:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="006070001@1" versionRef="EXTERNAL"/>
+                      <Label>1</Label>
+                    </QuayAssignmentView>
+                  </Departure>
+                </Call>
+                <Call id="3-2" version="any">
+                  <ScheduledStopPointRef ref="006070013" versionRef="EXTERNAL"/>
+                  <OnwardServiceLinkView>
+                    <ToPointRef version="any" ref="006070016"/>
+                    <Distance>200</Distance>
+                  </OnwardServiceLinkView>
+                  <Arrival>
+                    <Time>04:45:00</Time>
+                    <DayOffset>1</DayOffset>
+                    <ForAlighting>false</ForAlighting>
+                    <QuayAssignmentView>
+                      <Label>3</Label>
+                    </QuayAssignmentView>
+                  </Arrival>
+                  <Departure>
+                    <Time>04:00:00</Time>
+                    <DayOffset>1</DayOffset>
+                    <ForBoarding>false</ForBoarding>
+                    <QuayAssignmentView>
+                      <Label>3</Label>
+                    </QuayAssignmentView>
+                  </Departure>
+                </Call>
+                <Call id="3-3" version="any">
+                  <ScheduledStopPointRef ref="006070016" versionRef="EXTERNAL"/>
+                  <Arrival>
+                    <Time>05:00:00</Time>
+                    <DayOffset>1</DayOffset>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+              <facilities>
+                <ServiceFacilitySet id="1@reservation" version="any">
+                  <TypeOfFacilityRef ref="R11" versionRef="EXTERNAL"/>
+                  <ServiceReservationFacilityList>noReservationsPossible</ServiceReservationFacilityList>
+                  <UicProductCharacteristicList>tariffCommunVoyageurs</UicProductCharacteristicList>
+                </ServiceFacilitySet>
+              </facilities>
+              <checkConstraints>
+                <CheckConstraint id="3@006070001@vehicle_loading" version="any">
+                  <Name>Vehicle Loading</Name>
+                  <PlaceRef version="any" ref="006070001"/>
+                  <CheckProcess>vehicleLoading</CheckProcess>
+                  <delays>
+                    <CheckConstraintDelay id="3@006070001" version="any">
+                      <MinimumLikelyDelay>PT40M</MinimumLikelyDelay>
+                    </CheckConstraintDelay>
+                  </delays>
+                </CheckConstraint>
+                <CheckConstraint id="3@006070001@checkin" version="any">
+                  <Name>Check in</Name>
+                  <PlaceRef version="any" ref="006070001"/>
+                  <CheckProcess>boarding</CheckProcess>
+                  <delays>
+                    <CheckConstraintDelay id="3@006070001@checkin" version="any">
+                      <MinimumLikelyDelay>PT10M</MinimumLikelyDelay>
+                    </CheckConstraintDelay>
+                  </delays>
+                </CheckConstraint>
+                <CheckConstraint id="3@006070013@border" version="any">
+                  <PlaceRef version="any" ref="006070013"/>
+                  <CheckProcess>incomingPassportControl</CheckProcess>
+                </CheckConstraint>
+                <CheckConstraint id="3@006070016@vehicle_unloading" version="any">
+                  <Name>Vehicle Unloading</Name>
+                  <PlaceRef version="any" ref="006070016"/>
+                  <CheckProcess>vehicleUnloading</CheckProcess>
+                  <delays>
+                    <CheckConstraintDelay id="3@006070016" version="any">
+                      <MinimumLikelyDelay>PT40M</MinimumLikelyDelay>
+                    </CheckConstraintDelay>
+                  </delays>
+                </CheckConstraint>
+              </checkConstraints>
+            </ServiceJourney>
+          </vehicleJourneys>
+          <trainNumbers>
+            <TrainNumber id="3" version="any">
+              <ForAdvertisement>33</ForAdvertisement>
+              <ForProduction>3</ForProduction>
+            </TrainNumber>
+          </trainNumbers>
+          <journeyInterchanges>
+            <ServiceJourneyInterchange id="3@45" version="any">
+              <StaySeated>false</StaySeated>
+              <ConnectionCertainty>notGuaranteed</ConnectionCertainty>
+              <MinimumTransferTime>PT10M</MinimumTransferTime>
+              <FromPointRef version="any" ref="006070013"/>
+              <ToPointRef version="any" ref="006070013"/>
+              <FromJourneyRef version="any" ref="3">ALPHA TANGO</FromJourneyRef>
+              <ToJourneyRef ref="45" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="3@60" version="any">
+              <StaySeated>false</StaySeated>
+              <ConnectionCertainty>normallyGuaranteed</ConnectionCertainty>
+              <MinimumTransferTime>PT30M</MinimumTransferTime>
+              <FromPointRef version="any" ref="006070013"/>
+              <ToPointRef version="any" ref="006070013"/>
+              <FromJourneyRef version="any" ref="3">ALPHA TANGO</FromJourneyRef>
+              <ToJourneyRef ref="60" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="3@75" version="any">
+              <StaySeated>false</StaySeated>
+              <ConnectionCertainty>guaranteed</ConnectionCertainty>
+              <MinimumTransferTime>PT10M</MinimumTransferTime>
+              <FromPointRef version="any" ref="006070013"/>
+              <ToPointRef version="any" ref="006070013"/>
+              <FromJourneyRef version="any" ref="3">ALPHA TANGO</FromJourneyRef>
+              <ToJourneyRef ref="75" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+          </journeyInterchanges>
+        </TimetableFrame>
+        <FareFrame id="uic:SKDUPD_basic_example" version="any">
+          <Name>Border points are noted for fares</Name>
+          <borderPoints>
+            <BorderPoint id="uic:006070013_border" version="any">
+              <Name>Station 2 Border point</Name>
+            </BorderPoint>
+          </borderPoints>
+          <fareScheduledStopPoints>
+            <FareScheduledStopPoint id="uic:006070013" version="any">
+              <Name>Station 2</Name>
+              <StopType>railStation</StopType>
+              <BorderPointRef version="any" ref="uic:006070013_border"/>
+            </FareScheduledStopPoint>
+          </fareScheduledStopPoints>
+        </FareFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

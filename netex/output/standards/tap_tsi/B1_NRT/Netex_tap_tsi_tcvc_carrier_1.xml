@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:siri="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <Description>Simple Carrier example</Description>
+  <dataObjects>
+    <CompositeFrame id="tap:CF001" version="1">
+      <validityConditions>
+        <AvailabilityCondition id="tap:CF001" version="01">
+          <FromDate>2011-01-01T00:00:00Z</FromDate>
+          <ToDate>2014-01-01T00:00:00Z</ToDate>
+          <IsAvailable>true</IsAvailable>
+        </AvailabilityCondition>
+      </validityConditions>
+      <codespaces>
+        <Codespace id="tap">
+          <Xmlns>zbt</Xmlns>
+          <XmlnsUrl>http://www.era.eu/ru</XmlnsUrl>
+          <Description>TAP TSI location </Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="tap"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="tap:Resp01" version="any">
+          <validityConditions>
+            <ValidBetween>
+              <FromDate>2001-01-01T00:00:00Z</FromDate>
+              <ToDate>2020-01-01T00:00:00Z</ToDate>
+            </ValidBetween>
+          </validityConditions>
+          <traces>
+            <Trace>
+              <ObjectRef nameOfRefClass="Operator" version="05" ref="tap:0058"/>
+              <ChangedAt>2013-06-01T00:00:00</ChangedAt>
+              <ChangedBy>Stefan&gt;</ChangedBy>
+              <Delta>
+                <FromVersionRef ref="tap:04"/>
+                <ToVersionRef ref="tap:05"/>
+                <Modification>revise</Modification>
+                <deltaValues>
+                  <DeltaValue>
+                    <Modification>revise</Modification>
+                    <ValueName>Name</ValueName>
+                    <OldValue>Armenian Railway</OldValue>
+                    <NewValue>Armenian RailwayCJSC</NewValue>
+                  </DeltaValue>
+                  <DeltaValue>
+                    <Modification>revise</Modification>
+                    <ValueName>Address/PostCode</ValueName>
+                    <OldValue>370004</OldValue>
+                    <NewValue>370005</NewValue>
+                  </DeltaValue>
+                </deltaValues>
+              </Delta>
+            </Trace>
+            <Trace>
+              <ObjectRef nameOfRefClass="Operator" version="01" ref="tap:0003"/>
+              <ChangedAt>2013-06-01T00:00:00</ChangedAt>
+              <ChangedBy>Stefan&gt;</ChangedBy>
+              <Description>Example addition of new element </Description>
+              <Delta>
+                <ToVersionRef ref="tap:01"/>
+                <Modification>new</Modification>
+              </Delta>
+            </Trace>
+            <Trace>
+              <ObjectRef nameOfRefClass="Operator" version="04" ref="tap:9565"/>
+              <ChangedAt>2013-06-01T00:00:00</ChangedAt>
+              <ChangedBy>Stefan&gt;</ChangedBy>
+              <Description>Example deletion  of  element </Description>
+              <Delta>
+                <FromVersionRef ref="tap:04"/>
+                <ToVersionRef ref="tap:04"/>
+                <Modification>delete</Modification>
+              </Delta>
+            </Trace>
+          </traces>
+          <organisations>
+            <Operator id="tap:0003" version="01">
+              <PublicCode>UIC</PublicCode>
+              <Name>International Union of Railways</Name>
+              <ShortName>UIC</ShortName>
+            </Operator>
+            <Operator id="tap:0006" version="01">
+              <PublicCode>ZTB</PublicCode>
+              <Name>STENA Line Bv</Name>
+              <ShortName>STENA Line Bv</ShortName>
+            </Operator>
+            <Operator id="1080" version="01">
+              <ValidBetween>
+                <FromDate>2012-12-09T00:00:00Z</FromDate>
+                <ToDate>2099-12-31T24:00:00Z</ToDate>
+              </ValidBetween>
+              <Name>Deutsche Bahn AG</Name>
+              <ShortName>DB AG</ShortName>
+              <ownResponsibilitySets>
+                <ResponsibilitySet id="tap:1080" version="any">
+                  <Name>Data Management</Name>
+                </ResponsibilitySet>
+              </ownResponsibilitySets>
+              <Address>
+                <CountryName>Deutschland</CountryName>
+                <AddressLine1>Potsdamer Platz 2</AddressLine1>
+                <Town>Berlin</Town>
+                <PostCode>10785</PostCode>
+              </Address>
+            </Operator>
+            <Operator id="1980" version="01" responsibilitySetRef="1080">
+              <validityConditions>
+                <ValidBetween>
+                  <FromDate>2012-12-09T00:00:00Z</FromDate>
+                  <ToDate>2099-12-31T24:00:00Z</ToDate>
+                </ValidBetween>
+              </validityConditions>
+              <Name>Omnibusverkehr Franken GmbH</Name>
+              <ShortName>OVF</ShortName>
+              <delegatedResponsibilitySets>
+                <ResponsibilitySetRef version="any" ref="tap:0010"/>
+              </delegatedResponsibilitySets>
+              <Address>
+                <CountryName>Deutschland</CountryName>
+                <AddressLine1>Nelson-Mandela-Platz 22</AddressLine1>
+                <Town>Nuernberg</Town>
+                <PostCode>90459</PostCode>
+              </Address>
+            </Operator>
+            <Operator id="tap:0010" version="01" responsibilitySetRef="tap:1080">
+              <PublicCode>VR</PublicCode>
+              <Name>Finnish State Railways</Name>
+              <ShortName>Finnish State Railways</ShortName>
+              <delegatedResponsibilitySets>
+                <ResponsibilitySet id="tap:0010" version="any">
+                  <roles>
+                    <ResponsibilityRoleAssignment id="tap:0010" version="any">
+                      <StakeholderRoleType>operation</StakeholderRoleType>
+                      <ResponsibleOrganisationRef ref="tap:0020"/>
+                    </ResponsibilityRoleAssignment>
+                  </roles>
+                </ResponsibilitySet>
+              </delegatedResponsibilitySets>
+            </Operator>
+            <Operator id="tap:0015" version="01">
+              <PublicCode>Eurostar</PublicCode>
+              <Name>Eurostar</Name>
+              <ShortName>Eurostar</ShortName>
+            </Operator>
+            <Operator id="tap:0020" version="03">
+              <PublicCode>RZD</PublicCode>
+              <Name>Russian Railways</Name>
+              <ShortName>Russian Railways</ShortName>
+            </Operator>
+            <Operator id="tap:0058" version="05">
+              <PublicCode>ARM</PublicCode>
+              <Name>Armenian Railway CJSC</Name>
+              <ShortName>Russian Railways</ShortName>
+              <Status>true</Status>
+              <ValidityPeriod>
+                <FromDate>1999-06-01T00:00:00</FromDate>
+              </ValidityPeriod>
+              <CountryRef ref="am"/>
+              <Address>
+                <AddressLine1>50, rue Tigran Metge</AddressLine1>
+                <Town>Yerevan</Town>
+                <PostCode>370005</PostCode>
+              </Address>
+              <OperatorActivities>passenger freight infrastructure</OperatorActivities>
+              <CustomerServiceContactDetails>
+                <ContactPerson>Mr V. Badalyan</ContactPerson>
+              </CustomerServiceContactDetails>
+            </Operator>
+          </organisations>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

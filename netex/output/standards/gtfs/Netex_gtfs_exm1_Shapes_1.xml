@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <Description>Example of GTFS Shape data  shapes.txt file)</Description>
+  <dataObjects>
+    <TimetableFrame id="mygtfsxm:DTA" version="any">
+      <codespaces>
+        <Codespace id="mygtfsxm">
+          <Xmlns>mygtfsxm</Xmlns>
+          <XmlnsUrl>http://www.demoagency.com/</XmlnsUrl>
+          <Description>Demo Agency</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mygtfsxm"/>
+      </FrameDefaults>
+      <vehicleJourneys>
+        <ServiceJourney id="mygtfsxm:AB2o" version="any">
+          <LinkSequenceProjection id="mygtfsxm:AB2o" version="any">
+            <gml:LineString gml:id="AB2o" srsName="WGS84">
+              <gml:pos>53.0 1.0</gml:pos>
+              <gml:pos>53.1 1.1</gml:pos>
+              <gml:pos>53.2 1.2</gml:pos>
+            </gml:LineString>
+          </LinkSequenceProjection>
+        </ServiceJourney>
+        <ServiceJourney id="mygtfsxm:CITY" version="any">
+          <LinkSequenceProjection id="mygtfsxm:CITY" version="any">
+            <gml:LineString gml:id="CITY" srsName="WGS84">
+              <gml:pos>53.0 1.0</gml:pos>
+              <gml:pos>53.1 1.1</gml:pos>
+              <gml:pos>53.2 1.2</gml:pos>
+            </gml:LineString>
+          </LinkSequenceProjection>
+        </ServiceJourney>
+      </vehicleJourneys>
+    </TimetableFrame>
+  </dataObjects>
+</PublicationDelivery>
+
