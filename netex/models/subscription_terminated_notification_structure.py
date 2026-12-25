@@ -21,6 +21,7 @@ class SubscriptionTerminatedNotificationStructure(ProducerResponseStructure):
             "name": "SubscriberRef",
             "type": "Element",
             "namespace": "http://www.siri.org.uk/siri",
+            "sequence": 1,
         },
     )
     subscription_filter_ref: Sequence[SubscriptionFilterRefStructure] = field(
@@ -29,6 +30,7 @@ class SubscriptionTerminatedNotificationStructure(ProducerResponseStructure):
             "name": "SubscriptionFilterRef",
             "type": "Element",
             "namespace": "http://www.siri.org.uk/siri",
+            "sequence": 1,
         },
     )
     subscription_ref: Sequence[SubscriptionQualifierStructure] = field(
@@ -38,6 +40,7 @@ class SubscriptionTerminatedNotificationStructure(ProducerResponseStructure):
             "type": "Element",
             "namespace": "http://www.siri.org.uk/siri",
             "min_occurs": 1,
+            "sequence": 1,
         },
     )
     description: ErrorDescriptionStructure | None = field(

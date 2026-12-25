@@ -28,6 +28,7 @@ class DateMapType(IdentifiableType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
             "min_occurs": 1,
             "pattern": r"[A-Za-z0-9_@$\-]+",
+            "sequence": 1,
         },
     )
     target: tuple[str, ...] = field(
@@ -38,6 +39,7 @@ class DateMapType(IdentifiableType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
             "min_occurs": 1,
             "pattern": r"[A-Za-z0-9_@$\-]+",
+            "sequence": 1,
         },
     )
     frequency_dimension_or_mapped_frequencies_or_target_frequency_id: tuple[

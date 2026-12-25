@@ -127,6 +127,7 @@ class AffectedRouteStructure:
                     "type": "Element",
                     "namespace": "http://www.siri.org.uk/siri",
                     "min_occurs": 1,
+                    "sequence": 1,
                 },
             )
         )
@@ -137,6 +138,7 @@ class AffectedRouteStructure:
                     "name": "LinkProjectionToNextStopPoint",
                     "type": "Element",
                     "namespace": "http://www.siri.org.uk/siri",
+                    "sequence": 1,
                 },
             )
         )

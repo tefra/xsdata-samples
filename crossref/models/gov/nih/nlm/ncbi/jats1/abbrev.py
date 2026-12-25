@@ -10736,12 +10736,14 @@ class NlmCitation:
         default_factory=list,
         metadata={
             "type": "Element",
+            "sequence": 1,
         },
     )
     lpage: list[Lpage] = field(
         default_factory=list,
         metadata={
             "type": "Element",
+            "sequence": 1,
         },
     )
     page_count: PageCount | None = field(
