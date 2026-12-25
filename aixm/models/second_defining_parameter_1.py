@@ -32,6 +32,7 @@ class SecondDefiningParameter1:
                 {
                     "name": "isSphere",
                     "type": bool,
+                    "empty_value": "true",
                 },
             ),
         },

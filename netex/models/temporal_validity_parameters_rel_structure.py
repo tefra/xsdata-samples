@@ -41,6 +41,7 @@ class TemporalValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     timeband_ref: Sequence[TimebandRef] = field(
@@ -88,6 +89,7 @@ class TemporalValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )
     service_calendar_ref: Sequence[ServiceCalendarRef] = field(
@@ -130,5 +132,6 @@ class TemporalValidityParametersRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "sequence": 1,
         },
     )

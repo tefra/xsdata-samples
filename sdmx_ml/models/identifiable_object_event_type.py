@@ -55,7 +55,8 @@ class IdentifiableObjectEventType:
     @dataclass(frozen=True, kw_only=True)
     class Id:
         value: str | WildCardValueType = field(
+            default=WildCardValueType.PERCENT_SIGN,
             metadata={
                 "pattern": r"[A-Za-z0-9_@$\-]+",
-            }
+            },
         )
