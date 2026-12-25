@@ -33,9 +33,7 @@ class TransportSubmodeStructure:
         | SnowAndIceSubmode
         | TaxiSubmode
         | SelfDriveSubmode
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -100,5 +98,5 @@ class TransportSubmodeStructure:
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )

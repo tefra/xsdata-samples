@@ -37,9 +37,7 @@ class EntitlementGivenVersionStructure(UsageParameterVersionStructure):
         | SaleDiscountRightRef
         | FareProductRef
         | ServiceAccessRightRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -94,7 +92,7 @@ class EntitlementGivenVersionStructure(UsageParameterVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     minimum_qualification_period: XmlDuration | None = field(
         default=None,

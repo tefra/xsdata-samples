@@ -51,9 +51,7 @@ class PointOnRouteVersionedChildStructure(
         | TimingPointRef
         | RoutePointRef
         | PointRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -138,7 +136,7 @@ class PointOnRouteVersionedChildStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     onward_route_link_ref: RouteLinkRefStructure | None = field(
         default=None,

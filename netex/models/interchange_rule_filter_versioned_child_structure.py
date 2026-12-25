@@ -92,6 +92,7 @@ class InterchangeRuleFilterVersionedChildStructure(VersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "min_occurs": 1,
         },
     )
     scheduled_stop_point_ref: (

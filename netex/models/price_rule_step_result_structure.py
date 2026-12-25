@@ -214,9 +214,8 @@ class PriceRuleStepResultStructure:
         },
     )
     discounting_rule_ref_or_pricing_rule_ref: (
-        LimitingRuleRef | DiscountingRuleRef | PricingRuleRef | None
+        LimitingRuleRef | DiscountingRuleRef | PricingRuleRef
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -236,7 +235,7 @@ class PriceRuleStepResultStructure:
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     rounding_ref: RoundingRef | None = field(
         default=None,

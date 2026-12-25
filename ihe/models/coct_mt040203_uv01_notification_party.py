@@ -78,7 +78,6 @@ class CoctMt040203Uv01NotificationParty:
     contact_organization_or_contact_person: (
         CoctMt150003Uv03Organization | CoctMt030203Uv02Person | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -95,7 +94,7 @@ class CoctMt040203Uv01NotificationParty:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

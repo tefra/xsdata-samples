@@ -43,9 +43,8 @@ class StopPointInJourneyPatternVersionedChildStructure(
         name = "StopPointInJourneyPattern_VersionedChildStructure"
 
     scheduled_stop_point_ref: (
-        FareScheduledStopPointRef | ScheduledStopPointRef | None
+        FareScheduledStopPointRef | ScheduledStopPointRef
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -60,7 +59,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     onward_timing_link_ref: TimingLinkRefStructure | None = field(
         default=None,

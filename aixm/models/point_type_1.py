@@ -16,8 +16,7 @@ class PointType1(AbstractGeometricPrimitiveType):
     class Meta:
         name = "PointType"
 
-    pos_or_coordinates: Pos | Coordinates | None = field(
-        default=None,
+    pos_or_coordinates: Pos | Coordinates = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -32,5 +31,5 @@ class PointType1(AbstractGeometricPrimitiveType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )

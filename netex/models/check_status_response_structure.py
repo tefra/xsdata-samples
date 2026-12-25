@@ -78,9 +78,8 @@ class CheckStatusResponseStructure(ProducerResponseStructure):
     @dataclass(kw_only=True)
     class ErrorCondition:
         service_not_available_error_or_other_error: (
-            ServiceNotAvailableError | OtherError | None
+            ServiceNotAvailableError | OtherError
         ) = field(
-            default=None,
             metadata={
                 "type": "Elements",
                 "choices": (
@@ -95,7 +94,7 @@ class CheckStatusResponseStructure(ProducerResponseStructure):
                         "namespace": "http://www.siri.org.uk/siri",
                     },
                 ),
-            },
+            }
         )
         description: ErrorDescriptionStructure | None = field(
             default=None,

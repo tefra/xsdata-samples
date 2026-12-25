@@ -45,9 +45,8 @@ class OperatingPeriodVersionStructure(DataManagedObjectStructure):
         },
     )
     from_operating_day_ref_or_from_date: (
-        OperatingDayRefStructure | XmlDateTime | None
+        OperatingDayRefStructure | XmlDateTime
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -62,7 +61,7 @@ class OperatingPeriodVersionStructure(DataManagedObjectStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     to_operating_day_ref_or_to_date: (
         OperatingDayRefStructure | XmlDateTime | None

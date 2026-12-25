@@ -24,33 +24,30 @@ class DirectionDescriptionType:
     included inline or by reference.
     """
 
-    choice: CompassPointEnumeration | CodeType | str | ReferenceType | None = (
-        field(
-            default=None,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "compassPoint",
-                        "type": CompassPointEnumeration,
-                        "namespace": "http://www.opengis.net/gml/3.2",
-                    },
-                    {
-                        "name": "keyword",
-                        "type": CodeType,
-                        "namespace": "http://www.opengis.net/gml/3.2",
-                    },
-                    {
-                        "name": "description",
-                        "type": str,
-                        "namespace": "http://www.opengis.net/gml/3.2",
-                    },
-                    {
-                        "name": "reference",
-                        "type": ReferenceType,
-                        "namespace": "http://www.opengis.net/gml/3.2",
-                    },
-                ),
-            },
-        )
+    choice: CompassPointEnumeration | CodeType | str | ReferenceType = field(
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "compassPoint",
+                    "type": CompassPointEnumeration,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+                {
+                    "name": "keyword",
+                    "type": CodeType,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+                {
+                    "name": "description",
+                    "type": str,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+                {
+                    "name": "reference",
+                    "type": ReferenceType,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+            ),
+        }
     )

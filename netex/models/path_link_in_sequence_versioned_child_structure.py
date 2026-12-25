@@ -25,13 +25,8 @@ class PathLinkInSequenceVersionedChildStructure(
         name = "PathLinkInSequence_VersionedChildStructure"
 
     generic_path_link_ref: (
-        DeckPathLinkRef
-        | OffSitePathLinkRef
-        | PathLinkRef
-        | SitePathLinkRef
-        | None
+        DeckPathLinkRef | OffSitePathLinkRef | PathLinkRef | SitePathLinkRef
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -56,7 +51,7 @@ class PathLinkInSequenceVersionedChildStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     reverse: bool | None = field(
         default=None,

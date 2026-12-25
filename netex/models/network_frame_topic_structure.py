@@ -46,9 +46,7 @@ class NetworkFrameTopicStructure(TopicStructure):
         | NetworkFrameTopicStructure.CurrentAt
         | ClosedTimestampRangeStructure
         | NetworkFrameTopicStructure.SelectionValidityConditions
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -82,7 +80,7 @@ class NetworkFrameTopicStructure(TopicStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     type_of_frame_ref: TypeOfFrameRef | None = field(
         default=None,
@@ -243,6 +241,7 @@ class NetworkFrameTopicStructure(TopicStructure):
                         "namespace": "http://www.netex.org.uk/netex",
                     },
                 ),
+                "min_occurs": 1,
             },
         )
 

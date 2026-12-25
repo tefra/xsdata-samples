@@ -29,12 +29,8 @@ class VehiclePoolingPlaceAssignmentVersionStructure(
         name = "VehiclePoolingPlaceAssignment_VersionStructure"
 
     vehicle_pooling_service_ref: (
-        ChauffeuredVehicleServiceRef
-        | TaxiServiceRef
-        | CarPoolingServiceRef
-        | None
+        ChauffeuredVehicleServiceRef | TaxiServiceRef | CarPoolingServiceRef
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -54,12 +50,11 @@ class VehiclePoolingPlaceAssignmentVersionStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     vehicle_pooling_meeting_place_ref_or_vehicle_pooling_parking_area_ref: (
-        VehiclePoolingMeetingPlaceRef | VehiclePoolingParkingAreaRef | None
+        VehiclePoolingMeetingPlaceRef | VehiclePoolingParkingAreaRef
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -74,7 +69,7 @@ class VehiclePoolingPlaceAssignmentVersionStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     parking_bay_ref_or_vehicle_sharing_parking_bay_ref: (
         VehiclePoolingParkingBayRef

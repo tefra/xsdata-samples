@@ -133,7 +133,6 @@ class CoctMt510000Uv06Definition:
         | CoctMt510000Uv06ServiceDefinition
         | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -240,7 +239,7 @@ class CoctMt510000Uv06Definition:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

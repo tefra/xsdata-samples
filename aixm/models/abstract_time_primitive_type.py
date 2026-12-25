@@ -195,45 +195,41 @@ class TimeNodeType(AbstractTimeTopologyPrimitiveType):
 
 @dataclass(kw_only=True)
 class TimePeriodType(AbstractTimeGeometricPrimitiveType):
-    begin_position_or_begin: (
-        TimePositionType | TimeInstantPropertyType | None
-    ) = field(
-        default=None,
-        metadata={
-            "type": "Elements",
-            "choices": (
-                {
-                    "name": "beginPosition",
-                    "type": TimePositionType,
-                    "namespace": "http://www.opengis.net/gml/3.2",
-                },
-                {
-                    "name": "begin",
-                    "type": TimeInstantPropertyType,
-                    "namespace": "http://www.opengis.net/gml/3.2",
-                },
-            ),
-        },
-    )
-    end_position_or_end: TimePositionType | TimeInstantPropertyType | None = (
+    begin_position_or_begin: TimePositionType | TimeInstantPropertyType = (
         field(
-            default=None,
             metadata={
                 "type": "Elements",
                 "choices": (
                     {
-                        "name": "endPosition",
+                        "name": "beginPosition",
                         "type": TimePositionType,
                         "namespace": "http://www.opengis.net/gml/3.2",
                     },
                     {
-                        "name": "end",
+                        "name": "begin",
                         "type": TimeInstantPropertyType,
                         "namespace": "http://www.opengis.net/gml/3.2",
                     },
                 ),
-            },
+            }
         )
+    )
+    end_position_or_end: TimePositionType | TimeInstantPropertyType = field(
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "endPosition",
+                    "type": TimePositionType,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+                {
+                    "name": "end",
+                    "type": TimeInstantPropertyType,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+            ),
+        }
     )
     duration_or_time_interval: Duration | TimeInterval | None = field(
         default=None,

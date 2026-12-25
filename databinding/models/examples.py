@@ -787,7 +787,6 @@ class ChoiceMinOccursFinite1:
             "name": "AChoiceMinOccursFinite",
             "type": "Element",
             "namespace": "http://www.w3.org/2002/ws/databinding/examples/6/09/",
-            "min_occurs": 2,
             "max_occurs": 2,
         },
     )
@@ -797,7 +796,6 @@ class ChoiceMinOccursFinite1:
             "name": "BChoiceMinOccursFinite",
             "type": "Element",
             "namespace": "http://www.w3.org/2002/ws/databinding/examples/6/09/",
-            "min_occurs": 2,
             "max_occurs": 2,
         },
     )
@@ -7359,13 +7357,12 @@ class GlobalElementAbstract1:
     class Meta:
         name = "GlobalElementAbstract"
 
-    global_element_abstract_sub: GlobalElementAbstractSub | None = field(
-        default=None,
+    global_element_abstract_sub: GlobalElementAbstractSub = field(
         metadata={
             "name": "globalElementAbstractSub",
             "type": "Element",
             "namespace": "http://www.w3.org/2002/ws/databinding/examples/6/09/",
-        },
+        }
     )
 
 

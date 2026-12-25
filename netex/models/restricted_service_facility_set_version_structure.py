@@ -28,9 +28,8 @@ class RestrictedServiceFacilitySetVersionStructure(
         name = "RestrictedServiceFacilitySet_VersionStructure"
 
     service_facility_set_ref: (
-        RestrictedServiceFacilitySetRef | ServiceFacilitySetRef | None
+        RestrictedServiceFacilitySetRef | ServiceFacilitySetRef
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -45,7 +44,7 @@ class RestrictedServiceFacilitySetVersionStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     choice: Sequence[
         RestrictedServiceFacilitySetVersionStructure.FromCall

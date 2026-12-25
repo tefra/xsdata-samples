@@ -34,9 +34,7 @@ class AbstractCoverageType(AbstractFeatureType):
         | MultiCurveDomain
         | MultiPointDomain
         | DomainSet
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -76,7 +74,7 @@ class AbstractCoverageType(AbstractFeatureType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
     range_set: RangeSet = field(
         metadata={

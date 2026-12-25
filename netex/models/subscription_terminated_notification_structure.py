@@ -15,32 +15,32 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class SubscriptionTerminatedNotificationStructure(ProducerResponseStructure):
-    subscriber_ref: Sequence[ParticipantRefStructure] = field(
+    subscriber_ref_or_subscription_filter_ref_or_subscription_ref: Sequence[
+        ParticipantRefStructure
+        | SubscriptionFilterRefStructure
+        | SubscriptionQualifierStructure
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "SubscriberRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "sequence": 1,
-        },
-    )
-    subscription_filter_ref: Sequence[SubscriptionFilterRefStructure] = field(
-        default_factory=list,
-        metadata={
-            "name": "SubscriptionFilterRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "sequence": 1,
-        },
-    )
-    subscription_ref: Sequence[SubscriptionQualifierStructure] = field(
-        default_factory=list,
-        metadata={
-            "name": "SubscriptionRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "SubscriberRef",
+                    "type": ParticipantRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "SubscriptionFilterRef",
+                    "type": SubscriptionFilterRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "SubscriptionRef",
+                    "type": SubscriptionQualifierStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
             "min_occurs": 1,
-            "sequence": 1,
         },
     )
     description: ErrorDescriptionStructure | None = field(

@@ -10,8 +10,7 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class AngleChoiceType:
-    angle_or_dms_angle: Angle2 | DmsAngle | None = field(
-        default=None,
+    angle_or_dms_angle: Angle2 | DmsAngle = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -26,5 +25,5 @@ class AngleChoiceType:
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )

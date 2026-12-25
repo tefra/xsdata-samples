@@ -53,9 +53,7 @@ class QueryRegistrationRequestType:
         | QueryRegistrationRequestType.DataProvider
         | QueryRegistrationRequestType.Dataflow
         | QueryRegistrationRequestType.Metadataflow
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -93,7 +91,7 @@ class QueryRegistrationRequestType:
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/registry",
                 },
             ),
-        },
+        }
     )
     reference_period: ReferencePeriodType | None = field(
         default=None,

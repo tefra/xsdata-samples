@@ -27,9 +27,7 @@ class ParkingBayConditionVersionStructure(LogEntryVersionStructure):
         | VehicleSharingParkingBayRef
         | RechargingBayRef
         | ParkingBayRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -59,7 +57,7 @@ class ParkingBayConditionVersionStructure(LogEntryVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     status: ParkingBayStatusEnumeration | None = field(
         default=None,

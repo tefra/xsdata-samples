@@ -44,9 +44,7 @@ class ServiceDeliveryErrorConditionStructure:
         | UnknownExtensionsError
         | AllowedResourceUsageExceededError
         | OtherError
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -126,7 +124,7 @@ class ServiceDeliveryErrorConditionStructure:
                     "namespace": "http://www.siri.org.uk/siri",
                 },
             ),
-        },
+        }
     )
     description: ErrorDescriptionStructure | None = field(
         default=None,

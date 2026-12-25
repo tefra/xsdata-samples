@@ -54,7 +54,6 @@ class CoctMt530000UvManufacturedProduct:
     manufactured_labeled_drug_or_manufactured_material: (
         CoctMt530000UvLabeledDrug | CoctMt530000UvMaterial | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -71,7 +70,7 @@ class CoctMt530000UvManufacturedProduct:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     manufacturer_organization: CoctMt530000UvOrganization | None = field(
         default=None,

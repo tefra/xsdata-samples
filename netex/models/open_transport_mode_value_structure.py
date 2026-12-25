@@ -46,9 +46,7 @@ class OpenTransportModeValueStructure(TypeOfValueVersionStructure):
         | SnowAndIceSubmode
         | TaxiSubmode
         | SelfDriveSubmode
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -113,7 +111,7 @@ class OpenTransportModeValueStructure(TypeOfValueVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     submode_ref: SubmodeRef | None = field(
         default=None,

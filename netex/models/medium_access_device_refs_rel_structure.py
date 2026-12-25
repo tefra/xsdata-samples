@@ -15,28 +15,27 @@ class MediumAccessDeviceRefsRelStructure(OneToManyRelationshipStructure):
     class Meta:
         name = "mediumAccessDeviceRefs_RelStructure"
 
-    medium_access_device_ref: (
-        MobileDeviceRef | EmvCardRef | SmartcardRef | None
-    ) = field(
-        default=None,
-        metadata={
-            "type": "Elements",
-            "choices": (
-                {
-                    "name": "MobileDeviceRef",
-                    "type": MobileDeviceRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "EmvCardRef",
-                    "type": EmvCardRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "SmartcardRef",
-                    "type": SmartcardRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-            ),
-        },
+    medium_access_device_ref: MobileDeviceRef | EmvCardRef | SmartcardRef = (
+        field(
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "MobileDeviceRef",
+                        "type": MobileDeviceRef,
+                        "namespace": "http://www.netex.org.uk/netex",
+                    },
+                    {
+                        "name": "EmvCardRef",
+                        "type": EmvCardRef,
+                        "namespace": "http://www.netex.org.uk/netex",
+                    },
+                    {
+                        "name": "SmartcardRef",
+                        "type": SmartcardRef,
+                        "namespace": "http://www.netex.org.uk/netex",
+                    },
+                ),
+            }
+        )
     )

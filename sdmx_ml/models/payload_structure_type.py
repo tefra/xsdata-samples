@@ -54,9 +54,7 @@ class PayloadStructureType:
         PayloadStructureType.ProvisionAgreement
         | PayloadStructureType.StructureUsage
         | PayloadStructureType.Structure
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -78,7 +76,7 @@ class PayloadStructureType:
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common",
                 },
             ),
-        },
+        }
     )
     structure_id: str = field(
         metadata={

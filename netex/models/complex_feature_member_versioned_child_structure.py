@@ -1252,9 +1252,7 @@ class ComplexFeatureMemberVersionedChildStructure(
         | DataSourceRef
         | VersionRef
         | VersionOfObjectRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -4204,5 +4202,5 @@ class ComplexFeatureMemberVersionedChildStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )

@@ -46,7 +46,6 @@ class CoctMt510000Uv06Beneficiary2:
     patient_or_beneficiary: (
         CoctMt050000Uv01Patient | CoctMt510000Uv06Beneficiary | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -63,7 +62,7 @@ class CoctMt510000Uv06Beneficiary2:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

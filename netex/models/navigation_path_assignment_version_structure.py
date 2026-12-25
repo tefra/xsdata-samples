@@ -102,9 +102,8 @@ class NavigationPathAssignmentVersionStructure(StopAssignmentVersionStructure):
         },
     )
     site_navigation_path_ref_or_navigation_path_ref: (
-        SiteNavigationPathRef | NavigationPathRef | None
+        SiteNavigationPathRef | NavigationPathRef
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -119,5 +118,5 @@ class NavigationPathAssignmentVersionStructure(StopAssignmentVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )

@@ -85,9 +85,7 @@ class LocationPropertyType:
         | LocationKeyWord
         | LocationString
         | Null
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -262,7 +260,7 @@ class LocationPropertyType:
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
     type_value: TypeType = field(
         init=False,

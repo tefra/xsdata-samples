@@ -268,6 +268,7 @@ class StructuralRepositoryEventsType:
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/registry",
                 },
             ),
+            "min_occurs": 1,
         },
     )
     type_value: str = field(

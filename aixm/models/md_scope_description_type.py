@@ -69,6 +69,7 @@ class MdScopeDescriptionType:
                     "namespace": "http://www.isotc211.org/2005/gmd",
                 },
             ),
+            "min_occurs": 1,
         },
     )
 

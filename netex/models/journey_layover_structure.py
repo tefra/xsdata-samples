@@ -53,9 +53,7 @@ class JourneyLayoverStructure(JourneyTimingVersionedChildStructure):
         | TimingPointRef
         | RoutePointRef
         | PointRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -140,5 +138,5 @@ class JourneyLayoverStructure(JourneyTimingVersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )

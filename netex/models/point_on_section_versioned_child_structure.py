@@ -101,9 +101,7 @@ class PointOnSectionVersionedChildStructure(
         | PathJunction
         | SitePathJunction
         | Point2
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -283,7 +281,7 @@ class PointOnSectionVersionedChildStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     link_ref_or_infrastructure_link_ref_or_generic_path_link_ref: (
         OnwardVehicleMeetingLinkRef

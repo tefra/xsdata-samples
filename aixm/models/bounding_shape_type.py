@@ -15,7 +15,6 @@ class BoundingShapeType:
     envelope_with_time_period_or_envelope_or_null: (
         EnvelopeWithTimePeriod | Envelope | Null | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -35,7 +34,7 @@ class BoundingShapeType:
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
     nil_reason: str | NilReasonEnumerationValue | None = field(
         default=None,

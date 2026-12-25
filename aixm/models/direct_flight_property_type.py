@@ -14,7 +14,6 @@ class DirectFlightPropertyType(AbstractAixmpropertyType):
     direct_flight_segment_or_direct_flight_class: (
         DirectFlightSegment | DirectFlightClass | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -29,5 +28,5 @@ class DirectFlightPropertyType(AbstractAixmpropertyType):
                     "namespace": "http://www.aixm.aero/schema/5.1.1",
                 },
             ),
-        },
+        }
     )

@@ -51,8 +51,7 @@ class SubmitStructureRequestType1:
     class Meta:
         name = "SubmitStructureRequestType"
 
-    structure_location_or_structures: str | Structures | None = field(
-        default=None,
+    structure_location_or_structures: str | Structures = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -67,7 +66,7 @@ class SubmitStructureRequestType1:
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
                 },
             ),
-        },
+        }
     )
     submitted_structure: tuple[SubmittedStructureType, ...] = field(
         default_factory=tuple,

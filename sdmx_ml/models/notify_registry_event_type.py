@@ -48,9 +48,7 @@ class NotifyRegistryEventType:
     object_urn_or_registration_id: (
         NotifyRegistryEventType.ObjectUrn
         | NotifyRegistryEventType.RegistrationId
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -67,7 +65,7 @@ class NotifyRegistryEventType:
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/registry",
                 },
             ),
-        },
+        }
     )
     subscription_urn: str = field(
         metadata={

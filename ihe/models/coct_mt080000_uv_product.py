@@ -52,7 +52,6 @@ class CoctMt080000UvProduct:
     )
     process_or_act_ref: CoctMt080000UvProcess | CoctMt080000UvActRef | None = (
         field(
-            default=None,
             metadata={
                 "type": "Elements",
                 "choices": (
@@ -69,7 +68,7 @@ class CoctMt080000UvProduct:
                         "nillable": True,
                     },
                 ),
-            },
+            }
         )
     )
     null_flavor: NullFlavor | None = field(

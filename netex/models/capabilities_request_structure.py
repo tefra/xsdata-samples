@@ -10,15 +10,12 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class CapabilitiesRequestStructure(RequestStructure):
-    data_object_capabilities_request: DataObjectCapabilitiesRequest | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "DataObjectCapabilitiesRequest",
-                "type": "Element",
-                "namespace": "http://www.netex.org.uk/netex",
-            },
-        )
+    data_object_capabilities_request: DataObjectCapabilitiesRequest = field(
+        metadata={
+            "name": "DataObjectCapabilitiesRequest",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
+        }
     )
     version: str = field(
         default="2.0",

@@ -29,9 +29,7 @@ class VehicleServicePlaceAssignmentRefsRelStructure(
         | VehicleSharingPlaceAssignmentRef
         | TaxiServicePlaceAssignmentRef
         | VehicleServicePlaceAssignmentRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -56,5 +54,5 @@ class VehicleServicePlaceAssignmentRefsRelStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )

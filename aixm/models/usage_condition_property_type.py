@@ -13,9 +13,8 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 @dataclass(kw_only=True)
 class UsageConditionPropertyType(AbstractAixmpropertyType):
     manoeuvring_area_usage_or_apron_area_usage_or_airport_heliport_usage: (
-        ManoeuvringAreaUsage | ApronAreaUsage | AirportHeliportUsage | None
+        ManoeuvringAreaUsage | ApronAreaUsage | AirportHeliportUsage
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -35,5 +34,5 @@ class UsageConditionPropertyType(AbstractAixmpropertyType):
                     "namespace": "http://www.aixm.aero/schema/5.1.1",
                 },
             ),
-        },
+        }
     )

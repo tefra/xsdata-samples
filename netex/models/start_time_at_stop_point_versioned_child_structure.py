@@ -26,9 +26,8 @@ class StartTimeAtStopPointVersionedChildStructure(VersionedChildStructure):
         },
     )
     scheduled_stop_point_ref: (
-        FareScheduledStopPointRef | ScheduledStopPointRef | None
+        FareScheduledStopPointRef | ScheduledStopPointRef
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -43,7 +42,7 @@ class StartTimeAtStopPointVersionedChildStructure(VersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     start_time: XmlTime | None = field(
         default=None,

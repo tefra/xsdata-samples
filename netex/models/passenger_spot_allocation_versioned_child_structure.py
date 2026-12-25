@@ -68,9 +68,8 @@ class PassengerSpotAllocationVersionedChildStructure(VersionedChildStructure):
         },
     )
     locatable_spot_ref: (
-        LuggageSpotRef | PassengerVehicleSpotRef | PassengerSpotRef | None
+        LuggageSpotRef | PassengerVehicleSpotRef | PassengerSpotRef
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -90,7 +89,7 @@ class PassengerSpotAllocationVersionedChildStructure(VersionedChildStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     label: MultilingualString = field(
         metadata={

@@ -20,5 +20,6 @@ class ServiceRequest(ServiceRequestStructure):
             "name": "DataObjectRequest",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
+            "min_occurs": 1,
         },
     )

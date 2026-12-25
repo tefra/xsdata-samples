@@ -562,9 +562,8 @@ class GeodeticDatumType(AbstractDatumType):
         target_namespace = "http://www.opengis.net/gml/3.2"
 
     uses_prime_meridian_or_prime_meridian: (
-        UsesPrimeMeridian | PrimeMeridian2 | None
+        UsesPrimeMeridian | PrimeMeridian2
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -579,10 +578,9 @@ class GeodeticDatumType(AbstractDatumType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
-    uses_ellipsoid_or_ellipsoid: UsesEllipsoid | Ellipsoid2 | None = field(
-        default=None,
+    uses_ellipsoid_or_ellipsoid: UsesEllipsoid | Ellipsoid2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -597,7 +595,7 @@ class GeodeticDatumType(AbstractDatumType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
 
 
@@ -1282,9 +1280,7 @@ class EngineeringCrstype(AbstractCrstype):
         | UserDefinedCs2
         | UsesCs
         | CoordinateSystem
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -1349,12 +1345,11 @@ class EngineeringCrstype(AbstractCrstype):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
     uses_engineering_datum_or_engineering_datum: (
-        UsesEngineeringDatum | EngineeringDatum2 | None
+        UsesEngineeringDatum | EngineeringDatum2
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -1369,7 +1364,7 @@ class EngineeringCrstype(AbstractCrstype):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
 
 
@@ -1380,9 +1375,8 @@ class GeocentricCrstype(AbstractCrstype):
         target_namespace = "http://www.opengis.net/gml/3.2"
 
     uses_cartesian_cs_or_uses_spherical_cs: (
-        UsesCartesianCs | UsesSphericalCs | None
+        UsesCartesianCs | UsesSphericalCs
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -1397,7 +1391,7 @@ class GeocentricCrstype(AbstractCrstype):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
     uses_geodetic_datum: UsesGeodeticDatum = field(
         metadata={
@@ -1426,9 +1420,7 @@ class GeodeticCrstype(AbstractCrstype):
         | CartesianCs2
         | UsesSphericalCs
         | SphericalCs2
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -1463,12 +1455,11 @@ class GeodeticCrstype(AbstractCrstype):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
     uses_geodetic_datum_or_geodetic_datum: (
-        UsesGeodeticDatum | GeodeticDatum2 | None
+        UsesGeodeticDatum | GeodeticDatum2
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -1483,7 +1474,7 @@ class GeodeticCrstype(AbstractCrstype):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
 
 
@@ -1521,9 +1512,7 @@ class ImageCrstype(AbstractCrstype):
         | UsesAffineCs
         | AffineCs2
         | UsesObliqueCartesianCs
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -1553,27 +1542,24 @@ class ImageCrstype(AbstractCrstype):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
-    uses_image_datum_or_image_datum: UsesImageDatum | ImageDatum2 | None = (
-        field(
-            default=None,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "usesImageDatum",
-                        "type": UsesImageDatum,
-                        "namespace": "http://www.opengis.net/gml/3.2",
-                    },
-                    {
-                        "name": "imageDatum",
-                        "type": ImageDatum2,
-                        "namespace": "http://www.opengis.net/gml/3.2",
-                    },
-                ),
-            },
-        )
+    uses_image_datum_or_image_datum: UsesImageDatum | ImageDatum2 = field(
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "usesImageDatum",
+                    "type": UsesImageDatum,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+                {
+                    "name": "imageDatum",
+                    "type": ImageDatum2,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+            ),
+        }
     )
 
 
@@ -1583,30 +1569,26 @@ class VerticalCrstype(AbstractCrstype):
         name = "VerticalCRSType"
         target_namespace = "http://www.opengis.net/gml/3.2"
 
-    uses_vertical_cs_or_vertical_cs: UsesVerticalCs | VerticalCs2 | None = (
-        field(
-            default=None,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "usesVerticalCS",
-                        "type": UsesVerticalCs,
-                        "namespace": "http://www.opengis.net/gml/3.2",
-                    },
-                    {
-                        "name": "verticalCS",
-                        "type": VerticalCs2,
-                        "namespace": "http://www.opengis.net/gml/3.2",
-                    },
-                ),
-            },
-        )
+    uses_vertical_cs_or_vertical_cs: UsesVerticalCs | VerticalCs2 = field(
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "usesVerticalCS",
+                    "type": UsesVerticalCs,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+                {
+                    "name": "verticalCS",
+                    "type": VerticalCs2,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+            ),
+        }
     )
     uses_vertical_datum_or_vertical_datum: (
-        UsesVerticalDatum | VerticalDatum2 | None
+        UsesVerticalDatum | VerticalDatum2
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -1621,7 +1603,7 @@ class VerticalCrstype(AbstractCrstype):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
 
 
@@ -1703,9 +1685,8 @@ class TemporalCrstype(AbstractCrstype):
         target_namespace = "http://www.opengis.net/gml/3.2"
 
     uses_time_cs_or_time_cs_or_uses_temporal_cs: (
-        UsesTimeCs | TimeCs2 | UsesTemporalCs | None
+        UsesTimeCs | TimeCs2 | UsesTemporalCs
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -1725,12 +1706,11 @@ class TemporalCrstype(AbstractCrstype):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
     uses_temporal_datum_or_temporal_datum: (
-        UsesTemporalDatum | TemporalDatum2 | None
+        UsesTemporalDatum | TemporalDatum2
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -1745,7 +1725,7 @@ class TemporalCrstype(AbstractCrstype):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
 
 
@@ -2241,8 +2221,7 @@ class ConversionType(AbstractGeneralConversionType):
     class Meta:
         target_namespace = "http://www.opengis.net/gml/3.2"
 
-    uses_method_or_method: UsesMethod | Method | None = field(
-        default=None,
+    uses_method_or_method: UsesMethod | Method = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -2257,7 +2236,7 @@ class ConversionType(AbstractGeneralConversionType):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
     includes_value_or_uses_value_or_parameter_value: list[
         IncludesValue | UsesValue | ParameterValue2
@@ -2423,25 +2402,24 @@ class AbstractGeneralDerivedCrstype(AbstractCrstype):
         name = "AbstractGeneralDerivedCRSType"
         target_namespace = "http://www.opengis.net/gml/3.2"
 
-    defined_by_conversion_or_conversion: (
-        DefinedByConversion | Conversion2 | None
-    ) = field(
-        default=None,
-        metadata={
-            "type": "Elements",
-            "choices": (
-                {
-                    "name": "definedByConversion",
-                    "type": DefinedByConversion,
-                    "namespace": "http://www.opengis.net/gml/3.2",
-                },
-                {
-                    "name": "conversion",
-                    "type": Conversion2,
-                    "namespace": "http://www.opengis.net/gml/3.2",
-                },
-            ),
-        },
+    defined_by_conversion_or_conversion: DefinedByConversion | Conversion2 = (
+        field(
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "definedByConversion",
+                        "type": DefinedByConversion,
+                        "namespace": "http://www.opengis.net/gml/3.2",
+                    },
+                    {
+                        "name": "conversion",
+                        "type": Conversion2,
+                        "namespace": "http://www.opengis.net/gml/3.2",
+                    },
+                ),
+            }
+        )
     )
 
 
@@ -2452,9 +2430,8 @@ class ProjectedCrstype(AbstractGeneralDerivedCrstype):
         target_namespace = "http://www.opengis.net/gml/3.2"
 
     base_geodetic_crs_or_base_geographic_crs: (
-        BaseGeodeticCrs | BaseGeographicCrs | None
+        BaseGeodeticCrs | BaseGeographicCrs
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -2469,12 +2446,9 @@ class ProjectedCrstype(AbstractGeneralDerivedCrstype):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
-    uses_cartesian_cs_or_cartesian_cs: (
-        UsesCartesianCs | CartesianCs2 | None
-    ) = field(
-        default=None,
+    uses_cartesian_cs_or_cartesian_cs: UsesCartesianCs | CartesianCs2 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -2489,7 +2463,7 @@ class ProjectedCrstype(AbstractGeneralDerivedCrstype):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
 
 
@@ -2717,6 +2691,7 @@ class CompoundCrstype(AbstractCrstype):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
+            "min_occurs": 2,
         },
     )
     aggregation_type: AggregationType | None = field(
@@ -2748,8 +2723,7 @@ class DerivedCrstype1(AbstractGeneralDerivedCrstype):
             "namespace": "http://www.opengis.net/gml/3.2",
         }
     )
-    uses_cs_or_coordinate_system: UsesCs | CoordinateSystem | None = field(
-        default=None,
+    uses_cs_or_coordinate_system: UsesCs | CoordinateSystem = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -2764,7 +2738,7 @@ class DerivedCrstype1(AbstractGeneralDerivedCrstype):
                     "namespace": "http://www.opengis.net/gml/3.2",
                 },
             ),
-        },
+        }
     )
 
 

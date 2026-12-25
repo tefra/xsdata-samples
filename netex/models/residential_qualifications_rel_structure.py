@@ -33,5 +33,6 @@ class ResidentialQualificationsRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
+            "min_occurs": 1,
         },
     )

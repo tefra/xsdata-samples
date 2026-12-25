@@ -71,5 +71,6 @@ class AbstractGriddedSurfaceType(AbstractParametricCurveSurfaceType):
                             "namespace": "http://www.opengis.net/gml/3.2",
                         },
                     ),
+                    "min_occurs": 1,
                 },
             )

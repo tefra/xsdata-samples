@@ -14,23 +14,20 @@ class SpecialServiceRefsRelStructure(OneToManyRelationshipStructure):
     class Meta:
         name = "specialServiceRefs_RelStructure"
 
-    special_service_ref: DatedSpecialServiceRef | SpecialServiceRef | None = (
-        field(
-            default=None,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "DatedSpecialServiceRef",
-                        "type": DatedSpecialServiceRef,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                    {
-                        "name": "SpecialServiceRef",
-                        "type": SpecialServiceRef,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                ),
-            },
-        )
+    special_service_ref: DatedSpecialServiceRef | SpecialServiceRef = field(
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "DatedSpecialServiceRef",
+                    "type": DatedSpecialServiceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "SpecialServiceRef",
+                    "type": SpecialServiceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+            ),
+        }
     )

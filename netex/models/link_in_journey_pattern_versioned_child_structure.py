@@ -18,23 +18,22 @@ class LinkInJourneyPatternVersionedChildStructure(
     class Meta:
         name = "LinkInJourneyPattern_VersionedChildStructure"
 
-    service_link_ref_or_timing_link_ref: (
-        ServiceLinkRef | TimingLinkRef | None
-    ) = field(
-        default=None,
-        metadata={
-            "type": "Elements",
-            "choices": (
-                {
-                    "name": "ServiceLinkRef",
-                    "type": ServiceLinkRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "TimingLinkRef",
-                    "type": TimingLinkRef,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-            ),
-        },
+    service_link_ref_or_timing_link_ref: ServiceLinkRef | TimingLinkRef = (
+        field(
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ServiceLinkRef",
+                        "type": ServiceLinkRef,
+                        "namespace": "http://www.netex.org.uk/netex",
+                    },
+                    {
+                        "name": "TimingLinkRef",
+                        "type": TimingLinkRef,
+                        "namespace": "http://www.netex.org.uk/netex",
+                    },
+                ),
+            }
+        )
     )

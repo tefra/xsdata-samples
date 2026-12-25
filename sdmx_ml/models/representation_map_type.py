@@ -30,6 +30,7 @@ class RepresentationMapType(RepresentationMapBaseType):
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
                 },
             ),
+            "min_occurs": 1,
         },
     )
     target_codelist_or_target_data_type: tuple[str | DataType, ...] = field(
@@ -49,6 +50,7 @@ class RepresentationMapType(RepresentationMapBaseType):
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
                 },
             ),
+            "min_occurs": 1,
         },
     )
     representation_mapping: tuple[ValueMappingType, ...] = field(

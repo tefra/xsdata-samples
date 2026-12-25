@@ -25,9 +25,7 @@ class DynamicVehicleMeetingPointAssignmentVersionStructure(
     vehicle_meeting_point_assignment_ref: (
         DynamicVehicleMeetingPointAssignmentRef
         | VehicleMeetingPointAssignmentRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -42,5 +40,5 @@ class DynamicVehicleMeetingPointAssignmentVersionStructure(
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )

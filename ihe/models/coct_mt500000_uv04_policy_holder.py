@@ -80,7 +80,6 @@ class CoctMt500000Uv04PolicyHolder:
         | CoctMt500000Uv04PolicyHolderOrganization
         | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -95,7 +94,7 @@ class CoctMt500000Uv04PolicyHolder:
                     "namespace": "urn:hl7-org:v3",
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

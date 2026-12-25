@@ -15,11 +15,10 @@ class AbstractRingPropertyType:
     surface.
     """
 
-    linear_ring: LinearRing | None = field(
-        default=None,
+    linear_ring: LinearRing = field(
         metadata={
             "name": "LinearRing",
             "type": "Element",
             "namespace": "http://www.opengis.net/gml/3.2",
-        },
+        }
     )

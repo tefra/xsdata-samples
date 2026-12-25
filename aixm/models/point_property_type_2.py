@@ -15,7 +15,6 @@ class PointPropertyType2(AbstractAixmpropertyType):
         name = "PointPropertyType"
 
     elevated_point_or_point: ElevatedPoint | Point2 | None = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -30,5 +29,5 @@ class PointPropertyType2(AbstractAixmpropertyType):
                     "namespace": "http://www.aixm.aero/schema/5.1.1",
                 },
             ),
-        },
+        }
     )

@@ -116,9 +116,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
         | ConnectingJourneyView
         | ServiceJourneyRefStructure
         | ConnectingServiceJourneyView
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -143,7 +141,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     connecting_line_view: LineDerivedViewStructure | None = field(
         default=None,

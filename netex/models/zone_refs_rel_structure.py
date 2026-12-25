@@ -31,9 +31,7 @@ class ZoneRefsRelStructure(OneToManyRelationshipStructure):
         | FareZoneRef
         | TariffZoneRef
         | ZoneRef
-        | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -78,5 +76,5 @@ class ZoneRefsRelStructure(OneToManyRelationshipStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )

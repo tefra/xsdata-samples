@@ -97,7 +97,6 @@ class CoctMt510000Uv06Precondition:
         | CoctMt530000UvActReference
         | None
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -150,7 +149,7 @@ class CoctMt510000Uv06Precondition:
                     "nillable": True,
                 },
             ),
-        },
+        }
     )
     null_flavor: NullFlavor | None = field(
         default=None,

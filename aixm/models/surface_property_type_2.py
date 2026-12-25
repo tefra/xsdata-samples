@@ -15,7 +15,6 @@ class SurfacePropertyType2(AbstractAixmpropertyType):
         name = "SurfacePropertyType"
 
     elevated_surface_or_surface: ElevatedSurface | Surface2 | None = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -30,5 +29,5 @@ class SurfacePropertyType2(AbstractAixmpropertyType):
                     "namespace": "http://www.aixm.aero/schema/5.1.1",
                 },
             ),
-        },
+        }
     )

@@ -50,9 +50,8 @@ class NoticeAssignmentVersionStructure(AssignmentVersionStructure):
         name = "NoticeAssignment_VersionStructure"
 
     notice_ref_or_group_of_notices_ref_or_notice: (
-        NoticeRef | GeneralGroupOfEntitiesRefStructure | Notice | None
+        NoticeRef | GeneralGroupOfEntitiesRefStructure | Notice
     ) = field(
-        default=None,
         metadata={
             "type": "Elements",
             "choices": (
@@ -72,7 +71,7 @@ class NoticeAssignmentVersionStructure(AssignmentVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
-        },
+        }
     )
     noticed_object_ref: VersionOfObjectRefStructure | None = field(
         default=None,

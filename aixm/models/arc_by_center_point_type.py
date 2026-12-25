@@ -17,40 +17,37 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class ArcByCenterPointType(AbstractCurveSegmentType):
-    choice: Pos | PointProperty | PointRep | PosList | Coordinates | None = (
-        field(
-            default=None,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "pos",
-                        "type": Pos,
-                        "namespace": "http://www.opengis.net/gml/3.2",
-                    },
-                    {
-                        "name": "pointProperty",
-                        "type": PointProperty,
-                        "namespace": "http://www.opengis.net/gml/3.2",
-                    },
-                    {
-                        "name": "pointRep",
-                        "type": PointRep,
-                        "namespace": "http://www.opengis.net/gml/3.2",
-                    },
-                    {
-                        "name": "posList",
-                        "type": PosList,
-                        "namespace": "http://www.opengis.net/gml/3.2",
-                    },
-                    {
-                        "name": "coordinates",
-                        "type": Coordinates,
-                        "namespace": "http://www.opengis.net/gml/3.2",
-                    },
-                ),
-            },
-        )
+    choice: Pos | PointProperty | PointRep | PosList | Coordinates = field(
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "pos",
+                    "type": Pos,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+                {
+                    "name": "pointProperty",
+                    "type": PointProperty,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+                {
+                    "name": "pointRep",
+                    "type": PointRep,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+                {
+                    "name": "posList",
+                    "type": PosList,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+                {
+                    "name": "coordinates",
+                    "type": Coordinates,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+            ),
+        }
     )
     radius: LengthType = field(
         metadata={

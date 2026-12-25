@@ -54,6 +54,7 @@ class EventSelectorType:
                     "max_occurs": 3,
                 },
             ),
+            "min_occurs": 1,
             "max_occurs": 3,
         },
     )

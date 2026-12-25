@@ -84,9 +84,7 @@ class TerminationResponseStatusStructure:
             | UnknownSubscriberError
             | UnknownSubscriptionError
             | OtherError
-            | None
         ) = field(
-            default=None,
             metadata={
                 "type": "Elements",
                 "choices": (
@@ -111,7 +109,7 @@ class TerminationResponseStatusStructure:
                         "namespace": "http://www.siri.org.uk/siri",
                     },
                 ),
-            },
+            }
         )
         description: ErrorDescriptionStructure | None = field(
             default=None,
