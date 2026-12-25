@@ -1,0 +1,956 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2022-01-17T09:30:46Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2022-12-17T09:30:47Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+    <topics>
+      <NetworkFrameTopic>
+        <Current/>
+        <TypeOfFrameRef ref="TSDUPD" versionRef="EXTERNAL"/>
+      </NetworkFrameTopic>
+    </topics>
+  </PublicationRequest>
+  <Description>UIC Location data example</Description>
+  <dataObjects>
+    <ResourceFrame id="TSDUPD-example_UIC- Operators)" version="1">
+      <Name>Operators referenced in this data set.  NOte this could be dropped an external references used</Name>
+      <codespaces>
+        <Codespace id="uic_cs">
+          <Xmlns>uic</Xmlns>
+          <XmlnsUrl>http://www.uic.org/</XmlnsUrl>
+          <Description>UIC data</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="uic_cs"/>
+      </FrameDefaults>
+      <dataSources>
+        <DataSource id="uic:1186" version="any"/>
+      </dataSources>
+      <organisations>
+        <Operator id="uic:0064" version="any"/>
+        <Operator id="uic:0083" version="any"/>
+        <Operator id="uic:0086" version="any"/>
+        <Operator id="uic:1180" version="any"/>
+        <Operator id="uic:1186" version="any"/>
+        <Operator id="uic:1187" version="any"/>
+        <Operator id="uic:X284" version="any"/>
+        <Operator id="uic:X285" version="any"/>
+        <Operator id="uic:X295" version="any"/>
+        <Operator id="uic:X298" version="any"/>
+      </organisations>
+    </ResourceFrame>
+    <CompositeFrame id="TSDUPD-example_Hilleroed_1-Station+Quays)" version="1">
+      <Description>Draft example to map a TSDUPD location data set into NeTEx.
+			In this first variant encoding we assume that there is just one physical station and four platforms 
+                      We also assume that there is only one scheduled stop point that is used in the timetable</Description>
+      <codespaces>
+        <Codespace id="uic1_cs">
+          <Xmlns>uic1</Xmlns>
+          <XmlnsUrl>http://www.uic.org/</XmlnsUrl>
+          <Description>UIC stop data - variant 1</Description>
+        </Codespace>
+        <Codespace id="e1_cs">
+          <Xmlns>e1</Xmlns>
+          <XmlnsUrl>http://www.operator.dk/</XmlnsUrl>
+          <Description>Operator data</Description>
+        </Codespace>
+        <CodespaceRef ref="uic_cs"/>
+        <CodespaceRef ref="uic1_cs"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="e1_cs"/>
+      </FrameDefaults>
+      <frames>
+        <SiteFrame id="TSDUPD-example_Hilleroed_1-Station+Quays" version="any" responsibilitySetRef="0086">
+          <topographicPlaces>
+            <TopographicPlace id="e1:Hilleroed" version="any">
+              <Descriptor>
+                <Name>Hilleroed</Name>
+              </Descriptor>
+              <CountryRef ref="dk"/>
+            </TopographicPlace>
+          </topographicPlaces>
+          <stopPlaces>
+            <StopPlace id="uic1:008600683" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>Hilleroed</Name>
+              <ShortName>Hilleroed</ShortName>
+              <Description>
+Hillerød station   is the terminus of four railways lines:
+* An S-train line (Nordbanen) from Copenhagen, operated by DSB
+* Frederiksværkbanen, operated by Lokaltog
+* Gribskovbanen, operated by Lokaltog
+* Lille Nord towards Helsingør, operated by Lokaltog
+Though there are track connections between the four railways, they are seldom used; each has its own dedicated dead-end platform tracks.
+
+The bus terminal in front of the station is a major hub for transportation throughout northeastern Zealand.
+</Description>
+              <Centroid>
+                <Location>
+                  <Longitude>55.5536</Longitude>
+                  <Latitude>12.1839</Latitude>
+                </Location>
+              </Centroid>
+              <PostalAddress id="uic:008600683" version="any">
+                <CountryRef ref="dk"/>
+              </PostalAddress>
+              <AccessibilityAssessment id="uic:008600683" version="any">
+                <MobilityImpairedAccess>true</MobilityImpairedAccess>
+                <limitations>
+                  <AccessibilityLimitation id="uic:008600683" version="any">
+                    <WheelchairAccess>true</WheelchairAccess>
+                  </AccessibilityLimitation>
+                </limitations>
+              </AccessibilityAssessment>
+              <alternativeNames>
+                <AlternativeName id="uic:008600683_dk" version="any">
+                  <Lang>dk</Lang>
+                  <NameType>translation</NameType>
+                  <Name lang="dk">Hillerød</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <facilities>
+                <SiteFacilitySet id="uic:008600683" version="any">
+                  <AssistanceFacilityList>wheelchairUse boardingAssistance</AssistanceFacilityList>
+                </SiteFacilitySet>
+              </facilities>
+              <TopographicPlaceRef version="any" ref="e1:Hilleroed"/>
+              <Locale>
+                <TimeZoneOffset>1</TimeZoneOffset>
+                <TimeZone>CET</TimeZone>
+              </Locale>
+              <OperatorRef version="any" ref="uic:0086"/>
+              <PublicCode>HI</PublicCode>
+              <TransportMode>rail</TransportMode>
+              <StopPlaceType>railStation</StopPlaceType>
+              <quays>
+                <Quay id="uic:008650683" dataSourceRef="uic:1186" version="any"/>
+                <Quay id="uic:008651683" dataSourceRef="uic:1186" version="any"/>
+                <Quay id="uic:008658683" dataSourceRef="uic:1186" version="any"/>
+                <Quay id="uic:008659683" dataSourceRef="uic:1186" version="any"/>
+              </quays>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="TSDUPD-example_Hilleroed_1-Station+Quays" version="any" responsibilitySetRef="0086">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic1:008600683" version="any" responsibilitySetRef="0086">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <alternativeTexts>
+                <AlternativeText id="uic1:008600683" version="any" attributeName="Name" useForLanguage="dk" order="1">
+                  <Text lang="dk">Hillerod</Text>
+                </AlternativeText>
+              </alternativeTexts>
+              <Name lang="en">Hilleroed</Name>
+              <Location>
+                <Longitude>55.5536</Longitude>
+                <Latitude>12.1839</Latitude>
+              </Location>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic1:008600683_tariff"/>
+              </tariffZones>
+              <ShortName>Hilleroed</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+              <TopographicPlaceRef version="any" ref="e1:Hilleroed"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <connections>
+            <DefaultConnection id="e1:008600683+008650683" version="any" responsibilitySetRef="0086">
+              <TransferDuration>
+                <DefaultDuration>PT4M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+              </To>
+            </DefaultConnection>
+            <SiteConnection id="e1:008600683+008650683:1" version="any" responsibilitySetRef="0086">
+              <Name>Internal transfer  Hilleroed to 008650683</Name>
+              <Distance>155</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic1:008600683"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic1:008600683"/>
+                <QuayRef ref="uic1:008650683" versionRef="EXTERNAL"/>
+              </To>
+            </SiteConnection>
+            <SiteConnection id="e1:008600683+008651683" version="any" responsibilitySetRef="0086">
+              <Name>Internal transfer  Hilleroed to 008651683</Name>
+              <Distance>155</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic1:008600683"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic1:008600683"/>
+                <QuayRef ref="uic1:008651683" versionRef="EXTERNAL"/>
+              </To>
+            </SiteConnection>
+            <SiteConnection id="e1:008600683+008658683" version="any" responsibilitySetRef="0086">
+              <Name>Internal transfer  Hilleroed to 008658683</Name>
+              <Distance>186</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>false</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic1:008600683"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic1:008600683"/>
+                <QuayRef ref="uic1:008658683" versionRef="EXTERNAL"/>
+              </To>
+            </SiteConnection>
+            <SiteConnection id="e1:008600683+008659683" version="any" responsibilitySetRef="0086">
+              <Name>Internal transfer  Hilleroed to 008659683</Name>
+              <Distance>186</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic1:008600683"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic1:008600683"/>
+                <QuayRef ref="uic1:008659683" versionRef="EXTERNAL"/>
+              </To>
+            </SiteConnection>
+          </connections>
+          <tariffZones>
+            <TariffZone id="uic1:008600683_tariff" version="any" responsibilitySetRef="0086">
+              <Name>Hilleroed</Name>
+            </TariffZone>
+          </tariffZones>
+          <stopAssignments>
+            <PassengerStopAssignment id="uic1:008600683" version="any" responsibilitySetRef="0086" order="1">
+              <Name>Hilleroed</Name>
+              <Description>Assign timetable Station to Physical station. </Description>
+              <ScheduledStopPointRef version="any" ref="uic1:008600683"/>
+              <StopPlaceRef version="any" ref="uic1:008600683"/>
+            </PassengerStopAssignment>
+          </stopAssignments>
+        </ServiceFrame>
+        <TimetableFrame id="TSDUPD-example_Hilleroed_1-Station+Quays" version="any" responsibilitySetRef="0086">
+          <Description>To encode the operator specific transfer times, we use an interchange rule</Description>
+          <interchangeRules>
+            <InterchangeRule id="e1:1186+1186" version="any">
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="e1:1186+X284" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="e1:1186+X295" version="any">
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="e1:1186+X298" version="any">
+              <MinimumTransferTime>PT6M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X298"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="e1:X284+1186" version="any">
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="e1:X284+X284" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="e1:X284+X295" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="e1:X295+1186" version="any">
+              <MinimumTransferTime>PT6M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="e1:X295+X284" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="e1:X295+X295" version="any">
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="e1:X295+X298" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X298"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="e1:84@X295+X295" version="any">
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+                <JourneyDesignator>
+                  <LineRef ref="84" versionRef="EXTERNAL"/>
+                </JourneyDesignator>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="e1:X298+1186" version="any">
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="e1:X298+X284" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X298"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="e1:X298+X295" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X298"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="e1:X298+X298" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X298"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X298"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+          </interchangeRules>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="TSDUPD-example_Hilleroed_2-Station+Hierarchy)" version="1">
+      <Description>Draft example to map a TSDUPD location data set into NeTEx.</Description>
+      <codespaces>
+        <Codespace id="e2_cs">
+          <Xmlns>e2</Xmlns>
+          <XmlnsUrl>http://www.operator.dk/</XmlnsUrl>
+          <Description>Operator data</Description>
+        </Codespace>
+        <Codespace id="uic2_cs">
+          <Xmlns>uic2</Xmlns>
+          <XmlnsUrl>http://www.uic.org/</XmlnsUrl>
+          <Description>UIC stop data 2nd variant</Description>
+        </Codespace>
+        <CodespaceRef ref="uic_cs">UIC operators</CodespaceRef>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="e2_cs"/>
+      </FrameDefaults>
+      <frames>
+        <SiteFrame id="TSDUPD-example_Hilleroed_2-Station+Hierarchy" version="any" responsibilitySetRef="0086">
+          <topographicPlaces>
+            <TopographicPlace id="e2:Hilleroed" version="any">
+              <Descriptor>
+                <Name>Hilleroed</Name>
+              </Descriptor>
+              <CountryRef ref="dk"/>
+            </TopographicPlace>
+          </topographicPlaces>
+          <stopPlaces>
+            <StopPlace id="uic2:008600683" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>Hilleroed</Name>
+              <ShortName>Hilleroed</ShortName>
+              <Description>
+Hillerød station   is the terminus of four railways lines:
+* An S-train line (Nordbanen) from Copenhagen, operated by DSB
+* Frederiksværkbanen, operated by Lokaltog
+* Gribskovbanen, operated by Lokaltog
+* Lille Nord towards Helsingør, operated by Lokaltog
+Though there are track connections between the four railways, they are seldom used; each has its own dedicated dead-end platform tracks.
+
+The bus terminal in front of the station is a major hub for transportation throughout northeastern Zealand.
+</Description>
+              <Centroid>
+                <Location>
+                  <Longitude>55.5536</Longitude>
+                  <Latitude>12.1839</Latitude>
+                </Location>
+              </Centroid>
+              <AccessibilityAssessment id="uic2:008600683" version="any">
+                <MobilityImpairedAccess>true</MobilityImpairedAccess>
+                <limitations>
+                  <AccessibilityLimitation id="uic2:008600683" version="any">
+                    <WheelchairAccess>true</WheelchairAccess>
+                  </AccessibilityLimitation>
+                </limitations>
+              </AccessibilityAssessment>
+              <alternativeNames>
+                <AlternativeName id="uic2:008600683_dk" version="any">
+                  <Lang>dk</Lang>
+                  <NameType>translation</NameType>
+                  <Name lang="dk">Hillerød</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <facilities>
+                <SiteFacilitySet id="uic2:008600683" version="any">
+                  <AssistanceFacilityList>wheelchairUse boardingAssistance</AssistanceFacilityList>
+                </SiteFacilitySet>
+              </facilities>
+              <TopographicPlaceRef version="any" ref="e2:Hilleroed"/>
+              <Locale>
+                <TimeZoneOffset>1</TimeZoneOffset>
+                <TimeZone>CET</TimeZone>
+              </Locale>
+              <OperatorRef version="any" ref="uic:0086"/>
+              <TransportMode>rail</TransportMode>
+              <StopPlaceType>railStation</StopPlaceType>
+              <mainTerminusForPlaces>
+                <TopographicPlaceRef version="any" ref="e2:Hilleroed"/>
+              </mainTerminusForPlaces>
+            </StopPlace>
+            <StopPlace id="uic2:008650683" version="any">
+              <Name>Hilleroed</Name>
+              <OperatorRef version="any" ref="uic:0086"/>
+              <ParentSiteRef version="any" ref="uic2:008650683"/>
+              <TransportMode>rail</TransportMode>
+              <StopPlaceType>railStation</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="uic2:008651683" version="any">
+              <Name>Hilleroed</Name>
+              <OperatorRef version="any" ref="uic:0086"/>
+              <ParentSiteRef version="any" ref="uic2:008650683"/>
+              <TransportMode>rail</TransportMode>
+              <StopPlaceType>railStation</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="uic2:008658683" version="any">
+              <Name>Hilleroed</Name>
+              <OperatorRef version="any" ref="uic:0086"/>
+              <ParentSiteRef version="any" ref="uic2:008650683"/>
+              <TransportMode>rail</TransportMode>
+              <StopPlaceType>railStation</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="uic2:008659683" version="any">
+              <Name>Hilleroed</Name>
+              <OperatorRef version="any" ref="uic:0086"/>
+              <ParentSiteRef version="any" ref="uic2:008650683"/>
+              <TransportMode>rail</TransportMode>
+              <StopPlaceType>railStation</StopPlaceType>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="TSDUPD-example_Hilleroed_2-Station+Hierarchy" version="any" responsibilitySetRef="0086">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic2:008600683" dataSourceRef="uic:1186" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <alternativeTexts>
+                <AlternativeText id="uic2:008600683" version="any" attributeName="Name" useForLanguage="dk" order="1">
+                  <Text lang="dk">Hillerod</Text>
+                </AlternativeText>
+              </alternativeTexts>
+              <Name lang="en">Hilleroed</Name>
+              <Location>
+                <Longitude>55.5536</Longitude>
+                <Latitude>12.1839</Latitude>
+              </Location>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic2:008600683_tariff"/>
+              </tariffZones>
+              <ShortName>Hilleroed</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+              <AtCentre>true</AtCentre>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic2:008650683" dataSourceRef="uic:1186" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="en">Hilleroed</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic2:008600683_tariff"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+              <TopographicPlaceRef version="any" ref="e2:Hilleroed"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic2:008651683" dataSourceRef="uic:1186" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="en">Hilleroed</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic2:008600683_tariff"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+              <TopographicPlaceRef version="any" ref="e2:Hilleroed"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic2:008658683" dataSourceRef="uic:1186" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="en">Hilleroed</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic2:008600683_tariff"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic2:008659683" dataSourceRef="uic:1186" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="en">Hilleroed</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic2:008600683_tariff"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <stopAreas>
+            <StopArea id="uic2:008600683" dataSourceRef="uic:1186" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="en">Hilleroed</Name>
+              <Description>grouping of five  stops as Hilleroed interchange</Description>
+              <members>
+                <ScheduledStopPointRef version="any" ref="uic2:008600683"/>
+                <ScheduledStopPointRef version="any" ref="uic2:008650683"/>
+                <ScheduledStopPointRef version="any" ref="uic2:008651683"/>
+                <ScheduledStopPointRef version="any" ref="uic2:008658683"/>
+                <ScheduledStopPointRef version="any" ref="uic2:008659683"/>
+              </members>
+            </StopArea>
+          </stopAreas>
+          <connections>
+            <Connection id="e2:008600683+008650683" version="any">
+              <Name>Internal transfer  Hilleroed to 008650683</Name>
+              <Distance>155</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <ScheduledStopPointRef version="any" ref="uic2:008600683"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef version="any" ref="uic2:008650683"/>
+              </To>
+            </Connection>
+            <Connection id="e2:008600683+008651683" version="any">
+              <Name>Internal transfer  Hilleroed to 008651683</Name>
+              <Distance>155</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <ScheduledStopPointRef version="any" ref="uic2:008600683"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic2:008651683"/>
+              </To>
+            </Connection>
+            <Connection id="e2:008600683+008658683" version="any">
+              <Name>Internal transfer  Hilleroed to 008658683</Name>
+              <Distance>186</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>false</BothWays>
+              <From>
+                <ScheduledStopPointRef version="any" ref="uic2:008600683"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef version="any" ref="uic2:008658683"/>
+              </To>
+            </Connection>
+            <Connection id="e2:008600683+008659683" version="any">
+              <Name>Internal transfer  Hilleroed to 008659683</Name>
+              <Distance>186</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <ScheduledStopPointRef version="any" ref="uic2:008600683"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef version="any" ref="uic2:008659683"/>
+              </To>
+            </Connection>
+            <DefaultConnection id="e2:007300101@intercity_rail" version="any">
+              <Name>Default internal transfer duration for Hilleroed for intercity</Name>
+              <Distance>186</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT8M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>false</BothWays>
+              <From>
+                <TransportMode>all</TransportMode>
+              </From>
+              <To>
+                <TransportMode>intercityRail</TransportMode>
+              </To>
+            </DefaultConnection>
+            <DefaultConnection id="e2:008600683@urban_rail" version="any">
+              <Name>Default internal transfer duration for Hilleroed for intercity</Name>
+              <TransferDuration>
+                <DefaultDuration>PT7M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>all</TransportMode>
+              </From>
+              <To>
+                <TransportMode>urbanRail</TransportMode>
+              </To>
+            </DefaultConnection>
+          </connections>
+          <tariffZones>
+            <TariffZone id="uic2:008600683_tariff" version="any">
+              <Name>Hilleroed</Name>
+            </TariffZone>
+          </tariffZones>
+          <stopAssignments>
+            <PassengerStopAssignment id="uic2:008600683" version="any" order="1">
+              <Name>Hilleroed</Name>
+              <Description>Assign timetable Station to Physical station. </Description>
+              <ScheduledStopPointRef version="any" ref="uic2:008600683"/>
+              <StopPlaceRef version="any" ref="uic2:008600683"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="uic2:008651683" version="any" order="1">
+              <ScheduledStopPointRef version="any" ref="uic2:008651683"/>
+              <StopPlaceRef version="any" ref="uic2:008651683"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="uic2:008658683" version="any" order="1">
+              <ScheduledStopPointRef version="any" ref="uic2:008658683"/>
+              <StopPlaceRef version="any" ref="uic2:008658683"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="uic2:008659683" version="any" order="1">
+              <ScheduledStopPointRef version="any" ref="uic2:008659683"/>
+              <StopPlaceRef version="any" ref="uic2:008659683"/>
+            </PassengerStopAssignment>
+          </stopAssignments>
+        </ServiceFrame>
+        <TimetableFrame id="TSDUPD-example_Hilleroed_2-Station+Hierarchy" version="any" responsibilitySetRef="0086">
+          <Description>To encode the operator specific transfer times, we use an interchange rule</Description>
+          <interchangeRules>
+            <InterchangeRule id="32:1186+1186" version="any">
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="32:1186+X284" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="32:1186+X295" version="any">
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="32:1186+X298" version="any">
+              <MinimumTransferTime>PT6M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X298"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="32:X284+1186" version="any">
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="32:X284+X284" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="32:X284+X295" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="32:X295+1186" version="any">
+              <MinimumTransferTime>PT6M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="32:X295+X284" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="32:X295+X295" version="any">
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="32:X295+X298" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X298"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="32:84@X295+X295" version="any">
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+                <JourneyDesignator>
+                  <LineRef ref="84" versionRef="EXTERNAL"/>
+                </JourneyDesignator>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="32:X298+1186" version="any">
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:1186"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="32:X298+X284" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X298"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X284"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="32:X298+X295" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X298"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X295"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+            <InterchangeRule id="32:X298+X298" version="any">
+              <MinimumTransferTime>PT2M</MinimumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:X298"/>
+                <AllLines/>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:X298"/>
+                <AllLines/>
+              </DistributorFilter>
+            </InterchangeRule>
+          </interchangeRules>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

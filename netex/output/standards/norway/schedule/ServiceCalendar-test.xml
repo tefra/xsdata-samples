@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2017-01-02T12:00:00Z</PublicationTimestamp>
+  <ParticipantRef>NSR</ParticipantRef>
+  <dataObjects>
+    <CompositeFrame id="RUT:CompositeFrame:1" version="any">
+      <frames>
+        <ServiceCalendarFrame id="RUT:ServiceCalendarFrame:1" version="any">
+          <dayTypes>
+            <DayType id="RUT:DayType:ukedag-normaldrift" version="any">
+              <Name>Ukedager</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Weekdays</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="RUT:DayType:helg-normaldrift" version="any">
+              <Name>Helg</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Weekend</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="RUT:DayType:ukedag-romjul" version="any">
+              <Name>Julen</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Wednesday Thursday Friday</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="RUT:DayType:helg-nyttar" version="any">
+              <Name>Julen</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Weekend</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+          </dayTypes>
+          <operatingPeriods>
+            <OperatingPeriod id="RUT:OperatingPeriod:desember-for-jul" version="any">
+              <FromDate>2017-12-01T00:00:00</FromDate>
+              <ToDate>2017-12-23T24:00:00</ToDate>
+            </OperatingPeriod>
+            <OperatingPeriod id="RUT:OperatingPeriod:romjul-helligdager" version="any">
+              <FromDate>2017-12-24T00:00:00</FromDate>
+              <ToDate>2017-12-26T24:00:00</ToDate>
+            </OperatingPeriod>
+            <OperatingPeriod id="RUT:OperatingPeriod:romjul" version="any">
+              <FromDate>2017-12-27T00:00:00</FromDate>
+              <ToDate>2017-12-29T24:00:00</ToDate>
+            </OperatingPeriod>
+            <OperatingPeriod id="RUT:OperatingPeriod:nyttar-helg" version="any">
+              <FromDate>2017-12-30T00:00:00</FromDate>
+              <ToDate>2017-01-31T24:00:00</ToDate>
+            </OperatingPeriod>
+          </operatingPeriods>
+          <dayTypeAssignments>
+            <DayTypeAssignment id="RUT:DayTypeAssignment:desember-for-jul-uke" version="any" order="1">
+              <OperatingPeriodRef version="any" ref="RUT:OperatingPeriod:desember-for-jul"/>
+              <DayTypeRef version="any" ref="RUT:DayType:ukedag-normaldrift"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RUT:DayTypeAssignment:desember-for-jul-helg" version="any" order="1">
+              <OperatingPeriodRef version="any" ref="RUT:OperatingPeriod:desember-for-jul"/>
+              <DayTypeRef version="any" ref="RUT:DayType:helg-normaldrift"/>
+            </DayTypeAssignment>
+          </dayTypeAssignments>
+        </ServiceCalendarFrame>
+        <TimetableFrame id="RUT:TimetableFrame:desember-for-jul" version="any">
+          <ServiceCalendarFrameRef version="any" ref="RUT:ServiceCalendarFrame:1"/>
+          <vehicleJourneys>
+            <ServiceJourney id="RUT:ServiceJourney:0800" version="any">
+              <dayTypes>
+                <DayTypeRef version="any" ref="RUT:DayType:ukedag-normaldrift"/>
+                <DayTypeRef version="any" ref="RUT:DayType:ukedag-romjul"/>
+              </dayTypes>
+            </ServiceJourney>
+            <ServiceJourney id="RUT:ServiceJourney:1000" version="any">
+              <dayTypes>
+                <DayTypeRef version="any" ref="RUT:DayType:ukedag-normaldrift"/>
+                <DayTypeRef version="any" ref="RUT:DayType:helg-normaldrift"/>
+              </dayTypes>
+            </ServiceJourney>
+            <ServiceJourney id="RUT:ServiceJourney:1200" version="any">
+              <dayTypes>
+                <DayTypeRef version="any" ref="RUT:DayType:ukedag-normaldrift"/>
+                <DayTypeRef version="any" ref="RUT:DayType:ukedag-romjul"/>
+              </dayTypes>
+            </ServiceJourney>
+            <ServiceJourney id="RUT:ServiceJourney:1800" version="any">
+              <dayTypes>
+                <DayTypeRef version="any" ref="RUT:DayType:ukedag-normaldrift"/>
+                <DayTypeRef version="any" ref="RUT:DayType:ukedag-romjul"/>
+                <DayTypeRef version="any" ref="RUT:DayType:helg-normaldrift"/>
+                <DayTypeRef version="any" ref="RUT:DayType:helg-nyttar"/>
+              </dayTypes>
+            </ServiceJourney>
+            <ServiceJourney id="RUT:ServiceJourney:2200" version="any">
+              <dayTypes>
+                <DayTypeRef version="any" ref="RUT:DayType:helg-nyttar"/>
+              </dayTypes>
+            </ServiceJourney>
+          </vehicleJourneys>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

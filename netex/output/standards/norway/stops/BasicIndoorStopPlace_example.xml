@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2017-02-13T15:00:00Z</PublicationTimestamp>
+  <ParticipantRef>NSR</ParticipantRef>
+  <dataObjects>
+    <SiteFrame id="NSR:SiteFrame:1" version="any">
+      <stopPlaces>
+        <StopPlace id="NSR:StopPlace:10000000" version="any">
+          <Name>TODO</Name>
+          <AccessibilityAssessment id="NSR:AccessibilityAssessment:1" version="any">
+            <MobilityImpairedAccess>true</MobilityImpairedAccess>
+            <limitations>
+              <AccessibilityLimitation id="NSR:AccessibilityAssessment:1" version="any">
+                <WheelchairAccess>true</WheelchairAccess>
+                <StepFreeAccess>true</StepFreeAccess>
+              </AccessibilityLimitation>
+            </limitations>
+          </AccessibilityAssessment>
+          <Covered>outdoors</Covered>
+          <placeEquipments>
+            <PassengerInformationEquipment id="NSR:PassengerInformationEquipment" version="any">
+              <PassengerInformationFacilityList>nextStopIndicator</PassengerInformationFacilityList>
+            </PassengerInformationEquipment>
+            <TicketingEquipment id="NSR:TicketingEquipment:1" version="any">
+              <VehicleModes>rail bus</VehicleModes>
+              <NumberOfMachines>0</NumberOfMachines>
+            </TicketingEquipment>
+            <SanitaryEquipment id="NSR:SanitaryEquipment:1" version="any">
+              <Gender>both</Gender>
+              <SanitaryFacilityList>none</SanitaryFacilityList>
+            </SanitaryEquipment>
+            <GeneralSign id="NSR:GeneralSign:1" version="any">
+              <privateCodes>
+                <PrivateCode>512</PrivateCode>
+              </privateCodes>
+              <SignContentType>transportMode</SignContentType>
+            </GeneralSign>
+          </placeEquipments>
+          <localServices>
+            <LeftLuggageService id="leftluggageservice" version="any">
+              <LockerFee>true</LockerFee>
+            </LeftLuggageService>
+          </localServices>
+          <TransportMode>bus</TransportMode>
+          <StopPlaceType>onstreetBus</StopPlaceType>
+          <quays>
+            <Quay id="NSR:Quay:11111111" version="any">
+              <Centroid>
+                <Location srsName="WGS84">
+                  <Longitude>11.034508</Longitude>
+                  <Latitude>59.931081</Latitude>
+                </Location>
+              </Centroid>
+              <Lighting>wellLit</Lighting>
+              <PublicCode>2</PublicCode>
+            </Quay>
+          </quays>
+        </StopPlace>
+      </stopPlaces>
+      <siteFacilitySets>
+        <SiteFacilitySet id="sitefacilityset" version="any">
+          <PassengerInformationEquipmentList>interactiveKiosk</PassengerInformationEquipmentList>
+          <PassengerInformationFacilityList>passengerInformationDisplay nextStopIndicator</PassengerInformationFacilityList>
+        </SiteFacilitySet>
+      </siteFacilitySets>
+    </SiteFrame>
+  </dataObjects>
+</PublicationDelivery>
+

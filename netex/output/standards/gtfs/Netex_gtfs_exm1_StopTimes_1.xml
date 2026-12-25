@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2011-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2011-12-17T09:30:47Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <Description>Example of GTFS Stop times data  (stop_times.txt file)</Description>
+  <dataObjects>
+    <TimetableFrame id="mygtfsxm:DTA" version="any">
+      <codespaces>
+        <Codespace id="mygtfsxm">
+          <Xmlns>mygtfsxm</Xmlns>
+          <XmlnsUrl>http://www.demoagency.com/</XmlnsUrl>
+          <Description>Demo Agency</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mygtfsxm"/>
+        <DefaultCurrency>USD</DefaultCurrency>
+      </FrameDefaults>
+      <vehicleJourneys>
+        <ServiceJourney id="mygtfsxm:STBA" version="any">
+          <calls>
+            <Call id="mygtfsxm:STBA-1" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:STAGECOACH"/>
+              <Arrival>
+                <Time>06:00:00</Time>
+                <ForAlighting>false</ForAlighting>
+              </Arrival>
+              <Departure>
+                <Time>06:00:00</Time>
+              </Departure>
+              <DestinationDisplayView>
+                <Name>Nye CountyAirport</Name>
+              </DestinationDisplayView>
+            </Call>
+            <Call id="mygtfsxm:STBA-2" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:BEATTY_AIRPORT"/>
+              <OnwardServiceLinkView>
+                <Distance>5</Distance>
+              </OnwardServiceLinkView>
+              <Arrival>
+                <Time>06:20:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>06:20:00</Time>
+                <ForBoarding>false</ForBoarding>
+                <IsFlexible>true</IsFlexible>
+              </Departure>
+            </Call>
+          </calls>
+        </ServiceJourney>
+        <ServiceJourney id="mygtfsxm:CITY1" version="any">
+          <calls>
+            <Call id="mygtfsxm:CITY1-1" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:STAGECOACH"/>
+              <Arrival>
+                <Time>06:00:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>06:00:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:CITY1-2" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:NANAA"/>
+              <Arrival>
+                <Time>06:05:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>06:07:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:CITY1-3" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:NADAV"/>
+              <Arrival>
+                <Time>06:12:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>06:14:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:CITY1-4" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:DADAN"/>
+              <Arrival>
+                <Time>06:19:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>06:21:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:CITY1-5" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:EMSI"/>
+              <Arrival>
+                <Time>06:26:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>06:28:00</Time>
+              </Departure>
+            </Call>
+          </calls>
+        </ServiceJourney>
+        <ServiceJourney id="mygtfsxm:CITY2" version="any">
+          <calls>
+            <Call id="mygtfsxm:CITY2-1" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:EMSI"/>
+              <Arrival>
+                <Time>06:28:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>06:30:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:CITY2-2" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:DADAN"/>
+              <Arrival>
+                <Time>06:35:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>06:37:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:CITY2-3" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:NADAV"/>
+              <Arrival>
+                <Time>06:42:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>06:44:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:CITY2-4" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:NANAA"/>
+              <Arrival>
+                <Time>06:49:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>06:51:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:CITY2-5" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:STAGECOACH"/>
+              <Arrival>
+                <Time>06:56:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>06:58:00</Time>
+              </Departure>
+            </Call>
+          </calls>
+        </ServiceJourney>
+        <ServiceJourney id="mygtfsxm:AB1" version="any">
+          <calls>
+            <Call id="mygtfsxm:AB1-1" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:BEATTY_AIRPORT"/>
+              <Arrival>
+                <Time>08:00:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>08:00:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:AB1-2" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:BULLFROG"/>
+              <Arrival>
+                <Time>08:10:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>08:15:00</Time>
+              </Departure>
+            </Call>
+          </calls>
+        </ServiceJourney>
+        <ServiceJourney id="mygtfsxm:AB2" version="any">
+          <calls>
+            <Call id="mygtfsxm:AB2-1" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:BULLFROG"/>
+              <Arrival>
+                <Time>12:05:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>12:05:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:AB2-2" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:BEATTY_AIRPORT"/>
+              <Arrival>
+                <Time>12:15:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>12:15:00</Time>
+              </Departure>
+            </Call>
+          </calls>
+        </ServiceJourney>
+        <ServiceJourney id="mygtfsxm:BFC1" version="any">
+          <calls>
+            <Call id="mygtfsxm:BFC1-1" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:BULLFROG"/>
+              <Arrival>
+                <Time>08:20:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>08:20:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:BFC1-2" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:FUR_CREEK_RES"/>
+              <Arrival>
+                <Time>09:20:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>09:20:00</Time>
+              </Departure>
+            </Call>
+          </calls>
+        </ServiceJourney>
+        <ServiceJourney id="mygtfsxm:BFC2" version="any">
+          <calls>
+            <Call id="mygtfsxm:BFC2-1" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:FUR_CREEK_RES"/>
+              <Arrival>
+                <Time>11:00:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>11:00:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:BFC2-2" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:BULLFROG"/>
+              <Arrival>
+                <Time>12:00:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>12:00:00</Time>
+              </Departure>
+            </Call>
+          </calls>
+        </ServiceJourney>
+        <ServiceJourney id="mygtfsxm:AAMV1" version="any">
+          <calls>
+            <Call id="mygtfsxm:AAMV1-1" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:BEATTY_AIRPORT"/>
+              <Arrival>
+                <Time>08:00:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>08:00:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:AAMV1-2" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:AMV"/>
+              <Arrival>
+                <Time>09:00:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>09:00:00</Time>
+              </Departure>
+            </Call>
+          </calls>
+        </ServiceJourney>
+        <ServiceJourney id="mygtfsxm:AAMV2" version="any">
+          <calls>
+            <Call id="mygtfsxm:AAMV2-1" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:AMV"/>
+              <Arrival>
+                <Time>10:00:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>10:00:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:AAMV2-2" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:BEATTY_AIRPORT"/>
+              <Arrival>
+                <Time>11:00:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>11:00:00</Time>
+              </Departure>
+            </Call>
+          </calls>
+        </ServiceJourney>
+        <ServiceJourney id="mygtfsxm:AAMV3" version="any">
+          <calls>
+            <Call id="mygtfsxm:AAMV3-1" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:BEATTY_AIRPORT"/>
+              <Arrival>
+                <Time>13:00:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>13:00:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:AAMV3-2" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:AMV"/>
+              <Arrival>
+                <Time>14:00:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>14:00:00</Time>
+              </Departure>
+            </Call>
+          </calls>
+        </ServiceJourney>
+        <ServiceJourney id="mygtfsxm:AAMV4" version="any">
+          <calls>
+            <Call id="mygtfsxm:AAMV4-1" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:AMV"/>
+              <Arrival>
+                <Time>15:00:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>15:00:00</Time>
+              </Departure>
+            </Call>
+            <Call id="mygtfsxm:AAMV4-2" version="any">
+              <ScheduledStopPointRef ref="mygtfsxm:BEATTY_AIRPORT"/>
+              <Arrival>
+                <Time>16:00:00</Time>
+              </Arrival>
+              <Departure>
+                <Time>16:00:00</Time>
+              </Departure>
+            </Call>
+          </calls>
+        </ServiceJourney>
+      </vehicleJourneys>
+    </TimetableFrame>
+  </dataObjects>
+</PublicationDelivery>
+

@@ -1,0 +1,609 @@
+from decimal import Decimal
+from netex.models.access_right_in_product import AccessRightInProduct
+from netex.models.access_rights_in_product_rel_structure import AccessRightsInProductRelStructure
+from netex.models.all_public_transport_modes_enumeration import AllPublicTransportModesEnumeration
+from netex.models.authority_ref import AuthorityRef
+from netex.models.codespace import Codespace
+from netex.models.codespace_ref_structure import CodespaceRefStructure
+from netex.models.codespaces_rel_structure import CodespacesRelStructure
+from netex.models.data_objects_rel_structure import DataObjectsRelStructure
+from netex.models.fare_frame import FareFrame
+from netex.models.fare_prices_in_frame_rel_structure import FarePricesInFrameRelStructure
+from netex.models.fare_product_price import FareProductPrice
+from netex.models.fare_products_in_frame_rel_structure import FareProductsInFrameRelStructure
+from netex.models.fare_structure_element import FareStructureElement
+from netex.models.fare_structure_element_ref import FareStructureElementRef
+from netex.models.fare_structure_element_refs_rel_structure import FareStructureElementRefsRelStructure
+from netex.models.fare_structure_elements_rel_structure import FareStructureElementsRelStructure
+from netex.models.generic_parameter_assignments_rel_structure import GenericParameterAssignment
+from netex.models.generic_parameter_assignments_rel_structure import GenericParameterAssignmentsRelStructure
+from netex.models.group_of_lines import GroupOfLines
+from netex.models.groups_of_lines_in_frame_rel_structure import GroupsOfLinesInFrameRelStructure
+from netex.models.interchanging import Interchanging
+from netex.models.line import Line
+from netex.models.line_ref import LineRef
+from netex.models.line_refs_rel_structure import LineRefsRelStructure
+from netex.models.lines_in_frame_rel_structure import LinesInFrameRelStructure
+from netex.models.logical_operation_enumeration import LogicalOperationEnumeration
+from netex.models.multilingual_string import MultilingualString
+from netex.models.participant_ref import ParticipantRef
+from netex.models.preassigned_fare_product import PreassignedFareProduct
+from netex.models.preassigned_fare_product_ref import PreassignedFareProductRef
+from netex.models.price_group_ref import PriceGroupRef
+from netex.models.priceable_object_version_structure import FarePricesRelStructure
+from netex.models.priceable_object_version_structure import PriceGroup
+from netex.models.priceable_object_version_structure import PriceGroupsRelStructure
+from netex.models.publication_delivery import PublicationDelivery
+from netex.models.purchase_moment_enumeration import PurchaseMomentEnumeration
+from netex.models.purchase_window import PurchaseWindow
+from netex.models.service_frame import ServiceFrame
+from netex.models.tariff import Tariff
+from netex.models.tariffs_in_frame_rel_structure import TariffsInFrameRelStructure
+from netex.models.type_of_access_right_assignment_ref import TypeOfAccessRightAssignmentRef
+from netex.models.type_of_frame_ref import TypeOfFrameRef
+from netex.models.type_of_tariff_ref import TypeOfTariffRef
+from netex.models.usage_end_enumeration import UsageEndEnumeration
+from netex.models.usage_parameters_rel_structure import UsageParametersRelStructure
+from netex.models.usage_validity_period import UsageValidityPeriod
+from netex.models.validable_element import ValidableElement
+from netex.models.validable_element_ref import ValidableElementRef
+from netex.models.validable_elements_rel_structure import ValidableElementsRelStructure
+from netex.models.validity_parameters_rel_structure import ValidityParametersRelStructure
+from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
+from xsdata.models.datatype import XmlDateTime
+from xsdata.models.datatype import XmlDuration
+
+
+obj = PublicationDelivery(
+    publication_timestamp=XmlDateTime(2001, 12, 17, 9, 30, 47, 0, 0),
+    participant_ref=ParticipantRef(
+        value='SYS001'
+    ),
+    publication_refresh_interval=XmlDuration("P3M"),
+    description=MultilingualString(
+        content=[
+            'Example of GTFS Agency  data',
+        ]
+    ),
+    data_objects=DataObjectsRelStructure(
+        choice=[
+            ServiceFrame(
+                id='mygtfsxm:DTA',
+                version='any',
+                codespaces=CodespacesRelStructure(
+                    codespace_ref_or_codespace=[
+                        Codespace(
+                            id='mygtfsxm',
+                            xmlns='mygtfsxm',
+                            xmlns_url='http://www.demoagency.com/',
+                            description=MultilingualString(
+                                content=[
+                                    'Demo Agency',
+                                ]
+                            )
+                        ),
+                    ]
+                ),
+                frame_defaults=VersionFrameDefaultsStructure(
+                    default_codespace_ref=CodespaceRefStructure(
+                        value='',
+                        ref='mygtfsxm'
+                    )
+                ),
+                lines=LinesInFrameRelStructure(
+                    line_dummy=[
+                        Line(
+                            id='mygtfsxm:AB',
+                            version='any',
+                            name=MultilingualString(
+                                content=[
+                                    'Route AB',
+                                ]
+                            )
+                        ),
+                        Line(
+                            id='mygtfsxm:STBA',
+                            version='any',
+                            name=MultilingualString(
+                                content=[
+                                    'Route STBA',
+                                ]
+                            )
+                        ),
+                        Line(
+                            id='mygtfsxm:BFC',
+                            version='any',
+                            name=MultilingualString(
+                                content=[
+                                    'Route BFC',
+                                ]
+                            )
+                        ),
+                        Line(
+                            id='mygtfsxm:AAMV',
+                            version='any',
+                            name=MultilingualString(
+                                content=[
+                                    'Route AAMV',
+                                ]
+                            )
+                        ),
+                    ]
+                ),
+                groups_of_lines=GroupsOfLinesInFrameRelStructure(
+                    group_of_lines=[
+                        GroupOfLines(
+                            id='mygtfsxm:p',
+                            version='any',
+                            name=MultilingualString(
+                                content=[
+                                    'Express routes',
+                                ]
+                            ),
+                            members=LineRefsRelStructure(
+                                line_ref=[
+                                    LineRef(
+                                        value='',
+                                        version='any',
+                                        ref='mygtfsxm:AB'
+                                    ),
+                                    LineRef(
+                                        value='',
+                                        version='any',
+                                        ref='mygtfsxm:STBA'
+                                    ),
+                                    LineRef(
+                                        value='',
+                                        version='any',
+                                        ref='mygtfsxm:BFC'
+                                    ),
+                                ]
+                            )
+                        ),
+                        GroupOfLines(
+                            id='mygtfsxm:a',
+                            version='any',
+                            name=MultilingualString(
+                                content=[
+                                    'Express routes',
+                                ]
+                            ),
+                            members=LineRefsRelStructure(
+                                line_ref=[
+                                    LineRef(
+                                        value='',
+                                        version='any',
+                                        ref='mygtfsxm:AAMV'
+                                    ),
+                                ]
+                            )
+                        ),
+                    ]
+                )
+            ),
+            FareFrame(
+                id='mygtfsxm:DTA@p',
+                version='any',
+                type_of_frame_ref=TypeOfFrameRef(
+                    value='',
+                    ref='gtfs:GTFS_Profile@Fare',
+                    version_ref='gtfs:1.5'
+                ),
+                tariffs=TariffsInFrameRelStructure(
+                    tariff=[
+                        Tariff(
+                            id='mygtfsxm:p',
+                            version='any',
+                            type_of_tariff_ref=TypeOfTariffRef(
+                                value='',
+                                ref='gtfs:flat',
+                                version_ref='gtfs:1.5'
+                            ),
+                            fare_structure_elements=FareStructureElementsRelStructure(
+                                fare_structure_element_ref_or_fare_structure_element=[
+                                    FareStructureElement(
+                                        id='mygtfsxm:p@access',
+                                        version='any',
+                                        validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
+                                            id='mygtfsxm:p@access',
+                                            version='any',
+                                            order=1,
+                                            type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
+                                                value='',
+                                                ref='ntx:can_access',
+                                                version_ref='ntx:v1.0'
+                                            ),
+                                            validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
+                                            validity_parameters=ValidityParametersRelStructure(
+                                                vehicle_modes_or_transport_modes=[
+                                                    [
+                                                        AllPublicTransportModesEnumeration.BUS,
+                                                    ],
+                                                ],
+                                                choice=[
+                                                    AuthorityRef(
+                                                        value='',
+                                                        ref='mygtfsxm:DTA'
+                                                    ),
+                                                ]
+                                            ),
+                                            includes=GenericParameterAssignmentsRelStructure(
+                                                generic_parameter_assignment_or_generic_parameter_assignment_in_context=[
+                                                    GenericParameterAssignment(
+                                                        id='mygtfsxm:p@access@details',
+                                                        version='any',
+                                                        order=1,
+                                                        type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
+                                                            value='',
+                                                            ref='ntx:can_access',
+                                                            version_ref='ntx:v1.0'
+                                                        ),
+                                                        validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
+                                                        validity_parameters=ValidityParametersRelStructure(
+                                                            line_ref=[
+                                                                LineRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='mygtfsxm:AB'
+                                                                ),
+                                                                LineRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='mygtfsxm:STBA'
+                                                                ),
+                                                                LineRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='mygtfsxm:BFC'
+                                                                ),
+                                                            ]
+                                                        )
+                                                    ),
+                                                ]
+                                            )
+                                        )
+                                    ),
+                                    FareStructureElement(
+                                        id='mygtfsxm:p@conditions_of_travel',
+                                        version='any',
+                                        name=MultilingualString(
+                                            content=[
+                                                'Conditions of travel',
+                                            ]
+                                        ),
+                                        validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
+                                            id='mygtfsxm:p@conditions_of_travel',
+                                            version='any',
+                                            name=MultilingualString(
+                                                content=[
+                                                    'Conditions of travel',
+                                                ]
+                                            ),
+                                            order=1,
+                                            type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
+                                                value='',
+                                                ref='ntx:condition_of_use',
+                                                version_ref='ntx:v1.0'
+                                            ),
+                                            limitation_grouping_type=LogicalOperationEnumeration.AND,
+                                            limitations=UsageParametersRelStructure(
+                                                choice=[
+                                                    UsageValidityPeriod(
+                                                        id='mygtfsxm:p@validity',
+                                                        version='any',
+                                                        usage_end=UsageEndEnumeration.STANDARD_DURATION,
+                                                        standard_duration=XmlDuration("PT60M")
+                                                    ),
+                                                    Interchanging(
+                                                        id='mygtfsxm:p@interchanging',
+                                                        version='any',
+                                                        can_interchange=True,
+                                                        maximum_number_of_interchanges=1
+                                                    ),
+                                                    PurchaseWindow(
+                                                        id='mygtfsxm:p@purchase',
+                                                        version='any',
+                                                        purchase_moment=[
+                                                            PurchaseMomentEnumeration.BEFORE_BOARDING,
+                                                        ]
+                                                    ),
+                                                ]
+                                            )
+                                        )
+                                    ),
+                                ]
+                            ),
+                            price_groups=PriceGroupsRelStructure(
+                                price_group_ref_or_price_group=[
+                                    PriceGroupRef(
+                                        value='',
+                                        version='any',
+                                        ref='mygtfsxm:p'
+                                    ),
+                                ]
+                            )
+                        ),
+                    ]
+                ),
+                fare_products=FareProductsInFrameRelStructure(
+                    fare_product_dummy=[
+                        PreassignedFareProduct(
+                            id='mygtfsxm:p',
+                            version='any',
+                            name=MultilingualString(
+                                content=[
+                                    'Single flat fare to ride as long as you like on the DTA',
+                                ]
+                            ),
+                            validable_elements=ValidableElementsRelStructure(
+                                validable_element_ref_or_validable_element=[
+                                    ValidableElement(
+                                        id='mygtfsxm:p',
+                                        version='any',
+                                        fare_structure_elements=FareStructureElementRefsRelStructure(
+                                            fare_structure_element_ref=[
+                                                FareStructureElementRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='mygtfsxm:p@access'
+                                                ),
+                                                FareStructureElementRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='mygtfsxm:p@conditions_of_travel'
+                                                ),
+                                            ]
+                                        )
+                                    ),
+                                ]
+                            ),
+                            access_rights_in_product=AccessRightsInProductRelStructure(
+                                access_right_in_product_ref_or_access_right_in_product=[
+                                    AccessRightInProduct(
+                                        id='mygtfsxm:p',
+                                        version='any',
+                                        order=1,
+                                        validable_element_ref=ValidableElementRef(
+                                            value='',
+                                            version='any',
+                                            ref='mygtfsxm:p'
+                                        )
+                                    ),
+                                ]
+                            )
+                        ),
+                    ]
+                ),
+                price_groups=FarePricesInFrameRelStructure(
+                    price_group=[
+                        PriceGroup(
+                            id='mygtfsxm:p',
+                            version='any',
+                            members=FarePricesRelStructure(
+                                fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
+                                    FareProductPrice(
+                                        id='mygtfsxm:p',
+                                        version='any',
+                                        amount=Decimal('1.25'),
+                                        currency='USD',
+                                        preassigned_fare_product_ref_or_fare_product_ref_or_sale_discount_right_ref=PreassignedFareProductRef(
+                                            value='',
+                                            version='any',
+                                            ref='mygtfsxm:p'
+                                        )
+                                    ),
+                                ]
+                            )
+                        ),
+                    ]
+                )
+            ),
+            FareFrame(
+                id='mygtfsxm:DTA@a',
+                version='any',
+                type_of_frame_ref=TypeOfFrameRef(
+                    value='',
+                    ref='gtfs:GTFS_Profile@Fare',
+                    version_ref='gtfs:1.5'
+                ),
+                tariffs=TariffsInFrameRelStructure(
+                    tariff=[
+                        Tariff(
+                            id='mygtfsxm:a',
+                            version='any',
+                            type_of_tariff_ref=TypeOfTariffRef(
+                                value='',
+                                ref='gtfs:flat',
+                                version_ref='gtfs:1.5'
+                            ),
+                            fare_structure_elements=FareStructureElementsRelStructure(
+                                fare_structure_element_ref_or_fare_structure_element=[
+                                    FareStructureElement(
+                                        id='mygtfsxm:a@access',
+                                        version='any',
+                                        validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
+                                            id='mygtfsxm:a@access',
+                                            version='any',
+                                            order=1,
+                                            type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
+                                                value='',
+                                                ref='ntx:can_access',
+                                                version_ref='ntx:v1.0'
+                                            ),
+                                            validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
+                                            validity_parameters=ValidityParametersRelStructure(
+                                                vehicle_modes_or_transport_modes=[
+                                                    [
+                                                        AllPublicTransportModesEnumeration.BUS,
+                                                    ],
+                                                ],
+                                                choice=[
+                                                    AuthorityRef(
+                                                        value='',
+                                                        ref='mygtfsxm:DTA'
+                                                    ),
+                                                ]
+                                            ),
+                                            includes=GenericParameterAssignmentsRelStructure(
+                                                generic_parameter_assignment_or_generic_parameter_assignment_in_context=[
+                                                    GenericParameterAssignment(
+                                                        id='mygtfsxm:a@access@details',
+                                                        version='any',
+                                                        order=1,
+                                                        type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
+                                                            value='',
+                                                            ref='ntx:can_access',
+                                                            version_ref='ntx:v1.0'
+                                                        ),
+                                                        validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
+                                                        validity_parameters=ValidityParametersRelStructure(
+                                                            line_ref=[
+                                                                LineRef(
+                                                                    value='',
+                                                                    version='any',
+                                                                    ref='mygtfsxm:AAMV'
+                                                                ),
+                                                            ]
+                                                        )
+                                                    ),
+                                                ]
+                                            )
+                                        )
+                                    ),
+                                    FareStructureElement(
+                                        id='mygtfsxm:a@conditions_of_travel',
+                                        version='any',
+                                        name=MultilingualString(
+                                            content=[
+                                                'Conditions of travel',
+                                            ]
+                                        ),
+                                        validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context=GenericParameterAssignment(
+                                            id='mygtfsxm:a@conditions_of_travel',
+                                            version='any',
+                                            name=MultilingualString(
+                                                content=[
+                                                    'Conditions of travel',
+                                                ]
+                                            ),
+                                            order=1,
+                                            type_of_access_right_assignment_ref=TypeOfAccessRightAssignmentRef(
+                                                value='',
+                                                ref='ntx:condition_of_use',
+                                                version_ref='ntx:v1.0'
+                                            ),
+                                            limitation_grouping_type=LogicalOperationEnumeration.AND,
+                                            limitations=UsageParametersRelStructure(
+                                                choice=[
+                                                    UsageValidityPeriod(
+                                                        id='mygtfsxm:a@validity',
+                                                        version='any',
+                                                        usage_end=UsageEndEnumeration.END_OF_FARE_DAY
+                                                    ),
+                                                    Interchanging(
+                                                        id='mygtfsxm:a@interchanging',
+                                                        version='any',
+                                                        can_interchange=False,
+                                                        maximum_number_of_interchanges=0
+                                                    ),
+                                                    PurchaseWindow(
+                                                        id='mygtfsxm:a@purchase',
+                                                        version='any',
+                                                        purchase_moment=[
+                                                            PurchaseMomentEnumeration.BEFORE_BOARDING,
+                                                        ]
+                                                    ),
+                                                ]
+                                            )
+                                        )
+                                    ),
+                                ]
+                            ),
+                            price_groups=PriceGroupsRelStructure(
+                                price_group_ref_or_price_group=[
+                                    PriceGroupRef(
+                                        value='',
+                                        version='any',
+                                        ref='mygtfsxm:a'
+                                    ),
+                                ]
+                            )
+                        ),
+                    ]
+                ),
+                fare_products=FareProductsInFrameRelStructure(
+                    fare_product_dummy=[
+                        PreassignedFareProduct(
+                            id='mygtfsxm:a',
+                            version='any',
+                            name=MultilingualString(
+                                content=[
+                                    'Single flat fare to ride as long as you like on the DTA',
+                                ]
+                            ),
+                            validable_elements=ValidableElementsRelStructure(
+                                validable_element_ref_or_validable_element=[
+                                    ValidableElement(
+                                        id='mygtfsxm:a',
+                                        version='any',
+                                        fare_structure_elements=FareStructureElementRefsRelStructure(
+                                            fare_structure_element_ref=[
+                                                FareStructureElementRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='mygtfsxm:a@access'
+                                                ),
+                                                FareStructureElementRef(
+                                                    value='',
+                                                    version='any',
+                                                    ref='mygtfsxm:a@conditions_of_travel'
+                                                ),
+                                            ]
+                                        )
+                                    ),
+                                ]
+                            ),
+                            access_rights_in_product=AccessRightsInProductRelStructure(
+                                access_right_in_product_ref_or_access_right_in_product=[
+                                    AccessRightInProduct(
+                                        id='mygtfsxm:a',
+                                        version='any',
+                                        order=1,
+                                        validable_element_ref=ValidableElementRef(
+                                            value='',
+                                            version='any',
+                                            ref='mygtfsxm:a'
+                                        )
+                                    ),
+                                ]
+                            )
+                        ),
+                    ]
+                ),
+                price_groups=FarePricesInFrameRelStructure(
+                    price_group=[
+                        PriceGroup(
+                            id='mygtfsxm:a',
+                            version='any',
+                            members=FarePricesRelStructure(
+                                fare_price_ref_or_cell_ref_dummy_or_fare_price_dummy=[
+                                    FareProductPrice(
+                                        id='mygtfsxm:a',
+                                        version='any',
+                                        amount=Decimal('5.25'),
+                                        currency='USD',
+                                        preassigned_fare_product_ref_or_fare_product_ref_or_sale_discount_right_ref=PreassignedFareProductRef(
+                                            value='',
+                                            version='any',
+                                            ref='mygtfsxm:a'
+                                        )
+                                    ),
+                                ]
+                            )
+                        ),
+                    ]
+                )
+            ),
+        ]
+    )
+)

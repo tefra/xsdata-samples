@@ -1,0 +1,1398 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2022-01-17T09:30:46Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2022-12-17T09:30:47Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <Description>UIC Location data example</Description>
+  <dataObjects>
+    <ResourceFrame id="TSDUPD-example_UIC- Operators)" version="1">
+      <Name>Operators referenced in this data set.  NOte this could be dropped an external references used</Name>
+      <codespaces>
+        <Codespace id="uic_cs">
+          <Xmlns>uic</Xmlns>
+          <XmlnsUrl>http://www.uic.org/</XmlnsUrl>
+          <Description>UIC data</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="uic_cs"/>
+      </FrameDefaults>
+      <organisations>
+        <Operator id="uic:0064" version="any"/>
+        <Operator id="uic:0083" version="any"/>
+        <Operator id="uic:0086" version="any"/>
+        <Operator id="uic:0087" version="any"/>
+        <Operator id="uic:1180" version="any"/>
+        <Operator id="uic:1187" version="any"/>
+      </organisations>
+    </ResourceFrame>
+    <CompositeFrame id="TSDUPD-example_Hilleroed_1-Station+Quays)" version="1">
+      <Description>Draft example to map a TSDUPD location data set into NeTEx.</Description>
+      <codespaces>
+        <Codespace id="e1_cs">
+          <Xmlns>e1</Xmlns>
+          <XmlnsUrl>http://www.operator.dk/</XmlnsUrl>
+          <Description>Operator data</Description>
+        </Codespace>
+        <CodespaceRef ref="uic_cs"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="e1_cs"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="RF1" version="any">
+          <dataSources>
+            <DataSource id="uic:1186" version="any"/>
+            <DataSource id="uic:1183" version="any"/>
+          </dataSources>
+        </ResourceFrame>
+        <SiteFrame id="TSDUPD-example_Hilleroed_1-Station+Quays" version="any" responsibilitySetRef="0086">
+          <topographicPlaces>
+            <TopographicPlace id="e1:Hilleroed" version="any">
+              <Descriptor>
+                <Name>Hilleroed</Name>
+              </Descriptor>
+              <CountryRef ref="dk"/>
+            </TopographicPlace>
+          </topographicPlaces>
+          <stopPlaces>
+            <StopPlace id="uic:008600683" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>Hilleroed</Name>
+              <ShortName>Hilleroed</ShortName>
+              <Description>
+Hillerød station   is the terminus of four railways lines:
+* An S-train line (Nordbanen) from Copenhagen, operated by DSB
+* Frederiksværkbanen, operated by Lokaltog
+* Gribskovbanen, operated by Lokaltog
+* Lille Nord towards Helsingør, operated by Lokaltog
+Though there are track connections between the four railways, they are seldom used; each has its own dedicated dead-end platform tracks.
+
+The bus terminal in front of the station is a major hub for transportation throughout northeastern Zealand.
+</Description>
+              <Centroid>
+                <Location>
+                  <Longitude>55.5536</Longitude>
+                  <Latitude>12.1839</Latitude>
+                </Location>
+              </Centroid>
+              <AccessibilityAssessment id="uic:008600683" version="any">
+                <MobilityImpairedAccess>true</MobilityImpairedAccess>
+                <limitations>
+                  <AccessibilityLimitation id="uic:008600683" version="any">
+                    <WheelchairAccess>true</WheelchairAccess>
+                  </AccessibilityLimitation>
+                </limitations>
+              </AccessibilityAssessment>
+              <alternativeNames>
+                <AlternativeName id="uic:008600683_dk" version="any">
+                  <Lang>dk</Lang>
+                  <NameType>translation</NameType>
+                  <Name lang="dk">Hillerød</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <facilities>
+                <SiteFacilitySet id="uic:008600683" version="any">
+                  <AssistanceFacilityList>wheelchairUse boardingAssistance</AssistanceFacilityList>
+                </SiteFacilitySet>
+              </facilities>
+              <TopographicPlaceRef version="any" ref="e1:Hilleroed"/>
+              <Locale>
+                <TimeZoneOffset>1</TimeZoneOffset>
+                <TimeZone>CET</TimeZone>
+              </Locale>
+              <OperatorRef version="any" ref="uic:0086"/>
+              <TransportMode>rail</TransportMode>
+              <StopPlaceType>railStation</StopPlaceType>
+              <quays>
+                <Quay id="uic:008650683" dataSourceRef="uic:1186" version="any"/>
+                <Quay id="uic:008651683" dataSourceRef="uic:1186" version="any"/>
+                <Quay id="uic:008658683" dataSourceRef="uic:1186" version="any"/>
+                <Quay id="uic:008659683" dataSourceRef="uic:1186" version="any"/>
+              </quays>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="TSDUPD-example_Hilleroed_1-Station+Quays" version="any" responsibilitySetRef="0086">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:008600683" version="any" responsibilitySetRef="0086">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <alternativeTexts>
+                <AlternativeText id="uic:008600683" version="any" attributeName="Name" useForLanguage="dk" order="1">
+                  <Text lang="dk">Hillerod</Text>
+                </AlternativeText>
+              </alternativeTexts>
+              <Name lang="en">Hilleroed</Name>
+              <Location>
+                <Longitude>55.5536</Longitude>
+                <Latitude>12.1839</Latitude>
+              </Location>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008600683_tariff"/>
+              </tariffZones>
+              <ShortName>Hilleroed</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+              <TopographicPlaceRef version="any" ref="e1:Hilleroed"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <connections>
+            <SiteConnection id="e1:008600683+008650683" version="any" responsibilitySetRef="0086">
+              <Name>Internal transfer  Hilleroed to 008650683</Name>
+              <Distance>155</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic:008600683"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic:008600683"/>
+                <QuayRef ref="uic:008650683" versionRef="EXTERNAL"/>
+              </To>
+            </SiteConnection>
+            <SiteConnection id="e1:008600683+008651683" version="any" responsibilitySetRef="0086">
+              <Name>Internal transfer  Hilleroed to 008651683</Name>
+              <Distance>155</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic:008600683"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic:008600683"/>
+                <QuayRef ref="uic:008651683" versionRef="EXTERNAL"/>
+              </To>
+            </SiteConnection>
+            <SiteConnection id="e1:008600683+008658683" version="any" responsibilitySetRef="0086">
+              <Name>Internal transfer  Hilleroed to 008658683</Name>
+              <Distance>186</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>false</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic:008600683"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic:008600683"/>
+                <QuayRef ref="uic:008658683" versionRef="EXTERNAL"/>
+              </To>
+            </SiteConnection>
+            <SiteConnection id="e1:008600683+008659683" version="any" responsibilitySetRef="0086">
+              <Name>Internal transfer  Hilleroed to 008659683</Name>
+              <Distance>186</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic:008600683"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <StopPlaceRef version="any" ref="uic:008600683"/>
+                <QuayRef ref="uic:008659683" versionRef="EXTERNAL"/>
+              </To>
+            </SiteConnection>
+            <DefaultConnection id="e1:007300101@intercity_rail" version="any" responsibilitySetRef="0086">
+              <Name>Default internal transfer duration for Hilleroed for intercity</Name>
+              <Distance>186</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT8M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>false</BothWays>
+              <From>
+                <TransportMode>all</TransportMode>
+              </From>
+              <To>
+                <TransportMode>intercityRail</TransportMode>
+              </To>
+            </DefaultConnection>
+            <DefaultConnection id="e1:008600683@urban_rail" version="any" responsibilitySetRef="0086">
+              <Name>Default internal transfer duration for Hilleroed for intercity</Name>
+              <TransferDuration>
+                <DefaultDuration>PT7M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>all</TransportMode>
+              </From>
+              <To>
+                <TransportMode>urbanRail</TransportMode>
+              </To>
+            </DefaultConnection>
+          </connections>
+          <tariffZones>
+            <TariffZone id="uic:008600683_tariff" version="any" responsibilitySetRef="0086">
+              <Name>Hilleroed</Name>
+            </TariffZone>
+          </tariffZones>
+          <stopAssignments>
+            <PassengerStopAssignment id="uic:008600683" version="any" responsibilitySetRef="0086" order="1">
+              <Name>Hilleroed</Name>
+              <Description>Assign timetable Station to Physical station. </Description>
+              <ScheduledStopPointRef version="any" ref="uic:008600683"/>
+              <StopPlaceRef version="any" ref="uic:008600683"/>
+            </PassengerStopAssignment>
+          </stopAssignments>
+        </ServiceFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="TSDUPD-example_Hilleroed_2-Station+Hierarchy)" version="1">
+      <Description>Draft example to map a TSDUPD location data set into NeTEx.</Description>
+      <codespaces>
+        <Codespace id="e2_cs">
+          <Xmlns>e2</Xmlns>
+          <XmlnsUrl>http://www.operator.dk/</XmlnsUrl>
+          <Description>Operator data</Description>
+        </Codespace>
+        <Codespace id="uic2_cs">
+          <Xmlns>uic2</Xmlns>
+          <XmlnsUrl>http://www.uic.org/</XmlnsUrl>
+          <Description>UIC data</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="e2_cs"/>
+      </FrameDefaults>
+      <frames>
+        <SiteFrame id="TSDUPD-example_Hilleroed_2-Station+Hierarchy" version="any" responsibilitySetRef="0086">
+          <topographicPlaces>
+            <TopographicPlace id="e2:Hilleroed" version="any">
+              <Descriptor>
+                <Name>Hilleroed</Name>
+              </Descriptor>
+              <CountryRef ref="dk"/>
+            </TopographicPlace>
+          </topographicPlaces>
+          <stopPlaces>
+            <StopPlace id="uic2:008600683" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>Hilleroed</Name>
+              <ShortName>Hilleroed</ShortName>
+              <Description>
+Hillerød station   is the terminus of four railways lines:
+* An S-train line (Nordbanen) from Copenhagen, operated by DSB
+* Frederiksværkbanen, operated by Lokaltog
+* Gribskovbanen, operated by Lokaltog
+* Lille Nord towards Helsingør, operated by Lokaltog
+Though there are track connections between the four railways, they are seldom used; each has its own dedicated dead-end platform tracks.
+
+The bus terminal in front of the station is a major hub for transportation throughout northeastern Zealand.
+</Description>
+              <Centroid>
+                <Location>
+                  <Longitude>55.5536</Longitude>
+                  <Latitude>12.1839</Latitude>
+                </Location>
+              </Centroid>
+              <AccessibilityAssessment id="uic2:008600683" version="any">
+                <MobilityImpairedAccess>true</MobilityImpairedAccess>
+                <limitations>
+                  <AccessibilityLimitation id="uic2:008600683" version="any">
+                    <WheelchairAccess>true</WheelchairAccess>
+                  </AccessibilityLimitation>
+                </limitations>
+              </AccessibilityAssessment>
+              <alternativeNames>
+                <AlternativeName id="uic2:008600683_dk" version="any">
+                  <Lang>dk</Lang>
+                  <NameType>translation</NameType>
+                  <Name lang="dk">Hillerød</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <facilities>
+                <SiteFacilitySet id="uic2:008600683" version="any">
+                  <AssistanceFacilityList>wheelchairUse boardingAssistance</AssistanceFacilityList>
+                </SiteFacilitySet>
+              </facilities>
+              <TopographicPlaceRef version="any" ref="e2:Hilleroed"/>
+              <Locale>
+                <TimeZoneOffset>1</TimeZoneOffset>
+                <TimeZone>CET</TimeZone>
+              </Locale>
+              <OperatorRef version="any" ref="uic:0086"/>
+              <TransportMode>rail</TransportMode>
+              <StopPlaceType>railStation</StopPlaceType>
+              <mainTerminusForPlaces>
+                <TopographicPlaceRef version="any" ref="e2:Hilleroed"/>
+              </mainTerminusForPlaces>
+            </StopPlace>
+            <StopPlace id="uic2:008650683" version="any">
+              <Name>Hilleroed</Name>
+              <OperatorRef version="any" ref="uic:0086"/>
+              <ParentSiteRef version="any" ref="uic2:008650683"/>
+              <TransportMode>rail</TransportMode>
+              <StopPlaceType>railStation</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="uic2:008651683" version="any">
+              <Name>Hilleroed</Name>
+              <OperatorRef version="any" ref="uic:0086"/>
+              <ParentSiteRef version="any" ref="uic2:008650683"/>
+              <TransportMode>rail</TransportMode>
+              <StopPlaceType>railStation</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="uic2:008658683" version="any">
+              <Name>Hilleroed</Name>
+              <OperatorRef version="any" ref="uic:0086"/>
+              <ParentSiteRef version="any" ref="uic2:008650683"/>
+              <TransportMode>rail</TransportMode>
+              <StopPlaceType>railStation</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="uic2:008659683" version="any">
+              <Name>Hilleroed</Name>
+              <OperatorRef version="any" ref="uic:0086"/>
+              <ParentSiteRef version="any" ref="uic2:008650683"/>
+              <TransportMode>rail</TransportMode>
+              <StopPlaceType>railStation</StopPlaceType>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="TSDUPD-example_Hilleroed_2-Station+Hierarchy" version="any" responsibilitySetRef="0086">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic2:008600683" dataSourceRef="uic:1186" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <alternativeTexts>
+                <AlternativeText id="uic2:008600683" version="any" attributeName="Name" useForLanguage="dk" order="1">
+                  <Text lang="dk">Hillerod</Text>
+                </AlternativeText>
+              </alternativeTexts>
+              <Name lang="en">Hilleroed</Name>
+              <Location>
+                <Longitude>55.5536</Longitude>
+                <Latitude>12.1839</Latitude>
+              </Location>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic2:008600683_tariff"/>
+              </tariffZones>
+              <ShortName>Hilleroed</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+              <AtCentre>true</AtCentre>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic2:008650683" dataSourceRef="uic:1186" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="en">Hilleroed</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic2:008600683_tariff"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+              <TopographicPlaceRef version="any" ref="e2:Hilleroed"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic2:008651683" dataSourceRef="uic:1186" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="en">Hilleroed</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic2:008600683_tariff"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+              <TopographicPlaceRef version="any" ref="e2:Hilleroed"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic2:008658683" dataSourceRef="uic:1186" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="en">Hilleroed</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic2:008600683_tariff"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic2:008659683" dataSourceRef="uic:1186" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="en">Hilleroed</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic2:008600683_tariff"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <stopAreas>
+            <StopArea id="uic2:008600683" dataSourceRef="uic:1186" version="any">
+              <ValidBetween>
+                <FromDate>2018-09-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="en">Hilleroed</Name>
+              <Description>grouping of five  stops as Hillerod interchange</Description>
+              <members>
+                <ScheduledStopPointRef version="any" ref="uic2:008600683"/>
+                <ScheduledStopPointRef version="any" ref="uic2:008650683"/>
+                <ScheduledStopPointRef version="any" ref="uic2:008651683"/>
+                <ScheduledStopPointRef version="any" ref="uic2:008658683"/>
+                <ScheduledStopPointRef version="any" ref="uic2:008659683"/>
+              </members>
+            </StopArea>
+          </stopAreas>
+          <connections>
+            <Connection id="e2:008600683+008650683" version="any">
+              <Name>Internal transfer  Hilleroed to 008650683</Name>
+              <Distance>155</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <ScheduledStopPointRef version="any" ref="uic2:008600683"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef version="any" ref="uic2:008650683"/>
+              </To>
+            </Connection>
+            <Connection id="e2:008600683+008651683" version="any">
+              <Name>Internal transfer  Hilleroed to 008651683</Name>
+              <Distance>155</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <ScheduledStopPointRef version="any" ref="uic2:008600683"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic2:008651683"/>
+              </To>
+            </Connection>
+            <Connection id="e2:008600683+008658683" version="any">
+              <Name>Internal transfer  Hilleroed to 008658683</Name>
+              <Distance>186</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>false</BothWays>
+              <From>
+                <ScheduledStopPointRef version="any" ref="uic2:008600683"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef version="any" ref="uic2:008658683"/>
+              </To>
+            </Connection>
+            <Connection id="e2:008600683+008659683" version="any">
+              <Name>Internal transfer  Hilleroed to 008659683</Name>
+              <Distance>186</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <ScheduledStopPointRef version="any" ref="uic2:008600683"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef version="any" ref="uic2:008659683"/>
+              </To>
+            </Connection>
+            <DefaultConnection id="e2:007300101@intercity_rail" version="any">
+              <Name>Default internal transfer duration for Hilleroed for intercity</Name>
+              <Distance>186</Distance>
+              <TransferDuration>
+                <DefaultDuration>PT8M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>false</BothWays>
+              <From>
+                <TransportMode>all</TransportMode>
+              </From>
+              <To>
+                <TransportMode>intercityRail</TransportMode>
+              </To>
+            </DefaultConnection>
+            <DefaultConnection id="e2:008600683@urban_rail" version="any">
+              <Name>Default internal transfer duration for Hilleroed for intercity</Name>
+              <TransferDuration>
+                <DefaultDuration>PT7M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>all</TransportMode>
+              </From>
+              <To>
+                <TransportMode>urbanRail</TransportMode>
+              </To>
+            </DefaultConnection>
+          </connections>
+          <tariffZones>
+            <TariffZone id="uic2:008600683_tariff" version="any">
+              <Name>Hilleroed</Name>
+            </TariffZone>
+          </tariffZones>
+          <stopAssignments>
+            <PassengerStopAssignment id="uic2:008600683" version="any" order="1">
+              <Name>Hilleroed</Name>
+              <Description>Assign timetable Station to Physical station. </Description>
+              <ScheduledStopPointRef version="any" ref="uic2:008600683"/>
+              <StopPlaceRef version="any" ref="uic2:008600683"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="uic2:008651683" version="any" order="1">
+              <ScheduledStopPointRef version="any" ref="uic2:008651683"/>
+              <StopPlaceRef version="any" ref="uic2:008651683"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="uic2:008658683" version="any" order="1">
+              <ScheduledStopPointRef version="any" ref="uic2:008658683"/>
+              <StopPlaceRef version="any" ref="uic2:008658683"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="uic2:008659683" version="any" order="1">
+              <ScheduledStopPointRef version="any" ref="uic2:008659683"/>
+              <StopPlaceRef version="any" ref="uic2:008659683"/>
+            </PassengerStopAssignment>
+          </stopAssignments>
+        </ServiceFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="TSDUPD-example_MILANO" version="1">
+      <Description>Ezample od encoding TSDUPD Milano example data set into NeTEx.</Description>
+      <codespaces>
+        <Codespace id="op3_cs">
+          <Xmlns>op3</Xmlns>
+          <XmlnsUrl>http://www.operator.it/</XmlnsUrl>
+          <Description>Operator data</Description>
+        </Codespace>
+        <CodespaceRef ref="uic_cs"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op3_cs"/>
+      </FrameDefaults>
+      <frames>
+        <SiteFrame id="TSDUPD-example_MILANO" version="any">
+          <topographicPlaces>
+            <TopographicPlace id="Milano" version="any">
+              <Descriptor>
+                <Name lang="it">Milano</Name>
+              </Descriptor>
+              <CountryRef ref="it"/>
+            </TopographicPlace>
+          </topographicPlaces>
+          <stopPlaces>
+            <StopPlace id="uic:008301700" version="any">
+              <ValidBetween>
+                <FromDate>2021-08-06T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>MILANO CENTRALE MILANO</Name>
+              <ShortName>MILANO CENTRALE</ShortName>
+              <Centroid>
+                <Location>
+                  <Longitude>45.2911</Longitude>
+                  <Latitude>9.1215</Latitude>
+                </Location>
+              </Centroid>
+              <AccessibilityAssessment id="uic:008301700" version="any">
+                <MobilityImpairedAccess>true</MobilityImpairedAccess>
+                <limitations>
+                  <AccessibilityLimitation id="uic:008301700" version="any">
+                    <WheelchairAccess>true</WheelchairAccess>
+                  </AccessibilityLimitation>
+                </limitations>
+              </AccessibilityAssessment>
+              <alternativeNames>
+                <AlternativeName id="uic:008301700@de" version="any">
+                  <Lang>de</Lang>
+                  <NameType>translation</NameType>
+                  <Name lang="de">Mailand Hauptbahnhof</Name>
+                </AlternativeName>
+                <AlternativeName id="uic:008301700@es" version="any">
+                  <Lang>es</Lang>
+                  <NameType>translation</NameType>
+                  <Name lang="es">Milan Estacion Central</Name>
+                </AlternativeName>
+                <AlternativeName id="uic:008301700@fr" version="any">
+                  <Lang>fr</Lang>
+                  <NameType>translation</NameType>
+                  <Name lang="fr">Milan Gare Centrale</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <facilities>
+                <SiteFacilitySet id="uic:008301700" version="any">
+                  <TypeOfFacilityRef ref="F23" versionRef="EXTERNAL">F23  - Heavily disbaled </TypeOfFacilityRef>
+                  <MobilityFacilityList>suitableForHeaviliyDisabled suitableForWheelchairs</MobilityFacilityList>
+                </SiteFacilitySet>
+              </facilities>
+              <TopographicPlaceRef version="any" ref="Milano"/>
+              <Locale>
+                <TimeZoneOffset>-1</TimeZoneOffset>
+                <TimeZone>CET</TimeZone>
+              </Locale>
+              <OperatorRef version="any" ref="uic:0083"/>
+              <TransportMode>rail</TransportMode>
+              <tariffZones>
+                <TariffZoneRef ref="008300111" versionRef="EXTERNAL"/>
+              </tariffZones>
+              <StopPlaceType>railStation</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="uic:008301699" changed="2022-11-17T08:07:00Z" version="any">
+              <ValidBetween>
+                <FromDate>1987-12-31T00:00:00</FromDate>
+                <ToDate>2008-12-01T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>MILANO CENTRALE (TR. NORD MILANO)</Name>
+              <ShortName>MILANO NORD </ShortName>
+              <Centroid>
+                <Location>
+                  <Longitude>45.2911</Longitude>
+                  <Latitude>9.1215</Latitude>
+                </Location>
+              </Centroid>
+              <Locale>
+                <TimeZoneOffset>-1</TimeZoneOffset>
+                <TimeZone>CET</TimeZone>
+              </Locale>
+              <OperatorRef version="any" ref="uic:0083"/>
+              <TransportMode>rail</TransportMode>
+              <tariffZones>
+                <TariffZoneRef ref="008300111" versionRef="EXTERNAL"/>
+              </tariffZones>
+              <StopPlaceType>railStation</StopPlaceType>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="TSDUPD-example_MILANO" version="any">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:008301700" version="any">
+              <ValidBetween>
+                <FromDate>2021-08-06T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <alternativeTexts>
+                <AlternativeText id="uic:008301700" version="any" attributeName="Name" useForLanguage="de" order="1">
+                  <Text lang="de">Mailand Hauptbahnhof</Text>
+                </AlternativeText>
+                <AlternativeText id="uic:008301700" version="any" attributeName="Name" useForLanguage="es" order="1">
+                  <Text lang="es">Milan Estacion Central</Text>
+                </AlternativeText>
+                <AlternativeText id="uic:008301700" version="any" attributeName="Name" useForLanguage="fr" order="1">
+                  <Text lang="fr">Milan Gare Centrale</Text>
+                </AlternativeText>
+              </alternativeTexts>
+              <Name lang="it">Milano Centrale</Name>
+              <Location>
+                <Longitude>45.2911</Longitude>
+                <Latitude>9.1215</Latitude>
+              </Location>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <ShortName>Milano</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+              <AtCentre>true</AtCentre>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008301699" version="any">
+              <ValidBetween>
+                <FromDate>1987-12-31T00:00:00</FromDate>
+                <ToDate>2008-12-01T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="it">MILANO CENTRALE (TR. NORD MILANO)</Name>
+              <Location>
+                <Longitude>45.2911</Longitude>
+                <Latitude>9.1215</Latitude>
+              </Location>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <ShortName>Milano</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008301631" version="any">
+              <Name lang="it">MILANO PORTA GENOVA</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008301645" version="any">
+              <Name lang="it">MILANO P.GARIBALI</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008301647" version="any">
+              <Name lang="it">MILANO P.GARIBALI PASSENTE</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008301649" version="any">
+              <Name lang="it">MILANO PORTA VENEZIA</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008301701" version="any">
+              <Name lang="it">MILANO LAMBrATE</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008301820" version="any">
+              <Name lang="it">MILANO ROGOREDO</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:00839902" version="any">
+              <Name lang="it">MILANO CITY</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <connections>
+            <SiteConnection id="uic:008301700" version="any">
+              <ValidBetween>
+                <FromDate>2016-05-26T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>Default Transfer time</Name>
+              <TransferDuration>
+                <DefaultDuration>PT15M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+            </SiteConnection>
+            <SiteConnection id="uic:008301699" version="any">
+              <ValidBetween>
+                <FromDate>2016-05-26T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>Default Transfer time</Name>
+              <TransferDuration>
+                <DefaultDuration>PT10M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+            </SiteConnection>
+            <Connection id="008301700+008301631" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2021-11-17T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <ValidBetween/>
+              <TransferDuration>
+                <DefaultDuration>PT30M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008301700"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef ref="uic:008301631" versionRef="EXTERNAL">Milanao Porta Genova</ScheduledStopPointRef>
+              </To>
+            </Connection>
+            <Connection id="008301700+008301645" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2021-11-17T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <TransferDuration>
+                <DefaultDuration>PT15M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008301700"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef ref="uic:008301645" versionRef="EXTERNAL">MILANO P GARIBALDI</ScheduledStopPointRef>
+              </To>
+            </Connection>
+            <Connection id="008301700+008301647" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2021-11-17T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <TransferDuration>
+                <DefaultDuration>PT15M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008301700">MILANO P Venezia</ScheduledStopPointRef>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef ref="uic:008301647" versionRef="EXTERNAL"/>
+              </To>
+            </Connection>
+            <Connection id="008301700+008301649" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2021-11-17T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <TransferDuration>
+                <DefaultDuration>PT15M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008301700"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef ref="uic:008301649" versionRef="EXTERNAL">MILANO PORTE VENXIANO</ScheduledStopPointRef>
+              </To>
+            </Connection>
+            <Connection id="008301700+008301701" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2021-11-17T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <TransferDuration>
+                <DefaultDuration>PT20M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008301700"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef ref="uic:008301701" versionRef="EXTERNAL">MILANO LAMBRATE</ScheduledStopPointRef>
+              </To>
+            </Connection>
+            <Connection id="008301700+008301820" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2021-11-17T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <TransferDuration>
+                <DefaultDuration>PT20M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008301700"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef ref="uic:008301820" versionRef="EXTERNAL">MILANO ROGOREDO</ScheduledStopPointRef>
+              </To>
+            </Connection>
+            <Connection id="008301700+008399002" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2013-12-02T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <TransferDuration>
+                <DefaultDuration>PT15M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008301700"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef ref="uic:008399002" versionRef="EXTERNAL">MILANO CITY</ScheduledStopPointRef>
+              </To>
+            </Connection>
+            <SiteConnection id="008301700@0083+0064" dataSourceRef="uic:1183" changed="2021-11-17T08:07:00" version="any">
+              <Name>Default Transfer time BETWEEN OPERATORS</Name>
+              <TransferDuration>
+                <DefaultDuration>PT11M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <OperatorRef version="any" ref="uic:0083"/>
+              </From>
+              <To>
+                <OperatorRef version="any" ref="uic:0064"/>
+              </To>
+            </SiteConnection>
+          </connections>
+          <tariffZones>
+            <TariffZone id="uic:008300111" version="any">
+              <Name>Milano Centrale</Name>
+            </TariffZone>
+          </tariffZones>
+          <stopAssignments>
+            <PassengerStopAssignment id="uic:008301700" version="any" order="1">
+              <Name>Milano Centrale</Name>
+              <Description>Assign timetable Station to Physical station. </Description>
+              <ScheduledStopPointRef version="any" ref="uic:008301700"/>
+              <StopPlaceRef version="any" ref="uic:008301700"/>
+            </PassengerStopAssignment>
+          </stopAssignments>
+        </ServiceFrame>
+        <TimetableFrame id="TSDUPD-example_MILANO" version="any">
+          <vehicleJourneys>
+            <VehicleJourney id="X295" version="any">
+              <TypeOfProductCategoryRef ref="84" versionRef="EXTERNAL">Regional Train</TypeOfProductCategoryRef>
+            </VehicleJourney>
+          </vehicleJourneys>
+          <journeyInterchanges>
+            <ServiceJourneyInterchange id="008600683@1186+1186" version="any">
+              <StandardTransferTime>PT4M</StandardTransferTime>
+              <FromJourneyRef ref="1186" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="1186" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@1186+X284" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef ref="1186" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="X284" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@1186+X295" version="any">
+              <StandardTransferTime>PT4M</StandardTransferTime>
+              <FromJourneyRef ref="1186" versionRef="EXTERNAL"/>
+              <ToJourneyRef version="any" ref="X295"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@1186+X298" version="any">
+              <StandardTransferTime>PT6M</StandardTransferTime>
+              <FromJourneyRef ref="1186" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="X298" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X284+1186" version="any">
+              <StandardTransferTime>PT4M</StandardTransferTime>
+              <FromJourneyRef ref="X284" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="1186" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X284+X284" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef ref="X284" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="X284" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X284+X295" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef ref="X284" versionRef="EXTERNAL"/>
+              <ToJourneyRef version="any" ref="X295"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X295+1186" version="any">
+              <StandardTransferTime>PT6M</StandardTransferTime>
+              <FromJourneyRef version="any" ref="X295"/>
+              <ToJourneyRef ref="1186" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X295+X284" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef version="any" ref="X295"/>
+              <ToJourneyRef ref="X284" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X295+X295" version="any">
+              <StandardTransferTime>PT4M</StandardTransferTime>
+              <FromJourneyRef version="any" ref="X295"/>
+              <ToJourneyRef version="any" ref="X295"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X295+X298" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef version="any" ref="X295"/>
+              <ToJourneyRef ref="X298" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X298+X284" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef ref="X298" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="X284" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X298+X295" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef ref="X298" versionRef="EXTERNAL"/>
+              <ToJourneyRef version="any" ref="X295"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X298+X298" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef ref="X298" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="X298" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008301700@0083+0064" version="any">
+              <StandardTransferTime>PT11M</StandardTransferTime>
+              <FromJourneyRef ref="0083" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="0064" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+          </journeyInterchanges>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="TSDUPD-example_PIEDIMULERA" version="1">
+      <Description>Draft example to map a TSDUPD location  PIEDIMULERA   into NeTEx.</Description>
+      <codespaces>
+        <Codespace id="op4_cs">
+          <Xmlns>op4_cs</Xmlns>
+          <XmlnsUrl>http://www.operator.it/</XmlnsUrl>
+          <Description>Operator data</Description>
+        </Codespace>
+        <CodespaceRef ref="uic_cs"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op4_cs"/>
+      </FrameDefaults>
+      <frames>
+        <SiteFrame id="TSDUPD-example_PIEDIMULERA" version="1">
+          <stopPlaces>
+            <StopPlace id="uic:008300003" version="any">
+              <ValidBetween>
+                <FromDate>2021-10-07T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>PIEDIMULERA</Name>
+              <ShortName>PIEDIMULERA </ShortName>
+              <Centroid>
+                <Location>
+                  <Longitude>46.0128</Longitude>
+                  <Latitude>8.1540</Latitude>
+                </Location>
+              </Centroid>
+              <Locale>
+                <TimeZoneOffset>-1</TimeZoneOffset>
+                <TimeZone>CET</TimeZone>
+              </Locale>
+              <OperatorRef version="any" ref="uic:0083"/>
+              <TransportMode>rail</TransportMode>
+              <tariffZones>
+                <TariffZoneRef ref="008300014" versionRef="EXTERNAL"/>
+              </tariffZones>
+              <StopPlaceType>railStation</StopPlaceType>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="TSDUPD-example_PIEDIMULERA" version="any">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:008300003" version="any">
+              <ValidBetween>
+                <FromDate>2021-08-06T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="it">PIEDIMULERA</Name>
+              <Location>
+                <Longitude>46.0128</Longitude>
+                <Latitude>8.1540</Latitude>
+              </Location>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300014"/>
+              </tariffZones>
+              <ShortName>PIEDIMULERA</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008300004" version="any">
+              <ValidBetween>
+                <FromDate>2016-04-29T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="it">PIEVE VERGONTE</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300014"/>
+              </tariffZones>
+              <ShortName>PIEVE VERGONTE</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <connections>
+            <SiteConnection id="008300003+008300003" version="any">
+              <Name>Default Transfer time</Name>
+              <TransferDuration>
+                <DefaultDuration>PT15M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+            </SiteConnection>
+            <Connection id="008300003+008300004" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2016-04-29T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>Default internal transfers  Piedimulera</Name>
+              <TransferDuration>
+                <DefaultDuration>PT40M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008300003">Piedimulera</ScheduledStopPointRef>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008300004">Pieve Vergonte</ScheduledStopPointRef>
+              </To>
+            </Connection>
+          </connections>
+          <tariffZones>
+            <TariffZone id="uic:008300014" version="any">
+              <Name>PIEDIMULERA</Name>
+            </TariffZone>
+          </tariffZones>
+        </ServiceFrame>
+        <TimetableFrame id="TSDUPD-example_PIEDIMULERA" version="1">
+          <interchangeRules>
+            <InterchangeRule id="008300003+008300004" version="any">
+              <ConnectionRef version="any" ref="008300003+008300004"/>
+              <Planned>true</Planned>
+              <MinimumTransferTime>PT34M</MinimumTransferTime>
+              <MaximumTransferTime>PT40M</MaximumTransferTime>
+              <FeederFilter>
+                <OperatorRef version="any" ref="uic:1187"/>
+                <LineInDirectionRef>
+                  <LineRef ref="101" versionRef="EXTERNAL"/>
+                </LineInDirectionRef>
+              </FeederFilter>
+              <DistributorFilter>
+                <OperatorRef version="any" ref="uic:1180"/>
+                <LineInDirectionRef>
+                  <LineRef ref="71" versionRef="EXTERNAL"/>
+                </LineInDirectionRef>
+              </DistributorFilter>
+            </InterchangeRule>
+          </interchangeRules>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="TSDUPD-example_PARIS" version="1">
+      <Description>Draft example to map a TSDUPD location PARIS EXAMPLE into NeTEx.</Description>
+      <codespaces>
+        <Codespace id="op5_cs">
+          <Xmlns>op5</Xmlns>
+          <XmlnsUrl>http://www.operator.fr/</XmlnsUrl>
+          <Description>Operator data</Description>
+        </Codespace>
+        <CodespaceRef ref="uic_cs"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op5_cs"/>
+      </FrameDefaults>
+      <frames>
+        <SiteFrame id="TSDUPD-example_PARIS" version="any" responsibilitySetRef="0087">
+          <topographicPlaces>
+            <TopographicPlace id="Paris" version="any">
+              <Descriptor>
+                <Name>Paris</Name>
+              </Descriptor>
+              <CountryRef ref="fr"/>
+            </TopographicPlace>
+          </topographicPlaces>
+        </SiteFrame>
+        <ServiceFrame id="TSDUPD-example_PARIS" version="any" responsibilitySetRef="0087">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:008711300" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS EST</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008727100" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS NORD</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008727102" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">GARE DU NORD</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008727103" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">GARE DU NORD SURFACE</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008738400" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS ST LAZARE</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008739100" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS MONTPARNASSE 1 ET 2</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008739110" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS MONTPARNASSE 3 VAURIGARD</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008754700" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS AUSTERLITZ</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008754702" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS AUSTERLITZ RER C</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008768600" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS GARE DE LYON</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008768603" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">GARE DE LYON BANLIEU</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008768666" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS BERCY</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008775858" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS GARE DE LYON RER</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <tariffZones>
+            <TariffZone id="uic:008724855" version="any" responsibilitySetRef="0087">
+              <Name lang="fr">Paris</Name>
+              <Description>Paris AGglomeration of stations</Description>
+              <members>
+                <ScheduledStopPointRef version="any" ref="uic:008711300">PARIS EST</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008727100">PARIS NORD</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008727103">GARE DU NORD</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008738400">GARE DU NORD SURFACE</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008738400">PARIS ST LAZARE</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008739100">PARIS MONTPARNASSE 1 ET 2</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008739110">PARIS MONTPARNASSE 3 VAURIGARD</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008754700">PARIS AUSTERLITZ</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008754702">PARIS AUSTERLITZ RER C</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008768600">PARIS GARE DE LYON</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008768603">GARE DE LYON BANLIEU</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008768666">PARIS BERCY</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008775858">PARIS GARE DE LYON RER</ScheduledStopPointRef>
+              </members>
+            </TariffZone>
+          </tariffZones>
+        </ServiceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

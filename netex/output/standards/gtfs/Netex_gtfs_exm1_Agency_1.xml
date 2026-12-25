@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <Description>Example of GTFS Agency  data</Description>
+  <dataObjects>
+    <ResourceFrame id="mygtfsxm:DTA" version="any">
+      <codespaces>
+        <Codespace id="mygtfsxm">
+          <Xmlns>mygtfsxm</Xmlns>
+          <XmlnsUrl>http://www.demoagency.com/</XmlnsUrl>
+          <Description>Demo Agency</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mygtfsxm"/>
+      </FrameDefaults>
+      <organisations>
+        <Authority id="DTA" version="any">
+          <Name>Demo Transit Authority</Name>
+          <Locale>
+            <TimeZone>America/Los_Angeles</TimeZone>
+            <DefaultLanguage>en</DefaultLanguage>
+          </Locale>
+          <ContactDetails>
+            <Phone>1-212-675-9876</Phone>
+            <Url>http://google.com</Url>
+          </ContactDetails>
+        </Authority>
+      </organisations>
+    </ResourceFrame>
+  </dataObjects>
+</PublicationDelivery>
+

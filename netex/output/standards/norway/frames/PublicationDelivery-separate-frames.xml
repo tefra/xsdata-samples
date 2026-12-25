@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:siri="http://www.siri.org.uk/siri" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:core="http://www.govtalk.gov.uk/core" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ifopt="http://www.ifopt.org.uk/ifopt" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2016-12-22T12:00:00Z</PublicationTimestamp>
+  <ParticipantRef>NSR</ParticipantRef>
+  <Description>PublicationDelivery med separate frames og ValidityCondition per frame</Description>
+  <dataObjects>
+    <ResourceFrame id="NSR:ResourceFrame:NUMBER" version="any">
+      <validityConditions>
+        <AvailabilityCondition id="NSR:AvailabilityCondition:ResourceFrame" version="any"/>
+      </validityConditions>
+    </ResourceFrame>
+    <SiteFrame id="NSR:SiteFrame" version="any">
+      <validityConditions>
+        <AvailabilityCondition id="NSR:AvailabilityCondition:SiteFrame" version="any"/>
+      </validityConditions>
+    </SiteFrame>
+    <ServiceFrame id="NSR:ServiceFrame" version="any">
+      <validityConditions>
+        <AvailabilityCondition id="NSR:AvailabilityCondition:ServiceFrame" version="any"/>
+      </validityConditions>
+    </ServiceFrame>
+    <ServiceCalendarFrame id="NRH:ServiceCalendarFrame" version="any">
+      <validityConditions>
+        <AvailabilityCondition id="NSR:AvailabilityCondition:CalendarFrame" version="any"/>
+      </validityConditions>
+    </ServiceCalendarFrame>
+    <TimetableFrame id="NSR:TimetableFrame:NUMBER" version="any">
+      <validityConditions>
+        <AvailabilityCondition id="NSR:AvailabilityCondition:NUMBER" version="any"/>
+      </validityConditions>
+    </TimetableFrame>
+  </dataObjects>
+</PublicationDelivery>
+

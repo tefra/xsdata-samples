@@ -1,0 +1,3260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:siri="http://www.siri.org.uk/siri" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1">
+  <PublicationTimestamp>2017-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2017-12-17T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+    <Description>Request for First West of England Fares</Description>
+    <topics>
+      <NetworkFrameTopic>
+        <selectionValidityConditions>
+          <AvailabilityCondition id="r1" version="any">
+            <FromDate>2016-02-01T00:00:00Z</FromDate>
+          </AvailabilityCondition>
+        </selectionValidityConditions>
+        <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_OFFER:FXCP"/>
+        <NetworkFilterByValue>
+          <LayerRef ref="fxc:fareNetwork_fareProducts_farePrices"/>
+          <objectReferences>
+            <LineRef version="1.0" ref="frst:WoE@Bristol@48"/>
+          </objectReferences>
+        </NetworkFilterByValue>
+      </NetworkFrameTopic>
+    </topics>
+    <RequestPolicy>
+      <RequestDetail>AllWithXref</RequestDetail>
+    </RequestPolicy>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P1M</PublicationRefreshInterval>
+  <Description>Fares for West of England</Description>
+  <dataObjects>
+    <CompositeFrame id="epd:UK:FBRI:FareFrame_UK_PI_LINE_FARE_OFFER:WoE@Bristol@48:frst" dataSourceRef="frst:first_WoE" version="1.0" responsibilitySetRef="frst:tariffs">
+      <ValidBetween>
+        <FromDate>2018-11-01T00:00:00</FromDate>
+      </ValidBetween>
+      <Name>First Group West Of England Examples 2018</Name>
+      <Description>This is an example showing how one might encode part of the First West and Bristol fares, including a Stage fare for route 48 in NeTEx.</Description>
+      <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_FARE_OFFER:FXCP"/>
+      <codespaces>
+        <Codespace id="naptStop_data">
+          <Xmlns>naptStop</Xmlns>
+          <XmlnsUrl>http://www.naptan.org.uk/stops</XmlnsUrl>
+          <Description>UK National Public Transport Access Nodes: Stops.</Description>
+        </Codespace>
+        <Codespace id="nptgLocality_data">
+          <Xmlns>nptgLocality</Xmlns>
+          <XmlnsUrl>http://nptg.org.uk/locations</XmlnsUrl>
+          <Description>National Public Transport gazetteer locations</Description>
+        </Codespace>
+        <Codespace id="noc_data">
+          <Xmlns>noc</Xmlns>
+          <XmlnsUrl>http://www.traveline.co.uk/noc</XmlnsUrl>
+          <Description>UK national operator codes</Description>
+        </Codespace>
+        <CodespaceRef ref="frst_data"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="frst_data"/>
+        <DefaultCurrency>GBP</DefaultCurrency>
+      </FrameDefaults>
+      <frames>
+        <ServiceFrame id="epd:UK:FBRI:ServiceFrame_UK_PI_NETWORK:WoE_Distance@Trip@Bristol@48:frst" version="1.0">
+          <Name>First - Network Elemenst for Bristol CITY CENTRE - EMERSONS GREEN libes</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP"/>
+          <prerequisites>
+            <ResourceFrameRef version="1.0" ref="epd:UK:FBRI:ResourceFrame_UK_PI_COMMON:WoE:frst"/>
+          </prerequisites>
+          <directions>
+            <Direction id="frst:WoE@Bristol@from_centre" version="1.0">
+              <Name>From CIty Centre</Name>
+            </Direction>
+            <Direction id="frst:WoE@Bristol@towards_centre" version="1.0">
+              <Name>Towards CIty Centre</Name>
+            </Direction>
+          </directions>
+          <lines>
+            <Line id="frst:WoE@Bristol@48" version="1.0">
+              <privateCodes>
+                <PrivateCode type="noc_data">FBRI_48</PrivateCode>
+              </privateCodes>
+              <Name>Line 48</Name>
+              <Description>BRISTOL CITY CENTRE - EMERSONS GREEN Via Easton, Eastville, Fishponds, Downend, Blackhorse</Description>
+              <PublicCode>48</PublicCode>
+              <OperatorRef version="1.0" ref="noc:FBRI">First Somerset &amp; Avon Ltd nocn:136361</OperatorRef>
+              <LineType>local</LineType>
+              <allowedDirections>
+                <AllowedLineDirection id="frst:WoE@Bristol@from_centre" version="1.0">
+                  <DirectionRef version="1.0" ref="frst:WoE@Bristol@from_centre"/>
+                </AllowedLineDirection>
+                <AllowedLineDirection id="frst:WoE@Bristol@towards_centre" version="1.0">
+                  <DirectionRef version="1.0" ref="frst:WoE@Bristol@towards_centre"/>
+                </AllowedLineDirection>
+              </allowedDirections>
+            </Line>
+            <Line id="frst:WoE@Bristol@48A" version="1.0">
+              <privateCodes>
+                <PrivateCode type="noc_data">FBRI_48A</PrivateCode>
+              </privateCodes>
+              <Name>Line 48A</Name>
+              <Description>BRISTOL CITY CENTRE - UWE FRENCHAY CAMPUS  Via Easton, Eastville, Fishponds, Blackberry Hill</Description>
+              <PublicCode>48A</PublicCode>
+              <OperatorRef version="1.0" ref="noc:FBRI">First Somerset &amp; Avon Ltd nocn:136361</OperatorRef>
+              <LineType>local</LineType>
+              <allowedDirections>
+                <AllowedLineDirectionRef version="1.0" ref="frst:WoE@Bristol@from_centre"/>
+                <AllowedLineDirectionRef version="1.0" ref="frst:WoE@Bristol@towards_centre"/>
+              </allowedDirections>
+            </Line>
+            <Line id="frst:WoE@Bristol@49" version="1.0">
+              <privateCodes>
+                <PrivateCode type="noc_data">FBRI_49</PrivateCode>
+              </privateCodes>
+              <Name>Line 49</Name>
+              <Description>BRISTOL CITY CENTRE - EMERSONS GREEN  Via Easton, Eastville, Fishponds, Staple Hill, Mangotsfield, Blackhorse</Description>
+              <PublicCode>49</PublicCode>
+              <OperatorRef version="1.0" ref="noc:FBRI">First Somerset &amp; Avon Ltd nocn:136361</OperatorRef>
+              <LineType>local</LineType>
+              <allowedDirections>
+                <AllowedLineDirectionRef version="1.0" ref="frst:WoE@Bristol@from_centre"/>
+                <AllowedLineDirectionRef version="1.0" ref="frst:WoE@Bristol@towards_centre"/>
+              </allowedDirections>
+            </Line>
+          </lines>
+          <groupsOfLines>
+            <GroupOfLines id="frst:WoE@Bristol@48-48A-49" version="1.0">
+              <Name>Lines for BRISTOL CITY CENTRE - EMERSONS GREEN</Name>
+              <members>
+                <LineRef version="1.0" ref="frst:WoE@Bristol@48"/>
+                <LineRef version="1.0" ref="frst:WoE@Bristol@48A"/>
+                <LineRef version="1.0" ref="frst:WoE@Bristol@49"/>
+              </members>
+            </GroupOfLines>
+          </groupsOfLines>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="naptanStop:017000062" version="any">
+              <Name>Emersons Green</Name>
+              <Label>NE-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041809" versionRef="nptg:EXTERNAL"/>
+                <Name>Emersons Green</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGA10049" version="any">
+              <Name>Church Farm Road</Name>
+              <Label>NW-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041809" versionRef="nptg:EXTERNAL"/>
+                <Name>Emersons Green</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGA10047" version="any">
+              <Name>Bett's Green</Name>
+              <Label>S-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041809" versionRef="nptg:EXTERNAL"/>
+                <Name>Emersons Green</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGB20001" version="any">
+              <Name>Bett's Green</Name>
+              <Label>N-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041809" versionRef="nptg:EXTERNAL"/>
+                <Name>Emersons Green</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGA10045" version="any">
+              <Name>Meadgate</Name>
+              <Label>SE-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041809" versionRef="nptg:EXTERNAL"/>
+                <Name>Emersons Green</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGB20003" version="any">
+              <Name>Meadgate</Name>
+              <Label>NW-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041809" versionRef="nptg:EXTERNAL"/>
+                <Name>Emersons Green</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGA10027" version="any">
+              <Name>Blackhorse Lane</Name>
+              <Label>S-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041766" versionRef="nptg:EXTERNAL"/>
+                <Name>Blackhorse</Name>
+                <QualifierName>Mangotsfield</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGA10028" version="any">
+              <Name>Blackhorse Lane</Name>
+              <Label>N-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041766" versionRef="nptg:EXTERNAL"/>
+                <Name>Blackhorse</Name>
+                <QualifierName>Mangotsfield</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGA10028BOGUS" version="any">
+              <Name>Downend, The Leap</Name>
+              <Label/>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041766" versionRef="nptg:EXTERNAL"/>
+                <Name>Blackhorse</Name>
+                <QualifierName>Mangotsfield</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGP90546" version="any">
+              <Name>Leap Bridge</Name>
+              <Label>NE-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041766" versionRef="nptg:EXTERNAL"/>
+                <Name>Blackhorse</Name>
+                <QualifierName>Mangotsfield</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGP90547" version="any">
+              <Name>Leap Bridge</Name>
+              <Label>SW-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041766" versionRef="nptg:EXTERNAL"/>
+                <Name>Blackhorse</Name>
+                <QualifierName>Mangotsfield</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGB20447" version="any">
+              <Name>Queensholm Crescent</Name>
+              <Label>E-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041772" versionRef="nptg:EXTERNAL"/>
+                <Name>Bromley Heath</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGB20445" version="any">
+              <Name>Four Acre Road</Name>
+              <Label>E-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041772" versionRef="nptg:EXTERNAL"/>
+                <Name>Bromley Heath</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGB20439" version="any">
+              <Name>Four Acre Road</Name>
+              <Label>S-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041766" versionRef="nptg:EXTERNAL"/>
+                <Name>Blackhorse</Name>
+                <QualifierName>Mangotsfield</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGB20440" version="any">
+              <Name>Four Acre Road</Name>
+              <Label>N-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041766" versionRef="nptg:EXTERNAL"/>
+                <Name>Blackhorse</Name>
+                <QualifierName>Mangotsfield</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGB20448" version="any">
+              <Name>Wedgewood Road</Name>
+              <Label>E-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041772" versionRef="nptg:EXTERNAL"/>
+                <Name>Bromley Heath</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGB20449" version="any">
+              <Name>Wedgewood Road</Name>
+              <Label>W-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041772" versionRef="nptg:EXTERNAL"/>
+                <Name>Bromley Heath</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGB20450" version="any">
+              <Name>Quakers Road</Name>
+              <Label>N-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041772" versionRef="nptg:EXTERNAL"/>
+                <Name>Bromley Heath</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGB20451" version="any">
+              <Name>Quakers Road</Name>
+              <Label>S-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041772" versionRef="nptg:EXTERNAL"/>
+                <Name>Bromley Heath</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGA19692" version="any">
+              <Name>Bromley Heath Avenue</Name>
+              <Label>N-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041772" versionRef="nptg:EXTERNAL"/>
+                <Name>Bromley Heath</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGB20452" version="any">
+              <Name>Bromley Heath Avenue</Name>
+              <Label>S-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041802" versionRef="nptg:EXTERNAL"/>
+                <Name>Downend</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGZ01475" version="any">
+              <Name>Cleeve Hill</Name>
+              <Label>S-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041802" versionRef="nptg:EXTERNAL"/>
+                <Name>Downend</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0170SGZ01476" version="any">
+              <Name>Cleeve Hill</Name>
+              <Label>N-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0041802" versionRef="nptg:EXTERNAL"/>
+                <Name>Downend</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90186" version="any">
+              <Name>Long Close</Name>
+              <Label>NW-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077035" versionRef="nptg:EXTERNAL"/>
+                <Name>Oldbury Court</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRC53365" version="any">
+              <Name>Long Close</Name>
+              <Label>SE-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077035" versionRef="nptg:EXTERNAL"/>
+                <Name>Oldbury Court</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90185" version="any">
+              <Name>Selbrooke Crescent</Name>
+              <Label>NE-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077035" versionRef="nptg:EXTERNAL"/>
+                <Name>Oldbury Court</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90187" version="any">
+              <Name>Selbrooke Crescent</Name>
+              <Label>SW-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077035" versionRef="nptg:EXTERNAL"/>
+                <Name>Oldbury Court</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90184" version="any">
+              <Name>Ettricke Drive</Name>
+              <Label>N-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077035" versionRef="nptg:EXTERNAL"/>
+                <Name>Oldbury Court</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90188" version="any">
+              <Name>Ettricke Drive</Name>
+              <Label>S-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077035" versionRef="nptg:EXTERNAL"/>
+                <Name>Oldbury Court</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90183" version="any">
+              <Name>Vassal Road</Name>
+              <Label>E-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077035" versionRef="nptg:EXTERNAL"/>
+                <Name>Oldbury Court</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90189" version="any">
+              <Name>Vassal Road</Name>
+              <Label>W-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077035" versionRef="nptg:EXTERNAL"/>
+                <Name>Oldbury Court</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90181" version="any">
+              <Name>Straits Parade</Name>
+              <Label>B</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90190" version="any">
+              <Name>Straits Parade</Name>
+              <Label>A</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90201" version="any">
+              <Name>New Station Road</Name>
+              <Label>Stop A</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRBOGUS1" version="any">
+              <Name>Fishponds, Channon's Hill</Name>
+              <Label>N</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90178" version="any">
+              <Name>Channon's Hill</Name>
+              <Label>D</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90179" version="any">
+              <Name>Channons Hill</Name>
+              <Label>B</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90202" version="any">
+              <Name>Channons Hill</Name>
+              <Label>C</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA10558" version="any">
+              <Name>Channons Hill</Name>
+              <Label>A</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA10556" version="any">
+              <Name>Snowdon Road</Name>
+              <Label>SE-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA10557" version="any">
+              <Name>Snowdon Road</Name>
+              <Label>NW-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA10563" version="any">
+              <Name>Blackberry Hospital</Name>
+              <Label>A</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA10555" version="any">
+              <Name>Blackberry Hospital</Name>
+              <Label>B</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA10553" version="any">
+              <Name>Trendlewood Park</Name>
+              <Label>W-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA10554" version="any">
+              <Name>Trendlewood Park</Name>
+              <Label>E-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA10550" version="any">
+              <Name>Small Lane</Name>
+              <Label>SW-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA10551" version="any">
+              <Name>Small Lane</Name>
+              <Label>N-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035604" versionRef="nptg:EXTERNAL"/>
+                <Name>Fishponds</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA10548" version="any">
+              <Name>River View</Name>
+              <Label>S-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035581" versionRef="nptg:EXTERNAL"/>
+                <Name>Broomhill</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA10549" version="any">
+              <Name>River View</Name>
+              <Label>N-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035581" versionRef="nptg:EXTERNAL"/>
+                <Name>Broomhill</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA10545" version="any">
+              <Name>Brinkworthy Road</Name>
+              <Label>SW-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035651" versionRef="nptg:EXTERNAL"/>
+                <Name>Stapleton</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA10546" version="any">
+              <Name>Brinkworthy Road</Name>
+              <Label>NE-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035651" versionRef="nptg:EXTERNAL"/>
+                <Name>Stapleton</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA10543" version="any">
+              <Name>The Chine</Name>
+              <Label>SW-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035651" versionRef="nptg:EXTERNAL"/>
+                <Name>Stapleton</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA10544" version="any">
+              <Name>The Chine</Name>
+              <Label>N-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035651" versionRef="nptg:EXTERNAL"/>
+                <Name>Stapleton</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90225" version="any">
+              <Name>Stapleton Church</Name>
+              <Label>E-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035651" versionRef="nptg:EXTERNAL"/>
+                <Name>Stapleton</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90226" version="any">
+              <Name>Stapleton Church</Name>
+              <Label>W-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035651" versionRef="nptg:EXTERNAL"/>
+                <Name>Stapleton</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90224" version="any">
+              <Name>Glenfrome Road</Name>
+              <Label>N-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035651" versionRef="nptg:EXTERNAL"/>
+                <Name>Stapleton</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90003" version="any">
+              <Name>Stokes Croft</Name>
+              <Label>N1</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077029" versionRef="nptg:EXTERNAL"/>
+                <Name>Kingsdown</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90350" version="any">
+              <Name>Stokes Croft</Name>
+              <Label>N2</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077029" versionRef="nptg:EXTERNAL"/>
+                <Name>Kingsdown</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90158" version="any">
+              <Name>Stapleton Road</Name>
+              <Label>SW-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035600" versionRef="nptg:EXTERNAL"/>
+                <Name>Eastville</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90228" version="any">
+              <Name>Stapleton Road</Name>
+              <Label>N-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035600" versionRef="nptg:EXTERNAL"/>
+                <Name>Eastville</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRC53383" version="any">
+              <Name>Eastville Park</Name>
+              <Label>B</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035600" versionRef="nptg:EXTERNAL"/>
+                <Name>Eastville</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRC53385" version="any">
+              <Name>Eastville Park</Name>
+              <Label>A</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035600" versionRef="nptg:EXTERNAL"/>
+                <Name>Eastville</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90173" version="any">
+              <Name>Eastville Park</Name>
+              <Label>C</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035600" versionRef="nptg:EXTERNAL"/>
+                <Name>Eastville</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90208" version="any">
+              <Name>Eastville Park</Name>
+              <Label>D</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035600" versionRef="nptg:EXTERNAL"/>
+                <Name>Eastville</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRC53386" version="any">
+              <Name>Tesco Car Park</Name>
+              <Label>NW-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035600" versionRef="nptg:EXTERNAL"/>
+                <Name>Eastville</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90110" version="any">
+              <Name>Narroways Road</Name>
+              <Label>Stop B</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0035600" versionRef="nptg:EXTERNAL"/>
+                <Name>Eastville</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90096" version="any">
+              <Name>Stafford Road</Name>
+              <Label>NE-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077044" versionRef="nptg:EXTERNAL"/>
+                <Name>St Werburghs</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90097" version="any">
+              <Name>Stafford Road</Name>
+              <Label>SW-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077044" versionRef="nptg:EXTERNAL"/>
+                <Name>St Werburghs</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90094" version="any">
+              <Name>Sevier Street</Name>
+              <Label>E-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077044" versionRef="nptg:EXTERNAL"/>
+                <Name>St Werburghs</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90095" version="any">
+              <Name>Sevier Street</Name>
+              <Label>W-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077044" versionRef="nptg:EXTERNAL"/>
+                <Name>St Werburghs</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90092" version="any">
+              <Name>Brook Road</Name>
+              <Label>E-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077044" versionRef="nptg:EXTERNAL"/>
+                <Name>St Werburghs</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90093" version="any">
+              <Name>Brook Road</Name>
+              <Label>W-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077044" versionRef="nptg:EXTERNAL"/>
+                <Name>St Werburghs</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90090" version="any">
+              <Name>Denbigh Street</Name>
+              <Label>SW-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077045" versionRef="nptg:EXTERNAL"/>
+                <Name>St Pauls</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90091" version="any">
+              <Name>Denbigh Street</Name>
+              <Label>NE-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077045" versionRef="nptg:EXTERNAL"/>
+                <Name>St Pauls</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90088" version="any">
+              <Name>Brigstocke Road</Name>
+              <Label>SW-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077045" versionRef="nptg:EXTERNAL"/>
+                <Name>St Pauls</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90089" version="any">
+              <Name>Brigstocke Road</Name>
+              <Label>NE-bound</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077045" versionRef="nptg:EXTERNAL"/>
+                <Name>St Pauls</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90347" version="any">
+              <Name>The Haymarket</Name>
+              <Label>B8</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077024" versionRef="nptg:EXTERNAL"/>
+                <Name>Broadmead</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90348" version="any">
+              <Name>The Haymarket</Name>
+              <Label>Rs</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077024" versionRef="nptg:EXTERNAL"/>
+                <Name>Broadmead</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90343" version="any">
+              <Name>The Haymarket</Name>
+              <Label>Rh</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077024" versionRef="nptg:EXTERNAL"/>
+                <Name>Broadmead</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90344" version="any">
+              <Name>The Haymarket</Name>
+              <Label>B9</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077024" versionRef="nptg:EXTERNAL"/>
+                <Name>Broadmead</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90345" version="any">
+              <Name>The Haymarket</Name>
+              <Label>B7</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077024" versionRef="nptg:EXTERNAL"/>
+                <Name>Broadmead</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRP90346" version="any">
+              <Name>The Haymarket</Name>
+              <Label>Re</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077024" versionRef="nptg:EXTERNAL"/>
+                <Name>Broadmead</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA16910" version="any">
+              <Name>Rupert Street</Name>
+              <Label>Hf</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077024" versionRef="nptg:EXTERNAL"/>
+                <Name>Broadmead</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:0100BRA16911" version="any">
+              <Name>Rupert Street</Name>
+              <Label>B6</Label>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:N0077024" versionRef="nptg:EXTERNAL"/>
+                <Name>Broadmead</Name>
+                <QualifierName>Bristol</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <journeyPatterns>
+            <JourneyPattern id="frst:WoE@48@inbound" version="1.0">
+              <Name>Emersons Green - Rupert Street</Name>
+              <DirectionType>inbound</DirectionType>
+              <DirectionRef version="1.0" ref="frst:WoE@Bristol@towards_centre"/>
+              <pointsInSequence>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-1" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:017000062">Emersons Green</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-2" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGA10049">Church Farm Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-3" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGA10047">Bett's Green</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-4" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGA10045">Meadgate</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-5" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGA10027">Blackhorse Lane</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-6" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGP90547">Leap Bridge</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-7" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGB20447">Queensholm Crescent</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-8" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGB20439">Four Acre Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-9" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGB20449">Wedgewood Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-10" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGB20451">Quakers Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-11" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGB20452">Bromley Heath Avenue</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-12" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGZ01475">Cleeve Hill</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-13" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRC53365">Long Close</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-14" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90187">Selbrooke Crescent</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-15" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90188">Ettricke Drive</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-16" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90189">Vassal Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-17" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90190">Straits Parade</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-18" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90201">New Station Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-19" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRBOGUS1">Fishponds, Channon's Hill</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-20" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90202">Channons Hill</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-21" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10556">Snowdon Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-22" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10555">Blackberry Hospital</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-23" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10553">Trendlewood Park</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-24" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10550">Small Lane</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-25" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10548">River View</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-26" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10545">Brinkworthy Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-27" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10543">The Chine</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-28" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90226">Stapleton Church</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-293" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90224">Glenfrome Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-30" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90158">Stapleton Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-31" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRC53383">Eastville Park</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-32" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRC53386">Tesco Car Park (Estgate)</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-33" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90110">Narroways Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-34" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90097">Stafford Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-35" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90095">Sevier Street</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-36" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90093">Brook Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-37" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90090">Denbigh Street</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-38" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90088">Brigstocke Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-39" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90350">Stokes Croft</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-40" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90347">The Haymarket</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@inbound-41" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA16910">Rupert Street</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+              </pointsInSequence>
+            </JourneyPattern>
+            <JourneyPattern id="frst:WoE@48@outbound" version="1.0">
+              <Name>Emersons Green - Rupert Street</Name>
+              <DirectionType>outbound</DirectionType>
+              <DirectionRef version="1.0" ref="frst:WoE@Bristol@from_centre"/>
+              <pointsInSequence>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-1" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA16911">Rupert Street</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-2" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90347">The Haymarket</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-3" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90003">Stokes Croft</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-4" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90089">Brigstocke Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-5" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90091">Denbigh Street</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-6" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90092">Brook Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-7" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90094">Sevier Street</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-8" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90096">Stafford Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-9" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90110">Narroways Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-10" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRC53386">Tesco Car Park (Estgate)</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-11" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRC53385">Eastville Park</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-12" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90228">Stapleton Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-13" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90224">Glenfrome Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-14" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90225">Stapleton Church</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-15" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10544">The Chine</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-16" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10546">Brinkworthy Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-17" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10549">River View</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-18" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10551">Small Lane</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-19" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10554">Trendlewood Park</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-20" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10563">Blackberry Hospital</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-21" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10557">Snowdon Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-22" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90178">Channon's Hill</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-23" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRBOGUS1">Fishponds, Channon's Hill</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-24" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90201">New Station Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-25" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90181">Straits Parade</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-26" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90183">Vassal Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-27" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90184">Ettricke Drive</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-28" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90185">Selbrooke Crescent</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-29" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90186">Long Close</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-30" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGZ01476">Cleeve Hill</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-31" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGA19692">Bromley Heath Avenue</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-32" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGB20450">Quakers Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-33" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGB20448">Wedgewood Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-34" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGB20440">Four Acre Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-35" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGB20447">Queensholm Crescent</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-36" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGP90546">Leap Bridge</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-37" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGA10028BOGUS">Downend, The Leap</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-38" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGA10028">Blackhorse Lane</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-39" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGB20003">Meadgate</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-40" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGB20001">Bett's Green</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-41" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGA10049">Church Farm Road</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="frst:WoE@Bristol@48@outbound-42" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:017000062">Emersons Green</ScheduledStopPointRef>
+                </StopPointInJourneyPattern>
+              </pointsInSequence>
+            </JourneyPattern>
+          </journeyPatterns>
+        </ServiceFrame>
+        <FareFrame id="epd:UK:FBRI:FareFrame_UK_PI_FARE_NETWORK:WoE_Distance@Trip@Bristol@48:frst" version="1.0">
+          <Name>First West ^amp; Bristol Distance Nased Fares</Name>
+          <Description>This is an example showing how one might encode a sectioj n ("Distance") of the First West and Bristol Stage fare table</Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_NETWORK:FXCP"/>
+          <prerequisites>
+            <ServiceFrameRef version="1.0" ref="epd:UK:FBRI:ServiceFrame_UK_PI_NETWORK:WoE_Distance@Trip@Bristol@48:frst"/>
+          </prerequisites>
+          <seriesConstraints>
+            <SeriesConstraint id="frst:WoE@Bristol@48@outbound_FP-1" version="1.0">
+              <Name>Rupert Street to Emersons Green</Name>
+              <Description>Fare Stages on Route</Description>
+              <farePointsInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@outbound_FP-1" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA16911">Rupert Street</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@outbound_FP-2" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90089">Brigstocke Road</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@outbound_FP-3" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90110">Narroways Road</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@outbound_FP-4" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRC53385">Eastville Park</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@outbound_FP-5" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10549">River View</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@outbound_FP-6" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90201">New Station Road</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@outbound_FP-7" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90186">Long Close</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@outbound_FP-8" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGP90546">Leap Bridge</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@outbound_FP-9" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGB20003">Meadgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@outbound_FP-10" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:017000062">Emersons Green</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+              </farePointsInPattern>
+            </SeriesConstraint>
+            <SeriesConstraint id="frst:WoE@Bristol@48@inbound_FP-1" version="1.0">
+              <Name>Emersons Green to Rupert Street</Name>
+              <Description>Fare Stages on Route</Description>
+              <farePointsInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@inbound_FP-10" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA16911">Rupert Street</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@inbound_FP-9" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90089">Brigstocke Road</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@inbound_FP-8" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90110">Narroways Road</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@inbound_FP-7" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRC53385">Eastville Park</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@inbound_FP-6" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRA10549">River View</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@inbound_FP-5" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90201">New Station Road</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@inbound_FP-4" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0100BRP90186">Long Close</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@inbound_FP-3" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGP90546">Leap Bridge</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@inbound_FP-2" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:0170SGB20003">Meadgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="frst:WoE@Bristol@48@inbound_FP-1" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptanStop:017000062">Emersons Green</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+              </farePointsInPattern>
+            </SeriesConstraint>
+          </seriesConstraints>
+        </FareFrame>
+        <FareFrame id="epd:UK:FBRI:FareFrame_UK_PI_FARE_PRODUCT:WoE_Distance@Trip:frst" version="1.0">
+          <Name>First West ^amp; Bristol section ("Distance" Based) fares</Name>
+          <Description>This is an example showing how one might encode the prduct part of the First West and Bristol section fare table in NeTEx.</Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRODUCT:FXCP"/>
+          <prerequisites>
+            <FareFrameRef version="1.0" ref="epd:UK:FBRI:FareFrame_UK_PI_FARE_NETWORK:WoE_Distance@Trip@Bristol@48:frst"/>
+            <ServiceFrameRef version="1.0" ref="epd:UK:FBRI:ServiceFrame_UK_PI_NETWORK:WoE_Zones:frst"/>
+          </prerequisites>
+          <tariffs>
+            <Tariff id="frst:Tariff@WoE_Distance@Trip" version="1.0">
+              <validityConditions>
+                <ValidBetween>
+                  <FromDate>2016-02-01T00:00:00Z</FromDate>
+                  <ToDate>2018-10-01T00:00:00Z</ToDate>
+                </ValidBetween>
+              </validityConditions>
+              <Name>First West of England Distance Tariff - Tariff</Name>
+              <Description>WoE tariff for unit section fare</Description>
+              <documentLinks>
+                <InfoLink typeOfInfoLink="fareSheet">https://www.firstgroup.com/uploads/node_images/Fares%20Guide%2011%20Nov%202018_0.pdf</InfoLink>
+              </documentLinks>
+              <OperatorRef version="1.0" ref="noc:FBRI">First Somerset &amp; Avon Ltd nocn:136361</OperatorRef>
+              <TypeOfTariffRef version="fxc:v1.0" ref="fxc:section"/>
+              <TariffBasis>distance</TariffBasis>
+              <GeographicalUnitRef version="fxc:v1.0" ref="fxc:unit_stage"/>
+              <geographicalIntervals>
+                <GeographicalInterval id="frst:Tariff@WoE_Distance@00_to_03" version="1.0">
+                  <Name>One to three sections</Name>
+                  <StartGeographicalValue>1</StartGeographicalValue>
+                  <EndGeographicalValue>3</EndGeographicalValue>
+                  <NumberOfUnits>1</NumberOfUnits>
+                  <IntervalType>distance</IntervalType>
+                </GeographicalInterval>
+                <GeographicalInterval id="frst:Tariff@WoE_Distance@03_to_06" version="1.0">
+                  <Name>Travel in one zone</Name>
+                  <StartGeographicalValue>3</StartGeographicalValue>
+                  <EndGeographicalValue>6</EndGeographicalValue>
+                  <NumberOfUnits>1</NumberOfUnits>
+                  <IntervalType>distance</IntervalType>
+                </GeographicalInterval>
+                <GeographicalInterval id="frst:Tariff@WoE_Distance@06_to_09" version="1.0">
+                  <Name>Travel in one zone</Name>
+                  <StartGeographicalValue>6</StartGeographicalValue>
+                  <EndGeographicalValue>9</EndGeographicalValue>
+                  <NumberOfUnits>1</NumberOfUnits>
+                  <IntervalType>distance</IntervalType>
+                </GeographicalInterval>
+                <GeographicalInterval id="frst:Tariff@WoE_Distance@09_to_12" version="1.0">
+                  <Name>Travel in one zone</Name>
+                  <StartGeographicalValue>9</StartGeographicalValue>
+                  <EndGeographicalValue>12</EndGeographicalValue>
+                  <NumberOfUnits>1</NumberOfUnits>
+                  <IntervalType>distance</IntervalType>
+                </GeographicalInterval>
+                <GeographicalInterval id="frst:Tariff@WoE_Distance@12_plus" version="1.0">
+                  <Name>Travel in one zone</Name>
+                  <StartGeographicalValue>12</StartGeographicalValue>
+                  <NumberOfUnits>1</NumberOfUnits>
+                  <IntervalType>distance</IntervalType>
+                </GeographicalInterval>
+              </geographicalIntervals>
+              <geographicalStructureFactors>
+                <GeographicalStructureFactor id="frst:Tariff@WoE_Distance@Trip@1click" version="1.0">
+                  <Name>units are KM</Name>
+                  <GeographicalUnitRef version="fxc:v1.0" ref="fxc:unit_stage"/>
+                  <AmountFactor>1</AmountFactor>
+                </GeographicalStructureFactor>
+              </geographicalStructureFactors>
+              <fareStructureElements>
+                <FareStructureElement id="frst:Tariff@WoE_Distance@Trip@access_modes" version="1.0">
+                  <Name>Available modes</Name>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:access"/>
+                  <GenericParameterAssignment id="frst:Tariff@WoE_Distance@Trip@access_modes-1" version="1.0">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
+                    <ValidityParameterGroupingType>OR</ValidityParameterGroupingType>
+                    <validityParameters>
+                      <VehicleModes>bus</VehicleModes>
+                      <VehicleModes>tram</VehicleModes>
+                    </validityParameters>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="frst:Tariff@WoE_Distance@Trip@access_zones" version="1.0">
+                  <Name>Available zones</Name>
+                  <Description>Trip may start in a city zone and continue to distance section</Description>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:access"/>
+                  <GenericParameterAssignment id="frst:Tariff@WoE_Distance@Trip@from_zone-1" version="1.0">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
+                    <ValidityParameterGroupingType>OR</ValidityParameterGroupingType>
+                    <validityParameters>
+                      <FareZoneRef ref="frst:WoE@Bath" versionRef="1.0">EXTERNAL</FareZoneRef>
+                      <FareZoneRef ref="frst:WoE@Bristol" versionRef="1.0">EXTERNAL</FareZoneRef>
+                      <FareZoneRef ref="frst:WoE@Weston_super_mare" versionRef="1.0">EXTERNAL</FareZoneRef>
+                    </validityParameters>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="frst:Tariff@WoE_Distance@Trip@geographic_intervals" version="1.0">
+                  <Name>Available Intervals</Name>
+                  <Description>How are West of England Zone single fares calculated?
+In the West of England Zone single fares are worked out based on the route distance you are travelling. 
+Distances are calculated using fare stage sections rather than individual bus stops, with each section being approximately one mile long*. 
+If you travel in 1-3 mile long sections it'll be £2.50, 3-6 mile long sections will be £3.50 and so on. 
+
+Here is an example route and some of the fares along it: Emersons Green, Sainsbury's to Long Close would be £2.50 as you are travelling in three sections (numbers 1, 2 and 3, Long Close is classed as section 3 in this example as it's where you are getting off the bus). 
+Long Close to Narroways Road would be £3.50 as you are travelling in four sections (4, 5, 6, 7, Long Close is counted as section 4 in this example as it's your boarding point). Blackberry Hospital to Downend, 
+The Leap would be £3.50 as you are travelling in four sections (5, 4, 3, 2).</Description>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:intervals"/>
+                  <geographicalIntervals>
+                    <GeographicalIntervalRef version="1.0" ref="frst:Tariff@WoE_Distance@00_to_03"/>
+                    <GeographicalIntervalRef version="1.0" ref="frst:Tariff@WoE_Distance@03_to_06"/>
+                    <GeographicalIntervalRef version="1.0" ref="frst:Tariff@WoE_Distance@06_to_09"/>
+                    <GeographicalIntervalRef version="1.0" ref="frst:Tariff@WoE_Distance@09_to_12"/>
+                    <GeographicalIntervalRef version="1.0" ref="frst:Tariff@WoE_Distance@12_plus"/>
+                  </geographicalIntervals>
+                </FareStructureElement>
+                <FareStructureElement id="frst:Tariff@WoE_Distance@Trip@eligibility" version="1.0">
+                  <Name>eligible user types</Name>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:eligibility"/>
+                  <GenericParameterAssignment id="frst:Tariff@WoE_Distance@eligibility-1" version="1.0">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:eligible"/>
+                    <LimitationGroupingType>XOR</LimitationGroupingType>
+                    <limitations>
+                      <UserProfileRef version="1.0" ref="frst:adult"/>
+                      <UserProfileRef version="1.0" ref="frst:infant"/>
+                      <UserProfileRef version="1.0" ref="frst:child"/>
+                      <UserProfileRef version="1.0" ref="frst:student"/>
+                      <UserProfileRef version="1.0" ref="frst:registered_disabled"/>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="frst:Tariff@WoE_Distance@Trip@steps" version="1.0">
+                  <Name>Overall journey steps</Name>
+                  <Description>Journey is potentially made up of two steps</Description>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:steps"/>
+                  <fareStructureElementsInSequence>
+                    <FareStructureElementInSequence id="frst:Tariff@WoE_Distance@Trip@from_zone-1" version="1.0">
+                      <Name>Optional firstt leg in inner zone</Name>
+                      <Description>If a journey begins within a flat fare zone but travels beyond the border of that zone, the fare will be calculated as follows:
+Flat fare to the border of the zone, then rounded up to £2.50, £3.50, £4.50 or £5.50 depending on the distance travelled thereafter.</Description>
+                      <IsFirstInSequence>true</IsFirstInSequence>
+                      <AccessNumberIsLimited>true</AccessNumberIsLimited>
+                      <FareStructureElementRef version="1.0" ref="frst:Tariff@WoE_Distance@Trip@access_zones"/>
+                    </FareStructureElementInSequence>
+                    <FareStructureElementInSequence id="frst:Tariff@WoE_Distance@Trip@sections-2" version="1.0">
+                      <Name>Unit stage count</Name>
+                      <AccessNumberIsLimited>true</AccessNumberIsLimited>
+                      <FareStructureElementRef version="1.0" ref="frst:Tariff@WoE_Distance@Trip@geographic_intervals"/>
+                    </FareStructureElementInSequence>
+                  </fareStructureElementsInSequence>
+                </FareStructureElement>
+              </fareStructureElements>
+              <fareTables>
+                <FareTableRef version="1.0" ref="frst:WoE_Distance@Trip@section"/>
+              </fareTables>
+            </Tariff>
+          </tariffs>
+          <fareProducts>
+            <PreassignedFareProduct id="frst:WoE_Distance@Trip" version="1.0">
+              <Name>West of England Distance based (section fare) trip</Name>
+              <Description>The cost of single tickets within the West of England will be based on the route distance you travel, with five new single fares available:</Description>
+              <ChargingMomentRef version="fxc:v1.0" ref="fxc:prepayment"/>
+              <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@trip@single"/>
+              <OperatorRef version="1.0" ref="noc:FBRI">First Somerset &amp; Avon Ltd nocn:136361</OperatorRef>
+              <ConditionSummary>
+                <FareStructureType>stageFare</FareStructureType>
+                <TariffBasis>unitSection</TariffBasis>
+                <IsPersonal>true</IsPersonal>
+                <IsRefundable>true</IsRefundable>
+                <HasDiscountedFares>true</HasDiscountedFares>
+              </ConditionSummary>
+              <validableElements>
+                <ValidableElement id="frst:WoE_Distance@Trip@travel" version="1.0">
+                  <Name>Unlimited rides available for specifed periods</Name>
+                  <fareStructureElements>
+                    <FareStructureElementRef version="1.0" ref="frst:Tariff@WoE_Distance@Trip@access_modes"/>
+                    <FareStructureElementRef version="1.0" ref="frst:Tariff@WoE_Distance@Trip@geographic_intervals"/>
+                    <FareStructureElementRef version="1.0" ref="frst:Tariff@WoE_Distance@Trip@eligibility"/>
+                    <FareStructureElementRef version="1.0" ref="frst:Tariff@WoE_Distance@Trip@steps"/>
+                  </fareStructureElements>
+                  <validityParameterAssignments>
+                    <GenericParameterAssignment id="frst:WoE_Distance@Trip@travel@conditions-1" version="1.0">
+                      <Name>Non transferable, single use</Name>
+                      <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:condition_of_use"/>
+                      <LimitationGroupingType>AND</LimitationGroupingType>
+                      <limitations>
+                        <Transferability id="frst:WoE_Distance@Trip@travel@condition@transferability" version="1.0">
+                          <CanTransfer>false</CanTransfer>
+                        </Transferability>
+                        <RoundTrip id="frst:WoE_Distance@Trip@travel@condition@direction" version="1.0">
+                          <Name>Single Trip</Name>
+                          <TripType>single</TripType>
+                        </RoundTrip>
+                        <FrequencyOfUse id="frst:WoE_Distance@Trip@travel@condition@frequency" version="1.0">
+                          <Name>One trip no transfers</Name>
+                          <FrequencyOfUseType>single</FrequencyOfUseType>
+                        </FrequencyOfUse>
+                        <Interchanging id="frst:WoE_Distance@Trip@travel@condition@interchange" version="1.0">
+                          <CanInterchange>false</CanInterchange>
+                        </Interchanging>
+                      </limitations>
+                    </GenericParameterAssignment>
+                  </validityParameterAssignments>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="frst:WoE_Distance@Trip-1" version="1.0">
+                  <ValidableElementRef version="1.0" ref="frst:WoE_Distance@Trip@travel"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+              <ProductType>singleTrip</ProductType>
+            </PreassignedFareProduct>
+          </fareProducts>
+          <salesOfferPackages>
+            <SalesOfferPackage id="frst:WoE_Distance@Trip-SOP@p-ticket" version="1.0">
+              <BrandingRef version="1.0" ref="frst:FBRI@brand"/>
+              <Name>First West of England Distance Bsed Trip Fare - p-ticket</Name>
+              <Description>Single trip on section fare</Description>
+              <TypeOfSalesOfferPackageRef version="fxc:v1.0" ref="fxc:standard_product@operator"/>
+              <ConditionSummary>
+                <IsPersonal>false</IsPersonal>
+                <CanBreakJourney>false</CanBreakJourney>
+              </ConditionSummary>
+              <distributionAssignments>
+                <DistributionAssignment id="frst:WoE_Distance@Trip-SOP@p-ticket-1" version="1.0">
+                  <Name>Onboard</Name>
+                  <Description>Pay for ticket onboard</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:on_board"/>
+                  <PaymentMethods>contactlessPaymentCard contactlessTravelCard cash creditCard debitCard</PaymentMethods>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:collect_on_board"/>
+                </DistributionAssignment>
+              </distributionAssignments>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="frst:WoE_Distance@Trip-SOP@p-ticket-1" version="1.0">
+                  <TypeOfTravelDocumentRef version="1.0" ref="frst:paper-ticket"/>
+                  <PreassignedFareProductRef version="1.0" ref="frst:WoE_Distance@Trip"/>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="frst:WoE_Distance@Trip-SOP@m-ticket" version="1.0">
+              <BrandingRef version="1.0" ref="frst:FBRI@brand"/>
+              <Name>First West of England Distance Based Trip Fare - m-ticket</Name>
+              <Description>Single trip on stage fare
+How do mTickets work?
+Once a ticket is purchased and downloaded, it will appear in the 'purchased' section of the Ticket Wallet in your app. Tickets in this section are listed from the oldest at the top to the newest at the bottom.
+
+When you want to use a ticket, select the one you want and then select 'Activate Now'.
+You'll then be informed of how long the ticket will be active for, before confirming that you want to want to activate this ticket. We would advise reading this carefully to avoid activating unwanted tickets.
+Once activated, the app will generate a moving ticket image on your phone's screen and a QR code. This will stay active for the remainder of the ticket's validity and will include the time and a four letter 'word of the day'.
+You'll need to scan the QR when you board the bus or show the ticket to the driver.					
+							</Description>
+              <ConditionSummary>
+                <IsPersonal>true</IsPersonal>
+                <CanBreakJourney>false</CanBreakJourney>
+              </ConditionSummary>
+              <distributionAssignments>
+                <DistributionAssignment id="frst:WoE_Distance@Trip-SOP@m-ticket@mobile_app-1" version="1.0">
+                  <Name>Mobile app</Name>
+                  <Description>Pay for ticket online with mobile app</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:online"/>
+                  <PaymentMethods>mobilePhone creditCard debitCard</PaymentMethods>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:mobile_app"/>
+                </DistributionAssignment>
+              </distributionAssignments>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="frst:WoE_Distance@Trip-SOP@m-ticket-1" version="1.0">
+                  <TypeOfTravelDocumentRef version="1.0" ref="frst:m-ticket"/>
+                  <PreassignedFareProductRef version="1.0" ref="frst:WoE_Distance@Trip"/>
+                  <validityParameterAssignments>
+                    <GenericParameterAssignment id="frst:WoE_Distance@Trip-SOP@m-ticket@conditions@Transferability -1" version="1.0">
+                      <Name>Transferable, to child</Name>
+                      <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:condition_of_use"/>
+                      <limitations>
+                        <Transferability id="frst:WoE_Distance@Trip-SOP@m-ticket@conditions@Transferability" version="1.0">
+                          <Name>Child tickets</Name>
+                          <Description>Customers can send tickets to a child or young person by using the sharing feature on child and young person tickets. As it stands, this function is only available for child tickets - adult tickets cannot be shared. The instructions below tell you all you need to know about sharing a ticket once it has been purchased:</Description>
+                          <CanTransfer>true</CanTransfer>
+                          <MaximumNumberOfNamedTransferees>1</MaximumNumberOfNamedTransferees>
+                        </Transferability>
+                      </limitations>
+                    </GenericParameterAssignment>
+                  </validityParameterAssignments>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+          </salesOfferPackages>
+        </FareFrame>
+        <FareFrame id="epd:UK:FBRI:FareFrame_UK_PI_FARE_PRICES:WoE_Distance@Trip:frst" version="1.0">
+          <Name>First West of England section ("Distance Based") Trip Fare - Prices</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRICE:FXCP"/>
+          <prerequisites>
+            <FareFrameRef version="1.0" ref="epd:UK:FBRI:FareFrame_UK_PI_FARE_PRODUCT:WoE_Distance@Trip:frst"/>
+          </prerequisites>
+          <fareTables>
+            <FareTable id="frst:WoE_Distance@Trip@section" version="1.0">
+              <Name>First West of England section ("Distance Based") Trip Fare</Name>
+              <pricesFor>
+                <PreassignedFareProductRef version="1.0" ref="frst:WoE_Distance@Trip"/>
+                <SalesOfferPackageRef version="1.0" ref="frst:WoE_Distance@Trip-SOP@p-ticket"/>
+                <SalesOfferPackageRef version="1.0" ref="frst:WoE_Distance@Trip-SOP@m-ticket"/>
+              </pricesFor>
+              <OperatorRef version="1.0" ref="noc:FBRI">First Somerset &amp; Avon Ltd nocn:136361</OperatorRef>
+              <includes>
+                <FareTable id="frst:WoE_Distance@Trip@WoE_Distance@00_to_03" version="1.0">
+                  <Name>Up to three miles.</Name>
+                  <pricesFor>
+                    <GeographicalIntervalRef version="1.0" ref="frst:Tariff@WoE_Distance@00_to_03"/>
+                  </pricesFor>
+                  <cells>
+                    <Cell id="frst:WoE_Distance@Trip@section@00_to_03@adult-1" version="1.0">
+                      <UsageParameterPrice id="frst:WoE_Distance@Trip@section@00_to_03@adult" version="1.0">
+                        <Amount>2.50</Amount>
+                        <UserProfileRef version="1.0" ref="frst:adult"/>
+                      </UsageParameterPrice>
+                    </Cell>
+                    <Cell id="frst:WoE_Distance@Trip@section@00_to_03@child-2" version="1.0">
+                      <UsageParameterPrice id="frst:WoE_Distance@Trip@section@00_to_03@child" version="1.0">
+                        <Amount>1.30</Amount>
+                        <UsageParameterPriceRef version="1.0" ref="frst:WoE_Distance@Trip@section@00_to_03@adult"/>
+                        <DiscountingRuleRef version="1.0" ref="frst:child_half_price"/>
+                        <UserProfileRef version="1.0" ref="frst:child"/>
+                      </UsageParameterPrice>
+                    </Cell>
+                    <Cell id="frst:WoE_Distance@Trip@00_to_03@student-3" version="1.0">
+                      <UsageParameterPrice id="frst:WoE_Distance@Trip@section@00_to_03@student" version="1.0">
+                        <Amount>1.80</Amount>
+                        <UsageParameterPriceRef version="1.0" ref="frst:WoE_Distance@Trip@section@00_to_03@adult"/>
+                        <DiscountingRuleRef version="1.0" ref="frst:youth_discount"/>
+                        <UserProfileRef version="1.0" ref="frst:student"/>
+                      </UsageParameterPrice>
+                    </Cell>
+                  </cells>
+                </FareTable>
+                <FareTable id="frst:WoE_Distance@Trip@section@03_to_06" version="1.0">
+                  <Name>Three to six miles	</Name>
+                  <pricesFor>
+                    <GeographicalIntervalRef version="1.0" ref="frst:Tariff@WoE_Distance@03_to_06"/>
+                  </pricesFor>
+                  <cells>
+                    <Cell id="frst:WoE_Distance@Trip@section@03_to_06@adult-1" version="1.0">
+                      <UsageParameterPrice id="frst:WoE_Distance@Trip@section@03_to_06@adult" version="1.0">
+                        <Amount>3.50</Amount>
+                        <UserProfileRef version="1.0" ref="frst:adult"/>
+                      </UsageParameterPrice>
+                    </Cell>
+                    <Cell id="frst:WoE_Distance@Trip@section@03_to_06@child-2" version="1.0">
+                      <UsageParameterPrice id="frst:WoE_Distance@Trip@section@03_to_06@child" version="1.0">
+                        <Amount>1.80</Amount>
+                        <UsageParameterPriceRef version="1.0" ref="frst:WoE_Distance@Trip@section@03_to_06@adult"/>
+                        <DiscountingRuleRef version="1.0" ref="frst:child_half_price"/>
+                        <UserProfileRef version="1.0" ref="frst:child"/>
+                      </UsageParameterPrice>
+                    </Cell>
+                    <Cell id="frst:WoE_Distance@Trip@section@03_to_06@student-3" version="1.0">
+                      <UsageParameterPrice id="frst:WoE_Distance@Trip@section@03_to_06@student" version="1.0">
+                        <Amount>2.50</Amount>
+                        <UsageParameterPriceRef version="1.0" ref="frst:WoE_Distance@Trip@section@03_to_06@adult"/>
+                        <DiscountingRuleRef version="1.0" ref="frst:youth_discount"/>
+                        <UserProfileRef version="1.0" ref="frst:student"/>
+                      </UsageParameterPrice>
+                    </Cell>
+                  </cells>
+                </FareTable>
+                <FareTable id="frst:WoE_Distance@Trip@section@06_to_09" version="1.0">
+                  <Name>Six to nine miles	</Name>
+                  <pricesFor>
+                    <GeographicalIntervalRef version="1.0" ref="frst:Tariff@WoE_Distance@06_to_09"/>
+                  </pricesFor>
+                  <cells>
+                    <Cell id="frst:WoE_Distance@Trip@sectiont@06_to_09@adult-1" version="1.0">
+                      <UsageParameterPrice id="frst:WoE_Distance@Trip@section@06_to_09@adult" version="1.0">
+                        <Amount>4.50</Amount>
+                        <UserProfileRef version="1.0" ref="frst:adult"/>
+                      </UsageParameterPrice>
+                    </Cell>
+                    <Cell id="frst:WoE_Distance@Trip@sectionchild@06_to_09@child-2" version="1.0">
+                      <UsageParameterPrice id="frst:WoE_Distance@Trip@section@06_to_09@child" version="1.0">
+                        <Amount>2.30</Amount>
+                        <UsageParameterPriceRef version="1.0" ref="frst:WoE_Distance@Trip@section@06_to_09@adult"/>
+                        <DiscountingRuleRef version="1.0" ref="frst:child_half_price"/>
+                        <UserProfileRef version="1.0" ref="frst:child"/>
+                      </UsageParameterPrice>
+                    </Cell>
+                    <Cell id="frst:WoE_Distance@Trip@sections@06_to_09@student-3" version="1.0">
+                      <UsageParameterPrice id="frst:WoE_Distance@Trip@section@06_to_09@student" version="1.0">
+                        <Amount>3.20</Amount>
+                        <UsageParameterPriceRef version="1.0" ref="frst:WoE_Distance@Trip@section@06_to_09@adult"/>
+                        <DiscountingRuleRef version="1.0" ref="frst:youth_discount"/>
+                        <UserProfileRef version="1.0" ref="frst:student"/>
+                      </UsageParameterPrice>
+                    </Cell>
+                  </cells>
+                </FareTable>
+                <FareTable id="frst:WoE_Distance@Trip@section@09_to_12" version="1.0">
+                  <Name>Nine to 12 miles	</Name>
+                  <pricesFor>
+                    <GeographicalIntervalRef version="1.0" ref="frst:Tariff@WoE_Distance@09_to_12"/>
+                  </pricesFor>
+                  <cells>
+                    <Cell id="frst:WoE_Distance@Trip@section@09_to_12@adult-1" version="1.0">
+                      <UsageParameterPrice id="frst:WoE_Distance@Trip@section@09_to_12@adult" version="1.0">
+                        <Amount>5.50</Amount>
+                        <UserProfileRef version="1.0" ref="frst:adult"/>
+                      </UsageParameterPrice>
+                    </Cell>
+                    <Cell id="frst:WoE_Distance@Trip@sectionchild@09_to_12-2" version="1.0">
+                      <UsageParameterPrice id="frst:WoE_Distance@Trip@section@09_to_12@childs" version="1.0">
+                        <Amount>2.80</Amount>
+                        <UsageParameterPriceRef version="1.0" ref="frst:WoE_Distance@Trip@section@09_to_12@adult"/>
+                        <DiscountingRuleRef version="1.0" ref="frst:child_half_price"/>
+                        <UserProfileRef version="1.0" ref="frst:child"/>
+                      </UsageParameterPrice>
+                    </Cell>
+                    <Cell id="frst:WoE_Distance@Trip@section@09_to_12@student-3" version="1.0">
+                      <UsageParameterPrice id="frst:WoE_Distance@Trip@section@09_to_12@student" version="1.0">
+                        <Amount>3.90</Amount>
+                        <UsageParameterPriceRef version="1.0" ref="frst:WoE_Distance@Trip@section@09_to_12@adult"/>
+                        <DiscountingRuleRef version="1.0" ref="frst:youth_discount"/>
+                        <UserProfileRef version="1.0" ref="frst:student"/>
+                      </UsageParameterPrice>
+                    </Cell>
+                  </cells>
+                </FareTable>
+                <FareTable id="frst:WoE_Distance@Trip@@section@12_plus" version="1.0">
+                  <Name>Over 12 miles (within West of England area)</Name>
+                  <pricesFor>
+                    <GeographicalIntervalRef version="1.0" ref="frst:Tariff@WoE_Distance@12_plus"/>
+                  </pricesFor>
+                  <cells>
+                    <Cell id="frst:WoE_Distance@Trip@section@12_plus@adult-1" version="1.0">
+                      <UsageParameterPrice id="frst:WoE_Distance@Trip@section@12_plus@adult" version="1.0">
+                        <Amount>6.50</Amount>
+                        <UserProfileRef version="1.0" ref="frst:adult"/>
+                      </UsageParameterPrice>
+                    </Cell>
+                    <Cell id="frst:WoE_Distance@Trip@section@12_plus@child-2" version="1.0">
+                      <UsageParameterPrice id="frst:WoE_Distance@Trip@section@12_plus@child" version="1.0">
+                        <Amount>3.30</Amount>
+                        <UsageParameterPriceRef version="1.0" ref="frst:WoE_Distance@Trip@section@12_plus@adult"/>
+                        <DiscountingRuleRef version="1.0" ref="frst:child_half_price"/>
+                        <UserProfileRef version="1.0" ref="frst:child"/>
+                      </UsageParameterPrice>
+                    </Cell>
+                    <Cell id="frst:WoE_Distance@Trip@section@12_plus@student-3" version="1.0">
+                      <UsageParameterPrice id="frst:WoE_Distance@Trip@12_plus@student" version="1.0">
+                        <Amount>4.50</Amount>
+                        <UsageParameterPriceRef version="1.0" ref="frst:WoE_Distance@Trip@section@12_plus@adult"/>
+                        <DiscountingRuleRef version="1.0" ref="frst:youth_discount"/>
+                        <UserProfileRef version="1.0" ref="frst:student"/>
+                      </UsageParameterPrice>
+                    </Cell>
+                  </cells>
+                </FareTable>
+              </includes>
+            </FareTable>
+          </fareTables>
+        </FareFrame>
+        <ServiceFrame id="epd:UK:FBRI:ServiceFrame_UK_PI_NETWORK:WoE_Zones:frst" version="1.0">
+          <Name>First West Of England Network fare zones </Name>
+          <Description>NB These are just a guess from the map s Incomplete-</Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP"/>
+          <prerequisites>
+            <ResourceFrameRef version="1.0" ref="epd:UK:FBRI:ResourceFrame_UK_PI_COMMON:WoE:frst"/>
+          </prerequisites>
+          <Network id="frst:WoE_Network" version="1.0">
+            <Name>First West Of England Zone Network</Name>
+            <TransportMode>bus</TransportMode>
+            <TransportSubmode>
+              <BusSubmode>localBus</BusSubmode>
+            </TransportSubmode>
+            <OperatorRef version="1.0" ref="noc:FBRI"> noc:136361</OperatorRef>
+            <tariffZones>
+              <TariffZoneRef ref="frst:WoE@Bath" versionRef="1.0">EXTERNAL</TariffZoneRef>
+              <TariffZoneRef ref="frst:WoE@Bristol" versionRef="1.0">EXTERNAL</TariffZoneRef>
+              <TariffZoneRef ref="frst:WoE@Weston_super_mare" versionRef="1.0">EXTERNAL</TariffZoneRef>
+              <TariffZoneRef ref="frst:WoE@West_of_England" versionRef="1.0">EXTERNAL</TariffZoneRef>
+            </tariffZones>
+          </Network>
+        </ServiceFrame>
+        <ServiceCalendarFrame id="epd:UK:FBRI:ServiceCalendarFrame_UK_PI_CALENDAR:WoE:frst" dataSourceRef="frst:first_WoE" version="1.0" responsibilitySetRef="frst:products">
+          <Name>Specific Calendar</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_CALENDAR:FXCP"/>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="frst_data"/>
+            <DefaultDataSourceRef version="1.0" ref="frst:first_WoE"/>
+            <DefaultResponsibilitySetRef version="1.0" ref="frst:tariffs"/>
+          </FrameDefaults>
+          <contentValidityConditions>
+            <AvailabilityCondition id="frst:off_peak" version="1.0">
+              <dayTypes>
+                <FareDayTypeRef version="1.0" ref="frst:working_day_off_peak"/>
+                <FareDayTypeRef version="1.0" ref="frst:weekend"/>
+                <FareDayTypeRef version="1.0" ref="frst:public_holiday"/>
+              </dayTypes>
+            </AvailabilityCondition>
+            <AvailabilityCondition id="frst:anytime" version="1.0">
+              <dayTypes>
+                <FareDayTypeRef version="1.0" ref="frst:anytime"/>
+              </dayTypes>
+            </AvailabilityCondition>
+          </contentValidityConditions>
+          <dayTypes>
+            <FareDayType id="frst:working_day_off_peak" version="1.0">
+              <Name>Working day</Name>
+              <Description>Weekdays between 9.30am and 11pm for journeys .</Description>
+              <EarliestTime>09:30:00</EarliestTime>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Weekdays</DaysOfWeek>
+                  <HolidayTypes>WorkingDay</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+              <timebands>
+                <Timeband id="frst:working_day_off_peak" version="1.0">
+                  <StartTime>09:30:00</StartTime>
+                </Timeband>
+              </timebands>
+            </FareDayType>
+            <FareDayType id="frst:weekend" version="1.0">
+              <Name>Weekend</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Weekend</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </FareDayType>
+            <FareDayType id="frst:public_holiday" version="1.0">
+              <Name>Public Holiday</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Everyday</DaysOfWeek>
+                  <HolidayTypes>NationalHoliday</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </FareDayType>
+            <FareDayType id="frst:anytime" version="1.0">
+              <Name>Anytime</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Everyday</DaysOfWeek>
+                  <HolidayTypes>AnyDay</HolidayTypes>
+                </PropertyOfDay>
+              </properties>
+            </FareDayType>
+          </dayTypes>
+        </ServiceCalendarFrame>
+        <FareFrame id="epd:UK:FBRI:FareFrame_UK_PI_FARE_COMMON:WoE:frst" dataSourceRef="frst:first_WoE" version="1.0" responsibilitySetRef="frst:network_data">
+          <Name>First West of England ^amp; Bristol common parameters</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_COMMON:FXCP"/>
+          <codespaces>
+            <Codespace id="frst_data">
+              <Xmlns>frst</Xmlns>
+              <XmlnsUrl>http://www.firstgroup.com/</XmlnsUrl>
+              <Description>Firstgroup data</Description>
+            </Codespace>
+          </codespaces>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="frst_data"/>
+            <DefaultDataSourceRef version="1.0" ref="frst:first_WoE"/>
+            <DefaultResponsibilitySetRef version="1.0" ref="frst:network_data"/>
+          </FrameDefaults>
+          <prerequisites>
+            <ServiceCalendarFrameRef version="1.0" ref="epd:UK:FBRI:ServiceCalendarFrame_UK_PI_CALENDAR:WoE:frst"/>
+          </prerequisites>
+          <PricingParameterSet id="frst:WoE@Trip_Common" version="1.0">
+            <pricingRules>
+              <DiscountingRule id="frst:child_half_price" version="1.0">
+                <Name>Discount for child fares&gt;</Name>
+                <DiscountAsPercentage>50</DiscountAsPercentage>
+              </DiscountingRule>
+              <DiscountingRule id="frst:youth_discount" version="1.0">
+                <Name>Discount for youth fares&gt;</Name>
+                <DiscountAsPercentage>30</DiscountAsPercentage>
+              </DiscountingRule>
+              <DiscountingRule id="frst:free" version="1.0">
+                <DiscountAsPercentage>100</DiscountAsPercentage>
+              </DiscountingRule>
+            </pricingRules>
+          </PricingParameterSet>
+          <qualityStructureFactors>
+            <FareDemandFactor id="frst:Tariff@WoE_Common@off_peak" version="1.0">
+              <validityConditions>
+                <AvailabilityConditionRef version="1.0" ref="frst:off_peak"/>
+              </validityConditions>
+              <Name>Off peak hours</Name>
+              <Description>First Day Group tickets allow up to 5 people, unlimited travel all day until 4.29am the following day in your chosen area. Tickets can be bought after 9.30am Monday to Friday and all day Saturdays, Sundays and Public Holidays.</Description>
+              <FareDemandType>offPeak</FareDemandType>
+            </FareDemandFactor>
+            <FareDemandFactor id="frst:Tariff@WoE_Common@anytime" version="1.0">
+              <validityConditions>
+                <AvailabilityConditionRef version="1.0" ref="frst:anytime"/>
+              </validityConditions>
+              <Name>Anytime, including peak</Name>
+              <FareDemandType>peak</FareDemandType>
+            </FareDemandFactor>
+          </qualityStructureFactors>
+          <tariffs>
+            <Tariff id="frst:Tariff@WoE@Photo_id" version="1.0">
+              <Name>First photo id</Name>
+              <Description>Children aged 5-15 get up to 50% OFF all single, day and season tickets
+Young people aged 16-21 and students get up to 30% OFF all singles, day and season tickets (excluding West of England Plus)</Description>
+              <documentLinks>
+                <InfoLink typeOfInfoLink="info">https://www.firstgroup.com/bristol-bath-and-west/tickets/ticket-types/children-0-15</InfoLink>
+              </documentLinks>
+              <OperatorRef version="1.0" ref="noc:FBRI">First Bristol, Bath and the West nocn:136361</OperatorRef>
+              <NetworkRef version="1.0" ref="frst:WoE_Network"/>
+              <TypeOfTariffRef version="fxc:v1.0" ref="fxc:identity_card"/>
+              <fareStructureElements>
+                <FareStructureElement id="frst:Tariff@WoE@Photo_id@access_operators" version="1.0">
+                  <Name>Allowed operators</Name>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:accepted_by"/>
+                  <GenericParameterAssignment id="frst:Tariff@WoE@Photo_id@access_operators-1" version="1.0">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
+                    <ValidityParameterGroupingType>XOR</ValidityParameterGroupingType>
+                    <validityParameters>
+                      <OperatorRef version="1.0" ref="noc:FBRI">First Somerset &amp; Avon Ltd nocn:136361</OperatorRef>
+                    </validityParameters>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="frst:Tariff@WoE@Photo_id@eligibility" version="1.0">
+                  <Name>Allowed operaror</Name>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:eligibility"/>
+                  <GenericParameterAssignment id=":Tariff@WoE@Photo_id@eligibility-1" version="1.0">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:eligible"/>
+                    <limitations>
+                      <UserProfile id="frst:child" version="1.0">
+                        <Name>Child</Name>
+                        <Description>Children aged 5-15 are entitled to a 50% discount on all tickets across the West of England. We would advise all older children to get a (free) First Photo ID pass as proof of age. If the driver can't be sure how old they are, and they are not able to produce one of these, they may be required to pay a full adult fare, so it's in their interests to have one. An application form can be found on page 23.</Description>
+                        <Url>https://www.firstgroup.com/bristol-bath-and-west/tickets/ticket-types/children-0-15</Url>
+                        <prices>
+                          <UsageParameterPrice id="frst:child" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="frst:adult"/>
+                            <DiscountingRuleRef version="1.0" ref="frst:child_half_price"/>
+                          </UsageParameterPrice>
+                        </prices>
+                        <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:child"/>
+                        <MinimumAge>6</MinimumAge>
+                        <MaximumAge>15</MaximumAge>
+                        <DiscountBasis>discount</DiscountBasis>
+                      </UserProfile>
+                      <UserProfile id="frst:student" version="1.0">
+                        <Name>Student</Name>
+                        <Description>30PCT discount for 16-21 year olds and students. Young people (16-21) and students (of any age if in full time education) can get a 30% discount on all tickets if they have a First Photo ID pass or their student photo ID.</Description>
+                        <prices>
+                          <UsageParameterPrice id="frst:student" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="frst:adult"/>
+                            <DiscountingRuleRef version="1.0" ref="frst:youth_discount"/>
+                          </UsageParameterPrice>
+                        </prices>
+                        <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:student"/>
+                        <ProofRequired>membershipCard</ProofRequired>
+                      </UserProfile>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+              </fareStructureElements>
+            </Tariff>
+          </tariffs>
+          <usageParameters>
+            <UserProfile id="frst:adult" version="1.0">
+              <Name>Adult</Name>
+              <prices>
+                <UsageParameterPrice id="frst:adult" version="1.0"/>
+              </prices>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:none"/>
+              <DiscountBasis>none</DiscountBasis>
+              <companionProfiles>
+                <CompanionProfile id="frst:adult@infant" version="1.0">
+                  <Name>Infant</Name>
+                  <Description>Unlimited children under five can travel for free with each fare-paying adult/student/16-21 year old or concessionary pass holder.</Description>
+                  <UserProfileRef version="1.0" ref="frst:infant"/>
+                  <MinimumNumberOfPersons>0</MinimumNumberOfPersons>
+                  <DiscountBasis>free</DiscountBasis>
+                </CompanionProfile>
+              </companionProfiles>
+            </UserProfile>
+            <UserProfile id="frst:infant" version="1.0">
+              <Name>Infant</Name>
+              <Description>Unlimited children under five can travel for free with each fare-paying adult/student/16-21 year old or concessionary pass holder.</Description>
+              <Url>https://www.firstgroup.com/bristol-bath-and-west/tickets/ticket-types/children-0-15</Url>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:child"/>
+              <MinimumAge>0</MinimumAge>
+              <MaximumAge>5</MaximumAge>
+              <DiscountBasis>free</DiscountBasis>
+            </UserProfile>
+            <UserProfile id="frst:registered_disabled" version="1.0">
+              <Name>Disabled</Name>
+              <prices>
+                <UsageParameterPrice id="frst:registered_disabled" version="1.0">
+                  <UsageParameterPriceRef version="1.0" ref="frst:adult"/>
+                  <DiscountingRuleRef version="1.0" ref="frst:free"/>
+                </UsageParameterPrice>
+              </prices>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:registered_disabled"/>
+              <ProofRequired>membershipCard</ProofRequired>
+            </UserProfile>
+          </usageParameters>
+          <fareProducts>
+            <SaleDiscountRight id="frst:WoE@Photo_id" version="1.0">
+              <Name>Photo id</Name>
+              <Description>Please complete the form if you are sending the application by post or alternatively visit your local First travel shop.
+You will need to include:
+ The completed form
+ A passport sized photo of the pass holder
+ Proof of age (birth certificate or passport ) or proof of student status (a valid NUS/student card).
+Photocopies are accepted DO NOT send originals.
+Please send all the above to:
+Photo ID Applications, First, Enterprise House, Easton Road, Bristol
+BS5 0DZ or email your details to ticketssww@firstgroup</Description>
+              <ConditionSummary>
+                <ProvidesCard>true</ProvidesCard>
+                <IsPersonal>true</IsPersonal>
+                <RequiresPhoto>true</RequiresPhoto>
+                <GivesEntitlement>true</GivesEntitlement>
+                <HasDiscountedFares>true</HasDiscountedFares>
+              </ConditionSummary>
+              <validableElements>
+                <ValidableElement id="frst:WoE@Photo_id@travel" version="1.0">
+                  <Name>Unlimited rides available for specifed periods</Name>
+                  <fareStructureElements>
+                    <FareStructureElementRef version="1.0" ref="frst:Tariff@WoE@Photo_id@access_operators"/>
+                    <FareStructureElementRef version="1.0" ref="frst:Tariff@WoE@Photo_id@eligibility"/>
+                  </fareStructureElements>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="frst:WoE@Photo_id-1" version="1.0">
+                  <ValidableElementRef version="1.0" ref="frst:WoE@Photo_id@travel"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+            </SaleDiscountRight>
+          </fareProducts>
+          <distributionChannels>
+            <DistributionChannel id="frst:travel_shop" version="1.0">
+              <Name>First travel shop</Name>
+              <Description>Most of our tickets are available from our First Travel Shops in the following locations. At these shops you can also collect timetables and ask our staff any questions you may have about the local bus services.
+</Description>
+              <Url>https://www.firstgroup.com/bristol-bath-and-west/tickets/where-buy</Url>
+              <OperatorRef version="1.0" ref="noc:FBRI">First Somerset &amp; Avon Ltd nocn:136361</OperatorRef>
+              <DistributionGroupRef version="1.0" ref="frst:travel_shops"/>
+            </DistributionChannel>
+          </distributionChannels>
+          <typesOfTravelDocuments>
+            <TypeOfTravelDocument id="frst:photo_id" version="1.0">
+              <Name>First photo id</Name>
+            </TypeOfTravelDocument>
+          </typesOfTravelDocuments>
+          <salesOfferPackages>
+            <SalesOfferPackage id="frst:WoE@Photo_id-SOP@card" version="1.0">
+              <BrandingRef version="1.0" ref="frst:FBRI@brand"/>
+              <Name>Photo id card</Name>
+              <Description>Single trip on stage fare</Description>
+              <TypeOfSalesOfferPackageRef version="fxc:v1.0" ref="fxc:standard_product@operator"/>
+              <ConditionSummary>
+                <IsPersonal>false</IsPersonal>
+                <CanBreakJourney>false</CanBreakJourney>
+              </ConditionSummary>
+              <distributionAssignments>
+                <DistributionAssignment id="frst:WoE@Photo_id-SOP@travel_shop-1" version="1.0">
+                  <Name>Onboard</Name>
+                  <Description>Get in shop</Description>
+                  <DistributionChannelRef version="1.0" ref="frst:travel_shop"/>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:collect_at_counter"/>
+                </DistributionAssignment>
+                <DistributionAssignment id="frst:WoE@Photo_id-SOP@online-1" version="1.0">
+                  <Name>Onboard</Name>
+                  <Description>order online receive in post</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:online"/>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:post"/>
+                </DistributionAssignment>
+              </distributionAssignments>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="frst:WoE@Photo_id-SOP@card-1" version="1.0">
+                  <TypeOfTravelDocumentRef version="1.0" ref="frst:photo_id"/>
+                  <SaleDiscountRightRef version="1.0" ref="frst:WoE@Photo_id"/>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+          </salesOfferPackages>
+        </FareFrame>
+        <ResourceFrame id="epd:UK:FBRI:ResourceFrame_UK_PI_COMMON:WoE:frst" dataSourceRef="frst:first_WoE" version="1.0" responsibilitySetRef="frst:network_data">
+          <Name>Operator specific common resources</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_COMMON:FXCP"/>
+          <codespaces>
+            <CodespaceRef ref="frst_data"/>
+          </codespaces>
+          <dataSources>
+            <DataSource id="frst:first_WoE" version="1.0">
+              <Email>feedback@firstgroup.com</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="frst:tariffs" version="1.0">
+              <Name>Tariffs</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="frst:tariff_data@creates" version="1.0">
+                  <DataRoleType>creates</DataRoleType>
+                  <StakeholderRoleType>fareManagement</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="1.0" ref="noc:FBRI"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="frst:network_data" version="1.0">
+              <Name>Network data</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="frst:network_data@creates" version="1.0">
+                  <DataRoleType>creates</DataRoleType>
+                  <StakeholderRoleType>planning</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="1.0" ref="noc:FBRI"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="frst:transaction_data" version="1.0">
+              <Name>Network data</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="frst:transaction_data@creates" version="1.0">
+                  <DataRoleType>creates</DataRoleType>
+                  <StakeholderRoleType>planning</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="1.0" ref="noc:FBRI"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="frst:Branding" version="1.0" classOfValues="Branding">
+              <Name>Operator Branding</Name>
+              <values>
+                <Branding id="frst:FBRI@brand" version="1.0">
+                  <Name>First</Name>
+                  <Url>https://www.firstgroup.com/sites/all/themes/custom/fg2015/assets/img/branding/first-bus-logo.svg</Url>
+                </Branding>
+              </values>
+            </ValueSet>
+            <ValueSet nameOfClass="TypeOfTravelDocument" id="frst:TypeOfTravelDocument" version="1.0">
+              <values>
+                <TypeOfTravelDocument id="frst:paper-ticket" version="1.0">
+                  <Name>Bought on the bus with Cash</Name>
+                  <Description>Paper ticket</Description>
+                  <Url>https://www.firstgroup.com/buy-ticket/contactless-payments</Url>
+                  <IsSmartCard>false</IsSmartCard>
+                  <MediaType>paperTicket</MediaType>
+                </TypeOfTravelDocument>
+                <TypeOfTravelDocument id="frst:m-ticket" version="1.0">
+                  <Name>Stored on your mobile phone as m-tickets</Name>
+                  <Url>https://www.firstgroup.com/buy-ticket/mtickets-faqs</Url>
+                  <IsSmartCard>false</IsSmartCard>
+                  <MediaType>mobileApp</MediaType>
+                </TypeOfTravelDocument>
+              </values>
+            </ValueSet>
+            <ValueSet id="frst:accountTypes" version="1.0" classOfValues="TypeOfCustomerAccount">
+              <values>
+                <TypeOfCustomerAccount id="frst:m-ticket" version="1.0">
+                  <Name>m-ticket</Name>
+                </TypeOfCustomerAccount>
+                <TypeOfCustomerAccount id="frst:season" version="1.0">
+                  <Name>Account</Name>
+                </TypeOfCustomerAccount>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <Operator id="noc:FBRI" version="1.0">
+              <privateCodes>
+                <PrivateCode type="nocn">nocn:136361</PrivateCode>
+              </privateCodes>
+              <PublicCode>FBRI</PublicCode>
+              <Name>First Bristol Limited</Name>
+              <ShortName>First</ShortName>
+              <TradingName>First Bristol, Bath &amp; the West</TradingName>
+              <ContactDetails>
+                <Phone>01293 449191</Phone>
+              </ContactDetails>
+              <OrganisationType>operator</OrganisationType>
+              <Address>
+                <BuildingName>Enterprise House</BuildingName>
+                <Street>Easton Rd</Street>
+                <Town>Bristol</Town>
+                <PostCode>BS5 0DZ</PostCode>
+                <PostalRegion>Bristol</PostalRegion>
+              </Address>
+              <PrimaryMode>bus</PrimaryMode>
+            </Operator>
+          </organisations>
+          <groupsOfEntities>
+            <GroupOfPlaces id="frst:travel_shops" version="1.0">
+              <members>
+                <PlaceRef ref="travel_shop@Bristol">EXTERNAL travel_shop@Bristol TODO</PlaceRef>
+                <PlaceRef ref="travel_shop@Bath">EXTERNAL travel_shop@Bath TODO</PlaceRef>
+                <PlaceRef ref="travel_shop@Wells">EXTERNAL travel_shop@Wells TODO</PlaceRef>
+              </members>
+            </GroupOfPlaces>
+          </groupsOfEntities>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="frst-t:trip_transaction_examples" dataSourceRef="frst:first_WoE" version="1.0" responsibilitySetRef="frst:transaction_data">
+      <Name>Sample Transactions for First WoE trips </Name>
+      <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_TRANSACTIONS:FXCP"/>
+      <frames>
+        <SalesTransactionFrame id="frst-t:SampleTransactions" version="1.2">
+          <Name>Sample Transactions</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_TRANSACTIONS:FXCP"/>
+          <codespaces>
+            <CodespaceRef ref="frst_data"/>
+            <Codespace id="frst_transactions">
+              <Xmlns>frst-t</Xmlns>
+              <XmlnsUrl>http://www.first.co.uk/transactions</XmlnsUrl>
+              <Description>Operator transaction data</Description>
+            </Codespace>
+          </codespaces>
+          <fareContracts>
+            <FareContract id="frst-t:Anon001@trans001" version="any">
+              <CustomerRef ref="frst-t:Anon"/>
+              <fareContractEntries>
+                <SalesTransaction id="frst-t:Anon001@trans001@purchase_single" version="any">
+                  <Name>Buy Single Cash ticket Adult</Name>
+                  <Date>2018-07-08T01:07:00</Date>
+                  <TypeOfFareContractEntryRef version="fxc:v1.0" ref="fxc:product_purchase"/>
+                  <Amount>3.50</Amount>
+                  <PaymentMethod>cash</PaymentMethod>
+                  <travelSpecifications>
+                    <OfferedTravelSpecification id="frst-t:Anon001@trans001@purchase_single" version="any">
+                      <Date>2017-07-08T01:07:00</Date>
+                      <SalesTransactionRef version="any" ref="frst-t:Anon001@trans001@purchase_single"/>
+                      <UsageParameterPriceRef version="1.0" ref="frst:WoE_Distance@Trip@section@03_to_06@adult"/>
+                      <Amount>3.50</Amount>
+                      <StartOfValidity>2017-07-08T01:07:00</StartOfValidity>
+                      <specificParameterAssignments>
+                        <SpecificParameterAssignment id="frst-t:Anon001@trans001@purchase_single-1" version="any">
+                          <Name>Cash Adult single from Leap Bridge to Stapleton Church (3-6 sections used)</Name>
+                          <ValidableElementRef version="1.0" ref="frst:WoE_Distance@Trip@travel"/>
+                          <PreassignedFareProductRef version="1.0" ref="frst:WoE_Distance@Trip"/>
+                          <DistanceMatrixElementView>
+                            <StartStopPointRef version="any" ref="naptanStop:0170SGP90547"/>
+                            <StartName>Leap Bridge</StartName>
+                            <EndStopPointRef version="any" ref="naptanStop:0100BRP90225"/>
+                            <EndName>Stapleton Church</EndName>
+                          </DistanceMatrixElementView>
+                          <SalesOfferPackageRef version="1.0" ref="frst:WoE_Distance@Trip-SOP@p-ticket"/>
+                          <limitations>
+                            <UserProfileRef version="1.0" ref="frst:adult"/>
+                          </limitations>
+                          <validityParameters>
+                            <OperatorRef version="1.0" ref="noc:FBRI">First Somerset &amp; Avon Ltd nocn:136361</OperatorRef>
+                            <LineRef version="1.0" ref="frst:WoE@Bristol@48"/>
+                            <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@trip@single"/>
+                            <TypeOfTravelDocumentRef version="1.0" ref="frst:paper-ticket"/>
+                            <DistributionChannelRef version="fxc:v1.0" ref="fxc:on_board"/>
+                          </validityParameters>
+                          <GeographicalIntervalRef version="1.0" ref="frst:Tariff@WoE_Distance@03_to_06"/>
+                        </SpecificParameterAssignment>
+                      </specificParameterAssignments>
+                    </OfferedTravelSpecification>
+                  </travelSpecifications>
+                  <travelDocuments>
+                    <TravelDocument id="frst-t:0975634" version="any">
+                      <BrandingRef version="1.0" ref="frst:FBRI@brand"/>
+                      <TypeOfTravelDocumentRef version="1.0" ref="frst:paper-ticket"/>
+                    </TravelDocument>
+                  </travelDocuments>
+                </SalesTransaction>
+                <SalesTransaction id="frst-t:Anon001@trans002@purchase_single" version="any">
+                  <Name>Buy  Student  Single m-ticket (8 Sections)</Name>
+                  <Date>2018-07-08T01:08:00</Date>
+                  <TypeOfFareContractEntryRef version="fxc:v1.0" ref="fxc:product_purchase"/>
+                  <Amount>3.50</Amount>
+                  <PaymentMethod>creditCard</PaymentMethod>
+                  <travelSpecifications>
+                    <OfferedTravelSpecification id="frst-t:Anon001@trans002@purchase_single" version="any">
+                      <Date>2017-07-08T01:08:00</Date>
+                      <SalesTransactionRef version="any" ref="frst-t:Anon001@trans002@purchase_single"/>
+                      <UsageParameterPriceRef version="1.0" ref="frst:WoE_Distance@Trip@section@06_to_09@student"/>
+                      <Amount>3.50</Amount>
+                      <StartOfValidity>2017-07-08T01:08:00</StartOfValidity>
+                      <specificParameterAssignments>
+                        <SpecificParameterAssignment id="frst-t:Anon001@trans002@purchase_single-1" version="any">
+                          <Name>m-ticket Student single from Emersons Green to Rupert street  </Name>
+                          <ValidableElementRef version="1.0" ref="frst:WoE_Distance@Trip@travel"/>
+                          <PreassignedFareProductRef version="1.0" ref="frst:WoE_Distance@Trip"/>
+                          <DistanceMatrixElementView id="frst-t:Anon001@trans002@purchase_single">
+                            <StartStopPointRef version="any" ref="naptanStop:017000062"/>
+                            <StartName>Emersons Green</StartName>
+                            <EndStopPointRef version="any" ref="naptanStop:0100BRA16911"/>
+                            <EndName>Rupert Street</EndName>
+                          </DistanceMatrixElementView>
+                          <SalesOfferPackageRef version="1.0" ref="frst:WoE_Distance@Trip-SOP@m-ticket"/>
+                          <limitations>
+                            <UserProfileRef version="1.0" ref="frst:student"/>
+                          </limitations>
+                          <validityParameters>
+                            <OperatorRef version="1.0" ref="noc:FBRI">First Somerset &amp; Avon Ltd nocn:136361</OperatorRef>
+                            <LineRef version="1.0" ref="frst:WoE@Bristol@48"/>
+                            <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@trip@single"/>
+                            <TypeOfTravelDocumentRef version="1.0" ref="frst:m-ticket"/>
+                            <DistributionChannelRef version="fxc:v1.0" ref="fxc:online"/>
+                          </validityParameters>
+                          <GeographicalIntervalRef version="1.0" ref="frst:Tariff@WoE_Distance@06_to_09"/>
+                        </SpecificParameterAssignment>
+                      </specificParameterAssignments>
+                    </OfferedTravelSpecification>
+                  </travelSpecifications>
+                  <travelDocuments>
+                    <TravelDocument id="frst-t:6755" version="any">
+                      <BrandingRef version="1.0" ref="frst:FBRI@brand"/>
+                      <TypeOfTravelDocumentRef version="1.0" ref="frst:m-ticket"/>
+                    </TravelDocument>
+                  </travelDocuments>
+                </SalesTransaction>
+              </fareContractEntries>
+            </FareContract>
+          </fareContracts>
+        </SalesTransactionFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+      <ValidBetween>
+        <FromDate>2019-05-01T00:00:00</FromDate>
+        <ToDate>2020-12-31T12:00:00</ToDate>
+      </ValidBetween>
+      <Name>UK FXCP Passenger Information Profile common resources</Name>
+      <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc"/>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="fxc_metadata"/>
+        <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+        <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA_FRAMES:FXCP:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>UK FXCP  Fare profile Frame types and codepaces</Name>
+          <codespaces>
+            <Codespace id="fxc_metadata">
+              <Xmlns>fxc</Xmlns>
+              <XmlnsUrl>netex.org.uk/fxc</XmlnsUrl>
+              <Description>UK FareXChange Profile metadata</Description>
+            </Codespace>
+            <Codespace id="epd_data">
+              <Xmlns>epd</Xmlns>
+              <XmlnsUrl>http://fnetex-cen.eu/epd</XmlnsUrl>
+              <Description>European Passenger Information profile data -use for UK frame names</Description>
+            </Codespace>
+          </codespaces>
+          <dataSources>
+            <DataSource id="fxc:dft" version="fxc:v1.0">
+              <Email>standards@netex.org.uk</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="fxc:FXC_metadata" version="fxc:v1.0">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="fxc:FXC_metadata:DfT" version="fxc:v1.0">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                  <ResponsibleOrganisationRef ref="nptg:DfT" versionRef="nptg:v2.1"/>
+                  <ResponsibleAreaRef ref="nptgUkRegion:GB" versionRef="nptg:v2.1"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="fxc:Types_of_Specific_Frame_Basic" version="fxc:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of FXC Specific  Frame Basic </Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_COMMON:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP  common Local resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_CALENDAR:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP  Service calendar</Name>
+                  <FrameClassRef nameOfClass="ServiceCalendarFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Stops: NapTAN Stop Place  and NPTG Locations Frame</Name>
+                  <FrameClassRef nameOfClass="SiteFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_TIMETABLE:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Tietable: N</Name>
+                  <FrameClassRef nameOfClass="TimetableFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile common resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Offer_Frame_Basic" version="fxc::v2.4" classOfValues="TypeOfFrame">
+              <Name>Types of UK Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc" version="fxc:v1.0">
+                  <Name>UK FXCP composite used to group other UKmetadta</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Specific_Frame_for_Fares" version="fxc:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of FXC Specific  Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_COMMON:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile fare common paramaters</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_NETWORK:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile fare network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRODUCT:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Fare Porducts Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRICE:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Fare Prices Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Offer_Frame_for_Fares" version="fxc:v1.0" classOfValues="TypeOfFrame">
+              <Name>Types of UK Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container NETWORK OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Transaction_Frame" version="fxc:v1.0" classOfValues="TypeOfFrame">
+              <Name>Types of UK Trasnaction  Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_TRANSACTIONS:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile Operator sample transactions</Name>
+                  <FrameClassRef nameOfClass="SalesTransactionFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+        <FareFrame id="fxc:UK:DFT:FareFrame_UK_PI_METADATA:FareXChange:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>FXCP Values for Farexchange</Name>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="fxc_metadata"/>
+            <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+            <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+          </FrameDefaults>
+          <PricingParameterSet id="fxc:Common_Resources" version="fxc:v1.0">
+            <priceUnits>
+              <PriceUnit id="fxc:GBP" version="fxc:v1.0">
+                <privateCodes>
+                  <PrivateCode>£</PrivateCode>
+                </privateCodes>
+                <Name>Pound Sterling</Name>
+                <Precision>2</Precision>
+              </PriceUnit>
+              <PriceUnit id="fxc:EUR" version="fxc:v1.0">
+                <privateCodes>
+                  <PrivateCode>€</PrivateCode>
+                </privateCodes>
+                <Name>Euro</Name>
+                <Precision>2</Precision>
+              </PriceUnit>
+            </priceUnits>
+          </PricingParameterSet>
+          <geographicalUnits>
+            <GeographicalUnit id="fxc:mi" version="fxc:v1.0">
+              <Name>Distance Unit Miles</Name>
+            </GeographicalUnit>
+            <GeographicalUnit id="fxc:km" version="fxc:v1.0">
+              <Name>Distance Unit Kilometres</Name>
+            </GeographicalUnit>
+            <GeographicalUnit id="fxc:unit_stage" version="fxc:v1.0">
+              <Name>Distance Unit Stage</Name>
+            </GeographicalUnit>
+          </geographicalUnits>
+          <usageParameters>
+            <UserProfile id="fxc:adult" version="fxc:v1.0">
+              <Name>Adult</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:none"/>
+              <UserType>adult</UserType>
+              <DiscountBasis>none</DiscountBasis>
+              <companionProfiles>
+                <CompanionProfile id="fxc:adult@infant" version="fxc:v1.0">
+                  <UserProfileRef version="fxc:v1.0" ref="fxc:infant"/>
+                  <MinimumNumberOfPersons>0</MinimumNumberOfPersons>
+                  <MaximumNumberOfPersons>3</MaximumNumberOfPersons>
+                </CompanionProfile>
+              </companionProfiles>
+            </UserProfile>
+            <UserProfile id="fxc:child" version="fxc:v1.0">
+              <Name>Child</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:child"/>
+              <UserType>child</UserType>
+              <MinimumAge>5</MinimumAge>
+              <MaximumAge>15</MaximumAge>
+            </UserProfile>
+            <UserProfile id="fxc:infant" version="fxc:v1.0">
+              <Name>Infant</Name>
+              <Description>Up to three children under 5 years of age, accompanied by a fare paying adult or child passenger, and not occupying a seat, may travel free of charge on the Company’s services.</Description>
+              <prices>
+                <UsageParameterPrice id="fxc:infant" version="fxc:v1.0">
+                  <Amount>0</Amount>
+                </UsageParameterPrice>
+              </prices>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:infant"/>
+              <UserType>infant</UserType>
+              <MinimumAge>0</MinimumAge>
+              <MaximumAge>4</MaximumAge>
+              <DiscountBasis>free</DiscountBasis>
+              <companionProfiles>
+                <CompanionProfile id="fxc:infant@adult" version="fxc:v1.0">
+                  <UserProfileRef version="fxc:v1.0" ref="fxc:adult"/>
+                  <MinimumNumberOfPersons>1</MinimumNumberOfPersons>
+                  <MaximumNumberOfPersons>1</MaximumNumberOfPersons>
+                  <DiscountBasis>none</DiscountBasis>
+                </CompanionProfile>
+              </companionProfiles>
+            </UserProfile>
+            <UserProfile id="fxc:student" version="fxc:v1.0">
+              <Name>Student</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:student"/>
+              <UserType>student</UserType>
+              <ProofRequired>membershipCard</ProofRequired>
+              <DiscountBasis>discount</DiscountBasis>
+            </UserProfile>
+          </usageParameters>
+          <distributionChannels>
+            <DistributionChannel id="fxc:online" version="fxc:v1.0">
+              <ShortName>Internet sales</ShortName>
+              <alternativeNames>
+                <AlternativeName id="fxc:online_de-1" version="fxc:v1.0">
+                  <Name lang="de">Internetverkauf</Name>
+                </AlternativeName>
+                <AlternativeName id="fxc:online_fr-1" version="fxc:v1.0">
+                  <Name lang="fr">A vendre par l'internet</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <DistributionChannelType>online</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:online_subscription" version="fxc:v1.0">
+              <ShortName>online autonatic subscription to renew</ShortName>
+              <DistributionChannelType>online</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:at_stop" version="fxc:v1.0">
+              <ShortName>In station sale by machine, counter or payg</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:self_service_ticket_machine" version="fxc:v1.0">
+              <ShortName>Automatic Ticket Machine</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:pay_as_you_go_device" version="fxc:v1.0">
+              <ShortName>Pay as you go device - eg smartcard</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:at_counter" version="fxc:v1.0">
+              <ShortName>Ticket counter sale</ShortName>
+              <alternativeNames>
+                <AlternativeName id="fxc:at_counter_de-1" version="fxc:v1.0">
+                  <Name lang="de">Schalter</Name>
+                </AlternativeName>
+                <AlternativeName id="fxc:at_counter_fr-1" version="fxc:v1.0">
+                  <Name lang="fr">A vendre par le guichet</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <DistributionChannelType>atStop</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:on_board" version="fxc:v1.0">
+              <ShortName>on_board</ShortName>
+              <DistributionChannelType>onBoard</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:call_centre" version="fxc:v1.0">
+              <ShortName>Call Centre</ShortName>
+              <DistributionChannelType>telephone</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:operator_travel_shop" version="fxc:v1.0">
+              <ShortName>Operator Travel Shop</ShortName>
+              <DistributionChannelType>telephone</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:travel_agent" version="fxc:v1.0">
+              <ShortName>Travel Agent</ShortName>
+              <DistributionChannelType>agency</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:employee_organisation" version="fxc:v1.0">
+              <ShortName>Employee Organisation</ShortName>
+              <DistributionChannelType>other</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:statutory_organisation" version="fxc:v1.0">
+              <ShortName>Statutory Organisation</ShortName>
+              <DistributionChannelType>other</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+          </distributionChannels>
+          <fulfilmentMethods>
+            <FulfilmentMethod id="fxc:collect_on_board" version="fxc:v1.0">
+              <Name>Collect on board</Name>
+              <FulfilmentMethodType>conductor</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:hand_written_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_from_machine" version="fxc:v1.0">
+              <Name>Collect from machine</Name>
+              <FulfilmentMethodType>ticketMachine</FulfilmentMethodType>
+              <RequiresBookingReference>true</RequiresBookingReference>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_at_counter" version="fxc:v1.0">
+              <Name>Collect at counter</Name>
+              <FulfilmentMethodType>ticketOffice</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:hand_written_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_from_agent" version="fxc:v1.0">
+              <Name>Travel agent issues ticket directly</Name>
+              <FulfilmentMethodType>agent</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:electronic_document"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:mobile_app" version="fxc:v1.0">
+              <Name>Mobile App</Name>
+              <FulfilmentMethodType>mobileApp</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:mobile_app_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:self_print" version="fxc:v1.0">
+              <Name>Self Print</Name>
+              <FulfilmentMethodType>selfprint</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:self_print_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:electronic_document"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:online_propagation" version="fxc:v1.0">
+              <Name>Online propagation</Name>
+              <FulfilmentMethodType>validator</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:mobile_app_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:email" version="fxc:v1.0">
+              <Name>EMAIL</Name>
+              <FulfilmentMethodType>email</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:self_print_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:post" version="fxc:v1.0">
+              <Name>Send ticket by post</Name>
+              <FulfilmentMethodType>post</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:courier" version="fxc:v1.0">
+              <Name>Send ticket by courier</Name>
+              <FulfilmentMethodType>other</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+          </fulfilmentMethods>
+          <typesOfTravelDocuments>
+            <TypeOfTravelDocument id="fxc:distribution_channel_dependent" version="fxc:v1.0">
+              <Name>Depends on channel used</Name>
+              <MediaType>other</MediaType>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:printed_ticket" version="fxc:v1.0">
+              <Name>Printed Ticket</Name>
+              <MediaType>paperTicket</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:hand_written_ticket" version="fxc:v1.0">
+              <Name>Hand written ticket</Name>
+              <MediaType>paperTicket</MediaType>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:magstripe_printed_ticket" version="fxc:v1.0">
+              <Name>Printed Ticket with magnetic Stripe</Name>
+              <MediaType>paperTicket</MediaType>
+              <MachineReadable>magneticStrip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:self_print_ticket" version="fxc:v1.0">
+              <MediaType>selfPrintPaperTicket</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:pass" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>barCode</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:mobile_app_ticket" version="fxc:v1.0">
+              <MediaType>mobileApp</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:smart_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>nfc chip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:contactless_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>nfc chip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:electronic_document" version="fxc:v1.0">
+              <MediaType>none</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:membership_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>none</MachineReadable>
+            </TypeOfTravelDocument>
+          </typesOfTravelDocuments>
+        </FareFrame>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA:FareXChange:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>FXCP - Fare profile  metadata</Name>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="fxc_metadata"/>
+            <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+            <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+            <DefaultLocale>
+              <TimeZoneOffset>0</TimeZoneOffset>
+              <TimeZone>GMT</TimeZone>
+              <SummerTimeZoneOffset>1</SummerTimeZoneOffset>
+              <SummerTimeZone>BST</SummerTimeZone>
+              <DefaultLanguage>en</DefaultLanguage>
+            </DefaultLocale>
+            <DefaultLocationSystem>WGS84</DefaultLocationSystem>
+            <DefaultSystemOfUnits>SiKilometresAndMetres</DefaultSystemOfUnits>
+            <DefaultCurrency>GBP</DefaultCurrency>
+          </FrameDefaults>
+          <typesOfValue>
+            <ValueSet id="fxc:PointsOfInterest_Classifications" version="fxc:v1.0" classOfValues="PointOfInterestClassification">
+              <Name>Types of POI</Name>
+              <values>
+                <PointOfInterestClassification id="fxc:operator_travel_shop" version="fxc:v1.0">
+                  <Name>Travel Shop</Name>
+                </PointOfInterestClassification>
+                <PointOfInterestClassification id="fxc:tourist_information_centre" version="fxc:v1.0">
+                  <Name>Tourist Information Centre</Name>
+                </PointOfInterestClassification>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareZone" version="fxc:v1.0" classOfValues="TypeOfZone">
+              <Name>Types of FARE ZONE</Name>
+              <values>
+                <TypeOfZone id="fxc:fare_zone@operator" version="fxc:v1.0">
+                  <Name>Operator defined zone</Name>
+                </TypeOfZone>
+                <TypeOfZone id="fxc:fare_zone@multi_operator" version="fxc:v1.0">
+                  <Name>MultiOperator defined zone</Name>
+                </TypeOfZone>
+                <TypeOfZone id="fxc:fare_zone@concessionary" version="fxc:v1.0">
+                  <Name>Concessionary scheme zone</Name>
+                </TypeOfZone>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_ProductCategory" version="fxc:v1.0" classOfValues="TypeOfProductCategory">
+              <Name>Types of PRODUCT CATEGORY</Name>
+              <values>
+                <TypeOfProductCategory id="fxc:urban_bus" version="fxc:v1.0">
+                  <Name>Urban Bus</Name>
+                </TypeOfProductCategory>
+                <TypeOfProductCategory id="fxc:rural_bus" version="fxc:v1.0">
+                  <Name>Rural Bus</Name>
+                </TypeOfProductCategory>
+                <TypeOfProductCategory id="fxc:park_and_ride" version="fxc:v1.0">
+                  <Name>Rural Bus</Name>
+                </TypeOfProductCategory>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:PurposesOfGrouping" version="fxc:v1.0" classOfValues="PurposeOfGrouping">
+              <Name>Purposes of Grouping</Name>
+              <values>
+                <PurposeOfGrouping id="fxc:route_exclusion" version="fxc:v1.0">
+                  <Name>Routes to be ommitted</Name>
+                </PurposeOfGrouping>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:ChargingMoments" version="fxc:v1.0" classOfValues="ChargingMoment">
+              <Name>Types of CHARGING MOMENT</Name>
+              <values>
+                <ChargingMoment id="fxc:prepayment" version="fxc:v1.0">
+                  <Name>Prepaid</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@pay_as_you_go" version="fxc:v1.0">
+                  <Name>Prepaid - pay as you go</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@bundled" version="fxc:v1.0">
+                  <Name>Prepaid - paid along with a base product</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@free" version="fxc:v1.0">
+                  <Name>Prepaid - free issue</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc::post_payment" version="fxc:v1.0">
+                  <Name>Postpaid</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc::post_payment_periodic" version="fxc:v1.0">
+                  <Name>Postpaid</Name>
+                </ChargingMoment>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@trip" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types of FARE PRODUCT - Trip</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@trip@short_hop" version="fxc:v1.0">
+                  <Name>Short hop fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@trip@single" version="fxc:v1.0">
+                  <Name>Single fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:era:standard_product@trip@time_limited" version="fxc:v1.0">
+                  <Name>Time Limited fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:special_product@trip@period_return" version="fxc:v1.0">
+                  <Name>Period return fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:era:special_produc@trip@day_return" version="fxc:v1.0">
+                  <Name>Day retirn fare</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@pass" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types of FARE PRODUCT - Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@pass@day" version="fxc:v1.0">
+                  <Name>day pass - till end of fare day</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@pass@24H" version="fxc:v1.0">
+                  <Name>24H from time of activation</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@pass@period" version="fxc:v1.0">
+                  <Name>Pass for a specifed period</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@carnet" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types Of FARE PRODUC- Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@carnet@trips" version="fxc:v1.0">
+                  <Name>Carnet of trips.</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@carnet@days" version="fxc:v1.0">
+                  <Name>Carnet of 1 day' passes.</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@discount" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types Of FARE PRODUCT - Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@discount@sales" version="fxc:v1.0">
+                  <Name>Sales discount righty</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@discount@usage" version="fxc:v1.0">
+                  <Name>Usage discount rights</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@stored_value" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types of FARE PRODUCT - Epurse</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@stored_value@epurse" version="fxc:v1.0">
+                  <Name>Epurse</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_SalesOfferPackage" version="fxc:v1.0" classOfValues="TypeOfSalesOfferPackage">
+              <Name>Types of SALES OFFER PACKAGE.</Name>
+              <values>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@all_operators" version="fxc:v1.0">
+                  <Name>Product is standard and supported by all operators</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@multi_operator" version="fxc:v1.0">
+                  <Name>Product is standrad and supported by all operators</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@operator" version="fxc:v1.0">
+                  <Name>Single operator standard product</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:special_product@operator" version="fxc:v1.0">
+                  <Name>Single operator special product</Name>
+                </TypeOfSalesOfferPackage>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Classes_of_Use" version="fxc:v1.0" classOfValues="ClassOfUse">
+              <Name>Types of CLASS OF USE.</Name>
+              <values>
+                <ClassOfUse id="fxc:first" version="fxc:v1.0">
+                  <Name>First Class</Name>
+                </ClassOfUse>
+                <ClassOfUse id="fxc:second" version="fxc:v1.0">
+                  <Name>Second Class</Name>
+                </ClassOfUse>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Projection" version="fxc:v1.0" classOfValues="TypeOfProjection">
+              <Name>Types of PROJECTION</Name>
+              <values>
+                <TypeOfProjection id="fxc:tariff_zone_border" version="fxc:v1.0">
+                  <Name>The boundary stops for a fare_zone</Name>
+                </TypeOfProjection>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareContractEntry" version="fxc:v1.0" classOfValues="TypeOfFareContractEntry">
+              <Name>Types of FARE CONTRACT ENTRY</Name>
+              <values>
+                <TypeOfFareContractEntry id="fxc:product_purchase" version="fxc:v1.0">
+                  <Name>Purchase</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:product_refund" version="fxc:v1.0">
+                  <Name>Refund</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:online_purchase" version="fxc:v1.0">
+                  <Name>Online Purchase</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:on_board_purchase" version="fxc:v1.0">
+                  <Name>Cash Purchase</Name>
+                </TypeOfFareContractEntry>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Concession" version="fxc:v1.0" classOfValues="TypeOfConcession">
+              <Name>Types of CONCESSION</Name>
+              <values>
+                <TypeOfConcession id="fxc:none" version="fxc:v1.0">
+                  <Name>Adult</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:infant" version="fxc:v1.0">
+                  <Name>Infant</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:child" version="fxc:v1.0">
+                  <Name>Child</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:youth" version="fxc:v1.0">
+                  <Name>Youth</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:school_pupil" version="fxc:v1.0">
+                  <Name>School pupil</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:student" version="fxc:v1.0">
+                  <Name>Student</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:young_adult" version="fxc:v1.0">
+                  <Name>Youth</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:senior" version="fxc:v1.0">
+                  <Name>Senior</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:registered_disabled" version="fxc:v1.0">
+                  <Name>Registered disabled</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:animal" version="fxc:v1.0">
+                  <Name>Animal</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:social" version="fxc:v1.0">
+                  <Name>Social</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:statutory" version="fxc:v1.0">
+                  <Name>Statutory</Name>
+                </TypeOfConcession>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Tariff" version="fxc:v1.0" classOfValues="TypeOfTariff">
+              <Name>Spatial Types of Tariff</Name>
+              <values>
+                <TypeOfTariff id="fxc:Distance_kilometers" version="fxc:v1.0">
+                  <Name>Kilometer Distance Kilometers</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:flat" version="fxc:v1.0">
+                  <Name>Flat</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:point_to_point" version="fxc:v1.0">
+                  <Name>Point to point</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:zone_to_zone" version="fxc:v1.0">
+                  <Name>Zone to Zone</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:zonal" version="fxc:v1.0">
+                  <Name>Zonal</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:section" version="fxc:v1.0">
+                  <Name>Section</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:banded" version="fxc:v1.0">
+                  <Name>Section</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:stored_value" version="fxc:v1.0">
+                  <Name>Stored value</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:discount" version="fxc:v1.0">
+                  <Name>Discount value</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:multitrip" version="fxc:v1.0">
+                  <Name>Multitrip carnet</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:identity_card" version="fxc:v1.0">
+                  <Name>SIdentity</Name>
+                </TypeOfTariff>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareStructureElement" version="fxc:v1.0" classOfValues="TypeOfFareStructureElement">
+              <Name>FXCP: Types of FARE STRUCTURE ELEMENT.</Name>
+              <values>
+                <TypeOfFareStructureElement id="fxc:access" version="fxc:v1.0">
+                  <Name>Access rights</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:access_when" version="fxc:v1.0">
+                  <Name>Fare demand :peak /off peak etc access rights to use or travel during some period</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:accepted_by" version="fxc:v1.0">
+                  <Name>Accepted by operator</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:eligibility" version="fxc:v1.0">
+                  <Name>Eligibility to purchase</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:groups" version="fxc:v1.0">
+                  <Name>Group tickets available</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:durations" version="fxc:v1.0">
+                  <Name>Time intervals</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:intervals" version="fxc:v1.0">
+                  <Name>Time intervals</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:prerequisites" version="fxc:v1.0">
+                  <Name>Defines required entitlements</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:entitles" version="fxc:v1.0">
+                  <Name>Gives right to other products</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:sale_conditions" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on purchase</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:travel_conditions" version="fxc:v1.0">
+                  <Name>Condition on use</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:carnet_units" version="fxc:v1.0">
+                  <Name>Specifies units for purchase</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:outlets" version="fxc:v1.0">
+                  <Name>Specifies where a purchase can be made</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:quotas" version="fxc:v1.0">
+                  <Name>Quotas</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:steps" version="fxc:v1.0">
+                  <Name>Steps in sequence</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:payment_schedules" version="fxc:v1.0">
+                  <Name>Payment Schedules</Name>
+                </TypeOfFareStructureElement>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_AccessRightAssignment" version="fxc:v1.0" classOfValues="TypeOfAccessRightAssignment">
+              <Name>Types of Access Right Assignment</Name>
+              <values>
+                <TypeOfAccessRightAssignment id="fxc:eligible" version="fxc:v1.0">
+                  <Name>Eligible for a product or discount</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access" version="fxc:v1.0">
+                  <Name>Grants access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:cannot_access" version="fxc:v1.0">
+                  <Name>Revokes access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:must_access" version="fxc:v1.0">
+                  <Name>Requires access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access_when" version="fxc:v1.0">
+                  <Name>Grants access rights to use or travel during some period</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access_if_purchased" version="fxc:v1.0">
+                  <Name>Right defines a property that may be Accessed if purchased</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_use_with_type_of_travel_document" version="fxc:v1.0">
+                  <Name>Right defines tyoe travel document condition</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:condition_of_use" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on use</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:condition_of_sale" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase" version="fxc:v1.0">
+                  <Name>Gives right to purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase_when" version="fxc:v1.0">
+                  <Name>Specifies when a purchase can be made</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase_where" version="fxc:v1.0">
+                  <Name>Specifies where a purchase can be made</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:gives_entitlement" version="fxc:v1.0">
+                  <Name>Gives right to other products</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:prerequisites" version="fxc:v1.0">
+                  <Name>Requires right to other products</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:penalties" version="fxc:v1.0">
+                  <Name>Penalties for misuuse</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_use_to_pay_for" version="fxc:v1.0">
+                  <Name>Gives ability to purchase automatically using</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:payment_schedules" version="fxc:v1.0">
+                  <Name>Specifices if subscription or single payment</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:reservation_condition" version="fxc:v1.0">
+                  <Name>Indicates need for reservation</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:distribution_channel_restriction" version="fxc:v1.0">
+                  <Name>Constrains availability for distribution by a channel</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:use_before" version="fxc:v1.0">
+                  <Name>Takes properties from group package</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:quota_applies" version="fxc:v1.0">
+                  <Name>Quota applies</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:promotion_applies" version="fxc:v1.0">
+                  <Name>Promotion applies</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:validity_chaining" version="fxc:v1.0">
+                  <Name>Quota applies</Name>
+                </TypeOfAccessRightAssignment>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <GeneralOrganisation id="fxc:DfT" version="fxc:v1.0">
+              <Name>Department for Transport</Name>
+              <ShortName>DfT</ShortName>
+              <OrganisationType>statutoryBody</OrganisationType>
+            </GeneralOrganisation>
+            <Operator id="uic:operator:1170" version="fxc:v1.0">
+              <PublicCode>ATOC</PublicCode>
+              <Name>Association of Train Operating Companies Limited</Name>
+              <ShortName>UIC</ShortName>
+              <ValidityPeriod>
+                <FromDate>2001-01-01T00:00:00Z</FromDate>
+                <ToDate>2020-01-01T00:00:00Z</ToDate>
+              </ValidityPeriod>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-UKM"/>
+            </Operator>
+            <Operator id="uicStation_Management:0070" version="fxc:v1.0">
+              <PublicCode>NR</PublicCode>
+              <Name>Network Rail Limited</Name>
+              <ShortName>Network Rail</ShortName>
+              <ValidityPeriod>
+                <FromDate>2003-09-22T00:00:00Z</FromDate>
+                <ToDate>2020-01-01T00:00:00Z</ToDate>
+              </ValidityPeriod>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-UKM"/>
+            </Operator>
+          </organisations>
+          <groupsOfEntities>
+            <Layer id="fxc:fare_network+fare_products+fare_prices" version="fxc:v1.0">
+              <Name>Fares and fare prices</Name>
+            </Layer>
+            <Layer id="fxc:fare_network" version="fxc:v1.0">
+              <Name>Fares networks</Name>
+            </Layer>
+            <Layer id="fxc:fare_products" version="fxc:v1.0">
+              <Name>Fares ad fare prices</Name>
+            </Layer>
+            <Layer id="fxc:fare_prices" version="fxc:v1.0">
+              <Name>Fares and fare prices</Name>
+            </Layer>
+          </groupsOfEntities>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

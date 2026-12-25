@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2022-01-17T09:30:46Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2022-12-17T09:30:47Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <Description>UIC Location data example</Description>
+  <dataObjects>
+    <ResourceFrame id="TSDUPD-example_UIC- Operators)" version="1">
+      <Name>Operators referenced in this data set.  NOte this could be dropped an external references used</Name>
+      <codespaces>
+        <Codespace id="uic_cs">
+          <Xmlns>uic</Xmlns>
+          <XmlnsUrl>http://www.uic.org/</XmlnsUrl>
+          <Description>UIC data</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="uic_cs"/>
+      </FrameDefaults>
+      <dataSources>
+        <DataSource id="uic:1183" version="any"/>
+      </dataSources>
+      <organisations>
+        <Operator id="uic:0064" version="any"/>
+        <Operator id="uic:0083" version="any"/>
+        <Operator id="uic:0086" version="any"/>
+        <Operator id="uic:1180" version="any"/>
+        <Operator id="uic:1187" version="any"/>
+      </organisations>
+    </ResourceFrame>
+    <CompositeFrame id="TSDUPD-example_MILANO" version="1">
+      <Description>Ezample od encoding TSDUPD Milano example data set into NeTEx.</Description>
+      <codespaces>
+        <Codespace id="op3_cs">
+          <Xmlns>op3</Xmlns>
+          <XmlnsUrl>http://www.operator.it/</XmlnsUrl>
+          <Description>Operator data</Description>
+        </Codespace>
+        <CodespaceRef ref="uic_cs"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op3_cs"/>
+      </FrameDefaults>
+      <frames>
+        <SiteFrame id="TSDUPD-example_MILANO" version="any">
+          <topographicPlaces>
+            <TopographicPlace id="Milano" version="any">
+              <Descriptor>
+                <Name lang="it">Milano</Name>
+              </Descriptor>
+              <CountryRef ref="it"/>
+            </TopographicPlace>
+          </topographicPlaces>
+          <stopPlaces>
+            <StopPlace id="uic:008301700" version="any">
+              <ValidBetween>
+                <FromDate>2021-08-06T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>MILANO CENTRALE MILANO</Name>
+              <ShortName>MILANO CENTRALE</ShortName>
+              <Centroid>
+                <Location>
+                  <Longitude>45.2911</Longitude>
+                  <Latitude>9.1215</Latitude>
+                </Location>
+              </Centroid>
+              <AccessibilityAssessment id="uic:008301700" version="any">
+                <MobilityImpairedAccess>true</MobilityImpairedAccess>
+                <limitations>
+                  <AccessibilityLimitation id="uic:008301700" version="any">
+                    <WheelchairAccess>true</WheelchairAccess>
+                  </AccessibilityLimitation>
+                </limitations>
+              </AccessibilityAssessment>
+              <alternativeNames>
+                <AlternativeName id="uic:008301700@de" version="any">
+                  <Lang>de</Lang>
+                  <NameType>translation</NameType>
+                  <Name lang="de">Mailand Hauptbahnhof</Name>
+                </AlternativeName>
+                <AlternativeName id="uic:008301700@es" version="any">
+                  <Lang>es</Lang>
+                  <NameType>translation</NameType>
+                  <Name lang="es">Milan Estacion Central</Name>
+                </AlternativeName>
+                <AlternativeName id="uic:008301700@fr" version="any">
+                  <Lang>fr</Lang>
+                  <NameType>translation</NameType>
+                  <Name lang="fr">Milan Gare Centrale</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <facilities>
+                <SiteFacilitySet id="uic:008301700" version="any">
+                  <TypeOfFacilityRef ref="F23" versionRef="EXTERNAL">F23  - Heavily disbaled </TypeOfFacilityRef>
+                  <MobilityFacilityList>suitableForHeaviliyDisabled suitableForWheelchairs</MobilityFacilityList>
+                </SiteFacilitySet>
+              </facilities>
+              <TopographicPlaceRef version="any" ref="Milano"/>
+              <Locale>
+                <TimeZoneOffset>-1</TimeZoneOffset>
+                <TimeZone>CET</TimeZone>
+              </Locale>
+              <OperatorRef version="any" ref="uic:0083"/>
+              <TransportMode>rail</TransportMode>
+              <tariffZones>
+                <TariffZoneRef ref="008300111" versionRef="EXTERNAL"/>
+              </tariffZones>
+              <StopPlaceType>railStation</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="uic:008301699" changed="2022-11-17T08:07:00Z" version="any">
+              <ValidBetween>
+                <FromDate>1987-12-31T00:00:00</FromDate>
+                <ToDate>2008-12-01T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>MILANO CENTRALE (TR. NORD MILANO)</Name>
+              <ShortName>MILANO NORD </ShortName>
+              <Centroid>
+                <Location>
+                  <Longitude>45.2911</Longitude>
+                  <Latitude>9.1215</Latitude>
+                </Location>
+              </Centroid>
+              <Locale>
+                <TimeZoneOffset>-1</TimeZoneOffset>
+                <TimeZone>CET</TimeZone>
+              </Locale>
+              <OperatorRef version="any" ref="uic:0083"/>
+              <TransportMode>rail</TransportMode>
+              <tariffZones>
+                <TariffZoneRef ref="008300111" versionRef="EXTERNAL"/>
+              </tariffZones>
+              <StopPlaceType>railStation</StopPlaceType>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="TSDUPD-example_MILANO" version="any">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:008301700" version="any">
+              <ValidBetween>
+                <FromDate>2021-08-06T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <alternativeTexts>
+                <AlternativeText id="uic:008301700" version="any" attributeName="Name" useForLanguage="de" order="1">
+                  <Text lang="de">Mailand Hauptbahnhof</Text>
+                </AlternativeText>
+                <AlternativeText id="uic:008301700" version="any" attributeName="Name" useForLanguage="es" order="1">
+                  <Text lang="es">Milan Estacion Central</Text>
+                </AlternativeText>
+                <AlternativeText id="uic:008301700" version="any" attributeName="Name" useForLanguage="fr" order="1">
+                  <Text lang="fr">Milan Gare Centrale</Text>
+                </AlternativeText>
+              </alternativeTexts>
+              <Name lang="it">Milano Centrale</Name>
+              <Location>
+                <Longitude>45.2911</Longitude>
+                <Latitude>9.1215</Latitude>
+              </Location>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <ShortName>Milano</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+              <AtCentre>true</AtCentre>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008301699" version="any">
+              <ValidBetween>
+                <FromDate>1987-12-31T00:00:00</FromDate>
+                <ToDate>2008-12-01T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="it">MILANO CENTRALE (TR. NORD MILANO)</Name>
+              <Location>
+                <Longitude>45.2911</Longitude>
+                <Latitude>9.1215</Latitude>
+              </Location>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <ShortName>Milano</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008301631" version="any">
+              <Name lang="it">MILANO PORTA GENOVA</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008301645" version="any">
+              <Name lang="it">MILANO P.GARIBALI</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008301647" version="any">
+              <Name lang="it">MILANO P.GARIBALI PASSENTE</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008301649" version="any">
+              <Name lang="it">MILANO PORTA VENEZIA</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008301701" version="any">
+              <Name lang="it">MILANO LAMBrATE</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008301820" version="any">
+              <Name lang="it">MILANO ROGOREDO</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:00839902" version="any">
+              <Name lang="it">MILANO CITY</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008300111"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <connections>
+            <SiteConnection id="uic:008301700" version="any">
+              <ValidBetween>
+                <FromDate>2016-05-26T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>Default Transfer time</Name>
+              <TransferDuration>
+                <DefaultDuration>PT15M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+            </SiteConnection>
+            <SiteConnection id="uic:008301699" version="any">
+              <ValidBetween>
+                <FromDate>2016-05-26T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name>Default Transfer time</Name>
+              <TransferDuration>
+                <DefaultDuration>PT10M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+            </SiteConnection>
+            <Connection id="008301700+008301631" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2021-11-17T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <ValidBetween/>
+              <TransferDuration>
+                <DefaultDuration>PT30M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008301700"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef ref="uic:008301631" versionRef="EXTERNAL">Milanao Porta Genova</ScheduledStopPointRef>
+              </To>
+            </Connection>
+            <Connection id="008301700+008301645" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2021-11-17T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <TransferDuration>
+                <DefaultDuration>PT15M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008301700"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef ref="uic:008301645" versionRef="EXTERNAL">MILANO P GARIBALDI</ScheduledStopPointRef>
+              </To>
+            </Connection>
+            <Connection id="008301700+008301647" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2021-11-17T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <TransferDuration>
+                <DefaultDuration>PT15M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008301700">MILANO P Venezia</ScheduledStopPointRef>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef ref="uic:008301647" versionRef="EXTERNAL"/>
+              </To>
+            </Connection>
+            <Connection id="008301700+008301649" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2021-11-17T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <TransferDuration>
+                <DefaultDuration>PT15M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008301700"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef ref="uic:008301649" versionRef="EXTERNAL">MILANO PORTE VENXIANO</ScheduledStopPointRef>
+              </To>
+            </Connection>
+            <Connection id="008301700+008301701" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2021-11-17T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <TransferDuration>
+                <DefaultDuration>PT20M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008301700"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef ref="uic:008301701" versionRef="EXTERNAL">MILANO LAMBRATE</ScheduledStopPointRef>
+              </To>
+            </Connection>
+            <Connection id="008301700+008301820" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2021-11-17T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <TransferDuration>
+                <DefaultDuration>PT20M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008301700"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef ref="uic:008301820" versionRef="EXTERNAL">MILANO ROGOREDO</ScheduledStopPointRef>
+              </To>
+            </Connection>
+            <Connection id="008301700+008399002" dataSourceRef="uic:1183" version="any">
+              <ValidBetween>
+                <FromDate>2013-12-02T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <TransferDuration>
+                <DefaultDuration>PT15M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef version="any" ref="uic:008301700"/>
+              </From>
+              <To>
+                <TransportMode>rail</TransportMode>
+                <ScheduledStopPointRef ref="uic:008399002" versionRef="EXTERNAL">MILANO CITY</ScheduledStopPointRef>
+              </To>
+            </Connection>
+            <SiteConnection id="008301700@0083+0064" dataSourceRef="uic:1183" changed="2021-11-17T08:07:00" version="any">
+              <Name>Default Transfer time BETWEEN OPERATORS</Name>
+              <TransferDuration>
+                <DefaultDuration>PT11M</DefaultDuration>
+              </TransferDuration>
+              <BothWays>true</BothWays>
+              <From>
+                <OperatorRef version="any" ref="uic:0083"/>
+              </From>
+              <To>
+                <OperatorRef version="any" ref="uic:0064"/>
+              </To>
+            </SiteConnection>
+          </connections>
+          <tariffZones>
+            <TariffZone id="uic:008300111" version="any" responsibilitySetRef="0083">
+              <Name>Milano Centrale</Name>
+            </TariffZone>
+          </tariffZones>
+          <stopAssignments>
+            <PassengerStopAssignment id="uic:008301700" version="any" order="1">
+              <Name>Milano Centrale</Name>
+              <Description>Assign timetable Station to Physical station. </Description>
+              <ScheduledStopPointRef version="any" ref="uic:008301700"/>
+              <StopPlaceRef version="any" ref="uic:008301700"/>
+            </PassengerStopAssignment>
+          </stopAssignments>
+        </ServiceFrame>
+        <TimetableFrame id="TSDUPD-example_MILANO" version="any">
+          <vehicleJourneys>
+            <VehicleJourney id="X295" version="any">
+              <TypeOfProductCategoryRef ref="84" versionRef="EXTERNAL">Regional Train</TypeOfProductCategoryRef>
+            </VehicleJourney>
+          </vehicleJourneys>
+          <journeyInterchanges>
+            <ServiceJourneyInterchange id="008600683@1186+1186" version="any">
+              <StandardTransferTime>PT4M</StandardTransferTime>
+              <FromJourneyRef ref="1186" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="1186" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@1186+X284" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef ref="1186" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="X284" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@1186+X295" version="any">
+              <StandardTransferTime>PT4M</StandardTransferTime>
+              <FromJourneyRef ref="1186" versionRef="EXTERNAL"/>
+              <ToJourneyRef version="any" ref="X295"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@1186+X298" version="any">
+              <StandardTransferTime>PT6M</StandardTransferTime>
+              <FromJourneyRef ref="1186" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="X298" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X284+1186" version="any">
+              <StandardTransferTime>PT4M</StandardTransferTime>
+              <FromJourneyRef ref="X284" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="1186" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X284+X284" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef ref="X284" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="X284" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X284+X295" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef ref="X284" versionRef="EXTERNAL"/>
+              <ToJourneyRef version="any" ref="X295"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X295+1186" version="any">
+              <StandardTransferTime>PT6M</StandardTransferTime>
+              <FromJourneyRef version="any" ref="X295"/>
+              <ToJourneyRef ref="1186" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X295+X284" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef version="any" ref="X295"/>
+              <ToJourneyRef ref="X284" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X295+X295" version="any">
+              <StandardTransferTime>PT4M</StandardTransferTime>
+              <FromJourneyRef version="any" ref="X295"/>
+              <ToJourneyRef version="any" ref="X295"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X295+X298" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef version="any" ref="X295"/>
+              <ToJourneyRef ref="X298" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X298+X284" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef ref="X298" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="X284" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X298+X295" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef ref="X298" versionRef="EXTERNAL"/>
+              <ToJourneyRef version="any" ref="X295"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008600683@X298+X298" version="any">
+              <StandardTransferTime>PT2M</StandardTransferTime>
+              <FromJourneyRef ref="X298" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="X298" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="008301700@0083+0064" version="any">
+              <StandardTransferTime>PT11M</StandardTransferTime>
+              <FromJourneyRef ref="0083" versionRef="EXTERNAL"/>
+              <ToJourneyRef ref="0064" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+          </journeyInterchanges>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

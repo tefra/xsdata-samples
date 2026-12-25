@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <Description>Example of GTFS stop data</Description>
+  <dataObjects>
+    <CompositeFrame id="mygtfsxm:DTA" version="1">
+      <codespaces>
+        <Codespace id="mygtfsxm">
+          <Xmlns>mygtfsxm</Xmlns>
+          <XmlnsUrl>http://www.demoagency.com/</XmlnsUrl>
+          <Description>Demo Agency</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mygtfsxm"/>
+        <DefaultCurrency>USD</DefaultCurrency>
+      </FrameDefaults>
+      <frames>
+        <ServiceFrame id="mygtfsxm:DTA" version="any">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="mygtfsxm:FUR_CREEK_RES" version="any">
+              <Name>Furnace Creek Resort (Demo)</Name>
+              <Location>
+                <Longitude>-117.133162</Longitude>
+                <Latitude>36.425288</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone01"/>
+              </tariffZones>
+              <PublicCode>121</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:BEATTY_AIRPORT" version="any">
+              <Name>Nye County Airport (Demo)</Name>
+              <Location>
+                <Longitude>-116.784582</Longitude>
+                <Latitude>36.868446</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone01"/>
+              </tariffZones>
+              <PublicCode>122</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:BULLFROG" version="any">
+              <Name>Bullfrog (Demo)</Name>
+              <Location>
+                <Longitude>-116.81797</Longitude>
+                <Latitude>36.88108</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone01"/>
+              </tariffZones>
+              <PublicCode>123</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:STAGECOACH" version="any">
+              <Name>Stagecoach Hotel &amp; Casino (Demo)</Name>
+              <Location>
+                <Longitude>-116.751677</Longitude>
+                <Latitude>36.915682</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone01"/>
+              </tariffZones>
+              <PublicCode>124</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:NADAV" version="any">
+              <Name>North Ave / D Ave N (Demo)</Name>
+              <Location>
+                <Longitude>-116.76821</Longitude>
+                <Latitude>36.914893</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone02"/>
+              </tariffZones>
+              <PublicCode>125</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:NANAA" version="any">
+              <Name>North Ave / N A Ave (Demo)</Name>
+              <Location>
+                <Longitude>-116.761472</Longitude>
+                <Latitude>36.914944</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone02"/>
+              </tariffZones>
+              <PublicCode>126</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:DADAN" version="any">
+              <Name>Doing Ave / D Ave N (Demo)</Name>
+              <Location>
+                <Longitude>-116.768242</Longitude>
+                <Latitude>36.909489</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone02"/>
+              </tariffZones>
+              <PublicCode>127</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:EMSI" version="any">
+              <Name>E Main St / S Irving St (Demo)</Name>
+              <Location>
+                <Longitude>-116.76218</Longitude>
+                <Latitude>36.905697</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone02"/>
+              </tariffZones>
+              <PublicCode>129</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:AMV" version="any">
+              <Name>Amargosa Valley (Demo)</Name>
+              <Location>
+                <Longitude>-116.40094</Longitude>
+                <Latitude>36.641496</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone02"/>
+              </tariffZones>
+              <PublicCode>131</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <tariffZones>
+            <TariffZone id="mygtfsxm:FareZone01" version="any">
+              <Name>Fare Zone 01</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:FUR_CREEK_RES"/>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:BEATTY_AIRPORT"/>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:BULLFROG"/>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:STAGECOACH"/>
+              </members>
+            </TariffZone>
+            <TariffZone id="mygtfsxm:FareZone02" version="any">
+              <Name>Fare Zone 02</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:NADAV"/>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:NANAA"/>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:DADAN"/>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:EMSI"/>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:AMV"/>
+              </members>
+            </TariffZone>
+          </tariffZones>
+        </ServiceFrame>
+        <SiteFrame id="mygtfsxm:DTA" version="any">
+          <stopPlaces>
+            <StopPlace id="mygtfsxm:FUR_CREEK_RES" version="any">
+              <Name>Furnace Creek Resort (Demo)</Name>
+              <Description>[Description goes here]</Description>
+              <Centroid>
+                <Location>
+                  <Longitude>-117.133162</Longitude>
+                  <Latitude>36.425288</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <PublicCode>121</PublicCode>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:BEATTY_AIRPORT" version="any">
+              <Name>Nye County Airport (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.784582</Longitude>
+                  <Latitude>36.868446</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <PublicCode>122</PublicCode>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:BULLFROG" version="any">
+              <Name>Bullfrog (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.81797</Longitude>
+                  <Latitude>36.88108</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <PublicCode>123</PublicCode>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:STAGECOACH" version="any">
+              <Name>Stagecoach Hotel &amp; Casino (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.751677</Longitude>
+                  <Latitude>36.915682</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <PublicCode>124</PublicCode>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:NADAV" version="any">
+              <Name>North Ave / D Ave N (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.76821</Longitude>
+                  <Latitude>36.914893</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <PublicCode>125</PublicCode>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:NANAA" version="any">
+              <Name>North Ave / N A Ave (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.761472</Longitude>
+                  <Latitude>36.914944</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <PublicCode>126</PublicCode>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:DADAN" version="any">
+              <Name>Doing Ave / D Ave N (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.768242</Longitude>
+                  <Latitude>36.909489</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <PublicCode>127</PublicCode>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:EMSI" version="any">
+              <Name>E Main St / S Irving St (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.76218</Longitude>
+                  <Latitude>36.905697</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <PublicCode>129</PublicCode>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:AMV" version="any">
+              <Name>Amargosa Valley (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.40094</Longitude>
+                  <Latitude>36.641496</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <PublicCode>131</PublicCode>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ResourceFrame id="gtfs:GTFS" version="gtfs:1.5">
+          <Name>GTFS Built in values</Name>
+          <typesOfValue>
+            <ValueSet id="gtfs:GTFS" version="gtfs:1.5" classOfValues="TypeOfPlace">
+              <Name>GTFS Built in Stop Types:  Stop@location_type</Name>
+              <values>
+                <TypeOfPlace id="gtfs:0" version="gtfs:1.5">
+                  <Name>GTFS Stop Type  for use on StopPlace</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="gtfs:1" version="gtfs:1.5">
+                  <Name>GTFS Station Type for use on StopPlace</Name>
+                </TypeOfPlace>
+                <TypeOfPoint id="gtfs:0" version="gtfs:1.5">
+                  <Name>GTFS Stop Type for use on Scheduled Stop Point</Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="gtfs:1" version="gtfs:1.5">
+                  <Name>GTFS Station Type for use on Scheduled Stop Point </Name>
+                </TypeOfPoint>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

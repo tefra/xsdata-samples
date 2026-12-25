@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2019-12-17T09:30:46Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2019-12-17T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+    <Description>Request for CWW Lie 86</Description>
+    <topics>
+      <NetworkFrameTopic>
+        <selectionValidityConditions>
+          <AvailabilityCondition id="r1" version="any">
+            <FromDate>2020-01-01T00:00:00Z</FromDate>
+          </AvailabilityCondition>
+        </selectionValidityConditions>
+        <TypeOfFrameRef ref="eix:EI:NTA:TypeOfFrame_EI_PI_NETWORK_OFFER:EIRE_NP"/>
+        <NetworkFilterByValue>
+          <places>
+            <TopographicPlaceRef ref="ei"/>
+          </places>
+        </NetworkFilterByValue>
+      </NetworkFrameTopic>
+    </topics>
+    <RequestPolicy>
+      <RequestDetail>AllWithXref</RequestDetail>
+    </RequestPolicy>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <dataObjects>
+    <CompositeFrame id="epd:NTA:LUAS_CompositeFrame_EI_PI_LINE_OFFER:LUAS:op" dataSourceRef="op:Transdev" version="1" responsibilitySetRef="op:Operator_timetable_data">
+      <ValidBetween>
+        <FromDate>2019-01-01T00:00:00Z</FromDate>
+      </ValidBetween>
+      <Name>Sample extract of an Irish  Operator  data encoded  in NeTEx</Name>
+      <TypeOfFrameRef ref="eix:EI:NTA:TypeOfFrame_EI_PI_LINE_OFFER:EIRE_NP" versionRef="eix:v1.0"/>
+      <codespaces>
+        <CodespaceRef ref="op_data"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op_data"/>
+        <DefaultDataSourceRef version="op:1.0" ref="op:Transdev"/>
+        <DefaultResponsibilitySetRef version="op:1.0" ref="op:Operator_timetable_data"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="epd:NTA:LUAS_CompositeFrame_EI_PI_COMMON:LUAS:op" version="op:1.0">
+          <TypeOfFrameRef ref="fxc:EI:NTA:TypeOfFrame_EI_PI_COMMON:EIRE_NP" versionRef="fxc:v1.0"/>
+          <codespaces>
+            <Codespace id="op_data">
+              <Xmlns>stg</Xmlns>
+              <XmlnsUrl>http:///www.transdevireland.ie/timetable</XmlnsUrl>
+              <Description>Stage coach TXC  data </Description>
+            </Codespace>
+          </codespaces>
+          <dataSources>
+            <DataSource id="op:Transdev" version="op:1.0">
+              <Email>data@http://www.transdevireland.ie/</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="op:Operator_timetable_data" version="op:1.0">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="op:Operator_stop_data" version="op:1.04">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>other</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="any" ref="noc:01"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <organisations>
+            <Operator id="noc:01" changed="2015-08-13T10:17:00" version="any">
+              <Name>Bus Éireann</Name>
+              <ShortName>BE</ShortName>
+              <LegalName>Bus Éireann</LegalName>
+              <TradingName>BE</TradingName>
+              <ContactDetails>
+                <Email>info@luas.ie</Email>
+                <Phone>1850 300 604</Phone>
+              </ContactDetails>
+              <Address id="noc:TII" version="2">
+                <AddressLine1>Connex / Luas Depot</AddressLine1>
+                <Street>Railway Terrace</Street>
+                <Town>Broadstone</Town>
+                <Suburb>Red Cow</Suburb>
+                <PostCode> D22 C5P3</PostCode>
+                <PostalRegion>Dublin 7</PostalRegion>
+                <Province>Dublin</Province>
+              </Address>
+              <PrimaryMode>tram</PrimaryMode>
+              <CustomerServiceContactDetails>
+                <Email>info@luas.ie</Email>
+                <Phone>1850 300 604</Phone>
+              </CustomerServiceContactDetails>
+            </Operator>
+          </organisations>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

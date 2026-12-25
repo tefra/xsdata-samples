@@ -1,0 +1,2550 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2022-02-15T09:30:46Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2022-02-15T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <dataObjects>
+    <CompositeFrame id="SKDUPD_example_1_Classic_train" version="any">
+      <Name>Example of encoding Simple SKDUPD Classic Train example in NeTEx</Name>
+      <codespaces>
+        <Codespace id="op_cs">
+          <Xmlns>op</Xmlns>
+          <XmlnsUrl>http://www.operator.fi/</XmlnsUrl>
+          <Description>Operator's data</Description>
+        </Codespace>
+        <Codespace id="uic_cs">
+          <Xmlns>uic</Xmlns>
+          <XmlnsUrl>http://www.uic.org/</XmlnsUrl>
+          <Description>UIC data</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op_cs"/>
+      </FrameDefaults>
+      <frames>
+        <ServiceCalendarFrame id="uic:SKDUPD_example_2_Classic_train" version="any">
+          <operatingPeriods>
+            <UicOperatingPeriod id="uic:SKDUPD_example_2_Classic_train_1" version="any">
+              <FromDate>2022-03-28T00:00:00</FromDate>
+              <ToDate>2022-06-18T23:59:59</ToDate>
+              <ValidDayBits>11111101111110111111011111101111110111111011111101111110111111011111101111110111111</ValidDayBits>
+            </UicOperatingPeriod>
+          </operatingPeriods>
+        </ServiceCalendarFrame>
+        <ServiceFrame id="uic:SKDUPD_example_1_Classic_train" version="any">
+          <Name>Location / Station SKDUPD_Classic Train example in NeTex. Declaration of stops </Name>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:001002326" version="any">
+              <Name lang="fi">Helsinki</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fi"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:001000010" version="any">
+              <Name lang="fi">Pasil</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fi"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:001000018" version="any">
+              <Name lang="fi">Tikkurila</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fi"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:001000100" version="any">
+              <Name lang="fi">Lahti</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fi"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:001000480" version="any">
+              <Name lang="fi">Kouvola</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fi"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:001000495" version="any">
+              <Name lang="fi">Lapeenranta</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fi"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:001000499" version="any">
+              <Name lang="fi">Joutseno</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fi"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:001000603" version="any">
+              <Name lang="fi">Station Imatra</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fi"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:001000507" version="any">
+              <Name lang="fi">Simpele</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fi"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:001000510" version="any">
+              <Name lang="fi">Parikkala</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fi"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:001000966" version="any">
+              <Name lang="fi">Kehsalahti</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fi"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:001000453" version="any">
+              <Name lang="fi">Kitee</Name>
+              <StopType>railStation</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:001000460" version="any">
+              <Name lang="fi">Joensu</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fi"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+        </ServiceFrame>
+        <TimetableFrame id="SKDUPD_example_1_Classic_train" version="any">
+          <Name>Uic Example of a very simple train timetable</Name>
+          <VehicleModes>rail</VehicleModes>
+          <vehicleJourneys>
+            <ServiceJourney id="1" dataSourceRef="uic:0060" changed="2022-01-26T09:51:00" version="any">
+              <Name>Classic Train</Name>
+              <TransportMode>rail</TransportMode>
+              <TransportSubmode>
+                <RailSubmode>longDistance</RailSubmode>
+              </TransportSubmode>
+              <TypeOfProductCategoryRef ref="63" versionRef="EXTERNAL">Intercity</TypeOfProductCategoryRef>
+              <TypeOfServiceRef ref="9" versionRef="EXTERNAL">Intercity</TypeOfServiceRef>
+              <DepartureTime>06:57:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="uic:SKDUPD_example_2_Classic_train_1"/>
+              </dayTypes>
+              <OperatorRef ref="uic:0010" versionRef="EXTERNAL">VR</OperatorRef>
+              <trainNumbers>
+                <TrainNumberRef version="any" ref="1"/>
+              </trainNumbers>
+              <parts>
+                <JourneyPart id="1@001002326+001000460-1" version="any">
+                  <ParentJourneyRef version="any" ref="1"/>
+                  <MainPartRef version="any" ref="1@001002326+001000460-1"/>
+                  <FromStopPointRef version="any" ref="uic:001002326"/>
+                  <ToStopPointRef version="any" ref="uic:001000460"/>
+                  <StartTime>06:57:00</StartTime>
+                  <EndTime>11:41:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="facilities" versionRef="EXTERNAL"/>
+                  <facilities>
+                    <ServiceFacilitySet id="1@63" version="any">
+                      <TypeOfFacilityRef ref="63" versionRef="EXTERNAL"/>
+                      <accommodations>
+                        <Accommodation id="1@63" version="any">
+                          <FareClass>secondClass</FareClass>
+                          <AccommodationFacility>couchette</AccommodationFacility>
+                          <CouchetteFacility>C4</CouchetteFacility>
+                        </Accommodation>
+                      </accommodations>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="1@S11" version="any">
+                      <TypeOfFacilityRef ref="S11" versionRef="EXTERNAL"/>
+                      <accommodations>
+                        <Accommodation id="1@S11" version="any">
+                          <FareClass>firstClass</FareClass>
+                          <AccommodationFacility>singleSleeper</AccommodationFacility>
+                        </Accommodation>
+                      </accommodations>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="1@S27" version="any">
+                      <TypeOfFacilityRef ref="S27" versionRef="EXTERNAL"/>
+                      <AssistanceFacilityList>wheelchairAssistance</AssistanceFacilityList>
+                      <MobilityFacilityList>onboardAssistance</MobilityFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="1@F4" version="any">
+                      <TypeOfFacilityRef ref="F4" versionRef="EXTERNAL"/>
+                      <FareClasses>firstClass</FareClasses>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="1@F48" version="any">
+                      <TypeOfFacilityRef ref="F48" versionRef="EXTERNAL"/>
+                      <AccommodationFacilityList>familyCarriage</AccommodationFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="1@F5" version="any">
+                      <TypeOfFacilityRef ref="F5" versionRef="EXTERNAL"/>
+                      <FareClasses>secondClass</FareClasses>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="1@F9" version="any">
+                      <TypeOfFacilityRef ref="F9" versionRef="EXTERNAL"/>
+                      <CateringFacilityList>restaurant</CateringFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="1@R13" version="any">
+                      <TypeOfFacilityRef ref="R13" versionRef="EXTERNAL"/>
+                      <ServiceReservationFacilityList>reservationsCompulsory</ServiceReservationFacilityList>
+                    </ServiceFacilitySet>
+                  </facilities>
+                </JourneyPart>
+              </parts>
+              <calls>
+                <Call id="1-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:001002326">Helsinki</ScheduledStopPointRef>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:57:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="1-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:001000010">Pasil</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>07:02:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>07:03:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="1-3" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:001000018">Tikkurila</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>07:12:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>07:14:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="1-4" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:001000100">Lahti</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>07:49:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>07:51:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="1-5" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:001000480">Kouvola</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>08:19:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>08:23:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="1-6" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:001000495">Lapeenranta</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>09:07:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>09:09:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="1-7" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:001000499">Joutseno</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>09:24:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>09:25:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="1-8" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:001000603">Imatra</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>09:37:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>09:40:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="1-9" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:001000507">Simpele</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>10:06:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>10:07:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="1-10" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:001000510">Parikkala</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>10:20:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>10:22:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="1-11" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:001000966">Kehsalahti</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>10:44:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>10:45:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="1-12" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:001000453">Kitee</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>11:03:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>11:04:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="1-13" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:001000460">Joensu</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>11:41:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+              <facilities>
+                <ServiceFacilitySet id="1@reservation" version="any">
+                  <TypeOfFacilityRef ref="R13" versionRef="EXTERNAL"/>
+                  <ServiceReservationFacilityList>noReservationsPossible</ServiceReservationFacilityList>
+                  <UicProductCharacteristicList>allInclusivePrice</UicProductCharacteristicList>
+                </ServiceFacilitySet>
+              </facilities>
+            </ServiceJourney>
+          </vehicleJourneys>
+          <trainNumbers>
+            <TrainNumber id="1" version="any">
+              <ForAdvertisement>13</ForAdvertisement>
+              <ForProduction>1</ForProduction>
+            </TrainNumber>
+          </trainNumbers>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="SKDUPD_example_2_Coach_Group" version="any">
+      <Name>Example of encoding Simple SKDUPD Coach Group example in NeTEx</Name>
+      <codespaces>
+        <Codespace id="op2_cs">
+          <Xmlns>op2</Xmlns>
+          <XmlnsUrl>http://www.operator.cz/</XmlnsUrl>
+          <Description>Operator's data</Description>
+        </Codespace>
+        <CodespaceRef ref="uic_cs"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op2_cs"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="RF1" version="any">
+          <dataSources>
+            <DataSource id="uic:0060" version="any"/>
+          </dataSources>
+        </ResourceFrame>
+        <ServiceCalendarFrame id="uic:SKDUPD_example_2_Classic_train_2" version="any">
+          <operatingPeriods>
+            <UicOperatingPeriod id="e1:2" version="any">
+              <FromDate>2022-01-23T00:00:00</FromDate>
+              <ToDate>2022-01-25T23:59:59</ToDate>
+              <ValidDayBits>11100000000000000000000000000000000111</ValidDayBits>
+            </UicOperatingPeriod>
+            <UicOperatingPeriod id="e2:2" version="any">
+              <FromDate>2022-01-23T00:00:00</FromDate>
+              <ToDate>2022-01-25T23:59:59</ToDate>
+              <ValidDayBits>11100000000000000000000000000000000111</ValidDayBits>
+            </UicOperatingPeriod>
+            <UicOperatingPeriod id="e2:2a" version="any">
+              <FromDate>2022-01-23T00:00:00</FromDate>
+              <ToDate>2022-01-25T23:59:59</ToDate>
+              <ValidDayBits>11100000000000000000000000000000000111</ValidDayBits>
+            </UicOperatingPeriod>
+            <UicOperatingPeriod id="e2:2b" version="any">
+              <FromDate>2022-01-23T00:00:00</FromDate>
+              <ToDate>2022-01-25T23:59:59</ToDate>
+              <ValidDayBits>11100000000000000000000000000000000111</ValidDayBits>
+            </UicOperatingPeriod>
+            <UicOperatingPeriod id="e2:2c" version="any">
+              <FromDate>2022-01-23T00:00:00</FromDate>
+              <ToDate>2022-01-25T23:59:59</ToDate>
+              <ValidDayBits>11100000000000000000000000000000000111</ValidDayBits>
+            </UicOperatingPeriod>
+          </operatingPeriods>
+        </ServiceCalendarFrame>
+        <ServiceFrame id="SKDUPD_2_example_Coach_Group" version="any">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:005103865" version="any">
+              <Name lang="pl">Warszawa Wschodnia</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="pl"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005434124" version="any">
+              <Name lang="cz">Bohumin</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005433425" version="any">
+              <Name lang="cz">Breclaw</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005510033" version="any">
+              <Name lang="hu">Budapest-Nuygati</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+        </ServiceFrame>
+        <ResourceFrame id="SKDUPD_2_example_Coach_Group" version="any">
+          <Name>Physical make up of train</Name>
+          <vehicleTypes>
+            <CompoundTrain id="41" version="any">
+              <components>
+                <TrainInCompoundTrain id="41-1" version="any">
+                  <PoweredTrain id="41" version="any">
+                    <Name>Engine</Name>
+                    <SelfPropelled>true</SelfPropelled>
+                    <TransportMode>intercityRail</TransportMode>
+                    <components>
+                      <TrainComponent id="41-1" version="any">
+                        <TractiveElementTypeRef ref="engine26" versionRef="EXTERNAL"/>
+                      </TrainComponent>
+                    </components>
+                  </PoweredTrain>
+                </TrainInCompoundTrain>
+                <TrainInCompoundTrain id="41@C-407-1" version="any">
+                  <UnpoweredTrain id="C-407" version="any">
+                    <Name>Coach Group C-407</Name>
+                    <SelfPropelled>false</SelfPropelled>
+                    <components>
+                      <TrainComponent id="C-407-1" version="any">
+                        <Label>C-407 Coach 1</Label>
+                        <TrailingElementTypeRef ref="waggon756" versionRef="EXTERNAL"/>
+                      </TrainComponent>
+                      <TrainComponent id="C-407-2" version="any">
+                        <Label>C-407 Coach 2</Label>
+                        <TrailingElementTypeRef ref="waggon1234" versionRef="EXTERNAL"/>
+                      </TrainComponent>
+                      <TrainComponent id="C-407-3" version="any">
+                        <Label>C-407 Coach 3</Label>
+                        <TrailingElementTypeRef ref="waggon12564" versionRef="EXTERNAL"/>
+                      </TrainComponent>
+                    </components>
+                  </UnpoweredTrain>
+                </TrainInCompoundTrain>
+                <TrainInCompoundTrain id="41@C-457-2" version="any">
+                  <UnpoweredTrain id="C-457" version="any">
+                    <Name>Coach Group C-407</Name>
+                    <SelfPropelled>false</SelfPropelled>
+                    <components>
+                      <TrainComponent id="C-457-1" version="any">
+                        <Label>C-457 Coach 1</Label>
+                        <TrailingElementTypeRef ref="waggon2245" versionRef="EXTERNAL"/>
+                      </TrainComponent>
+                      <TrainComponent id="C-457-2" version="any">
+                        <Label>C-457 Coach 2</Label>
+                        <TrailingElementTypeRef ref="waggon888" versionRef="EXTERNAL"/>
+                      </TrainComponent>
+                    </components>
+                  </UnpoweredTrain>
+                </TrainInCompoundTrain>
+                <TrainInCompoundTrain id="41@C-477-3" version="any">
+                  <UnpoweredTrain id="C-477" version="any">
+                    <Name>Coach Group C-407</Name>
+                    <SelfPropelled>false</SelfPropelled>
+                    <components>
+                      <TrainComponent id="C-477-1" version="any">
+                        <Label>C-477 Coach 1</Label>
+                        <TrailingElementTypeRef ref="waggon233" versionRef="EXTERNAL"/>
+                      </TrainComponent>
+                      <TrainComponent id="C-477-2" version="any">
+                        <Label>C-477 Coach 2</Label>
+                        <TrailingElementTypeRef ref="waggon817" versionRef="EXTERNAL"/>
+                      </TrainComponent>
+                    </components>
+                  </UnpoweredTrain>
+                </TrainInCompoundTrain>
+              </components>
+            </CompoundTrain>
+          </vehicleTypes>
+        </ResourceFrame>
+        <TimetableFrame id="SKDUPD_example_2a_Coach_Group_(AsJourneyParts)" version="any">
+          <Description>This representation represents the journey as seen by the passenger 
+			               A single journey with three parts, each with a different Coach train number to  </Description>
+          <VehicleModes>rail</VehicleModes>
+          <vehicleJourneys>
+            <ServiceJourney id="e1:2" dataSourceRef="uic:0060" changed="2022-01-26T09:51:00" version="any">
+              <Name>Connecting to</Name>
+              <TransportMode>rail</TransportMode>
+              <TransportSubmode>
+                <RailSubmode>longDistance</RailSubmode>
+              </TransportSubmode>
+              <TypeOfProductCategoryRef ref="63" versionRef="EXTERNAL">Intercity</TypeOfProductCategoryRef>
+              <TypeOfServiceRef ref="31" versionRef="EXTERNAL">Coach Group</TypeOfServiceRef>
+              <DepartureTime>06:57:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="e1:2"/>
+              </dayTypes>
+              <CompoundTrainRef version="any" ref="41"/>
+              <OperatorRef ref="uic:1154" versionRef="EXTERNAL">CD</OperatorRef>
+              <trainNumbers>
+                <TrainNumberRef version="any" ref="e1:2"/>
+              </trainNumbers>
+              <parts>
+                <JourneyPart id="e1:2@005103865+005433124-1" version="any">
+                  <ParentJourneyRef version="any" ref="e1:2"/>
+                  <MainPartRef version="any" ref="e1:2@005103865+005433124-1"/>
+                  <TrainNumberRef version="any" ref="e1:C-407"/>
+                  <FromStopPointRef version="any" ref="uic:005103865">Warsaw</FromStopPointRef>
+                  <ToStopPointRef version="any" ref="uic:005434124">Bohumin</ToStopPointRef>
+                  <StartTime>06:57:00</StartTime>
+                  <EndTime>11:41:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="join Split" versionRef="EXTERNAL"/>
+                </JourneyPart>
+                <JourneyPart id="e1:2@005433124+005433425-2" version="any">
+                  <ParentJourneyRef version="any" ref="e1:2"/>
+                  <MainPartRef version="any" ref="e1:2@005103865+005433124-1"/>
+                  <TrainNumberRef version="any" ref="e1:C-457"/>
+                  <FromStopPointRef version="any" ref="uic:005434124">Bohumin</FromStopPointRef>
+                  <ToStopPointRef version="any" ref="uic:005433425">Breclaw</ToStopPointRef>
+                  <StartTime>11:41:00</StartTime>
+                  <EndTime>15:00:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="join Split" versionRef="EXTERNAL"/>
+                </JourneyPart>
+                <JourneyPart id="e1:2@005433425+005510033-3" version="any">
+                  <ParentJourneyRef version="any" ref="e1:2"/>
+                  <MainPartRef version="any" ref="e1:2@005103865+005433124-1"/>
+                  <TrainNumberRef version="any" ref="e1:C-477"/>
+                  <FromStopPointRef version="any" ref="uic:005433425">Breclaw</FromStopPointRef>
+                  <ToStopPointRef version="any" ref="uic:005510033">Budapest-Nuygati</ToStopPointRef>
+                  <StartTime>15:00:00</StartTime>
+                  <EndTime>17:00:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="join Split" versionRef="EXTERNAL"/>
+                </JourneyPart>
+              </parts>
+              <calls>
+                <Call id="e1:2-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005103865">Warszawa Wschodnia</ScheduledStopPointRef>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                </Call>
+                <Call id="e1:2-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005434124">Bohumin</ScheduledStopPointRef>
+                </Call>
+                <Call id="e1:2-3" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005433425">Breclaw</ScheduledStopPointRef>
+                </Call>
+                <Call id="e1:2-4" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005510033">Budapest-Nuygati</ScheduledStopPointRef>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+          </vehicleJourneys>
+          <trainNumbers>
+            <TrainNumber id="e1:2" version="any">
+              <Description>Train 41  / Reservations 31</Description>
+              <ForAdvertisement>31</ForAdvertisement>
+              <ForProduction>41</ForProduction>
+            </TrainNumber>
+            <TrainNumber id="e1:C-407" version="any">
+              <Description>Coach group 407</Description>
+              <ForAdvertisement>C-407</ForAdvertisement>
+            </TrainNumber>
+            <TrainNumber id="e1:C-457" version="any">
+              <Description>Coach group 457</Description>
+              <ForAdvertisement>C-457</ForAdvertisement>
+            </TrainNumber>
+            <TrainNumber id="e1:C-477" version="any">
+              <Description>Coach group 477</Description>
+              <ForAdvertisement>C-477</ForAdvertisement>
+            </TrainNumber>
+          </trainNumbers>
+          <journeyInterchanges>
+            <ServiceJourneyInterchange id="2+407" version="any">
+              <StaySeated>true</StaySeated>
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FromPointRef version="any" ref="uic:008014008"/>
+              <ToPointRef version="any" ref="uic:008014008"/>
+              <ToVisitNumber>1</ToVisitNumber>
+              <FromJourneyRef version="any" ref="e1:2"/>
+              <ToJourneyRef ref="407" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="2+457" version="any">
+              <StaySeated>false</StaySeated>
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FromPointRef version="any" ref="uic:008015458"/>
+              <ToPointRef version="any" ref="uic:008015458"/>
+              <ToVisitNumber>1</ToVisitNumber>
+              <FromJourneyRef version="any" ref="e1:2"/>
+              <ToJourneyRef ref="457" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="2+477" version="any">
+              <StaySeated>false</StaySeated>
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FromPointRef version="any" ref="uic:008015458"/>
+              <ToPointRef version="any" ref="uic:008015458"/>
+              <ToVisitNumber>1</ToVisitNumber>
+              <FromJourneyRef version="any" ref="e1:2"/>
+              <ToJourneyRef ref="477" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+          </journeyInterchanges>
+        </TimetableFrame>
+        <TimetableFrame id="SKDUPD_example_2b_Coach_Group_(AsSeparateJourneys)" version="any">
+          <Description>This representation represents the journey as seen by the operational system  
+			               There are three different trains that are coupled together  as a single train, 
+			                representing the  splitting at off coaches at each stage</Description>
+          <VehicleModes>rail</VehicleModes>
+          <vehicleJourneys>
+            <ServiceJourney id="e2:2" dataSourceRef="uic:0060" changed="2022-01-26T09:51:00" version="any">
+              <Name>Connecting to</Name>
+              <TransportMode>rail</TransportMode>
+              <TransportSubmode>
+                <RailSubmode>longDistance</RailSubmode>
+              </TransportSubmode>
+              <TypeOfProductCategoryRef ref="63" versionRef="EXTERNAL">Intercity</TypeOfProductCategoryRef>
+              <TypeOfServiceRef ref="31" versionRef="EXTERNAL">Coach Group</TypeOfServiceRef>
+              <DepartureTime>06:57:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="e2:2"/>
+              </dayTypes>
+              <CompoundTrainRef version="any" ref="41"/>
+              <OperatorRef ref="uic:1154" versionRef="EXTERNAL">CD</OperatorRef>
+              <trainNumbers>
+                <TrainNumberRef version="any" ref="e2:2">Train 41</TrainNumberRef>
+              </trainNumbers>
+              <calls>
+                <Call id="e2:2-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005103865">Warszawa Wschodnia</ScheduledStopPointRef>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                </Call>
+                <Call id="e2:2-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005434124">Bohumin</ScheduledStopPointRef>
+                </Call>
+                <Call id="e2:2-3" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005433425">Breclaw</ScheduledStopPointRef>
+                </Call>
+                <Call id="e2:2-4" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005510033">Budapest-Nuygati</ScheduledStopPointRef>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="e2:2a" dataSourceRef="uic:0060" changed="2022-01-26T09:51:00" version="any">
+              <Name>Connecting to: Coaches C407  Warsaw  Bohumin </Name>
+              <TransportMode>rail</TransportMode>
+              <TransportSubmode>
+                <RailSubmode>longDistance</RailSubmode>
+              </TransportSubmode>
+              <TypeOfProductCategoryRef ref="63" versionRef="EXTERNAL">Intercity</TypeOfProductCategoryRef>
+              <TypeOfServiceRef ref="31" versionRef="EXTERNAL">Coach Group</TypeOfServiceRef>
+              <DepartureTime>06:57:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="e2:2a"/>
+              </dayTypes>
+              <OperatorRef ref="uic:1154" versionRef="EXTERNAL">CD</OperatorRef>
+              <trainNumbers>
+                <TrainNumberRef version="any" ref="e2:C-407"/>
+              </trainNumbers>
+              <parts>
+                <JourneyPart id="e2:2a@005103865+005433124-1" version="any">
+                  <ParentJourneyRef version="any" ref="e2:2a"/>
+                  <MainPartRef version="any" ref="e2:2a@005103865+005433124-1"/>
+                  <FromStopPointRef version="any" ref="uic:005103865">Warsaw</FromStopPointRef>
+                  <ToStopPointRef version="any" ref="uic:005434124">Bohumin</ToStopPointRef>
+                  <StartTime>06:57:00</StartTime>
+                  <EndTime>11:41:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="join Split" versionRef="EXTERNAL"/>
+                </JourneyPart>
+              </parts>
+            </ServiceJourney>
+            <ServiceJourney id="e2:2b" dataSourceRef="uic:0060" changed="2022-01-26T09:51:00" version="any">
+              <Name>Connecting to  Warsaw  Breclaw</Name>
+              <TransportMode>rail</TransportMode>
+              <TransportSubmode>
+                <RailSubmode>longDistance</RailSubmode>
+              </TransportSubmode>
+              <TypeOfProductCategoryRef ref="63" versionRef="EXTERNAL">Intercity</TypeOfProductCategoryRef>
+              <TypeOfServiceRef ref="31" versionRef="EXTERNAL">Coach Group</TypeOfServiceRef>
+              <DepartureTime>06:57:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="e2:2b"/>
+              </dayTypes>
+              <OperatorRef ref="uic:1154" versionRef="EXTERNAL">CD</OperatorRef>
+              <trainNumbers>
+                <TrainNumberRef version="any" ref="e2:C-457"/>
+              </trainNumbers>
+              <parts>
+                <JourneyPart id="e2:2b@005103865+005433124-2" version="any">
+                  <ParentJourneyRef version="any" ref="e2:2b"/>
+                  <MainPartRef version="any" ref="e2:2b@005103865+005433124-2"/>
+                  <FromStopPointRef version="any" ref="uic:005103865">Warsaw</FromStopPointRef>
+                  <ToStopPointRef version="any" ref="uic:005434124">Bohumin</ToStopPointRef>
+                  <StartTime>06:57:00</StartTime>
+                  <EndTime>11:41:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="join Split" versionRef="EXTERNAL"/>
+                </JourneyPart>
+                <JourneyPart id="e2:2b@005433124+005433425-2" version="any">
+                  <ParentJourneyRef version="any" ref="e2:2b"/>
+                  <MainPartRef version="any" ref="e2:2b@005103865+005433124-2"/>
+                  <FromStopPointRef version="any" ref="uic:005434124">Bohumin</FromStopPointRef>
+                  <ToStopPointRef version="any" ref="uic:005433425">Breclaw</ToStopPointRef>
+                  <StartTime>11:41:00</StartTime>
+                  <EndTime>15:00:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="join Split" versionRef="EXTERNAL"/>
+                </JourneyPart>
+              </parts>
+            </ServiceJourney>
+            <ServiceJourney id="e2:2c" dataSourceRef="uic:0060" changed="2022-01-26T09:51:00" version="any">
+              <Name>Connecting to: Warsaw   Budapest-Nuygati</Name>
+              <TransportMode>rail</TransportMode>
+              <TransportSubmode>
+                <RailSubmode>longDistance</RailSubmode>
+              </TransportSubmode>
+              <TypeOfProductCategoryRef ref="63" versionRef="EXTERNAL">Intercity</TypeOfProductCategoryRef>
+              <TypeOfServiceRef ref="31" versionRef="EXTERNAL">Coach Group</TypeOfServiceRef>
+              <DepartureTime>06:57:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="e2:2c"/>
+              </dayTypes>
+              <OperatorRef ref="uic:1154" versionRef="EXTERNAL">CD</OperatorRef>
+              <trainNumbers>
+                <TrainNumberRef version="any" ref="e2:C-477"/>
+              </trainNumbers>
+              <parts>
+                <JourneyPart id="e2:2c@005103865+005433124-3" version="any">
+                  <ParentJourneyRef version="any" ref="e2:2c"/>
+                  <MainPartRef version="any" ref="e2:2c@005103865+005433124-3"/>
+                  <FromStopPointRef version="any" ref="uic:005103865">Warsaw</FromStopPointRef>
+                  <ToStopPointRef version="any" ref="uic:005434124">Bohumin</ToStopPointRef>
+                  <StartTime>06:57:00</StartTime>
+                  <EndTime>11:41:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="join Split" versionRef="EXTERNAL"/>
+                </JourneyPart>
+                <JourneyPart id="e2:2c@005433124+005433425-3" version="any">
+                  <ParentJourneyRef version="any" ref="e2:2c"/>
+                  <MainPartRef version="any" ref="e2:2c@005103865+005433124-3"/>
+                  <FromStopPointRef version="any" ref="uic:005434124">Bohumin</FromStopPointRef>
+                  <ToStopPointRef version="any" ref="uic:005433425">Breclaw</ToStopPointRef>
+                  <StartTime>11:41:00</StartTime>
+                  <EndTime>15:00:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="join Split" versionRef="EXTERNAL"/>
+                </JourneyPart>
+                <JourneyPart id="e2:2c@005433425+005510033-3" version="any">
+                  <ParentJourneyRef version="any" ref="e2:2c"/>
+                  <MainPartRef version="any" ref="e2:2c@005103865+005433124-3"/>
+                  <FromStopPointRef version="any" ref="uic:005433425">Breclaw</FromStopPointRef>
+                  <ToStopPointRef version="any" ref="uic:005510033">Budapest-Nuygati</ToStopPointRef>
+                  <StartTime>15:00:00</StartTime>
+                  <EndTime>17:00:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="join Split" versionRef="EXTERNAL"/>
+                </JourneyPart>
+              </parts>
+            </ServiceJourney>
+          </vehicleJourneys>
+          <trainNumbers>
+            <TrainNumber id="e2:2" version="any">
+              <Description>Train 41</Description>
+              <ForAdvertisement>31</ForAdvertisement>
+              <ForProduction>41</ForProduction>
+            </TrainNumber>
+            <TrainNumber id="e2:C-407" version="any">
+              <Description>Coach group 407</Description>
+              <ForAdvertisement>C-407</ForAdvertisement>
+            </TrainNumber>
+            <TrainNumber id="e2:C-457" version="any">
+              <Description>Coach group 457</Description>
+              <ForAdvertisement>C-457</ForAdvertisement>
+            </TrainNumber>
+            <TrainNumber id="e2:C-477" version="any">
+              <Description>Coach group 477</Description>
+              <ForAdvertisement>C-477</ForAdvertisement>
+            </TrainNumber>
+          </trainNumbers>
+          <journeyPartCouples>
+            <JourneyPartCouple id="e2:005103865+005434124-1" version="any">
+              <Description>Warsaw -Bohumin</Description>
+              <StartTime>06:57:00</StartTime>
+              <EndTime>11:41:00</EndTime>
+              <FromStopPointRef version="any" ref="uic:005103865">Warsaw</FromStopPointRef>
+              <ToStopPointRef version="any" ref="uic:005434124">Bohumin</ToStopPointRef>
+              <MainPartRef version="any" ref="e2:2b@005103865+005433124-2"/>
+              <journeyParts>
+                <JourneyPartRef version="any" ref="e2:2a@005103865+005433124-1"/>
+                <JourneyPartRef version="any" ref="e2:2b@005103865+005433124-2"/>
+                <JourneyPartRef version="any" ref="e2:2c@005103865+005433124-3"/>
+              </journeyParts>
+              <TrainNumberRef version="any" ref="e2:2">Train 41, Reservation 31</TrainNumberRef>
+            </JourneyPartCouple>
+            <JourneyPartCouple id="e2:005434124+005433425-2" version="any">
+              <Description>Bohumin Breclaw</Description>
+              <StartTime>11:41:00</StartTime>
+              <EndTime>15:00:00</EndTime>
+              <FromStopPointRef version="any" ref="uic:005434124">Bohumin</FromStopPointRef>
+              <ToStopPointRef version="any" ref="uic:005433425">Breclaw</ToStopPointRef>
+              <MainPartRef version="any" ref="e2:2b@005103865+005433124-2"/>
+              <journeyParts>
+                <JourneyPartRef version="any" ref="e2:2b@005433124+005433425-2"/>
+                <JourneyPartRef version="any" ref="e2:2c@005433124+005433425-3"/>
+              </journeyParts>
+              <TrainNumberRef version="any" ref="e2:2">Train 41, Reservation 31</TrainNumberRef>
+            </JourneyPartCouple>
+            <JourneyPartCouple id="e2:005433425+005510033-3" version="any">
+              <Description>Breclaw to Budapest-Nuygati</Description>
+              <StartTime>11:41:00</StartTime>
+              <EndTime>15:00:00</EndTime>
+              <FromStopPointRef version="any" ref="uic:005433425">Breclaw</FromStopPointRef>
+              <ToStopPointRef version="any" ref="uic:005510033">Budapest-Nuygati</ToStopPointRef>
+              <MainPartRef version="any" ref="e2:2b@005433425+005510033"/>
+              <journeyParts>
+                <JourneyPartRef version="any" ref="e2:2c@005433425+005510033-3"/>
+              </journeyParts>
+              <TrainNumberRef version="any" ref="e2:2">Train 41, Reservation 31</TrainNumberRef>
+            </JourneyPartCouple>
+          </journeyPartCouples>
+          <coupledJourneys>
+            <CoupledJourney id="e2:2" version="any">
+              <Description>Warsaw to Budapest</Description>
+              <TrainBlockRef ref="e2:005433425+005510033" versionRef="EXTERNAL"/>
+              <journeys>
+                <VehicleJourneyRef version="any" ref="e2:2"/>
+                <VehicleJourneyRef version="any" ref="e2:2a"/>
+                <VehicleJourneyRef version="any" ref="e2:2b"/>
+                <VehicleJourneyRef version="any" ref="e2:2c"/>
+              </journeys>
+            </CoupledJourney>
+          </coupledJourneys>
+          <journeyMeetings>
+            <JourneyMeeting id="2@005433124" version="any">
+              <Name>Drop off Coaches that stop at Bohumin c 407</Name>
+              <FromJourneyRef version="any" ref="e2:2"/>
+              <ToJourneyRef ref="e2:2a" versionRef="EXTERNAL"/>
+              <Reason>splitting</Reason>
+            </JourneyMeeting>
+            <JourneyMeeting id="2@005433425" version="any">
+              <Name>Drop off Coaches that stop at Breclaw  c457 </Name>
+              <FromJourneyRef version="any" ref="e2:2"/>
+              <ToJourneyRef ref="e2:2b" versionRef="EXTERNAL"/>
+              <Reason>splitting</Reason>
+            </JourneyMeeting>
+          </journeyMeetings>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="SKDUPD_example_3_Leo_Express" version="any">
+      <Name>Example of Encoding for   SKDUPD example Leo_Express in NeTEx</Name>
+      <codespaces>
+        <Codespace id="op3_cs">
+          <Xmlns>op3</Xmlns>
+          <XmlnsUrl>http://www.operator.cz/</XmlnsUrl>
+          <Description>Operator's data</Description>
+        </Codespace>
+        <CodespaceRef ref="uic_cs"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op3_cs"/>
+      </FrameDefaults>
+      <frames>
+        <ServiceCalendarFrame id="uic:SKDUPD_example_2_3_Leo_Express" version="any">
+          <operatingPeriods>
+            <UicOperatingPeriod id="uic:SKDUPD_example_2_3_Leo_Express" version="any">
+              <FromDate>2022-04-01T00:00:00</FromDate>
+              <ToDate>2022-12-10T23:59:59</ToDate>
+              <ValidDayBits>11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111</ValidDayBits>
+            </UicOperatingPeriod>
+          </operatingPeriods>
+        </ServiceCalendarFrame>
+        <ServiceFrame id="SKDUPD_example_3_Leo_Express" version="any">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic1:005434124" version="any">
+              <Name lang="cz">Bohumin</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic1:005434364" version="any">
+              <Name lang="cz">Ostrava Hlavni Nadrazi</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic1:005434434" version="any">
+              <Name lang="cz">Ostrava Svinov</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic1:005434694" version="any">
+              <Name lang="cz">Studenka</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic1:005434804" version="any">
+              <Name lang="cz">Suchdol Nad Ordrou</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic1:005433722" version="any">
+              <Name lang="cz">Hranice Na Morave</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic1:005434662" version="any">
+              <Name lang="cz">Prerov</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic1:005434362" version="any">
+              <Name lang="cz">Olomouc Hlavni Nadrazi</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic1:005433312" version="any">
+              <Name lang="cz">Cervenka</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic1:005434282" version="any">
+              <Name lang="cz">Mohelnice</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic1:005435502" version="any">
+              <Name lang="cz">Zabreh Na Morave</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic1:005453613" version="any">
+              <Name lang="cz">Pardubice Hlavni Nadrazi</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic1:005453414" version="any">
+              <Name lang="cz">Kolin</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic1:005457176" version="any">
+              <Name lang="cz">Praha-Libin</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic1:005457076" version="any">
+              <Name lang="cz">Praha Hlavni Nadrazin</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="cz"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+        </ServiceFrame>
+        <TimetableFrame id="SKDUPD_example_3_Leo_Express" version="any">
+          <vehicleJourneys>
+            <ServiceJourney id="3" dataSourceRef="uic:0060" changed="2022-01-26T09:51:00" version="any">
+              <Name>Classic Train</Name>
+              <TransportMode>rail</TransportMode>
+              <TransportSubmode>
+                <RailSubmode>longDistance</RailSubmode>
+              </TransportSubmode>
+              <TypeOfServiceRef ref="9" versionRef="EXTERNAL">Intercity</TypeOfServiceRef>
+              <DepartureTime>06:36:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="uic:SKDUPD_example_2_3_Leo_Express"/>
+              </dayTypes>
+              <OperatorRef ref="uic:3244" versionRef="EXTERNAL">LE</OperatorRef>
+              <trainNumbers>
+                <TrainNumberRef version="any" ref="3">410</TrainNumberRef>
+              </trainNumbers>
+              <parts>
+                <JourneyPart id="3@005434124+005434124-1" version="any">
+                  <ParentJourneyRef version="any" ref="3"/>
+                  <MainPartRef version="any" ref="3@005434124+005434124-1"/>
+                  <FromStopPointRef version="any" ref="uic1:005434124"/>
+                  <ToStopPointRef version="any" ref="uic1:005434124"/>
+                  <StartTime>06:57:00</StartTime>
+                  <EndTime>09:55:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="facilities" versionRef="EXTERNAL"/>
+                  <facilities>
+                    <ServiceFacilitySet id="3@005434124+005434124@63" version="any">
+                      <TypeOfFacilityRef ref="63" versionRef="EXTERNAL"/>
+                      <accommodations>
+                        <Accommodation id="3@005434124+005434124@63" version="any">
+                          <FareClass>secondClass</FareClass>
+                          <AccommodationFacility>couchette</AccommodationFacility>
+                          <CouchetteFacility>C4</CouchetteFacility>
+                        </Accommodation>
+                      </accommodations>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="3@005434124+005434124@F47" version="any">
+                      <TypeOfFacilityRef ref="F47" versionRef="EXTERNAL"/>
+                      <PassengerCommsFacilityList>powerSupplySockets</PassengerCommsFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="3@005434124+005434124@F21" version="any">
+                      <TypeOfFacilityRef ref="F21" versionRef="EXTERNAL"/>
+                      <MobilityFacilityList>suitableForHeaviliyDisabled</MobilityFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="3@005434124+005434124@28" version="any">
+                      <TypeOfFacilityRef ref="F28" versionRef="EXTERNAL"/>
+                      <MobilityFacilityList>suitableForWheelchairs</MobilityFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="3@005434124+005434124@F4" version="any">
+                      <TypeOfFacilityRef ref="F4" versionRef="EXTERNAL"/>
+                      <FareClasses>firstClass</FareClasses>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="3@005434124+005434124@F45" version="any">
+                      <TypeOfFacilityRef ref="F45" versionRef="EXTERNAL"/>
+                      <PassengerCommsFacilityList>powerSupplySockets</PassengerCommsFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="3@005434124+005434124@F5" version="any">
+                      <TypeOfFacilityRef ref="F5" versionRef="EXTERNAL"/>
+                      <FareClasses>secondClass</FareClasses>
+                    </ServiceFacilitySet>
+                  </facilities>
+                </JourneyPart>
+              </parts>
+              <calls>
+                <Call id="3-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic1:005434124">Bohumin</ScheduledStopPointRef>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:36:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="3-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic1:005434364">Ostrava Hlavni Nadrazi</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>06:42:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:44:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="3-3" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic1:005434434">Ostrava Svinov</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>06:50:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:52:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="3-4" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic1:005434694">Studenka</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>07:01:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>07:02:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="3-5" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic1:005434804">Suchdol Nad Ordrou</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>07:08:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>07:09:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="3-6" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic1:005433722">Hranice Na Morave</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>07:22:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>07:23:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="3-7" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic1:005434662">Prerov</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>07:39:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>07:44:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="3-8" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic1:005434362">Olomouc Hlavni Nadrazi</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>07:58:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>08:00:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="3-9" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic1:005433312">Cervenka</ScheduledStopPointRef>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+                <Call id="3-10" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic1:005434282">Mohelnice</ScheduledStopPointRef>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+                <Call id="3-11" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic1:005435502">Zabreh Na Morave</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>08:21:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>08:22:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="3-12" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic1:005453613">Pardubice Hlavni Nadrazi</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>09:34:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>09:35:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="3-14" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic1:005453414">Kolin</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>09:54:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>09:55:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="3-15" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic1:005457176">Praha-Libin</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>10:32:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>10:32:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="3-16" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic1:005457076">Praha Hlavni Nadrazin</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>10:39:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+              <facilities>
+                <ServiceFacilitySet id="3@reservation" version="any">
+                  <TypeOfFacilityRef ref="R11" versionRef="EXTERNAL"/>
+                  <ServiceReservationFacilityList>reservationsPossible</ServiceReservationFacilityList>
+                  <UicProductCharacteristicList>tariffCommunVoyageurs</UicProductCharacteristicList>
+                </ServiceFacilitySet>
+              </facilities>
+            </ServiceJourney>
+          </vehicleJourneys>
+          <trainNumbers>
+            <TrainNumber id="3" version="any">
+              <ForAdvertisement>410</ForAdvertisement>
+              <ForProduction>410</ForProduction>
+            </TrainNumber>
+          </trainNumbers>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="SKDUPD_example_4_Load_and_Unload" version="any">
+      <Name>Example of Encoding for Simple SKDUPD Load and Unload example in NeTEx </Name>
+      <codespaces>
+        <Codespace id="op4_cs">
+          <Xmlns>op4</Xmlns>
+          <XmlnsUrl>http://www.operator.sl/</XmlnsUrl>
+          <Description>Operator's data</Description>
+        </Codespace>
+        <CodespaceRef ref="uic_cs"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op4_cs"/>
+      </FrameDefaults>
+      <frames>
+        <ServiceCalendarFrame id="uic:SKDUPD_example_2_4_Load_and_unload" version="any">
+          <operatingPeriods>
+            <UicOperatingPeriod id="uic:SKDUPD_example_2_4_Load_and_unload" version="any">
+              <FromDate>2022-01-01T00:00:00</FromDate>
+              <ToDate>2022-09-04T23:59:59</ToDate>
+              <ValidDayBits>111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+</ValidDayBits>
+            </UicOperatingPeriod>
+          </operatingPeriods>
+        </ServiceCalendarFrame>
+        <ServiceFrame id="SKDUPD_example_4_Load_and_Unload" version="any">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:007944700" version="any">
+              <Name lang="si">Nova Gorica</Name>
+              <StopType>railStation</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:007944704" version="any">
+              <Name lang="si">Anhovo</Name>
+              <StopType>railStation</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:007944707" version="any">
+              <Name lang="si">Most Na Soci</Name>
+              <StopType>railStation</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:007944711" version="any">
+              <Name lang="si">Podbrido</Name>
+              <StopType>railStation</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:007944712" version="any">
+              <Name lang="si">Bohinstra Bistrica</Name>
+              <StopType>railStation</StopType>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+        </ServiceFrame>
+        <TimetableFrame id="SKDUPD_example_4_Load_and_Unload" version="any">
+          <VehicleModes>rail</VehicleModes>
+          <vehicleJourneys>
+            <ServiceJourney id="4" dataSourceRef="uic:0060" changed="2022-01-26T09:51:00" version="any">
+              <Name>Classic Train</Name>
+              <TransportMode>rail</TransportMode>
+              <TransportSubmode>
+                <RailSubmode>regionalRail</RailSubmode>
+              </TransportSubmode>
+              <TypeOfProductCategoryRef ref="84" versionRef="EXTERNAL">Regional</TypeOfProductCategoryRef>
+              <TypeOfServiceRef ref="37" versionRef="EXTERNAL">train</TypeOfServiceRef>
+              <DepartureTime>06:32:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="uic:SKDUPD_example_2_4_Load_and_unload"/>
+              </dayTypes>
+              <OperatorRef ref="uic:1170" versionRef="EXTERNAL">SZ Pitzniski promet d.o.o</OperatorRef>
+              <trainNumbers>
+                <TrainNumberRef version="any" ref="4">850</TrainNumberRef>
+              </trainNumbers>
+              <parts>
+                <JourneyPart id="4@007944700+007944712-1" version="any">
+                  <ParentJourneyRef version="any" ref="4"/>
+                  <MainPartRef version="any" ref="4@007944700+007944712-1"/>
+                  <FromStopPointRef version="any" ref="uic:007944700"/>
+                  <ToStopPointRef version="any" ref="uic:007944712"/>
+                  <StartTime>06:32:00</StartTime>
+                  <EndTime>08:27:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="facilities" versionRef="EXTERNAL"/>
+                  <facilities>
+                    <ServiceFacilitySet id="4@E84" version="any">
+                      <otherFacilities>
+                        <TypeOfEquipmentRef ref="84" versionRef="EXTERNAL"/>
+                      </otherFacilities>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="4@F106" version="any">
+                      <TypeOfFacilityRef ref="F106" versionRef="EXTERNAL"/>
+                      <LuggageCarriageFacilityList>vehicleTransport</LuggageCarriageFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="4@F20" version="any">
+                      <TypeOfFacilityRef ref="F20" versionRef="EXTERNAL"/>
+                      <NuisanceFacilityList>noSmoking</NuisanceFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="4@F26" version="any">
+                      <TypeOfFacilityRef ref="F26" versionRef="EXTERNAL"/>
+                      <LuggageCarriageFacilityList>cyclesAllowed</LuggageCarriageFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="4@F5" version="any">
+                      <TypeOfFacilityRef ref="F5" versionRef="EXTERNAL"/>
+                      <FareClasses>secondClass</FareClasses>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="4@F72" version="any">
+                      <TypeOfFacilityRef ref="F72" versionRef="EXTERNAL"/>
+                      <AccommodationFacilityList>familyCarriage</AccommodationFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="4@TSF" version="any">
+                      <TypeOfFacilityRef ref="TSF" versionRef="EXTERNAL"/>
+                      <UicTrainRate>specialFare</UicTrainRate>
+                    </ServiceFacilitySet>
+                  </facilities>
+                </JourneyPart>
+              </parts>
+              <calls>
+                <Call id="4-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:007944700">Nova Gorica</ScheduledStopPointRef>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:32:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="4-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:007944704">Anhovoi</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>06:51:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:52:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="4-3" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:007944707">Most Na Soci</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>07:11:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>07:45:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="4-4" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:007944711">Podbrido</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>08:12:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>08:17:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="4-5" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:007944712">Bohinstra Bistrica</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>08:27:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+              <facilities>
+                <ServiceFacilitySet id="4@reservation" version="any">
+                  <TypeOfFacilityRef ref="R19" versionRef="EXTERNAL"/>
+                  <ServiceReservationFacilityList>noReservationsPossible</ServiceReservationFacilityList>
+                </ServiceFacilitySet>
+              </facilities>
+              <checkConstraints>
+                <CheckConstraint id="4@006070001@vehicle_loading" version="any">
+                  <PlaceRef version="any" ref="uic:007944700"/>
+                  <CheckProcess>vehicleLoading</CheckProcess>
+                </CheckConstraint>
+                <CheckConstraint id="4@007944707@vehicle_loading" version="any">
+                  <PlaceRef version="any" ref="uic:007944707"/>
+                  <CheckProcess>vehicleLoading</CheckProcess>
+                </CheckConstraint>
+                <CheckConstraint id="4@007944707@vehicle_unloading" version="any">
+                  <PlaceRef version="any" ref="uic:007944707"/>
+                  <CheckProcess>vehicleUnloading</CheckProcess>
+                </CheckConstraint>
+                <CheckConstraint id="4@007944712@vehicle_unloading" version="any">
+                  <PlaceRef version="any" ref="uic:007944712"/>
+                  <CheckProcess>vehicleUnloading</CheckProcess>
+                </CheckConstraint>
+              </checkConstraints>
+            </ServiceJourney>
+          </vehicleJourneys>
+          <trainNumbers>
+            <TrainNumber id="4" version="any">
+              <ForAdvertisement>850</ForAdvertisement>
+              <ForProduction>850</ForProduction>
+            </TrainNumber>
+          </trainNumbers>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="SKDUPD_example_5_Interchange" version="any">
+      <Name>Example of encoding Simple SKDUPD Interchange example in NeTEx</Name>
+      <codespaces>
+        <Codespace id="op5_cs">
+          <Xmlns>op5</Xmlns>
+          <XmlnsUrl>http://www.sbb.ch/</XmlnsUrl>
+          <Description>Operator's data</Description>
+        </Codespace>
+        <CodespaceRef ref="uic_cs"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op5_cs"/>
+      </FrameDefaults>
+      <frames>
+        <ServiceCalendarFrame id="uic:SKDUPD_example_5_Interchange" version="any">
+          <operatingPeriods>
+            <UicOperatingPeriod id="uic:SKDUPD_example_5_Interchange" version="any">
+              <FromDate>2022-03-11T00:00:00</FromDate>
+              <ToDate>2022-03-18T23:59:59</ToDate>
+              <ValidDayBits>10000001</ValidDayBits>
+            </UicOperatingPeriod>
+          </operatingPeriods>
+        </ServiceCalendarFrame>
+        <ServiceFrame id="uic:SKDUPD_example_5_Interchange" version="any">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:008500010" version="any">
+              <Name lang="de">BASEL SBB</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="ch"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008500090" version="any">
+              <Name lang="de">BASEL BAD</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="ch"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008014350" version="any">
+              <Name lang="de">FREIBURG/BREISGAU HBF</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="ch"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008014309" version="any">
+              <Name lang="de">OFFENBURG</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008014277" version="any">
+              <Name lang="de">BADEN BADEN</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008014228" version="any">
+              <Name lang="de">KARLSRUHE HBF</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008014008" version="any">
+              <Name lang="de">MANNHEIM HBF</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008061676" version="any">
+              <Name lang="de">FRANKFURT (M) FLUGHAFEN FERNBF HBF</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008015588" version="any">
+              <Name lang="de">SIEGBURG-BONNF</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008015458" version="any">
+              <Name lang="de">KOELN HBF</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008008094" version="any">
+              <Name lang="de">DUSSELDORF HBF</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008010316" version="any">
+              <Name lang="de">DUISBURG HBF</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008010184" version="any">
+              <Name lang="de">ESSEN HBF</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008010179" version="any">
+              <Name lang="de">BOCHUM HBF</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008010053" version="any">
+              <Name lang="de">DORTMUND HBF</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+        </ServiceFrame>
+        <FareFrame id="uic:SKDUPD_example_5_Interchange" version="any">
+          <Name>Border points are noted for fares</Name>
+          <borderPoints>
+            <BorderPoint id="uic:008014431_border" version="any">
+              <Name lang="de">BASEL BAD BF</Name>
+            </BorderPoint>
+          </borderPoints>
+          <fareScheduledStopPoints>
+            <FareScheduledStopPoint id="uic:008014431" version="any">
+              <Name lang="de">BASEL BAD BF</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="ch"/>
+              <BorderPointRef version="any" ref="uic:008014431_border"/>
+            </FareScheduledStopPoint>
+          </fareScheduledStopPoints>
+        </FareFrame>
+        <TimetableFrame id="SKDUPD_example_5_Interchange" version="any">
+          <VehicleModes>rail</VehicleModes>
+          <vehicleJourneys>
+            <ServiceJourney id="5" dataSourceRef="uic:0060" changed="2022-01-26T09:51:00" version="any">
+              <Name>Interchange</Name>
+              <TransportMode>rail</TransportMode>
+              <TransportSubmode>
+                <RailSubmode>highSpeedRail</RailSubmode>
+              </TransportSubmode>
+              <TypeOfProductCategoryRef ref="51" versionRef="EXTERNAL">ICE</TypeOfProductCategoryRef>
+              <TypeOfServiceRef ref="8" versionRef="EXTERNAL">high-speed train</TypeOfServiceRef>
+              <DepartureTime>06:57:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="uic:SKDUPD_example_5_Interchange"/>
+              </dayTypes>
+              <OperatorRef ref="uic:1180" versionRef="EXTERNAL">DB Vertrieb GBH</OperatorRef>
+              <trainNumbers>
+                <TrainNumberRef version="any" ref="5"/>
+              </trainNumbers>
+              <parts>
+                <JourneyPart id="5@008500010+008010053-1" version="any">
+                  <Description>Stops 1 -16</Description>
+                  <ParentJourneyRef version="any" ref="5"/>
+                  <MainPartRef version="any" ref="5@008500010+008010053-1"/>
+                  <FromStopPointRef version="any" ref="uic:008500010"/>
+                  <ToStopPointRef version="any" ref="uic:008010053"/>
+                  <StartTime>19:13:00</StartTime>
+                  <EndTime>23:11:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="facilities" versionRef="EXTERNAL"/>
+                  <facilities>
+                    <ServiceFacilitySet id="5@E51" version="any">
+                      <otherFacilities>
+                        <TypeOfEquipmentRef ref="51" versionRef="EXTERNAL"/>
+                      </otherFacilities>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="5@F106" version="any">
+                      <TypeOfFacilityRef ref="F106" versionRef="EXTERNAL"/>
+                      <LuggageCarriageFacilityList>vehicleTransport</LuggageCarriageFacilityList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="5@F4" version="any">
+                      <TypeOfFacilityRef ref="F4" versionRef="EXTERNAL"/>
+                      <FareClasses>firstClass</FareClasses>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="5@F5" version="any">
+                      <TypeOfFacilityRef ref="F5" versionRef="EXTERNAL"/>
+                      <FareClasses>secondClass</FareClasses>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="5@F72" version="any">
+                      <TypeOfFacilityRef ref="F72" versionRef="EXTERNAL"/>
+                      <AccommodationFacilityList>familyCarriage</AccommodationFacilityList>
+                    </ServiceFacilitySet>
+                  </facilities>
+                </JourneyPart>
+                <JourneyPart id="5@008500010+008015458-1" version="any">
+                  <Description>Stops 1-11</Description>
+                  <ParentJourneyRef version="any" ref="5"/>
+                  <MainPartRef version="any" ref="5@008500010+008015458-1"/>
+                  <FromStopPointRef version="any" ref="uic:008500010"/>
+                  <ToStopPointRef version="any" ref="uic:008010053"/>
+                  <StartTime>19:13:00</StartTime>
+                  <EndTime>23:04:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="facilities" versionRef="EXTERNAL"/>
+                  <facilities>
+                    <ServiceFacilitySet id="5@F9" version="any">
+                      <TypeOfFacilityRef ref="F9" versionRef="EXTERNAL"/>
+                      <CateringFacilityList>restaurant</CateringFacilityList>
+                    </ServiceFacilitySet>
+                  </facilities>
+                </JourneyPart>
+              </parts>
+              <calls>
+                <Call id="5-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008500010">BASEL SBB</ScheduledStopPointRef>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <Time>19:13:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="5-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008500090">BASEL BAD</ScheduledStopPointRef>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+                <Call id="5-3" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008014431">BASEL BAD BF</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>19:19:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008014431@4" versionRef="EXTERNAL"/>
+                      <Label>4</Label>
+                    </QuayAssignmentView>
+                  </Arrival>
+                  <Departure>
+                    <Time>19:22:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008014431@4" versionRef="EXTERNAL"/>
+                      <Label>4</Label>
+                    </QuayAssignmentView>
+                  </Departure>
+                  <Note>Border Point</Note>
+                </Call>
+                <Call id="5-4" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008014350">FREIBURG/BREISGAU HBF</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>19:54:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008014350@1" versionRef="EXTERNAL"/>
+                      <Label>1</Label>
+                    </QuayAssignmentView>
+                  </Arrival>
+                  <Departure>
+                    <Time>19:55:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008014350@1" versionRef="EXTERNAL"/>
+                      <Label>1</Label>
+                    </QuayAssignmentView>
+                  </Departure>
+                </Call>
+                <Call id="5-5" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008014309">OFFENBURG</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>20:24:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008014309@3" versionRef="EXTERNAL"/>
+                      <Label>3</Label>
+                    </QuayAssignmentView>
+                  </Arrival>
+                  <Departure>
+                    <Time>20:26:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008014309@3" versionRef="EXTERNAL"/>
+                      <Label>3</Label>
+                    </QuayAssignmentView>
+                  </Departure>
+                </Call>
+                <Call id="5-6" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008014277">BADEN_BADEN</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>20:40:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008014277@4" versionRef="EXTERNAL"/>
+                      <Label>4</Label>
+                    </QuayAssignmentView>
+                  </Arrival>
+                  <Departure>
+                    <Time>20:41:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008014277@4" versionRef="EXTERNAL"/>
+                      <Label>4</Label>
+                    </QuayAssignmentView>
+                  </Departure>
+                </Call>
+                <Call id="5-7" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008014228">KARLSRUHE HBF</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>20:59:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>21:01:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="5-8" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008014008">MANNHEIM HBF</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>21:35:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008014008@3" versionRef="EXTERNAL"/>
+                      <Label>4</Label>
+                    </QuayAssignmentView>
+                  </Arrival>
+                  <Departure>
+                    <Time>21:37:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008014008@3" versionRef="EXTERNAL"/>
+                      <Label>4</Label>
+                    </QuayAssignmentView>
+                  </Departure>
+                </Call>
+                <Call id="5-9" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008061676">FRANKFURT(M) FLUGHAFEN FERNBF HBF</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>22:10:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008061676@6" versionRef="EXTERNAL"/>
+                      <Label>Fern 6</Label>
+                    </QuayAssignmentView>
+                  </Arrival>
+                  <Departure>
+                    <Time>22:12:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008061676@6" versionRef="EXTERNAL"/>
+                      <Label>Fern 6</Label>
+                    </QuayAssignmentView>
+                  </Departure>
+                </Call>
+                <Call id="5-10" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008015588">SIEGBURG-BONNF</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>22:47:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008015588@3" versionRef="EXTERNAL"/>
+                      <Label>3</Label>
+                    </QuayAssignmentView>
+                  </Arrival>
+                  <Departure>
+                    <Time>22:48:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008015588@3" versionRef="EXTERNAL"/>
+                      <Label>3</Label>
+                    </QuayAssignmentView>
+                  </Departure>
+                </Call>
+                <Call id="5-11" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008015458">KOELN HBF </ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>23:04:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008015458@5" versionRef="EXTERNAL"/>
+                      <Label>5</Label>
+                    </QuayAssignmentView>
+                  </Arrival>
+                  <Departure>
+                    <Time>23:11:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008015458@5" versionRef="EXTERNAL"/>
+                      <Label>5</Label>
+                    </QuayAssignmentView>
+                  </Departure>
+                </Call>
+                <Call id="5-12" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008008094">DUSSELDORF HBF</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>23:32:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008008094@17" versionRef="EXTERNAL"/>
+                      <Label>17</Label>
+                    </QuayAssignmentView>
+                  </Arrival>
+                  <Departure>
+                    <Time>23:34:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008008094@17" versionRef="EXTERNAL"/>
+                      <Label>17</Label>
+                    </QuayAssignmentView>
+                  </Departure>
+                </Call>
+                <Call id="5-13" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008010316">DUISBURG HBF</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>23:46:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008010316@13" versionRef="EXTERNAL"/>
+                      <Label>13</Label>
+                    </QuayAssignmentView>
+                  </Arrival>
+                  <Departure>
+                    <Time>23:48:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008010316@13" versionRef="EXTERNAL"/>
+                      <Label>13</Label>
+                    </QuayAssignmentView>
+                  </Departure>
+                </Call>
+                <Call id="5-14" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008010184">ESSEN HBF</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>23:58:00</Time>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008010184@6" versionRef="EXTERNAL"/>
+                      <Label>6</Label>
+                    </QuayAssignmentView>
+                  </Arrival>
+                  <Departure>
+                    <Time>01:00:00</Time>
+                    <DayOffset>1</DayOffset>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008010184@6" versionRef="EXTERNAL"/>
+                      <Label>6</Label>
+                    </QuayAssignmentView>
+                  </Departure>
+                </Call>
+                <Call id="5-15" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008010179">BOCHUM HBF</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>00:08:00</Time>
+                    <DayOffset>1</DayOffset>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008010179@5" versionRef="EXTERNAL"/>
+                      <Label>5</Label>
+                    </QuayAssignmentView>
+                  </Arrival>
+                  <Departure>
+                    <Time>00:09:00</Time>
+                    <DayOffset>1</DayOffset>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008010179@5" versionRef="EXTERNAL"/>
+                      <Label>5</Label>
+                    </QuayAssignmentView>
+                  </Departure>
+                </Call>
+                <Call id="5-16" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008010053">DORTMUND HBF</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>00:21:00</Time>
+                    <DayOffset>1</DayOffset>
+                    <QuayAssignmentView>
+                      <QuayRef ref="008010053@8" versionRef="EXTERNAL"/>
+                      <Label>5</Label>
+                    </QuayAssignmentView>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+              <facilities>
+                <ServiceFacilitySet id="5@reservation" version="any">
+                  <TypeOfFacilityRef ref="11" versionRef="EXTERNAL"/>
+                  <ServiceReservationFacilityList>reservationsPossible</ServiceReservationFacilityList>
+                </ServiceFacilitySet>
+              </facilities>
+              <checkConstraints>
+                <CheckConstraint id="7@008500090@ch" version="any">
+                  <Name lang="hu">NICKELSDORF GRENZE</Name>
+                  <PlaceRef version="any" ref="uic:008014431">BASEL BAD BF</PlaceRef>
+                  <CheckProcess>outgoingPassportControl</CheckProcess>
+                </CheckConstraint>
+                <CheckConstraint id="7@008014431@db" version="any">
+                  <PlaceRef version="any" ref="uic:008014431">BASEL BAD BF</PlaceRef>
+                  <CheckProcess>incomingPassportControl</CheckProcess>
+                </CheckConstraint>
+              </checkConstraints>
+            </ServiceJourney>
+          </vehicleJourneys>
+          <trainNumbers>
+            <TrainNumber id="5" version="any">
+              <ForAdvertisement>100</ForAdvertisement>
+              <ForProduction>100</ForProduction>
+            </TrainNumber>
+          </trainNumbers>
+          <vehicleJourneyStopAssignments>
+            <VehicleJourneyStopAssignment id="5@08@2135" version="any">
+              <Name>Indicates platform to go to for connecting train</Name>
+              <ScheduledStopPointRef version="any" ref="uic:008014008"/>
+              <Quay id="008014008@3" version="any">
+                <Name>Platform 3</Name>
+                <PublicCode>3</PublicCode>
+                <QuayType>railPlatform</QuayType>
+              </Quay>
+              <VehicleJourneyRef ref="2135" versionRef="EXTERNAL"/>
+            </VehicleJourneyStopAssignment>
+            <VehicleJourneyStopAssignment id="5@11@2304" version="any">
+              <Name>Indicates platform to go to for connecting train</Name>
+              <ScheduledStopPointRef version="any" ref="uic:008015458"/>
+              <Quay id="008015458@5" version="any">
+                <Name>Platform 5</Name>
+                <PublicCode>5</PublicCode>
+                <QuayType>railPlatform</QuayType>
+              </Quay>
+              <VehicleJourneyRef ref="2304" versionRef="EXTERNAL"/>
+            </VehicleJourneyStopAssignment>
+          </vehicleJourneyStopAssignments>
+          <journeyInterchanges>
+            <ServiceJourneyInterchange id="5+2135" version="any">
+              <StaySeated>false</StaySeated>
+              <ConnectionCertainty>normallyGuaranteed</ConnectionCertainty>
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FromPointRef version="any" ref="uic:008014008"/>
+              <ToPointRef version="any" ref="uic:008014008"/>
+              <ToVisitNumber>1</ToVisitNumber>
+              <FromJourneyRef version="any" ref="5"/>
+              <ToJourneyRef ref="2135" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+            <ServiceJourneyInterchange id="5+2304" version="any">
+              <StaySeated>false</StaySeated>
+              <ConnectionCertainty>guaranteed</ConnectionCertainty>
+              <MinimumTransferTime>PT4M</MinimumTransferTime>
+              <FromPointRef version="any" ref="uic:008015458"/>
+              <ToPointRef version="any" ref="uic:008015458"/>
+              <ToVisitNumber>1</ToVisitNumber>
+              <FromJourneyRef version="any" ref="5"/>
+              <ToJourneyRef ref="2304" versionRef="EXTERNAL"/>
+            </ServiceJourneyInterchange>
+          </journeyInterchanges>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="SKDUPD_example_6_CheckIn" version="any">
+      <Name>Example of Encoding for Simple SKDUPD CheckIn example in NeTEx </Name>
+      <codespaces>
+        <Codespace id="op6_cs">
+          <Xmlns>op6</Xmlns>
+          <XmlnsUrl>http://www.operator.fi/</XmlnsUrl>
+          <Description>Operator's data</Description>
+        </Codespace>
+        <CodespaceRef ref="uic_cs"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op6_cs"/>
+      </FrameDefaults>
+      <frames>
+        <ServiceCalendarFrame id="uic:SKDUPD_example_6_CheckIn" version="any">
+          <operatingPeriods>
+            <UicOperatingPeriod id="uic:SKDUPD_example_6_CheckIn" version="any">
+              <FromDate>2022-01-29T00:00:00</FromDate>
+              <ToDate>2022-04-16T23:59:59</ToDate>
+              <ValidDayBits>100000010000001000000100000010000001000000100000010000001000000100000010000001</ValidDayBits>
+            </UicOperatingPeriod>
+          </operatingPeriods>
+        </ServiceCalendarFrame>
+        <ServiceFrame id="SKDUPD_example_6_CheckIn" version="any">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:008600824" version="any">
+              <Name lang="dk">Nyekoebing G</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008600830" version="any">
+              <Name lang="dk">Gedser Faerge</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+        </ServiceFrame>
+        <TimetableFrame id="SKDUPD_example_6CheckIn" version="any">
+          <vehicleJourneys>
+            <ServiceJourney id="6" dataSourceRef="uic:0060" changed="2022-01-26T09:51:00" version="any">
+              <Name>Check In</Name>
+              <TransportMode>bus</TransportMode>
+              <TransportSubmode>
+                <BusSubmode>expressBus</BusSubmode>
+              </TransportSubmode>
+              <TypeOfServiceRef ref="32" versionRef="EXTERNAL">bus</TypeOfServiceRef>
+              <DepartureTime>08:06:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="uic:SKDUPD_example_6_CheckIn"/>
+              </dayTypes>
+              <OperatorRef ref="uic:X284" versionRef="EXTERNAL">Movia</OperatorRef>
+              <trainNumbers>
+                <TrainNumberRef ref="74000015"/>
+              </trainNumbers>
+              <calls>
+                <Call id="6-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008600824">Nyekoebing G</ScheduledStopPointRef>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <Time>08:09:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="6-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008600830">Gedser Faerge</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>08:46:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+              <facilities>
+                <ServiceFacilitySet id="6@F26" version="any">
+                  <TypeOfFacilityRef ref="F26" versionRef="EXTERNAL"/>
+                  <LuggageCarriageFacilityList>cyclesAllowed</LuggageCarriageFacilityList>
+                </ServiceFacilitySet>
+                <ServiceFacilitySet id="6@F5" version="any">
+                  <TypeOfFacilityRef ref="F5" versionRef="EXTERNAL"/>
+                  <FareClasses>secondClass</FareClasses>
+                </ServiceFacilitySet>
+                <ServiceFacilitySet id="6@F72" version="any">
+                  <TypeOfFacilityRef ref="F72" versionRef="EXTERNAL"/>
+                  <AccommodationFacilityList>familyCarriage</AccommodationFacilityList>
+                </ServiceFacilitySet>
+                <ServiceFacilitySet id="6@reservation" version="any">
+                  <TypeOfFacilityRef ref="19" versionRef="EXTERNAL"/>
+                  <ServiceReservationFacilityList>reservationsCompulsory</ServiceReservationFacilityList>
+                </ServiceFacilitySet>
+              </facilities>
+              <checkConstraints>
+                <CheckConstraint id="6@008600824@checkin" version="any">
+                  <PlaceRef version="any" ref="uic:008600824"/>
+                  <CheckProcess>boarding</CheckProcess>
+                </CheckConstraint>
+              </checkConstraints>
+            </ServiceJourney>
+          </vehicleJourneys>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="SKDUPD_example_7_Tariff_and_Reservation" version="any">
+      <Name>Example of encoding Simple SKDUPD Tariff_and_Reservatioexample in NeTEx</Name>
+      <codespaces>
+        <Codespace id="op7_cs">
+          <Xmlns>op7</Xmlns>
+          <XmlnsUrl>http://www.operator.hu/</XmlnsUrl>
+          <Description>Operator's data</Description>
+        </Codespace>
+        <CodespaceRef ref="uic_cs"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op7_cs"/>
+      </FrameDefaults>
+      <frames>
+        <ServiceCalendarFrame id="uic:SKDUPD_example_7_Tariff_and_Reservation" version="any">
+          <operatingPeriods>
+            <UicOperatingPeriod id="uic:SKDUPD_example_7_Tariff_and_Reservation" version="any">
+              <FromDate>2021-12-12T00:00:00</FromDate>
+              <ToDate>2022-12-12T23:59:59</ToDate>
+              <ValidDayBits>1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+</ValidDayBits>
+            </UicOperatingPeriod>
+          </operatingPeriods>
+        </ServiceCalendarFrame>
+        <ServiceFrame id="uic:SKDUPD_example_7_Tariff_and_Reservation" version="any">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:008101003" version="any">
+              <Name lang="de">WIEN HBF</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="at"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005501362" version="any">
+              <Name lang="hu">HEGYESHALOM</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005501347" version="any">
+              <Name lang="hu">MOSONMAGYAROVAR</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005501289" version="any">
+              <Name lang="hu">GYOER</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005501131" version="any">
+              <Name lang="hu">TATABANUA</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005501024" version="any">
+              <Name lang="hu">BUDAPEST-KELENFOELD</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005510017" version="any">
+              <Name lang="hu">BUDAPEST-KELETI</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005513748" version="any">
+              <Name lang="hu">SZOLNOK</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005513789" version="any">
+              <Name lang="hu">TOEROEKSZENTMIKLOS</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005513821" version="any">
+              <Name lang="hu">KISIJSALLAS</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005513847" version="any">
+              <Name lang="hu">KARCAG</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005513862" version="any">
+              <Name lang="hu">PUESPOEKLADANY</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005513888" version="any">
+              <Name lang="hu">HAJDUSZOBOSZLO</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005513912" version="any">
+              <Name lang="hu">DEBRECEN-SZAZABADSAGTELEP</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005515123" version="any">
+              <Name lang="hu">DEBRECEN-SZAZABADSAGTELEP</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005515131" version="any">
+              <Name lang="hu">DEBRECEN-KONDOROS</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005515149" version="any">
+              <Name lang="hu">NAGYCSERE</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005515156" version="any">
+              <Name lang="hu">HALAP</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005515164" version="any">
+              <Name lang="hu">VAMOSPERCS</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005515172" version="any">
+              <Name lang="hu">SZENTANNANPUTZU</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005515180" version="any">
+              <Name lang="hu">NYIRABRANY</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="hu"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005345153" version="any">
+              <Name lang="ro">VALEA LUI MIHAI</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="ro"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005345323" version="any">
+              <Name lang="ro">CAREI</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="ro"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005345452" version="any">
+              <Name lang="ro">SATU MARU</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="ro"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005341884" version="any">
+              <Name lang="ro">ODOREU</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="ro"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005341860" version="any">
+              <Name lang="ro">MEDIESU AURIT</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="ro"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005341846" version="any">
+              <Name lang="ro">APA</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="ro"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005341822" version="any">
+              <Name lang="ro">SEINI</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="ro"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005341779" version="any">
+              <Name lang="ro">CICARLAU</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="ro"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:005341638" version="any">
+              <Name lang="ro">BAIA MARA</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="ro"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+        </ServiceFrame>
+        <FareFrame id="uic:SKDUPD_example_7_Tariff_and_Reservation" version="any">
+          <Name>Border points are noted for fares</Name>
+          <borderPoints>
+            <BorderPoint id="uic:008102980_border" version="any">
+              <Name lang="hu">NICKELSDORF GRENZE</Name>
+            </BorderPoint>
+            <BorderPoint id="uic:005506015_border" version="any">
+              <Name lang="hu">HEGYESHALOM GR.</Name>
+            </BorderPoint>
+            <BorderPoint id="uic:005509415_border" version="any">
+              <Name lang="hu">NYIRABRANY GR</Name>
+            </BorderPoint>
+            <BorderPoint id="uic:005300941_border" version="any">
+              <Name lang="ro">NYIRABRANY (GR)</Name>
+            </BorderPoint>
+          </borderPoints>
+          <fareScheduledStopPoints>
+            <FareScheduledStopPoint id="uic:008102980" version="any">
+              <Name lang="hu">NICKELSDORF GRENZE</Name>
+              <CountryRef ref="at"/>
+              <BorderPointRef version="any" ref="uic:008102980_border"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="uic:005506015" version="any">
+              <Name lang="hu">HEGYESHALOM GR.</Name>
+              <CountryRef ref="hu"/>
+              <BorderPointRef version="any" ref="uic:005506015_border"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="uic:005509415" version="any">
+              <Name lang="hu">NYIRABRANY GR</Name>
+              <BorderPointRef version="any" ref="uic:005509415_border"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="uic:005300941" version="any">
+              <Name lang="ro">NYIRABRANY (GR)</Name>
+              <BorderPointRef version="any" ref="uic:005300941_border"/>
+            </FareScheduledStopPoint>
+          </fareScheduledStopPoints>
+        </FareFrame>
+        <TimetableFrame id="SKDUPD_example_7_Tariff_and_Reservation" version="any">
+          <VehicleModes>rail</VehicleModes>
+          <vehicleJourneys>
+            <ServiceJourney id="7" dataSourceRef="uic:0060" changed="2022-01-26T09:51:00" version="any">
+              <Name>Tariff and Reservation</Name>
+              <TransportMode>rail</TransportMode>
+              <TransportSubmode>
+                <RailSubmode>interregionalRail</RailSubmode>
+              </TransportSubmode>
+              <TypeOfProductCategoryRef ref="37" versionRef="EXTERNAL">Train</TypeOfProductCategoryRef>
+              <TypeOfServiceRef ref="122" versionRef="EXTERNAL">Interregional</TypeOfServiceRef>
+              <DepartureTime>10:42:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="uic:SKDUPD_example_7_Tariff_and_Reservation"/>
+              </dayTypes>
+              <OperatorRef ref="uic:1153" versionRef="EXTERNAL">CFR Calaton</OperatorRef>
+              <trainNumbers>
+                <TrainNumberRef version="any" ref="7"/>
+              </trainNumbers>
+              <parts>
+                <JourneyPart id="7@008101003+005513862-1" version="any">
+                  <BrandingRef ref="122" versionRef="EXTERNAL"/>
+                  <Description>1-14</Description>
+                  <ParentJourneyRef version="any" ref="1"/>
+                  <MainPartRef version="any" ref="7@008101003+005513862-1"/>
+                  <FromStopPointRef version="any" ref="uic:008101003"/>
+                  <ToStopPointRef version="any" ref="uic:005513862"/>
+                  <StartTime>10:46:00</StartTime>
+                  <EndTime>15:56:00</EndTime>
+                </JourneyPart>
+                <JourneyPart id="7@005513862+005341638-2" version="any">
+                  <Description>14-34</Description>
+                  <ParentJourneyRef version="any" ref="1"/>
+                  <MainPartRef version="any" ref="7@008101003+005513862-1"/>
+                  <FromStopPointRef version="any" ref="uic:005513862"/>
+                  <ToStopPointRef version="any" ref="uic:005341638"/>
+                  <StartTime>16:02:00</StartTime>
+                  <EndTime>22:08:00</EndTime>
+                  <PurposeOfJourneyPartitionRef ref="facilities" versionRef="EXTERNAL"/>
+                  <facilities>
+                    <ServiceFacilitySet id="7@005513862+005341638@E122" version="any">
+                      <BrandingRef ref="122" versionRef="EXTERNAL"/>
+                      <ServiceReservationFacilityList>reservationsPossible</ServiceReservationFacilityList>
+                      <UicProductCharacteristicList>trainWithTcvAndMarketPrice</UicProductCharacteristicList>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="7@005513862+005341638@F5" version="any">
+                      <TypeOfFacilityRef ref="F5" versionRef="EXTERNAL"/>
+                      <FareClasses>firstClass</FareClasses>
+                    </ServiceFacilitySet>
+                    <ServiceFacilitySet id="7@005513862+005341638@F72" version="any">
+                      <TypeOfFacilityRef ref="F72" versionRef="EXTERNAL"/>
+                      <AccommodationFacilityList>familyCarriage</AccommodationFacilityList>
+                    </ServiceFacilitySet>
+                  </facilities>
+                </JourneyPart>
+              </parts>
+              <calls>
+                <Call id="7-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008101003">WIEN HBF</ScheduledStopPointRef>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <Time>10:42:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008102980">NICKELSDORF GRENZE</ScheduledStopPointRef>
+                  <Note>Border Point</Note>
+                </Call>
+                <Call id="7-3" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005506015">HEGYESHALOM GR.</ScheduledStopPointRef>
+                  <Note>Border Point</Note>
+                </Call>
+                <Call id="7-4" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005501362">HEGYESHALOM</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>11:25:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>11:28:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-5" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005501347">MOSONMAGYAROVAR</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>11:35:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>11:36:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-6" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005501289">GYOER</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>11:53:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>11:56:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-7" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005501131">TATABANUA</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>12:29:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>12:30:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-8" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005501024">BUDAPEST-KELENFOELD</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>13:02:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>13:04:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-9" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005510017">BUDAPEST-KELETI</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>13:19:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>13:40:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-10" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005513748">SZOLNOK</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>15:02:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>15:03:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-11" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005513789">TOEROEKSZENTMIKLOS</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>15:16:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>15:17:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-12" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005513821">KISIJSALLAS</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>15:33:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>15:34:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-13" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005513847">KARCAG</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>15:44:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>15:45:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-14" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005513862">POESPOEKLADANY</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>15:56:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>16:02:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-15" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005513888">HAJDUSZOBOSZLO</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>16:17:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>16:18:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-16" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005513912">DEBRECEN-SZAZABADSAGTELEP</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>16:32:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>17:05:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-17" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005515123">DEBRECEN-SZAZABADSAGTELEP</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>17:08:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>17:09:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-18" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005515131">DEBRECEN-KONDOROS</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>17:13:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>17:14:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-19" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005515149">NAGYCSERE</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>17:18:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>17:19:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-20" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005515156">HALAP</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>17:23:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>17:24:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-21" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005515164">VAMOSPERCS</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>17:30:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>17:37:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-22" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005515172">SZENTANNANPUTZU</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>17:45:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>17:45:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-23" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005515180">NYIRABRANY</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>17:51:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>18:11:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-24" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005509415">NYIRABRANY GR</ScheduledStopPointRef>
+                </Call>
+                <Call id="7-25" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005300941">NYIRABRANY (GR)</ScheduledStopPointRef>
+                </Call>
+                <Call id="7-26" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005345153">VALEA LUI MIHAI</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>19:26:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>19:44:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-27" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005345323">CAREI</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>20:09:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>20:10:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-28" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005345452">SATU MARU</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>20:43:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>20:47:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-29" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005341884">ODOREU</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>20:57:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>20:58:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-30" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005341860">MEDIESU AURIT</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>21:07:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>21:08:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-31" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005341846">APA</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>21:16:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>21:17:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-32" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005341822">SEINI</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>21:29:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>21:30:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-33" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005341779">CICARLAU</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>21:45:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>21:46:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="7-34" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:005341638">BAIA MARA</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>22:08:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+              <checkConstraints>
+                <CheckConstraint id="7@0008102980" version="any">
+                  <PlaceRef version="any" ref="uic:0008102980">NICKELSDORF GRENZE</PlaceRef>
+                  <CheckProcess>outgoingPassportControl</CheckProcess>
+                </CheckConstraint>
+                <CheckConstraint id="7@005506015" version="any">
+                  <PlaceRef version="any" ref="uic:005506015">HEGYESHALOM GR.</PlaceRef>
+                  <CheckProcess>incomingPassportControl</CheckProcess>
+                </CheckConstraint>
+                <CheckConstraint id="7@005509415" version="any">
+                  <PlaceRef version="any" ref="uic:005509415">NYIRABRANY GR</PlaceRef>
+                  <CheckProcess>outgoingPassportControl</CheckProcess>
+                </CheckConstraint>
+                <CheckConstraint id="7@005300941r" version="any">
+                  <PlaceRef version="any" ref="uic:005300941">NYIRABRANY (GR)</PlaceRef>
+                  <CheckProcess>incomingPassportControl</CheckProcess>
+                </CheckConstraint>
+              </checkConstraints>
+            </ServiceJourney>
+          </vehicleJourneys>
+          <trainNumbers>
+            <TrainNumber id="7" version="any">
+              <ForAdvertisement>686</ForAdvertisement>
+              <ForProduction>686</ForProduction>
+            </TrainNumber>
+          </trainNumbers>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

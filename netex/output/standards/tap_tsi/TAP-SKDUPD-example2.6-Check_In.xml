@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2022-02-15T09:30:46Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2022-02-15T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <dataObjects>
+    <CompositeFrame id="SKDUPD_example_6_CheckIn" version="any">
+      <Name>Example of Encoding for Simple SKDUPD CheckIn example in NeTEx </Name>
+      <codespaces>
+        <Codespace id="op6_cs">
+          <Xmlns>op6</Xmlns>
+          <XmlnsUrl>http://www.operator.fi/</XmlnsUrl>
+          <Description>Operator's data</Description>
+        </Codespace>
+        <Codespace id="uic_cs">
+          <Xmlns>uic</Xmlns>
+          <XmlnsUrl>http://www.uic.org/</XmlnsUrl>
+          <Description>UIC data</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op6_cs"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="RF1" version="any">
+          <dataSources>
+            <DataSource id="uic:0060" version="any"/>
+          </dataSources>
+        </ResourceFrame>
+        <ServiceCalendarFrame id="uic:SKDUPD_example_6_CheckIn" version="any">
+          <operatingPeriods>
+            <UicOperatingPeriod id="uic:SKDUPD_example_6_CheckIn" version="any">
+              <FromDate>2022-01-29T00:00:00</FromDate>
+              <ToDate>2022-04-16T23:59:59</ToDate>
+              <ValidDayBits>100000010000001000000100000010000001000000100000010000001000000100000010000001</ValidDayBits>
+            </UicOperatingPeriod>
+          </operatingPeriods>
+        </ServiceCalendarFrame>
+        <ServiceFrame id="SKDUPD_example_6_CheckIn" version="any">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:008600824" version="any">
+              <Name lang="dk">Nyekoebing G</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008600830" version="any">
+              <Name lang="dk">Gedser Faerge</Name>
+              <StopType>railStation</StopType>
+              <CountryRef ref="dk"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+        </ServiceFrame>
+        <TimetableFrame id="SKDUPD_example_6CheckIn" version="any">
+          <vehicleJourneys>
+            <ServiceJourney id="6" dataSourceRef="uic:0060" changed="2022-01-26T09:51:00" version="any">
+              <Name>Check In</Name>
+              <TransportMode>bus</TransportMode>
+              <TransportSubmode>
+                <BusSubmode>expressBus</BusSubmode>
+              </TransportSubmode>
+              <TypeOfServiceRef ref="32" versionRef="EXTERNAL">bus</TypeOfServiceRef>
+              <DepartureTime>08:06:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef ref="uic:SKDUPD_example_6_CheckIn"/>
+              </dayTypes>
+              <OperatorRef ref="uic:X284" versionRef="EXTERNAL">Movia</OperatorRef>
+              <trainNumbers>
+                <TrainNumberRef ref="74000015"/>
+              </trainNumbers>
+              <calls>
+                <Call id="6-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008600824">Nyekoebing G</ScheduledStopPointRef>
+                  <Arrival>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <Time>08:06:00</Time>
+                  </Departure>
+                  <Note>Check in time 0803</Note>
+                </Call>
+                <Call id="6-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="uic:008600830">Gedser Faerge</ScheduledStopPointRef>
+                  <Arrival>
+                    <Time>08:46:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+              <facilities>
+                <ServiceFacilitySet id="6@F26" version="any">
+                  <TypeOfFacilityRef ref="F26" versionRef="EXTERNAL"/>
+                  <LuggageCarriageFacilityList>cyclesAllowed</LuggageCarriageFacilityList>
+                </ServiceFacilitySet>
+                <ServiceFacilitySet id="6@F5" version="any">
+                  <TypeOfFacilityRef ref="F5" versionRef="EXTERNAL"/>
+                  <FareClasses>secondClass</FareClasses>
+                </ServiceFacilitySet>
+                <ServiceFacilitySet id="6@F72" version="any">
+                  <TypeOfFacilityRef ref="F72" versionRef="EXTERNAL"/>
+                  <AccommodationFacilityList>familyCarriage</AccommodationFacilityList>
+                </ServiceFacilitySet>
+                <ServiceFacilitySet id="6@reservation" version="any">
+                  <TypeOfFacilityRef ref="19" versionRef="EXTERNAL"/>
+                  <ServiceReservationFacilityList>reservationsCompulsory</ServiceReservationFacilityList>
+                </ServiceFacilitySet>
+              </facilities>
+              <checkConstraints>
+                <CheckConstraint id="6@008600824@checkin" version="any">
+                  <PlaceRef version="any" ref="uic:008600824"/>
+                  <CheckProcess>boarding</CheckProcess>
+                  <delays>
+                    <CheckConstraintDelay id="6@008600824@checkin" version="any">
+                      <Name>Checking minimum duration</Name>
+                      <MinimumLikelyDelay>PT3M</MinimumLikelyDelay>
+                    </CheckConstraintDelay>
+                  </delays>
+                </CheckConstraint>
+              </checkConstraints>
+            </ServiceJourney>
+          </vehicleJourneys>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

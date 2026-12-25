@@ -1,0 +1,3428 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:siri="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <Description>Simple TAP Station example</Description>
+  <dataObjects>
+    <CompositeFrame id="tap:01" version="1">
+      <codespaces>
+        <Codespace id="tap:tap">
+          <Xmlns>tap</Xmlns>
+          <XmlnsUrl>http://www.era.eu/station</XmlnsUrl>
+          <Description>TAP TSI location </Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="tap:tap"/>
+        <DefaultResponsibilitySetRef version="any" ref="tap:1080"/>
+      </FrameDefaults>
+      <frames>
+        <FareFrame id="tap:EXC01" dataSourceRef="tap:db" version="any" responsibilitySetRef="tap:1080">
+          <FrameDefaults>
+            <DefaultDataSourceRef version="any" ref="tap:db"/>
+          </FrameDefaults>
+          <fareScheduledStopPoints>
+            <FareScheduledStopPoint id="15345" version="01">
+              <ValidBetween>
+                <FromDate>2012-12-09T00:00:00Z</FromDate>
+                <ToDate>2099-12-31T24:00:00Z</ToDate>
+              </ValidBetween>
+              <keyList>
+                <KeyValue typeOfKey="pictogram">
+                  <Key>1</Key>
+                  <Value>A070</Value>
+                </KeyValue>
+              </keyList>
+              <privateCodes>
+                <PrivateCode type="olduic">00000</PrivateCode>
+              </privateCodes>
+              <Name>Aachen Hbf </Name>
+              <Location>
+                <Longitude>0</Longitude>
+                <Latitude>0</Latitude>
+              </Location>
+              <ShortName>Aachen Hbf</ShortName>
+              <Presentation>
+                <TextFont>2</TextFont>
+              </Presentation>
+              <NameOnRouting>&gt;Aachen Hbf       </NameOnRouting>
+              <AccountingStopPointRef ref="15345"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:11068" dataSourceRef="tap:db" version="01">
+              <validityConditions>
+                <AvailabilityCondition id="tap:11068" version="any">
+                  <FromDate>1996-06-21T00:00:00</FromDate>
+                  <ToDate>2099-12-31T23:59:59</ToDate>
+                </AvailabilityCondition>
+              </validityConditions>
+              <keyList>
+                <KeyValue>
+                  <Key>Pictogram1</Key>
+                  <Value>01</Value>
+                </KeyValue>
+              </keyList>
+              <Name lang="de">Frankfurt (Main) Hauptbahnhof</Name>
+              <Location>
+                <Longitude>123.45</Longitude>
+                <Latitude>23.454</Latitude>
+              </Location>
+              <groupMemberships>
+                <ZoneRef ref="tap:Zone:abc"/>
+              </groupMemberships>
+              <tariffZones>
+                <TariffZoneRef version="01" ref="tap:11068"/>
+              </tariffZones>
+              <ShortName lang="de">Frankfurt (Main) Hbf</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+              <NameOnRouting lang="de">Frankfurt (M)</NameOnRouting>
+              <AccountingStopPointRef version="01" ref="tap:11068"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:11704" dataSourceRef="tap:db" version="01">
+              <validityConditions>
+                <AvailabilityCondition id="tap:11704" version="any">
+                  <FromDate>1996-06-21T00:00:00</FromDate>
+                  <ToDate>2099-12-31T23:59:59</ToDate>
+                </AvailabilityCondition>
+              </validityConditions>
+              <Name lang="de">Frankfurt (Main) Galluswarte</Name>
+              <tariffZones>
+                <TariffZoneRef version="01" ref="tap:11068"/>
+              </tariffZones>
+              <ShortName lang="de">Frankfurt (M) Galluswarte</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+              <AccountingStopPointRef version="01" ref="tap:11068"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:32564" dataSourceRef="tap:db" version="01">
+              <validityConditions>
+                <AvailabilityCondition id="tap:32564" version="any">
+                  <FromDate>1996-06-21T00:00:00</FromDate>
+                  <ToDate>2099-12-31T23:59:59</ToDate>
+                </AvailabilityCondition>
+              </validityConditions>
+              <Name lang="de">Frankfurt (Main) Messe</Name>
+              <tariffZones>
+                <TariffZoneRef version="01" ref="tap:11068"/>
+              </tariffZones>
+              <ShortName lang="de">Frankfurt (M) Messe</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+              <AccountingStopPointRef version="01" ref="tap:11068"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:11097" dataSourceRef="tap:db" version="01">
+              <validityConditions>
+                <AvailabilityCondition id="tap:11097" version="any">
+                  <FromDate>1996-06-21T00:00:00</FromDate>
+                  <ToDate>2099-12-31T23:59:59</ToDate>
+                </AvailabilityCondition>
+              </validityConditions>
+              <Name lang="de">Frankfurt-Griesheim</Name>
+              <tariffZones>
+                <TariffZoneRef version="01" ref="tap:11068"/>
+              </tariffZones>
+              <ShortName lang="de">Frankfurt-Griesheim</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+              <AccountingStopPointRef version="01" ref="tap:11068"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:11101" dataSourceRef="tap:db" version="01">
+              <validityConditions>
+                <AvailabilityCondition id="tap:11101" version="any">
+                  <FromDate>1996-06-21T00:00:00</FromDate>
+                  <ToDate>2099-12-31T23:59:59</ToDate>
+                </AvailabilityCondition>
+              </validityConditions>
+              <Name lang="de">Frankfurt-Hochst</Name>
+              <tariffZones>
+                <TariffZoneRef version="01" ref="tap:11068"/>
+              </tariffZones>
+              <ShortName lang="de">Frankfurt-Hochst</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+              <AccountingStopPointRef version="01" ref="tap:11068"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:11088" dataSourceRef="tap:db" version="01">
+              <validityConditions>
+                <AvailabilityCondition id="tap:11088" version="any">
+                  <FromDate>1996-06-21T00:00:00</FromDate>
+                  <ToDate>2099-12-31T23:59:59</ToDate>
+                </AvailabilityCondition>
+              </validityConditions>
+              <Name lang="de">Frankfurt-Niederrad</Name>
+              <tariffZones>
+                <TariffZoneRef version="01" ref="tap:11068"/>
+              </tariffZones>
+              <ShortName lang="de">Frankfurt-Niederrad</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+              <AccountingStopPointRef version="01" ref="tap:11068"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:11139" dataSourceRef="tap:db" version="01">
+              <validityConditions>
+                <AvailabilityCondition id="tap:11139" version="any">
+                  <FromDate>1996-06-21T00:00:00</FromDate>
+                  <ToDate>2099-12-31T23:59:59</ToDate>
+                </AvailabilityCondition>
+              </validityConditions>
+              <Name lang="de">Frankfurt (Main) Hauptw.</Name>
+              <tariffZones>
+                <TariffZoneRef version="01" ref="tap:11068"/>
+              </tariffZones>
+              <ShortName lang="de">Frankfurt (M) Hauptw.</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+              <AccountingStopPointRef version="01" ref="tap:11068"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:11080" dataSourceRef="tap:db" version="01">
+              <validityConditions>
+                <AvailabilityCondition id="tap:11080" version="any">
+                  <FromDate>1996-06-21T00:00:00</FromDate>
+                  <ToDate>2099-12-31T23:59:59</ToDate>
+                </AvailabilityCondition>
+              </validityConditions>
+              <Name lang="de">Frankfurt (Main) Ost</Name>
+              <tariffZones>
+                <TariffZoneRef version="01" ref="tap:11068"/>
+              </tariffZones>
+              <ShortName lang="de">Frankfurt (Main) Ost</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+              <AccountingStopPointRef version="01" ref="tap:11068"/>
+              <BorderPointRef ref="tap:"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:12340" dataSourceRef="tap:db" version="01">
+              <Name lang="de">Kastrup</Name>
+              <tariffZones>
+                <TariffZoneRef version="01" ref="tap:12340"/>
+              </tariffZones>
+              <ShortName lang="de">Kastrup</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+              <BorderPointRef version="01" ref="tap:19"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:20178" dataSourceRef="tap:db" version="01">
+              <Name lang="de">Kiefersfelden</Name>
+              <ShortName lang="de">Kiefersfelden</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="de"/>
+              <BorderPointRef version="01" ref="tap:463"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:02184" dataSourceRef="tap:db" version="01">
+              <Name lang="de">Kufstein</Name>
+              <ShortName lang="de">Kufstein</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="at"/>
+              <BorderPointRef version="01" ref="tap:463"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:21006" dataSourceRef="tap:db" version="01">
+              <Name lang="fl">Antwerpen Centraal</Name>
+              <tariffZones>
+                <TariffZoneRef version="01" ref="tap:25466"/>
+              </tariffZones>
+              <ShortName lang="it">Antwerpen C</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="be"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:41004" dataSourceRef="tap:db" version="01">
+              <Name lang="fr">Liège-Guillemins</Name>
+              <tariffZones>
+                <TariffZoneRef version="01" ref="tap:25466"/>
+              </tariffZones>
+              <ShortName lang="fr">Liège-Guillemins</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="be"/>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:11781" dataSourceRef="tap:db" version="01">
+              <Name lang="it">Reggio di Calabria Centrale</Name>
+              <tariffZones>
+                <TariffZoneRef version="01" ref="tap:12340"/>
+              </tariffZones>
+              <ShortName lang="it">Reggio Cal. C.le</ShortName>
+              <StopType>railStation</StopType>
+              <CountryRef ref="it"/>
+            </FareScheduledStopPoint>
+          </fareScheduledStopPoints>
+        </FareFrame>
+        <ServiceFrame id="tap:EXC01" version="any">
+          <FrameDefaults>
+            <DefaultDataSourceRef version="any" ref="tap:db"/>
+          </FrameDefaults>
+          <tariffZones>
+            <TariffZone id="tap:11068" version="01">
+              <Name>Frankfurt (M)</Name>
+            </TariffZone>
+            <TariffZone id="tap:12340" version="01">
+              <Name>Kastrup</Name>
+            </TariffZone>
+            <TariffZone id="tap:25466" version="01">
+              <privateCodes>
+                <PrivateCode type="UIC">1 0 8 8</PrivateCode>
+              </privateCodes>
+              <Name lang="en">All Belgium Stations</Name>
+              <members>
+                <FareScheduledStopPointRef version="01" ref="tap:21006"/>
+                <FareScheduledStopPointRef version="01" ref="tap:41004"/>
+              </members>
+            </TariffZone>
+          </tariffZones>
+        </ServiceFrame>
+        <FareFrame id="tap:fs02" version="any">
+          <Name>Tap COde  table b1.1.3 Border Points</Name>
+          <FrameDefaults>
+            <DefaultDataSourceRef version="any" ref="tap:uic"/>
+          </FrameDefaults>
+          <borderPoints>
+            <BorderPoint id="tap:19" dataSourceRef="tap:uic" version="01">
+              <Name>Kastrup(Gr)</Name>
+              <ShortName>Kastrup(Gr)</ShortName>
+              <Description>DSB; SJ</Description>
+              <GroupOfOperators id="tap:19" version="01">
+                <members>
+                  <OperatorRef ref="tap:DSB"/>
+                  <OperatorRef ref="tap:SJ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:20" dataSourceRef="tap:uic" version="01">
+              <Name>Frederikshavn</Name>
+              <ShortName>Frederikshavn</ShortName>
+              <Description>DSB; SJ</Description>
+              <GroupOfOperators id="tap:20" version="01">
+                <members>
+                  <OperatorRef ref="tap:DSB"/>
+                  <OperatorRef ref="tap:SJ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:22" dataSourceRef="tap:uic" version="01">
+              <Name>Sassnitz(Gr)</Name>
+              <ShortName>Sassnitz(Gr)</ShortName>
+              <Description>DB; SJ</Description>
+              <GroupOfOperators id="tap:22" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:SJ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:23" dataSourceRef="tap:uic" version="01">
+              <Name>Puttgarden(MS)</Name>
+              <ShortName>Puttgarden(MS)</ShortName>
+              <Description>DB; DSB</Description>
+              <GroupOfOperators id="tap:23" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:DSB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:28" dataSourceRef="tap:uic" version="01">
+              <Name>Hirtshals</Name>
+              <ShortName>Hirtshals</ShortName>
+              <Description>DSB; NSB</Description>
+              <GroupOfOperators id="tap:28" version="01">
+                <members>
+                  <OperatorRef ref="tap:DSB"/>
+                  <OperatorRef ref="tap:NSB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:30" dataSourceRef="tap:uic" version="01">
+              <Name>Helsingborg(Gr)</Name>
+              <ShortName>Helsingborg(Gr)</ShortName>
+              <Description>DSB; SJ</Description>
+              <GroupOfOperators id="tap:30" version="01">
+                <members>
+                  <OperatorRef ref="tap:DSB"/>
+                  <OperatorRef ref="tap:SJ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:31" dataSourceRef="tap:uic" version="01">
+              <Name>Malmö C</Name>
+              <ShortName>Malmoe C</ShortName>
+              <Description>DSB; SJ</Description>
+              <GroupOfOperators id="tap:31" version="01">
+                <members>
+                  <OperatorRef ref="tap:DSB"/>
+                  <OperatorRef ref="tap:SJ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:32" dataSourceRef="tap:uic" version="01">
+              <Name>København Havn</Name>
+              <ShortName>Kobenhavn Havn</ShortName>
+              <Description>DSB; SJ</Description>
+              <GroupOfOperators id="tap:32" version="01">
+                <members>
+                  <OperatorRef ref="tap:DSB"/>
+                  <OperatorRef ref="tap:SJ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:85" dataSourceRef="tap:uic" version="01">
+              <Name>Harwich(PQ)</Name>
+              <ShortName>Harwich</ShortName>
+              <Description>ATOC; DB; DSB; NS</Description>
+              <GroupOfOperators id="tap:85" version="01">
+                <members>
+                  <OperatorRef ref="tap:ATOC"/>
+                  <OperatorRef ref="tap:db"/>
+                  <OperatorRef ref="tap:DSB"/>
+                  <OperatorRef ref="tap:NS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:86" dataSourceRef="tap:uic" version="01">
+              <Name>Dover</Name>
+              <ShortName>Dover</ShortName>
+              <Description>ATOC; SNCF</Description>
+              <GroupOfOperators id="tap:86" version="01">
+                <members>
+                  <OperatorRef ref="tap:ATOC"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:135" dataSourceRef="tap:uic" version="01">
+              <Name>Ystad</Name>
+              <ShortName>Ystad</ShortName>
+              <Description>DSB; SJ</Description>
+              <GroupOfOperators id="tap:135" version="01">
+                <members>
+                  <OperatorRef ref="tap:DSB"/>
+                  <OperatorRef ref="tap:SJ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:216" dataSourceRef="tap:uic" version="01">
+              <Name>Jeumont(fr)</Name>
+              <ShortName>Jeumont(fr)</ShortName>
+              <Description>SNCB; SNCF</Description>
+              <GroupOfOperators id="tap:216" version="01">
+                <members>
+                  <OperatorRef ref="tap:SNCB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:217" dataSourceRef="tap:uic" version="01">
+              <Name>Quévy(fr)</Name>
+              <ShortName>Quevy(fr)</ShortName>
+              <Description>SNCB; SNCF</Description>
+              <GroupOfOperators id="tap:217" version="01">
+                <members>
+                  <OperatorRef ref="tap:SNCB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:219" dataSourceRef="tap:uic" version="01">
+              <Name>Jeumont(fr)/Quévy(fr)</Name>
+              <ShortName>Jeumont/Quevy(fr)</ShortName>
+              <Description>SNCB; SNCF</Description>
+              <GroupOfOperators id="tap:219" version="01">
+                <members>
+                  <OperatorRef ref="tap:SNCB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:220" dataSourceRef="tap:uic" version="01">
+              <Name>Blandain(fr)</Name>
+              <ShortName>Blandain(fr)</ShortName>
+              <Description>SNCB; SNCF</Description>
+              <GroupOfOperators id="tap:220" version="01">
+                <members>
+                  <OperatorRef ref="tap:SNCB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:221" dataSourceRef="tap:uic" version="01">
+              <Name>Tourcoing(fr)</Name>
+              <ShortName>Tourcoing(fr)</ShortName>
+              <Description>SNCB; SNCF</Description>
+              <GroupOfOperators id="tap:221" version="01">
+                <members>
+                  <OperatorRef ref="tap:SNCB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:222" dataSourceRef="tap:uic" version="01">
+              <Name>Blandain(fr)/Tourcoin(fr)</Name>
+              <ShortName>Bland./Tourc.(fr)</ShortName>
+              <Description>SNCB; SNCF</Description>
+              <GroupOfOperators id="tap:222" version="01">
+                <members>
+                  <OperatorRef ref="tap:SNCB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:235" dataSourceRef="tap:uic" version="01">
+              <Name>Bettembourg(fr)</Name>
+              <ShortName>Bettembourg(fr)</ShortName>
+              <Description>CFL; SNCF</Description>
+              <GroupOfOperators id="tap:235" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFL"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:240" dataSourceRef="tap:uic" version="01">
+              <Name>Ventimiglia(fr)</Name>
+              <ShortName>Ventimiglia(fr)</ShortName>
+              <Description>SNCF; TI</Description>
+              <GroupOfOperators id="tap:240" version="01">
+                <members>
+                  <OperatorRef ref="tap:SNCF"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:241" dataSourceRef="tap:uic" version="01">
+              <Name>Limone-Confine</Name>
+              <ShortName>Limone-Confine</ShortName>
+              <Description>SNCF; TI</Description>
+              <GroupOfOperators id="tap:241" version="01">
+                <members>
+                  <OperatorRef ref="tap:SNCF"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:242" dataSourceRef="tap:uic" version="01">
+              <Name>Modane(fr)</Name>
+              <ShortName>Modane(fr)</ShortName>
+              <Description>SNCF; TI</Description>
+              <GroupOfOperators id="tap:xjx" version="01">
+                <members>
+                  <OperatorRef ref="tap:SNCF"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:243" dataSourceRef="tap:uic" version="01">
+              <Name>Piene(fr)</Name>
+              <ShortName>Piene(fr)</ShortName>
+              <Description>SNCF; TI</Description>
+              <GroupOfOperators id="tap:243" version="01">
+                <members>
+                  <OperatorRef ref="tap:SNCF"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:250" dataSourceRef="tap:uic" version="01">
+              <Name>Le Châtelard(fr)</Name>
+              <ShortName>Le Chatelard(fr)</ShortName>
+              <Description>CFF/SBB; SNCF</Description>
+              <GroupOfOperators id="tap:250" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:252" dataSourceRef="tap:uic" version="01">
+              <Name>Genève-Eaux-Vives</Name>
+              <ShortName>Geneve-Eaux-Vives</ShortName>
+              <Description>CFF/SBB; SNCF</Description>
+              <GroupOfOperators id="tap:252" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:253" dataSourceRef="tap:uic" version="01">
+              <Name>Genève</Name>
+              <ShortName>Geneve</ShortName>
+              <Description>CFF/SBB; SNCF</Description>
+              <GroupOfOperators id="tap:253" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:254" dataSourceRef="tap:uic" version="01">
+              <Name>Vallorbe(fr)</Name>
+              <ShortName>Vallorbe(fr)</ShortName>
+              <Description>CFF/SBB; SNCF</Description>
+              <GroupOfOperators id="tap:254" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:255" dataSourceRef="tap:uic" version="01">
+              <Name>Les Verrières(fr)</Name>
+              <ShortName>Les Verrieres(fr)</ShortName>
+              <Description>CFF/SBB; SNCF</Description>
+              <GroupOfOperators id="tap:255" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:256" dataSourceRef="tap:uic" version="01">
+              <Name>Le Locle(Gr)</Name>
+              <ShortName>Le Locle(Gr)</ShortName>
+              <Description>CFF/SBB; SNCF</Description>
+              <GroupOfOperators id="tap:256" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:259" dataSourceRef="tap:uic" version="01">
+              <Name>Basel SBB</Name>
+              <ShortName>Basel SBB</ShortName>
+              <Description>CFF/SBB; SNCF</Description>
+              <GroupOfOperators id="tap:259" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:270" dataSourceRef="tap:uic" version="01">
+              <Name>St. Margrethen</Name>
+              <ShortName>St. Margrethen</ShortName>
+              <Description>CFF/SBB; ÖBB</Description>
+              <GroupOfOperators id="tap:270" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:271" dataSourceRef="tap:uic" version="01">
+              <Name>Buchs(SG)</Name>
+              <ShortName>Buchs(SG)</ShortName>
+              <Description>CFF/SBB; ÖBB</Description>
+              <GroupOfOperators id="tap:271" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:280" dataSourceRef="tap:uic" version="01">
+              <Name>Badajoz(fr)</Name>
+              <ShortName>Badajoz(fr)</ShortName>
+              <Description>CP; RENFE</Description>
+              <GroupOfOperators id="tap:280" version="01">
+                <members>
+                  <OperatorRef ref="tap:CP"/>
+                  <OperatorRef ref="tap:RENFE"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:281" dataSourceRef="tap:uic" version="01">
+              <Name>Valencia de Alcantara(fr)</Name>
+              <ShortName>V.Alcantara(fr)</ShortName>
+              <Description>CP; RENFE</Description>
+              <GroupOfOperators id="tap:281" version="01">
+                <members>
+                  <OperatorRef ref="tap:CP"/>
+                  <OperatorRef ref="tap:RENFE"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:282" dataSourceRef="tap:uic" version="01">
+              <Name>Fuentes Onoro(fr)</Name>
+              <ShortName>Fuentes Onoro(fr)</ShortName>
+              <Description>CP; RENFE</Description>
+              <GroupOfOperators id="tap:282" version="01">
+                <members>
+                  <OperatorRef ref="tap:CP"/>
+                  <OperatorRef ref="tap:RENFE"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:283" dataSourceRef="tap:uic" version="01">
+              <Name>Barca de Alva(fr)</Name>
+              <ShortName>Barca de Alva(fr)</ShortName>
+              <Description>CP; RENFE</Description>
+              <GroupOfOperators id="tap:283" version="01">
+                <members>
+                  <OperatorRef ref="tap:CP"/>
+                  <OperatorRef ref="tap:RENFE"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:284" dataSourceRef="tap:uic" version="01">
+              <Name>Valenca(fr)</Name>
+              <ShortName>Valenca(fr)</ShortName>
+              <Description>CP; RENFE</Description>
+              <GroupOfOperators id="tap:284" version="01">
+                <members>
+                  <OperatorRef ref="tap:CP"/>
+                  <OperatorRef ref="tap:RENFE"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:290" dataSourceRef="tap:uic" version="01">
+              <Name>Port-Bou(fr)</Name>
+              <ShortName>Port-Bou(fr)</ShortName>
+              <Description>RENFE; SNCF</Description>
+              <GroupOfOperators id="tap:290" version="01">
+                <members>
+                  <OperatorRef ref="tap:RENFE"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:291" dataSourceRef="tap:uic" version="01">
+              <Name>Latour de Carol-Entveigt</Name>
+              <ShortName>Latour de Carol</ShortName>
+              <Description>RENFE; SNCF</Description>
+              <GroupOfOperators id="tap:291" version="01">
+                <members>
+                  <OperatorRef ref="tap:RENFE"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:292" dataSourceRef="tap:uic" version="01">
+              <Name>Canfranc(fr)</Name>
+              <ShortName>Canfranc(fr)</ShortName>
+              <Description>RENFE; SNCF</Description>
+              <GroupOfOperators id="tap:292" version="01">
+                <members>
+                  <OperatorRef ref="tap:RENFE"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:293" dataSourceRef="tap:uic" version="01">
+              <Name>Hendaye(fr)</Name>
+              <ShortName>Hendaye(fr)</ShortName>
+              <Description>RENFE; SNCF</Description>
+              <GroupOfOperators id="tap:293" version="01">
+                <members>
+                  <OperatorRef ref="tap:RENFE"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:303" dataSourceRef="tap:uic" version="01">
+              <Name>Roosendaal(fr)</Name>
+              <ShortName>Roosendaal(fr)</ShortName>
+              <Description>NS; SNCB</Description>
+              <GroupOfOperators id="tap:303" version="01">
+                <members>
+                  <OperatorRef ref="tap:NS"/>
+                  <OperatorRef ref="tap:SNCB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:308" dataSourceRef="tap:uic" version="01">
+              <Name>Visé(fr)</Name>
+              <ShortName>Vise(fr)</ShortName>
+              <Description>NS; SNCB</Description>
+              <GroupOfOperators id="tap:308" version="01">
+                <members>
+                  <OperatorRef ref="tap:NS"/>
+                  <OperatorRef ref="tap:SNCB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:310" dataSourceRef="tap:uic" version="01">
+              <Name>Villa-Opicina(fr)</Name>
+              <ShortName>Villa-Opicina(fr)</ShortName>
+              <Description>SZ; TI</Description>
+              <GroupOfOperators id="tap:310" version="01">
+                <members>
+                  <OperatorRef ref="tap:SZ"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:312" dataSourceRef="tap:uic" version="01">
+              <Name>Nova Gorica(fr)</Name>
+              <ShortName>Nova Gorica(fr)</ShortName>
+              <Description>SZ; TI</Description>
+              <GroupOfOperators id="tap:312" version="01">
+                <members>
+                  <OperatorRef ref="tap:SZ"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:320" dataSourceRef="tap:uic" version="01">
+              <Name>Tirano</Name>
+              <ShortName>Tirano</ShortName>
+              <Description>CFF/SBB; TI</Description>
+              <GroupOfOperators id="tap:320" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:321" dataSourceRef="tap:uic" version="01">
+              <Name>Chiasso</Name>
+              <ShortName>Chiasso</ShortName>
+              <Description>CFF/SBB; TI</Description>
+              <GroupOfOperators id="tap:321" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:322" dataSourceRef="tap:uic" version="01">
+              <Name>Pino transito</Name>
+              <ShortName>Pino transito</ShortName>
+              <Description>CFF/SBB; TI</Description>
+              <GroupOfOperators id="tap:GroupOfOperators322" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:323" dataSourceRef="tap:uic" version="01">
+              <Name>Camedo transito</Name>
+              <ShortName>Camedo transito</ShortName>
+              <Description>CFF/SBB; TI</Description>
+              <GroupOfOperators id="tap:323" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:324" dataSourceRef="tap:uic" version="01">
+              <Name>Iselle transito</Name>
+              <ShortName>Iselle transito</ShortName>
+              <Description>CFF/SBB; TI</Description>
+              <GroupOfOperators id="tap:324" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:330" dataSourceRef="tap:uic" version="01">
+              <Name>Tarvisio Boscoverde</Name>
+              <ShortName>Tarvisio B.verde</ShortName>
+              <Description>ÖBB; TI</Description>
+              <GroupOfOperators id="tap:330" version="01">
+                <members>
+                  <OperatorRef ref="tap:OBB"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:331" dataSourceRef="tap:uic" version="01">
+              <Name>San Candido/Innichen</Name>
+              <ShortName>San Candido/Inni.</ShortName>
+              <Description>ÖBB; TI</Description>
+              <GroupOfOperators id="tap:331" version="01">
+                <members>
+                  <OperatorRef ref="tap:OBB"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:332" dataSourceRef="tap:uic" version="01">
+              <Name>Brennero/Brenner</Name>
+              <ShortName>Brennero/Brenner</ShortName>
+              <Description>ÖBB; TI</Description>
+              <GroupOfOperators id="tap:332" version="01">
+                <members>
+                  <OperatorRef ref="tap:OBB"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:340" dataSourceRef="tap:uic" version="01">
+              <Name>Gouvy(fr)</Name>
+              <ShortName>Gouvy(fr)</ShortName>
+              <Description>CFL; SNCB</Description>
+              <GroupOfOperators id="tap:340" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFL"/>
+                  <OperatorRef ref="tap:SNCB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:341" dataSourceRef="tap:uic" version="01">
+              <Name>Athus(Gr)</Name>
+              <ShortName>Athus(Gr)</ShortName>
+              <Description>CFL; SNCB</Description>
+              <GroupOfOperators id="tap:341" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFL"/>
+                  <OperatorRef ref="tap:SNCB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:342" dataSourceRef="tap:uic" version="01">
+              <Name>Sterpenich(fr)</Name>
+              <ShortName>Sterpenich(fr)</ShortName>
+              <Description>CFL; SNCB</Description>
+              <GroupOfOperators id="tap:342" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFL"/>
+                  <OperatorRef ref="tap:SNCB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:343" dataSourceRef="tap:uic" version="01">
+              <Name>Rodange(fr)</Name>
+              <ShortName>Rodange(fr)</ShortName>
+              <Description>CFL; SNCF</Description>
+              <GroupOfOperators id="tap:343" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFL"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:350" dataSourceRef="tap:uic" version="01">
+              <Name>Gevgelija(fr)</Name>
+              <ShortName>Gevgelija(fr)</ShortName>
+              <Description>CFARYM; OSE</Description>
+              <GroupOfOperators id="tap:344" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFARYM"/>
+                  <OperatorRef ref="tap:OSE"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:351" dataSourceRef="tap:uic" version="01">
+              <Name>Kremenica(fr)</Name>
+              <ShortName>Kremenica(fr)</ShortName>
+              <Description>CFARYM; OSE</Description>
+              <GroupOfOperators id="tap:351" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFARYM"/>
+                  <OperatorRef ref="tap:OSE"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:360" dataSourceRef="tap:uic" version="01">
+              <Name>Haparanda(Gr)</Name>
+              <ShortName>Haparanda(Gr)</ShortName>
+              <Description>SJ; VR</Description>
+              <GroupOfOperators id="tap:360" version="01">
+                <members>
+                  <OperatorRef ref="tap:SJ"/>
+                  <OperatorRef ref="tap:VR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:361" dataSourceRef="tap:uic" version="01">
+              <Name>Hanko</Name>
+              <ShortName>Hanko</ShortName>
+              <Description>ATTICA; VR</Description>
+              <GroupOfOperators id="tap:361" version="01">
+                <members>
+                  <OperatorRef ref="tap:ATTICA"/>
+                  <OperatorRef ref="tap:VR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:400" dataSourceRef="tap:uic" version="01">
+              <Name>Chiasso o Iselle</Name>
+              <ShortName>Chiasso o Iselle</ShortName>
+              <Description>CFF/SBB; TI</Description>
+              <GroupOfOperators id="tap:400" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:405" dataSourceRef="tap:uic" version="01">
+              <Name>Toender(Gr)</Name>
+              <ShortName>Toender(Gr)</ShortName>
+              <Description>DB; DSB</Description>
+              <GroupOfOperators id="tap:405" version="01">
+                <members>
+                  <OperatorRef ref="tap:db"/>
+                  <OperatorRef ref="tap:DSB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:406" dataSourceRef="tap:uic" version="01">
+              <Name>Flensburg(Gr)</Name>
+              <ShortName>Flensburg(Gr)</ShortName>
+              <Description>DB; DSB</Description>
+              <GroupOfOperators id="tap:406" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:DSB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:410" dataSourceRef="tap:uic" version="01">
+              <Name>Weener(Gr)</Name>
+              <ShortName>Weener(Gr)</ShortName>
+              <Description>DB; NS</Description>
+              <GroupOfOperators id="tap:410" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:NS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:412" dataSourceRef="tap:uic" version="01">
+              <Name>Bad Bentheim(Gr)</Name>
+              <ShortName>Bad Bentheim(Gr)</ShortName>
+              <Description>DB; NS</Description>
+              <GroupOfOperators id="tap:412" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:NS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:413" dataSourceRef="tap:uic" version="01">
+              <Name>Gronau(Westf)(Gr)</Name>
+              <ShortName>Gronau(Westf)(Gr)</ShortName>
+              <Description>DB; NS</Description>
+              <GroupOfOperators id="tap:413" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:NS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:416" dataSourceRef="tap:uic" version="01">
+              <Name>Emmerich(Gr)</Name>
+              <ShortName>Emmerich(Gr)</ShortName>
+              <Description>DB; NS</Description>
+              <GroupOfOperators id="tap:416" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:NS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:418" dataSourceRef="tap:uic" version="01">
+              <Name>Venlo(Gr)</Name>
+              <ShortName>Venlo(Gr)</ShortName>
+              <Description>DB; NS</Description>
+              <GroupOfOperators id="tap::418" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:NS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:420" dataSourceRef="tap:uic" version="01">
+              <Name>Herzogenrath(Gr)</Name>
+              <ShortName>Herzogenrath(Gr)</ShortName>
+              <Description>DB; NS</Description>
+              <GroupOfOperators id="tap:420" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:NS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:440" dataSourceRef="tap:uic" version="01">
+              <Name>Spielfeld(Gr)</Name>
+              <ShortName>Spielfeld(Gr)</ShortName>
+              <Description>SZ; ÖBB</Description>
+              <GroupOfOperators id="tap:440" version="01">
+                <members>
+                  <OperatorRef ref="tap:SZ"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:441" dataSourceRef="tap:uic" version="01">
+              <Name>Bleiburg(Gr)</Name>
+              <ShortName>Bleiburg(Gr)</ShortName>
+              <Description>SZ; ÖBB</Description>
+              <GroupOfOperators id="tap:441" version="01">
+                <members>
+                  <OperatorRef ref="tap:SZ"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:442" dataSourceRef="tap:uic" version="01">
+              <Name>Jesenice(Gr)</Name>
+              <ShortName>Jesenice(Gr)</ShortName>
+              <Description>SZ; ÖBB</Description>
+              <GroupOfOperators id="tap:442" version="01">
+                <members>
+                  <OperatorRef ref="tap:SZ"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:452" dataSourceRef="tap:uic" version="01">
+              <Name>Aachen Süd(Gr)</Name>
+              <ShortName>Aachen Sued(Gr)</ShortName>
+              <Description>DB; SNCB</Description>
+              <GroupOfOperators id="tap:452" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:SNCB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:460" dataSourceRef="tap:uic" version="01">
+              <Name>Passau Hbf</Name>
+              <ShortName>Passau Hbf</ShortName>
+              <Description>DB; ÖBB</Description>
+              <GroupOfOperators id="tap:460" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:461" dataSourceRef="tap:uic" version="01">
+              <Name>Simbach(Inn)</Name>
+              <ShortName>Simbach(Inn)</ShortName>
+              <Description>DB; ÖBB</Description>
+              <GroupOfOperators id="tap:461" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:462" dataSourceRef="tap:uic" version="01">
+              <Name>Salzburg Hbf</Name>
+              <ShortName>Salzburg Hbf</ShortName>
+              <Description>DB; ÖBB</Description>
+              <GroupOfOperators id="tap:462" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:463" dataSourceRef="tap:uic" version="01">
+              <Name>Kufstein</Name>
+              <ShortName>Kufstein</ShortName>
+              <Description>DB; ÖBB</Description>
+              <GroupOfOperators id="tap:463" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:464" dataSourceRef="tap:uic" version="01">
+              <Name>Mittenwald(Gr)</Name>
+              <ShortName>Mittenwald(Gr)</ShortName>
+              <Description>DB; ÖBB</Description>
+              <GroupOfOperators id="tap:464" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:467" dataSourceRef="tap:uic" version="01">
+              <Name>Lindau Hbf</Name>
+              <ShortName>Lindau Hbf</ShortName>
+              <Description>DB; ÖBB</Description>
+              <GroupOfOperators id="tap:467" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:470" dataSourceRef="tap:uic" version="01">
+              <Name>Neuenburg(Gr)</Name>
+              <ShortName>Neuenburg(Gr)</ShortName>
+              <Description>DB; SNCF</Description>
+              <GroupOfOperators id="tap:470" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:471" dataSourceRef="tap:uic" version="01">
+              <Name>Kehl(Gr)</Name>
+              <ShortName>Kehl(Gr)</ShortName>
+              <Description>DB; SNCF</Description>
+              <GroupOfOperators id="tap:471" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:472" dataSourceRef="tap:uic" version="01">
+              <Name>Lauterbourg(fr)</Name>
+              <ShortName>Lauterbourg(fr)</ShortName>
+              <Description>DB; SNCF</Description>
+              <GroupOfOperators id="tap:472" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:473" dataSourceRef="tap:uic" version="01">
+              <Name>Wissembourg(fr)</Name>
+              <ShortName>Wissembourg(fr)</ShortName>
+              <Description>DB; SNCF</Description>
+              <GroupOfOperators id="tap:473" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:475" dataSourceRef="tap:uic" version="01">
+              <Name>Hanweiler(Gr)</Name>
+              <ShortName>Hanweiler(Gr)</ShortName>
+              <Description>DB; SNCF</Description>
+              <GroupOfOperators id="tap:475" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:476" dataSourceRef="tap:uic" version="01">
+              <Name>Forbach(fr)</Name>
+              <ShortName>Forbach(fr)</ShortName>
+              <Description>DB; SNCF</Description>
+              <GroupOfOperators id="tap:476" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:479" dataSourceRef="tap:uic" version="01">
+              <Name>Apach(fr)</Name>
+              <ShortName>Apach(fr)</ShortName>
+              <Description>DB; SNCF</Description>
+              <GroupOfOperators id="tap:479" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:491" dataSourceRef="tap:uic" version="01">
+              <Name>Basel Bad Bf</Name>
+              <ShortName>Basel Bad Bf</ShortName>
+              <Description>CFF/SBB; DB</Description>
+              <GroupOfOperators id="tap:491" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:DB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:492" dataSourceRef="tap:uic" version="01">
+              <Name>Waldshut(Gr)</Name>
+              <ShortName>Waldshut(Gr)</ShortName>
+              <Description>CFF/SBB; DB</Description>
+              <GroupOfOperators id="tap:492" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:DB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:493" dataSourceRef="tap:uic" version="01">
+              <Name>Schaffhausen</Name>
+              <ShortName>Schaffhausen</ShortName>
+              <Description>CFF/SBB; DB</Description>
+              <GroupOfOperators id="tap:493" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:DB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:495" dataSourceRef="tap:uic" version="01">
+              <Name>Konstanz</Name>
+              <ShortName>Konstanz</ShortName>
+              <Description>CFF/SBB; DB</Description>
+              <GroupOfOperators id="tap:495" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                  <OperatorRef ref="tap:DB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:501" dataSourceRef="tap:uic" version="01">
+              <Name>Sid(Gr)</Name>
+              <ShortName>Sid(Gr)</ShortName>
+              <Description>HZ; ZS</Description>
+              <GroupOfOperators id="tap:501" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:ZS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:502" dataSourceRef="tap:uic" version="01">
+              <Name>Erdut(Gr)</Name>
+              <ShortName>Erdut(Gr)</ShortName>
+              <Description>HZ; ZS</Description>
+              <GroupOfOperators id="tap:502" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:ZS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:512" dataSourceRef="tap:uic" version="01">
+              <Name>Pythion(fr)</Name>
+              <ShortName>Pythion(fr)</ShortName>
+              <Description>OSE; TCDD</Description>
+              <GroupOfOperators id="tap:512" version="01">
+                <members>
+                  <OperatorRef ref="tap:OSE"/>
+                  <OperatorRef ref="tap:TCDD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:520" dataSourceRef="tap:uic" version="01">
+              <Name>Metkovic(Gr)</Name>
+              <ShortName>Metkovic(Gr)</ShortName>
+              <Description>HZ; ZFBH</Description>
+              <GroupOfOperators id="tap:520" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:ZFBH"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:522" dataSourceRef="tap:uic" version="01">
+              <Name>Dobrljin(Gr)</Name>
+              <ShortName>Dobrljin(Gr)</ShortName>
+              <Description>HZ; ZRS</Description>
+              <GroupOfOperators id="tap:522" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:ZRS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:523" dataSourceRef="tap:uic" version="01">
+              <Name>Slavonski Brod(Gr)</Name>
+              <ShortName>Slavonski Brod Gr</ShortName>
+              <Description>HZ; ZRS</Description>
+              <GroupOfOperators id="tap:523" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:ZRS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:524" dataSourceRef="tap:uic" version="01">
+              <Name>Slavonski Samac(Gr)</Name>
+              <ShortName>Slav. Samac(Gr)</ShortName>
+              <Description>HZ; ZRS</Description>
+              <GroupOfOperators id="tap:524" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:ZRS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:525" dataSourceRef="tap:uic" version="01">
+              <Name>Brcko(Gr)</Name>
+              <ShortName>Brcko(Gr)</ShortName>
+              <Description>HZ; ZFBH; ZRS</Description>
+              <GroupOfOperators id="tap:525" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:ZFBH"/>
+                  <OperatorRef ref="tap:ZRS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:540" dataSourceRef="tap:uic" version="01">
+              <Name>Vassijaure(Gr)</Name>
+              <ShortName>Vassijaure(Gr)</ShortName>
+              <Description>NSB; SJ</Description>
+              <GroupOfOperators id="tap:540" version="01">
+                <members>
+                  <OperatorRef ref="tap:NSB"/>
+                  <OperatorRef ref="tap:SJ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:541" dataSourceRef="tap:uic" version="01">
+              <Name>Storlien(Gr)</Name>
+              <ShortName>Storlien(Gr)</ShortName>
+              <Description>NSB; SJ</Description>
+              <GroupOfOperators id="tap:GroupOfOperators541" version="01">
+                <members>
+                  <OperatorRef ref="tap:NSB"/>
+                  <OperatorRef ref="tap:SJ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:542" dataSourceRef="tap:uic" version="01">
+              <Name>Charlottenberg(Gr)</Name>
+              <ShortName>Charlottenb(Gr)</ShortName>
+              <Description>NSB; SJ</Description>
+              <GroupOfOperators id="tap:541" version="01">
+                <members>
+                  <OperatorRef ref="tap:NSB"/>
+                  <OperatorRef ref="tap:SJ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:543" dataSourceRef="tap:uic" version="01">
+              <Name>Kornsjö(Gr)</Name>
+              <ShortName>Kornsjoe(Gr)</ShortName>
+              <Description>NSB; SJ</Description>
+              <GroupOfOperators id="tap:543" version="01">
+                <members>
+                  <OperatorRef ref="tap:NSB"/>
+                  <OperatorRef ref="tap:SJ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:550" dataSourceRef="tap:uic" version="01">
+              <Name>Mursko Sredisce(Gr)</Name>
+              <ShortName>Mursko Sredisce</ShortName>
+              <Description>HZ; SZ</Description>
+              <GroupOfOperators id="tap:550" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:SZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:551" dataSourceRef="tap:uic" version="01">
+              <Name>Cakovec(Gr)</Name>
+              <ShortName>Cakovec(Gr)</ShortName>
+              <Description>HZ; SZ</Description>
+              <GroupOfOperators id="tap:GroupOfOperators551" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:SZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:552" dataSourceRef="tap:uic" version="01">
+              <Name>Rogatec(Gr)</Name>
+              <ShortName>Rogatec(Gr)</ShortName>
+              <Description>HZ; SZ</Description>
+              <GroupOfOperators id="tap:552" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:SZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:553" dataSourceRef="tap:uic" version="01">
+              <Name>Kumrovec(Gr)</Name>
+              <ShortName>Kumrovec(Gr)</ShortName>
+              <Description>HZ; SZ</Description>
+              <GroupOfOperators id="tap:553" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:SZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:554" dataSourceRef="tap:uic" version="01">
+              <Name>Dobova(Gr)</Name>
+              <ShortName>Dobova(Gr)</ShortName>
+              <Description>HZ; SZ</Description>
+              <GroupOfOperators id="tap:554" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:SZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:555" dataSourceRef="tap:uic" version="01">
+              <Name>Metlika(Gr)</Name>
+              <ShortName>Metlika(Gr)</ShortName>
+              <Description>HZ; SZ</Description>
+              <GroupOfOperators id="tap:555" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:SZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:556" dataSourceRef="tap:uic" version="01">
+              <Name>Sapjane(Gr)</Name>
+              <ShortName>Sapjane(Gr)</ShortName>
+              <Description>HZ; SZ</Description>
+              <GroupOfOperators id="tap:556" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:SZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:557" dataSourceRef="tap:uic" version="01">
+              <Name>Buzet(Gr)</Name>
+              <ShortName>Buzet(Gr)</ShortName>
+              <Description>HZ; SZ</Description>
+              <GroupOfOperators id="tap:557" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:SZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:580" dataSourceRef="tap:uic" version="01">
+              <Name>Igel(Gr)</Name>
+              <ShortName>Igel(Gr)</ShortName>
+              <Description>CFL; DB</Description>
+              <GroupOfOperators id="tap:580" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFL"/>
+                  <OperatorRef ref="tap:DB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:601" dataSourceRef="tap:uic" version="01">
+              <Name>Hegyeshalom(Gr)</Name>
+              <ShortName>Hegyeshalom(Gr)</ShortName>
+              <Description>MAV; ÖBB</Description>
+              <GroupOfOperators id="tap:601" version="01">
+                <members>
+                  <OperatorRef ref="tap:MAV"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:609" dataSourceRef="tap:uic" version="01">
+              <Name>Pamhagen(Gr)</Name>
+              <ShortName>Pamhagen(Gr)</ShortName>
+              <Description>GYSEV/ROeEE; ÖBB</Description>
+              <GroupOfOperators id="tap:609" version="01">
+                <members>
+                  <OperatorRef ref="tap:GYSEV/ROeEE"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:610" dataSourceRef="tap:uic" version="01">
+              <Name>Summerau(Gr)</Name>
+              <ShortName>Summerau(Gr)</ShortName>
+              <Description>CD; ÖBB</Description>
+              <GroupOfOperators id="tap:610" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:611" dataSourceRef="tap:uic" version="01">
+              <Name>Gmünd(Gr)</Name>
+              <ShortName>Gmuend(Gr)</ShortName>
+              <Description>CD; ÖBB</Description>
+              <GroupOfOperators id="tap:611" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:612" dataSourceRef="tap:uic" version="01">
+              <Name>Retz(Gr)</Name>
+              <ShortName>Retz(Gr)</ShortName>
+              <Description>CD; ÖBB</Description>
+              <GroupOfOperators id="tap:612" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:613" dataSourceRef="tap:uic" version="01">
+              <Name>Breclav(Gr)</Name>
+              <ShortName>Breclav(Gr)</ShortName>
+              <Description>CD; ÖBB</Description>
+              <GroupOfOperators id="tap:613" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:616" dataSourceRef="tap:uic" version="01">
+              <Name>Marchegg(Gr)</Name>
+              <ShortName>Marchegg(Gr)</ShortName>
+              <Description>ÖBB; ZSSK</Description>
+              <GroupOfOperators id="tap:616" version="01">
+                <members>
+                  <OperatorRef ref="tap:OBB"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:617" dataSourceRef="tap:uic" version="01">
+              <Name>Kittsee(Gr)</Name>
+              <ShortName>Kittsee(Gr)</ShortName>
+              <Description>ÖBB; ZSSK</Description>
+              <GroupOfOperators id="tap:617" version="01">
+                <members>
+                  <OperatorRef ref="tap:OBB"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:620" dataSourceRef="tap:uic" version="01">
+              <Name>Dimitrovgrad(fr)</Name>
+              <ShortName>Dimitrovgrad(fr)</ShortName>
+              <Description>BDZ; ZS</Description>
+              <GroupOfOperators id="tap:620" version="01">
+                <members>
+                  <OperatorRef ref="tap:BDZ"/>
+                  <OperatorRef ref="tap:ZS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:642" dataSourceRef="tap:uic" version="01">
+              <Name>Furth i Wald(Gr)</Name>
+              <ShortName>Furth i Wald(Gr)</ShortName>
+              <Description>CD; DB</Description>
+              <GroupOfOperators id="tap:642" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:DB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:643" dataSourceRef="tap:uic" version="01">
+              <Name>Bayerisch Eisenstein</Name>
+              <ShortName>Bayerisch Eisenst</ShortName>
+              <Description>CD; DB</Description>
+              <GroupOfOperators id="tap:643" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:DB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:644" dataSourceRef="tap:uic" version="01">
+              <Name>Cheb(Gr)</Name>
+              <ShortName>Cheb(Gr)</ShortName>
+              <Description>CD; DB</Description>
+              <GroupOfOperators id="tap:644" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:DB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:646" dataSourceRef="tap:uic" version="01">
+              <Name>Vojtanov(Gr)</Name>
+              <ShortName>Vojtanov(Gr)</ShortName>
+              <Description>CD; DB</Description>
+              <GroupOfOperators id="tap:646" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:DB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:647" dataSourceRef="tap:uic" version="01">
+              <Name>Potucky(Gr)</Name>
+              <ShortName>Potucky(Gr)</ShortName>
+              <Description>CD; DB</Description>
+              <GroupOfOperators id="tap:647" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:DB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:648" dataSourceRef="tap:uic" version="01">
+              <Name>Vejprty(Gr)</Name>
+              <ShortName>Vejprty(Gr)</ShortName>
+              <Description>CD; DB</Description>
+              <GroupOfOperators id="tap:648" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:DB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:649" dataSourceRef="tap:uic" version="01">
+              <Name>Schöna(Gr)</Name>
+              <ShortName>Schoena(Gr)</ShortName>
+              <Description>CD; DB</Description>
+              <GroupOfOperators id="tap:649" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:DB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:655" dataSourceRef="tap:uic" version="01">
+              <Name>Rumburk(Gr)</Name>
+              <ShortName>Rumburk(Gr)</ShortName>
+              <Description>CD; DB</Description>
+              <GroupOfOperators id="tap:655" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:DB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:658" dataSourceRef="tap:uic" version="01">
+              <Name>Zittau(Gr)</Name>
+              <ShortName>Zittau(Gr)</ShortName>
+              <Description>CD; DB</Description>
+              <GroupOfOperators id="tap:658" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:DB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:660" dataSourceRef="tap:uic" version="01">
+              <Name>Jimbolia(fr)</Name>
+              <ShortName>Jimbolia(fr)</ShortName>
+              <Description>CFR; ZS</Description>
+              <GroupOfOperators id="tap:660" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFR"/>
+                  <OperatorRef ref="tap:ZS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:661" dataSourceRef="tap:uic" version="01">
+              <Name>Vrsac(fr)</Name>
+              <ShortName>Vrsac(fr)</ShortName>
+              <Description>CFR; ZS</Description>
+              <GroupOfOperators id="tap:661" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFR"/>
+                  <OperatorRef ref="tap:ZS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:671" dataSourceRef="tap:uic" version="01">
+              <Name>Bijelo Polje(Gr)</Name>
+              <ShortName>Bijelo Polje(Gr)</ShortName>
+              <Description>ZCG; ZS</Description>
+              <GroupOfOperators id="tap:671" version="01">
+                <members>
+                  <OperatorRef ref="tap:ZCG"/>
+                  <OperatorRef ref="tap:ZS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:676" dataSourceRef="tap:uic" version="01">
+              <Name>Tabanovci(fr)</Name>
+              <ShortName>Tabanovci(fr)</ShortName>
+              <Description>CFARYM; ZS</Description>
+              <GroupOfOperators id="tap:676" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFARYM"/>
+                  <OperatorRef ref="tap:ZS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:678" dataSourceRef="tap:uic" version="01">
+              <Name>Deneral Jankovic(fr)</Name>
+              <ShortName>Djen.Jankovic(fr)</ShortName>
+              <Description>CFARYM; ZS</Description>
+              <GroupOfOperators id="tap:678" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFARYM"/>
+                  <OperatorRef ref="tap:ZS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:681" dataSourceRef="tap:uic" version="01">
+              <Name>Grambow(Gr)</Name>
+              <ShortName>Grambow(Gr)</ShortName>
+              <Description>DB; PKP</Description>
+              <GroupOfOperators id="tap:681" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:684" dataSourceRef="tap:uic" version="01">
+              <Name>Tantow(Gr)</Name>
+              <ShortName>Tantow(Gr)</ShortName>
+              <Description>DB; PKP</Description>
+              <GroupOfOperators id="tap:684" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:686" dataSourceRef="tap:uic" version="01">
+              <Name>Kostrzyn(Gr)</Name>
+              <ShortName>Kostrzyn(Gr)</ShortName>
+              <Description>DB; PKP</Description>
+              <GroupOfOperators id="tap:686" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:687" dataSourceRef="tap:uic" version="01">
+              <Name>Frankfurt(Oder)(Gr)</Name>
+              <ShortName>Frankfurt(O)(Gr)</ShortName>
+              <Description>DB; PKP</Description>
+              <GroupOfOperators id="tap:687" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:688" dataSourceRef="tap:uic" version="01">
+              <Name>Gubin(Gr)</Name>
+              <ShortName>Gubin(Gr)</ShortName>
+              <Description>DB; PKP</Description>
+              <GroupOfOperators id="tap:688" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:690" dataSourceRef="tap:uic" version="01">
+              <Name>Forst(Gr)</Name>
+              <ShortName>Forst(Gr)</ShortName>
+              <Description>DB; PKP</Description>
+              <GroupOfOperators id="tap:690" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:698" dataSourceRef="tap:uic" version="01">
+              <Name>Zgorzelec(Gr)</Name>
+              <ShortName>Zgorzelec(Gr)</ShortName>
+              <Description>DB; PKP</Description>
+              <GroupOfOperators id="tap:698" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:703" dataSourceRef="tap:uic" version="01">
+              <Name>Kapikule(Gr)</Name>
+              <ShortName>Kapikule(Gr)</ShortName>
+              <Description>BDZ; TCDD</Description>
+              <GroupOfOperators id="tap:703" version="01">
+                <members>
+                  <OperatorRef ref="tap:BDZ"/>
+                  <OperatorRef ref="tap:TCDD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:711" dataSourceRef="tap:uic" version="01">
+              <Name>Subotica(Gr)</Name>
+              <ShortName>Subotica(Gr)</ShortName>
+              <Description>MAV; ZS</Description>
+              <GroupOfOperators id="tap:711" version="01">
+                <members>
+                  <OperatorRef ref="tap:MAV"/>
+                  <OperatorRef ref="tap:ZS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:712" dataSourceRef="tap:uic" version="01">
+              <Name>Röszke(Gr)</Name>
+              <ShortName>Roeszke(Gr)</ShortName>
+              <Description>MAV; ZS</Description>
+              <GroupOfOperators id="tap:712" version="01">
+                <members>
+                  <OperatorRef ref="tap:MAV"/>
+                  <OperatorRef ref="tap:ZS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:720" dataSourceRef="tap:uic" version="01">
+              <Name>Vainikkala(Gr)</Name>
+              <ShortName>Vainikkala(Gr)</ShortName>
+              <Description>RZD; VR</Description>
+              <GroupOfOperators id="tap:720" version="01">
+                <members>
+                  <OperatorRef ref="tap:RZD"/>
+                  <OperatorRef ref="tap:VR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:730" dataSourceRef="tap:uic" version="01">
+              <Name>Kotoriba(Gr)</Name>
+              <ShortName>Kotoriba(Gr)</ShortName>
+              <Description>HZ; MAV</Description>
+              <GroupOfOperators id="tap:730" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:MAV"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:731" dataSourceRef="tap:uic" version="01">
+              <Name>Koprivnica(Gr)</Name>
+              <ShortName>Koprivnica(Gr)</ShortName>
+              <Description>HZ; MAV</Description>
+              <GroupOfOperators id="tap:731" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:MAV"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:733" dataSourceRef="tap:uic" version="01">
+              <Name>Magyarbóly(Gr)</Name>
+              <ShortName>Magyarboly(Gr)</ShortName>
+              <Description>HZ; MAV</Description>
+              <GroupOfOperators id="tap:733" version="01">
+                <members>
+                  <OperatorRef ref="tap:HZ"/>
+                  <OperatorRef ref="tap:MAV"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:760" dataSourceRef="tap:uic" version="01">
+              <Name>Kulata(Gr)</Name>
+              <ShortName>Kulata(Gr)</ShortName>
+              <Description>BDZ ; OSE</Description>
+              <GroupOfOperators id="tap:760" version="01">
+                <members>
+                  <OperatorRef ref="tap:BDZ "/>
+                  <OperatorRef ref="tap:OSE"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:761" dataSourceRef="tap:uic" version="01">
+              <Name>Svilengrad(Gr)</Name>
+              <ShortName>Svilengrad(Gr)</ShortName>
+              <Description>BDZ ; OSE</Description>
+              <GroupOfOperators id="tap:761" version="01">
+                <members>
+                  <OperatorRef ref="tap:BDZ "/>
+                  <OperatorRef ref="tap:OSE"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:774" dataSourceRef="tap:uic" version="01">
+              <Name>Hodos(Gr)</Name>
+              <ShortName>Hodos(Gr)</ShortName>
+              <Description>MAV; SZ</Description>
+              <GroupOfOperators id="tap:774" version="01">
+                <members>
+                  <OperatorRef ref="tap:MAV"/>
+                  <OperatorRef ref="tap:SZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:790" dataSourceRef="tap:uic" version="01">
+              <Name>Györ</Name>
+              <ShortName>Gyoer</ShortName>
+              <Description>GYSEV/ROeEE; MAV</Description>
+              <GroupOfOperators id="tap:790" version="01">
+                <members>
+                  <OperatorRef ref="tap:GYSEV/ROeEE"/>
+                  <OperatorRef ref="tap:MAV"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:791" dataSourceRef="tap:uic" version="01">
+              <Name>Csorna</Name>
+              <ShortName>Csorna</ShortName>
+              <Description>GYSEV/ROeEE; MAV</Description>
+              <GroupOfOperators id="tap:791" version="01">
+                <members>
+                  <OperatorRef ref="tap:GYSEV/ROeEE"/>
+                  <OperatorRef ref="tap:MAV"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:792" dataSourceRef="tap:uic" version="01">
+              <Name>Körmend</Name>
+              <ShortName>Koermend</ShortName>
+              <Description>GYSEV/ROeEE; MAV</Description>
+              <GroupOfOperators id="tap:792" version="01">
+                <members>
+                  <OperatorRef ref="tap:GYSEV/ROeEE"/>
+                  <OperatorRef ref="tap:MAV"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:794" dataSourceRef="tap:uic" version="01">
+              <Name>Szombathely</Name>
+              <ShortName>Szombathely</ShortName>
+              <Description>GYSEV/ROeEE; MAV</Description>
+              <GroupOfOperators id="tap:794" version="01">
+                <members>
+                  <OperatorRef ref="tap:GYSEV/ROeEE"/>
+                  <OperatorRef ref="tap:MAV"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:796" dataSourceRef="tap:uic" version="01">
+              <Name>Sopron</Name>
+              <ShortName>Sopron</ShortName>
+              <Description>GYSEV/ROeEE; ÖBB</Description>
+              <GroupOfOperators id="tap:796" version="01">
+                <members>
+                  <OperatorRef ref="tap:GYSEV/ROeEE"/>
+                  <OperatorRef ref="tap:OBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:822" dataSourceRef="tap:uic" version="01">
+              <Name>Mezimesti(Gr)</Name>
+              <ShortName>Mezimesti(Gr)</ShortName>
+              <Description>CD; PKP</Description>
+              <GroupOfOperators id="tap:822" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:823" dataSourceRef="tap:uic" version="01">
+              <Name>Lichkov(Gr)</Name>
+              <ShortName>Lichkov(Gr)</ShortName>
+              <Description>CD; PKP</Description>
+              <GroupOfOperators id="tap:823" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:824" dataSourceRef="tap:uic" version="01">
+              <Name>Glucholazy(Gr)</Name>
+              <ShortName>Glucholazy(Gr)</ShortName>
+              <Description>CZ; PL</Description>
+              <GroupOfOperators id="tap:824" version="01">
+                <members>
+                  <OperatorRef ref="tap:CZ"/>
+                  <OperatorRef ref="tap:PL"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:825" dataSourceRef="tap:uic" version="01">
+              <Name>Bohumin(Gr)</Name>
+              <ShortName>Bohumin(Gr)</ShortName>
+              <Description>CD; PKP</Description>
+              <GroupOfOperators id="tap:825" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:826" dataSourceRef="tap:uic" version="01">
+              <Name>Zebrzydowice(Gr)</Name>
+              <ShortName>Zebrzydowice(Gr)</ShortName>
+              <Description>CD; PKP</Description>
+              <GroupOfOperators id="tap:826" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:827" dataSourceRef="tap:uic" version="01">
+              <Name>Ceský Tesin(Gr)</Name>
+              <ShortName>Cesky Tesin(Gr)</ShortName>
+              <Description>CD; PKP</Description>
+              <GroupOfOperators id="tap:827" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:830" dataSourceRef="tap:uic" version="01">
+              <Name>Braniewo(Gr)</Name>
+              <ShortName>Braniewo(Gr)</ShortName>
+              <Description>PKP; RZD</Description>
+              <GroupOfOperators id="tap:830" version="01">
+                <members>
+                  <OperatorRef ref="tap:PKP"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:834" dataSourceRef="tap:uic" version="01">
+              <Name>Skalité(Gr)</Name>
+              <ShortName>Skalite(Gr)</ShortName>
+              <Description>PKP; ZSSK</Description>
+              <GroupOfOperators id="tap:834" version="01">
+                <members>
+                  <OperatorRef ref="tap:PKP"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:835" dataSourceRef="tap:uic" version="01">
+              <Name>Plavec(Gr)</Name>
+              <ShortName>Plavec(Gr)</ShortName>
+              <Description>PKP; ZSSK</Description>
+              <GroupOfOperators id="tap:835" version="01">
+                <members>
+                  <OperatorRef ref="tap:PKP"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:836" dataSourceRef="tap:uic" version="01">
+              <Name>Lupkow(Gr)</Name>
+              <ShortName>Lupkow(Gr)</ShortName>
+              <Description>PKP; ZSSK</Description>
+              <GroupOfOperators id="tap:836" version="01">
+                <members>
+                  <OperatorRef ref="tap:PKP"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:840" dataSourceRef="tap:uic" version="01">
+              <Name>Mockava(Gr)</Name>
+              <ShortName>Mockava(Gr)</ShortName>
+              <Description>LG; PKP</Description>
+              <GroupOfOperators id="tap:840" version="01">
+                <members>
+                  <OperatorRef ref="tap:LG"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:844" dataSourceRef="tap:uic" version="01">
+              <Name>Bruzgi(Gr)</Name>
+              <ShortName>Bruzgi(Gr)</ShortName>
+              <Description>BC; PKP</Description>
+              <GroupOfOperators id="tap:844" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:846" dataSourceRef="tap:uic" version="01">
+              <Name>Czeremcha(Gr)</Name>
+              <ShortName>Czeremcha(Gr)</ShortName>
+              <Description>BC; PKP</Description>
+              <GroupOfOperators id="tap:846" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:847" dataSourceRef="tap:uic" version="01">
+              <Name>Brest(Gr)</Name>
+              <ShortName>Brest(Gr)</ShortName>
+              <Description>BC; PKP</Description>
+              <GroupOfOperators id="tap:847" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:PKP"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:880" dataSourceRef="tap:uic" version="01">
+              <Name>Sátoraljaújhely(Gr)</Name>
+              <ShortName>Satoraljaujh.(Gr)</ShortName>
+              <Description>MAV; ZSSK</Description>
+              <GroupOfOperators id="tap:880" version="01">
+                <members>
+                  <OperatorRef ref="tap:MAV"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:881" dataSourceRef="tap:uic" version="01">
+              <Name>Cana(Gr)</Name>
+              <ShortName>Cana(Gr)</ShortName>
+              <Description>MAV; ZSSK</Description>
+              <GroupOfOperators id="tap:881" version="01">
+                <members>
+                  <OperatorRef ref="tap:MAV"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:883" dataSourceRef="tap:uic" version="01">
+              <Name>Bánréve(Gr)</Name>
+              <ShortName>Banreve(Gr)</ShortName>
+              <Description>MAV; ZSSK</Description>
+              <GroupOfOperators id="tap:883" version="01">
+                <members>
+                  <OperatorRef ref="tap:MAV"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:884" dataSourceRef="tap:uic" version="01">
+              <Name>Filakovo(Gr)</Name>
+              <ShortName>Filakovo(Gr)</ShortName>
+              <Description>MAV; ZSSK</Description>
+              <GroupOfOperators id="tap:884" version="01">
+                <members>
+                  <OperatorRef ref="tap:MAV"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:887" dataSourceRef="tap:uic" version="01">
+              <Name>Szob(Gr)</Name>
+              <ShortName>Szob(Gr)</ShortName>
+              <Description>MAV; ZSSK</Description>
+              <GroupOfOperators id="tap:887" version="01">
+                <members>
+                  <OperatorRef ref="tap:MAV"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:888" dataSourceRef="tap:uic" version="01">
+              <Name>Komárom(Gr)</Name>
+              <ShortName>Komarom(Gr)</ShortName>
+              <Description>MAV; ZSSK</Description>
+              <GroupOfOperators id="tap:888" version="01">
+                <members>
+                  <OperatorRef ref="tap:MAV"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:889" dataSourceRef="tap:uic" version="01">
+              <Name>Rajka(Gr)</Name>
+              <ShortName>Rajka(Gr)</ShortName>
+              <Description>MAV; ZSSK</Description>
+              <GroupOfOperators id="tap:889" version="01">
+                <members>
+                  <OperatorRef ref="tap:MAV"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:890" dataSourceRef="tap:uic" version="01">
+              <Name>Kuty(Gr)</Name>
+              <ShortName>Kuty(Gr)</ShortName>
+              <Description>CD; ZSSK</Description>
+              <GroupOfOperators id="tap:890" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:893" dataSourceRef="tap:uic" version="01">
+              <Name>Vrbovce(Gr)</Name>
+              <ShortName>Vrbovce(Gr)</ShortName>
+              <Description>CD; ZSSK</Description>
+              <GroupOfOperators id="tap:893" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:894" dataSourceRef="tap:uic" version="01">
+              <Name>Nemsova(Gr)</Name>
+              <ShortName>Nemsova(Gr)</ShortName>
+              <Description>CD; ZSSK</Description>
+              <GroupOfOperators id="tap:894" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:895" dataSourceRef="tap:uic" version="01">
+              <Name>Horni Lidec(Gr)</Name>
+              <ShortName>Horni Lidec(Gr)</ShortName>
+              <Description>CD; ZSSK</Description>
+              <GroupOfOperators id="tap:895" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:896" dataSourceRef="tap:uic" version="01">
+              <Name>Cadca(Gr)</Name>
+              <ShortName>Cadca(Gr)</ShortName>
+              <Description>CD; ZSSK</Description>
+              <GroupOfOperators id="tap:896" version="01">
+                <members>
+                  <OperatorRef ref="tap:CD"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:930" dataSourceRef="tap:uic" version="01">
+              <Name>Halmeu(Gr)</Name>
+              <ShortName>Halmeu(Gr)</ShortName>
+              <Description>CFR; UZ</Description>
+              <GroupOfOperators id="tap:930" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFR"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:931" dataSourceRef="tap:uic" version="01">
+              <Name>Teresva(Gr)</Name>
+              <ShortName>Teresva(Gr)</ShortName>
+              <Description>CFR; UZ</Description>
+              <GroupOfOperators id="tap:931" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFR"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:934" dataSourceRef="tap:uic" version="01">
+              <Name>Berlebash(Gr)</Name>
+              <ShortName>Berlebash(Gr)</ShortName>
+              <Description>CFR; UZ</Description>
+              <GroupOfOperators id="tap:934" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFR"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:935" dataSourceRef="tap:uic" version="01">
+              <Name>Vicsani(Gr)</Name>
+              <ShortName>Vicsani(Gr)</ShortName>
+              <Description>CFR; UZ</Description>
+              <GroupOfOperators id="tap:935" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFR"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:936" dataSourceRef="tap:uic" version="01">
+              <Name>Ungheni(Gr)</Name>
+              <ShortName>Ungheni(Gr)</ShortName>
+              <Description>CFM; CFR</Description>
+              <GroupOfOperators id="tap:936" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFM"/>
+                  <OperatorRef ref="tap:CFR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:940" dataSourceRef="tap:uic" version="01">
+              <Name>Carei(Gr)</Name>
+              <ShortName>Carei(Gr)</ShortName>
+              <Description>CFR; MAV</Description>
+              <GroupOfOperators id="tap:940" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFR"/>
+                  <OperatorRef ref="tap:MAV"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:941" dataSourceRef="tap:uic" version="01">
+              <Name>Nyírábrány(Gr)</Name>
+              <ShortName>Nyirabrany(Gr)</ShortName>
+              <Description>CFR; MAV</Description>
+              <GroupOfOperators id="tap:941" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFR"/>
+                  <OperatorRef ref="tap:MAV"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:942" dataSourceRef="tap:uic" version="01">
+              <Name>Biharkeresztes(Gr)</Name>
+              <ShortName>Biharkereszt.(Gr)</ShortName>
+              <Description>CFR; MAV</Description>
+              <GroupOfOperators id="tap:942" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFR"/>
+                  <OperatorRef ref="tap:MAV"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:944" dataSourceRef="tap:uic" version="01">
+              <Name>Salonta(Gr)</Name>
+              <ShortName>Salonta(Gr)</ShortName>
+              <Description>CFR; MAV</Description>
+              <GroupOfOperators id="tap:944" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFR"/>
+                  <OperatorRef ref="tap:MAV"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:946" dataSourceRef="tap:uic" version="01">
+              <Name>Curtici(Gr)</Name>
+              <ShortName>Curtici(Gr)</ShortName>
+              <Description>CFR; MAV</Description>
+              <GroupOfOperators id="tap:946" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFR"/>
+                  <OperatorRef ref="tap:MAV"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:950" dataSourceRef="tap:uic" version="01">
+              <Name>Chop(Gr)</Name>
+              <ShortName>Chop(Gr)</ShortName>
+              <Description>UZ; ZSSK</Description>
+              <GroupOfOperators id="tap:950" version="01">
+                <members>
+                  <OperatorRef ref="tap:UZ"/>
+                  <OperatorRef ref="tap:ZSSK"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:955" dataSourceRef="tap:uic" version="01">
+              <Name>Záhony(Gr)</Name>
+              <ShortName>Zahony(Gr)</ShortName>
+              <Description>MAV; UZ</Description>
+              <GroupOfOperators id="tap:955" version="01">
+                <members>
+                  <OperatorRef ref="tap:MAV"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:960" dataSourceRef="tap:uic" version="01">
+              <Name>Jagodin(Gr)</Name>
+              <ShortName>Jagodin(Gr)</ShortName>
+              <Description>PKP; UZ</Description>
+              <GroupOfOperators id="tap:960" version="01">
+                <members>
+                  <OperatorRef ref="tap:PKP"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:961" dataSourceRef="tap:uic" version="01">
+              <Name>Izov(Gr)</Name>
+              <ShortName>Izov(Gr)</ShortName>
+              <Description>PKP; UZ</Description>
+              <GroupOfOperators id="tap:961" version="01">
+                <members>
+                  <OperatorRef ref="tap:PKP"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:962" dataSourceRef="tap:uic" version="01">
+              <Name>Medyka(Gr)</Name>
+              <ShortName>Medyka(Gr)</ShortName>
+              <Description>PKP; UZ</Description>
+              <GroupOfOperators id="tap:962" version="01">
+                <members>
+                  <OperatorRef ref="tap:PKP"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:963" dataSourceRef="tap:uic" version="01">
+              <Name>Starzhava(Gr)</Name>
+              <ShortName>Starzhava(Gr)</ShortName>
+              <Description>PKP; UZ</Description>
+              <GroupOfOperators id="tap:963" version="01">
+                <members>
+                  <OperatorRef ref="tap:PKP"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:966" dataSourceRef="tap:uic" version="01">
+              <Name>Hrebenne(Gr)</Name>
+              <ShortName>Hrebenne(Gr)</ShortName>
+              <Description>PKP; UZ</Description>
+              <GroupOfOperators id="tap:966" version="01">
+                <members>
+                  <OperatorRef ref="tap:PKP"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:970" dataSourceRef="tap:uic" version="01">
+              <Name>Kardam(Gr)</Name>
+              <ShortName>Kardam(Gr)</ShortName>
+              <Description>BDZ; CFR</Description>
+              <GroupOfOperators id="tap:970" version="01">
+                <members>
+                  <OperatorRef ref="tap:BDZ"/>
+                  <OperatorRef ref="tap:CFR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:971" dataSourceRef="tap:uic" version="01">
+              <Name>Russe(Gr)</Name>
+              <ShortName>Russe(Gr)</ShortName>
+              <Description>BDZ; CFR</Description>
+              <GroupOfOperators id="tap:971" version="01">
+                <members>
+                  <OperatorRef ref="tap:BDZ"/>
+                  <OperatorRef ref="tap:CFR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1001" dataSourceRef="tap:uic" version="01">
+              <Name>Sarkiai(Gr)</Name>
+              <ShortName>Sarkiai(Gr)</ShortName>
+              <Description>LDZ; LG</Description>
+              <GroupOfOperators id="tap:1001" version="01">
+                <members>
+                  <OperatorRef ref="tap:LDZ"/>
+                  <OperatorRef ref="tap:LG"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1006" dataSourceRef="tap:uic" version="01">
+              <Name>Kurcums(Gr)</Name>
+              <ShortName>Kurcums(Gr)</ShortName>
+              <Description>LDZ; LG</Description>
+              <GroupOfOperators id="tap:1006" version="01">
+                <members>
+                  <OperatorRef ref="tap:LDZ"/>
+                  <OperatorRef ref="tap:LG"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1010" dataSourceRef="tap:uic" version="01">
+              <Name>Valga(Gr)</Name>
+              <ShortName>Valga(Gr)</ShortName>
+              <Description>EVR; LDZ</Description>
+              <GroupOfOperators id="tap:1010" version="01">
+                <members>
+                  <OperatorRef ref="tap:EVR"/>
+                  <OperatorRef ref="tap:LDZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1022" dataSourceRef="tap:uic" version="01">
+              <Name>Horobichi(Gr)</Name>
+              <ShortName>Horobichi(Gr)</ShortName>
+              <Description>BC; UZ</Description>
+              <GroupOfOperators id="tap:1022" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1026" dataSourceRef="tap:uic" version="01">
+              <Name>Pagegiai(Gr)</Name>
+              <ShortName>Pagegiai(Gr)</ShortName>
+              <Description>LG; RZD</Description>
+              <GroupOfOperators id="tap:1026" version="01">
+                <members>
+                  <OperatorRef ref="tap:LG"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1027" dataSourceRef="tap:uic" version="01">
+              <Name>Kybartai(Gr)</Name>
+              <ShortName>Kybartai(Gr)</ShortName>
+              <Description>LG; RZD</Description>
+              <GroupOfOperators id="tap:1027" version="01">
+                <members>
+                  <OperatorRef ref="tap:LG"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1035" dataSourceRef="tap:uic" version="01">
+              <Name>Karsava(Gr)</Name>
+              <ShortName>Karsava(Gr)</ShortName>
+              <Description>LDZ; RZD</Description>
+              <GroupOfOperators id="tap:1035" version="01">
+                <members>
+                  <OperatorRef ref="tap:LDZ"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1036" dataSourceRef="tap:uic" version="01">
+              <Name>Posin(Gr)</Name>
+              <ShortName>Posin(Gr)</ShortName>
+              <Description>LDZ; RZD</Description>
+              <GroupOfOperators id="tap:1036" version="01">
+                <members>
+                  <OperatorRef ref="tap:LDZ"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1045" dataSourceRef="tap:uic" version="01">
+              <Name>Narva(Gr)</Name>
+              <ShortName>Narva(Gr)</ShortName>
+              <Description>EVR; RZD</Description>
+              <GroupOfOperators id="tap:1045" version="01">
+                <members>
+                  <OperatorRef ref="tap:EVR"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1046" dataSourceRef="tap:uic" version="01">
+              <Name>Orava(Gr)</Name>
+              <ShortName>Orava(Gr)</ShortName>
+              <Description>EVR; RZD</Description>
+              <GroupOfOperators id="tap:1046" version="01">
+                <members>
+                  <OperatorRef ref="tap:EVR"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1050" dataSourceRef="tap:uic" version="01">
+              <Name>Sumskas(Gr)</Name>
+              <ShortName>Sumskas(Gr)</ShortName>
+              <Description>BC; LG</Description>
+              <GroupOfOperators id="tap:1050" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:LG"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1051" dataSourceRef="tap:uic" version="01">
+              <Name>Beniakone(Gr)</Name>
+              <ShortName>Beniakone(Gr)</ShortName>
+              <Description>BC; LG</Description>
+              <GroupOfOperators id="tap:1051" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:LG"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1053" dataSourceRef="tap:uic" version="01">
+              <Name>Poreche(Gr)</Name>
+              <ShortName>Poreche(Gr)</ShortName>
+              <Description>BC; LG</Description>
+              <GroupOfOperators id="tap:1053" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:LG"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1060" dataSourceRef="tap:uic" version="01">
+              <Name>Bigosovo(Gr)</Name>
+              <ShortName>Bigosovo(Gr)</ShortName>
+              <Description>BC; LDZ</Description>
+              <GroupOfOperators id="tap:1060" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:LDZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1070" dataSourceRef="tap:uic" version="01">
+              <Name>Alesca(Gr)</Name>
+              <ShortName>Alesca(Gr)</ShortName>
+              <Description>BC; RZD</Description>
+              <GroupOfOperators id="tap:1070" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1071" dataSourceRef="tap:uic" version="01">
+              <Name>Ezerisce(Gr)</Name>
+              <ShortName>Ezerisce(Gr)</ShortName>
+              <Description>BC; RZD</Description>
+              <GroupOfOperators id="tap:1071" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1072" dataSourceRef="tap:uic" version="01">
+              <Name>Rudnia(Gr)</Name>
+              <ShortName>Rudnia(Gr)</ShortName>
+              <Description>BC; RZD</Description>
+              <GroupOfOperators id="tap:1072" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1073" dataSourceRef="tap:uic" version="01">
+              <Name>Osinovka(Gr)</Name>
+              <ShortName>Osinovka(Gr)</ShortName>
+              <Description>BC; RZD</Description>
+              <GroupOfOperators id="tap:1073" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1076" dataSourceRef="tap:uic" version="01">
+              <Name>Zlynka(Gr)</Name>
+              <ShortName>Zlynka(Gr)</ShortName>
+              <Description>BC; RZD</Description>
+              <GroupOfOperators id="tap:1076" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1102" dataSourceRef="tap:uic" version="01">
+              <Name>Zernovo(Gr)</Name>
+              <ShortName>Zernovo(Gr)</ShortName>
+              <Description>RZD; UZ</Description>
+              <GroupOfOperators id="tap:1102" version="01">
+                <members>
+                  <OperatorRef ref="tap:RZD"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1106" dataSourceRef="tap:uic" version="01">
+              <Name>Krasnuj Hutor(Gr)</Name>
+              <ShortName>Krasnuj Hutor(Gr)</ShortName>
+              <Description>RZD; UZ</Description>
+              <GroupOfOperators id="tap:1106" version="01">
+                <members>
+                  <OperatorRef ref="tap:RZD"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1108" dataSourceRef="tap:uic" version="01">
+              <Name>Topoli(Gr)</Name>
+              <ShortName>Topoli(Gr)</ShortName>
+              <Description>RZD; UZ</Description>
+              <GroupOfOperators id="tap:1108" version="01">
+                <members>
+                  <OperatorRef ref="tap:RZD"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1112" dataSourceRef="tap:uic" version="01">
+              <Name>Gukovo(Gr)</Name>
+              <ShortName>Gukovo(Gr)</ShortName>
+              <Description>RZD; UZ</Description>
+              <GroupOfOperators id="tap:1112" version="01">
+                <members>
+                  <OperatorRef ref="tap:RZD"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1114" dataSourceRef="tap:uic" version="01">
+              <Name>Kvashino(Gr)</Name>
+              <ShortName>Kvashino(Gr)</ShortName>
+              <Description>RZD; UZ</Description>
+              <GroupOfOperators id="tap:1114" version="01">
+                <members>
+                  <OperatorRef ref="tap:RZD"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1120" dataSourceRef="tap:uic" version="01">
+              <Name>Zabolote(Gr)</Name>
+              <ShortName>Zabolote(Gr)</ShortName>
+              <Description>BC; UZ</Description>
+              <GroupOfOperators id="tap:1120" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1121" dataSourceRef="tap:uic" version="01">
+              <Name>Goryn(Gr)</Name>
+              <ShortName>Goryn(Gr)</ShortName>
+              <Description>BC; UZ</Description>
+              <GroupOfOperators id="tap:GroupOfOperators1121" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1122" dataSourceRef="tap:uic" version="01">
+              <Name>Slovechno(Gr)</Name>
+              <ShortName>Slovechno(Gr)</ShortName>
+              <Description>BC; UZ</Description>
+              <GroupOfOperators id="tap:1122" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1123" dataSourceRef="tap:uic" version="01">
+              <Name>Teriuha(Gr)</Name>
+              <ShortName>Teriuha(Gr)</ShortName>
+              <Description>BC; UZ</Description>
+              <GroupOfOperators id="tap:1123" version="01">
+                <members>
+                  <OperatorRef ref="tap:BC"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1140" dataSourceRef="tap:uic" version="01">
+              <Name>Volchinec(Gr)</Name>
+              <ShortName>Volchinec(Gr)</ShortName>
+              <Description>CFM; UZ</Description>
+              <GroupOfOperators id="tap:1140" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFM"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1141" dataSourceRef="tap:uic" version="01">
+              <Name>Kriva(Gr)</Name>
+              <ShortName>Kriva(Gr)</ShortName>
+              <Description>CFM; UZ</Description>
+              <GroupOfOperators id="tap:1141" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFM"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1142" dataSourceRef="tap:uic" version="01">
+              <Name>Larga(Gr)</Name>
+              <ShortName>Larga(Gr)</ShortName>
+              <Description>CFM; UZ</Description>
+              <GroupOfOperators id="tap:1142" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFM"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1143" dataSourceRef="tap:uic" version="01">
+              <Name>Oknica(Gr)</Name>
+              <ShortName>Oknica(Gr)</ShortName>
+              <Description>CFM; UZ</Description>
+              <GroupOfOperators id="tap:1143" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFM"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1146" dataSourceRef="tap:uic" version="01">
+              <Name>Kuchurgan(Gr)</Name>
+              <ShortName>Kuchurgan(Gr)</ShortName>
+              <Description>CFM; UZ</Description>
+              <GroupOfOperators id="tap:1146" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFM"/>
+                  <OperatorRef ref="tap:UZ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1151" dataSourceRef="tap:uic" version="01">
+              <Name>Aksaraiskaia(Gr)</Name>
+              <ShortName>Aksaraiskaia(Gr)</ShortName>
+              <Description>KZH; RZD</Description>
+              <GroupOfOperators id="tap:1151" version="01">
+                <members>
+                  <OperatorRef ref="tap:KZH"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1152" dataSourceRef="tap:uic" version="01">
+              <Name>Ozinki(Gr)</Name>
+              <ShortName>Ozinki(Gr)</ShortName>
+              <Description>KZH; RZD</Description>
+              <GroupOfOperators id="tap:1152" version="01">
+                <members>
+                  <OperatorRef ref="tap:KZH"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1153" dataSourceRef="tap:uic" version="01">
+              <Name>Ileck(Gr)</Name>
+              <ShortName>Ileck(Gr)</ShortName>
+              <Description>KZH; RZD</Description>
+              <GroupOfOperators id="tap:1153" version="01">
+                <members>
+                  <OperatorRef ref="tap:KZH"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1155" dataSourceRef="tap:uic" version="01">
+              <Name>Tobol(Gr)</Name>
+              <ShortName>Tobol(Gr)</ShortName>
+              <Description>KZH; RZD</Description>
+              <GroupOfOperators id="tap:1155" version="01">
+                <members>
+                  <OperatorRef ref="tap:KZH"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1158" dataSourceRef="tap:uic" version="01">
+              <Name>Lokot(Gr)</Name>
+              <ShortName>Lokot(Gr)</ShortName>
+              <Description>KZH; RZD</Description>
+              <GroupOfOperators id="tap:1158" version="01">
+                <members>
+                  <OperatorRef ref="tap:KZH"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1159" dataSourceRef="tap:uic" version="01">
+              <Name>Petropavlovsk(Gr)</Name>
+              <ShortName>Petropavlovsk(Gr)</ShortName>
+              <Description>KZH; RZD</Description>
+              <GroupOfOperators id="tap:1159" version="01">
+                <members>
+                  <OperatorRef ref="tap:KZH"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1211" dataSourceRef="tap:uic" version="01">
+              <Name>Lugovaya(Gr)</Name>
+              <ShortName>Lugovaya(Gr)</ShortName>
+              <Description>KRG; KZH</Description>
+              <GroupOfOperators id="tap:1211" version="01">
+                <members>
+                  <OperatorRef ref="tap:KRG"/>
+                  <OperatorRef ref="tap:KZH"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1501" dataSourceRef="tap:uic" version="01">
+              <Name>Akkari</Name>
+              <ShortName>Akkari</ShortName>
+              <Description>CEL; CFS</Description>
+              <GroupOfOperators id="tap:1501" version="01">
+                <members>
+                  <OperatorRef ref="tap:CEL"/>
+                  <OperatorRef ref="tap:CFS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1560" dataSourceRef="tap:uic" version="01">
+              <Name>Meydanekbez</Name>
+              <ShortName>Meydanekbez</ShortName>
+              <Description>CFS; TCDD</Description>
+              <GroupOfOperators id="tap:1560" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFS"/>
+                  <OperatorRef ref="tap:TCDD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1561" dataSourceRef="tap:uic" version="01">
+              <Name>Cobanbey</Name>
+              <ShortName>Cobanbey</ShortName>
+              <Description>CFS; TCDD</Description>
+              <GroupOfOperators id="tap:1561" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFS"/>
+                  <OperatorRef ref="tap:TCDD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1562" dataSourceRef="tap:uic" version="01">
+              <Name>Nusaybin</Name>
+              <ShortName>Nusaybin</ShortName>
+              <Description>CFS; TCDD</Description>
+              <GroupOfOperators id="tap:1562" version="01">
+                <members>
+                  <OperatorRef ref="tap:CFS"/>
+                  <OperatorRef ref="tap:TCDD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1840" dataSourceRef="tap:uic" version="01">
+              <Name>Mandschuria(Gr)</Name>
+              <ShortName>Mandschuria(Gr)</ShortName>
+              <Description>KZD; RZD</Description>
+              <GroupOfOperators id="tap:1840" version="01">
+                <members>
+                  <OperatorRef ref="tap:KZD"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1845" dataSourceRef="tap:uic" version="01">
+              <Name>Drujba(Gr)</Name>
+              <ShortName>Drujba(Gr)</ShortName>
+              <Description>KZD; KZH</Description>
+              <GroupOfOperators id="tap:1845" version="01">
+                <members>
+                  <OperatorRef ref="tap:KZD"/>
+                  <OperatorRef ref="tap:KZH"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1980" dataSourceRef="tap:uic" version="01">
+              <Name>Tumangan(Gr)</Name>
+              <ShortName>Tumangan(Gr)</ShortName>
+              <Description>RZD; ZC</Description>
+              <GroupOfOperators id="tap:1980" version="01">
+                <members>
+                  <OperatorRef ref="tap:RZD"/>
+                  <OperatorRef ref="tap:ZC"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1990" dataSourceRef="tap:uic" version="01">
+              <Name>Naushki(Gr)</Name>
+              <ShortName>Naushki(Gr)</ShortName>
+              <Description>MTZ; RZD</Description>
+              <GroupOfOperators id="tap:1990" version="01">
+                <members>
+                  <OperatorRef ref="tap:MTZ"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:1991" dataSourceRef="tap:uic" version="01">
+              <Name>Ereenzaw(Gr)</Name>
+              <ShortName>Ereenzaw(Gr)</ShortName>
+              <Description>MTZ; RZD</Description>
+              <GroupOfOperators id="tap:1991" version="01">
+                <members>
+                  <OperatorRef ref="tap:MTZ"/>
+                  <OperatorRef ref="tap:RZD"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2002" dataSourceRef="tap:uic" version="01">
+              <Name>Calais</Name>
+              <ShortName>Calais</ShortName>
+              <Description>GBPR; SNCF</Description>
+              <GroupOfOperators id="tap:2002" version="01">
+                <members>
+                  <OperatorRef ref="tap:GBPR"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2003" dataSourceRef="tap:uic" version="01">
+              <Name>Boulogne</Name>
+              <ShortName>Boulogne</ShortName>
+              <Description>GBPR; SNCF</Description>
+              <GroupOfOperators id="tap:2003" version="01">
+                <members>
+                  <OperatorRef ref="tap:GBPR"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2004" dataSourceRef="tap:uic" version="01">
+              <Name>Dieppe</Name>
+              <ShortName>Dieppe</ShortName>
+              <Description>GBPR; SNCF</Description>
+              <GroupOfOperators id="tap:2004" version="01">
+                <members>
+                  <OperatorRef ref="tap:GBPR"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2006" dataSourceRef="tap:uic" version="01">
+              <Name>Le Havre</Name>
+              <ShortName>Le Havre</ShortName>
+              <Description>CIE; GBPR; SNCF</Description>
+              <GroupOfOperators id="tap:2006" version="01">
+                <members>
+                  <OperatorRef ref="tap:CIE"/>
+                  <OperatorRef ref="tap:GBPR"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2008" dataSourceRef="tap:uic" version="01">
+              <Name>Cherbourg C</Name>
+              <ShortName>Cherbourg C</ShortName>
+              <Description>CIE; SNCF</Description>
+              <GroupOfOperators id="tap:2008" version="01">
+                <members>
+                  <OperatorRef ref="tap:CIE"/>
+                  <OperatorRef ref="tap:SNCF"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2050" dataSourceRef="tap:uic" version="01">
+              <Name>Algeciras-Puerto</Name>
+              <ShortName>Algeciras-Puerto</ShortName>
+              <Description>ONCFM; RENFE</Description>
+              <GroupOfOperators id="tap:2050" version="01">
+                <members>
+                  <OperatorRef ref="tap:ONCFM"/>
+                  <OperatorRef ref="tap:RENFE"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2051" dataSourceRef="tap:uic" version="01">
+              <Name>Málaga</Name>
+              <ShortName>Malaga</ShortName>
+              <Description>ONCFM; RENFE</Description>
+              <GroupOfOperators id="tap:2051" version="01">
+                <members>
+                  <OperatorRef ref="tap:ONCFM"/>
+                  <OperatorRef ref="tap:RENFE"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2061" dataSourceRef="tap:uic" version="01">
+              <Name>Fishguard Harb</Name>
+              <ShortName>Fishguard Harb</ShortName>
+              <Description>ATOC; CIE</Description>
+              <GroupOfOperators id="tap:2061" version="01">
+                <members>
+                  <OperatorRef ref="tap:ATOC"/>
+                  <OperatorRef ref="tap:CIE"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2099" dataSourceRef="tap:uic" version="01">
+              <Name>Friedrichshafen(MS)</Name>
+              <ShortName>Friedrichshfn(MS)</ShortName>
+              <Description>BSB; CFF/SBB</Description>
+              <GroupOfOperators id="tap:2099" version="01">
+                <members>
+                  <OperatorRef ref="tap:BSB"/>
+                  <OperatorRef ref="tap:CFF/SBB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2123" dataSourceRef="tap:uic" version="01">
+              <Name>Stranraer Harbo</Name>
+              <ShortName>Stranraer</ShortName>
+              <Description>ATOC; GBPR</Description>
+              <GroupOfOperators id="tap:2123" version="01">
+                <members>
+                  <OperatorRef ref="tap:ATOC"/>
+                  <OperatorRef ref="tap:GBPR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2135" dataSourceRef="tap:uic" version="01">
+              <Name>Hamburg Landungsbrücken</Name>
+              <ShortName>Hamburg Landungsb</ShortName>
+              <Description>DB; GBPR</Description>
+              <GroupOfOperators id="tap:2135" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:GBPR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2151" dataSourceRef="tap:uic" version="01">
+              <Name>Frederikshavn Havn</Name>
+              <ShortName>Frederikshavn H</ShortName>
+              <Description>DSB; SJ</Description>
+              <GroupOfOperators id="tap:2151" version="01">
+                <members>
+                  <OperatorRef ref="tap:DSB"/>
+                  <OperatorRef ref="tap:SJ"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2153" dataSourceRef="tap:uic" version="01">
+              <Name>Esbjerg Havn</Name>
+              <ShortName>Esbjerg Havn</ShortName>
+              <Description>DSB; GBPR</Description>
+              <GroupOfOperators id="tap:2153" version="01">
+                <members>
+                  <OperatorRef ref="tap:DSB"/>
+                  <OperatorRef ref="tap:GBPR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2158" dataSourceRef="tap:uic" version="01">
+              <Name>Larne Harbour</Name>
+              <ShortName>Larne Harbour</ShortName>
+              <Description>GBPR; NIR</Description>
+              <GroupOfOperators id="tap:GroupOfOperators2158" version="01">
+                <members>
+                  <OperatorRef ref="tap:GBPR"/>
+                  <OperatorRef ref="tap:NIR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2326" dataSourceRef="tap:uic" version="01">
+              <Name>Helsinki S</Name>
+              <ShortName>Helsinki S</ShortName>
+              <Description>SJ; VR</Description>
+              <GroupOfOperators id="tap:2326" version="01">
+                <members>
+                  <OperatorRef ref="tap:SJ"/>
+                  <OperatorRef ref="tap:VR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2327" dataSourceRef="tap:uic" version="01">
+              <Name>Turku S</Name>
+              <ShortName>Turku S</ShortName>
+              <Description>SJ; VR</Description>
+              <GroupOfOperators id="tap:2327" version="01">
+                <members>
+                  <OperatorRef ref="tap:SJ"/>
+                  <OperatorRef ref="tap:VR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2348" dataSourceRef="tap:uic" version="01">
+              <Name>Oslo(Gr)</Name>
+              <ShortName>Oslo(Gr)</ShortName>
+              <Description>DSB; NSB</Description>
+              <GroupOfOperators id="tap:GroupOfOperators2348" version="01">
+                <members>
+                  <OperatorRef ref="tap:DSB"/>
+                  <OperatorRef ref="tap:NSB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2355" dataSourceRef="tap:uic" version="01">
+              <Name>Hoek van Holland</Name>
+              <ShortName>Hoek van Holland</ShortName>
+              <Description>GBPR; NS</Description>
+              <GroupOfOperators id="tap:2355" version="01">
+                <members>
+                  <OperatorRef ref="tap:GBPR"/>
+                  <OperatorRef ref="tap:NS"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2388" dataSourceRef="tap:uic" version="01">
+              <Name>Newhaven Town</Name>
+              <ShortName>Newhaven Town</ShortName>
+              <Description>ATOC; GBPR</Description>
+              <GroupOfOperators id="tap:2388" version="01">
+                <members>
+                  <OperatorRef ref="tap:ATOC"/>
+                  <OperatorRef ref="tap:GBPR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2389" dataSourceRef="tap:uic" version="01">
+              <Name>Southampton</Name>
+              <ShortName>Southampton</ShortName>
+              <Description>ATOC; GBPR</Description>
+              <GroupOfOperators id="tap:2389" version="01">
+                <members>
+                  <OperatorRef ref="tap:ATOC"/>
+                  <OperatorRef ref="tap:GBPR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2392" dataSourceRef="tap:uic" version="01">
+              <Name>Holyhead</Name>
+              <ShortName>Holyhead</ShortName>
+              <Description>CIE; GBPR</Description>
+              <GroupOfOperators id="tap:2392" version="01">
+                <members>
+                  <OperatorRef ref="tap:CIE"/>
+                  <OperatorRef ref="tap:GBPR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2393" dataSourceRef="tap:uic" version="01">
+              <Name>Liverpool</Name>
+              <ShortName>Liverpool</ShortName>
+              <Description>CIE; GBPR</Description>
+              <GroupOfOperators id="tap:2393" version="01">
+                <members>
+                  <OperatorRef ref="tap:CIE"/>
+                  <OperatorRef ref="tap:GBPR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2397" dataSourceRef="tap:uic" version="01">
+              <Name>Newcastle</Name>
+              <ShortName>Newcastle</ShortName>
+              <Description>ATOC; GBPR</Description>
+              <GroupOfOperators id="tap:2397" version="01">
+                <members>
+                  <OperatorRef ref="tap:ATOC"/>
+                  <OperatorRef ref="tap:GBPR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2496" dataSourceRef="tap:uic" version="01">
+              <Name>Friedrichshafen.St.</Name>
+              <ShortName>Friedrichshfn.St.</ShortName>
+              <Description>BSB; DB</Description>
+              <GroupOfOperators id="tap:2496" version="01">
+                <members>
+                  <OperatorRef ref="tap:BSB"/>
+                  <OperatorRef ref="tap:DB"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2497" dataSourceRef="tap:uic" version="01">
+              <Name>Lübeck-Trave.Hafen</Name>
+              <ShortName>Luebeck-Trave.Haf</ShortName>
+              <Description>DB; SJ; VR</Description>
+              <GroupOfOperators id="tap:2497" version="01">
+                <members>
+                  <OperatorRef ref="tap:DB"/>
+                  <OperatorRef ref="tap:SJ"/>
+                  <OperatorRef ref="tap:VR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2517" dataSourceRef="tap:uic" version="01">
+              <Name>Ancona</Name>
+              <ShortName>Ancona</ShortName>
+              <Description>OSE; TI</Description>
+              <GroupOfOperators id="tap:2517" version="01">
+                <members>
+                  <OperatorRef ref="tap:OSE"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2518" dataSourceRef="tap:uic" version="01">
+              <Name>Bari</Name>
+              <ShortName>Bari</ShortName>
+              <Description>OSE; TI</Description>
+              <GroupOfOperators id="tap:2518" version="01">
+                <members>
+                  <OperatorRef ref="tap:OSE"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2519" dataSourceRef="tap:uic" version="01">
+              <Name>Brindisi</Name>
+              <ShortName>Brindisi</ShortName>
+              <Description>OSE; TI</Description>
+              <GroupOfOperators id="tap:2519" version="01">
+                <members>
+                  <OperatorRef ref="tap:OSE"/>
+                  <OperatorRef ref="tap:TI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:2539" dataSourceRef="tap:uic" version="01">
+              <Name>Dun Laoghaire Pier</Name>
+              <ShortName>Dun Laoghaire P</ShortName>
+              <Description>CIE; GBPR</Description>
+              <GroupOfOperators id="tap:2539" version="01">
+                <members>
+                  <OperatorRef ref="tap:CIE"/>
+                  <OperatorRef ref="tap:GBPR"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:3083" dataSourceRef="tap:uic" version="01">
+              <Name>Tanger-Puerto</Name>
+              <ShortName>Tanger-Puerto</ShortName>
+              <Description>RENFE; ONCFM</Description>
+              <GroupOfOperators id="tap:3083" version="01">
+                <members>
+                  <OperatorRef ref="tap:RENFE"/>
+                  <OperatorRef ref="tap:ONCFM"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:4290" dataSourceRef="tap:uic" version="01">
+              <Name>Oazis(Gr)</Name>
+              <ShortName>Oazis(Gr)</ShortName>
+              <Description>KZH; UTI</Description>
+              <GroupOfOperators id="tap:4290" version="01">
+                <members>
+                  <OperatorRef ref="tap:KZH"/>
+                  <OperatorRef ref="tap:UTI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+            <BorderPoint id="tap:4410" dataSourceRef="tap:uic" version="01">
+              <Name>Sary-Agatsh(Gr)</Name>
+              <ShortName>Sary-Agatsh(Gr)</ShortName>
+              <Description>KZH; UTI</Description>
+              <GroupOfOperators id="tap:4410" version="01">
+                <members>
+                  <OperatorRef ref="tap:KZH"/>
+                  <OperatorRef ref="tap:UTI"/>
+                </members>
+              </GroupOfOperators>
+            </BorderPoint>
+          </borderPoints>
+        </FareFrame>
+        <ResourceFrame id="tap:EXC01" version="any">
+          <dataSources>
+            <DataSource id="tap:db" version="any">
+              <Name>DB</Name>
+            </DataSource>
+            <DataSource id="tap:uic" version="any">
+              <Name>DB</Name>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="tap:1080" version="any">
+              <Name>Deutsche Bahn</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="tap:1080" version="any">
+                  <DataRoleType>creates</DataRoleType>
+                  <ResponsibleOrganisationRef version="any" ref="tap:1080"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <organisations>
+            <Operator id="tap:1080" version="any">
+              <PublicCode>DB AG</PublicCode>
+              <Name lang="de">Deutsche Bahn AG</Name>
+              <ShortName>Deutsche Bahn</ShortName>
+              <TradingName>Deutsche Bahn AG</TradingName>
+              <alternativeNames>
+                <AlternativeName id="tap:1080_en" version="any" order="1">
+                  <Name lang="en">German Railways</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <OrganisationType>operator</OrganisationType>
+            </Operator>
+          </organisations>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

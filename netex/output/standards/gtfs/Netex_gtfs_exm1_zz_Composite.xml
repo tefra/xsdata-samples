@@ -1,0 +1,1548 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <Description>Example of GTFS Agency  data</Description>
+  <dataObjects>
+    <CompositeFrame id="mygtfsxm:DTA@Tariff" version="1.0">
+      <TypeOfFrameRef version="gtfs:1.5" ref="gtfs:GTFS_Profile@Composite"/>
+      <codespaces>
+        <Codespace id="mygtfsxm">
+          <Xmlns>mygtfsxm</Xmlns>
+          <XmlnsUrl>http://www.demoagency.com/</XmlnsUrl>
+          <Description>Demo AGency</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mygtfsxm"/>
+        <DefaultCurrency>USD</DefaultCurrency>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="mygtfsxm:DTA@agency" version="1.0">
+          <TypeOfFrameRef version="gtfs:1.5" ref="gtfs:GTFS_Profile@Resource"/>
+          <organisations>
+            <Authority id="mygtfsxm:DTA" version="any">
+              <Name>Demo Transit Authority</Name>
+              <Locale>
+                <TimeZone>America/Los_Angeles</TimeZone>
+                <DefaultLanguage>en</DefaultLanguage>
+              </Locale>
+              <ContactDetails>
+                <Phone>1-212-675-9876</Phone>
+                <Url>http://google.com</Url>
+              </ContactDetails>
+            </Authority>
+          </organisations>
+        </ResourceFrame>
+        <SiteFrame id="mygtfsxm:DTA@stops" version="1.0">
+          <TypeOfFrameRef version="gtfs:1.5" ref="gtfs:GTFS_Profile@Site"/>
+          <prerequisites>
+            <ResourceFrameRef version="gtfs:1.5" ref="gtfs:GTFS_BuiltIn_Codes"/>
+          </prerequisites>
+          <stopPlaces>
+            <StopPlace id="mygtfsxm:FUR_CREEK_RES" version="any">
+              <Name>Furnace Creek Resort (Demo)</Name>
+              <Description>[Description goes here]</Description>
+              <Centroid>
+                <Location>
+                  <Longitude>-117.133162</Longitude>
+                  <Latitude>36.425288</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:BEATTY_AIRPORT" version="any">
+              <Name>Nye County Airport (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.784582</Longitude>
+                  <Latitude>36.868446</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:BULLFROG" version="any">
+              <Name>Bullfrog (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.81797</Longitude>
+                  <Latitude>36.88108</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:STAGECOACH" version="any">
+              <Name>Stagecoach Hotel &amp; Casino (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.751677</Longitude>
+                  <Latitude>36.915682</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:NADAV" version="any">
+              <Name>North Ave / D Ave N (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.76821</Longitude>
+                  <Latitude>36.914893</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:NANAA" version="any">
+              <Name>North Ave / N A Ave (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.761472</Longitude>
+                  <Latitude>36.914944</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:DADAN" version="any">
+              <Name>Doing Ave / D Ave N (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.768242</Longitude>
+                  <Latitude>36.909489</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:EMSI" version="any">
+              <Name>E Main St / S Irving St (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.76218</Longitude>
+                  <Latitude>36.905697</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+            <StopPlace id="mygtfsxm:AMV" version="any">
+              <Name>Amargosa Valley (Demo)</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-116.40094</Longitude>
+                  <Latitude>36.641496</Latitude>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="gtfs:1.5" ref="gtfs:0"/>
+              </placeTypes>
+              <Url>http://www.demoagency.org</Url>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="mygtfsxm:DTA@network" version="1.0">
+          <TypeOfFrameRef version="gtfs:1.5" ref="gtfs:GTFS_Profile@Service"/>
+          <prerequisites>
+            <ResourceFrameRef version="gtfs:1.5" ref="gtfs:GTFS_BuiltIn_Codes"/>
+          </prerequisites>
+          <lines>
+            <Line id="mygtfsxm:AB" version="any">
+              <Name>Airport - Bullfrog</Name>
+              <Description>From Airport to Bullfrog</Description>
+              <TransportMode>bus</TransportMode>
+              <Url>http://www.demoagency.org/ab</Url>
+              <PublicCode>10</PublicCode>
+              <AuthorityRef version="any" ref="mygtfsxm:DTA"/>
+              <Presentation>
+                <Colour>00FFFF</Colour>
+                <TextColour>00FFFF</TextColour>
+              </Presentation>
+            </Line>
+            <Line id="mygtfsxm:BFC" version="any">
+              <Name>Bullfrog - Furnace Creek Resort</Name>
+              <Description/>
+              <TransportMode>bus</TransportMode>
+              <Url>http://www.demoagency.org/bfc</Url>
+              <PublicCode>20</PublicCode>
+              <AuthorityRef version="any" ref="mygtfsxm:DTA"/>
+              <Presentation>
+                <Colour>01FFFF</Colour>
+                <TextColour>01FFFF</TextColour>
+              </Presentation>
+            </Line>
+            <Line id="mygtfsxm:STBA" version="any">
+              <Name>Stagecoach - Airport Shuttle</Name>
+              <Description>Shuttle service to airport</Description>
+              <TransportMode>bus</TransportMode>
+              <Url>http://www.demoagency.org/stba</Url>
+              <PublicCode>30</PublicCode>
+              <AuthorityRef version="any" ref="mygtfsxm:DTA"/>
+              <Presentation>
+                <Colour>02FFFF</Colour>
+                <TextColour>02FFFF</TextColour>
+              </Presentation>
+            </Line>
+            <Line id="mygtfsxm:CITY" version="any">
+              <Name>City</Name>
+              <Description/>
+              <TransportMode>bus</TransportMode>
+              <Url>http://www.demoagency.org/city</Url>
+              <PublicCode>40</PublicCode>
+              <AuthorityRef version="any" ref="mygtfsxm:DTA"/>
+              <Presentation>
+                <Colour>03FFFF</Colour>
+                <TextColour>03FFFF</TextColour>
+              </Presentation>
+            </Line>
+            <Line id="mygtfsxm:AAMV" version="any">
+              <Name>Airport - Amargosa Valley</Name>
+              <Description/>
+              <TransportMode>bus</TransportMode>
+              <Url>http://www.demoagency.org/aamv</Url>
+              <PublicCode>50</PublicCode>
+              <AuthorityRef version="any" ref="mygtfsxm:DTA"/>
+              <Presentation>
+                <Colour>04FFFF</Colour>
+                <TextColour>04FFFF</TextColour>
+              </Presentation>
+            </Line>
+          </lines>
+          <groupsOfLines>
+            <GroupOfLines id="mygtfsxm:p" version="any">
+              <Name>Express routes</Name>
+              <members>
+                <LineRef version="any" ref="mygtfsxm:AB"/>
+                <LineRef version="any" ref="mygtfsxm:STBA"/>
+                <LineRef version="any" ref="mygtfsxm:BFC"/>
+              </members>
+              <TransportMode>bus</TransportMode>
+            </GroupOfLines>
+            <GroupOfLines id="mygtfsxm:a" version="any">
+              <Name>Express routes</Name>
+              <members>
+                <LineRef version="any" ref="mygtfsxm:AAMV"/>
+              </members>
+              <TransportMode>bus</TransportMode>
+            </GroupOfLines>
+          </groupsOfLines>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="mygtfsxm:FUR_CREEK_RES" version="any">
+              <Name>Furnace Creek Resort (Demo)</Name>
+              <Location>
+                <Longitude>-117.133162</Longitude>
+                <Latitude>36.425288</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone01"/>
+              </tariffZones>
+              <PublicCode>121</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:BEATTY_AIRPORT" version="any">
+              <Name>Nye County Airport (Demo)</Name>
+              <Location>
+                <Longitude>-116.784582</Longitude>
+                <Latitude>36.868446</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone01"/>
+              </tariffZones>
+              <PublicCode>122</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:BULLFROG" version="any">
+              <Name>Bullfrog (Demo)</Name>
+              <Location>
+                <Longitude>-116.81797</Longitude>
+                <Latitude>36.88108</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone01"/>
+              </tariffZones>
+              <PublicCode>123</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:STAGECOACH" version="any">
+              <Name>Stagecoach Hotel &amp; Casino (Demo)</Name>
+              <Location>
+                <Longitude>-116.751677</Longitude>
+                <Latitude>36.915682</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone01"/>
+              </tariffZones>
+              <PublicCode>124</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:NADAV" version="any">
+              <Name>North Ave / D Ave N (Demo)</Name>
+              <Location>
+                <Longitude>-116.76821</Longitude>
+                <Latitude>36.914893</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone02"/>
+              </tariffZones>
+              <PublicCode>125</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:NANAA" version="any">
+              <Name>North Ave / N A Ave (Demo)</Name>
+              <Location>
+                <Longitude>-116.761472</Longitude>
+                <Latitude>36.914944</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone02"/>
+              </tariffZones>
+              <PublicCode>126</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:DADAN" version="any">
+              <Name>Doing Ave / D Ave N (Demo)</Name>
+              <Location>
+                <Longitude>-116.768242</Longitude>
+                <Latitude>36.909489</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone02"/>
+              </tariffZones>
+              <PublicCode>127</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:EMSI" version="any">
+              <Name>E Main St / S Irving St (Demo)</Name>
+              <Location>
+                <Longitude>-116.76218</Longitude>
+                <Latitude>36.905697</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone02"/>
+              </tariffZones>
+              <PublicCode>129</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="mygtfsxm:AMV" version="any">
+              <Name>Amargosa Valley (Demo)</Name>
+              <Location>
+                <Longitude>-116.40094</Longitude>
+                <Latitude>36.641496</Latitude>
+              </Location>
+              <types>
+                <TypeOfPointRef version="gtfs:1.5" ref="gtfs:0"/>
+              </types>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="mygtfsxm:FareZone02"/>
+              </tariffZones>
+              <PublicCode>131</PublicCode>
+              <Url>http://www.demoagency.org</Url>
+              <StopType>onstreetBus</StopType>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <connections>
+            <Connection id="mygtfsexm:NADAV+BOONDOCK" version="any">
+              <TypeOfTransferRef version="gtfs:1.5" ref="gtfs:0"/>
+              <TransferDuration>
+                <DefaultDuration>PT6M</DefaultDuration>
+              </TransferDuration>
+              <From>
+                <ScheduledStopPointRef ref="mygtfsexm:NADAV"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef ref="mygtfsexm:BOONDOCK"/>
+              </To>
+            </Connection>
+            <Connection id="mygtfsexm:STAGECOACH-HOLDUP" version="any">
+              <TypeOfTransferRef version="gtfs:1.5" ref="gtfs:1"/>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <From>
+                <ScheduledStopPointRef ref="mygtfsexm:STAGECOACH"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef ref="mygtfsexm:HOLDUP"/>
+              </To>
+            </Connection>
+            <Connection id="mygtfsexm:DADAN+DARAH" version="any">
+              <TypeOfTransferRef version="gtfs:1.5" ref="gtfs:2"/>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <From>
+                <ScheduledStopPointRef ref="mygtfsexm:DADAN"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef ref="mygtfsexm:DARAH"/>
+              </To>
+            </Connection>
+            <Connection id="mygtfsexm:BULLFROG-POND" version="any">
+              <TypeOfTransferRef version="gtfs:1.5" ref="gtfs:3"/>
+              <TransferDuration>
+                <DefaultDuration>PT3M</DefaultDuration>
+              </TransferDuration>
+              <From>
+                <ScheduledStopPointRef ref="mygtfsexm:BULLFROG"/>
+              </From>
+              <To>
+                <ScheduledStopPointRef ref="mygtfsexm:POND"/>
+              </To>
+            </Connection>
+          </connections>
+          <tariffZones>
+            <TariffZone id="mygtfsxm:FareZone01" version="any">
+              <Name>Fare Zone 01</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:FUR_CREEK_RES"/>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:BEATTY_AIRPORT"/>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:BULLFROG"/>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:STAGECOACH"/>
+              </members>
+            </TariffZone>
+            <TariffZone id="mygtfsxm:FareZone02" version="any">
+              <Name>Fare Zone 02</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:NADAV"/>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:NANAA"/>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:DADAN"/>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:EMSI"/>
+                <ScheduledStopPointRef version="any" ref="mygtfsxm:AMV"/>
+              </members>
+            </TariffZone>
+          </tariffZones>
+          <transferRestrictions>
+            <TransferRestriction id="mygtfsexm:NADAV+BOONDOCK-1" version="any">
+              <Name>No Transfer</Name>
+              <TypeOfTransferRef version="gtfs:1.5" ref="gtfs:0"/>
+              <RestrictionType>cannotTransfer</RestrictionType>
+              <FromPointRef ref="mygtfsexm:NADAV"/>
+              <ToPointRef ref="mygtfsexm:BOONDOCK"/>
+            </TransferRestriction>
+            <TransferRestriction id="mygtfsexm:BULLFROG-POND-1" version="any">
+              <TypeOfTransferRef version="gtfs:1.5" ref="gtfs:3"/>
+              <BothWays>true</BothWays>
+              <RestrictionType>cannotTransfer</RestrictionType>
+              <FromPointRef ref="mygtfsexm:BULLFROG"/>
+              <ToPointRef ref="mygtfsexm:POND"/>
+            </TransferRestriction>
+          </transferRestrictions>
+        </ServiceFrame>
+        <ServiceCalendarFrame id="mygtfsxm:FULLW" version="1.0">
+          <TypeOfFrameRef version="gtfs:1.5" ref="gtfs:GTFS_Profile@ServiceCalendar"/>
+          <contentValidityConditions>
+            <AvailabilityCondition id="mygtfsxm:FULLW-2007-06-04" version="any">
+              <FromDate>2007-06-04T00:00:00</FromDate>
+              <ToDate>2007-06-04T23:59:59</ToDate>
+              <IsAvailable>false</IsAvailable>
+            </AvailabilityCondition>
+            <AvailabilityCondition id="mygtfsxm:FULLW-2007-06-08" version="any">
+              <FromDate>2007-06-08T00:00:00</FromDate>
+              <ToDate>2007-06-08T23:59:59</ToDate>
+              <IsAvailable>true</IsAvailable>
+            </AvailabilityCondition>
+          </contentValidityConditions>
+          <ServiceCalendar id="mygtfsxm:FULLW" version="any">
+            <FromDate>2007-01-01</FromDate>
+            <ToDate>2010-12-31</ToDate>
+          </ServiceCalendar>
+          <dayTypes>
+            <DayType id="mygtfsxm:FULLW" version="any">
+              <Name>Weekdays</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Monday Tuesday Wednesday Thursday Friday</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+          </dayTypes>
+        </ServiceCalendarFrame>
+        <ServiceCalendarFrame id="mygtfsxm:WE" version="1.0">
+          <ServiceCalendar id="mygtfsxm:WE" version="1.0">
+            <FromDate>2007-01-01</FromDate>
+            <ToDate>2010-12-31</ToDate>
+          </ServiceCalendar>
+          <dayTypes>
+            <DayType id="mygtfsxm:WE" version="any">
+              <Name>Weekdays</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Saturday Sunday</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+          </dayTypes>
+        </ServiceCalendarFrame>
+        <TimetableFrame id="mygtfsxm:DTA" version="1.0">
+          <TypeOfFrameRef version="gtfs:1.5" ref="gtfs:GTFS_Profile@Timetable"/>
+          <prerequisites>
+            <ServiceFrameRef version="1.0" ref="mygtfsxm:DTA@network"/>
+            <ServiceCalendarFrameRef version="1.0" ref="mygtfsxm:FULLW"/>
+            <ServiceCalendarFrameRef version="1.0" ref="mygtfsxm:WE"/>
+            <VehicleScheduleFrameRef ref="mygtfsxm:DTA@Blocks" versionRef="EXTERNAL"/>
+          </prerequisites>
+          <vehicleJourneys>
+            <ServiceJourney id="mygtfsxm:AB1" version="any">
+              <validityConditions>
+                <AvailabilityConditionRef version="any" ref="mygtfsxm:FULLW-2007-06-04"/>
+              </validityConditions>
+              <LinkSequenceProjection id="mygtfsxm:AB1" version="any">
+                <gml:LineString gml:id="AB1" srsName="WGS84">
+                  <gml:pos>53.0 1.0</gml:pos>
+                  <gml:pos>53.1 1.1</gml:pos>
+                  <gml:pos>53.2 1.2</gml:pos>
+                </gml:LineString>
+              </LinkSequenceProjection>
+              <DepartureTime>08:10:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef version="any" ref="mygtfsxm:FULLW"/>
+              </dayTypes>
+              <BlockRef ref="mygtfsxm:Block:1"/>
+              <LineRef version="any" ref="mygtfsxm:AB"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:0"/>
+                <DestinationDisplayView>
+                  <Name>to Bullfrog</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+              <calls>
+                <Call id="mygtfsxm:AB1-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:BEATTY_AIRPORT"/>
+                  <Arrival>
+                    <Time>08:00:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>08:00:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:AB1-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:BULLFROG"/>
+                  <Arrival>
+                    <Time>08:10:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>08:15:00</Time>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:AB2" version="any">
+              <validityConditions>
+                <AvailabilityConditionRef version="any" ref="mygtfsxm:FULLW-2007-06-04"/>
+              </validityConditions>
+              <LinkSequenceProjection id="mygtfsxm:AB2" version="any">
+                <gml:LineString gml:id="AB2" srsName="WGS84">
+                  <gml:pos>53.0 1.0</gml:pos>
+                  <gml:pos>53.1 1.1</gml:pos>
+                  <gml:pos>53.2 1.2</gml:pos>
+                </gml:LineString>
+              </LinkSequenceProjection>
+              <DepartureTime>12:05:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef version="any" ref="mygtfsxm:FULLW"/>
+              </dayTypes>
+              <BlockRef ref="mygtfsxm:Block:2"/>
+              <LineRef version="any" ref="mygtfsxm:AB"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:1"/>
+                <DestinationDisplayView>
+                  <Name>to Airport</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+              <calls>
+                <Call id="mygtfsxm:AB2-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:BULLFROG"/>
+                  <Arrival>
+                    <Time>12:05:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>12:05:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:AB2-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:BEATTY_AIRPORT"/>
+                  <Arrival>
+                    <Time>12:15:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>12:15:00</Time>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:STBA" version="any">
+              <validityConditions>
+                <AvailabilityConditionRef version="any" ref="mygtfsxm:FULLW-2007-06-04"/>
+              </validityConditions>
+              <LinkSequenceProjection id="mygtfsxm:STBA" version="any">
+                <gml:LineString gml:id="STBA" srsName="WGS84">
+                  <gml:pos>53.0 1.0</gml:pos>
+                  <gml:pos>53.1 1.1</gml:pos>
+                  <gml:pos>53.2 1.2</gml:pos>
+                </gml:LineString>
+              </LinkSequenceProjection>
+              <DepartureTime>06:00:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef version="any" ref="mygtfsxm:FULLW"/>
+              </dayTypes>
+              <LineRef version="any" ref="mygtfsxm:STBA"/>
+              <JourneyPatternView>
+                <DestinationDisplayView>
+                  <Name>Shuttle</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+              <calls>
+                <Call id="mygtfsxm:STBA-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:STAGECOACH"/>
+                  <Arrival>
+                    <Time>06:00:00</Time>
+                    <ForAlighting>false</ForAlighting>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:00:00</Time>
+                  </Departure>
+                  <DestinationDisplayView>
+                    <Name>Nye CountyAirport</Name>
+                  </DestinationDisplayView>
+                </Call>
+                <Call id="mygtfsxm:STBA-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:BEATTY_AIRPORT"/>
+                  <Arrival>
+                    <Time>06:20:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:20:00</Time>
+                    <ForBoarding>false</ForBoarding>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:CITY1" version="any">
+              <validityConditions>
+                <AvailabilityConditionRef version="any" ref="mygtfsxm:FULLW-2007-06-04"/>
+              </validityConditions>
+              <LinkSequenceProjection id="mygtfsxm:CITY1" version="any">
+                <gml:LineString gml:id="CITY1" srsName="WGS84">
+                  <gml:pos>53.0 1.0</gml:pos>
+                  <gml:pos>53.1 1.1</gml:pos>
+                  <gml:pos>53.2 1.2</gml:pos>
+                </gml:LineString>
+              </LinkSequenceProjection>
+              <DepartureTime>06:00:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef version="any" ref="mygtfsxm:FULLW"/>
+              </dayTypes>
+              <LineRef version="any" ref="mygtfsxm:CITY"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:0"/>
+                <DestinationDisplayView>
+                  <Name>None</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+              <calls>
+                <Call id="mygtfsxm:CITY1-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:STAGECOACH"/>
+                  <Arrival>
+                    <Time>06:00:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:00:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:CITY1-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:NANAA"/>
+                  <Arrival>
+                    <Time>06:05:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:07:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:CITY1-3" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:NADAV"/>
+                  <Arrival>
+                    <Time>06:12:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:14:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:CITY1-4" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:DADAN"/>
+                  <Arrival>
+                    <Time>06:19:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:21:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:CITY1-5" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:EMSI"/>
+                  <Arrival>
+                    <Time>06:26:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:28:00</Time>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:CITY2" version="any">
+              <validityConditions>
+                <AvailabilityConditionRef version="any" ref="mygtfsxm:FULLW-2007-06-04"/>
+              </validityConditions>
+              <LinkSequenceProjection id="mygtfsxm:CITY2" version="any">
+                <gml:LineString gml:id="CITY2" srsName="WGS84">
+                  <gml:pos>53.0 1.0</gml:pos>
+                  <gml:pos>53.1 1.1</gml:pos>
+                  <gml:pos>53.2 1.2</gml:pos>
+                </gml:LineString>
+              </LinkSequenceProjection>
+              <DepartureTime>06:28:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef version="any" ref="mygtfsxm:FULLW"/>
+              </dayTypes>
+              <LineRef version="any" ref="mygtfsxm:CITY"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:1"/>
+                <DestinationDisplayView>
+                  <Name/>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+              <calls>
+                <Call id="mygtfsxm:CITY2-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:EMSI"/>
+                  <Arrival>
+                    <Time>06:28:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:30:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:CITY2-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:DADAN"/>
+                  <Arrival>
+                    <Time>06:35:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:37:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:CITY2-3" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:NADAV"/>
+                  <Arrival>
+                    <Time>06:42:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:44:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:CITY2-4" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:NANAA"/>
+                  <Arrival>
+                    <Time>06:49:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:51:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:CITY2-5" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:STAGECOACH"/>
+                  <Arrival>
+                    <Time>06:56:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>06:58:00</Time>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:BFC1" version="any">
+              <validityConditions>
+                <AvailabilityConditionRef version="any" ref="mygtfsxm:FULLW-2007-06-04"/>
+              </validityConditions>
+              <LinkSequenceProjection id="mygtfsxm:BFC1" version="any">
+                <gml:LineString gml:id="BFC1" srsName="WGS84">
+                  <gml:pos>53.0 1.0</gml:pos>
+                  <gml:pos>53.1 1.1</gml:pos>
+                  <gml:pos>53.2 1.2</gml:pos>
+                </gml:LineString>
+              </LinkSequenceProjection>
+              <DepartureTime>08:20:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef version="any" ref="mygtfsxm:FULLW"/>
+              </dayTypes>
+              <BlockRef ref="mygtfsxm:Block:1"/>
+              <LineRef version="any" ref="mygtfsxm:BFC"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:0"/>
+                <DestinationDisplayView>
+                  <Name>to Furnace Creek Resort</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+              <calls>
+                <Call id="mygtfsxm:BFC1-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:BULLFROG"/>
+                  <Arrival>
+                    <Time>08:20:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>08:20:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:BFC1-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:FUR_CREEK_RES"/>
+                  <Arrival>
+                    <Time>09:20:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>09:20:00</Time>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:BFC2" version="any">
+              <validityConditions>
+                <AvailabilityConditionRef version="any" ref="mygtfsxm:FULLW-2007-06-04"/>
+              </validityConditions>
+              <LinkSequenceProjection id="mygtfsxm:BFC2" version="any">
+                <gml:LineString gml:id="BFC2" srsName="WGS84">
+                  <gml:pos>53.0 1.0</gml:pos>
+                  <gml:pos>53.1 1.1</gml:pos>
+                  <gml:pos>53.2 1.2</gml:pos>
+                </gml:LineString>
+              </LinkSequenceProjection>
+              <DepartureTime>11:00:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef version="any" ref="mygtfsxm:FULLW"/>
+              </dayTypes>
+              <BlockRef ref="mygtfsxm:Block:2"/>
+              <LineRef version="any" ref="mygtfsxm:BFC"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:1"/>
+                <DestinationDisplayView>
+                  <Name>to Bullfrog</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+              <calls>
+                <Call id="mygtfsxm:FULLW-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:FUR_CREEK_RES"/>
+                  <Arrival>
+                    <Time>11:00:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>11:00:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:FULLW-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:BULLFROG"/>
+                  <Arrival>
+                    <Time>12:00:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>12:00:00</Time>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:AAMV1" version="any">
+              <LinkSequenceProjection id="mygtfsxm:AAMV1" version="any">
+                <gml:LineString gml:id="AAMV1" srsName="WGS84">
+                  <gml:pos>53.0 1.0</gml:pos>
+                  <gml:pos>53.1 1.1</gml:pos>
+                  <gml:pos>53.2 1.2</gml:pos>
+                </gml:LineString>
+              </LinkSequenceProjection>
+              <DepartureTime>08:00:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef version="any" ref="mygtfsxm:WE"/>
+              </dayTypes>
+              <LineRef version="any" ref="mygtfsxm:AAMV"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:0"/>
+                <DestinationDisplayView>
+                  <Name>to Amargosa Valley</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+              <calls>
+                <Call id="mygtfsxm:AAMV-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:BEATTY_AIRPORT"/>
+                  <Arrival>
+                    <Time>08:00:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>08:00:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:AAMV-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:AMV"/>
+                  <Arrival>
+                    <Time>09:00:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>09:00:00</Time>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:AAMV2" version="any">
+              <LinkSequenceProjection id="mygtfsxm:AAMV2" version="any">
+                <gml:LineString gml:id="AAMV2" srsName="WGS84">
+                  <gml:pos>53.0 1.0</gml:pos>
+                  <gml:pos>53.1 1.1</gml:pos>
+                  <gml:pos>53.2 1.2</gml:pos>
+                </gml:LineString>
+              </LinkSequenceProjection>
+              <DepartureTime>10:00:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef version="any" ref="mygtfsxm:WE"/>
+              </dayTypes>
+              <LineRef version="any" ref="mygtfsxm:AAMV"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:1"/>
+                <DestinationDisplayView>
+                  <Name>to Airport</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+              <calls>
+                <Call id="mygtfsxm:AAMV2-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:AMV"/>
+                  <Arrival>
+                    <Time>10:00:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>10:00:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:AAMV2-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:BEATTY_AIRPORT"/>
+                  <Arrival>
+                    <Time>11:00:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>11:00:00</Time>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:AAMV3" version="any">
+              <LinkSequenceProjection id="mygtfsxm:AAMV3" version="any">
+                <gml:LineString gml:id="AAMV3" srsName="WGS84">
+                  <gml:pos>53.0 1.0</gml:pos>
+                  <gml:pos>53.1 1.1</gml:pos>
+                  <gml:pos>53.2 1.2</gml:pos>
+                </gml:LineString>
+              </LinkSequenceProjection>
+              <DepartureTime>13:00:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef version="any" ref="mygtfsxm:WE"/>
+              </dayTypes>
+              <LineRef version="any" ref="mygtfsxm:AAMV"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:0"/>
+                <DestinationDisplayView>
+                  <Name>to Amargosa Valley</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+              <calls>
+                <Call id="mygtfsxm:AAMV3-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:BEATTY_AIRPORT"/>
+                  <Arrival>
+                    <Time>13:00:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>13:00:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:AAMV3-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:AMV"/>
+                  <Arrival>
+                    <Time>14:00:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>14:00:00</Time>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <ServiceJourney id="mygtfsxm:AAMV4" version="any">
+              <LinkSequenceProjection id="mygtfsxm:AAMV4" version="any">
+                <gml:LineString gml:id="AAMV4" srsName="WGS84">
+                  <gml:pos>53.0 1.0</gml:pos>
+                  <gml:pos>53.1 1.1</gml:pos>
+                  <gml:pos>53.2 1.2</gml:pos>
+                </gml:LineString>
+              </LinkSequenceProjection>
+              <DepartureTime>15:00:00</DepartureTime>
+              <dayTypes>
+                <DayTypeRef version="any" ref="mygtfsxm:WE"/>
+              </dayTypes>
+              <LineRef version="any" ref="mygtfsxm:AAMV"/>
+              <JourneyPatternView>
+                <DirectionRef version="gtfs:1.5" ref="gtfs:1"/>
+                <DestinationDisplayView>
+                  <Name>to Airport</Name>
+                </DestinationDisplayView>
+              </JourneyPatternView>
+              <calls>
+                <Call id="mygtfsxm:AAMV4-1" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:AMV"/>
+                  <Arrival>
+                    <Time>15:00:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>15:00:00</Time>
+                  </Departure>
+                </Call>
+                <Call id="mygtfsxm:AAMV4-2" version="any">
+                  <ScheduledStopPointRef version="any" ref="mygtfsxm:BEATTY_AIRPORT"/>
+                  <Arrival>
+                    <Time>16:00:00</Time>
+                  </Arrival>
+                  <Departure>
+                    <Time>16:00:00</Time>
+                  </Departure>
+                </Call>
+              </calls>
+            </ServiceJourney>
+            <TemplateServiceJourney id="mygtfsxm:STBA@frequencies" version="any">
+              <Description>STBA,6:00:00,22:00:00,1800</Description>
+              <DepartureTime>06:00:00</DepartureTime>
+              <frequencyGroups>
+                <HeadwayJourneyGroup id="mygtfsxm:STBA-06:00:00" version="any">
+                  <FirstDepartureTime>06:00:00</FirstDepartureTime>
+                  <LastDepartureTime>22:00:00</LastDepartureTime>
+                  <ScheduledHeadwayInterval>PT30M</ScheduledHeadwayInterval>
+                </HeadwayJourneyGroup>
+              </frequencyGroups>
+            </TemplateServiceJourney>
+            <TemplateServiceJourney id="mygtfsxm:CITY1@frequencies" version="any">
+              <DepartureTime>06:00:00</DepartureTime>
+              <frequencyGroups>
+                <HeadwayJourneyGroup id="mygtfsxm:CITY1-06:00:00" version="any">
+                  <FirstDepartureTime>06:00:00</FirstDepartureTime>
+                  <LastDepartureTime>07:59:59</LastDepartureTime>
+                  <ScheduledHeadwayInterval>PT30M</ScheduledHeadwayInterval>
+                </HeadwayJourneyGroup>
+                <HeadwayJourneyGroup id="mygtfsxm:CITY1-08:00:00" version="any">
+                  <FirstDepartureTime>08:00:00</FirstDepartureTime>
+                  <LastDepartureTime>09:59:59</LastDepartureTime>
+                  <ScheduledHeadwayInterval>PT10M</ScheduledHeadwayInterval>
+                </HeadwayJourneyGroup>
+                <HeadwayJourneyGroup id="mygtfsxm:CITY1-10:00:00" version="any">
+                  <FirstDepartureTime>10:00:00</FirstDepartureTime>
+                  <LastDepartureTime>15:59:59</LastDepartureTime>
+                  <ScheduledHeadwayInterval>PT30M</ScheduledHeadwayInterval>
+                </HeadwayJourneyGroup>
+                <HeadwayJourneyGroup id="mygtfsxm:CITY1-16:00:00" version="any">
+                  <FirstDepartureTime>16:00:00</FirstDepartureTime>
+                  <LastDepartureTime>18:59:59</LastDepartureTime>
+                  <ScheduledHeadwayInterval>PT10M</ScheduledHeadwayInterval>
+                </HeadwayJourneyGroup>
+                <HeadwayJourneyGroup id="mygtfsxm:CITY1-19:00:00" version="any">
+                  <FirstDepartureTime>19:00:00</FirstDepartureTime>
+                  <LastDepartureTime>22:00:00</LastDepartureTime>
+                  <ScheduledHeadwayInterval>PT30M</ScheduledHeadwayInterval>
+                </HeadwayJourneyGroup>
+              </frequencyGroups>
+            </TemplateServiceJourney>
+            <TemplateServiceJourney id="mygtfsxm:CITY2@frequencies" version="any">
+              <DepartureTime>06:00:00</DepartureTime>
+              <frequencyGroups>
+                <HeadwayJourneyGroup id="mygtfsxm:CITY2-06:00:00" version="any">
+                  <FirstDepartureTime>06:00:00</FirstDepartureTime>
+                  <LastDepartureTime>07:59:59</LastDepartureTime>
+                  <ScheduledHeadwayInterval>PT30M</ScheduledHeadwayInterval>
+                </HeadwayJourneyGroup>
+                <HeadwayJourneyGroup id="mygtfsxm:CITY2-08:00:00" version="any">
+                  <FirstDepartureTime>08:00:00</FirstDepartureTime>
+                  <LastDepartureTime>09:59:59</LastDepartureTime>
+                  <ScheduledHeadwayInterval>PT10M</ScheduledHeadwayInterval>
+                </HeadwayJourneyGroup>
+                <HeadwayJourneyGroup id="mygtfsxm:CITY2-10:00:00" version="any">
+                  <FirstDepartureTime>10:00:00</FirstDepartureTime>
+                  <LastDepartureTime>15:59:59</LastDepartureTime>
+                  <ScheduledHeadwayInterval>PT30M</ScheduledHeadwayInterval>
+                </HeadwayJourneyGroup>
+                <HeadwayJourneyGroup id="mygtfsxm:CITY2-16:00:00" version="any">
+                  <FirstDepartureTime>16:00:00</FirstDepartureTime>
+                  <LastDepartureTime>18:59:59</LastDepartureTime>
+                  <ScheduledHeadwayInterval>PT10M</ScheduledHeadwayInterval>
+                </HeadwayJourneyGroup>
+                <HeadwayJourneyGroup id="mygtfsxm:CITY2-19:00:00" version="any">
+                  <FirstDepartureTime>19:00:00</FirstDepartureTime>
+                  <LastDepartureTime>22:00:00</LastDepartureTime>
+                  <ScheduledHeadwayInterval>PT30M</ScheduledHeadwayInterval>
+                </HeadwayJourneyGroup>
+              </frequencyGroups>
+            </TemplateServiceJourney>
+          </vehicleJourneys>
+          <interchangeRules>
+            <InterchangeRule id="mygtfsexm:NADAV+BOONDOCK" version="any">
+              <ConnectionRef ref="mygtfsexm:NADAV+BOONDOCK"/>
+              <Priority>1</Priority>
+              <Advertised>true</Advertised>
+            </InterchangeRule>
+            <InterchangeRule id="mygtfsexm:DADAN+DARAH" version="any">
+              <ConnectionRef ref="DADAN+DARAH"/>
+              <Priority>2</Priority>
+              <Guaranteed>true</Guaranteed>
+            </InterchangeRule>
+          </interchangeRules>
+        </TimetableFrame>
+        <FareFrame id="mygtfsxm:p" version="any">
+          <TypeOfFrameRef version="gtfs:1.5" ref="gtfs:GTFS_Profile@Fare"/>
+          <prerequisites>
+            <ServiceFrameRef version="1.0" ref="mygtfsxm:DTA@network"/>
+          </prerequisites>
+          <tariffs>
+            <Tariff id="mygtfsxm:p" version="any">
+              <TypeOfTariffRef version="gtfs:1.5" ref="gtfs:flat"/>
+              <fareStructureElements>
+                <FareStructureElement id="mygtfsxm:p@access" version="any">
+                  <GenericParameterAssignment id="mygtfsxm:p@access-1" version="any">
+                    <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:can_access"/>
+                    <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
+                    <validityParameters>
+                      <VehicleModes>bus</VehicleModes>
+                      <AuthorityRef ref="mygtfsxm:DTA"/>
+                    </validityParameters>
+                    <includes>
+                      <GenericParameterAssignment id="mygtfsxm:p@access@details-1" version="any">
+                        <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:can_access"/>
+                        <ValidityParameterGroupingType>XOR</ValidityParameterGroupingType>
+                        <validityParameters>
+                          <LineRef version="any" ref="mygtfsxm:AB"/>
+                          <LineRef version="any" ref="mygtfsxm:STBA"/>
+                          <LineRef version="any" ref="mygtfsxm:BFC"/>
+                        </validityParameters>
+                      </GenericParameterAssignment>
+                    </includes>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="mygtfsxm:p@conditions_of_travel" version="any">
+                  <Name>Conditions of travel</Name>
+                  <GenericParameterAssignment id="mygtfsxm:p@conditions_of_travel-1" version="any">
+                    <Name>Conditions of travel</Name>
+                    <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:condition_of_use"/>
+                    <LimitationGroupingType>AND</LimitationGroupingType>
+                    <limitations>
+                      <UsageValidityPeriod id="mygtfsxm:p@validity" version="any">
+                        <UsageEnd>standardDuration</UsageEnd>
+                        <StandardDuration>PT60M</StandardDuration>
+                      </UsageValidityPeriod>
+                      <Interchanging id="mygtfsxm:p@interchanging" version="any">
+                        <CanInterchange>true</CanInterchange>
+                        <MaximumNumberOfInterchanges>1</MaximumNumberOfInterchanges>
+                      </Interchanging>
+                      <PurchaseWindow id="mygtfsxm:p@purchase" version="any">
+                        <PurchaseMoment>beforeBoarding</PurchaseMoment>
+                      </PurchaseWindow>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+              </fareStructureElements>
+              <priceGroups>
+                <PriceGroupRef version="any" ref="mygtfsxm:p"/>
+              </priceGroups>
+            </Tariff>
+          </tariffs>
+          <fareProducts>
+            <PreassignedFareProduct id="mygtfsxm:p" version="any">
+              <Name>Single flat fare to ride as long as you like on the DTA</Name>
+              <validableElements>
+                <ValidableElement id="mygtfsxm:p" version="any">
+                  <fareStructureElements>
+                    <FareStructureElementRef version="any" ref="mygtfsxm:p@access"/>
+                    <FareStructureElementRef version="any" ref="mygtfsxm:p@conditions_of_travel"/>
+                  </fareStructureElements>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="mygtfsxm:p-1" version="any">
+                  <ValidableElementRef version="any" ref="mygtfsxm:p"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+            </PreassignedFareProduct>
+          </fareProducts>
+          <priceGroups>
+            <PriceGroup id="mygtfsxm:p" version="any">
+              <members>
+                <FareProductPrice id="mygtfsxm:p" version="any">
+                  <Amount>1.25</Amount>
+                  <Currency>USD</Currency>
+                  <PreassignedFareProductRef version="any" ref="mygtfsxm:p"/>
+                </FareProductPrice>
+              </members>
+            </PriceGroup>
+          </priceGroups>
+        </FareFrame>
+        <FareFrame id="mygtfsxm:a" version="any">
+          <TypeOfFrameRef version="gtfs:1.5" ref="gtfs:GTFS_Profile@Fare"/>
+          <prerequisites>
+            <ServiceFrameRef version="1.0" ref="mygtfsxm:DTA@network"/>
+          </prerequisites>
+          <tariffs>
+            <Tariff id="mygtfsxm:a" version="any">
+              <TypeOfTariffRef version="gtfs:1.5" ref="gtfs:flat"/>
+              <fareStructureElements>
+                <FareStructureElement id="mygtfsxm:a@access" version="any">
+                  <GenericParameterAssignment id="mygtfsxm:a@access-1" version="any">
+                    <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:can_access"/>
+                    <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
+                    <validityParameters>
+                      <VehicleModes>bus</VehicleModes>
+                      <AuthorityRef ref="mygtfsxm:DTA"/>
+                    </validityParameters>
+                    <includes>
+                      <GenericParameterAssignment id="mygtfsxm:a@access@details-1" version="any">
+                        <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:can_access"/>
+                        <ValidityParameterGroupingType>XOR</ValidityParameterGroupingType>
+                        <validityParameters>
+                          <LineRef version="any" ref="mygtfsxm:AAMV"/>
+                        </validityParameters>
+                      </GenericParameterAssignment>
+                    </includes>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="mygtfsxm:a@conditions_of_travel" version="any">
+                  <Name>Conditions of travel</Name>
+                  <GenericParameterAssignment id="mygtfsxm:a@conditions_of_travel-1" version="any">
+                    <Name>Conditions of travel</Name>
+                    <TypeOfAccessRightAssignmentRef version="ntx:v1.0" ref="ntx:condition_of_use"/>
+                    <LimitationGroupingType>AND</LimitationGroupingType>
+                    <limitations>
+                      <UsageValidityPeriod id="mygtfsxm:a@validity" version="any">
+                        <UsageEnd>endOfFareDay</UsageEnd>
+                      </UsageValidityPeriod>
+                      <Interchanging id="mygtfsxm:a@interchanging" version="any">
+                        <CanInterchange>false</CanInterchange>
+                        <MaximumNumberOfInterchanges>0</MaximumNumberOfInterchanges>
+                      </Interchanging>
+                      <PurchaseWindow id="mygtfsxm:a@purchase" version="any">
+                        <PurchaseMoment>beforeBoarding</PurchaseMoment>
+                      </PurchaseWindow>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+              </fareStructureElements>
+              <priceGroups>
+                <PriceGroupRef version="any" ref="mygtfsxm:a"/>
+              </priceGroups>
+            </Tariff>
+          </tariffs>
+          <fareProducts>
+            <PreassignedFareProduct id="mygtfsxm:a" version="any">
+              <Name>Single flat fare to ride as long as you like on the DTA</Name>
+              <validableElements>
+                <ValidableElement id="mygtfsxm:a" version="any">
+                  <fareStructureElements>
+                    <FareStructureElementRef version="any" ref="mygtfsxm:a@access"/>
+                    <FareStructureElementRef version="any" ref="mygtfsxm:a@conditions_of_travel"/>
+                  </fareStructureElements>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="mygtfsxm:a-1" version="any">
+                  <ValidableElementRef version="any" ref="mygtfsxm:a"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+            </PreassignedFareProduct>
+          </fareProducts>
+          <priceGroups>
+            <PriceGroup id="mygtfsxm:a" version="any">
+              <members>
+                <FareProductPrice id="mygtfsxm:a" version="any">
+                  <Amount>5.25</Amount>
+                  <Currency>USD</Currency>
+                  <PreassignedFareProductRef version="any" ref="mygtfsxm:a"/>
+                </FareProductPrice>
+              </members>
+            </PriceGroup>
+          </priceGroups>
+        </FareFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="gtfs:GTFS_Metadata" version="gtfs:1.5">
+      <Name>Built in GTFS code values</Name>
+      <TypeOfFrameRef version="gtfs:1.5" ref="gtfs:GTFS_Profile@Metadata"/>
+      <codespaces>
+        <Codespace id="gtfs">
+          <Xmlns>gtfs</Xmlns>
+          <XmlnsUrl>http://www.google.com/transit/gtfs</XmlnsUrl>
+          <Description>GTFS code values</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="gtfs"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="gtfs:GTFS_BuiltIn_Codes" version="gtfs:1.5">
+          <Name>GTFS Built in values: Metadata defining Google values:  Stop@Location_type,</Name>
+          <typesOfValue>
+            <ValueSet id="gtfs:GTFS_StopTypes" version="gtfs:1.5" classOfValues="TypeOfPlace">
+              <Name>GTFS Built in Stop Types: Stop@location_type </Name>
+              <values>
+                <TypeOfPlace id="gtfs:0" version="gtfs:1.5">
+                  <Name>GTFS Stop Type  for use on Stop Place</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="gtfs:1" version="gtfs:1.5">
+                  <Name>GTFS Station Type for use on Stop Place</Name>
+                </TypeOfPlace>
+                <TypeOfPoint id="gtfs:0" version="gtfs:1.5">
+                  <Name>GTFS Stop Type for use on Scheduled Stop Point</Name>
+                </TypeOfPoint>
+                <TypeOfPoint id="gtfs:1" version="gtfs:1.5">
+                  <Name>GTFS Station Type for use on Scheduled Stop Point </Name>
+                </TypeOfPoint>
+              </values>
+            </ValueSet>
+            <ValueSet id="gtfs:GTFS_TransferTypes" version="gtfs:1.5" classOfValues="TypeOfTransfer">
+              <Name>GTFS Built in Transfer Types: Transfer@transfer_type</Name>
+              <values>
+                <TypeOfTransfer id="gtfs:0" version="gtfs:1.5">
+                  <Name>0	Recommended transfer	 : GTFS Transfer Type  for use on Connection</Name>
+                </TypeOfTransfer>
+                <TypeOfTransfer id="gtfs:1" version="gtfs:1.5">
+                  <Name>1	Timed transfer, waits	GTFS Station Type for use on Connection</Name>
+                </TypeOfTransfer>
+                <TypeOfTransfer id="gtfs:2" version="gtfs:1.5">
+                  <Name>	2	min transfer tme GTFS Stop Type for use on Connection</Name>
+                </TypeOfTransfer>
+                <TypeOfTransfer id="gtfs:3" version="gtfs:1.5">
+                  <Name>3	No transfer	 GTFS Station Type for use on Connection </Name>
+                </TypeOfTransfer>
+              </values>
+            </ValueSet>
+            <ValueSet id="gtfs:GTFS_Directions" version="gtfs:1.5" classOfValues="Direction">
+              <Name>GTFS Built in Directions</Name>
+              <values>
+                <Direction id="gtfs:0" version="gtfs:1.5">
+                  <Name>GTFS Direction 0</Name>
+                </Direction>
+                <Direction id="gtfs:1" version="gtfs:1.5">
+                  <Name>GTFS Direction 1</Name>
+                </Direction>
+              </values>
+            </ValueSet>
+            <ValueSet id="gtfs:GTFS_Types_of_Tariff" version="gtfs:1.5" classOfValues="TypeOfTariff">
+              <Name>GTFS Built in Types of Frame</Name>
+              <values>
+                <TypeOfTariff id="gtfs:flat" version="gtfs:1.5">
+                  <Name>GTFS Built in Types of Tariff - flat fare</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="gtfs:point_to_point" version="gtfs:1.5">
+                  <Name>GTFS Built in Types of Tariff - fpoint to point</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="gtfs:zone_sequence" version="gtfs:1.5">
+                  <Name>GTFS Built in Types of Tariff - zone sequence </Name>
+                </TypeOfTariff>
+              </values>
+            </ValueSet>
+            <ValueSet id="gtfs:GTFS_ChargingMoments" version="gtfs:1.5" classOfValues="ChargingMoment">
+              <Name>GTFS Built in  Charging Methods: FareAttribute@payment_method</Name>
+              <values>
+                <ChargingMoment id="gtfs:0" version="gtfs:1.5">
+                  <Name>Pay on Boarding</Name>
+                </ChargingMoment>
+                <ChargingMoment id="gtfs:1" version="gtfs:1.5">
+                  <Name>Fare must be paid before boarding</Name>
+                </ChargingMoment>
+              </values>
+            </ValueSet>
+            <ValueSet id="gtfs:GTFS_TypesOfFrame" version="gtfs:1.5" classOfValues="TypeOfFrame">
+              <Name>GTFS Built in Types of Frame</Name>
+              <values>
+                <TypeOfFrame id="gtfs:GTFS_Profile@Composite" version="gtfs:1.5">
+                  <Name>GTFS Version Frame definition: A GTFS timetable has the following classes </Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                  <classes>
+                    <ClassInFrameRef nameOfClass="AvailabilityCondition" classRefType="memberReferences"/>
+                  </classes>
+                  <includes>
+                    <TypeOfFrame id="gtfs:GTFS_Profile@Resource" version="gtfs:1.5">
+                      <FrameClassRef nameOfClass="ResourceFrame"/>
+                      <classes>
+                        <ClassInFrameRef nameOfClass="Authority" classRefType="memberReferences"/>
+                      </classes>
+                    </TypeOfFrame>
+                    <TypeOfFrame id="gtfs:GTFS_Profile@ServiceCalendar" version="gtfs:1.5">
+                      <FrameClassRef nameOfClass="ServiceCalendarFrame"/>
+                      <classes>
+                        <ClassInFrameRef nameOfClass="DayType" classRefType="memberReferences"/>
+                      </classes>
+                    </TypeOfFrame>
+                    <TypeOfFrame id="gtfs:GTFS_Profile@Site" version="gtfs:1.5">
+                      <FrameClassRef nameOfClass="SiteFrame"/>
+                      <classes>
+                        <ClassInFrameRef nameOfClass="StopPlace" classRefType="memberReferences"/>
+                      </classes>
+                    </TypeOfFrame>
+                    <TypeOfFrame id="gtfs:GTFS_Profile@Service" version="gtfs:1.5">
+                      <FrameClassRef nameOfClass="ServiceFrame"/>
+                      <classes>
+                        <ClassInFrameRef nameOfClass="Direction" classRefType="memberReferences"/>
+                        <ClassInFrameRef nameOfClass="Line" classRefType="memberReferences"/>
+                        <ClassInFrameRef nameOfClass="ScheduledStopPoint" classRefType="memberReferences"/>
+                        <ClassInFrameRef nameOfClass="TariffZone" classRefType="memberReferences"/>
+                      </classes>
+                    </TypeOfFrame>
+                    <TypeOfFrame id="gtfs:GTFS_Profile@Timetable" version="gtfs:1.5">
+                      <FrameClassRef nameOfClass="TimetableFrame"/>
+                      <classes>
+                        <ClassInFrameRef nameOfClass="AvailabilityCondition" classRefType="memberReferences"/>
+                        <ClassInFrameRef nameOfClass="ServiceJourney"/>
+                        <ClassInFrameRef nameOfClass="TemplateServiceJourney"/>
+                        <ClassInFrame nameOfClass="TimetableFrame">
+                          <ClassRefType>members</ClassRefType>
+                          <relationships>
+                            <ClassRelationshipInFrame>
+                              <RelationshipRef nameOfClass="serviceJourneys"/>
+                              <Mandatory>required</Mandatory>
+                              <Containment>inline</Containment>
+                              <ModificationSet>all</ModificationSet>
+                            </ClassRelationshipInFrame>
+                          </relationships>
+                        </ClassInFrame>
+                      </classes>
+                    </TypeOfFrame>
+                    <TypeOfFrame id="gtfs:GTFS_Profile@Fare" version="gtfs:1.5">
+                      <Name>GTFS Built in Types of Frame -   fare structure</Name>
+                      <FrameClassRef nameOfClass="FareFrame"/>
+                      <classes>
+                        <ClassInFrame nameOfClass="Tariff">
+                          <ClassRefType>members</ClassRefType>
+                          <relationships>
+                            <ClassRelationshipInFrame>
+                              <RelationshipRef nameOfClass="tariffs"/>
+                              <Mandatory>required</Mandatory>
+                              <Containment>inline</Containment>
+                              <ModificationSet>all</ModificationSet>
+                            </ClassRelationshipInFrame>
+                          </relationships>
+                        </ClassInFrame>
+                        <ClassInFrame nameOfClass="fareProducts">
+                          <ClassRefType>members</ClassRefType>
+                          <relationships>
+                            <ClassRelationshipInFrame>
+                              <RelationshipRef nameOfClass="tariffs"/>
+                              <Mandatory>optional</Mandatory>
+                              <Containment>inline</Containment>
+                              <ModificationSet>all</ModificationSet>
+                            </ClassRelationshipInFrame>
+                          </relationships>
+                        </ClassInFrame>
+                        <ClassInFrame nameOfClass="PriceGroup">
+                          <ClassRefType>members</ClassRefType>
+                          <relationships>
+                            <ClassRelationshipInFrame>
+                              <RelationshipRef nameOfClass="priceGroups"/>
+                              <Mandatory>optional</Mandatory>
+                              <Containment>inline</Containment>
+                              <ModificationSet>all</ModificationSet>
+                            </ClassRelationshipInFrame>
+                          </relationships>
+                        </ClassInFrame>
+                        <ClassInFrame nameOfClass="FareTable">
+                          <ClassRefType>members</ClassRefType>
+                          <relationships>
+                            <ClassRelationshipInFrame>
+                              <RelationshipRef nameOfClass="fareTables"/>
+                              <Mandatory>optional</Mandatory>
+                              <Containment>inline</Containment>
+                              <ModificationSet>all</ModificationSet>
+                            </ClassRelationshipInFrame>
+                          </relationships>
+                        </ClassInFrame>
+                      </classes>
+                    </TypeOfFrame>
+                  </includes>
+                </TypeOfFrame>
+                <TypeOfFrame id="gtfs:GTFS_Profile@Metadata" version="gtfs:1.5">
+                  <Name>GTFS Metadata</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="ntx:Types_of_AccessRightAssignment" version="ntx:1.0" classOfValues="TypeOfAccessRightAssignment">
+              <Name>GTFS Built in   types of assignment</Name>
+              <values>
+                <TypeOfAccessRightAssignment id="ntx:can_access" version="ntx:v1.0">
+                  <Name>Can access </Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="ntx:can_access_when" version="ntx:v1.0">
+                  <Name>Can access  when </Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="ntx:condition_of_use" version="ntx:v1.0">
+                  <Name>Condition of use</Name>
+                </TypeOfAccessRightAssignment>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

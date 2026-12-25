@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri" version="1.1">
+  <PublicationTimestamp>2005-10-05T11:18:07Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <dataObjects>
+    <CompositeFrame id="epd:UK:DFT:CompositeFrame_UK_PI_STOP_OFFER:NPTG-sample:nptg" version="nptg_data:2.1">
+      <ValidBetween>
+        <FromDate>2017-01-01T00:00:00</FromDate>
+        <ToDate>2020-12-31T12:00:00</ToDate>
+      </ValidBetween>
+      <Name>Sample extract of NPTG data encoded a in NeTEx</Name>
+      <TypeOfFrameRef ref="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_OFFER:FXCP" versionRef="fxc:v1.0"/>
+      <codespaces>
+        <CodespaceRef ref="nptg_metadata"/>
+      </codespaces>
+      <frames>
+        <ResourceFrame id="epd:RF1" version="1.0">
+          <dataSources>
+            <DataSource id="nptg:dft" version="nptg:NPTG_data_1.0"/>
+          </dataSources>
+        </ResourceFrame>
+        <SiteFrame id="epd:UK:DFT:CompositeFrame_UK_PI_STOP:NPTG-sample:nptg" dataSourceRef="nptg:dft" version="nptg:NPTG_data_1.0" responsibilitySetRef="nptg:NPTG_data">
+          <Name>NPTG content data - Localities and Plusbus zones </Name>
+          <Description>This is an example showing an encoding  in NeTEx of  actual NPTG  data for NPTG localities and PlusBus tariff zones  </Description>
+          <TypeOfFrameRef ref="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP" versionRef="fxc:v1.0"/>
+          <codespaces>
+            <Codespace id="nptg_metadata">
+              <Xmlns>nptg</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/nptg</XmlnsUrl>
+              <Description>UK National Public Transport gazetteer and NPTG codes.   .</Description>
+            </Codespace>
+            <Codespace id="nptgLocality_data">
+              <Xmlns>nptgLocality</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/localities</XmlnsUrl>
+              <Description>UK National Public Transport gazetteer.  Codes of  localities are unique within the UK.</Description>
+            </Codespace>
+            <Codespace id="nptgTariffZone_data">
+              <Xmlns>nptgTariffZone</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/tariffZones</XmlnsUrl>
+              <Description>UK National Public Transport gazetteer.  Codes of  Plus bus tariff zones are unique within the UK.</Description>
+            </Codespace>
+          </codespaces>
+          <topographicPlaces>
+            <TopographicPlace id="nptgLocality:E0034964" created="2005-10-05T11:18:07Z" changed="2015-06-03T12:34:09Z" modification="revise" version="1" responsibilitySetRef="nptgAdminArea:001">
+              <types>
+                <TypeOfZoneRef ref="nptg:UkLocality" versionRef="nptg:v2.1"/>
+              </types>
+              <Centroid>
+                <Location id="nptgLocality:E0034964">
+                  <Longitude>-2.496644</Longitude>
+                  <Latitude>51.3259</Latitude>
+                  <gml:pos srsName="UKOS">365491.0 158651.0</gml:pos>
+                  <Precision>10</Precision>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="0"> </ParentZoneRef>
+              <placeTypes>
+                <TypeOfPlaceRef ref="nptg:SourceLocalityType@Lo" versionRef="nptg:v2.1"/>
+              </placeTypes>
+              <Descriptor>
+                <Name lang="EN">Amesbury</Name>
+                <ShortName lang="EN">Amesbury</ShortName>
+                <Qualify>
+                  <QualifierName lang="en">NE Somerset</QualifierName>
+                </Qualify>
+              </Descriptor>
+              <alternativeDescriptors>
+                <TopographicPlaceDescriptor id="nptgLocality:E0034964@cy" version="1">
+                  <Name lang="cy">Amesbury</Name>
+                  <ShortName lang="cy">Amesbury</ShortName>
+                  <Qualify>
+                    <QualifierName lang="cy">NE Somerset</QualifierName>
+                  </Qualify>
+                </TopographicPlaceDescriptor>
+              </alternativeDescriptors>
+              <TopographicPlaceType>area</TopographicPlaceType>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-ENG"/>
+              <adjacentPlaces>
+                <TopographicPlaceRef ref="nptgLocality:E0034965">Ashgrove</TopographicPlaceRef>
+              </adjacentPlaces>
+              <containedIn>
+                <TopographicPlaceRef ref="NESomerset" versionRef="TODO">NE Somerset</TopographicPlaceRef>
+              </containedIn>
+            </TopographicPlace>
+            <TopographicPlace id="nptgLocality:E0034965" created="2005-10-05T11:18:23" changed="2005-10-05T11:18:23" version="0" responsibilitySetRef="nptgAdminArea:001">
+              <types>
+                <TypeOfZoneRef ref="nptg:UkLocality" versionRef="nptg:v2.1"/>
+              </types>
+              <Centroid>
+                <Location id="nptgLocality:E0034965">
+                  <Longitude>-2.420418</Longitude>
+                  <Latitude>51.31913</Latitude>
+                  <gml:pos srsName="UKOS">370798.0 157864.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="0"/>
+              <placeTypes>
+                <TypeOfPlaceRef ref="nptg:SourceLocalityType@Lo" versionRef="nptg:v2.1"/>
+              </placeTypes>
+              <Descriptor>
+                <Name lang="EN">Ashgrove</Name>
+                <ShortName lang="EN">Ashgrove</ShortName>
+                <Qualify>
+                  <QualifierName lang="en">Peasedown St John</QualifierName>
+                </Qualify>
+              </Descriptor>
+              <TopographicPlaceType>area</TopographicPlaceType>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-ENG"/>
+              <ParentTopographicPlaceRef created="2005-10-05T10:50:38" changed="2012-05-29T11:14:12" version="1" modification="revise" ref="nptgLocality:E0052932"/>
+            </TopographicPlace>
+            <TopographicPlace id="nptgLocality:E0052932" created="2005-10-05T10:50:38" changed="2012-05-29T11:14:12" modification="revise" version="1" responsibilitySetRef="nptgAdminArea:001">
+              <Centroid>
+                <Location id="nptgLocality:E0034968">
+                  <Longitude>-2.423012</Longitude>
+                  <Latitude>51.3172</Latitude>
+                  <gml:pos srsName="UKOS">370616.0 157650.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="0"/>
+              <placeTypes>
+                <TypeOfPlaceRef ref="nptg:SourceLocalityType@Pa" versionRef="nptg:v2.1"/>
+              </placeTypes>
+              <Descriptor>
+                <Name lang="EN">Peasedown St John</Name>
+              </Descriptor>
+              <TopographicPlaceType>parish</TopographicPlaceType>
+            </TopographicPlace>
+            <TopographicPlace id="nptgLocality:E0035041" created="2005-10-05T10:49:33" changed="2005-10-05T10:49:33" version="0" responsibilitySetRef="nptgAdminArea:001">
+              <Centroid>
+                <Location id="nptgLocality:E0034968">
+                  <Longitude>-2.433541</Longitude>
+                  <Latitude>51.31836</Latitude>
+                  <gml:pos srsName="UKOS">369883.0 157784.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="0"/>
+              <placeTypes>
+                <TypeOfPlaceRef ref="nptg:SourceLocalityType@Lo" versionRef="nptg:v2.1"/>
+              </placeTypes>
+              <Descriptor>
+                <Name lang="EN">Lower Peasedown</Name>
+              </Descriptor>
+              <TopographicPlaceType>area</TopographicPlaceType>
+              <ParentTopographicPlaceRef created="2005-10-05T10:50:38" changed="2012-05-29T11:14:12" version="1" modification="revise" ref="nptgLocality:E0052932"/>
+            </TopographicPlace>
+            <TopographicPlace id="nptgLocality:E0052933" created="2005-10-05T10:50:58" changed="2005-10-05T10:50:58" version="0" responsibilitySetRef="nptgAdminArea:001">
+              <Centroid>
+                <Location id="nptgLocality:E0034968">
+                  <Longitude>-2.440076</Longitude>
+                  <Latitude>51.34294</Latitude>
+                  <gml:pos srsName="UKOS">369444.0 160520.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="0"/>
+              <placeTypes>
+                <TypeOfPlaceRef ref="nptg:SourceLocalityType@Pa" versionRef="nptg:v2.1"/>
+              </placeTypes>
+              <Descriptor>
+                <Name lang="EN">Priston</Name>
+              </Descriptor>
+              <TopographicPlaceType>parish</TopographicPlaceType>
+            </TopographicPlace>
+            <TopographicPlace id="nptgLocality:E0034968" created="2005-10-05T10:45:03" changed="2005-10-05T10:45:03" version="0" responsibilitySetRef="nptgAdminArea:001">
+              <Centroid>
+                <Location id="nptgLocality:E0034968">
+                  <Longitude>-2.335649</Longitude>
+                  <Latitude>51.40262</Latitude>
+                  <gml:pos srsName="UKOS">376748.0 167119.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="0"/>
+              <placeTypes>
+                <TypeOfPlaceRef ref="nptg:SourceLocalityType@Lo" versionRef="nptg:v2.1"/>
+              </placeTypes>
+              <Descriptor>
+                <Name lang="EN">Bailbrook</Name>
+              </Descriptor>
+              <TopographicPlaceType>area</TopographicPlaceType>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-ENG"/>
+              <ParentTopographicPlaceRef created="2005-10-05T10:45:10" changed="2013-10-07T10:42:30" version="3" modification="revise" ref="nptgLocality:E0054812"/>
+            </TopographicPlace>
+            <TopographicPlace id="nptgLocality:E0034970" created="2005-10-05T10:45:09" changed="2005-10-05T10:45:09" version="0" responsibilitySetRef="nptgAdminArea:001">
+              <Centroid>
+                <Location id="nptgLocality:E0034970">
+                  <Longitude>-2.507479</Longitude>
+                  <Latitude>51.3401</Latitude>
+                  <gml:pos srsName="UKOS">364747.0 160235.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="0"/>
+              <placeTypes>
+                <TypeOfPlaceRef ref="nptg:SourceLocalityType@Lo" versionRef="nptg:v2.1"/>
+              </placeTypes>
+              <Descriptor>
+                <Name lang="EN">Barrow Vale</Name>
+              </Descriptor>
+              <TopographicPlaceType>area</TopographicPlaceType>
+            </TopographicPlace>
+            <TopographicPlace id="nptgLocality:E0054812" created="2005-10-05T10:45:10" changed="2005-10-05T10:42:30" version="3" responsibilitySetRef="nptgAdminArea:001">
+              <Centroid>
+                <Location id="nptgLocality:E0054812">
+                  <Longitude>-2.507479</Longitude>
+                  <Latitude>51.3401</Latitude>
+                  <gml:pos srsName="UKOS">375105.0 164382.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="0"/>
+              <placeTypes>
+                <TypeOfPlaceRef ref="nptg:SourceLocalityType@U" versionRef="nptg:v2.1"/>
+              </placeTypes>
+              <Descriptor>
+                <Name lang="EN">Bath</Name>
+              </Descriptor>
+              <TopographicPlaceType>city</TopographicPlaceType>
+            </TopographicPlace>
+            <TopographicPlace id="nptgLocality:N0076702" created="2005-10-05T11:33:14" changed="2013-02-20T12:38:01" modification="revise" version="3" responsibilitySetRef="nptgAdminArea:152">
+              <Centroid>
+                <Location id="nptgLocality:N0076702">
+                  <Longitude>-2.826609</Longitude>
+                  <Latitude>53.13938</Latitude>
+                  <gml:pos srsName="UKOS">344801.0 360567.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="0"/>
+              <placeTypes>
+                <TypeOfPlaceRef ref="nptg:SourceLocalityType@Add" versionRef="nptg:v2.1"/>
+              </placeTypes>
+              <Descriptor>
+                <Name lang="EN">Coldharbour</Name>
+                <Qualify>
+                  <QualifierName lang="en">W Cheshire</QualifierName>
+                </Qualify>
+              </Descriptor>
+              <TopographicPlaceType>hamlet</TopographicPlaceType>
+            </TopographicPlace>
+            <TopographicPlace id="nptgLocality:N0076746" created="2005-10-05T10:50:16" changed="2010-01-11T09:01:44" modification="revise" version="2" responsibilitySetRef="nptgAdminArea:152">
+              <Centroid>
+                <Location id="nptgLocality:N0076746">
+                  <Longitude>-2.707946</Longitude>
+                  <Latitude>53.3002</Latitude>
+                  <gml:pos srsName="UKOS">352916.0 378372.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="0"/>
+              <placeTypes>
+                <TypeOfPlaceRef ref="nptg:SourceLocalityType@Add" versionRef="nptg:v2.1"/>
+              </placeTypes>
+              <Descriptor>
+                <Name lang="EN">Newtown</Name>
+                <Qualify>
+                  <QualifierName lang="en">nr Frodsham</QualifierName>
+                </Qualify>
+              </Descriptor>
+              <TopographicPlaceType>village</TopographicPlaceType>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-ENG"/>
+              <ParentTopographicPlaceRef created="2005-10-05T10:47:36" changed="2009-02-03T20:34:52.207" version="1" modification="revise" ref="nptgLocality:E0044417">Frodsham</ParentTopographicPlaceRef>
+            </TopographicPlace>
+            <TopographicPlace id="nptgLocality:E0044417" created="2005-10-05T10:47:36" changed="2010-01-11T20:34:52" modification="revise" version="1" responsibilitySetRef="nptgAdminArea:152">
+              <Centroid>
+                <Location id="nptgLocality:E0044417">
+                  <gml:pos srsName="UKOS">351609.0 377790.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="0"/>
+              <placeTypes>
+                <TypeOfPlaceRef ref="nptg:SourceLocalityType@Pa" versionRef="nptg:v2.1"/>
+              </placeTypes>
+              <Descriptor>
+                <Name lang="EN">Frodsham</Name>
+              </Descriptor>
+              <TopographicPlaceType>parish</TopographicPlaceType>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-ENG"/>
+              <ParentTopographicPlaceRef created="2005-10-05T10:47:36" changed="2009-02-03T20:34:52.207" version="1" modification="revise" ref="nptgLocality:E0044417">Frodsham</ParentTopographicPlaceRef>
+            </TopographicPlace>
+            <TopographicPlace id="nptgLocality:E0049856" created="2005-10-05T10:44:46" changed="2012-12-31T15:29:46" modification="revise" version="2" responsibilitySetRef="nptgAdminArea:094">
+              <Centroid>
+                <Location id="nptgLocality:E0049856">
+                  <Longitude>-1.636205</Longitude>
+                  <Latitude>55.31083</Latitude>
+                  <gml:pos srsName="UKOS">423190.0 601920.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="0"/>
+              <placeTypes>
+                <TypeOfPlaceRef ref="nptg:SourceLocalityType@Pa" versionRef="nptg:v2.1"/>
+              </placeTypes>
+              <Descriptor>
+                <Name lang="EN">Acklington</Name>
+              </Descriptor>
+              <TopographicPlaceType>parish</TopographicPlaceType>
+            </TopographicPlace>
+            <TopographicPlace id="E0049858" created="2005-10-05T10:44:51" changed="2009-04-20T21:43:53.060" modification="revise" version="1" responsibilitySetRef="nptgAdminArea:094">
+              <Centroid>
+                <Location id="nptgLocality:E0049858">
+                  <Longitude>-1.612872</Longitude>
+                  <Latitude>55.38861</Latitude>
+                  <gml:pos srsName="UKOS">424623.0 610585.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="0"/>
+              <placeTypes>
+                <TypeOfPlaceRef ref="nptg:SourceLocalityType@Pa" versionRef="nptg:v2.1"/>
+              </placeTypes>
+              <Descriptor>
+                <Name lang="EN">Alnmouth Village</Name>
+              </Descriptor>
+              <TopographicPlaceType>parish</TopographicPlaceType>
+            </TopographicPlace>
+            <TopographicPlace id="nptgLocality:E0049859" created="2005-10-05T10:44:51" changed="2009-04-20T21:43:53.060" modification="revise" version="1" responsibilitySetRef="nptgAdminArea:094">
+              <Centroid>
+                <Location id="nptgLocality:E0049858">
+                  <Longitude>-1.705633</Longitude>
+                  <Latitude>55.41318</Latitude>
+                  <gml:pos srsName="UKOS">418735.0 613290.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="0"/>
+              <placeTypes>
+                <TypeOfPlaceRef ref="nptg:SourceLocalityType@Pa" versionRef="nptg:v2.1"/>
+              </placeTypes>
+              <Descriptor>
+                <Name lang="EN">Alnwick</Name>
+              </Descriptor>
+              <TopographicPlaceType>parish</TopographicPlaceType>
+            </TopographicPlace>
+          </topographicPlaces>
+          <tariffZones>
+            <TariffZone id="nptgTariffZone:ABDARE" created="2013-10-11T12:27:13" changed="2013-10-11T12:27:13" version="0">
+              <privateCodes>
+                <PrivateCode>ABDARE</PrivateCode>
+              </privateCodes>
+              <Name lang="en">ABDARE</Name>
+              <types>
+                <TypeOfZoneRef ref="nptg:PlusBusZone" versionRef="nptg:v2.1"/>
+              </types>
+              <gml:Polygon gml:id="ABDARE" srsName="UKOS">
+                <gml:exterior>
+                  <gml:LinearRing>
+                    <gml:pos srsName="UKOS">301806.0 200025.0</gml:pos>
+                    <gml:pos srsName="UKOS">301806.0 200026.0</gml:pos>
+                    <gml:pos srsName="UKOS">301749.0 200045.0</gml:pos>
+                    <gml:pos srsName="UKOS">301696.0 200072.0</gml:pos>
+                    <gml:pos srsName="UKOS">301645.0 200104.0</gml:pos>
+                    <gml:pos srsName="UKOS">301596.0 200140.0</gml:pos>
+                    <gml:pos srsName="UKOS">301806.0 200025.0</gml:pos>
+                  </gml:LinearRing>
+                </gml:exterior>
+              </gml:Polygon>
+              <projections>
+                <TopographicProjection>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-WLS"/>
+                </TopographicProjection>
+              </projections>
+            </TariffZone>
+            <TariffZone id="nptgTariffZone:ABRDEEN" created="2013-10-11T12:27:13" changed="2013-10-11T12:27:13" version="0">
+              <privateCodes>
+                <PrivateCode>ABRDEEN</PrivateCode>
+              </privateCodes>
+              <Name lang="en">ABRDEEN</Name>
+              <types>
+                <TypeOfZoneRef ref="nptg:PlusBusZone" versionRef="nptg:v2.1"/>
+              </types>
+              <gml:Polygon gml:id="ABRDEEN" srsName="UKOS">
+                <gml:exterior>
+                  <gml:LinearRing>
+                    <gml:pos srsName="UKOS">388908.0 815257.0</gml:pos>
+                    <gml:pos srsName="UKOS">388908.0 815255.0</gml:pos>
+                    <gml:pos srsName="UKOS">389200.0 815272.0</gml:pos>
+                    <gml:pos srsName="UKOS">389478.0 815222.0</gml:pos>
+                    <gml:pos srsName="UKOS">388908.0 815257.0</gml:pos>
+                  </gml:LinearRing>
+                </gml:exterior>
+              </gml:Polygon>
+              <projections>
+                <TopographicProjection>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-SCT"/>
+                </TopographicProjection>
+              </projections>
+            </TariffZone>
+            <TariffZone id="nptgTariffZone:ALNMOTH" created="2013-10-11T12:27:13" changed="2013-10-11T12:27:13" version="0">
+              <privateCodes>
+                <PrivateCode>ALNMOTH</PrivateCode>
+              </privateCodes>
+              <Name lang="en">ALNMOTH</Name>
+              <types>
+                <TypeOfZoneRef ref="nptg:PlusBusZone" versionRef="nptg:v2.1"/>
+              </types>
+              <gml:Polygon gml:id="ALNMOTH" srsName="UKOS">
+                <gml:exterior>
+                  <gml:LinearRing>
+                    <gml:pos srsName="UKOS">425691.0 621829.0</gml:pos>
+                    <gml:pos srsName="UKOS">425691.0 621828.0</gml:pos>
+                    <gml:pos srsName="UKOS">425873.0 621866.0</gml:pos>
+                    <gml:pos srsName="UKOS">425873.0 621866.0</gml:pos>
+                  </gml:LinearRing>
+                </gml:exterior>
+              </gml:Polygon>
+              <projections>
+                <TopographicProjection>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-ENG"/>
+                </TopographicProjection>
+              </projections>
+            </TariffZone>
+          </tariffZones>
+        </SiteFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

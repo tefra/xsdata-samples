@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri" version="1.1">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2017-01-01T00:00:00Z</RequestTimestamp>
+    <Description>Request for  NaPTan  data  are </Description>
+    <topics>
+      <NetworkFrameTopic>
+        <Current/>
+        <TypeOfFrameRef ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP_OFFER:EIRE_NP" versionRef="any"/>
+        <NetworkFilterByValue>
+          <objectReferences>
+            <TransportAdministrativeZoneRef ref="nptgAdminArea:700"/>
+            <TransportAdministrativeZoneRef ref="nptgAdminArea:086"/>
+            <TransportAdministrativeZoneRef ref="nptgAdminArea:110"/>
+          </objectReferences>
+          <NetworkRef ref="NAPTAN" versionRef="napt:v2.4"/>
+        </NetworkFilterByValue>
+      </NetworkFrameTopic>
+    </topics>
+  </PublicationRequest>
+  <dataObjects>
+    <CompositeFrame id="epd:IE:NTA:CompositeFrame_IE_PI_STOP_OFFER:NAPTAN-700+086+110:napt" dataSourceRef="napt:NTA" version="1" responsibilitySetRef="napt:stop_data">
+      <Name>Sample extract of NaPTAn data encoded a in NeTEx</Name>
+      <TypeOfFrameRef ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP_OFFER:EIRE_NP" versionRef="eix:v1.0"/>
+      <frames>
+        <ResourceFrame id="epd:IE:NTA:ResourceFrame_IE_PI_STOP:NAPTAN:napt" dataSourceRef="napt:NTA" version="9.6">
+          <Name>Sample Stop and Stop Area data encoded NeTEx - Area 700</Name>
+          <TypeOfFrameRef ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP:EIRE_NP" versionRef="eix:v1.0"/>
+          <FrameDefaults>
+            <DefaultDataSourceRef version="napt:v2.4" ref="napt:NTA"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:700" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <dataSources>
+            <DataSource id="napt:NTA" version="napt:v2.4"/>
+          </dataSources>
+        </ResourceFrame>
+        <SiteFrame id="epd:IE:NTA:SiteFrame_IE_PI_STOP:NAPTAN-700:napt" dataSourceRef="napt:NTA" version="9.6" responsibilitySetRef="nptgAdminArea:700">
+          <Name>Sample Stop and Stop Area data encoded NeTEx - Area 700</Name>
+          <TypeOfFrameRef ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP:EIRE_NP" versionRef="eix:v1.0"/>
+          <FrameDefaults>
+            <DefaultDataSourceRef ref="napt:NTA" versionRef="napt:v2.4"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:700" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <stopPlaces>
+            <StopPlace id="naptStopArea:852G000052" created="2016-02-07T00:00:00" changed="2016-08-18T11:08:06" version="18" responsibilitySetRef="nptgAdminArea:852">
+              <Name lang="en">Belcoo</Name>
+              <ShortName lang="en">Belcoo</ShortName>
+              <Centroid>
+                <Location>
+                  <Longitude>-7.871715806</Longitude>
+                  <Latitude>54.29618952</Latitude>
+                  <gml:pos srsName="ITM">608351.0 838610.0</gml:pos>
+                </Location>
+              </Centroid>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:7000B6310001" version="11">
+                  <Name lang="en">Belcoo</Name>
+                  <ShortName lang="en">Belcoo</ShortName>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-7.87179252976785</Longitude>
+                      <Latitude>54.296216555426</Latitude>
+                      <gml:pos srsName="ITM">608346.0 838613.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <alternativeNames>
+                    <AlternativeName id="naptStop:260010966" created="2019-12-20T12:48:19.283573600+01:00" changed="2019-12-20T12:48:19.283573600+01:00" version="11">
+                      <Name lang="ga">Béal Cú</Name>
+                    </AlternativeName>
+                  </alternativeNames>
+                  <TransportMode>bus</TransportMode>
+                  <PublicCode>631001</PublicCode>
+                  <QuayType>busStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:700000009127-GBPS" created="2016-02-07T00:00:00" changed="2016-02-07T06:28:16" version="0" responsibilitySetRef="nptgAdminArea:700">
+              <Name lang="en">Dungannon</Name>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:700000009127" created="2016-02-07T00:00:00" changed="2016-02-07T06:28:16" version="0" responsibilitySetRef="nptgAdminArea:700">
+                  <Name lang="en">Dungannon</Name>
+                  <ShortName lang="en">Dungannon</ShortName>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-6.77414204945787</Longitude>
+                      <Latitude>-6.77414204945787</Latitude>
+                      <gml:pos srsName="ITM">679402.0 862088.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <alternativeNames>
+                    <AlternativeName id="naptStop:700000009127" created="2016-02-07T00:00:00" changed="2016-02-07T06:28:16" version="11">
+                      <Name lang="ga">Dún Geanain</Name>
+                    </AlternativeName>
+                  </alternativeNames>
+                  <TransportMode>bus</TransportMode>
+                  <QuayType>busStop</QuayType>
+                </Quay>
+                <Quay id="naptStop:700000009239" created="2016-02-07T00:00:00" changed="2017-03-14T16:36:41" version="14" responsibilitySetRef="nptgAdminArea:700">
+                  <Name lang="en">Dungannon</Name>
+                  <ShortName lang="en">Dungannon</ShortName>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-6.77414204945787</Longitude>
+                      <Latitude>54.5010015533382</Latitude>
+                      <gml:pos srsName="ITM">679402.0 862088.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <alternativeNames>
+                    <AlternativeName id="naptStop:700000009239" created="2016-02-07T00:00:00" changed="2016-02-07T06:28:16" version="11">
+                      <Name lang="ga">Dún Geanain</Name>
+                    </AlternativeName>
+                  </alternativeNames>
+                  <TransportMode>bus</TransportMode>
+                  <QuayType>busStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="epd:IE:NTA:ServiceFrame_IE_PI_STOP:NAPTAN-700:napt" dataSourceRef="napt:NTA" version="9.6" responsibilitySetRef="nptgAdminArea:700">
+          <Name>Sample Stop and Stop Area data encoded NeTEx - Area 700</Name>
+          <TypeOfFrameRef ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP:EIRE_NP" versionRef="eix:v1.0"/>
+          <FrameDefaults>
+            <DefaultDataSourceRef ref="napt:NTA" versionRef="napt:v2.4"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:700" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="naptStop:7000B6310001" created="2106-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:700">
+              <alternativeTexts>
+                <AlternativeText id="naptStop:7000B6310001" created="2106-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11">
+                  <Text lang="ga">Béal Cú</Text>
+                </AlternativeText>
+              </alternativeTexts>
+              <Name lang="en">Belcoo</Name>
+              <Location>
+                <Longitude>-7.87179252976785</Longitude>
+                <Latitude>54.296216555426</Latitude>
+                <gml:pos srsName="ITM">608346.0 838613.0</gml:pos>
+              </Location>
+              <stopAreas>
+                <StopAreaRef version="18" ref="naptStopArea:852G000052"/>
+              </stopAreas>
+              <ShortName lang="en">Belcoo</ShortName>
+              <PublicCode>631001</PublicCode>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceRef ref="nptgLocality:E0822013"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:700000009127" created="2106-02-07T00:00:00" changed="2016-02-07T06:28:16" version="0" responsibilitySetRef="nptgAdminArea:700">
+              <alternativeTexts>
+                <AlternativeText id="naptStop:7000B6310001" created="2106-02-07T00:00:00" changed="2016-02-07T06:28:16" version="0">
+                  <Text lang="ga">Dún Geanain</Text>
+                </AlternativeText>
+              </alternativeTexts>
+              <Name lang="en">Dungannon</Name>
+              <Location>
+                <Longitude>-6.77414204945787</Longitude>
+                <Latitude>-6.77414204945787</Latitude>
+                <gml:pos srsName="ITM">679402.0 862088.0</gml:pos>
+              </Location>
+              <TimingPointStatus>notTimingPoint</TimingPointStatus>
+              <StopType>onstreetBus</StopType>
+              <RequestMethodType>noneRequired</RequestMethodType>
+              <AtCentre>false</AtCentre>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:700000009239" created="2106-02-07T00:00:00" changed="2016-02-07T06:28:16" version="11" responsibilitySetRef="nptgAdminArea:700">
+              <alternativeTexts>
+                <AlternativeText id="naptStop:700000009239" created="2106-02-07T00:00:00" changed="2016-02-07T06:28:16" version="11">
+                  <Text lang="ga">Dún Geanain</Text>
+                </AlternativeText>
+              </alternativeTexts>
+              <Name lang="en">Dungannon</Name>
+              <Location>
+                <Longitude>-6.77414204945787</Longitude>
+                <Latitude>54.5010015533382</Latitude>
+                <gml:pos srsName="ITM">679402.0 862088.0</gml:pos>
+              </Location>
+              <TimingPointStatus>notTimingPoint</TimingPointStatus>
+              <StopType>onstreetBus</StopType>
+              <RequestMethodType>handSignal</RequestMethodType>
+              <AtCentre>false</AtCentre>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <stopAreas>
+            <StopArea id="naptStopArea:852G000052" created="2016-02-07T00:00:00" changed="2016-08-18T11:08:06" version="18" responsibilitySetRef="nptgAdminArea:852">
+              <Name lang="en">Belcoo</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-7.871715806</Longitude>
+                  <Latitude>54.29618952</Latitude>
+                  <gml:pos srsName="ITM">608351.0 838610.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentStopAreaRef version="29" ref="naptStopArea:852G000056"/>
+            </StopArea>
+            <StopArea id="naptStopArea:852G000056" created="2016-02-07T00:00:00" changed="2016-08-18T11:08:06" version="29" responsibilitySetRef="nptgAdminArea:852">
+              <Name lang="en">Blacklion</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-7.876338685</Longitude>
+                  <Latitude>54.29137812</Latitude>
+                  <gml:pos srsName="ITM">608051.0 838074.0</gml:pos>
+                </Location>
+              </Centroid>
+            </StopArea>
+          </stopAreas>
+        </ServiceFrame>
+        <SiteFrame id="epd:IE:NTA:SiteFrame_IE_PI_STOP:NAPTAN-822:napt" dataSourceRef="napt:NTA" version="9.6" responsibilitySetRef="nptgAdminArea:822">
+          <Name>Sample Stop and Stop Area data encoded NeTEx - Area 822</Name>
+          <TypeOfFrameRef ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP:EIRE_NP" versionRef="eix:v1.0"/>
+          <FrameDefaults>
+            <DefaultDataSourceRef ref="napt:NTA" versionRef="napt:v2.4"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:822" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <stopPlaces>
+            <StopPlace id="naptStopArea:822G000045" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:822">
+              <Name lang="en">Sean McDermott Street
+</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.257016351</Longitude>
+                  <Latitude>53.35278473</Latitude>
+                  <gml:pos srsName="ITM">716037.0 735035.0</gml:pos>
+                </Location>
+              </Centroid>
+              <TopographicPlaceRef ref="nptgLocality:E0822013"/>
+              <quays>
+                <Quay id="naptStop:8220DB007608" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:822">
+                  <Name lang="en">Sean MacDermott Street</Name>
+                  <ShortName lang="en">Sean MacDermott Street</ShortName>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-6.257225072</Longitude>
+                      <Latitude>53.35282374</Latitude>
+                      <gml:pos srsName="ITM">716023.0 735039.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <TransportMode>bus</TransportMode>
+                  <PublicCode>7608</PublicCode>
+                  <QuayType>busStop</QuayType>
+                </Quay>
+                <Quay id="naptStop:8220DB007590" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11">
+                  <Name lang="en">Marlborough Street</Name>
+                  <ShortName lang="en">Marlborough Stree</ShortName>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-6.257789724</Longitude>
+                      <Latitude>53.35260728</Latitude>
+                      <gml:pos srsName="ITM">715986.0 735014.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <alternativeNames>
+                    <AlternativeName id="naptStop:8220DB007590" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11">
+                      <Name lang="ga">Sráid Mhaoilbhríde</Name>
+                    </AlternativeName>
+                  </alternativeNames>
+                  <TransportMode>bus</TransportMode>
+                  <PublicCode>7590</PublicCode>
+                  <QuayType>busStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="epd:IE:NTA:ServiceFrame_IE_PI_STOP:NAPTAN-822:napt" dataSourceRef="napt:NTA" version="9.6" responsibilitySetRef="nptgAdminArea:822">
+          <Name>Sample Stop and Stop Area data encoded NeTEx - Area 822</Name>
+          <TypeOfFrameRef ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP:EIRE_NP" versionRef="eix:v1.0"/>
+          <FrameDefaults>
+            <DefaultDataSourceRef ref="napt:NTA" versionRef="napt:v2.4"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:822" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="naptStop:8220DB007608" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:822">
+              <Name lang="en">Sean MacDermott Street</Name>
+              <Location>
+                <Longitude>-6.257225072</Longitude>
+                <Latitude>53.35282374</Latitude>
+                <gml:pos srsName="ITM">716023.0 735039.0</gml:pos>
+              </Location>
+              <stopAreas>
+                <StopAreaRef version="11" ref="naptStopArea:822G000045"/>
+              </stopAreas>
+              <ShortName lang="en">Sean MacDermott Street</ShortName>
+              <PublicCode>7608</PublicCode>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceRef ref="nptgLocality:E0822013"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:8220DB007590" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:822">
+              <alternativeTexts>
+                <AlternativeText id="naptStop:8220DB007590" version="11" attributeName="Name">
+                  <Text lang="ga">Sráid Mhaoilbhríde</Text>
+                </AlternativeText>
+              </alternativeTexts>
+              <Name lang="en">Marlborough Street</Name>
+              <Location>
+                <Longitude>-6.257789724</Longitude>
+                <Latitude>53.35260728</Latitude>
+                <gml:pos srsName="ITM">715986.0 735014.0</gml:pos>
+              </Location>
+              <stopAreas>
+                <StopAreaRef version="11" ref="naptStopArea:822G000045"/>
+              </stopAreas>
+              <ShortName lang="en">Marlborough Stree</ShortName>
+              <PublicCode>7590</PublicCode>
+              <StopType>onstreetBus</StopType>
+              <TopographicPlaceRef ref="nptgLocality:E0822013"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <stopAreas>
+            <StopArea id="naptStopArea:822G000045" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:822">
+              <Name lang="en">Sean McDermott Street
+</Name>
+              <ShortName lang="en">Carlow</ShortName>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.257016351</Longitude>
+                  <Latitude>53.35278473</Latitude>
+                  <gml:pos srsName="ITM">716037.0 735035.0</gml:pos>
+                </Location>
+              </Centroid>
+            </StopArea>
+          </stopAreas>
+        </ServiceFrame>
+        <SiteFrame id="epd:IE:NTA:SiteFrame_IE_PI_STOP:NAPTAN-821:napt" dataSourceRef="napt:NTA" version="9.6" responsibilitySetRef="nptgAdminArea:821">
+          <Name>Sample Stop and Stop Area data encoded NeTEx - Area 821</Name>
+          <TypeOfFrameRef ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP:EIRE_NP" versionRef="eix:v1.0"/>
+          <FrameDefaults>
+            <DefaultDataSourceRef ref="napt:NTA" versionRef="napt:v2.4"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:821" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <stopPlaces>
+            <StopPlace id="naptStop:821G000014" created="1970-01-01T00:00:00Z" changed="2016-03-16T16:04:53" version="8" responsibilitySetRef="nptgAdminArea:821">
+              <Name lang="en">Carlow Train Station</Name>
+              <ShortName lang="en">Carlow</ShortName>
+              <entrances>
+                <StopPlaceEntrance id="naptStop:260010966@entrance" version="11">
+                  <Name lang="en">Carlow</Name>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-6.92299054219178</Longitude>
+                      <Latitude>52.840739722848</Latitude>
+                      <gml:pos srsName="ITM">672559.0 677188.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <TransportMode>rail</TransportMode>
+                </StopPlaceEntrance>
+              </entrances>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="epd:IE:NTA:ServiceFrame_IE_PI_STOP:NAPTAN-821:napt" dataSourceRef="napt:NTA" version="9.6" responsibilitySetRef="nptgAdminArea:821">
+          <Name>Sample Stop and Stop Area data encoded NeTEx - Area 821</Name>
+          <TypeOfFrameRef ref="eix:IE:NTA:TypeOfFrame_IE_PI_STOP:EIRE_NP" versionRef="eix:v1.0"/>
+          <FrameDefaults>
+            <DefaultDataSourceRef ref="napt:NTA" versionRef="napt:v2.4"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:821" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="naptStopArea:7000B6310001" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:821">
+              <Name lang="en">Carlow Train Station</Name>
+              <Location>
+                <Longitude>-6.92299054219178</Longitude>
+                <Latitude>52.840739722848</Latitude>
+                <gml:pos srsName="ITM">672559.0 677188.0</gml:pos>
+              </Location>
+              <stopAreas>
+                <StopAreaRef version="11" ref="naptStopArea:7000B6310001"/>
+              </stopAreas>
+              <ShortName lang="en">Carlow</ShortName>
+              <StopType>railStation</StopType>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <stopAreas>
+            <StopArea id="naptStopArea:7000B6310001" created="2006-02-07T00:00:00" changed="2016-01-14T18:03:22" version="11" responsibilitySetRef="nptgAdminArea:821">
+              <Name lang="en">Carlow Train Station</Name>
+              <ShortName lang="en">Carlow</ShortName>
+              <types/>
+              <Centroid>
+                <Location>
+                  <Longitude>-6.92299054219178</Longitude>
+                  <Latitude>52.840739722848</Latitude>
+                  <gml:pos srsName="ITM">672559.0 677188.0</gml:pos>
+                </Location>
+              </Centroid>
+            </StopArea>
+          </stopAreas>
+        </ServiceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

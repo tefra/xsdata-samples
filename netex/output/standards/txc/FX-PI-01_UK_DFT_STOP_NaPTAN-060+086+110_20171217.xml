@@ -1,0 +1,1097 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri" version="1.1">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2017-01-01T00:00:00Z</RequestTimestamp>
+    <Description>Request for  NaPTan  data  are </Description>
+    <topics>
+      <NetworkFrameTopic>
+        <Current/>
+        <TypeOfFrameRef ref="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_OFFER:FXCP" versionRef="any"/>
+        <NetworkFilterByValue>
+          <objectReferences>
+            <TransportAdministrativeZoneRef ref="nptgAdminArea:060"/>
+            <TransportAdministrativeZoneRef ref="nptgAdminArea:086"/>
+            <TransportAdministrativeZoneRef ref="nptgAdminArea:110"/>
+          </objectReferences>
+          <NetworkRef ref="NAPTAN" versionRef="napt:v2.4"/>
+        </NetworkFilterByValue>
+      </NetworkFrameTopic>
+    </topics>
+  </PublicationRequest>
+  <dataObjects>
+    <CompositeFrame id="epd:UK:DFT:CompositeFrame_UK_PI_STOP_OFFER:NAPTAN-060+086+110:napt" dataSourceRef="napt:dft" version="napt:v2.4" responsibilitySetRef="napt:stop_data">
+      <Name>Sample extract of NaPTAn data encoded a in NeTEx</Name>
+      <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_OFFER:FXCP"/>
+      <codespaces>
+        <CodespaceRef ref="fxc_metadata"/>
+        <CodespaceRef ref="epd_data"/>
+        <CodespaceRef ref="napt_metadata"/>
+        <CodespaceRef ref="nptg_metadata"/>
+        <CodespaceRef ref="naptStop_data"/>
+      </codespaces>
+      <frames>
+        <SiteFrame id="epd:UK:DFT:SiteFrame_UK_PI_STOP:NAPTAN-060:napt" dataSourceRef="napt:dft" version="napt:v2.4" responsibilitySetRef="nptgAdminArea:060">
+          <Name>Stample STop and Stop Area data encoded NeTEx - Area 60</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP:FXCP"/>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="naptStop_data"/>
+            <DefaultDataSourceRef version="napt:v2.4" ref="napt:dft"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:060" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <stopPlaces>
+            <StopPlace id="naptStop:260010966" version="any" responsibilitySetRef="nptgAdminArea:060">
+              <Name>Netherley Road</Name>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0000004"/>
+                <Name>Aberdeen</Name>
+              </TopographicPlaceView>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:260010966" version="1">
+                  <Centroid>
+                    <Location>
+                      <gml:pos srsName="UKOS">442914.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <placeTypes>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@BCT"/>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@MKD"/>
+                  </placeTypes>
+                  <RoadAddress id="naptStop:260010966@address" version="any">
+                    <RoadName>Netherley Road</RoadName>
+                    <BearingCompass>N</BearingCompass>
+                  </RoadAddress>
+                  <TransportMode>bus</TransportMode>
+                  <PublicCode>xyccccccc</PublicCode>
+                  <QuayType>busStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <SiteFrame id="epd:UK:DFT:SiteFrame_UK_PI_STOP:NAPTAN-086:napt" dataSourceRef="napt:dft" version="napt:v2.4" responsibilitySetRef="nptgAdminArea:086">
+          <Name>Sample Stop and Stop Area data encoded in NeTEx  - Area 86</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP:FXCP"/>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="naptStop_data"/>
+            <DefaultDataSourceRef version="napt:v2.4" ref="napt:dft"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:086" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <stopPlaces>
+            <StopPlace id="naptStop:2400100348@Place" version="1" responsibilitySetRef="nptgAdminArea:086">
+              <Name>White Deer Park Nursing Home</Name>
+              <TopographicPlaceView>
+                <TopographicPlaceRef ref="nptgLocality:E0015410"/>
+                <Name>Somehwere TODO</Name>
+              </TopographicPlaceView>
+              <AtCentre>false</AtCentre>
+              <TransportMode>bus</TransportMode>
+              <tariffZones>
+                <TariffZoneRef created="2010-10-07T14:27:15" changed="2010-10-07T14:27:15" modification="new" ref="THANET"/>
+              </tariffZones>
+              <StopPlaceType>onstreetBus</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:2400100348" version="1">
+                  <Centroid>
+                    <Location>
+                      <Longitude>1.4324975357</Longitude>
+                      <Latitude>51.3469852361</Latitude>
+                      <gml:pos srsName="UKOS">639127.0 166471.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <placeTypes>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@BCT"/>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@MKD"/>
+                  </placeTypes>
+                  <RoadAddress id="naptStop:2400100348@address" version="any">
+                    <RoadName>Detling Avenue</RoadName>
+                    <BearingCompass>SE</BearingCompass>
+                  </RoadAddress>
+                  <NameSuffix>opp</NameSuffix>
+                  <Landmark>White Deer Park Nursing Home</Landmark>
+                  <TransportMode>bus</TransportMode>
+                  <PublicCode>kntgwjdg</PublicCode>
+                  <QuayType>busStop</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <SiteFrame id="epd:UK:DFT:SiteFrame_UK_PI_STOP:NaPTAN-110:napt" dataSourceRef="napt:dft" version="napt:v2.4" responsibilitySetRef="nptgAdminArea:110">
+          <Name>Sample Stop and Stop Area data encoded in NeTEx - Area 110</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP:FXCP"/>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="napt_metadata"/>
+            <DefaultDataSourceRef version="napt:v2.4" ref="napt:dft"/>
+            <DefaultResponsibilitySetRef ref="nptgAdminArea:110" versionRef="nptg:v2.1"/>
+          </FrameDefaults>
+          <stopPlaces>
+            <StopPlace id="naptStop:9100ABDARE" version="1" responsibilitySetRef="nptgAdminArea:110">
+              <Name>Aberdare Rail Station</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-3.4430991465</Longitude>
+                  <Latitude>51.715057473</Latitude>
+                  <gml:pos srsName="UKOS">300400.0 202800.0</gml:pos>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@RLY"/>
+              </placeTypes>
+              <TopographicPlaceRef ref="nptgLocality:E0054662" versionRef="1"/>
+              <AtCentre>true</AtCentre>
+              <entrances>
+                <StopPlaceEntrance id="naptStop:9100ABDARE0A" version="1">
+                  <Name>Aberdare Rail Station - Main Entrance</Name>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-3.4430991462</Longitude>
+                      <Latitude>51.715057474</Latitude>
+                      <gml:pos srsName="UKOS">300400.0 202800.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <placeTypes>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@RSE"/>
+                  </placeTypes>
+                  <RoadAddress id="naptStop:9100ABDARE0A" version="any">
+                    <RoadName>Station Road  Avenue</RoadName>
+                    <BearingCompass>SE</BearingCompass>
+                  </RoadAddress>
+                </StopPlaceEntrance>
+              </entrances>
+              <TransportMode>rail</TransportMode>
+              <tariffZones>
+                <TariffZoneRef created="2009-10-29T16:30:45" changed="2009-10-29T16:30:45" modification="new" ref="nptg:TariffZone:ABDARE" versionRef="0"/>
+              </tariffZones>
+              <StopPlaceType>railStation</StopPlaceType>
+              <quays>
+                <Quay id="naptStop:9100ABDARE01" version="1">
+                  <Name>Platform 1</Name>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-3.4430991462</Longitude>
+                      <Latitude>51.715057474</Latitude>
+                      <gml:pos srsName="UKOS">300400.0 202800.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <placeTypes>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@PLT"/>
+                  </placeTypes>
+                  <TransportMode>rail</TransportMode>
+                  <QuayType>railPlatform</QuayType>
+                </Quay>
+                <Quay id="naptStop:9100ABDARE02" version="1">
+                  <Name>Platform 2</Name>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-3.4430991462</Longitude>
+                      <Latitude>51.715057474</Latitude>
+                      <gml:pos srsName="UKOS">300400.0 202800.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <placeTypes>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@PLT"/>
+                  </placeTypes>
+                  <TransportMode>rail</TransportMode>
+                  <QuayType>railPlatform</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+            <StopPlace id="naptStop:9100ABDO" version="1" responsibilitySetRef="nptgAdminArea:110">
+              <Name>Aberdour Rail Station</Name>
+              <Centroid>
+                <Location>
+                  <Longitude>-3.30056001734</Longitude>
+                  <Latitude>56.05459191149</Latitude>
+                  <gml:pos srsName="UKOS">319100.0 685400.0</gml:pos>
+                </Location>
+              </Centroid>
+              <placeTypes>
+                <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@RLY"/>
+              </placeTypes>
+              <TopographicPlaceRef ref="nptgLocality:ES000016" versionRef="EXTERNAL"/>
+              <AtCentre>true</AtCentre>
+              <entrances>
+                <StopPlaceEntrance id="naptStop:9100ABDO0A" version="1">
+                  <Name>Aberdour Rail Station - Main Entrance</Name>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-3.4430991462</Longitude>
+                      <Latitude>51.715057474</Latitude>
+                      <gml:pos srsName="UKOS">300400.0 202800.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <placeTypes>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@RSE"/>
+                  </placeTypes>
+                  <RoadAddress id="naptStop:9100ABDO0A" version="any">
+                    <RoadName>Station Road  Avenue</RoadName>
+                    <BearingCompass>SE</BearingCompass>
+                  </RoadAddress>
+                </StopPlaceEntrance>
+              </entrances>
+              <TransportMode>rail</TransportMode>
+              <tariffZones>
+                <TariffZoneRef created="2009-10-29T16:30:45" changed="2009-10-29T16:30:45" modification="new" ref="nptg:TariffZone:ABDO" versionRef="0"/>
+              </tariffZones>
+              <StopPlaceType>railStation</StopPlaceType>
+              <mainTerminusForPlaces>
+                <TopographicPlaceRef created="2004-01-13T00:00:00" changed="2004-01-13T00:00:00" ref="ES000016" versionRef="0"/>
+                <TopographicPlaceRef created="2004-01-13T00:00:00" changed="2004-01-13T00:00:00" ref="ES000892" versionRef="0"/>
+                <TopographicPlaceRef created="2004-01-13T00:00:00" changed="2004-01-13T00:00:00" ref="N0067072" versionRef="0"/>
+                <TopographicPlaceRef created="2004-01-13T00:00:00" changed="2004-01-13T00:00:00" ref="N0071887" versionRef="0"/>
+                <TopographicPlaceRef created="2004-01-13T00:00:00" changed="2004-01-13T00:00:00" ref="N0071892" versionRef="0"/>
+                <TopographicPlaceRef created="2004-01-13T00:00:00" changed="2004-01-13T00:00:00" ref="N0071897" versionRef="0"/>
+                <TopographicPlaceRef created="2004-01-13T00:00:00" changed="2004-01-13T00:00:00" ref="N0071898" versionRef="0"/>
+              </mainTerminusForPlaces>
+              <quays>
+                <Quay id="naptStop:9100ABDO01" version="1">
+                  <Name>Platform 1</Name>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-3.4430991462</Longitude>
+                      <Latitude>51.715057474</Latitude>
+                      <gml:pos srsName="UKOS">300400.0 202800.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <placeTypes>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@PLT"/>
+                  </placeTypes>
+                  <TransportMode>rail</TransportMode>
+                  <QuayType>railPlatform</QuayType>
+                </Quay>
+                <Quay id="naptStop:9100ABDO02" version="1">
+                  <Name>Platform 2</Name>
+                  <Centroid>
+                    <Location>
+                      <Longitude>-3.4430991462</Longitude>
+                      <Latitude>51.715057474</Latitude>
+                      <gml:pos srsName="UKOS">300400.0 202800.0</gml:pos>
+                    </Location>
+                  </Centroid>
+                  <placeTypes>
+                    <TypeOfPlaceRef version="napt:v2.1" ref="napt:StopType@PLT"/>
+                  </placeTypes>
+                  <TransportMode>rail</TransportMode>
+                  <QuayType>railPlatform</QuayType>
+                </Quay>
+              </quays>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+      <ValidBetween>
+        <FromDate>2019-05-01T00:00:00</FromDate>
+        <ToDate>2022-12-31T12:00:00</ToDate>
+      </ValidBetween>
+      <Name>UK FXCP Passenger Information Profile common resources</Name>
+      <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc"/>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="fxc_metadata"/>
+        <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+        <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA_FRAMES:FXCP:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>UK FXCP  Fare profile Frame types and codepaces</Name>
+          <codespaces>
+            <Codespace id="fxc_metadata">
+              <Xmlns>fxc</Xmlns>
+              <XmlnsUrl>netex.org.uk/fxc</XmlnsUrl>
+              <Description>UK FareXChange Profile metadata</Description>
+            </Codespace>
+            <Codespace id="epd_data">
+              <Xmlns>epd</Xmlns>
+              <XmlnsUrl>http://fnetex-cen.eu/epd</XmlnsUrl>
+              <Description>European Passenger Information profile data -use for UK frame names</Description>
+            </Codespace>
+          </codespaces>
+          <dataSources>
+            <DataSource id="fxc:dft" version="fxc:v1.0">
+              <Email>standards@netex.org.uk</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="fxc:FXC_metadata" version="fxc:v1.0">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="fxc:FXC_metadata:DfT" version="fxc:v1.0">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                  <ResponsibleOrganisationRef ref="nptg:DfT" versionRef="nptg:v2.1"/>
+                  <ResponsibleAreaRef ref="nptgUkRegion:GB" versionRef="nptg:v2.1"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="fxc:Types_of_Specific_Frame_Basic" version="fxc:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of FXC Specific  Frame Basic </Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_COMMON:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP  common Local resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_CALENDAR:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP  Service calendar</Name>
+                  <FrameClassRef nameOfClass="ServiceCalendarFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Stops: NapTAN Stop Place  and NPTG Locations Frame</Name>
+                  <FrameClassRef nameOfClass="SiteFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_TIMETABLE:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Tietable: N</Name>
+                  <FrameClassRef nameOfClass="TimetableFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile common resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Offer_Frame_Basic" version="fxc::v2.4" classOfValues="TypeOfFrame">
+              <Name>Types of UK Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc" version="fxc:v1.0">
+                  <Name>UK FXCP composite used to group other UKmetadta</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Specific_Frame_for_Fares" version="fxc:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of FXC Specific  Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_COMMON:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile fare common paramaters</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_NETWORK:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile fare network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRODUCT:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Fare Porducts Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRICE:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Fare Prices Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Offer_Frame_for_Fares" version="fxc:v1.0" classOfValues="TypeOfFrame">
+              <Name>Types of UK Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container NETWORK OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Transaction_Frame" version="fxc:v1.0" classOfValues="TypeOfFrame">
+              <Name>Types of UK Trasnaction  Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_TRANSACTIONS:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile Operator sample transactions</Name>
+                  <FrameClassRef nameOfClass="SalesTransactionFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA:NaPTAN:napt" dataSourceRef="napt:dft" version="napt:v2.4" responsibilitySetRef="napt:NaPTAN_metadata">
+          <ValidBetween>
+            <FromDate>2005-01-01T00:00:00</FromDate>
+          </ValidBetween>
+          <Name>Static Naptan  code values</Name>
+          <Description>This frame contains code  values used to validate NaPTAN data.</Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA:FXCP"/>
+          <codespaces>
+            <Codespace id="napt_metadata">
+              <Xmlns>napt</Xmlns>
+              <XmlnsUrl>http://www.naptan.org.uk</XmlnsUrl>
+              <Description>UK National Public Transport Access Nodes     codes</Description>
+            </Codespace>
+            <Codespace id="naptStop_data">
+              <Xmlns>naptStop</Xmlns>
+              <XmlnsUrl>http://www.naptan.org.uk/stops</XmlnsUrl>
+              <Description>UK National Public Transport Access Nodes: Stops.</Description>
+            </Codespace>
+          </codespaces>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="napt_metadata"/>
+            <DefaultDataSourceRef version="napt:v2.4" ref="napt:dft"/>
+            <DefaultResponsibilitySetRef version="napt:v2.4" ref="napt:NaPTAN_metadata"/>
+          </FrameDefaults>
+          <dataSources>
+            <DataSource id="napt:dft" version="napt:v2.4">
+              <Email>standards@naptan.org.uk</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="napt:NaPTAN_metadata" version="napt:v2.4">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="napt:NaPTAN_metadata" version="napt:v2.4">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:DfT"/>
+                  <ResponsibleAreaRef ref="nptgUkRegion:GB" versionRef="0" xsi:type="TransportAdministrativeZoneRefStructure">UK</ResponsibleAreaRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="napt:stop_data" version="napt:v2.4">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="napt:naptan_data" version="napt:v2.4">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>other</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:DfT"/>
+                  <ResponsibleAreaRef ref="nptgUkRegion:GB" versionRef="0" xsi:type="TransportAdministrativeZoneRefStructure">UK</ResponsibleAreaRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="napt:NaPTAN_Stop_Classifications_StopPlace" version="napt:v2.4" classOfValues="TypeOfPlace">
+              <Name>NaPTan Stop StopClassifications</Name>
+              <values>
+                <TypeOfPlace id="napt:StopType@BST" version="napt:v2.1">
+                  <Name> Bus Station Access ARea.</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@AIR" version="napt:v2.1">
+                  <Name>Airport   </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@FER" version="napt:v2.1">
+                  <Name>Ferry Terminal     </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@RLY" version="napt:v2.1">
+                  <Name>Rail Station  </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@MET" version="napt:v2.1">
+                  <Name>Metro Station</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@LCB" version="napt:v2.4">
+                  <Name>Lift Station</Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="napt:NaPTAN_Stop_Classifications_StopPlaceEntrance" version="napt:v2.4" classOfValues="TypeOfPlace">
+              <Name>NaPTan Stop StopClassifications</Name>
+              <values>
+                <TypeOfPlace id="napt:StopType@BSE" version="napt:v2.1">
+                  <Name>Bus Station Entrance</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@FTD" version="napt:v2.1">
+                  <Name>Ferry Terminal   Entrance </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@RSE" version="napt:v2.1">
+                  <Name>Rail Station Entrance</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@TMU" version="napt:v2.1">
+                  <Name>Metro Station Entrance</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@LSE" version="napt:v2.4">
+                  <Name>Lift Station Entrance</Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="napt:NaPTAN_Stop_Classifications_Quay" version="napt:v2.4" classOfValues="TypeOfPlace">
+              <Name>NaPTan Stop StopClassifications</Name>
+              <values>
+                <TypeOfPlace id="napt:StopType@BCT" version="napt:v2.1">
+                  <Name>Naptan Bus COach Tram stop on street </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@BCS" version="napt:v2.1">
+                  <Name> Bus / Coach bay / stand / stance within Bus / Coach Stations.</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@BCQ" version="napt:v2.1">
+                  <Name> Variabel Bay.</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@GAT" version="napt:v2.1">
+                  <Name>Airside Gate </Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@FBT" version="napt:v2.1">
+                  <Name>Ferry Berth</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@RPL" version="napt:v2.1">
+                  <Name>Rail Platform</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@PLT" version="napt:v2.1">
+                  <Name>Metro Platform</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@LPL" version="napt:v2.4">
+                  <Name>Lift Station  Platform</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@TXR" version="napt:v2.1">
+                  <Name>Taxi Rank</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@STR" version="napt:v2.1">
+                  <Name>Shared Taxi Rank</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@SDA" version="napt:v2.4">
+                  <Name>Set Down Area</Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="napt:NaPTAN_Bus_Stop_Types" version="napt:v2.4" classOfValues="TypeOfPlace">
+              <Name>NapTAn STope Types   s</Name>
+              <values>
+                <TypeOfPlace id="napt:StopType@MKD" version="napt:v2.1">
+                  <Name>Marked stopr</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@HAR" version="napt:v2.1">
+                  <Name>Hail and Ride</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@CUS" version="napt:v2.1">
+                  <Name>stom (unmarked, or only marked on road).</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="napt:StopType@FLX" version="napt:v2.1">
+                  <Name>Unmarked stop </Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="napt:NaPTAN_StopArea_Classifications" version="napt:v2.4" classOfValues="TypeOfZone">
+              <Name>NaPTan Stop StopClassifications</Name>
+              <values>
+                <TypeOfZone id="napt:StopAreaType@GPBS" version="napt:v2.1">
+                  <Name>Paired on-street Bus / Coach / Tram stops.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GCLS" version="napt:v2.1">
+                  <Name>Clustered on-street Bus / Coach / Tram stops.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GAIR" version="napt:v2.1">
+                  <Name>Airport Building.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GBCS" version="napt:v2.1">
+                  <Name>Bus / Coach Station.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GFTD" version="napt:v2.1">
+                  <Name>Ferry Terminal / Dock Building.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GTMU" version="napt:v2.1">
+                  <Name>Tram / Metro / Underground Station.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GRLS" version="napt:v2.1">
+                  <Name>Railway station.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GMLT" version="napt:v2.1">
+                  <Name>Multimode Interchange.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GOTH" version="napt:v2.1">
+                  <Name>Other Structure.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GCCH" version="napt:v2.1">
+                  <Name>Coach Service Coverage.</Name>
+                </TypeOfZone>
+                <TypeOfZone id="napt:StopAreaType@GLCB" version="napt:v2.4">
+                  <Name> Lift or Cablecar station (+NaPT v2.4)</Name>
+                </TypeOfZone>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA:NPTG:nptg" dataSourceRef="nptg:dft" version="nptg:v2.1" responsibilitySetRef="nptg:NPTG_metadata">
+          <ValidBetween>
+            <FromDate>2004-01-01T00:00:00</FromDate>
+          </ValidBetween>
+          <Name>Static code values for UK NPTG data</Name>
+          <Description>This frame contains code  valuesused to validate the NPTG  </Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA:FXCP"/>
+          <codespaces>
+            <Codespace id="nptg_metadata">
+              <Xmlns>nptg</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/nptg</XmlnsUrl>
+              <Description>UK National Public Transport gazetteer     fixed codes.   .</Description>
+            </Codespace>
+            <Codespace id="nptgLocality_data">
+              <Xmlns>nptgLocality</Xmlns>
+              <XmlnsUrl>http://nptg.org.uk/locations</XmlnsUrl>
+              <Description>National Public Transport gazetteer locations</Description>
+            </Codespace>
+            <Codespace id="nptgTariffZone_data">
+              <Xmlns>nptgTariffZone</Xmlns>
+              <XmlnsUrl>http://nptg.org.uk/tariffZones</XmlnsUrl>
+              <Description>National Public Transport gazetteer plus bus zones</Description>
+            </Codespace>
+            <Codespace id="nptgAdminArea_data">
+              <Xmlns>nptgAdminArea</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/adminAreas</XmlnsUrl>
+              <Description>UK National Public Transport gazetteer. Codes of administrative areas, are unique within the UK.</Description>
+            </Codespace>
+          </codespaces>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="nptg_metadata"/>
+            <DefaultDataSourceRef version="nptg:v2.1" ref="nptg:dft"/>
+            <DefaultResponsibilitySetRef version="nptg:v2.1" ref="nptg:NPTG_metadata"/>
+          </FrameDefaults>
+          <dataSources>
+            <DataSource id="nptg:dft" version="nptg:v2.1">
+              <Email>standards@nptg.org.uk</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="nptg:NPTG_metadata" version="nptg:v2.1">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="nptg:NPTG_metadata" version="nptg:v2.1">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:DfT"/>
+                  <ResponsibleAreaRef ref="nptgUkRegion:GB" versionRef="0" xsi:type="TransportAdministrativeZoneRefStructure">UK</ResponsibleAreaRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="nptg:NPTG_data" version="nptg:v2.1">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="nptg:NPTG_data" version="nptg:v2.1">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>entityLegalOwnership</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:DfT"/>
+                  <ResponsibleAreaRef ref="nptg:UK">TODO</ResponsibleAreaRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="nptg:UK_NPTG_profile@Types_of_frame" version="nptg:v2.1" classOfValues="TypeOfFrame">
+              <Name>Types of frame for UK NKTG profile</Name>
+              <values>
+                <TypeOfFrame id="nptg:UK_NPTG_profile_payload" version="nptg:v2.1">
+                  <Name>NPTG Locations and  Tariff Zones Frame</Name>
+                  <FrameClassRef nameOfClass="SiteFrame"/>
+                  <classes>
+                    <ClassInFrame nameOfClass="TopographicPlace">
+                      <Mandatory>required</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="_id">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_version">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_created">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_changed">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_modification">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_status">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Name">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Name.lang">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Centroid.Location.Longitude">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Centroid.Location.Latitude">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Centroid.Location.gml.pos">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Centroid.Location.Precision">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Descriptor.Name">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Descriptor.Name._lang">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Descriptor.ShortName">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Descriptor.ShortName._lang">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Descriptor.Qualifier">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Descriptor.Qualifier.Name._lang">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="TypeOfTopographicPlace">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                      <relationships>
+                        <ClassRelationshipInFrame name="responsibilitySet">
+                          <RelationshipRef nameOfClass="ResponsibilitySetRef"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>byReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="parentZone">
+                          <RelationshipRef nameOfClass="ParentZoneRef"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="placeTypes">
+                          <RelationshipRef nameOfClass="TypeOfPlaceRef"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="country">
+                          <RelationshipRef nameOfClass="CountryRef"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="parentTopographicPlace">
+                          <RelationshipRef nameOfClass="ParentTopographicPlaceRef"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="alternativeDescriptors">
+                          <RelationshipRef nameOfClass="TopographicPlaceDescriptor"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="adjacentLocalities">
+                          <RelationshipRef nameOfClass="TopographicPlaceRef"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="containedIn">
+                          <RelationshipRef nameOfClass="TopographicPlaceRef"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                      </relationships>
+                    </ClassInFrame>
+                    <ClassInFrame nameOfClass="TopographicPlaceDescriptor">
+                      <Mandatory>required</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="_id">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_version">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_created">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_changed">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_modification">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Name">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="ShortName">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Qualifier">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                      <relationships>
+                        <ClassRelationshipInFrame name="responsibilitySet">
+                          <RelationshipRef nameOfClass="ResponsibilitySetRef"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>byReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="containedIn">
+                          <RelationshipRef nameOfClass="TopographicPlaceRef"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                      </relationships>
+                    </ClassInFrame>
+                    <ClassInFrame nameOfClass="TariffZone">
+                      <Mandatory>required</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="_id">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_version">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_created">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_changed">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_modification">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Name">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Name._lang">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="PrivateCode">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                      <relationships>
+                        <ClassRelationshipInFrame name="types">
+                          <RelationshipRef nameOfClass="TypeOfZoneRef"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="country">
+                          <RelationshipRef nameOfClass="CountryRef"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="projection">
+                          <RelationshipRef nameOfClass="gml:Polygon"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>inline</Containment>
+                        </ClassRelationshipInFrame>
+                      </relationships>
+                    </ClassInFrame>
+                    <ClassInFrame nameOfClass="gml:Polygon">
+                      <Mandatory>required</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="_gml.id">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_srsName">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="gml.exterior.LinearRIng.pos">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                    </ClassInFrame>
+                  </classes>
+                  <ModificationSet>all</ModificationSet>
+                </TypeOfFrame>
+                <TypeOfFrame id="nptg:UK_NPTG_profile_admin_context" version="nptg:v2.1">
+                  <Name>NPTG Admin areas for NPTG </Name>
+                  <classes>
+                    <ClassInFrame nameOfClass="GeneralOrganisation">
+                      <Mandatory>required</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="Name">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                      <relationships>
+                        <ClassRelationshipInFrame name="parts">
+                          <RelationshipRef nameOfClass="OrganisationPart"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>inline</Containment>
+                        </ClassRelationshipInFrame>
+                      </relationships>
+                    </ClassInFrame>
+                    <ClassInFrame nameOfClass="OrganisationPart">
+                      <Mandatory>required</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="Name">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="PublicCode">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                      <relationships>
+                        <ClassRelationshipInFrame name="administrativeZones">
+                          <RelationshipRef nameOfClass="TransportAdministrativeZone"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>inline</Containment>
+                        </ClassRelationshipInFrame>
+                      </relationships>
+                    </ClassInFrame>
+                    <ClassInFrame nameOfClass="TransportAdministrativeZone">
+                      <Mandatory>required</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="_id">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_version">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_created">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_changed">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_modification">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Name">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="ShortName">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="PrivateCode">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                      <relationships>
+                        <ClassRelationshipInFrame name="types">
+                          <RelationshipRef nameOfClass="TypeOfZoneRef"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="projections">
+                          <RelationshipRef nameOfClass="TopographicProjection"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>inline</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="subzones">
+                          <RelationshipRef nameOfClass="TransportAdministrativeZone"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>inline</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="codespaceAssignments">
+                          <RelationshipRef nameOfClass="CodespaceAssignment"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>inline</Containment>
+                        </ClassRelationshipInFrame>
+                      </relationships>
+                    </ClassInFrame>
+                    <ClassInFrame nameOfClass="CodespaceAssignment">
+                      <Mandatory>optional</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="_id">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_version">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="CodePrefix">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="StartValue">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="EndValue">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                      <relationships>
+                        <ClassRelationshipInFrame name="codespace">
+                          <RelationshipRef nameOfClass="CodespaceRef"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>byReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="typeOfCodespaceAssignment">
+                          <RelationshipRef nameOfClass="TypeOfCodespaceAssignmentRef"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                      </relationships>
+                    </ClassInFrame>
+                  </classes>
+                  <ModificationSet>all</ModificationSet>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="nptg:UK_NPTG_profile@Place_types" version="nptg:v2.1" classOfValues="TypeOfPlace">
+              <Name>NPTG Place Types   s</Name>
+              <values>
+                <TypeOfPlace id="nptg:SourceLocalityType@Lo" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Lo</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@Co" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Co</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@Pa" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Pa</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@ar" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = ar</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@Add" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Add</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@U" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = U</Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="nptg:UK_NPTG_profile@Organisation_part_types" version="nptg:v2.1" classOfValues="TypeOfZone">
+              <Name>NPTG Organisation Part Types   s</Name>
+              <values>
+                <TypeOfZone id="nptg:UkRegion" version="nptg:v2.1">
+                  <Name>An NPTG Region</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:AdministrativeArea@National" version="nptg:v2.1">
+                  <Name>An NPTG Administrative Area with National scope (e.g. 910, 920 etc)</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:AdministrativeArea@Local" version="nptg:v2.1">
+                  <Name>An NPTG Administrative Area with Local scope</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:UkDistrict" version="nptg:v2.1">
+                  <Name>An NPTG District</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:UkLocality" version="nptg:v2.1">
+                  <Name>An NPTG Locality</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:PlusBusZone" version="nptg:v2.1">
+                  <Name>An PlusBus Tariff Zone</Name>
+                </TypeOfZone>
+              </values>
+            </ValueSet>
+            <ValueSet id="nptg:UK_NPTG_profile@Sms_codes" version="nptg:v2.1" classOfValues="TypeOfCodespaceAssignment">
+              <Name>NPTG Codespace Assignment Types</Name>
+              <values>
+                <TypeOfCodespaceAssignment id="nptg:naptan_prefix" version="nptg:v2.1">
+                  <Name>NPTG Stop prefix</Name>
+                </TypeOfCodespaceAssignment>
+                <TypeOfCodespaceAssignment id="nptg:naptan_sms" version="nptg:v2.1">
+                  <Name>NPTG  Stop SMS prefix</Name>
+                </TypeOfCodespaceAssignment>
+                <TypeOfCodespaceAssignment id="nptg:naptan_cleardown" version="nptg:v2.1">
+                  <Name>NPTG  stop cleardown range  </Name>
+                </TypeOfCodespaceAssignment>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <GeneralOrganisation id="nptg:DfT" version="nptg:v2.1" responsibilitySetRef="nptg:NPTG">
+              <Name>Department for Transport</Name>
+            </GeneralOrganisation>
+          </organisations>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

@@ -1,0 +1,2785 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:siri="http://www.siri.org.uk/siri" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1">
+  <PublicationTimestamp>2017-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2017-12-17T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+    <Description>Request for Metrobus 1  tariff</Description>
+    <topics>
+      <NetworkFrameTopic>
+        <selectionValidityConditions>
+          <AvailabilityCondition id="r1" version="1.0">
+            <FromDate>2017-01-01T00:00:00Z</FromDate>
+          </AvailabilityCondition>
+        </selectionValidityConditions>
+        <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_FARE_OFFER:FXCP"/>
+        <NetworkFilterByValue>
+          <LayerRef ref="fxc:fareNetwork_fareProducts_farePrices"/>
+          <objectReferences>
+            <OperatorRef version="1.0" ref="noc:METR">137122</OperatorRef>
+            <LineRef ref="mb:Line_1"/>
+          </objectReferences>
+        </NetworkFilterByValue>
+      </NetworkFrameTopic>
+    </topics>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P1M</PublicationRefreshInterval>
+  <Description>Example  of simple point to point fares</Description>
+  <dataObjects>
+    <CompositeFrame id="epd:UK:METR:CompositeFrame_UK_PI_LINE_FARE_OFFER:Trip@Line_1" dataSourceRef="mb:metrobus" version="1.0" responsibilitySetRef="mb:tariffs">
+      <ValidBetween>
+        <FromDate>2017-01-01T00:00:00</FromDate>
+        <ToDate>2020-12-31T12:00:00</ToDate>
+      </ValidBetween>
+      <Name>MetroBus 1 0 - Fares Example</Name>
+      <Description>This is an example showing how one might encode the Metrobus 1 fare table tin NeTEx.  It includes some</Description>
+      <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_FARE_OFFER:FXCP"/>
+      <codespaces>
+        <CodespaceRef ref="fxc_metadata"/>
+        <CodespaceRef ref="naptStop_data"/>
+        <CodespaceRef ref="nptgLocality_data"/>
+        <CodespaceRef ref="nptgAdminArea_data"/>
+        <CodespaceRef ref="noc_data"/>
+        <CodespaceRef ref="mb_data"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mb_data"/>
+        <DefaultDataSourceRef version="1.0" ref="mb:metrobus"/>
+        <DefaultCurrency>GBP</DefaultCurrency>
+      </FrameDefaults>
+      <prerequisites>
+        <CompositeFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc"/>
+      </prerequisites>
+      <frames>
+        <FareFrame id="epd:UK:METR:FareFrame_UK_PI_FARE_PRODUCT:Trip@Line_1:mb" dataSourceRef="mb:metrobus" version="1.0" responsibilitySetRef="mb:tariffs">
+          <Name>Metrobus 1</Name>
+          <TypeOfFrameRef ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRODUCT:FXCP" versionRef="fxc:v1.0"/>
+          <prerequisites>
+            <ServiceFrameRef version="1.0" ref="epd:UK:METR:ServiceFrame_UK_PI_NETWORK:Line_1:mb"/>
+            <FareFrameRef version="1.0" ref="epd:UK:METR:FareFrame_UK_PI_FARE_NETWORK:Line_1:mb"/>
+            <SiteFrameRef version="nptg:v2.1" ref="epd:UK:METR:SiteFrame_UK_PI_NETWORK:Crawley:nptg"/>
+          </prerequisites>
+          <tariffs>
+            <Tariff id="mb:Tariff@single@Line_1" version="1.0">
+              <validityConditions>
+                <ValidBetween>
+                  <FromDate>2017-01-01T00:00:00Z</FromDate>
+                  <ToDate>2018-01-01T00:00:00Z</ToDate>
+                </ValidBetween>
+              </validityConditions>
+              <Name>Metrobus 1 - Single  Fares</Name>
+              <Description>Bewbush West - Crawley - Broadfield/Pease Pottage</Description>
+              <documentLinks>
+                <InfoLink typeOfInfoLink="info">https://assets.goaheadbus.com/media/cms_page_media/2017/1/15/route%201%20farechart%20240117.pdf</InfoLink>
+                <InfoLink typeOfInfoLink="timetableDocument">https://assets.goaheadbus.com/media/cms_page_media/2016/6</InfoLink>
+                <InfoLink typeOfInfoLink="map">https://assets.goaheadbus.com/media/route_pdf/ROUTE_1_APRIL_2016_ROADSIDE_Proof_1_RGB_for_web.pdf</InfoLink>
+              </documentLinks>
+              <OperatorRef version="1.0" ref="noc:METR">137122</OperatorRef>
+              <LineRef version="1.0" ref="mb:Line_1"/>
+              <fareStructureElements>
+                <FareStructureElement id="mb:Tariff@single@access" version="1.0">
+                  <Name>O/d pairs for Line 1</Name>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:access"/>
+                  <distanceMatrixElements>
+                    <DistanceMatrixElement id="mb:Bewbush_West+Bewbush" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_A"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Bewbush_West"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Bewbush"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Bewbush_West+Gossops_Green" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Bewbush_West"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Gossops_Green"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Bewbush_West+West_Green" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Bewbush_West"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@West_Green"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Bewbush_West+Crawley" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Bewbush_West"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Crawley"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Bewbush_West+Southgate_Avenue" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Bewbush_West"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Southgate_Avenue"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Bewbush_West+Southgate" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Bewbush_West"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Southgate"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Bewbush_West+Broadfield" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Bewbush_West"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Broadfield"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Bewbush_West+Pease_Pottage" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Bewbush_West"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Pease_Pottage"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Bewbush+Gossops_Green" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_A"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Bewbush"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Gossops_Green"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Bewbush+West_Green" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Bewbush"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@West_Green"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Bewbush+Crawley" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Bewbush"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Crawley"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Bewbush+Southgate_Avenue" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Bewbush"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Southgate_Avenue"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Bewbush+Southgate" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Bewbush"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Southgate"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Bewbush+Broadfield" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Bewbush"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Broadfield"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Bewbush+Pease_Pottage" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Bewbush"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Pease_Pottage"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Gossops_Green+West_Green" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_A"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Gossops_Green"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@West_Green"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Gossops_Green+Crawley" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Gossops_Green"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Crawley"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Gossops_Green+Southgate_Avenue" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Gossops_Green"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Southgate_Avenue"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Gossops_Green+Southgate" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Gossops_Green"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Southgate"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Gossops_Green+Broadfield" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Gossops_Green"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Broadfield"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Gossops_Green+Pease_Pottage" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Gossops_Green"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Pease_Pottage"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:West_Green+Crawley" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_A"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@West_Green"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Crawley"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:West_Green+Southgate_Avenue" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@West_Green"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Southgate_Avenue"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:West_Green+Southgate" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@West_Green"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Southgate"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:West_Green+Broadfield" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@West_Green"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Broadfield"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:West_Green+Pease_Pottage" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@West_Green"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Pease_Pottage"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Crawley+Southgate_Avenue" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_A"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Crawley"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Southgate_Avenue"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Crawley+Southgate" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Crawley"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Southgate"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Crawley+Broadfield" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Crawley"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Broadfield"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Crawley+Pease_Pottage" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Crawley"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Pease_Pottage"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Southgate_Avenue+Southgate" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_A"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Southgate_Avenue"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Southgate"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Southgate_Avenue+Broadfield" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Southgate_Avenue"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Broadfield"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Southgate_Avenue+Pease_Pottage" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Southgate_Avenue"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Pease_Pottage"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Southgate+Broadfield" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_A"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Southgate"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Broadfield"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Southgate+Pease_Pottage" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_B"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Southgate"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Pease_Pottage"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="mb:Broadfield+Pease_Pottage" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="mb:price_band_A"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="mb:fs@Broadfield"/>
+                      <EndTariffZoneRef version="1.0" ref="mb:fs@Pease_Pottage"/>
+                    </DistanceMatrixElement>
+                  </distanceMatrixElements>
+                  <GenericParameterAssignment id="mb:Tariff@single@access-01" version="1.0">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
+                    <ValidityParameterAssignmentType>EQ</ValidityParameterAssignmentType>
+                    <validityParameters>
+                      <LineRef version="1.0" ref="mb:Line_1"/>
+                    </validityParameters>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="mb:Tariff@single@eligibility" version="1.0">
+                  <Name>eligible user types</Name>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:eligibility"/>
+                  <GenericParameterAssignment id="mb:Tariff@single@eligibility-1" version="1.0">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:eligible"/>
+                    <LimitationGroupingType>XOR</LimitationGroupingType>
+                    <limitations>
+                      <UserProfile id="mb:adult" version="1.0">
+                        <Name>Adult</Name>
+                        <companionProfiles>
+                          <CompanionProfile id="mb:adult@infant" version="1.0">
+                            <UserProfileRef version="1.0" ref="mb:infant"/>
+                            <MinimumNumberOfPersons>0</MinimumNumberOfPersons>
+                            <MaximumNumberOfPersons>3</MaximumNumberOfPersons>
+                          </CompanionProfile>
+                        </companionProfiles>
+                      </UserProfile>
+                      <UserProfile id="mb:child_with_adult" version="1.0">
+                        <Name>Child</Name>
+                        <Description>5-13 year olds are normally charged half adult fare on singles and returns. Discounts are available on Metrorider and Metrovoyager ticktes. 14 &amp;  15 year olds may travel at child rate on any Metrobus service, if one of the advertised proofs of age is supplied.</Description>
+                        <MinimumAge>5</MinimumAge>
+                        <MaximumAge>15</MaximumAge>
+                      </UserProfile>
+                      <UserProfile id="mb:infant" version="1.0">
+                        <Name>Infant</Name>
+                        <Description>Up to three children under 5 years of age, accompanied by a fare paying adult or child passenger, and not occupying a seat, may travel free of charge on the Company’s services.</Description>
+                        <MinimumAge>0</MinimumAge>
+                        <MaximumAge>4</MaximumAge>
+                        <companionProfiles>
+                          <CompanionProfile id="mb:infant@adult" version="1.0">
+                            <UserProfileRef version="1.0" ref="mb:adult"/>
+                            <MinimumNumberOfPersons>1</MinimumNumberOfPersons>
+                            <DiscountBasis>none</DiscountBasis>
+                          </CompanionProfile>
+                        </companionProfiles>
+                      </UserProfile>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="mb:Tariff@single@conditions_of_travel" version="1.0">
+                  <Name>Conditions on travel</Name>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:travel_conditions"/>
+                  <GenericParameterAssignment id="mb:Tariff@single@conditions_of_travel-1" version="1.0">
+                    <Name>Conditions of travel</Name>
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:condition_of_use"/>
+                    <LimitationGroupingType>AND</LimitationGroupingType>
+                    <limitations>
+                      <RoundTrip id="mb:Trip@travel@condition@direction" version="1.0">
+                        <Name>Single Trip</Name>
+                        <TripType>single</TripType>
+                      </RoundTrip>
+                      <FrequencyOfUse id="mb:Trip@single@oneTrip" version="1.0">
+                        <Name>One trip no transfers</Name>
+                        <FrequencyOfUseType>none</FrequencyOfUseType>
+                        <MaximalFrequency>1</MaximalFrequency>
+                      </FrequencyOfUse>
+                      <Interchanging id="mb:Trip@single@NoTransfers" version="1.0">
+                        <MaximumNumberOfInterchanges>0</MaximumNumberOfInterchanges>
+                      </Interchanging>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+              </fareStructureElements>
+              <fareTables>
+                <FareTableRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult"/>
+              </fareTables>
+            </Tariff>
+          </tariffs>
+          <fareProducts>
+            <PreassignedFareProduct id="mb:Trip@single" version="1.0">
+              <Name> Single Ticket</Name>
+              <ChargingMomentRef version="fxc:v1.0" ref="fxc:prepayment"/>
+              <ChargingMomentType>beforeTravel</ChargingMomentType>
+              <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@trip@single"/>
+              <OperatorRef version="1.0" ref="noc:METR">137122</OperatorRef>
+              <ConditionSummary>
+                <FareStructureType>pointToPointFare</FareStructureType>
+                <TariffBasis>pointToPoint</TariffBasis>
+                <IsPersonal>true</IsPersonal>
+                <IsRefundable>true</IsRefundable>
+                <HasDiscountedFares>true</HasDiscountedFares>
+              </ConditionSummary>
+              <validableElements>
+                <ValidableElement id="mb:Trip@single@travel" version="1.0">
+                  <Name>Single  ride</Name>
+                  <fareStructureElements>
+                    <FareStructureElementRef version="1.0" ref="mb:Tariff@single@access"/>
+                    <FareStructureElementRef version="1.0" ref="mb:Tariff@single@eligibility"/>
+                    <FareStructureElementRef version="1.0" ref="mb:Tariff@single@conditions_of_travel"/>
+                  </fareStructureElements>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="mb:Trip@single-1" version="1.0">
+                  <ValidableElementRef version="1.0" ref="mb:Trip@single@travel"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+              <ProductType>singleTrip</ProductType>
+            </PreassignedFareProduct>
+          </fareProducts>
+          <salesOfferPackages>
+            <SalesOfferPackage id="mb:Trip@single-SOP@p-ticket" version="1.0">
+              <BrandingRef version="1.0" ref="mb:Metrobus@brand"/>
+              <Name>Metrobus Cash</Name>
+              <TypeOfSalesOfferPackageRef version="fxc:v1.0" ref="fxc:standard_product@operator"/>
+              <distributionAssignments>
+                <DistributionAssignment id="mb:Trip@single-SOP@p-ticket@atStop-1" version="10">
+                  <Name>Onboard</Name>
+                  <Description>Pay for  ticket  onboard</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:on_board"/>
+                  <DistributionChannelType>atStop</DistributionChannelType>
+                  <TicketingServiceFacilityList>purchase</TicketingServiceFacilityList>
+                  <PaymentMethods>cashAndCard</PaymentMethods>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:collect_on_board"/>
+                </DistributionAssignment>
+                <DistributionAssignment id="mb:Trip@single-SOP@p-ticket@onBoard-2" version="1.0">
+                  <Name>Onboard</Name>
+                  <Description>Pay for  ticket  onboard</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:on_board"/>
+                  <DistributionChannelType>onBoard</DistributionChannelType>
+                  <TicketingServiceFacilityList>purchase</TicketingServiceFacilityList>
+                  <PaymentMethods>cashAndCard</PaymentMethods>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:collect_on_board"/>
+                </DistributionAssignment>
+              </distributionAssignments>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="mb:Trip@single-SOP@p-ticket-1" version="1.0">
+                  <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                  <PreassignedFareProductRef version="1.0" ref="mb:Trip@single"/>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+          </salesOfferPackages>
+        </FareFrame>
+        <FarePriceFrame id="epd:UK:METR:FareFrame_UK_PI_FARE_PRICE:Trip@Line_1:mb" dataSourceRef="mb:metrobus" version="1.0" responsibilitySetRef="mb:tariffs">
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRICE:FXCP"/>
+          <FrameDefaults>
+            <DefaultCurrency>GBP</DefaultCurrency>
+          </FrameDefaults>
+          <prerequisites>
+            <FareFrameRef version="1.0" ref="epd:UK:METR:FareFrame_UK_PI_FARE_PRODUCT:Trip@Line_1:mb"/>
+          </prerequisites>
+          <PricingParameterSet id="mb:Metrobus" version="1.0">
+            <pricingRules>
+              <DiscountingRule id="mb:half_price" version="1.0">
+                <Name>Discount for child fares&gt;</Name>
+                <DiscountAsPercentage>50</DiscountAsPercentage>
+              </DiscountingRule>
+              <DiscountingRule id="mb:free" version="1.0">
+                <Name>Free for infants, etc&gt;</Name>
+                <DiscountAsPercentage>100</DiscountAsPercentage>
+              </DiscountingRule>
+            </pricingRules>
+            <roundings>
+              <Rounding id="mb:split" version="1.0">
+                <Name>Split roundig to nearest </Name>
+                <RoundingMethod>split</RoundingMethod>
+              </Rounding>
+            </roundings>
+          </PricingParameterSet>
+          <noticeAssignments>
+            <NoticeAssignment id="mb:Metrobus@Products@Trip@prices@Line_1@Footnote-1" version="1.0">
+              <Notice id="mb:Metrobus@Products@Trip@prices@Footnote@1" version="1.0">
+                <Text>Fares are shown in pence. Eg. 170 = £1.70</Text>
+              </Notice>
+              <NoticedObjectRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult" xsi:type="FareTableRefStructure"/>
+            </NoticeAssignment>
+            <NoticeAssignment id="mb:Metrobus@Products@Trip@prices@Line_1@Footnote-2" version="1.0">
+              <Notice id="mb:Metrobus@Products@Trip@prices@Footnote@2" version="1.0">
+                <Text>To calculate your fare, find your location, and your destination, where the row and the column cross is your fare.</Text>
+              </Notice>
+              <NoticedObjectRef version="1.0" ref="mb:Tariff@single@Line_1" xsi:type="TariffRefStructure"/>
+            </NoticeAssignment>
+          </noticeAssignments>
+          <priceGroups>
+            <PriceGroup id="mb:pricingA" version="1.0">
+              <members>
+                <UsageParameterPrice id="mb:Trip@adult" version="1.0">
+                  <Name>Adult ful fare</Name>
+                  <UserProfileRef version="1.0" ref="mb:adult"/>
+                </UsageParameterPrice>
+                <UsageParameterPrice id="mb:Trip@child_with_adult" version="1.0">
+                  <Name>Child fare half adult</Name>
+                  <UsageParameterPriceRef version="1.0" ref="mb:Trip@adult"/>
+                  <DiscountingRuleRef version="1.0" ref="mb:half_price"/>
+                  <UserProfileRef version="1.0" ref="mb:child_with_adult"/>
+                </UsageParameterPrice>
+                <UsageParameterPrice id="mb:Trip@infant" version="1.0">
+                  <Name>Infant fare  free</Name>
+                  <Amount>0</Amount>
+                  <DiscountingRuleRef version="1.0" ref="mb:free"/>
+                  <UserProfileRef version="1.0" ref="mb:infant"/>
+                </UsageParameterPrice>
+              </members>
+            </PriceGroup>
+            <PriceGroup id="mb:price_band_A" version="1.0">
+              <members>
+                <GeographicalIntervalPrice id="mb:price_band_A@adult" version="1.0">
+                  <Amount>1.60</Amount>
+                </GeographicalIntervalPrice>
+                <GeographicalIntervalPrice id="mb:price_band_A@child" version="1.0">
+                  <Name>Child price -  derived from the adult</Name>
+                  <Amount>0.80</Amount>
+                  <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_A@adult"/>
+                  <DiscountingRuleRef version="1.0" ref="mb:half_price"/>
+                </GeographicalIntervalPrice>
+              </members>
+            </PriceGroup>
+            <PriceGroup id="mb:price_band_B" version="1.0">
+              <members>
+                <GeographicalIntervalPrice id="mb:price_band_B@adult" version="1.0">
+                  <Amount>2.40</Amount>
+                </GeographicalIntervalPrice>
+                <GeographicalIntervalPrice id="mb:price_band_B@child" version="1.0">
+                  <Name>Child price -  derived from the adult</Name>
+                  <Amount>1.60</Amount>
+                  <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                  <DiscountingRuleRef version="1.0" ref="mb:half_price"/>
+                </GeographicalIntervalPrice>
+              </members>
+            </PriceGroup>
+            <PriceGroup id="mb:Metrobus@Products@Trip@Line_1@adults" version="1.0">
+              <Name>A list of all the prices</Name>
+              <members>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+Bewbush"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+Gossops_Green"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+West_Green"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+Crawley"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+Southgate_Avenue"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+Southgate"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+Broadfield"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+Pease_Pottage"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush+Gossops_Green"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush+West_Green"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush+Crawley"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush+Southgate_Avenue"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush+Southgate"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush+Broadfield"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush+Pease_Pottage"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green+West_Green"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green+Crawley"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green+Southgate_Avenue"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green+Southgate"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green+Broadfield"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green+Pease_Pottage"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green+Crawley"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green+Southgate_Avenue"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green+Southgate"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green+Broadfield"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green+Pease_Pottage"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Crawley+Southgate_Avenue"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Crawley+Southgate"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Crawley+Broadfield"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Crawley+Pease_Pottage"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate_Avenue+Southgate"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate_Avenue+Broadfield"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate_Avenue+Pease_Pottage"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate+Broadfield"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate+Pease_Pottage"/>
+                <DistanceMatrixElementPriceRef version="1.0" ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@Broadfield+Pease_Pottage"/>
+              </members>
+            </PriceGroup>
+          </priceGroups>
+          <fareTables>
+            <FareTable id="mb:Trip@single-SOP@p-ticket@Line_1@adult" version="1.0">
+              <Name>Bewbush West - Crawley - Broadfield/Pease Pottage</Name>
+              <Description>Adult Single Fares - Organised as a fare triangle</Description>
+              <pricesFor>
+                <PreassignedFareProductRef version="1.0" ref="mb:Trip@single"/>
+                <SalesOfferPackageRef version="1.0" ref="mb:Trip@single-SOP@p-ticket"/>
+                <UserProfileRef version="1.0" ref="mb:adult"/>
+              </pricesFor>
+              <usedIn>
+                <TariffRef version="1.0" ref="mb:Tariff@single@Line_1"/>
+              </usedIn>
+              <specifics>
+                <LineRef version="1.0" ref="mb:Line_1"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+              </specifics>
+              <columns>
+                <FareTableColumn id="mb:Trip@single-SOP@p-ticket@Line_1@adult@c1@Bewbush_West-1" version="1.0">
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@Bewbush_West"/>
+                  </representing>
+                </FareTableColumn>
+                <FareTableColumn id="mb:Trip@single-SOP@p-ticket@Line_1@adult@c2@Bewbush-2" version="1.0">
+                  <Name>Bewbush Neighbourhood Centre</Name>
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@Bewbush"/>
+                  </representing>
+                </FareTableColumn>
+                <FareTableColumn id="mb:Trip@single-SOP@p-ticket@Line_1@adult@c3@Gossops_Green-3" version="1.0">
+                  <Name>Gossops Green Shops</Name>
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@Gossops_Green"/>
+                  </representing>
+                </FareTableColumn>
+                <FareTableColumn id="mb:Trip@single-SOP@p-ticket@Line_1@adult@c4@West_Green-4" version="1.0">
+                  <Name>West Green Crawley Hospital/Apple Tree</Name>
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@West_Green"/>
+                  </representing>
+                </FareTableColumn>
+                <FareTableColumn id="mb:Trip@single-SOP@p-ticket@Line_1@adult@c5@Crawley-5" version="1.0">
+                  <Name> Crawley Town Centre</Name>
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@Crawley"/>
+                  </representing>
+                </FareTableColumn>
+                <FareTableColumn id="mb:Trip@single-SOP@p-ticket@Line_1@adult@c6@Southgate_Avenue-6" version="1.0">
+                  <Name>Southgate Avenue North</Name>
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@Southgate_Avenue"/>
+                  </representing>
+                </FareTableColumn>
+                <FareTableColumn id="mb:Trip@single-SOP@p-ticket@Line_1@adult@c7@Southgate-7" version="1.0">
+                  <Name>Southgate Avenue Wensleydale</Name>
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@Southgate"/>
+                  </representing>
+                </FareTableColumn>
+                <FareTableColumn id="mb:Trip@single-SOP@p-ticket@Line_1@adult@c8@Broadfield-8" version="1.0">
+                  <Name>Broadfield (all stops)</Name>
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@Broadfield"/>
+                  </representing>
+                </FareTableColumn>
+              </columns>
+              <rows>
+                <FareTableRow id="mb:Trip@single-SOP@p-ticket@Line_1@adult@r1@Pease_Pottage-1" version="1.0">
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@Pease_Pottage"/>
+                  </representing>
+                </FareTableRow>
+                <FareTableRow id="mb:Trip@single-SOP@p-ticket@Line_1@adult@r2@Broadfield-2" version="1.0">
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@Broadfield"/>
+                  </representing>
+                </FareTableRow>
+                <FareTableRow id="mb:Trip@single-SOP@p-ticket@Line_1@adult@r3@Southgate-3" version="1.0">
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@Southgate"/>
+                  </representing>
+                </FareTableRow>
+                <FareTableRow id="mb:Trip@single-SOP@p-ticket@Line_1@adult@r4@Southgate_Avenue-4" version="1.0">
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@Southgate_Avenue"/>
+                  </representing>
+                </FareTableRow>
+                <FareTableRow id="mb:Trip@single-SOP@p-ticket@Line_1@adult@r5@Crawley-5" version="1.0">
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@Crawley"/>
+                  </representing>
+                </FareTableRow>
+                <FareTableRow id="mb:Trip@single-SOP@p-ticket@Line_1@adult@r6@West_Green-6" version="1.0">
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@West_Green"/>
+                  </representing>
+                </FareTableRow>
+                <FareTableRow id="mb:Trip@single-SOP@p-ticket@Line_1@adult@r7@Gossops_Green-7" version="1.0">
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@Gossops_Green"/>
+                  </representing>
+                </FareTableRow>
+                <FareTableRow id="mb:Trip@single-SOP@p-ticket@Line_1@adult@r8@Bewbush-8" version="1.0">
+                  <representing>
+                    <FareZoneRef version="1.0" ref="mb:fs@Bewbush"/>
+                  </representing>
+                </FareTableRow>
+              </rows>
+              <includes>
+                <FareTable id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West" version="1.0">
+                  <Name>Bewbush West (loop)</Name>
+                  <Description>Column 1</Description>
+                  <cells>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West-1" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+Bewbush" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_A@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush_West+Bewbush"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c1@Bewbush_West" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r8@Bewbush" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West-2" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+Gossops_Green" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush_West+Gossops_Green"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c1@Bewbush_West" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r7@Gossops_Green" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West-3" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+West_Green" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush_West+West_Green"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c1@Bewbush_West" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r6@West_Green" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West-4" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+Crawley" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush_West+Crawley"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c1@Bewbush_West" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r5@Crawley" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West-5" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+Southgate_Avenue" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush_West+Southgate_Avenue"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c1@Bewbush_West" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r4@Southgate_Avenue" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West-6" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+Southgate" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush_West+Southgate"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c1@Bewbush_West" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r3@Southgate" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West-7" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+Broadfield" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush_West+Broadfield"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c1@Bewbush_West" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r2@Broadfield" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West-8" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush_West+Pease_Pottage" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush_West+Pease_Pottage"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c1@Bewbush_West" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r1@Pease_Pottage" versionRef="1"/>
+                    </Cell>
+                  </cells>
+                </FareTable>
+                <FareTable id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush" version="1.0">
+                  <Name>Bewbush Neighbourhood Centre</Name>
+                  <Description>Column 2</Description>
+                  <cells>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush-1" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush+Gossops_Green" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_A@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush+Gossops_Green"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c2@Bewbush" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r7@Gossops_Green" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush-2" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush+West_Green" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush+West_Green"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c2@Bewbush" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r6@West_Green" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush-3" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush+Crawley" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush+Crawley"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c2@Bewbush" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r5@Crawley" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush-4" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush+Southgate_Avenue" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush+Southgate_Avenue"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c2@Bewbush" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r4@Southgate_Avenue" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush-5" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush+Southgate" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush+Southgate"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c2@Bewbush" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r3@Southgate" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush-6" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush+Broadfield" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush+Broadfield"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c2@Bewbush" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r2@Broadfield" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush-7" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Bewbush+Pease_Pottage" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush+Pease_Pottage"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c2@Bewbush" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r1@Pease_Pottage" versionRef="1"/>
+                    </Cell>
+                  </cells>
+                </FareTable>
+                <FareTable id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green" version="1.0">
+                  <Name>Gossops Green Shops</Name>
+                  <Description>Column 3</Description>
+                  <cells>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green-1" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green+West_Green" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_A@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Gossops_Green+West_Green"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c3@Gossops_Green" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r6@West_Green" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green-2" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green+Crawley" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Gossops_Green+Crawley"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c3@Gossops_Green" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r5@Crawley" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green-3" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green+Southgate_Avenue" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Gossops_Green+Southgate_Avenue"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c3@Gossops_Green" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r4@Southgate_Avenue" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green-4" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green+Southgate" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Gossops_Green+Southgate"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c3@Gossops_Green" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r3@Southgate" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green-5" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green+Broadfield" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Gossops_Green+Broadfield"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c3@Gossops_Green" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r2@Broadfield" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green-6" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Gossops_Green+Pease_Pottage" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Gossops_Green+Pease_Pottage"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c3@Gossops_Green" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r1@Pease_Pottage" versionRef="1"/>
+                    </Cell>
+                  </cells>
+                </FareTable>
+                <FareTable id="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green" version="1.0">
+                  <Name>West Green Crawley Hospital/Apple Tree</Name>
+                  <Description>Column 4</Description>
+                  <cells>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green-1" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green+Crawley" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_A@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:West_Green+Crawley"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c4@West_Green" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r5@Crawley" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green-2" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green+Southgate_Avenue" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:West_Green+Southgate_Avenue"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c4@West_Green" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r4@Southgate_Avenue" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green-3" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green+Southgate" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:West_Green+Southgate"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c4@West_Green" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r3@Southgate" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green-4" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green+Broadfield" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:West_Green+Broadfield"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c4@West_Green" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r2@Broadfield" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green-5" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@West_Green+Pease_Pottage" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:West_Green+Pease_Pottage"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c4@West_Green" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r1@Pease_Pottage" versionRef="1"/>
+                    </Cell>
+                  </cells>
+                </FareTable>
+                <FareTable id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Crawley" version="1.0">
+                  <Name> Crawley Town Centre</Name>
+                  <Description>Column 5</Description>
+                  <cells>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Crawley-1" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Crawley+Southgate_Avenue" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_A@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Crawley+Southgate_Avenue"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c5@Crawley" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r4@Southgate_Avenue" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Crawley-2" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Crawley+Southgate" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Crawley+Southgate"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c5@Crawley" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r3@Southgate" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Crawley-3" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Crawley+Broadfield" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Crawley+Broadfield"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c5@Crawley" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r2@Broadfield" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Crawley-4" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Crawley+Pease_Pottage" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Crawley+Pease_Pottage"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c5@Crawley" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r1@Pease_Pottage" versionRef="1"/>
+                    </Cell>
+                  </cells>
+                </FareTable>
+                <FareTable id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate_Avenue" version="1.0">
+                  <Name>Southgate Avenue North</Name>
+                  <Description>Column 6</Description>
+                  <cells>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate_Avenue-1" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate_Avenue+Southgate" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_A@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Southgate_Avenue+Southgate"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c6@Southgate_Avenue" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r3@Southgate" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate_Avenue-2" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate_Avenue+Broadfield" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Southgate_Avenue+Broadfield"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c6@Southgate_Avenue" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r2@Broadfield" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate_Avenue-3" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate_Avenue+Pease_Pottage" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Southgate_Avenue+Pease_Pottage"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c6@Southgate_Avenue" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r1@Pease_Pottage" versionRef="1"/>
+                    </Cell>
+                  </cells>
+                </FareTable>
+                <FareTable id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate" version="1.0">
+                  <Name>Southgate Avenue Wensleydale</Name>
+                  <Description>Column 7</Description>
+                  <cells>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate-1" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate+Broadfield" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_A@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Southgate+Broadfield"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c7@Southgate" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r2@Broadfield" versionRef="1"/>
+                    </Cell>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate-2" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Southgate+Pease_Pottage" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Southgate+Pease_Pottage"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c7@Southgate" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r1@Pease_Pottage" versionRef="1"/>
+                    </Cell>
+                  </cells>
+                </FareTable>
+                <FareTable id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Broadfield" version="1.0">
+                  <Name>Broadfield (all stops)</Name>
+                  <Description>Column 8</Description>
+                  <cells>
+                    <Cell id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Broadfield-1" version="1.0">
+                      <DistanceMatrixElementPrice id="mb:Trip@single-SOP@p-ticket@Line_1@adult@Broadfield+Pease_Pottage" version="1.0">
+                        <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_A@adult"/>
+                        <DistanceMatrixElementRef version="1.0" ref="mb:Broadfield+Pease_Pottage"/>
+                      </DistanceMatrixElementPrice>
+                      <ColumnRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@c8@Broadfield" versionRef="1"/>
+                      <RowRef ref="mb:Trip@single-SOP@p-ticket@Line_1@adult@r1@Pease_Pottage" versionRef="1"/>
+                    </Cell>
+                  </cells>
+                </FareTable>
+              </includes>
+            </FareTable>
+          </fareTables>
+        </FarePriceFrame>
+        <FareFrame id="epd:UK:METR:FareFrame_UK_PI_FARE_PRODUCT:Pass:mb" dataSourceRef="mb:metrobus" version="1.0" responsibilitySetRef="mb:tariffs">
+          <ValidBetween>
+            <FromDate>2017-01-01T00:00:00Z</FromDate>
+            <ToDate>2018-01-01T00:00:00Z</ToDate>
+          </ValidBetween>
+          <Name>Zonal period passes</Name>
+          <Description>Metrobus season passes products are descirbed in a separate document - this frame just has stub entries giving their names   </Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRODUCT:FXCP"/>
+          <salesOfferPackages>
+            <SalesOfferPackage id="mb:Pass@Metrorider-SOP@p-ticket@Crawley" version="1.0">
+              <Name>Crawley Metrorider - paper ticket</Name>
+              <GroupOfSalesOfferPackagesRef version="1.0" ref="mb:Pass@Metrorider-GSOP@p-ticket"/>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="mb:Pass@Metrorider-SOP@m-ticket@Crawley" version="1.0">
+              <Name>Crawley Metrorider - Mobile App</Name>
+              <GroupOfSalesOfferPackagesRef version="1.0" ref="mb:Pass@Metrorider-GSOP@m-ticket"/>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="mb:Pass@Metrorider-SOP@smartcard@Crawley" version="1.0">
+              <Name>Crawley Metrorider - Smartcard</Name>
+              <GroupOfSalesOfferPackagesRef version="1.0" ref="mb:Pass@Metrorider-GSOP@smartcard"/>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="mb:Pass@Metrorider-SOP@p-ticket@Horsham" version="1.0">
+              <Name>Horsham Metrorider - paper ticket</Name>
+              <GroupOfSalesOfferPackagesRef version="1.0" ref="mb:Pass@Metrorider-GSOP@p-ticket"/>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="mb:Pass@Metrorider-SOP@m-ticket@Horsham" version="1.0">
+              <BrandingRef version="1.0" ref="mb:Metrobus@brand"/>
+              <Name>Horsham Metrorider - Mobile App</Name>
+              <GroupOfSalesOfferPackagesRef version="1.0" ref="mb:Pass@Metrorider-GSOP@smartcard"/>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="mb:Pass@Metrorider-SOP@smartcard@Horsham" version="1.0">
+              <Name>Crawley Metrorider - Smartcard</Name>
+              <GroupOfSalesOfferPackagesRef version="1.0" ref="mb:Pass@Metrorider-GSOP@smartcard"/>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="mb:Pass@Metrorider-SOP@p-ticket@RedhillAndReigate" version="1.0">
+              <Name>Redhill hill &amp; Reigate Metrorider - paper ticket</Name>
+              <GroupOfSalesOfferPackagesRef version="1.0" ref="mb:Pass@Metrorider-GSOP@p-ticket"/>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="mb:Pass@Metrorider-SOP@m-ticket@RedhillAndReigate" version="1.0">
+              <Name>Redhill hill &amp; Reigate Metrorider</Name>
+              <GroupOfSalesOfferPackagesRef version="1.0" ref="mb:Pass@Metrorider-GSOP@m-ticket"/>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="mb:Pass@Metrorider-SOP@smartcard@RedhillAndReigate" version="1.0">
+              <Name>Redhill hill &amp; Reigate Metrorider - Smartcard</Name>
+              <GroupOfSalesOfferPackagesRef version="1.0" ref="mb:Pass@Metrorider-GSOP@smartcard"/>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="mb:Pass@Metrovoyager-SOP@p-ticket" version="1.0">
+              <Name>Metrovoyager - paper ticket</Name>
+              <GroupOfSalesOfferPackagesRef version="1.0" ref="mb:Pass@Metrorider-GSOP@p-ticket"/>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="mb:Pass@Metrovoyager-SOP@m-ticket" version="1.0">
+              <Name>Metrovoyager - Mobile App</Name>
+              <GroupOfSalesOfferPackagesRef version="1.0" ref="mb:Pass@Metrorider-GSOP@m-ticket"/>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="mb:Pass@Metrovoyager-SOP@smartcard" version="1.0">
+              <Name>Metrovoyager - Smartcard</Name>
+              <GroupOfSalesOfferPackagesRef version="1.0" ref="mb:Pass@Metrorider-GSOP@smartcard"/>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="mb:Pass@Gatwick_travelcard-SOP" version="1.0">
+              <BrandingRef version="1.0" ref="mb:Metrobus@brand"/>
+              <Name>Gatwick Travel Card</Name>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="dsc:Pass@Discovery-SOP" version="1.0">
+              <Name>Discovery Tcket</Name>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="jsp:Pass@Pusbus-SOP" version="1.0">
+              <Name>Plusbus</Name>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="ncs:pass@concessionary-SOP" version="1.0">
+              <Name>National Concession Scheme passes</Name>
+            </SalesOfferPackage>
+          </salesOfferPackages>
+          <groupsOfSalesOfferPackages>
+            <GroupOfSalesOfferPackages id="mb:Pass@Metrorider-GSOP@p-ticket" version="1.0">
+              <BrandingRef version="1.0" ref="mb:Metrobus@brand"/>
+              <Name>Common Properties of passes on printed tickets</Name>
+              <TypeOfSalesOfferPackageRef version="fxc:v1.0" ref="fxc:standard_product@operator"/>
+              <members>
+                <SalesOfferPackageRef version="1.0" ref="mb:Pass@Metrorider-SOP@p-ticket@Crawley"/>
+                <SalesOfferPackageRef version="1.0" ref="mb:Pass@Metrorider-SOP@p-ticket@Horsham"/>
+                <SalesOfferPackageRef version="1.0" ref="mb:Pass@Metrorider-SOP@p-ticket@RedhillAndReigate"/>
+                <SalesOfferPackageRef version="1.0" ref="mb:Pass@Metrovoyager-SOP@p-ticket"/>
+              </members>
+            </GroupOfSalesOfferPackages>
+            <GroupOfSalesOfferPackages id="mb:Pass@Metrorider-GSOP@m-ticket" version="1.0">
+              <BrandingRef version="1.0" ref="mb:Metrobus@brand"/>
+              <Name>Common Properties of Metrorider  passes - as Mobile app  </Name>
+              <TypeOfSalesOfferPackageRef version="fxc:v1.0" ref="fxc:standard_product@operator"/>
+              <members>
+                <SalesOfferPackageRef version="1.0" ref="mb:Pass@Metrorider-SOP@m-ticket@Crawley"/>
+                <SalesOfferPackageRef version="1.0" ref="mb:Pass@Metrorider-SOP@m-ticket@Horsham"/>
+                <SalesOfferPackageRef version="1.0" ref="mb:Pass@Metrorider-SOP@m-ticket@RedhillAndReigate"/>
+                <SalesOfferPackageRef version="1.0" ref="mb:Pass@Metrovoyager-SOP@m-ticket"/>
+              </members>
+            </GroupOfSalesOfferPackages>
+            <GroupOfSalesOfferPackages id="mb:Pass@Metrorider-GSOP@smartcard" version="1.0">
+              <BrandingRef version="1.0" ref="mb:Metrobus@brand"/>
+              <Name>Common Properties of Metrorider passes - on smartcards</Name>
+              <TypeOfSalesOfferPackageRef version="fxc:v1.0" ref="fxc:standard_product@operator"/>
+              <members>
+                <SalesOfferPackageRef version="1.0" ref="mb:Pass@Metrorider-SOP@smartcard@Crawley"/>
+                <SalesOfferPackageRef version="1.0" ref="mb:Pass@Metrorider-SOP@smartcard@Horsham"/>
+                <SalesOfferPackageRef version="1.0" ref="mb:Pass@Metrorider-SOP@smartcard@RedhillAndReigate"/>
+                <SalesOfferPackageRef version="1.0" ref="mb:Pass@Metrovoyager-SOP@smartcard"/>
+              </members>
+            </GroupOfSalesOfferPackages>
+          </groupsOfSalesOfferPackages>
+        </FareFrame>
+        <FareFrame id="epd:UK:METR:FareFrame_UK_PI_FARE_NETWORK:Line_1:mb" dataSourceRef="mb:metrobus" version="1.0" responsibilitySetRef="mb:network_data">
+          <Name>Metrobus 1</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP"/>
+          <prerequisites>
+            <SiteFrameRef version="nptg:v2.1" ref="epd:UK:METR:SiteFrame_UK_PI_NETWORK:Crawley:nptg"/>
+            <ServiceFrameRef version="1.0" ref="epd:UK:METR:ServiceFrame_UK_PI_NETWORK:Line_1:mb"/>
+            <ServiceFrameRef ref="epd:UK:NaPTAN:ServiceFrame_UK_PI_NETWORK:AdminArea@440:napt" versionRef="EXTERNAL"/>
+          </prerequisites>
+          <fareZones>
+            <FareZone id="mb:fs@Bewbush_West" version="1.0">
+              <Name>Bewbush West (loop)</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="naptStop:4400CY0037">Brettingham Close, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:4400CY0038">Neptune Close, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:4400CY0039">Mercury Close, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:4400CY0040">Sullivan Drive, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:4400CY0042">Bewbush Roundabout, Bewbush</ScheduledStopPointRef>
+              </members>
+              <types>
+                <TypeOfZoneRef version="fxc:v1.0" ref="fxc:fare_zone@operator"/>
+              </types>
+              <ZoneTopology>sequence</ZoneTopology>
+            </FareZone>
+            <FareZone id="mb:fs@Bewbush" version="1.0">
+              <Name>Neighboughood Centre</Name>
+              <members>
+                <ScheduledStopPointRef ref="naptStop:4400CY0073" versionRef="EXTERNAL">Dorsten Square</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0023" versionRef="EXTERNAL">Colwyn Close, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0025" versionRef="EXTERNAL">Ellman Road, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0047" versionRef="EXTERNAL">Henshaw Close, Bewbush</ScheduledStopPointRef>
+              </members>
+              <types>
+                <TypeOfZoneRef version="fxc:v1.0" ref="fxc:fare_zone@operator"/>
+              </types>
+              <ZoneTopology>sequence</ZoneTopology>
+            </FareZone>
+            <FareZone id="mb:fs@Gossops_Green" version="1.0">
+              <Name>Gossops Green Shops</Name>
+              <members>
+                <ScheduledStopPointRef ref="naptStop:4400CY0037" versionRef="EXTERNAL">Brettingham Close, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0038" versionRef="EXTERNAL">Neptune Close, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0039" versionRef="EXTERNAL">Mercury Close, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0040" versionRef="EXTERNAL">Sullivan Drive, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0042" versionRef="EXTERNAL">Bewbush Roundabout, Bewbush</ScheduledStopPointRef>
+              </members>
+              <types>
+                <TypeOfZoneRef version="fxc:v1.0" ref="fxc:fare_zone@operator"/>
+              </types>
+              <ZoneTopology>sequence</ZoneTopology>
+            </FareZone>
+            <FareZone id="mb:fs@West_Green" version="1.0">
+              <Name>West Green Crawley Hospital/Apple Tree</Name>
+              <members>
+                <ScheduledStopPointRef ref="naptStop:4400CY0050" versionRef="EXTERNAL">Gossops Green Shops, Gossops Green</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0053" versionRef="EXTERNAL">Craigans, Gossops Green</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0054" versionRef="EXTERNAL">Overdene Drive, Gossops Green</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0119" versionRef="EXTERNAL">The Mardens, Ifield</ScheduledStopPointRef>
+              </members>
+              <types>
+                <TypeOfZoneRef version="fxc:v1.0" ref="fxc:fare_zone@operator"/>
+              </types>
+              <ZoneTopology>sequence</ZoneTopology>
+            </FareZone>
+            <FareZone id="mb:fs@Crawley" version="1.0">
+              <Name>Crawley Town Centre</Name>
+              <members>
+                <ScheduledStopPointRef ref="naptStop:4400CY0330" versionRef="EXTERNAL">Ambulance Station, West Green (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0334" versionRef="EXTERNAL">The Apple Tree, West Green (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0336" versionRef="EXTERNAL">Crawley Hospital, West Green (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0338" versionRef="EXTERNAL">Smalls Lane, Crawley (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0339" versionRef="EXTERNAL">Orchard Street, Crawley (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0305" versionRef="EXTERNAL">Broadway,Crawley (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0292" versionRef="EXTERNAL">Bus Station, rawley (WSusx)</ScheduledStopPointRef>
+              </members>
+              <types>
+                <TypeOfZoneRef version="fxc:v1.0" ref="fxc:fare_zone@operator"/>
+              </types>
+              <ZoneTopology>sequence</ZoneTopology>
+            </FareZone>
+            <FareZone id="mb:fs@Southgate_Avenue" version="1.0">
+              <Name>Southgate Avenue North</Name>
+              <members>
+                <ScheduledStopPointRef ref="naptStop:4400CY0514" versionRef="EXTERNAL">Arora Hotel, Southgate (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0127" versionRef="EXTERNAL">Southgate Avenue, Southgate (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0083" versionRef="EXTERNAL">Southgate Parade, Southgate (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0081" versionRef="EXTERNAL">Barrington Road, Southgate (WSusx)</ScheduledStopPointRef>
+              </members>
+              <types>
+                <TypeOfZoneRef version="fxc:v1.0" ref="fxc:fare_zone@operator"/>
+              </types>
+              <ZoneTopology>sequence</ZoneTopology>
+            </FareZone>
+            <FareZone id="mb:fs@Southgate" version="1.0">
+              <Name>Southgate Wensleydale</Name>
+              <members>
+                <ScheduledStopPointRef ref="naptStop:4400CY0032" versionRef="EXTERNAL">Wensleydale, Southgate (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0034" versionRef="EXTERNAL">Downland Place, Southgate (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0036" versionRef="EXTERNAL">Clayton Hill, Southgate (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0077" versionRef="EXTERNAL">Cheals Roundabout, Gossops Green</ScheduledStopPointRef>
+              </members>
+              <types>
+                <TypeOfZoneRef version="fxc:v1.0" ref="fxc:fare_zone@operator"/>
+              </types>
+              <ZoneTopology>sequence</ZoneTopology>
+            </FareZone>
+            <FareZone id="mb:fs@Broadfield" version="1.0">
+              <Name>Broadfield (all stops)</Name>
+              <members>
+                <ScheduledStopPointRef ref="naptStop:4400CY0124" versionRef="EXTERNAL">Broadfield Drive, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0109" versionRef="EXTERNAL">Sandringham Road, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0110" versionRef="EXTERNAL">Seymour Schools, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0113" versionRef="EXTERNAL">Trefoil Crescent, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0090" versionRef="EXTERNAL">Pelham Drive, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0092" versionRef="EXTERNAL">Creasys Drive North, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0277" versionRef="EXTERNAL">Creasys Drive West, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0275" versionRef="EXTERNAL">Creasys Drive South, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0448" versionRef="EXTERNAL">Creasys Drive East,Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0099" versionRef="EXTERNAL">Bishopstone Walk, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0102" versionRef="EXTERNAL">William Morris Way, Broadfield (WSusx)</ScheduledStopPointRef>
+              </members>
+              <types>
+                <TypeOfZoneRef version="fxc:v1.0" ref="fxc:fare_zone@operator"/>
+              </types>
+              <ZoneTopology>sequence</ZoneTopology>
+            </FareZone>
+            <FareZone id="mb:fs@Pease_Pottage" version="1.0">
+              <Name>Pease Pottage Black Swan</Name>
+              <members>
+                <ScheduledStopPointRef ref="naptStop:4400HR0501" versionRef="EXTERNAL">Parish Lane, Pease Pottage</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400HR0500" versionRef="EXTERNAL">The Black Swan, Pease Pottage</ScheduledStopPointRef>
+              </members>
+              <types>
+                <TypeOfZoneRef version="fxc:v1.0" ref="fxc:fare_zone@operator"/>
+              </types>
+            </FareZone>
+          </fareZones>
+        </FareFrame>
+        <SiteFrame id="epd:UK:METR:SiteFrame_UK_PI_NETWORK:Crawley:nptg" dataSourceRef="nptg:dft" version="nptg:v2.1" responsibilitySetRef="nptg:data">
+          <Name>NPTG localities used by Metrobus 1</Name>
+          <Description>This frame contains the NPTG locality definitions used by the stops  the service. It could also be exchanged separately.</Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP:FXCP"/>
+          <topographicPlaces>
+            <TopographicPlace id="nptgLocality:E0026633" created="2005-10-05T10:45:19Z" changed="2005-10-05T10:45:19Z" version="0" responsibilitySetRef="nptgAdminArea:106">
+              <Centroid>
+                <Location id="nptgLocality:E0026633">
+                  <Longitude>1.35250</Longitude>
+                  <Latitude>52.44692</Latitude>
+                  <gml:pos srsName="UKOS">376748.0 167119.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:44" versionRef="nptg:v2.">EXTERNAL</ParentZoneRef>
+              <placeTypes>
+                <TypeOfPlaceRef ref="nptg:SourceLocalityType@Lo" versionRef="nptg:v2.1">EXTERNAL</TypeOfPlaceRef>
+              </placeTypes>
+              <Descriptor>
+                <Name lang="EN">Bewbush</Name>
+              </Descriptor>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-ENG"/>
+              <ParentTopographicPlaceRef created="2005-10-05T10:45:10" changed="2013-10-07T10:42:30" modification="revise" ref="nptgLocality:E0054812"/>
+            </TopographicPlace>
+          </topographicPlaces>
+          <tariffZones>
+            <TariffZone id="nptgTariffZone:CRAWLEY" created="2013-10-11T12:27:13" changed="2013-10-11T12:27:13" version="0">
+              <privateCodes>
+                <PrivateCode>CRAWLEY</PrivateCode>
+              </privateCodes>
+              <Name lang="en">CRAWLEY</Name>
+              <types>
+                <TypeOfZoneRef ref="nptg:PlusBusZone" versionRef="nptg:v2.1">PlusBus</TypeOfZoneRef>
+                <TypeOfZoneRef version="fxc:v1.0" ref="fxc:fare_zone@multi_operator"/>
+              </types>
+              <gml:Polygon gml:id="CRAWLEY" srsName="UKOS">
+                <gml:exterior>
+                  <gml:LinearRing>
+                    <gml:pos srsName="UKOS">532024.0 143300.0</gml:pos>
+                    <gml:pos srsName="UKOS">532024.0 143300.0</gml:pos>
+                    <gml:pos srsName="UKOS">532045.0 143127.0</gml:pos>
+                    <gml:pos srsName="UKOS">532094.0 142974.0</gml:pos>
+                    <gml:pos srsName="UKOS">532169.0 142839.0</gml:pos>
+                    <gml:pos srsName="UKOS">532266.0 142718.0</gml:pos>
+                  </gml:LinearRing>
+                </gml:exterior>
+              </gml:Polygon>
+              <projections>
+                <TopographicProjection>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-ENG"/>
+                </TopographicProjection>
+              </projections>
+            </TariffZone>
+            <TariffZone id="nptgTariffZone:HORSHAM" created="2013-10-11T12:27:13" changed="2013-10-11T12:27:13" version="0">
+              <privateCodes>
+                <PrivateCode>HORSHAM</PrivateCode>
+              </privateCodes>
+              <Name lang="en">HORSHAM</Name>
+              <types>
+                <TypeOfZoneRef ref="nptg:PlusBusZone" versionRef="nptg:v2.1">PlusBus</TypeOfZoneRef>
+                <TypeOfZoneRef version="fxc:v1.0" ref="fxc:fare_zone@multi_operator"/>
+              </types>
+              <gml:Polygon gml:id="HORSHAM" srsName="UKOS">
+                <gml:exterior>
+                  <gml:LinearRing>
+                    <gml:pos srsName="UKOS">517964.0 134309.0</gml:pos>
+                    <gml:pos srsName="UKOS">517964.0 134308.0</gml:pos>
+                    <gml:pos srsName="UKOS">518021.0 134322.0</gml:pos>
+                    <gml:pos srsName="UKOS">518075.0 134321.0</gml:pos>
+                    <gml:pos srsName="UKOS">518126.0 134308.0</gml:pos>
+                    <gml:pos srsName="UKOS">518173.0 134283.0</gml:pos>
+                    <gml:pos srsName="UKOS">518217.0 134251.0</gml:pos>
+                    <gml:pos srsName="UKOS">518257.0 134212.0</gml:pos>
+                  </gml:LinearRing>
+                </gml:exterior>
+              </gml:Polygon>
+              <projections>
+                <TopographicProjection>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-ENG"/>
+                </TopographicProjection>
+              </projections>
+            </TariffZone>
+            <TariffZone id="nptgTariffZone:REDHILL" created="2013-10-11T12:27:13" changed="2013-10-11T12:27:13" version="0">
+              <privateCodes>
+                <PrivateCode>REDHILL</PrivateCode>
+              </privateCodes>
+              <Name lang="en">REDHILL</Name>
+              <types>
+                <TypeOfZoneRef ref="nptg:PlusBusZone" versionRef="nptg:v2.1">PlusBus</TypeOfZoneRef>
+                <TypeOfZoneRef version="fxc:v1.0" ref="fxc:fare_zone@multi_operator"/>
+              </types>
+              <gml:Polygon gml:id="REDHILL" srsName="UKOS">
+                <gml:exterior>
+                  <gml:LinearRing>
+                    <gml:pos srsName="UKOS">530189.0 153927.0</gml:pos>
+                    <gml:pos srsName="UKOS">530189.0 153925.0</gml:pos>
+                    <gml:pos srsName="UKOS">530330.0 153948.0</gml:pos>
+                    <gml:pos srsName="UKOS">530470.0 153948.0</gml:pos>
+                    <gml:pos srsName="UKOS">530608.0 153931.0</gml:pos>
+                    <gml:pos srsName="UKOS">530745.0 153898.0</gml:pos>
+                    <gml:pos srsName="UKOS">530880.0 153853.0</gml:pos>
+                  </gml:LinearRing>
+                </gml:exterior>
+              </gml:Polygon>
+              <projections>
+                <TopographicProjection>
+                  <CountryRef ref="uk" refPrincipality="iso3166-2:GB-ENG"/>
+                </TopographicProjection>
+              </projections>
+            </TariffZone>
+          </tariffZones>
+        </SiteFrame>
+        <ServiceFrame id="epd:UK:METR:ServiceFrame_UK_PI_NETWORK:Line_1:mb" dataSourceRef="mb:metrobus" version="1.0" responsibilitySetRef="mb:tariffs">
+          <Name>Stops for Metrobus 1</Name>
+          <Description>This frame contains the stop and line definitions for the service. It could also be exchanged separately.</Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP"/>
+          <codespaces>
+            <CodespaceRef ref="naptStop_data"/>
+          </codespaces>
+          <prerequisites>
+            <ResourceFrameRef version="1.0" ref="epd:UK:Metrobus:ResourceFrame_UK_PI_COMMON:Metrobus:mb"/>
+          </prerequisites>
+          <lines>
+            <Line id="mb:Line_1" version="1.0">
+              <privateCodes>
+                <PrivateCode type="noc_data">METR_1</PrivateCode>
+              </privateCodes>
+              <Name>Metrobus 1</Name>
+              <Description>Bewbush West - Crawley - Broadfield/Pease Pottage</Description>
+              <PublicCode>1</PublicCode>
+              <OperatorRef version="1.0" ref="noc:METR">137122</OperatorRef>
+              <LineType>local</LineType>
+              <PaymentMethods>cash</PaymentMethods>
+            </Line>
+          </lines>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="naptStop:4400CY0037" version="any">
+              <Name>Brettingham Close</Name>
+              <TopographicPlaceView>
+                <TopographicPlaceRef version="0" ref="nptgLocality:E0026633"/>
+                <Name>Bewbush</Name>
+                <QualifierName>West Sussex</QualifierName>
+              </TopographicPlaceView>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:4400CY0038" version="any">
+              <Name>Neptune Close</Name>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0026633"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:4400CY0039" version="any">
+              <Name>Mercury Close</Name>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0026633"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:4400CY0040" version="any">
+              <Name>Sullivan Drive</Name>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0026633"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:4400CY0042" version="any">
+              <Name>Bewbush Roundabout</Name>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0026633"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+        </ServiceFrame>
+        <ResourceFrame id="epd:UK:Metrobus:ResourceFrame_UK_PI_COMMON:Metrobus:mb" dataSourceRef="mb:metrobus" version="1.0" responsibilitySetRef="mb:network_data">
+          <Name>Metrobus Operator specific  common resources</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_COMMON:FXCP"/>
+          <codespaces>
+            <Codespace id="mb_data">
+              <Xmlns>mb</Xmlns>
+              <XmlnsUrl>http://www.metrobus.co.uk/</XmlnsUrl>
+              <Description>Metrobus data</Description>
+            </Codespace>
+          </codespaces>
+          <dataSources>
+            <DataSource id="mb:metrobus" version="1.0">
+              <Email>feedback@metrobus.co.uk</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="mb:tariffs" version="1.0">
+              <Name>Operator Tariffs</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="mb:tariff_data@creates" version="1.0">
+                  <DataRoleType>creates</DataRoleType>
+                  <StakeholderRoleType>fareManagement</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="1.0" ref="noc:METR">Metrobus</ResponsibleOrganisationRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="mb:network_data" version="1.0">
+              <Name>Operator data</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="mb:network_data@creates" version="1.0">
+                  <DataRoleType>creates</DataRoleType>
+                  <StakeholderRoleType>planning</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="1.0" ref="noc:METR">Metrobus</ResponsibleOrganisationRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="mb:Branding" version="1.0" classOfValues="Branding">
+              <Name>Operator Branding</Name>
+              <values>
+                <Branding id="mb:Metrobus@brand" version="1.0">
+                  <Name>Metrobus</Name>
+                  <Url>https://www.metrobus.co.uk/static/images/colorways/metrobus/logo.png</Url>
+                </Branding>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <Operator id="noc:METR" version="1.0">
+              <privateCodes>
+                <PrivateCode type="nocn">nocn:137122</PrivateCode>
+              </privateCodes>
+              <PublicCode>METR</PublicCode>
+              <Name>Metrobus</Name>
+              <ShortName>Metrobus</ShortName>
+              <TradingName>Metrobus Ltd</TradingName>
+              <ContactDetails>
+                <Phone>01293 449191</Phone>
+              </ContactDetails>
+              <OrganisationType>operator</OrganisationType>
+              <Address>
+                <Street>Wheatstone Close</Street>
+                <Town>Crawley</Town>
+                <PostCode>RH10 9UA</PostCode>
+                <PostalRegion>West Sussex</PostalRegion>
+              </Address>
+              <PrimaryMode>bus</PrimaryMode>
+            </Operator>
+          </organisations>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="mbt:trip_transaction_examples" dataSourceRef="mb:metrobus" version="1.0" responsibilitySetRef="mb:transaction_data">
+      <Name>Sample Transactions for Metrobus trips </Name>
+      <prerequisites>
+        <CompositeFrameRef version="1.0" ref="epd:UK:METR:CompositeFrame_UK_PI_LINE_FARE_OFFER:Trip@Line_1"/>
+      </prerequisites>
+      <frames>
+        <SalesTransactionFrame id="mbt:SampleTransactions" version="1.2">
+          <Name>Metrobus Sample Transactions</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_TRANSACTIONS:FXCP"/>
+          <codespaces>
+            <CodespaceRef ref="mb_data"/>
+            <Codespace id="mb_transactions">
+              <Xmlns>mbt</Xmlns>
+              <XmlnsUrl>http://www.metrobus.co.uk/transactions</XmlnsUrl>
+              <Description>Operator transaction data</Description>
+            </Codespace>
+          </codespaces>
+          <fareContracts>
+            <FareContract id="mbt:Anon001@trans001" version="any">
+              <CustomerRef ref="mbt:Anon"/>
+              <fareContractEntries>
+                <SalesTransaction id="mbt:Anon001@trans001@purchase_single" version="any">
+                  <Name>Buy Single Cash ticket Adult</Name>
+                  <Date>2018-07-08T01:07:00</Date>
+                  <TypeOfFareContractEntryRef version="fxc:v1.0" ref="fxc:product_purchase"/>
+                  <Amount>2.40</Amount>
+                  <PaymentMethod>cash</PaymentMethod>
+                  <travelSpecifications>
+                    <OfferedTravelSpecification id="mbt:Anon001@trans001@purchase_single" version="any">
+                      <Date>2017-07-08T01:07:00</Date>
+                      <SalesTransactionRef version="any" ref="mbt:Anon001@trans001@purchase_single"/>
+                      <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_B@adult"/>
+                      <Amount>2.40</Amount>
+                      <StartOfValidity>2017-07-08T01:07:00</StartOfValidity>
+                      <TravelSpecificationSummaryView>
+                        <Origin>
+                          <ScheduledStopPointView>
+                            <Name>Bewbush</Name>
+                          </ScheduledStopPointView>
+                        </Origin>
+                        <Destination>
+                          <ScheduledStopPointView>
+                            <Name>Pease_Pottage</Name>
+                          </ScheduledStopPointView>
+                        </Destination>
+                        <Duration>PT1H</Duration>
+                        <OperatorRef version="1.0" ref="noc:METR">137122</OperatorRef>
+                        <UserProfileRef version="1.0" ref="mb:adult"/>
+                      </TravelSpecificationSummaryView>
+                      <specificParameterAssignments>
+                        <SpecificParameterAssignment id="mbt:Anon001@trans001@purchase_single-1" version="any">
+                          <Name>Cash Adult single from Bewbush to Pease Pottage</Name>
+                          <ValidableElementRef version="1.0" ref="mb:Trip@single@travel"/>
+                          <PreassignedFareProductRef version="1.0" ref="mb:Trip@single"/>
+                          <FareStructureElementRef version="1.0" ref="mb:Tariff@single@eligibility"/>
+                          <DistanceMatrixElementRef version="1.0" ref="mb:Bewbush+Pease_Pottage"/>
+                          <SalesOfferPackageRef version="1.0" ref="mb:Trip@single-SOP@p-ticket"/>
+                          <limitations>
+                            <UserProfileRef version="1.0" ref="mb:adult"/>
+                          </limitations>
+                          <validityParameters>
+                            <OperatorRef version="1.0" ref="noc:METR">137122</OperatorRef>
+                            <LineRef version="1.0" ref="mb:Line_1"/>
+                            <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@trip@single"/>
+                            <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                            <DistributionChannelRef version="fxc:v1.0" ref="fxc:on_board"/>
+                          </validityParameters>
+                        </SpecificParameterAssignment>
+                      </specificParameterAssignments>
+                    </OfferedTravelSpecification>
+                  </travelSpecifications>
+                  <travelDocuments>
+                    <TravelDocument id="mbt:ticket@765452234" version="any">
+                      <ValidBetween>
+                        <FromDate>2018-07-08T01:07:00</FromDate>
+                        <ToDate>2018-07-08T01:07:00</ToDate>
+                      </ValidBetween>
+                      <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                    </TravelDocument>
+                  </travelDocuments>
+                </SalesTransaction>
+                <SalesTransaction id="mbt:Anon001@trans002@purchase_single" version="any">
+                  <Name>Buy  Child Single Cash ticket</Name>
+                  <Date>2018-07-08T01:07:00</Date>
+                  <TypeOfFareContractEntryRef version="fxc:v1.0" ref="fxc:product_purchase"/>
+                  <Amount>0.80</Amount>
+                  <PaymentMethod>cash</PaymentMethod>
+                  <travelSpecifications>
+                    <OfferedTravelSpecification id="mbt:Anon001@trans002@purchase_single" version="any">
+                      <Date>2017-07-08T01:07:00</Date>
+                      <SalesTransactionRef version="any" ref="mbt:Anon001@trans002@purchase_single"/>
+                      <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_A@child"/>
+                      <Amount>0.80</Amount>
+                      <ruleStepResults>
+                        <RuleStepResult id="mbt:Anon001@trans002@purchase_single-1">
+                          <GeographicalIntervalPriceRef version="1.0" ref="mb:price_band_A@adult"/>
+                          <Amount>0.80</Amount>
+                          <AdjustmentAmount>0.80</AdjustmentAmount>
+                          <DiscountingRuleRef version="1.0" ref="mb:half_price"/>
+                          <RoundingRef version="1.0" ref="mb:split"/>
+                          <Narrative>Child is half adult price</Narrative>
+                        </RuleStepResult>
+                      </ruleStepResults>
+                      <StartOfValidity>2017-07-08T01:07:00</StartOfValidity>
+                      <TravelSpecificationSummaryView>
+                        <Origin>
+                          <ScheduledStopPointView>
+                            <Name>Gossops Green</Name>
+                          </ScheduledStopPointView>
+                        </Origin>
+                        <Destination>
+                          <ScheduledStopPointView>
+                            <Name>West Green</Name>
+                          </ScheduledStopPointView>
+                        </Destination>
+                        <Duration>PT1H</Duration>
+                        <OperatorRef version="1.0" ref="noc:METR">137122</OperatorRef>
+                        <UserProfileRef version="1.0" ref="mb:child_with_adult"/>
+                      </TravelSpecificationSummaryView>
+                      <specificParameterAssignments>
+                        <SpecificParameterAssignment id="mbt:Anon001@trans002@purchase_single-1" version="any">
+                          <Name>Cash child single from Gossops_Green to West_Green</Name>
+                          <ValidableElementRef version="1.0" ref="mb:Trip@single@travel"/>
+                          <PreassignedFareProductRef version="1.0" ref="mb:Trip@single"/>
+                          <FareStructureElementRef version="1.0" ref="mb:Tariff@single@eligibility"/>
+                          <DistanceMatrixElementRef version="1.0" ref="mb:Gossops_Green+West_Green"/>
+                          <SalesOfferPackageRef version="1.0" ref="mb:Trip@single-SOP@p-ticket"/>
+                          <limitations>
+                            <UserProfileRef version="1.0" ref="mb:child_with_adult"/>
+                          </limitations>
+                          <validityParameters>
+                            <OperatorRef version="1.0" ref="noc:METR">137122</OperatorRef>
+                            <LineRef version="1.0" ref="mb:Line_1"/>
+                            <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@trip@single"/>
+                            <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                            <DistributionChannelRef version="fxc:v1.0" ref="fxc:self_service_ticket_machine"/>
+                          </validityParameters>
+                        </SpecificParameterAssignment>
+                      </specificParameterAssignments>
+                    </OfferedTravelSpecification>
+                  </travelSpecifications>
+                  <travelDocuments>
+                    <TravelDocument id="mbt:ticket@765452235" version="any">
+                      <ValidBetween>
+                        <FromDate>2018-07-08T01:07:00</FromDate>
+                        <ToDate>2018-07-08T01:07:00</ToDate>
+                      </ValidBetween>
+                      <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                    </TravelDocument>
+                  </travelDocuments>
+                </SalesTransaction>
+              </fareContractEntries>
+            </FareContract>
+          </fareContracts>
+        </SalesTransactionFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+      <ValidBetween>
+        <FromDate>2019-05-01T00:00:00</FromDate>
+        <ToDate>2022-12-31T12:00:00</ToDate>
+      </ValidBetween>
+      <Name>UK FXCP Passenger Information Profile common resources</Name>
+      <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc"/>
+      <codespaces>
+        <Codespace id="naptStop_data">
+          <Xmlns>naptStop</Xmlns>
+          <XmlnsUrl>http://www.naptan.org.uk/stops</XmlnsUrl>
+          <Description>UK National Public Transport Access Nodes: Stops.</Description>
+        </Codespace>
+        <Codespace id="noc_data">
+          <Xmlns>noc</Xmlns>
+          <XmlnsUrl>http://www.traveline.co.uk/noc</XmlnsUrl>
+          <Description>UK national operator codes</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="fxc_metadata"/>
+        <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+        <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA_FRAMES:FXCP:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>UK FXCP  Fare profile Frame types and codepaces</Name>
+          <codespaces>
+            <Codespace id="fxc_metadata">
+              <Xmlns>fxc</Xmlns>
+              <XmlnsUrl>netex.org.uk/fxc</XmlnsUrl>
+              <Description>UK FareXChange Profile metadata</Description>
+            </Codespace>
+            <Codespace id="epd_data">
+              <Xmlns>epd</Xmlns>
+              <XmlnsUrl>http://fnetex-cen.eu/epd</XmlnsUrl>
+              <Description>European Passenger Information profile data -use for UK frame names</Description>
+            </Codespace>
+          </codespaces>
+          <dataSources>
+            <DataSource id="fxc:dft" version="fxc:v1.0">
+              <Email>standards@netex.org.uk</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="fxc:FXC_metadata" version="fxc:v1.0">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="fxc:FXC_metadata:DfT" version="fxc:v1.0">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                  <ResponsibleOrganisationRef ref="nptg:DfT" versionRef="nptg:v2.1"/>
+                  <ResponsibleAreaRef ref="nptgUkRegion:GB" versionRef="nptg:v2.1"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="fxc:Types_of_Specific_Frame_Basic" version="fxc:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of FXC Specific  Frame Basic </Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_COMMON:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP  common Local resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_CALENDAR:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP  Service calendar</Name>
+                  <FrameClassRef nameOfClass="ServiceCalendarFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Stops: NapTAN Stop Place  and NPTG Locations Frame</Name>
+                  <FrameClassRef nameOfClass="SiteFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_TIMETABLE:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Tietable: N</Name>
+                  <FrameClassRef nameOfClass="TimetableFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile common resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Offer_Frame_Basic" version="fxc::v2.4" classOfValues="TypeOfFrame">
+              <Name>Types of UK Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc" version="fxc:v1.0">
+                  <Name>UK FXCP composite used to group other UKmetadta</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Specific_Frame_for_Fares" version="fxc:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of FXC Specific  Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_COMMON:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile fare common paramaters</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_NETWORK:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile fare network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRODUCT:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Fare Porducts Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRICE:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Fare Prices Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Offer_Frame_for_Fares" version="fxc:v1.0" classOfValues="TypeOfFrame">
+              <Name>Types of UK Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container NETWORK OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Transaction_Frame" version="fxc:v1.0" classOfValues="TypeOfFrame">
+              <Name>Types of UK Trasnaction  Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_TRANSACTIONS:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile Operator sample transactions</Name>
+                  <FrameClassRef nameOfClass="SalesTransactionFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+        <FareFrame id="fxc:UK:DFT:FareFrame_UK_PI_METADATA:FareXChange:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>FXCP Values for Farexchange</Name>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="fxc_metadata"/>
+            <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+            <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+          </FrameDefaults>
+          <PricingParameterSet id="fxc:Common_Resources" version="fxc:v1.0">
+            <priceUnits>
+              <PriceUnit id="fxc:GBP" version="fxc:v1.0">
+                <privateCodes>
+                  <PrivateCode>£</PrivateCode>
+                </privateCodes>
+                <Name>Pound Sterling</Name>
+                <Precision>2</Precision>
+              </PriceUnit>
+              <PriceUnit id="fxc:EUR" version="fxc:v1.0">
+                <privateCodes>
+                  <PrivateCode>€</PrivateCode>
+                </privateCodes>
+                <Name>Euro</Name>
+                <Precision>2</Precision>
+              </PriceUnit>
+            </priceUnits>
+          </PricingParameterSet>
+          <geographicalUnits>
+            <GeographicalUnit id="fxc:mi" version="fxc:v1.0">
+              <Name>Distance Unit Miles</Name>
+            </GeographicalUnit>
+            <GeographicalUnit id="fxc:km" version="fxc:v1.0">
+              <Name>Distance Unit Kilometres</Name>
+            </GeographicalUnit>
+            <GeographicalUnit id="fxc:unit_stage" version="fxc:v1.0">
+              <Name>Distance Unit Stage</Name>
+            </GeographicalUnit>
+          </geographicalUnits>
+          <usageParameters>
+            <UserProfile id="fxc:adult" version="fxc:v1.0">
+              <Name>Adult</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:none"/>
+              <UserType>adult</UserType>
+              <DiscountBasis>none</DiscountBasis>
+              <companionProfiles>
+                <CompanionProfile id="fxc:adult@infant" version="fxc:v1.0">
+                  <UserProfileRef version="fxc:v1.0" ref="fxc:infant"/>
+                  <MinimumNumberOfPersons>0</MinimumNumberOfPersons>
+                  <MaximumNumberOfPersons>3</MaximumNumberOfPersons>
+                </CompanionProfile>
+              </companionProfiles>
+            </UserProfile>
+            <UserProfile id="fxc:child" version="fxc:v1.0">
+              <Name>Child</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:child"/>
+              <UserType>child</UserType>
+              <MinimumAge>5</MinimumAge>
+              <MaximumAge>15</MaximumAge>
+            </UserProfile>
+            <UserProfile id="fxc:infant" version="fxc:v1.0">
+              <Name>Infant</Name>
+              <Description>Up to three children under 5 years of age, accompanied by a fare paying adult or child passenger, and not occupying a seat, may travel free of charge on the Company’s services.</Description>
+              <prices>
+                <UsageParameterPrice id="fxc:infant" version="fxc:v1.0">
+                  <Amount>0</Amount>
+                </UsageParameterPrice>
+              </prices>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:infant"/>
+              <UserType>infant</UserType>
+              <MinimumAge>0</MinimumAge>
+              <MaximumAge>4</MaximumAge>
+              <DiscountBasis>free</DiscountBasis>
+              <companionProfiles>
+                <CompanionProfile id="fxc:infant@adult" version="fxc:v1.0">
+                  <UserProfileRef version="fxc:v1.0" ref="fxc:adult"/>
+                  <MinimumNumberOfPersons>1</MinimumNumberOfPersons>
+                  <MaximumNumberOfPersons>1</MaximumNumberOfPersons>
+                  <DiscountBasis>none</DiscountBasis>
+                </CompanionProfile>
+              </companionProfiles>
+            </UserProfile>
+            <UserProfile id="fxc:student" version="fxc:v1.0">
+              <Name>Student</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:student"/>
+              <UserType>student</UserType>
+              <ProofRequired>membershipCard</ProofRequired>
+              <DiscountBasis>discount</DiscountBasis>
+            </UserProfile>
+            <UserProfile id="fxc:senior" version="fxc:v1.0">
+              <Name>Senior</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:child"/>
+              <UserType>senior</UserType>
+              <MinimumAge>60</MinimumAge>
+            </UserProfile>
+          </usageParameters>
+          <distributionChannels>
+            <DistributionChannel id="fxc:online" version="fxc:v1.0">
+              <ShortName>Internet sales</ShortName>
+              <alternativeNames>
+                <AlternativeName id="fxc:online_de-1" version="fxc:v1.0">
+                  <Name lang="de">Internetverkauf</Name>
+                </AlternativeName>
+                <AlternativeName id="fxc:online_fr-1" version="fxc:v1.0">
+                  <Name lang="fr">A vendre par l'internet</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <DistributionChannelType>online</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:online_subscription" version="fxc:v1.0">
+              <ShortName>online autonatic subscription to renew</ShortName>
+              <DistributionChannelType>online</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:at_stop" version="fxc:v1.0">
+              <ShortName>In station sale by machine, counter or payg</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:self_service_ticket_machine" version="fxc:v1.0">
+              <ShortName>Automatic Ticket Machine</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:pay_as_you_go_device" version="fxc:v1.0">
+              <ShortName>Pay as you go device - eg smartcard</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:at_counter" version="fxc:v1.0">
+              <ShortName>Ticket counter sale</ShortName>
+              <alternativeNames>
+                <AlternativeName id="fxc:at_counter_de-1" version="fxc:v1.0">
+                  <Name lang="de">Schalter</Name>
+                </AlternativeName>
+                <AlternativeName id="fxc:at_counter_fr-1" version="fxc:v1.0">
+                  <Name lang="fr">A vendre par le guichet</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <DistributionChannelType>atStop</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:on_board" version="fxc:v1.0">
+              <ShortName>on_board</ShortName>
+              <DistributionChannelType>onBoard</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:call_centre" version="fxc:v1.0">
+              <ShortName>Call Centre</ShortName>
+              <DistributionChannelType>telephone</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:operator_travel_shop" version="fxc:v1.0">
+              <ShortName>Operator Travel Shop</ShortName>
+              <DistributionChannelType>telephone</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:travel_agent" version="fxc:v1.0">
+              <ShortName>Travel Agent</ShortName>
+              <DistributionChannelType>agency</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:employee_organisation" version="fxc:v1.0">
+              <ShortName>Employee Organisation</ShortName>
+              <DistributionChannelType>other</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:statutory_organisation" version="fxc:v1.0">
+              <ShortName>Statutory Organisation</ShortName>
+              <DistributionChannelType>other</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+          </distributionChannels>
+          <fulfilmentMethods>
+            <FulfilmentMethod id="fxc:collect_on_board" version="fxc:v1.0">
+              <Name>Collect on board</Name>
+              <FulfilmentMethodType>conductor</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:hand_written_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_from_machine" version="fxc:v1.0">
+              <Name>Collect from machine</Name>
+              <FulfilmentMethodType>ticketMachine</FulfilmentMethodType>
+              <RequiresBookingReference>true</RequiresBookingReference>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_at_counter" version="fxc:v1.0">
+              <Name>Collect at counter</Name>
+              <FulfilmentMethodType>ticketOffice</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:hand_written_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_from_agent" version="fxc:v1.0">
+              <Name>Travel agent issues ticket directly</Name>
+              <FulfilmentMethodType>agent</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:electronic_document"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:mobile_app" version="fxc:v1.0">
+              <Name>Mobile App</Name>
+              <FulfilmentMethodType>mobileApp</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:mobile_app_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:self_print" version="fxc:v1.0">
+              <Name>Self Print</Name>
+              <FulfilmentMethodType>selfprint</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:self_print_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:electronic_document"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:online_propagation" version="fxc:v1.0">
+              <Name>Online propagation</Name>
+              <FulfilmentMethodType>validator</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:mobile_app_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:email" version="fxc:v1.0">
+              <Name>EMAIL</Name>
+              <FulfilmentMethodType>email</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:self_print_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:post" version="fxc:v1.0">
+              <Name>Send ticket by post</Name>
+              <FulfilmentMethodType>post</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:courier" version="fxc:v1.0">
+              <Name>Send ticket by courier</Name>
+              <FulfilmentMethodType>other</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+          </fulfilmentMethods>
+          <typesOfTravelDocuments>
+            <TypeOfTravelDocument id="fxc:distribution_channel_dependent" version="fxc:v1.0">
+              <Name>Depends on channel used</Name>
+              <MediaType>other</MediaType>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:printed_ticket" version="fxc:v1.0">
+              <Name>Printed Ticket</Name>
+              <MediaType>paperTicket</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:hand_written_ticket" version="fxc:v1.0">
+              <Name>Hand written ticket</Name>
+              <MediaType>paperTicket</MediaType>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:magstripe_printed_ticket" version="fxc:v1.0">
+              <Name>Printed Ticket with magnetic Stripe</Name>
+              <MediaType>paperTicket</MediaType>
+              <MachineReadable>magneticStrip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:self_print_ticket" version="fxc:v1.0">
+              <MediaType>selfPrintPaperTicket</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:pass" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>barCode</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:mobile_app_ticket" version="fxc:v1.0">
+              <MediaType>mobileApp</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:smart_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>chip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:electronic_document" version="fxc:v1.0">
+              <MediaType>none</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:membership_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>none</MachineReadable>
+            </TypeOfTravelDocument>
+          </typesOfTravelDocuments>
+        </FareFrame>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA:FareXChange:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>FXCP - Fare profile  metadata</Name>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="fxc_metadata"/>
+            <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+            <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+            <DefaultLocale>
+              <TimeZoneOffset>0</TimeZoneOffset>
+              <TimeZone>GMT</TimeZone>
+              <SummerTimeZoneOffset>1</SummerTimeZoneOffset>
+              <SummerTimeZone>BST</SummerTimeZone>
+              <DefaultLanguage>en</DefaultLanguage>
+            </DefaultLocale>
+            <DefaultLocationSystem>WGS84</DefaultLocationSystem>
+            <DefaultSystemOfUnits>SiKilometresAndMetres</DefaultSystemOfUnits>
+            <DefaultCurrency>GBP</DefaultCurrency>
+          </FrameDefaults>
+          <typesOfValue>
+            <ValueSet id="fxc:PointsOfInterest_Classifications" version="fxc:v1.0" classOfValues="PointOfInterestClassification">
+              <Name>Types of POI</Name>
+              <values>
+                <PointOfInterestClassification id="fxc:operator_travel_shop" version="fxc:v1.0">
+                  <Name>Travel Shop</Name>
+                </PointOfInterestClassification>
+                <PointOfInterestClassification id="fxc:tourist_information_centre" version="fxc:v1.0">
+                  <Name>Tourist Information Centre</Name>
+                </PointOfInterestClassification>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareZone" version="fxc:v1.0" classOfValues="TypeOfZone">
+              <Name>Types of FARE ZONE</Name>
+              <values>
+                <TypeOfZone id="fxc:fare_zone@operator" version="fxc:v1.0">
+                  <Name>Operator defined zone</Name>
+                </TypeOfZone>
+                <TypeOfZone id="fxc:fare_zone@multi_operator" version="fxc:v1.0">
+                  <Name>MultiOperator defined zone</Name>
+                </TypeOfZone>
+                <TypeOfZone id="fxc:fare_zone@concessionary" version="fxc:v1.0">
+                  <Name>Concessionary scheme zone</Name>
+                </TypeOfZone>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_ProductCategory" version="fxc:v1.0" classOfValues="TypeOfProductCategory">
+              <Name>Types of PRODUCT CATEGORY</Name>
+              <values>
+                <TypeOfProductCategory id="fxc:urban_bus" version="fxc:v1.0">
+                  <Name>Urban Bus</Name>
+                </TypeOfProductCategory>
+                <TypeOfProductCategory id="fxc:rural_bus" version="fxc:v1.0">
+                  <Name>Rural Bus</Name>
+                </TypeOfProductCategory>
+                <TypeOfProductCategory id="fxc:park_and_ride" version="fxc:v1.0">
+                  <Name>Rural Bus</Name>
+                </TypeOfProductCategory>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:PurposesOfGrouping" version="fxc:v1.0" classOfValues="PurposeOfGrouping">
+              <Name>Purposes of Grouping</Name>
+              <values>
+                <PurposeOfGrouping id="fxc:route_exclusion" version="fxc:v1.0">
+                  <Name>Routes to be ommitted</Name>
+                </PurposeOfGrouping>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:ChargingMoments" version="fxc:v1.0" classOfValues="ChargingMoment">
+              <Name>Types of CHARGING MOMENT</Name>
+              <values>
+                <ChargingMoment id="fxc:prepayment" version="fxc:v1.0">
+                  <Name>Prepaid</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@pay_as_you_go" version="fxc:v1.0">
+                  <Name>Prepaid - pay as you go</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@bundled" version="fxc:v1.0">
+                  <Name>Prepaid - paid along with a base product</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@free" version="fxc:v1.0">
+                  <Name>Prepaid - free issue</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc::post_payment" version="fxc:v1.0">
+                  <Name>Postpaid</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc::post_payment_periodic" version="fxc:v1.0">
+                  <Name>Postpaid</Name>
+                </ChargingMoment>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@trip" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types of FARE PRODUCT - Trip</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@trip@short_hop" version="fxc:v1.0">
+                  <Name>Short hop fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@trip@single" version="fxc:v1.0">
+                  <Name>Single fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:era:standard_product@trip@time_limited" version="fxc:v1.0">
+                  <Name>Time Limited fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:special_product@trip@period_return" version="fxc:v1.0">
+                  <Name>Period return fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:era:special_produc@trip@day_return" version="fxc:v1.0">
+                  <Name>Day retirn fare</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@pass" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types of FARE PRODUCT - Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@pass@day" version="fxc:v1.0">
+                  <Name>day pass - till end of fare day</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@pass@24H" version="fxc:v1.0">
+                  <Name>24H from time of activation</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@pass@period" version="fxc:v1.0">
+                  <Name>Pass for a specifed period</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@carnet" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types Of FARE PRODUC- Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@carnet@trips" version="fxc:v1.0">
+                  <Name>Carnet of trips.</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@carnet@days" version="fxc:v1.0">
+                  <Name>Carnet of 1 day' passes.</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@discount" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types Of FARE PRODUCT - Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@discount@sales" version="fxc:v1.0">
+                  <Name>Sales discount righty</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@discount@usage" version="fxc:v1.0">
+                  <Name>Usage discount rights</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@stored_value" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types of FARE PRODUCT - Epurse</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@stored_value@epurse" version="fxc:v1.0">
+                  <Name>Epurse</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_SalesOfferPackage" version="fxc:v1.0" classOfValues="TypeOfSalesOfferPackage">
+              <Name>Types of SALES OFFER PACKAGE.</Name>
+              <values>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@all_operators" version="fxc:v1.0">
+                  <Name>Product is standard and supported by all operators</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@multi_operator" version="fxc:v1.0">
+                  <Name>Product is standrad and supported by all operators</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@operator" version="fxc:v1.0">
+                  <Name>Single operator standard product</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:special_product@operator" version="fxc:v1.0">
+                  <Name>Single operator special product</Name>
+                </TypeOfSalesOfferPackage>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Classes_of_Use" version="fxc:v1.0" classOfValues="ClassOfUse">
+              <Name>Types of CLASS OF USE.</Name>
+              <values>
+                <ClassOfUse id="fxc:first" version="fxc:v1.0">
+                  <Name>First Class</Name>
+                </ClassOfUse>
+                <ClassOfUse id="fxc:second" version="fxc:v1.0">
+                  <Name>Second Class</Name>
+                </ClassOfUse>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Projection" version="fxc:v1.0" classOfValues="TypeOfProjection">
+              <Name>Types of PROJECTION</Name>
+              <values>
+                <TypeOfProjection id="fxc:tariff_zone_border" version="fxc:v1.0">
+                  <Name>The boundary stops for a fare_zone</Name>
+                </TypeOfProjection>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareContractEntry" version="fxc:v1.0" classOfValues="TypeOfFareContractEntry">
+              <Name>Types of FARE CONTRACT ENTRY</Name>
+              <values>
+                <TypeOfFareContractEntry id="fxc:product_purchase" version="fxc:v1.0">
+                  <Name>Purchase</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:product_refund" version="fxc:v1.0">
+                  <Name>Refund</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:online_purchase" version="fxc:v1.0">
+                  <Name>Online Purchase</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:on_board_purchase" version="fxc:v1.0">
+                  <Name>Cash Purchase</Name>
+                </TypeOfFareContractEntry>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Concession" version="fxc:v1.0" classOfValues="TypeOfConcession">
+              <Name>Types of CONCESSION</Name>
+              <values>
+                <TypeOfConcession id="fxc:none" version="fxc:v1.0">
+                  <Name>Adult</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:infant" version="fxc:v1.0">
+                  <Name>Infant</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:child" version="fxc:v1.0">
+                  <Name>Child</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:youth" version="fxc:v1.0">
+                  <Name>Youth</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:school_pupil" version="fxc:v1.0">
+                  <Name>School pupil</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:student" version="fxc:v1.0">
+                  <Name>Student</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:young_adult" version="fxc:v1.0">
+                  <Name>Youth</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:senior" version="fxc:v1.0">
+                  <Name>Senior</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:registered_disabled" version="fxc:v1.0">
+                  <Name>Registered disabled</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:animal" version="fxc:v1.0">
+                  <Name>Animal</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:social" version="fxc:v1.0">
+                  <Name>Social</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:statutory" version="fxc:v1.0">
+                  <Name>Statutory</Name>
+                </TypeOfConcession>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Tariff" version="fxc:v1.0" classOfValues="TypeOfTariff">
+              <Name>Spatial Types of Tariff</Name>
+              <values>
+                <TypeOfTariff id="fxc:Distance_kilometers" version="fxc:v1.0">
+                  <Name>Kilometer Distance Kilometers</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:flat" version="fxc:v1.0">
+                  <Name>Flat</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:point_to_point" version="fxc:v1.0">
+                  <Name>Point to point</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:zone_to_zone" version="fxc:v1.0">
+                  <Name>Zone to Zone</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:zonal" version="fxc:v1.0">
+                  <Name>Zonal</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:section" version="fxc:v1.0">
+                  <Name>Section</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:banded" version="fxc:v1.0">
+                  <Name>Section</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:stored_value" version="fxc:v1.0">
+                  <Name>Stored value</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:discount" version="fxc:v1.0">
+                  <Name>Discount value</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:multitrip" version="fxc:v1.0">
+                  <Name>Multitrip carnet</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:identity_card" version="fxc:v1.0">
+                  <Name>SIdentity</Name>
+                </TypeOfTariff>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareStructureElement" version="fxc:v1.0" classOfValues="TypeOfFareStructureElement">
+              <Name>FXCP: Types of FARE STRUCTURE ELEMENT.</Name>
+              <values>
+                <TypeOfFareStructureElement id="fxc:access" version="fxc:v1.0">
+                  <Name>Access rights</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:access_when" version="fxc:v1.0">
+                  <Name>Fare demand :peak /off peak etc access rights to use or travel during some period</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:accepted_by" version="fxc:v1.0">
+                  <Name>Accepted by operator</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:eligibility" version="fxc:v1.0">
+                  <Name>Eligibility to purchase</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:groups" version="fxc:v1.0">
+                  <Name>Group tickets available</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:durations" version="fxc:v1.0">
+                  <Name>Time intervals</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:prerequisites" version="fxc:v1.0">
+                  <Name>Defines required entitlements</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:entitles" version="fxc:v1.0">
+                  <Name>Gives right to other products</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:sale_conditions" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on purchase</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:travel_conditions" version="fxc:v1.0">
+                  <Name>Condition on use</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:carnet_units" version="fxc:v1.0">
+                  <Name>Specifies units for purchase</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:outlets" version="fxc:v1.0">
+                  <Name>Specifies where a purchase can be made</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:quotas" version="fxc:v1.0">
+                  <Name>Quota applies</Name>
+                </TypeOfFareStructureElement>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_AccessRightAssignment" version="fxc:v1.0" classOfValues="TypeOfAccessRightAssignment">
+              <Name>Types of Access Right Assignment</Name>
+              <values>
+                <TypeOfAccessRightAssignment id="fxc:eligible" version="fxc:v1.0">
+                  <Name>Eligible for a product or discount</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access" version="fxc:v1.0">
+                  <Name>Grants access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:cannot_access" version="fxc:v1.0">
+                  <Name>Revokes access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:must_access" version="fxc:v1.0">
+                  <Name>Requires access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access_when" version="fxc:v1.0">
+                  <Name>Grants access rights to use or travel during some period</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access_if_purchased" version="fxc:v1.0">
+                  <Name>Right defines a property that may be Accessed if purchased</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_use_with_type_of_travel_document" version="fxc:v1.0">
+                  <Name>Right defines tyoe travel document condition</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:condition_of_use" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on use</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:condition_of_sale" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase" version="fxc:v1.0">
+                  <Name>Gives right to purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase_when" version="fxc:v1.0">
+                  <Name>Specifies when a purchase can be made</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase_where" version="fxc:v1.0">
+                  <Name>Specifies where a purchase can be made</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:gives_entitlement" version="fxc:v1.0">
+                  <Name>Gives right to other products</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:prerequisites" version="fxc:v1.0">
+                  <Name>Requires right to other products</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:penalties" version="fxc:v1.0">
+                  <Name>Penalties for misuuse</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_use_to_pay_for" version="fxc:v1.0">
+                  <Name>Gives ability to purchase automatically using</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:payment_schedules" version="fxc:v1.0">
+                  <Name>Specifices if subscription or single payment</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:reservation_condition" version="fxc:v1.0">
+                  <Name>Indicates need for reservation</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:distribution_channel_restriction" version="fxc:v1.0">
+                  <Name>Constrains availability for distribution by a channel</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:use_before" version="fxc:v1.0">
+                  <Name>Takes properties from group package</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:quota_applies" version="fxc:v1.0">
+                  <Name>Quota applies</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:promotion_applies" version="fxc:v1.0">
+                  <Name>Promotion applies</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:validity_chaining" version="fxc:v1.0">
+                  <Name>Quota applies</Name>
+                </TypeOfAccessRightAssignment>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <GeneralOrganisation id="fxc:DfT" version="fxc:v1.0">
+              <Name>Department for Transport</Name>
+              <ShortName>DfT</ShortName>
+              <OrganisationType>statutoryBody</OrganisationType>
+            </GeneralOrganisation>
+            <Operator id="uic:operator:1170" version="fxc:v1.0">
+              <PublicCode>ATOC</PublicCode>
+              <Name>Association of Train Operating Companies Limited</Name>
+              <ShortName>UIC</ShortName>
+              <ValidityPeriod>
+                <FromDate>2001-01-01T00:00:00Z</FromDate>
+                <ToDate>2020-01-01T00:00:00Z</ToDate>
+              </ValidityPeriod>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-UKM"/>
+            </Operator>
+            <Operator id="uicStation_Management:0070" version="fxc:v1.0">
+              <PublicCode>NR</PublicCode>
+              <Name>Network Rail Limited</Name>
+              <ShortName>Network Rail</ShortName>
+              <ValidityPeriod>
+                <FromDate>2003-09-22T00:00:00Z</FromDate>
+                <ToDate>2020-01-01T00:00:00Z</ToDate>
+              </ValidityPeriod>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-UKM"/>
+            </Operator>
+          </organisations>
+          <groupsOfEntities>
+            <Layer id="fxc:fare_network+fare_products+fare_prices" version="fxc:v1.0">
+              <Name>Fares and fare prices</Name>
+            </Layer>
+            <Layer id="fxc:fare_network" version="fxc:v1.0">
+              <Name>Fares networks</Name>
+            </Layer>
+            <Layer id="fxc:fare_products" version="fxc:v1.0">
+              <Name>Fares ad fare prices</Name>
+            </Layer>
+            <Layer id="fxc:fare_prices" version="fxc:v1.0">
+              <Name>Fares and fare prices</Name>
+            </Layer>
+          </groupsOfEntities>
+        </ResourceFrame>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA:NPTG:nptg" dataSourceRef="nptg:dft" version="nptg:v2.1" responsibilitySetRef="nptg:NPTG_metadata">
+          <ValidBetween>
+            <FromDate>2004-01-01T00:00:00</FromDate>
+          </ValidBetween>
+          <Name>Static code values for UK NPTG data</Name>
+          <Description>This frame contains code  valuesused to validate the NPTG  </Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA:FXCP"/>
+          <codespaces>
+            <Codespace id="nptg_metadata">
+              <Xmlns>nptg</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/nptg</XmlnsUrl>
+              <Description>UK National Public Transport gazetteer     fixed codes.   .</Description>
+            </Codespace>
+            <Codespace id="nptgLocality_data">
+              <Xmlns>nptgLocality</Xmlns>
+              <XmlnsUrl>http://nptg.org.uk/locations</XmlnsUrl>
+              <Description>National Public Transport gazetteer locations</Description>
+            </Codespace>
+            <Codespace id="nptgTariffZone_data">
+              <Xmlns>nptgTariffZone</Xmlns>
+              <XmlnsUrl>http://nptg.org.uk/tariffZones</XmlnsUrl>
+              <Description>National Public Transport gazetteer plus bus zones</Description>
+            </Codespace>
+            <Codespace id="nptgAdminArea_data">
+              <Xmlns>nptgAdminArea</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/adminAreas</XmlnsUrl>
+              <Description>UK National Public Transport gazetteer. Codes of administrative areas, are unique within the UK.</Description>
+            </Codespace>
+            <Codespace id="nptgAtcoPrefix_data">
+              <Xmlns>nptgAtco</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/atcoAreas</XmlnsUrl>
+              <Description>UK National Public Transport gazetteer. Codes of Atco prefixes are unique within the UK.</Description>
+            </Codespace>
+          </codespaces>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="nptg_metadata"/>
+            <DefaultDataSourceRef version="nptg:v2.1" ref="nptg:dft"/>
+            <DefaultResponsibilitySetRef version="nptg:v2.1" ref="nptg:NPTG_metadata"/>
+          </FrameDefaults>
+          <dataSources>
+            <DataSource id="nptg:dft" version="nptg:v2.1">
+              <Email>standards@nptg.org.uk</Email>
+            </DataSource>
+          </dataSources>
+          <typesOfValue>
+            <ValueSet id="nptg:UK_NPTG_profile@Place_types" version="nptg:v2.1" classOfValues="TypeOfPlace">
+              <Name>NPTG Place Types   s</Name>
+              <values>
+                <TypeOfPlace id="nptg:SourceLocalityType@Lo" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Lo</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@Co" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Co</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@Pa" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Pa</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@ar" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = ar</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@Add" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Add</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@U" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = U</Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="nptg:UK_NPTG_profile@Organisation_part_types" version="nptg:v2.1" classOfValues="TypeOfZone">
+              <Name>NPTG Organisation Part Types   s</Name>
+              <values>
+                <TypeOfZone id="nptg:UkRegion" version="nptg:v2.1">
+                  <Name>An NPTG Region</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:AdministrativeArea@National" version="nptg:v2.1">
+                  <Name>An NPTG Administrative Area with National scope (e.g. 910, 920 etc)</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:AdministrativeArea@Local" version="nptg:v2.1">
+                  <Name>An NPTG Administrative Area with Local scope</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:UkDistrict" version="nptg:v2.1">
+                  <Name>An NPTG District</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:UkLocality" version="nptg:v2.1">
+                  <Name>An NPTG Locality</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:PlusBusZone" version="nptg:v2.1">
+                  <Name>An PlusBus Tariff Zone</Name>
+                </TypeOfZone>
+              </values>
+            </ValueSet>
+            <ValueSet id="nptg:UK_NPTG_profile@Sms_codes" version="nptg:v2.1" classOfValues="TypeOfCodespaceAssignment">
+              <Name>NPTG Codespace Assignment Types</Name>
+              <values>
+                <TypeOfCodespaceAssignment id="nptg:naptan_prefix" version="nptg:v2.1">
+                  <Name>NPTG Stop prefix</Name>
+                </TypeOfCodespaceAssignment>
+                <TypeOfCodespaceAssignment id="nptg:naptan_sms" version="nptg:v2.1">
+                  <Name>NPTG  Stop SMS prefix</Name>
+                </TypeOfCodespaceAssignment>
+                <TypeOfCodespaceAssignment id="nptg:naptan_cleardown" version="nptg:v2.1">
+                  <Name>NPTG  stop cleardown range  </Name>
+                </TypeOfCodespaceAssignment>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <GeneralOrganisation id="nptg:DfT" version="nptg:v2.1" responsibilitySetRef="nptg:NPTG">
+              <Name>Department for Transport</Name>
+              <ShortName>DfT</ShortName>
+              <parts>
+                <OrganisationPart id="nptg:DfT" version="any">
+                  <Name>Transport Direct</Name>
+                  <administrativeZones>
+                    <TransportAdministrativeZone id="nptgAdminArea:UK" version="nptg:v2.1">
+                      <Name>UK NPTG Admin Area  - entire UK administrative zone  </Name>
+                      <codespaceAssignments>
+                        <CodespaceAssignment id="tbd:NA_000@01">
+                          <CodespaceRef ref="nptgAtcoPrefix_data"/>
+                          <Description>UK NPTG Admin Area codes  </Description>
+                        </CodespaceAssignment>
+                      </codespaceAssignments>
+                    </TransportAdministrativeZone>
+                    <TransportAdministrativeZone id="nptgAdminArea:110" version="nptg:v2.1">
+                      <Name>UK Rail  - entire UK administrative zone   </Name>
+                      <codespaceAssignments>
+                        <CodespaceAssignment id="tbd:NA_110@01">
+                          <CodespaceRef ref="nptgAtcoPrefix_data"/>
+                          <CodePrefix>910</CodePrefix>
+                          <Description>UK Rail  </Description>
+                        </CodespaceAssignment>
+                      </codespaceAssignments>
+                    </TransportAdministrativeZone>
+                    <TransportAdministrativeZone id="nptgAdminArea:144" version="nptg:v2.1">
+                      <Name>UK Rail  - entire UK administrative zone  </Name>
+                      <codespaceAssignments>
+                        <CodespaceAssignment id="tbd:NA_144@01">
+                          <CodespaceRef ref="nptgAtcoPrefix_data"/>
+                          <CodePrefix>910</CodePrefix>
+                          <Description>UK Rail Alias</Description>
+                        </CodespaceAssignment>
+                      </codespaceAssignments>
+                    </TransportAdministrativeZone>
+                    <TransportAdministrativeZone id="nptgAdminArea:147" version="nptg:v2.1">
+                      <Name>UK Metro  - entire UK administrative zone  </Name>
+                      <codespaceAssignments>
+                        <CodespaceAssignment id="tbd:NA_147@01">
+                          <CodespaceRef ref="nptgAtcoPrefix_data"/>
+                          <CodePrefix>940</CodePrefix>
+                          <Description>UK Metro and Tram</Description>
+                        </CodespaceAssignment>
+                      </codespaceAssignments>
+                    </TransportAdministrativeZone>
+                  </administrativeZones>
+                  <ownResponsibilitySets>
+                    <ResponsibilitySet id="nptg:NPTG_metadata" created="2010-05-17T09:30:47Z" version="nptg:v2.1">
+                      <Name>Common</Name>
+                      <roles>
+                        <ResponsibilityRoleAssignment id="nptg:NPTG_metadata" version="nptg:v2.1">
+                          <DataRoleType>creates distributes</DataRoleType>
+                          <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                          <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:DfT"/>
+                          <ResponsibleAreaRef ref="nptgUkRegion:GB" versionRef="0" xsi:type="TransportAdministrativeZoneRefStructure">UK</ResponsibleAreaRef>
+                        </ResponsibilityRoleAssignment>
+                      </roles>
+                    </ResponsibilitySet>
+                    <ResponsibilitySet id="nptg:NPTG_data" version="nptg:v2.1">
+                      <Name>Common</Name>
+                      <roles>
+                        <ResponsibilityRoleAssignment id="nptg:NPTG_data" version="nptg:v2.1">
+                          <DataRoleType>creates distributes</DataRoleType>
+                          <StakeholderRoleType>entityLegalOwnership</StakeholderRoleType>
+                          <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:DfT"/>
+                          <ResponsibleAreaRef ref="nptg:UK">TODO</ResponsibleAreaRef>
+                        </ResponsibilityRoleAssignment>
+                      </roles>
+                    </ResponsibilitySet>
+                  </ownResponsibilitySets>
+                </OrganisationPart>
+              </parts>
+            </GeneralOrganisation>
+          </organisations>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <Description>Example of GTFS Trip data  (trip.txt file)</Description>
+  <dataObjects>
+    <CompositeFrame id="mygtfsxm:FULLW" version="1">
+      <codespaces>
+        <Codespace id="mygtfsxm">
+          <Xmlns>mygtfsxm</Xmlns>
+          <XmlnsUrl>http://www.demoagency.com/</XmlnsUrl>
+          <Description>Demo Agency</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mygtfsxm"/>
+      </FrameDefaults>
+      <frames>
+        <ServiceCalendarFrame id="FULLW" version="any">
+          <ServiceCalendar id="FULLW" version="any">
+            <FromDate>2007-01-01</FromDate>
+            <ToDate>2010-12-31</ToDate>
+          </ServiceCalendar>
+          <dayTypes>
+            <DayType id=":FULLW" version="any">
+              <Name>Weekdays</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Monday Tuesday Wednesday Thursday Friday</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+          </dayTypes>
+        </ServiceCalendarFrame>
+        <ServiceCalendarFrame id="WE" version="any">
+          <ServiceCalendar id="WE" version="any">
+            <FromDate>2007-01-01</FromDate>
+            <ToDate>2010-12-31</ToDate>
+          </ServiceCalendar>
+          <dayTypes>
+            <DayType id="WE" version="any">
+              <Name>Weekdays</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Saturday Sunday</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+          </dayTypes>
+        </ServiceCalendarFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

@@ -1,0 +1,1641 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:siri="http://www.siri.org.uk/siri" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1">
+  <PublicationTimestamp>2017-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2017-12-17T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+    <Description>Request for First York Fares</Description>
+    <topics>
+      <NetworkFrameTopic>
+        <selectionValidityConditions>
+          <AvailabilityCondition id="r1" version="any">
+            <FromDate>2016-02-01T00:00:00Z</FromDate>
+          </AvailabilityCondition>
+        </selectionValidityConditions>
+        <NetworkFilterByValue>
+          <LayerRef ref="fxc:fareNetwork_fareProducts_farePrices"/>
+          <objectReferences>
+            <LineRef version="1.0" ref="frst:NoE@York@26"/>
+          </objectReferences>
+        </NetworkFilterByValue>
+      </NetworkFrameTopic>
+    </topics>
+    <RequestPolicy>
+      <RequestDetail>AllWithXref</RequestDetail>
+    </RequestPolicy>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P1M</PublicationRefreshInterval>
+  <Description>Fares for York</Description>
+  <dataObjects>
+    <CompositeFrame id="epd:UK:FYOR_NoE:CompositeFrame_UK_PI_LINE_FARE_OFFER:Products@Trip@York@26:frst" dataSourceRef="frst:first_NoE" version="1.0" responsibilitySetRef="frst:tariffs">
+      <ValidBetween>
+        <FromDate>2018-11-01T00:00:00</FromDate>
+      </ValidBetween>
+      <Name>First Group York Example </Name>
+      <Description>This is an example showing how one might encode part a Zoneto zone  fare for route  First York toute 26 in NeTEx.</Description>
+      <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_FARE_OFFER:FXCP"/>
+      <codespaces>
+        <Codespace id="naptStop_data">
+          <Xmlns>naptStop</Xmlns>
+          <XmlnsUrl>http://www.naptan.org.uk/stops</XmlnsUrl>
+          <Description>UK National Public Transport Access Nodes: Stops.</Description>
+        </Codespace>
+        <Codespace id="nptgLocality_data">
+          <Xmlns>nptgLocality</Xmlns>
+          <XmlnsUrl>http://nptg.org.uk/locations</XmlnsUrl>
+          <Description>National Public Transport gazetteer locations</Description>
+        </Codespace>
+        <Codespace id="noc_data">
+          <Xmlns>noc</Xmlns>
+          <XmlnsUrl>http://www.traveline.co.uk/noc</XmlnsUrl>
+          <Description>UK national operator codes</Description>
+        </Codespace>
+        <CodespaceRef ref="frst_data"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="frst_data"/>
+        <DefaultCurrency>GBP</DefaultCurrency>
+      </FrameDefaults>
+      <frames>
+        <FareFrame id="epd:UK:FYOR_NoE:FareFrame_UK_PI_FARE_NETWORK:Trip@York@26:frst" version="1.0">
+          <Name>First York Zone to Zone Fares - Network</Name>
+          <Description>This is an example showing how one might encode a sectioj n ("Distance") of the First York fare table</Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_NETWORK:FXCP"/>
+          <prerequisites>
+            <ServiceFrameRef version="1.0" ref="epd:UK:FYOR_NoE:ServiceFrame_UK_PI_NETWORK:York@26:frst">for stop points</ServiceFrameRef>
+          </prerequisites>
+          <fareZones>
+            <FareZone id="frst:NoE@York@Piccadilly@1" version="1.0">
+              <Name>Piccadilly (1)</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA01672">Piccadilly</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA00217">Dixon Lane</ScheduledStopPointRef>
+              </members>
+              <ZoneTopology>sequence</ZoneTopology>
+            </FareZone>
+            <FareZone id="frst:NoE@York@Fawcett_St@2" version="1.0">
+              <Name>Fawcett St (2)</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA00174">The Barbican</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA00180">Howard Street</ScheduledStopPointRef>
+              </members>
+              <ZoneTopology>sequence</ZoneTopology>
+            </FareZone>
+            <FareZone id="frst:NoE@York@Alma_Terrace@3" version="1.0">
+              <Name>Alma Terrace (3)</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA00178">Alma Terrace</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA00240">Imphal Barracks</ScheduledStopPointRef>
+              </members>
+              <ZoneTopology>sequence</ZoneTopology>
+            </FareZone>
+            <FareZone id="frst:NoE@York@Broadway@4" version="1.0">
+              <Name>Broadway (4)</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA00730">Broadway Shops</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA00731">Smith Close</ScheduledStopPointRef>
+              </members>
+              <ZoneTopology>sequence</ZoneTopology>
+            </FareZone>
+            <FareZone id="frst:NoE@York@Fulford_Church@5" version="1.0">
+              <Name>Fulford Church (5)</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA00732">Mitchel's Lane</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA00733">Stirling Grove</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA01051">Grants Avenue</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA00734">St Oswald's Primary School</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA00253">Main Street</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA01680">Bay Horse</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA00256">Germany Beck</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA01046">Cemetery</ScheduledStopPointRef>
+              </members>
+              <ZoneTopology>sequence</ZoneTopology>
+            </FareZone>
+            <FareZone id="frst:NoE@York@Fordlands_Rd@6" version="1.0">
+              <Name>Fordlands Rd (6)</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA00259">Fordlands Road</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptanStop:3290YYA00258">Fulford Crossfield Crescent</ScheduledStopPointRef>
+              </members>
+              <ZoneTopology>sequence</ZoneTopology>
+            </FareZone>
+          </fareZones>
+          <distanceMatrixElements>
+            <DistanceMatrixElement id="frst:York@26@1+2" version="1.0">
+              <StartTariffZoneRef version="1.0" ref="frst:NoE@York@Piccadilly@1">Piccadilly (1)</StartTariffZoneRef>
+              <EndTariffZoneRef version="1.0" ref="frst:NoE@York@Fawcett_St@2">Fawcett St (2)</EndTariffZoneRef>
+            </DistanceMatrixElement>
+            <DistanceMatrixElement id="frst:York@26@1+3" version="1.0">
+              <StartTariffZoneRef version="1.0" ref="frst:NoE@York@Piccadilly@1">Piccadilly (1)</StartTariffZoneRef>
+              <EndTariffZoneRef version="1.0" ref="frst:NoE@York@Alma_Terrace@3">Alma Terrace (3)</EndTariffZoneRef>
+            </DistanceMatrixElement>
+            <DistanceMatrixElement id="frst:York@26@1+4" version="1.0">
+              <StartTariffZoneRef version="1.0" ref="frst:NoE@York@Piccadilly@1">Piccadilly (1)</StartTariffZoneRef>
+              <EndTariffZoneRef version="1.0" ref="frst:NoE@York@Broadway@4">Broadway (4)</EndTariffZoneRef>
+            </DistanceMatrixElement>
+            <DistanceMatrixElement id="frst:York@26@1+5" version="1.0">
+              <StartTariffZoneRef version="1.0" ref="frst:NoE@York@Piccadilly@1">Piccadilly (1)</StartTariffZoneRef>
+              <EndTariffZoneRef version="1.0" ref="frst:NoE@York@Fulford_Church@5">Fulford Church (5)</EndTariffZoneRef>
+            </DistanceMatrixElement>
+            <DistanceMatrixElement id="frst:York@26@1+6" version="1.0">
+              <StartTariffZoneRef version="1.0" ref="frst:NoE@York@Piccadilly@1">Piccadilly (1)</StartTariffZoneRef>
+              <EndTariffZoneRef version="1.0" ref="frst:NoE@York@Fordlands_Rd@6">Fordlands Rd (6)</EndTariffZoneRef>
+            </DistanceMatrixElement>
+            <DistanceMatrixElement id="frst:York@26@2+3" version="1.0">
+              <StartTariffZoneRef version="1.0" ref="frst:NoE@York@Fawcett_St@2">Fawcett St (2)</StartTariffZoneRef>
+              <EndTariffZoneRef version="1.0" ref="frst:NoE@York@Alma_Terrace@3">Alma Terrace (3)</EndTariffZoneRef>
+            </DistanceMatrixElement>
+            <DistanceMatrixElement id="frst:York@26@2+4" version="1.0">
+              <StartTariffZoneRef version="1.0" ref="frst:NoE@York@Fawcett_St@2">Fawcett St (2)</StartTariffZoneRef>
+              <EndTariffZoneRef version="1.0" ref="frst:NoE@York@Broadway@4">Broadway (4)</EndTariffZoneRef>
+            </DistanceMatrixElement>
+            <DistanceMatrixElement id="frst:York@26@2+5" version="1.0">
+              <StartTariffZoneRef version="1.0" ref="frst:NoE@York@Fawcett_St@2">Fawcett St (2)</StartTariffZoneRef>
+              <EndTariffZoneRef version="1.0" ref="frst:NoE@York@Fulford_Church@5">Fulford Church (5)</EndTariffZoneRef>
+            </DistanceMatrixElement>
+            <DistanceMatrixElement id="frst:York@26@2+6" version="1.0">
+              <StartTariffZoneRef version="1.0" ref="frst:NoE@York@Fawcett_St@2">Fawcett St (2)</StartTariffZoneRef>
+              <EndTariffZoneRef version="1.0" ref="frst:NoE@York@Fordlands_Rd@6">Fordlands Rd (6)</EndTariffZoneRef>
+            </DistanceMatrixElement>
+            <DistanceMatrixElement id="frst:York@26@3+4" version="1.0">
+              <StartTariffZoneRef version="1.0" ref="frst:NoE@York@Alma_Terrace@3">Alma Terrace (3)</StartTariffZoneRef>
+              <EndTariffZoneRef version="1.0" ref="frst:NoE@York@Broadway@4">Broadway (4)</EndTariffZoneRef>
+            </DistanceMatrixElement>
+            <DistanceMatrixElement id="frst:York@26@3+5" version="1.0">
+              <StartTariffZoneRef version="1.0" ref="frst:NoE@York@Alma_Terrace@3">Alma Terrace (3)</StartTariffZoneRef>
+              <EndTariffZoneRef version="1.0" ref="frst:NoE@York@Fulford_Church@5">Fulford Church (5)</EndTariffZoneRef>
+            </DistanceMatrixElement>
+            <DistanceMatrixElement id="frst:York@26@3+6" version="1.0">
+              <StartTariffZoneRef version="1.0" ref="frst:NoE@York@Alma_Terrace@3">Alma Terrace (3)</StartTariffZoneRef>
+              <EndTariffZoneRef version="1.0" ref="frst:NoE@York@Fordlands_Rd@6">Fordlands Rd (6)</EndTariffZoneRef>
+            </DistanceMatrixElement>
+            <DistanceMatrixElement id="frst:York@26@4+5" version="1.0">
+              <StartTariffZoneRef version="1.0" ref="frst:NoE@York@Broadway@4">Broadway (4)</StartTariffZoneRef>
+              <EndTariffZoneRef version="1.0" ref="frst:NoE@York@Fulford_Church@5">Fulford Church (5)</EndTariffZoneRef>
+            </DistanceMatrixElement>
+            <DistanceMatrixElement id="frst:York@26@4+6" version="1.0">
+              <StartTariffZoneRef version="1.0" ref="frst:NoE@York@Broadway@4">Broadway (4)</StartTariffZoneRef>
+              <EndTariffZoneRef version="1.0" ref="frst:NoE@York@Fordlands_Rd@6">Fordlands Rd (6)</EndTariffZoneRef>
+            </DistanceMatrixElement>
+            <DistanceMatrixElement id="frst:York@26@5+6" version="1.0">
+              <StartTariffZoneRef version="1.0" ref="frst:NoE@York@Fulford_Church@5">Fulford Church (5)</StartTariffZoneRef>
+              <EndTariffZoneRef version="1.0" ref="frst:NoE@York@Fordlands_Rd@6">Fordlands Rd (6)</EndTariffZoneRef>
+            </DistanceMatrixElement>
+          </distanceMatrixElements>
+        </FareFrame>
+        <FareFrame id="epd:UK:FYOR_NoE:FareFrame_UK_PI_FARE_PRODUCT:Trip@York@26:frst" version="1.0">
+          <Name>First York Zone to Zone Fares - products</Name>
+          <Description>This is an example showing how one might encode the product part of the First York fare table in NeTEx.</Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRODUCT:FXCP"/>
+          <prerequisites>
+            <ResourceFrameRef version="1.0" ref="epd:UK:FYOR_NoE:ResourceFrame_UK_PI_COMMON:FYOR_NoE:frst">Uses Operator</ResourceFrameRef>
+            <FareFrameRef version="1.0" ref="epd:UK:FYOR_NoE:FareFrame_UK_PI_FARE_NETWORK:Trip@York@26:frst"/>
+          </prerequisites>
+          <tariffs>
+            <Tariff id="frst:Tariff@NoE_Z2Z@Trip" version="1.0">
+              <validityConditions>
+                <ValidBetween>
+                  <FromDate>2016-02-01T00:00:00Z</FromDate>
+                  <ToDate>2018-10-01T00:00:00Z</ToDate>
+                </ValidBetween>
+              </validityConditions>
+              <Name>York Line 26  - Tariff</Name>
+              <Description>NoE tariff for unit section fare</Description>
+              <documentLinks>
+                <InfoLink typeOfInfoLink="other">https://www.firstgroup.com/york/tickets/ticket-prices</InfoLink>
+              </documentLinks>
+              <OperatorRef version="1.0" ref="noc:FYOR">First York nocn:136365</OperatorRef>
+              <TypeOfTariffRef version="fxc:v1.0" ref="fxc:zone_to_zone"/>
+              <TariffBasis>zone</TariffBasis>
+              <fareStructureElements>
+                <FareStructureElement id="frst:Tariff@NoE_Z2Z@Trip@access_modes" version="1.0">
+                  <Name>Available modes</Name>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:access"/>
+                  <GenericParameterAssignment id="frst:Tariff@NoE_Z2Z@Trip@access_modes" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
+                    <ValidityParameterGroupingType>OR</ValidityParameterGroupingType>
+                    <validityParameters>
+                      <VehicleModes>bus</VehicleModes>
+                    </validityParameters>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="frst:Tariff@NoE_Z2Z@Trip@access_lines" version="1.0">
+                  <Name>Available lines</Name>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:access"/>
+                  <GenericParameterAssignment id="frst:Tariff@NoE_Z2Z@Trip@access_lines" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
+                    <GroupOfDistanceMatrixElementsRef version="1" ref="frst:York@26"/>
+                    <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
+                    <validityParameters>
+                      <LineRef version="1.0" ref="frst:NoE@York@26"/>
+                    </validityParameters>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="frst:Tariff@NoE_Z2Z@Trip@eligibility" version="1.0">
+                  <Name>eligible user types</Name>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:eligibility"/>
+                  <GenericParameterAssignment id="frst:Tariff@NoE_Z2Z@eligibility" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:eligible"/>
+                    <LimitationGroupingType>XOR</LimitationGroupingType>
+                    <limitations>
+                      <UserProfileRef version="1.0" ref="frst:adult"/>
+                      <UserProfileRef version="1.0" ref="frst:young_person"/>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+              </fareStructureElements>
+              <groupsOfDistanceMatrixElements>
+                <GroupOfDistanceMatrixElements id="frst:York@26" version="1">
+                  <members>
+                    <DistanceMatrixElementRef version="1.0" ref="frst:York@26@1+2">Piccadilly (1)  to  Fawcett St (2)</DistanceMatrixElementRef>
+                    <DistanceMatrixElementRef version="1.0" ref="frst:York@26@1+3">Piccadilly (1)  to  Alma Terrace (3)</DistanceMatrixElementRef>
+                    <DistanceMatrixElementRef version="1.0" ref="frst:York@26@1+4">Piccadilly (1)  to  Broadway (4)</DistanceMatrixElementRef>
+                    <DistanceMatrixElementRef version="1.0" ref="frst:York@26@1+5">Piccadilly (1)  to  Fulford Church (5)</DistanceMatrixElementRef>
+                    <DistanceMatrixElementRef version="1.0" ref="frst:York@26@1+6">Piccadilly (1)  to  Fordlands Rd (6)</DistanceMatrixElementRef>
+                    <DistanceMatrixElementRef version="1.0" ref="frst:York@26@2+3"> Fawcett St (2)  to  Alma Terrace (3)</DistanceMatrixElementRef>
+                    <DistanceMatrixElementRef version="1.0" ref="frst:York@26@2+4">Fawcett St (2)  to  Broadway (4)</DistanceMatrixElementRef>
+                    <DistanceMatrixElementRef version="1.0" ref="frst:York@26@2+5">Fawcett St (2)  to  Fulford Church (5)</DistanceMatrixElementRef>
+                    <DistanceMatrixElementRef version="1.0" ref="frst:York@26@2+6">Fawcett St (2)  to  Fordlands Rd (6)</DistanceMatrixElementRef>
+                    <DistanceMatrixElementRef version="1.0" ref="frst:York@26@3+4">Alma Terrace (3)  to  Broadway (4)</DistanceMatrixElementRef>
+                    <DistanceMatrixElementRef version="1.0" ref="frst:York@26@3+5">Alma Terrace (3)  to  Fulford Church (5)</DistanceMatrixElementRef>
+                    <DistanceMatrixElementRef version="1.0" ref="frst:York@26@3+6">Alma Terrace (3)  to  Fordlands Rd (6)</DistanceMatrixElementRef>
+                    <DistanceMatrixElementRef version="1.0" ref="frst:York@26@4+5">Broadway (4)  to  Fulford Church (5)</DistanceMatrixElementRef>
+                    <DistanceMatrixElementRef version="1.0" ref="frst:York@26@4+6">Broadway (4)  to  Fordlands Rd (6)</DistanceMatrixElementRef>
+                    <DistanceMatrixElementRef version="1.0" ref="frst:York@26@5+6">Fulford Church (5)  to  Fordlands Rd (6)</DistanceMatrixElementRef>
+                  </members>
+                </GroupOfDistanceMatrixElements>
+              </groupsOfDistanceMatrixElements>
+              <fareTables>
+                <FareTableRef version="1.0" ref="frst:NoE_Z2Z@Trip@26"/>
+              </fareTables>
+            </Tariff>
+          </tariffs>
+          <fareProducts>
+            <PreassignedFareProduct id="frst:NoE_Z2Z@Trip" version="1.0">
+              <Name>York Distance based (section fare) trip</Name>
+              <ChargingMomentRef version="fxc:v1.0" ref="fxc:prepayment"/>
+              <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@trip@single"/>
+              <OperatorRef version="1.0" ref="noc:FYOR">First York nocn:136365</OperatorRef>
+              <ConditionSummary>
+                <TariffBasis>unitSection</TariffBasis>
+                <IsPersonal>true</IsPersonal>
+                <IsRefundable>true</IsRefundable>
+                <HasDiscountedFares>true</HasDiscountedFares>
+              </ConditionSummary>
+              <validableElements>
+                <ValidableElement id="frst:NoE_Z2Z@Trip@travel" version="1.0">
+                  <Name>Unlimited rides available for specifed periods</Name>
+                  <fareStructureElements>
+                    <FareStructureElementRef version="1.0" ref="frst:Tariff@NoE_Z2Z@Trip@access_modes"/>
+                    <FareStructureElementRef version="1.0" ref="frst:Tariff@NoE_Z2Z@Trip@access_lines"/>
+                    <FareStructureElementRef version="1.0" ref="frst:Tariff@NoE_Z2Z@Trip@eligibility"/>
+                  </fareStructureElements>
+                  <validityParameterAssignments>
+                    <GenericParameterAssignment id="frst:NoE_Z2Z@Trip@travel@conditions" version="1.0" order="1">
+                      <Name>Non transferable, single use</Name>
+                      <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:condition_of_use"/>
+                      <LimitationGroupingType>AND</LimitationGroupingType>
+                      <limitations>
+                        <Transferability id="frst:NoE_Z2Z@Trip@travel@condition@transferability" version="1.0">
+                          <CanTransfer>false</CanTransfer>
+                        </Transferability>
+                        <RoundTrip id="frst:NoE_Z2Z@Trip@travel@condition@direction" version="1.0">
+                          <Name>Single Trip</Name>
+                          <TripType>single</TripType>
+                        </RoundTrip>
+                        <FrequencyOfUse id="frst:NoE_Z2Z@Trip@travel@condition@frequency" version="1.0">
+                          <Name>One trip no transfers</Name>
+                          <FrequencyOfUseType>single</FrequencyOfUseType>
+                        </FrequencyOfUse>
+                        <Interchanging id="frst:NoE_Z2Z@Trip@travel@condition@interchange" version="1.0">
+                          <CanInterchange>false</CanInterchange>
+                        </Interchanging>
+                      </limitations>
+                    </GenericParameterAssignment>
+                  </validityParameterAssignments>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="frst:NoE_Z2Z@Trip" version="1.0" order="1">
+                  <ValidableElementRef version="1.0" ref="frst:NoE_Z2Z@Trip@travel"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+              <ProductType>singleTrip</ProductType>
+            </PreassignedFareProduct>
+          </fareProducts>
+          <salesOfferPackages>
+            <SalesOfferPackage id="frst:NoE_Z2Z@Trip-SOP@p-ticket" version="1.0">
+              <BrandingRef version="1.0" ref="frst:FYOR@brand"/>
+              <Name>First York Trip Fare - p-ticket</Name>
+              <Description>Single trip on section fare</Description>
+              <TypeOfSalesOfferPackageRef version="fxc:v1.0" ref="fxc:standard_product@operator"/>
+              <ConditionSummary>
+                <IsPersonal>false</IsPersonal>
+                <CanBreakJourney>false</CanBreakJourney>
+              </ConditionSummary>
+              <distributionAssignments>
+                <DistributionAssignment id="frst:NoE_Z2Z@Trip-SOP@p-ticket" version="1.0" order="1">
+                  <Name>Onboard</Name>
+                  <Description>Pay for ticket onboard</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:on_board"/>
+                  <PaymentMethods>contactlessPaymentCard contactlessTravelCard cash creditCard debitCard</PaymentMethods>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:collect_on_board"/>
+                </DistributionAssignment>
+              </distributionAssignments>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="frst:NoE_Z2Z@Trip-SOP@p-ticket" version="1.0" order="1">
+                  <TypeOfTravelDocumentRef version="1.0" ref="frst:paper-ticket"/>
+                  <PreassignedFareProductRef version="1.0" ref="frst:NoE_Z2Z@Trip"/>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="frst:NoE_Z2Z@Trip-SOP@m-ticket" version="1.0">
+              <BrandingRef version="1.0" ref="frst:FYOR@brand"/>
+              <Name>First York - m-ticket</Name>
+              <ConditionSummary>
+                <IsPersonal>true</IsPersonal>
+                <CanBreakJourney>false</CanBreakJourney>
+              </ConditionSummary>
+              <distributionAssignments>
+                <DistributionAssignment id="frst:NoE_Z2Z@Trip-SOP@m-ticket@mobile_app" version="1.0" order="1">
+                  <Name>Mobile app</Name>
+                  <Description>Pay for ticket online with mobile app</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:online"/>
+                  <PaymentMethods>mobilePhone creditCard debitCard</PaymentMethods>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:mobile_app"/>
+                </DistributionAssignment>
+              </distributionAssignments>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="frst:NoE_Z2Z@Trip-SOP@m-ticket" version="1.0" order="1">
+                  <TypeOfTravelDocumentRef version="1.0" ref="frst:m-ticket"/>
+                  <PreassignedFareProductRef version="1.0" ref="frst:NoE_Z2Z@Trip"/>
+                  <validityParameterAssignments>
+                    <GenericParameterAssignment id="frst:NoE_Z2Z@Trip-SOP@m-ticket@conditions@Transferability " version="1.0" order="1">
+                      <Name>Transferable, to child</Name>
+                      <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:condition_of_use"/>
+                      <limitations>
+                        <Transferability id="frst:NoE_Z2Z@Trip-SOP@m-ticket@conditions@Transferability" version="1.0">
+                          <Name>Child tickets</Name>
+                          <Description>Customers can send tickets to a child or young person by using the sharing feature on child and young person tickets. As it stands, this function is only available for child tickets - adult tickets cannot be shared. The instructions below tell you all you need to know about sharing a ticket once it has been purchased:</Description>
+                          <CanTransfer>true</CanTransfer>
+                          <MaximumNumberOfNamedTransferees>1</MaximumNumberOfNamedTransferees>
+                        </Transferability>
+                      </limitations>
+                    </GenericParameterAssignment>
+                  </validityParameterAssignments>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+          </salesOfferPackages>
+        </FareFrame>
+        <FareFrame id="epd:UK:FYOR_NoE:FareFrame_UK_PI_FARE_PRICE:Trip@York@26:frst" version="1.0">
+          <Name>First York section ("Distance Based") Trip Fare - Prices</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRICE:FXCP"/>
+          <prerequisites>
+            <FareFrameRef version="1.0" ref="epd:UK:FYOR_NoE:FareFrame_UK_PI_FARE_PRODUCT:Trip@York@26:frst"/>
+          </prerequisites>
+          <fareTables>
+            <FareTable id="frst:NoE_Z2Z@Trip@26" version="1.0">
+              <Name>First York Z2Z Trip Fare for Line 26</Name>
+              <pricesFor>
+                <PreassignedFareProductRef version="1.0" ref="frst:NoE_Z2Z@Trip"/>
+                <SalesOfferPackageRef version="1.0" ref="frst:NoE_Z2Z@Trip-SOP@p-ticket"/>
+                <SalesOfferPackageRef version="1.0" ref="frst:NoE_Z2Z@Trip-SOP@m-ticket"/>
+              </pricesFor>
+              <OperatorRef version="1.0" ref="noc:FYOR">First York nocn:136365</OperatorRef>
+              <includes>
+                <FareTable id="frst:NoE_Z2Z@Trip@York@26@Adult" version="1.0">
+                  <Name>Adult Line 26 prices</Name>
+                  <limitations>
+                    <UserProfileRef version="1.0" ref="frst:adult"/>
+                  </limitations>
+                  <cells>
+                    <DistanceMatrixElementPrice id="frst:York26@1+2@adult" version="1.0">
+                      <Amount>100</Amount>
+                      <DistanceMatrixElementRef version="1.0" ref="frst:York@26@1+2">Piccadilly (1) to Fawcett St (2)</DistanceMatrixElementRef>
+                    </DistanceMatrixElementPrice>
+                    <DistanceMatrixElementPrice id="frst:York26@1+3@adult" version="1.0">
+                      <Amount>100</Amount>
+                      <DistanceMatrixElementRef version="1.0" ref="frst:York@26@1+3">Piccadilly (1) to Alma Terrace (3)</DistanceMatrixElementRef>
+                    </DistanceMatrixElementPrice>
+                    <DistanceMatrixElementPrice id="frst:York26@1+4@adult" version="1.0">
+                      <Amount>180</Amount>
+                      <DistanceMatrixElementRef version="1.0" ref="frst:York@26@1+4">Piccadilly (1) to Broadway (4)</DistanceMatrixElementRef>
+                    </DistanceMatrixElementPrice>
+                    <DistanceMatrixElementPrice id="frst:York26@1+5@adult" version="1.0">
+                      <Amount>180</Amount>
+                      <DistanceMatrixElementRef version="1.0" ref="frst:York@26@1+5">Piccadilly (1) to Fulford Church (5)</DistanceMatrixElementRef>
+                    </DistanceMatrixElementPrice>
+                    <DistanceMatrixElementPrice id="frst:York26@1+6@adult" version="1.0">
+                      <Amount>180</Amount>
+                      <DistanceMatrixElementRef version="1.0" ref="frst:York@26@1+6">Piccadilly (1) to Fordlands Rd (6)</DistanceMatrixElementRef>
+                    </DistanceMatrixElementPrice>
+                    <DistanceMatrixElementPrice id="frst:York26@2+3@adult" version="1.0">
+                      <Amount>100</Amount>
+                      <DistanceMatrixElementRef version="1.0" ref="frst:York@26@2+3">Fawcett St (2) to Alma Terrace (3)</DistanceMatrixElementRef>
+                    </DistanceMatrixElementPrice>
+                    <DistanceMatrixElementPrice id="frst:York26@2+4@adult" version="1.0">
+                      <Amount>100</Amount>
+                      <DistanceMatrixElementRef version="1.0" ref="frst:York@26@2+4">Fawcett St (2) to Broadway (4)</DistanceMatrixElementRef>
+                    </DistanceMatrixElementPrice>
+                    <DistanceMatrixElementPrice id="frst:York26@2+5@adult" version="1.0">
+                      <Amount>100</Amount>
+                      <DistanceMatrixElementRef version="1.0" ref="frst:York@26@2+5">Fawcett St (2) to Fulford Church (5)</DistanceMatrixElementRef>
+                    </DistanceMatrixElementPrice>
+                    <DistanceMatrixElementPrice id="frst:York26@2+6@adult" version="1.0">
+                      <Amount>180</Amount>
+                      <DistanceMatrixElementRef version="1.0" ref="frst:York@26@2+6">Fawcett St (2) to Fordlands Rd (6)</DistanceMatrixElementRef>
+                    </DistanceMatrixElementPrice>
+                    <DistanceMatrixElementPrice id="frst:York26@3+4@adult" version="1.0">
+                      <Amount>100</Amount>
+                      <DistanceMatrixElementRef version="1.0" ref="frst:York@26@3+4">Alma Terrace (3) to Broadway (4)</DistanceMatrixElementRef>
+                    </DistanceMatrixElementPrice>
+                    <DistanceMatrixElementPrice id="frst:York26@3+5@adult" version="1.0">
+                      <Amount>100</Amount>
+                      <DistanceMatrixElementRef version="1.0" ref="frst:York@26@3+5">Alma Terrace (3) to Fulford Church (5)</DistanceMatrixElementRef>
+                    </DistanceMatrixElementPrice>
+                    <DistanceMatrixElementPrice id="frst:York26@3+6@adult" version="1.0">
+                      <Amount>100</Amount>
+                      <DistanceMatrixElementRef version="1.0" ref="frst:York@26@3+6">Alma Terrace (3) to Fordlands Rd (6)</DistanceMatrixElementRef>
+                    </DistanceMatrixElementPrice>
+                    <DistanceMatrixElementPrice id="frst:York26@4+5@adult" version="1.0">
+                      <Amount>100</Amount>
+                      <DistanceMatrixElementRef version="1.0" ref="frst:York@26@4+5">Broadway (4) to Fulford Church (5)</DistanceMatrixElementRef>
+                    </DistanceMatrixElementPrice>
+                    <DistanceMatrixElementPrice id="frst:York26@4+6@adult" version="1.0">
+                      <Amount>100</Amount>
+                      <DistanceMatrixElementRef version="1.0" ref="frst:York@26@4+6">Broadway (4) to Fordlands Rd (6)</DistanceMatrixElementRef>
+                    </DistanceMatrixElementPrice>
+                    <DistanceMatrixElementPrice id="frst:York26@5+6@adult" version="1.0">
+                      <Amount>100</Amount>
+                      <DistanceMatrixElementRef version="1.0" ref="frst:York@26@5+6">Fulford Church (5) to Fordlands Rd (6)</DistanceMatrixElementRef>
+                    </DistanceMatrixElementPrice>
+                  </cells>
+                </FareTable>
+              </includes>
+            </FareTable>
+          </fareTables>
+        </FareFrame>
+        <ServiceFrame id="epd:UK:FYOR_NoE:ServiceFrame_UK_PI_NETWORK:York@26:frst" version="1.0">
+          <Name>First - Network Elements for BYork line 2</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP"/>
+          <prerequisites>
+            <ResourceFrameRef version="1.0" ref="epd:UK:FYOR_NoE:ResourceFrame_UK_PI_COMMON:FYOR_NoE:frst">Uses Operator</ResourceFrameRef>
+          </prerequisites>
+          <directions>
+            <Direction id="frst:NoE@York@from_centre" version="1.0">
+              <Name>From CIty Centre</Name>
+            </Direction>
+            <Direction id="frst:NoE@York@towards_centre" version="1.0">
+              <Name>Towards CIty Centre</Name>
+            </Direction>
+          </directions>
+          <lines>
+            <Line id="frst:NoE@York@26" version="1.0">
+              <Name>Line 26</Name>
+              <Description>(York - Fulford)</Description>
+              <PublicCode>26</PublicCode>
+              <OperatorRef version="1.0" ref="noc:FYOR">First York nocn:136365</OperatorRef>
+              <LineType>local</LineType>
+            </Line>
+          </lines>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="naptanStop:3290YYA01672" version="any">
+              <Name>Piccadilly</Name>
+              <Location srsName="UKOS">
+                <gml:pos>460516.0 451696.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA00217" version="any">
+              <Name>Dixon Lane</Name>
+              <Location srsName="UKOS">
+                <gml:pos>460681.0 451432.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA00174" version="any">
+              <Name>The Barbican</Name>
+              <Location srsName="UKOS">
+                <gml:pos>460785.0 451203.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA00180" version="any">
+              <Name>Howard Street</Name>
+              <Location srsName="UKOS">
+                <gml:pos>460862.0 450755.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA00178" version="any">
+              <Name>Alma Terrace</Name>
+              <Location srsName="UKOS">
+                <gml:pos>460884.0 450536.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA00240" version="any">
+              <Name>Imphal Barracks</Name>
+              <Location srsName="UKOS">
+                <gml:pos>460883.0 450110.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA00251" version="any">
+              <Name>Anson Drive</Name>
+              <Location srsName="UKOS">
+                <gml:pos>460944.0 449814.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA00730" version="any">
+              <Name>Broadway Shops</Name>
+              <Location srsName="UKOS">
+                <gml:pos>461194.0 449849.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA00731" version="any">
+              <Name>Smith Close</Name>
+              <Location srsName="UKOS">
+                <gml:pos>461588.0 449812.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA00732" version="any">
+              <Name>Mitchel's Lane</Name>
+              <Location srsName="UKOS">
+                <gml:pos>461776.0 449827.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA00733" version="any">
+              <Name>Stirling Grove</Name>
+              <Location srsName="UKOS">
+                <gml:pos>461640.0 449635.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA01051" version="any">
+              <Name>Grants Avenue</Name>
+              <Location srsName="UKOS">
+                <gml:pos>461366.0 449505.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA00734" version="any">
+              <Name>St Oswald's Primary School</Name>
+              <Location srsName="UKOS">
+                <gml:pos>461138.0 449476.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA00253" version="any">
+              <Name>Main Street</Name>
+              <Location srsName="UKOS">
+                <gml:pos>461031.0 449250.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA01680" version="any">
+              <Name>Bay Horse</Name>
+              <Location srsName="UKOS">
+                <gml:pos>461091.0 449018.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA00256" version="any">
+              <Name>Germany Beck</Name>
+              <Location srsName="UKOS">
+                <gml:pos>461193.0 448772.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA01046" version="any">
+              <Name>Cemetery</Name>
+              <Location srsName="UKOS">
+                <gml:pos>461267.0 448653.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA00259" version="any">
+              <Name>Fordlands Road</Name>
+              <Location srsName="UKOS">
+                <gml:pos>461363.0 448560.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptanStop:3290YYA00258" version="any">
+              <Name>Fulford Crossfield Crescent</Name>
+              <Location srsName="UKOS">
+                <gml:pos>461458.0 448466.0</gml:pos>
+              </Location>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+        </ServiceFrame>
+        <FareFrame id="epd:UK:FYOR_NoE:FareFrame_UK_PI_FARE_COMMON:FYOR_NoE:frst" version="1.0">
+          <Name>First York common parameters</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_COMMON:FXCP"/>
+          <prerequisites>
+            <FareFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:FareFrame_UK_PI_METADATA:FareXChange:fxc">for types of concession</FareFrameRef>
+          </prerequisites>
+          <usageParameters>
+            <UserProfile id="frst:adult" version="1.0">
+              <Name>Adult</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:none"/>
+              <DiscountBasis>none</DiscountBasis>
+            </UserProfile>
+            <UserProfile id="frst:young_person" version="1.0">
+              <Name>Young person</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:child"/>
+              <MinimumAge>5</MinimumAge>
+              <MaximumAge>16</MaximumAge>
+              <DiscountBasis>discount</DiscountBasis>
+            </UserProfile>
+          </usageParameters>
+        </FareFrame>
+        <ResourceFrame id="epd:UK:FYOR_NoE:ResourceFrame_UK_PI_COMMON:FYOR_NoE:frst" dataSourceRef="frst:first_NoE" version="1.0" responsibilitySetRef="frst:network_data">
+          <Name>Operator specific common resources</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_COMMON:FXCP"/>
+          <codespaces>
+            <Codespace id="frst_data">
+              <Xmlns>mb</Xmlns>
+              <XmlnsUrl>http://www.firstgroup.com/</XmlnsUrl>
+              <Description>Firstgroup data</Description>
+            </Codespace>
+          </codespaces>
+          <dataSources>
+            <DataSource id="frst:first_NoE" version="1.0">
+              <Email>feedback@firstgroup.com</Email>
+            </DataSource>
+            <DataSource id="fxc:common" version="fxc:v1.0"/>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="frst:tariffs" version="1.0">
+              <Name>Tariffs</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="frst:tariff_data@creates" version="1.0">
+                  <DataRoleType>creates</DataRoleType>
+                  <StakeholderRoleType>fareManagement</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="1.0" ref="noc:FYOR"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="frst:network_data" version="1.0">
+              <Name>Network data</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="frst:network_data@creates" version="1.0">
+                  <DataRoleType>creates</DataRoleType>
+                  <StakeholderRoleType>planning</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="1.0" ref="noc:FYOR"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="frst:Branding" version="1.0" classOfValues="Branding">
+              <Name>Operator Branding</Name>
+              <values>
+                <Branding id="frst:FYOR@brand" version="1.0">
+                  <Name>First</Name>
+                  <Url>https://www.firstgroup.com/sites/all/themes/custom/fg2015/assets/img/branding/first-bus-logo.svg</Url>
+                </Branding>
+              </values>
+            </ValueSet>
+            <ValueSet nameOfClass="TypeOfTravelDocument" id="frst:TypeOfTravelDocument" version="1.0">
+              <values>
+                <TypeOfTravelDocument id="frst:paper-ticket" version="1.0">
+                  <Name>Bought on the bus with Cash</Name>
+                  <Description>Paper ticket</Description>
+                  <Url>https://www.firstgroup.com/buy-ticket/contactless-payments</Url>
+                  <IsSmartCard>false</IsSmartCard>
+                  <MediaType>paperTicket</MediaType>
+                </TypeOfTravelDocument>
+                <TypeOfTravelDocument id="frst:m-ticket" version="1.0">
+                  <Name>Stored on your mobile phone as m-tickets</Name>
+                  <Url>https://www.firstgroup.com/buy-ticket/mtickets-faqs</Url>
+                  <IsSmartCard>false</IsSmartCard>
+                  <MediaType>mobileApp</MediaType>
+                </TypeOfTravelDocument>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <Operator id="noc:FYOR" version="1.0">
+              <privateCodes>
+                <PrivateCode type="nocn">nocn:136365</PrivateCode>
+              </privateCodes>
+              <PublicCode>FYOR</PublicCode>
+              <Name>First York Limited</Name>
+              <ShortName>First</ShortName>
+              <TradingName>First York</TradingName>
+              <ContactDetails>
+                <Phone>0345 646 0707</Phone>
+              </ContactDetails>
+              <OrganisationType>operator</OrganisationType>
+              <Address>
+                <BuildingName> Princes Exchange </BuildingName>
+                <Street>2 Princes Square</Street>
+                <Town>Leeds</Town>
+                <PostCode>LS1 4HY</PostCode>
+              </Address>
+              <PrimaryMode>bus</PrimaryMode>
+            </Operator>
+          </organisations>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP" dataSourceRef="fxc:common" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+      <ValidBetween>
+        <FromDate>2015-02-01T00:00:00</FromDate>
+        <ToDate>2020-12-31T12:00:00</ToDate>
+      </ValidBetween>
+      <Name>UK Bus Profile common resources</Name>
+      <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP"/>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="fxc_metadata"/>
+        <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+        <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA_FRAMES:FXCP:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>UK FXCP  Fare profile Frame types and codepaces</Name>
+          <codespaces>
+            <Codespace id="fxc_metadata">
+              <Xmlns>fxc</Xmlns>
+              <XmlnsUrl>netex.org.uk/fxc</XmlnsUrl>
+              <Description>UK FareXChange Profile metadata</Description>
+            </Codespace>
+            <Codespace id="epd_data">
+              <Xmlns>epd</Xmlns>
+              <XmlnsUrl>http://fnetex-cen.eu/epd</XmlnsUrl>
+              <Description>European Passenger Information profile data -use for UK frame names</Description>
+            </Codespace>
+          </codespaces>
+          <dataSources>
+            <DataSource id="fxc:dft" version="fxc:v1.0">
+              <Email>standards@netex.org.uk</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="fxc:FXC_metadata" version="fxc:v1.0">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="fxc:FXC_metadata:DfT" version="fxc:v1.0">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                  <ResponsibleOrganisationRef ref="nptg:DfT" versionRef="nptg:v2.1"/>
+                  <ResponsibleAreaRef ref="nptgUkRegion:GB" versionRef="nptg:v2.1"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="fxc:Types_of_Specific_Frame_Basic" version="fxc:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of FXC Specific  Frame Basic </Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_COMMON:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP  common Local resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_CALENDAR:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP  Service calendar</Name>
+                  <FrameClassRef nameOfClass="ServiceCalendarFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Stops: NapTAN Stop Place  and NPTG Locations Frame</Name>
+                  <FrameClassRef nameOfClass="SiteFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_TIMETABLE:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Tietable: N</Name>
+                  <FrameClassRef nameOfClass="TimetableFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile common resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Offer_Frame_Basic" version="fxc::v2.4" classOfValues="TypeOfFrame">
+              <Name>Types of UK Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP composite used to group other UKmetadta</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Specific_Frame_for_Fares" version="fxc:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of FXC Specific  Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_COMMON:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile fare common paramaters</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_NETWORK:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile fare network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRODUCT:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Fare Porducts Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRICE:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Fare Prices Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Offer_Frame_for_Fares" version="fxc:v1.0" classOfValues="TypeOfFrame">
+              <Name>Types of UK Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container NETWORK OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Transaction_Frame" version="fxc:v1.0" classOfValues="TypeOfFrame">
+              <Name>Types of UK Trasnaction  Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_TRANSACTIONS:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile Operator sample transactions</Name>
+                  <FrameClassRef nameOfClass="SalesTransactionFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+        <FareFrame id="fxc:UK:DFT:FareFrame_UK_PI_METADATA:FareXChange:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>FXCP Values for Farexchange</Name>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="fxc_metadata"/>
+            <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+            <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+          </FrameDefaults>
+          <PricingParameterSet id="fxc:Common_Resources" version="fxc:v1.0">
+            <priceUnits>
+              <PriceUnit id="fxc:GBP" version="fxc:v1.0">
+                <privateCodes>
+                  <PrivateCode>£</PrivateCode>
+                </privateCodes>
+                <Name>Pound Sterling</Name>
+                <Precision>2</Precision>
+              </PriceUnit>
+              <PriceUnit id="fxc:EUR" version="fxc:v1.0">
+                <privateCodes>
+                  <PrivateCode>€</PrivateCode>
+                </privateCodes>
+                <Name>Euro</Name>
+                <Precision>2</Precision>
+              </PriceUnit>
+            </priceUnits>
+          </PricingParameterSet>
+          <geographicalUnits>
+            <GeographicalUnit id="fxc:mi" version="fxc:v1.0">
+              <Name>Distance Unit Miles</Name>
+            </GeographicalUnit>
+            <GeographicalUnit id="fxc:km" version="fxc:v1.0">
+              <Name>Distance Unit Kilometres</Name>
+            </GeographicalUnit>
+            <GeographicalUnit id="fxc:unit_stage" version="fxc:v1.0">
+              <Name>Distance Unit Stage</Name>
+            </GeographicalUnit>
+          </geographicalUnits>
+          <usageParameters>
+            <UserProfile id="fxc:adult" version="fxc:v1.0">
+              <Name>Adult</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:none"/>
+              <UserType>adult</UserType>
+              <DiscountBasis>none</DiscountBasis>
+              <companionProfiles>
+                <CompanionProfile id="fxc:adult@infant" version="fxc:v1.0">
+                  <UserProfileRef version="fxc:v1.0" ref="fxc:infant"/>
+                  <MinimumNumberOfPersons>0</MinimumNumberOfPersons>
+                  <MaximumNumberOfPersons>3</MaximumNumberOfPersons>
+                </CompanionProfile>
+              </companionProfiles>
+            </UserProfile>
+            <UserProfile id="fxc:child" version="fxc:v1.0">
+              <Name>Child</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:child"/>
+              <UserType>child</UserType>
+              <MinimumAge>5</MinimumAge>
+              <MaximumAge>15</MaximumAge>
+            </UserProfile>
+            <UserProfile id="fxc:infant" version="fxc:v1.0">
+              <Name>Infant</Name>
+              <Description>Up to three children under 5 years of age, accompanied by a fare paying adult or child passenger, and not occupying a seat, may travel free of charge on the Company’s services.</Description>
+              <prices>
+                <UsageParameterPrice id="fxc:infant" version="fxc:v1.0">
+                  <Amount>0</Amount>
+                </UsageParameterPrice>
+              </prices>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:infant"/>
+              <UserType>infant</UserType>
+              <MinimumAge>0</MinimumAge>
+              <MaximumAge>4</MaximumAge>
+              <DiscountBasis>free</DiscountBasis>
+              <companionProfiles>
+                <CompanionProfile id="fxc:infant@adult" version="fxc:v1.0">
+                  <UserProfileRef version="fxc:v1.0" ref="fxc:adult"/>
+                  <MinimumNumberOfPersons>1</MinimumNumberOfPersons>
+                  <MaximumNumberOfPersons>1</MaximumNumberOfPersons>
+                  <DiscountBasis>none</DiscountBasis>
+                </CompanionProfile>
+              </companionProfiles>
+            </UserProfile>
+            <UserProfile id="fxc:student" version="fxc:v1.0">
+              <Name>Student</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:student"/>
+              <UserType>student</UserType>
+              <ProofRequired>membershipCard</ProofRequired>
+              <DiscountBasis>discount</DiscountBasis>
+            </UserProfile>
+            <UserProfile id="fxc:senior" version="fxc:v1.0">
+              <Name>Senior</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:child"/>
+              <UserType>senior</UserType>
+              <MinimumAge>60</MinimumAge>
+            </UserProfile>
+          </usageParameters>
+          <distributionChannels>
+            <DistributionChannel id="fxc:online" version="fxc:v1.0">
+              <ShortName>Internet sales</ShortName>
+              <alternativeNames>
+                <AlternativeName id="fxc:online_de" version="fxc:v1.0" order="1">
+                  <Name lang="de">Internetverkauf</Name>
+                </AlternativeName>
+                <AlternativeName id="fxc:online_fr" version="fxc:v1.0" order="1">
+                  <Name lang="fr">A vendre par l'internet</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <DistributionChannelType>online</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:online_subscription" version="fxc:v1.0">
+              <ShortName>online autonatic subscription to renew</ShortName>
+              <DistributionChannelType>online</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:at_stop" version="fxc:v1.0">
+              <ShortName>In station sale by machine, counter or payg</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:self_service_ticket_machine" version="fxc:v1.0">
+              <ShortName>Automatic Ticket Machine</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:pay_as_you_go_device" version="fxc:v1.0">
+              <ShortName>Pay as you go device - eg smartcard</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:at_counter" version="fxc:v1.0">
+              <ShortName>Ticket counter sale</ShortName>
+              <alternativeNames>
+                <AlternativeName id="fxc:at_counter_de" version="fxc:v1.0" order="1">
+                  <Name lang="de">Schalter</Name>
+                </AlternativeName>
+                <AlternativeName id="fxc:at_counter_fr" version="fxc:v1.0" order="1">
+                  <Name lang="fr">A vendre par le guichet</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <DistributionChannelType>atStop</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:on_board" version="fxc:v1.0">
+              <ShortName>on_board</ShortName>
+              <DistributionChannelType>onBoard</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:call_centre" version="fxc:v1.0">
+              <ShortName>Call Centre</ShortName>
+              <DistributionChannelType>telephone</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:operator_travel_shop" version="fxc:v1.0">
+              <ShortName>Operator Travel Shop</ShortName>
+              <DistributionChannelType>telephone</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:travel_agent" version="fxc:v1.0">
+              <ShortName>Travel Agent</ShortName>
+              <DistributionChannelType>agency</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:employee_organisation" version="fxc:v1.0">
+              <ShortName>Employee Organisation</ShortName>
+              <DistributionChannelType>other</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:statutory_organisation" version="fxc:v1.0">
+              <ShortName>Statutory Organisation</ShortName>
+              <DistributionChannelType>other</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+          </distributionChannels>
+          <fulfilmentMethods>
+            <FulfilmentMethod id="fxc:collect_on_board" version="fxc:v1.0">
+              <Name>Collect on board</Name>
+              <FulfilmentMethodType>conductor</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:hand_written_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_from_machine" version="fxc:v1.0">
+              <Name>Collect from machine</Name>
+              <FulfilmentMethodType>ticketMachine</FulfilmentMethodType>
+              <RequiresBookingReference>true</RequiresBookingReference>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_at_counter" version="fxc:v1.0">
+              <Name>Collect at counter</Name>
+              <FulfilmentMethodType>ticketOffice</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:hand_written_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_from_agent" version="fxc:v1.0">
+              <Name>Travel agent issues ticket directly</Name>
+              <FulfilmentMethodType>agent</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:electronic_document"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:mobile_app" version="fxc:v1.0">
+              <Name>Mobile App</Name>
+              <FulfilmentMethodType>mobileApp</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:mobile_app_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:self_print" version="fxc:v1.0">
+              <Name>Self Print</Name>
+              <FulfilmentMethodType>selfprint</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:self_print_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:electronic_document"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:online_propagation" version="fxc:v1.0">
+              <Name>Online propagation</Name>
+              <FulfilmentMethodType>validator</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:mobile_app_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:email" version="fxc:v1.0">
+              <Name>EMAIL</Name>
+              <FulfilmentMethodType>email</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:self_print_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:post" version="fxc:v1.0">
+              <Name>Send ticket by post</Name>
+              <FulfilmentMethodType>post</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:courier" version="fxc:v1.0">
+              <Name>Send ticket by courier</Name>
+              <FulfilmentMethodType>other</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+          </fulfilmentMethods>
+          <typesOfTravelDocuments>
+            <TypeOfTravelDocument id="fxc:distribution_channel_dependent" version="fxc:v1.0">
+              <Name>Depends on channel used</Name>
+              <MediaType>other</MediaType>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:printed_ticket" version="fxc:v1.0">
+              <Name>Printed Ticket</Name>
+              <MediaType>paperTicket</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:hand_written_ticket" version="fxc:v1.0">
+              <Name>Hand written ticket</Name>
+              <MediaType>paperTicket</MediaType>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:magstripe_printed_ticket" version="fxc:v1.0">
+              <Name>Printed Ticket with magnetic Stripe</Name>
+              <MediaType>paperTicket</MediaType>
+              <MachineReadable>magneticStrip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:self_print_ticket" version="fxc:v1.0">
+              <MediaType>selfPrintPaperTicket</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:pass" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>barCode</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:mobile_app_ticket" version="fxc:v1.0">
+              <MediaType>mobileApp</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:smart_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>chip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:electronic_document" version="fxc:v1.0">
+              <MediaType>none</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:membership_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>none</MachineReadable>
+            </TypeOfTravelDocument>
+          </typesOfTravelDocuments>
+        </FareFrame>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA:FareXChange:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>FXCP - Fare profile  metadata</Name>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="fxc_metadata"/>
+            <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+            <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+            <DefaultLocale>
+              <TimeZoneOffset>0</TimeZoneOffset>
+              <TimeZone>GMT</TimeZone>
+              <SummerTimeZoneOffset>1</SummerTimeZoneOffset>
+              <SummerTimeZone>BST</SummerTimeZone>
+              <DefaultLanguage>en</DefaultLanguage>
+            </DefaultLocale>
+            <DefaultLocationSystem>WGS84</DefaultLocationSystem>
+            <DefaultSystemOfUnits>SiKilometresAndMetres</DefaultSystemOfUnits>
+            <DefaultCurrency>GBP</DefaultCurrency>
+          </FrameDefaults>
+          <typesOfValue>
+            <ValueSet id="fxc:PointsOfInterest_Classifications" version="fxc:v1.0" classOfValues="PointOfInterestClassification">
+              <Name>Types of POI</Name>
+              <values>
+                <PointOfInterestClassification id="fxc:operator_travel_shop" version="fxc:v1.0">
+                  <Name>Travel Shop</Name>
+                </PointOfInterestClassification>
+                <PointOfInterestClassification id="fxc:tourist_information_centre" version="fxc:v1.0">
+                  <Name>Tourist Information Centre</Name>
+                </PointOfInterestClassification>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareZone" version="fxc:v1.0" classOfValues="TypeOfZone">
+              <Name>Types of FARE ZONE</Name>
+              <values>
+                <TypeOfZone id="fxc:fare_zone@operator" version="fxc:v1.0">
+                  <Name>Operator defined zone</Name>
+                </TypeOfZone>
+                <TypeOfZone id="fxc:fare_zone@multi_operator" version="fxc:v1.0">
+                  <Name>MultiOperator defined zone</Name>
+                </TypeOfZone>
+                <TypeOfZone id="fxc:fare_zone@concessionary" version="fxc:v1.0">
+                  <Name>Concessionary scheme zone</Name>
+                </TypeOfZone>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_ProductCategory" version="fxc:v1.0" classOfValues="TypeOfProductCategory">
+              <Name>Types of PRODUCT CATEGORY</Name>
+              <values>
+                <TypeOfProductCategory id="fxc:urban_bus" version="fxc:v1.0">
+                  <Name>Urban Bus</Name>
+                </TypeOfProductCategory>
+                <TypeOfProductCategory id="fxc:rural_bus" version="fxc:v1.0">
+                  <Name>Rural Bus</Name>
+                </TypeOfProductCategory>
+                <TypeOfProductCategory id="fxc:park_and_ride" version="fxc:v1.0">
+                  <Name>Rural Bus</Name>
+                </TypeOfProductCategory>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:PurposesOfGrouping" version="fxc:v1.0" classOfValues="PurposeOfGrouping">
+              <Name>Purposes of Grouping</Name>
+              <values>
+                <PurposeOfGrouping id="fxc:route_exclusion" version="fxc:v1.0">
+                  <Name>Routes to be ommitted</Name>
+                </PurposeOfGrouping>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:ChargingMoments" version="fxc:v1.0" classOfValues="ChargingMoment">
+              <Name>Types of CHARGING MOMENT</Name>
+              <values>
+                <ChargingMoment id="fxc:prepayment" version="fxc:v1.0">
+                  <Name>Prepaid</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@pay_as_you_go" version="fxc:v1.0">
+                  <Name>Prepaid - pay as you go</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@bundled" version="fxc:v1.0">
+                  <Name>Prepaid - paid along with a base product</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@free" version="fxc:v1.0">
+                  <Name>Prepaid - free issue</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc::post_payment" version="fxc:v1.0">
+                  <Name>Postpaid</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc::post_payment_periodic" version="fxc:v1.0">
+                  <Name>Postpaid</Name>
+                </ChargingMoment>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@trip" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types of FARE PRODUCT - Trip</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@trip@short_hop" version="fxc:v1.0">
+                  <Name>Short hop fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@trip@single" version="fxc:v1.0">
+                  <Name>Single fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:era:standard_product@trip@time_limited" version="fxc:v1.0">
+                  <Name>Time Limited fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:special_product@trip@period_return" version="fxc:v1.0">
+                  <Name>Period return fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:era:special_produc@trip@day_return" version="fxc:v1.0">
+                  <Name>Day retirn fare</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@pass" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types of FARE PRODUCT - Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@pass@day" version="fxc:v1.0">
+                  <Name>day pass - till end of fare day</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@pass@24H" version="fxc:v1.0">
+                  <Name>24H from time of activation</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@pass@period" version="fxc:v1.0">
+                  <Name>Pass for a specifed period</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@carnet" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types Of FARE PRODUC- Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@carnet@trips" version="fxc:v1.0">
+                  <Name>Carnet of trips.</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@carnet@days" version="fxc:v1.0">
+                  <Name>Carnet of 1 day' passes.</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@discount" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types Of FARE PRODUCT - Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@discount@sales" version="fxc:v1.0">
+                  <Name>Sales discount righty</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@discount@usage" version="fxc:v1.0">
+                  <Name>Usage discount rights</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@stored_value" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types of FARE PRODUCT - Epurse</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@stored_value@epurse" version="fxc:v1.0">
+                  <Name>Epurse</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_SalesOfferPackage" version="fxc:v1.0" classOfValues="TypeOfSalesOfferPackage">
+              <Name>Types of SALES OFFER PACKAGE.</Name>
+              <values>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@all_operators" version="fxc:v1.0">
+                  <Name>Product is standard and supported by all operators</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@multi_operator" version="fxc:v1.0">
+                  <Name>Product is standrad and supported by all operators</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@operator" version="fxc:v1.0">
+                  <Name>Single operator standard product</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:special_product@operator" version="fxc:v1.0">
+                  <Name>Single operator special product</Name>
+                </TypeOfSalesOfferPackage>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Classes_of_Use" version="fxc:v1.0" classOfValues="ClassOfUse">
+              <Name>Types of CLASS OF USE.</Name>
+              <values>
+                <ClassOfUse id="fxc:first" version="fxc:v1.0">
+                  <Name>First Class</Name>
+                </ClassOfUse>
+                <ClassOfUse id="fxc:second" version="fxc:v1.0">
+                  <Name>Second Class</Name>
+                </ClassOfUse>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Projection" version="fxc:v1.0" classOfValues="TypeOfProjection">
+              <Name>Types of PROJECTION</Name>
+              <values>
+                <TypeOfProjection id="fxc:tariff_zone_border" version="fxc:v1.0">
+                  <Name>The boundary stops for a fare_zone</Name>
+                </TypeOfProjection>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareContractEntry" version="fxc:v1.0" classOfValues="TypeOfFareContractEntry">
+              <Name>Types of FARE CONTRACT ENTRY</Name>
+              <values>
+                <TypeOfFareContractEntry id="fxc:product_purchase" version="fxc:v1.0">
+                  <Name>Purchase</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:product_refund" version="fxc:v1.0">
+                  <Name>Refund</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:online_purchase" version="fxc:v1.0">
+                  <Name>Online Purchase</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:on_board_purchase" version="fxc:v1.0">
+                  <Name>Cash Purchase</Name>
+                </TypeOfFareContractEntry>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Concession" version="fxc:v1.0" classOfValues="TypeOfConcession">
+              <Name>Types of CONCESSION</Name>
+              <values>
+                <TypeOfConcession id="fxc:none" version="fxc:v1.0">
+                  <Name>Adult</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:infant" version="fxc:v1.0">
+                  <Name>Infant</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:child" version="fxc:v1.0">
+                  <Name>Child</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:youth" version="fxc:v1.0">
+                  <Name>Youth</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:school_pupil" version="fxc:v1.0">
+                  <Name>School pupil</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:student" version="fxc:v1.0">
+                  <Name>Student</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:young_adult" version="fxc:v1.0">
+                  <Name>Youth</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:senior" version="fxc:v1.0">
+                  <Name>Senior</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:registered_disabled" version="fxc:v1.0">
+                  <Name>Registered disabled</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:animal" version="fxc:v1.0">
+                  <Name>Animal</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:social" version="fxc:v1.0">
+                  <Name>Social</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:statutory" version="fxc:v1.0">
+                  <Name>Statutory</Name>
+                </TypeOfConcession>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Tariff" version="fxc:v1.0" classOfValues="TypeOfTariff">
+              <Name>Spatial Types of Tariff</Name>
+              <values>
+                <TypeOfTariff id="fxc:Distance_kilometers" version="fxc:v1.0">
+                  <Name>Kilometer Distance Kilometers</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:flat" version="fxc:v1.0">
+                  <Name>Flat</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:point_to_point" version="fxc:v1.0">
+                  <Name>Point to point</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:zone_to_zone" version="fxc:v1.0">
+                  <Name>Zone to Zone</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:zonal" version="fxc:v1.0">
+                  <Name>Zonal</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:section" version="fxc:v1.0">
+                  <Name>Section</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:banded" version="fxc:v1.0">
+                  <Name>Section</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:stored_value" version="fxc:v1.0">
+                  <Name>Stored value</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:discount" version="fxc:v1.0">
+                  <Name>Discount value</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:multitrip" version="fxc:v1.0">
+                  <Name>Multitrip carnet</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:identity_card" version="fxc:v1.0">
+                  <Name>SIdentity</Name>
+                </TypeOfTariff>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareStructureElement" version="fxc:v1.0" classOfValues="TypeOfFareStructureElement">
+              <Name>FXCP: Types of FARE STRUCTURE ELEMENT.</Name>
+              <values>
+                <TypeOfFareStructureElement id="fxc:access" version="fxc:v1.0">
+                  <Name>Access rights</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:access_when" version="fxc:v1.0">
+                  <Name>Fare demand :peak /off peak etc access rights to use or travel during some period</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:accepted_by" version="fxc:v1.0">
+                  <Name>Accepted by operator</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:eligibility" version="fxc:v1.0">
+                  <Name>Eligibility to purchase</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:groups" version="fxc:v1.0">
+                  <Name>Group tickets available</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:durations" version="fxc:v1.0">
+                  <Name>Time intervals</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:intervals" version="fxc:v1.0">
+                  <Name>Time intervals</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:prerequisites" version="fxc:v1.0">
+                  <Name>Defines required entitlements</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:entitles" version="fxc:v1.0">
+                  <Name>Gives right to other products</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:sale_conditions" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on purchase</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:travel_conditions" version="fxc:v1.0">
+                  <Name>Condition on use</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:validity" version="fxc:v1.0">
+                  <Name>Validity</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:carnet_units" version="fxc:v1.0">
+                  <Name>Specifies units for purchase</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:outlets" version="fxc:v1.0">
+                  <Name>Specifies where a purchase can be made</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:quotas" version="fxc:v1.0">
+                  <Name>Quotas</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:steps" version="fxc:v1.0">
+                  <Name>Steps in sequence</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:payment_schedules" version="fxc:v1.0">
+                  <Name>Payment Schedules</Name>
+                </TypeOfFareStructureElement>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_AccessRightAssignment" version="fxc:v1.0" classOfValues="TypeOfAccessRightAssignment">
+              <Name>Types of Access Right Assignment</Name>
+              <values>
+                <TypeOfAccessRightAssignment id="fxc:eligible" version="fxc:v1.0">
+                  <Name>Eligible for a product or discount</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access" version="fxc:v1.0">
+                  <Name>Grants access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:cannot_access" version="fxc:v1.0">
+                  <Name>Revokes access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:must_access" version="fxc:v1.0">
+                  <Name>Requires access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access_when" version="fxc:v1.0">
+                  <Name>Grants access rights to use or travel during some period</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access_if_purchased" version="fxc:v1.0">
+                  <Name>Right defines a property that may be Accessed if purchased</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_use_with_type_of_travel_document" version="fxc:v1.0">
+                  <Name>Right defines tyoe travel document condition</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:condition_of_use" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on use</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:condition_of_sale" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase" version="fxc:v1.0">
+                  <Name>Gives right to purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase_when" version="fxc:v1.0">
+                  <Name>Specifies when a purchase can be made</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase_where" version="fxc:v1.0">
+                  <Name>Specifies where a purchase can be made</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:gives_entitlement" version="fxc:v1.0">
+                  <Name>Gives right to other products</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:prerequisites" version="fxc:v1.0">
+                  <Name>Requires right to other products</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:penalties" version="fxc:v1.0">
+                  <Name>Penalties for misuuse</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_use_to_pay_for" version="fxc:v1.0">
+                  <Name>Gives ability to purchase automatically using</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:payment_schedules" version="fxc:v1.0">
+                  <Name>Specifices if subscription or single payment</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:reservation_condition" version="fxc:v1.0">
+                  <Name>Indicates need for reservation</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:distribution_channel_restriction" version="fxc:v1.0">
+                  <Name>Constrains availability for distribution by a channel</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:use_before" version="fxc:v1.0">
+                  <Name>Takes properties from group package</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:quota_applies" version="fxc:v1.0">
+                  <Name>Quota applies</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:promotion_applies" version="fxc:v1.0">
+                  <Name>Promotion applies</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:validity_chaining" version="fxc:v1.0">
+                  <Name>Quota applies</Name>
+                </TypeOfAccessRightAssignment>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <GeneralOrganisation id="fxc:DfT" version="fxc:v1.0">
+              <Name>Department for Transport</Name>
+              <ShortName>DfT</ShortName>
+              <OrganisationType>statutoryBody</OrganisationType>
+            </GeneralOrganisation>
+            <Operator id="uic:operator:1170" version="fxc:v1.0">
+              <PublicCode>ATOC</PublicCode>
+              <Name>Association of Train Operating Companies Limited</Name>
+              <ShortName>UIC</ShortName>
+              <ValidityPeriod>
+                <FromDate>2001-01-01T00:00:00Z</FromDate>
+                <ToDate>2020-01-01T00:00:00Z</ToDate>
+              </ValidityPeriod>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-UKM"/>
+            </Operator>
+            <Operator id="uicStation_Management:0070" version="fxc:v1.0">
+              <PublicCode>NR</PublicCode>
+              <Name>Network Rail Limited</Name>
+              <ShortName>Network Rail</ShortName>
+              <ValidityPeriod>
+                <FromDate>2003-09-22T00:00:00Z</FromDate>
+                <ToDate>2020-01-01T00:00:00Z</ToDate>
+              </ValidityPeriod>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-UKM"/>
+            </Operator>
+          </organisations>
+          <groupsOfEntities>
+            <Layer id="fxc:fare_network+fare_products+fare_prices" version="fxc:v1.0">
+              <Name>Fares and fare prices</Name>
+            </Layer>
+            <Layer id="fxc:fare_network" version="fxc:v1.0">
+              <Name>Fares networks</Name>
+            </Layer>
+            <Layer id="fxc:fare_products" version="fxc:v1.0">
+              <Name>Fares ad fare prices</Name>
+            </Layer>
+            <Layer id="fxc:fare_prices" version="fxc:v1.0">
+              <Name>Fares and fare prices</Name>
+            </Layer>
+          </groupsOfEntities>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

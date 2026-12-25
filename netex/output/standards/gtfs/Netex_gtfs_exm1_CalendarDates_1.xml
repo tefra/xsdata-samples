@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <Description>Example of GTFS Trip data  (CalendarDates.txt file)</Description>
+  <dataObjects>
+    <ServiceCalendarFrame id="mygtfsxm:FULLW" version="any">
+      <codespaces>
+        <Codespace id="mygtfsxm">
+          <Xmlns>mygtfsxm</Xmlns>
+          <XmlnsUrl>http://www.demoagency.com/</XmlnsUrl>
+          <Description>Demo Agency</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mygtfsxm"/>
+      </FrameDefaults>
+      <contentValidityConditions>
+        <AvailabilityCondition id="FULLW-2007-06-04" version="any">
+          <FromDate>2007-06-04T00:00:00</FromDate>
+          <ToDate>2007-06-04T23:59:59</ToDate>
+          <IsAvailable>false</IsAvailable>
+        </AvailabilityCondition>
+        <AvailabilityCondition id="FULLW-2007-06-08" version="any">
+          <FromDate>2007-06-08T00:00:00</FromDate>
+          <ToDate>2007-06-08T23:59:59</ToDate>
+          <IsAvailable>true</IsAvailable>
+        </AvailabilityCondition>
+      </contentValidityConditions>
+    </ServiceCalendarFrame>
+  </dataObjects>
+</PublicationDelivery>
+

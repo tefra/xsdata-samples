@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2016-06-28T12:00:00Z</PublicationTimestamp>
+  <ParticipantRef>NHR</ParticipantRef>
+  <dataObjects>
+    <CompositeFrame id="RUT:cf:1" version="any">
+      <frames>
+        <ServiceCalendarFrame id="RUT:ServiceCalendarFrame:1" version="any">
+          <ServiceCalendar id="RUT:ServiceCalendar" version="any">
+            <Name>Ukedager</Name>
+            <FromDate>2016-04-01</FromDate>
+            <ToDate>2016-08-31</ToDate>
+          </ServiceCalendar>
+          <dayTypes>
+            <DayType id="RUT:DayType:weekdays" version="any">
+              <Name>Ukedager</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Monday Tuesday Wednesday Thursday Friday</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="RUT:DayType:Saturday" version="any">
+              <Name>Lordag</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Saturday</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="RUT:DayType:Sunday" version="any">
+              <Name>Sondag</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Sunday</DaysOfWeek>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="RUT:DayType:SpringMarketDay" version="any">
+              <Name>Market day</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DaysOfWeek>Sunday</DaysOfWeek>
+                  <WeeksOfMonth>3 4</WeeksOfMonth>
+                  <MonthOfYear>--04</MonthOfYear>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+            <DayType id="RUT:DayType:ConstitutionDay" version="any">
+              <Name>National constitution day 17. may</Name>
+              <properties>
+                <PropertyOfDay>
+                  <DayOfYear>--05-17</DayOfYear>
+                </PropertyOfDay>
+              </properties>
+            </DayType>
+          </dayTypes>
+          <timebands>
+            <Timeband id="RUT:Timeband:TM15" version="any">
+              <StartTime>00:15:00</StartTime>
+              <EndTime>00:15:00</EndTime>
+            </Timeband>
+          </timebands>
+          <operatingDays>
+            <OperatingDay id="RUT:OperatingDay:default:1" version="any">
+              <CalendarDate>2016-05-01</CalendarDate>
+              <EarliestTime>10:10:00</EarliestTime>
+            </OperatingDay>
+            <OperatingDay id="RUT:od:default:2" version="any">
+              <CalendarDate>2016-07-07</CalendarDate>
+              <EarliestTime>11:11:00</EarliestTime>
+              <DayLength>PT5H10M</DayLength>
+            </OperatingDay>
+          </operatingDays>
+          <operatingPeriods>
+            <OperatingPeriod id="RUT:op:default" version="any">
+              <FromOperatingDayRef ref="RUT:OperatingDay:default:1"/>
+              <ToOperatingDayRef ref="RUT:od:default:2"/>
+            </OperatingPeriod>
+          </operatingPeriods>
+          <dayTypeAssignments>
+            <DayTypeAssignment id="RUT:DayTypeAssignment:date" version="any" order="1">
+              <Date>2016-05-17</Date>
+              <DayTypeRef version="any" ref="RUT:DayType:Sunday"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RUT:DayTypeAssignment:day" version="any" order="1">
+              <OperatingDayRef ref="RUT:OperatingDay:default:1"/>
+              <DayTypeRef version="any" ref="RUT:DayType:Sunday"/>
+            </DayTypeAssignment>
+            <DayTypeAssignment id="RUT:DayTypeAssignment:period" version="any" order="1">
+              <OperatingPeriodRef ref="RUT:OperatingPeriod:default"/>
+              <DayTypeRef version="any" ref="RUT:DayType:weekdays"/>
+            </DayTypeAssignment>
+          </dayTypeAssignments>
+        </ServiceCalendarFrame>
+        <ServiceFrame id="RUT:sf:1" version="any">
+          <routes>
+            <Route id="RUT:rt:default" version="any"/>
+          </routes>
+          <lines>
+            <Line id="RUT:line:default" version="any">
+              <Name>default</Name>
+              <routes>
+                <RouteRef ref="RUT:rt:default"/>
+              </routes>
+            </Line>
+          </lines>
+          <journeyPatterns>
+            <JourneyPattern id="RUT:JourneyPattern:default" version="any"/>
+          </journeyPatterns>
+        </ServiceFrame>
+        <TimetableFrame id="RUT:tf:1" version="any">
+          <vehicleJourneys>
+            <ServiceJourney id="RUT:ServiceJourney:default" version="any">
+              <dayTypes>
+                <DayTypeRef ref="RUT:DayType:weekdays"/>
+                <DayTypeRef ref="RUT:DayType:Saturday"/>
+                <DayTypeRef ref="RUT:DayType:Sunday"/>
+              </dayTypes>
+              <JourneyPatternRef ref="RUT:JourneyPattern:default"/>
+              <LineRef ref="RUT:line:default"/>
+            </ServiceJourney>
+          </vehicleJourneys>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

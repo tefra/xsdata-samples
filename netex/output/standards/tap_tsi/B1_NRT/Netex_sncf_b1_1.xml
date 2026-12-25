@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:siri="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <Description>Simple Series example</Description>
+  <dataObjects>
+    <CompositeFrame id="tap:NRT_Example" version="1">
+      <TypeOfFrameRef version="any" ref="uic:B1"/>
+      <codespaces>
+        <Codespace id="tap:tap">
+          <Xmlns>zbt</Xmlns>
+          <XmlnsUrl>http://www.era.eu/b1</XmlnsUrl>
+          <Description>TAP TSI location </Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="tap:tap"/>
+        <DefaultCurrency>EUR</DefaultCurrency>
+      </FrameDefaults>
+      <frames>
+        <FareFrame id="tap:NRT_Example@products" modification="revise" version="1.0">
+          <prerequisites>
+            <ResourceFrameRef version="1.0" ref="tap:Common_resources"/>
+          </prerequisites>
+          <fareScheduledStopPoints>
+            <FareScheduledStopPoint id="tap:213001" version="1.0">
+              <Name>Lille</Name>
+            </FareScheduledStopPoint>
+            <FareScheduledStopPoint id="tap:213002" version="1.0">
+              <Name>Valenciennes</Name>
+            </FareScheduledStopPoint>
+          </fareScheduledStopPoints>
+          <tariffs>
+            <Tariff id="tap:NRT_Standard" version="1.0">
+              <ValidBetween id="tap:Tariff01" version="1.0">
+                <FromDate>2011-01-01T00:00:00Z</FromDate>
+                <ToDate>2014-01-01T00:00:00Z</ToDate>
+              </ValidBetween>
+              <Name>Standard route based Fare table 1</Name>
+              <alternativeNames>
+                <AlternativeName id="tap:Tariff01@of" version="1.0" order="1">
+                  <Name lang="en">My Standard  Fare table    description in the Offical Language</Name>
+                </AlternativeName>
+                <AlternativeName id="tap:Tariff01@fr" version="1.0" order="2">
+                  <Name lang="fr">My  Standard Fare tabledescription in the French</Name>
+                </AlternativeName>
+                <AlternativeName id="tap:Tariff01@de" version="1.0" order="3">
+                  <Name lang="de">My Standard Fare table description in German</Name>
+                </AlternativeName>
+                <AlternativeName id="tap:Tariff01@en" version="1.0" order="4">
+                  <Name lang="de">My Standard Fare table description in English</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <OperatorRef version="any" ref="tap:0105"/>
+              <TypeOfTariffRef version="any" ref="tap:B.1.1:01"/>
+              <TariffBasis>route</TariffBasis>
+              <ReturnFareTwiceSingle>true</ReturnFareTwiceSingle>
+              <fareStructureElements>
+                <FareStructureElement id="tap:NRT_Standard@access" version="1.0">
+                  <GenericParameterAssignment id="tap:NRT_Standard@access" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef ref="ntx:can_access" versionRef="ntx:v1.0"/>
+                    <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
+                    <validityParameters>
+                      <VehicleModes>rail</VehicleModes>
+                    </validityParameters>
+                    <includes>
+                      <GenericParameterAssignment id="tap:NRT_Standard@access@series" version="1.0" order="1">
+                        <Name>Series</Name>
+                        <TypeOfAccessRightAssignmentRef ref="ntx:can_access" versionRef="ntx:v1.0"/>
+                        <ValidityParameterGroupingType>XOR</ValidityParameterGroupingType>
+                        <validityParameters>
+                          <Directions>both</Directions>
+                          <SeriesConstraintRef version="1.0" ref="tap:Lille+Valenciennes" order="1"/>
+                        </validityParameters>
+                      </GenericParameterAssignment>
+                    </includes>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="tap:NRT_Standard@eligibility" version="1.0">
+                  <Name>Eligible user types</Name>
+                  <GenericParameterAssignment id="tap:NRT_Standard@eligibility" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef ref="ntx:eligible" versionRef="ntx:v1.0"/>
+                    <LimitationGroupingType>XOR</LimitationGroupingType>
+                    <limitations>
+                      <UserProfile id="tap:adult" version="any">
+                        <Name>Adult Fare - 17 or over</Name>
+                        <TypeOfConcessionRef version="any" ref="tap:adult"/>
+                        <MinimumAge>17</MinimumAge>
+                      </UserProfile>
+                      <UserProfile id="tap:child" version="any">
+                        <Name>Child Fare</Name>
+                        <TypeOfConcessionRef version="any" ref="tap:child"/>
+                        <MaximumAge>12</MaximumAge>
+                      </UserProfile>
+                      <UserProfile id="tap:senior_profile" version="any">
+                        <Name>Senior fare over 60</Name>
+                        <TypeOfConcessionRef version="any" ref="tap:adult"/>
+                        <MinimumAge>61</MinimumAge>
+                      </UserProfile>
+                      <UserProfile id="tap:fip_profile" version="any">
+                        <Name>FIP member</Name>
+                        <TypeOfConcessionRef version="any" ref="tap:staff"/>
+                      </UserProfile>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="tap:NRT_Standard@classes_of_use" version="1.0">
+                  <Name>Available classes of use</Name>
+                  <GenericParameterAssignment id="tap:NRT_Standard@classes_of_use" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef ref="ntx:can_access" versionRef="ntx:v1.0"/>
+                    <ValidityParameterGroupingType>XOR</ValidityParameterGroupingType>
+                    <validityParameters>
+                      <ClassOfUseRef version="any" ref="tap:second"/>
+                      <ClassOfUseRef version="any" ref="tap:first"/>
+                    </validityParameters>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="tap:NRT_Standard@conditions_of_travel@single" version="1.0">
+                  <Name>Conditions of travel</Name>
+                  <GenericParameterAssignment id="tap:NRT_Standard@conditions_of_travel@single" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef ref="ntx:condition_of_use" versionRef="ntx:v1.0"/>
+                    <LimitationGroupingType>AND</LimitationGroupingType>
+                    <limitations>
+                      <RoundTrip id="tap:NRT_Standard@conditions_of_travel@single" version="1.0">
+                        <Name>Single Trip</Name>
+                        <TripType>single</TripType>
+                      </RoundTrip>
+                      <FrequencyOfUse id="tap:NRT_Standard@conditions_of_travel@single" version="1.0">
+                        <Name>One trip no transfers</Name>
+                        <FrequencyOfUseType>single</FrequencyOfUseType>
+                        <MaximalFrequency>1</MaximalFrequency>
+                      </FrequencyOfUse>
+                      <Interchanging id="tap:NRT_Standard@conditions_of_travel@single" version="1.0">
+                        <CanInterchange>true</CanInterchange>
+                        <CanBreakJourney>false</CanBreakJourney>
+                        <CrossBorder>false</CrossBorder>
+                      </Interchanging>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="tap:NRT_Standard@conditions_of_travel@return_out" version="1.0">
+                  <Name>Conditions of travel</Name>
+                  <GenericParameterAssignment id="tap:NRT_Standard@conditions_of_travel@return_out" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef ref="ntx:condition_of_use" versionRef="ntx:v1.0"/>
+                    <LimitationGroupingType>AND</LimitationGroupingType>
+                    <limitations>
+                      <RoundTrip id="tap:NRT_Standard@conditions_of_travel@return_out" version="1.0">
+                        <Name>Return Trip</Name>
+                        <TripType>return</TripType>
+                      </RoundTrip>
+                      <FrequencyOfUse id="tap:NRT_Standard@conditions_of_travel@return_out" version="1.0">
+                        <Name>One trip no transfers</Name>
+                        <FrequencyOfUseType>single</FrequencyOfUseType>
+                        <MaximalFrequency>1</MaximalFrequency>
+                      </FrequencyOfUse>
+                      <Interchanging id="tap:NRT_Standard@conditions_of_travel@return_out" version="1.0">
+                        <CanInterchange>true</CanInterchange>
+                        <CanBreakJourney>false</CanBreakJourney>
+                        <CrossBorder>false</CrossBorder>
+                      </Interchanging>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="tap:NRT_Standard@conditions_of_travel@return_back" version="1.0">
+                  <Name>Conditions of travel</Name>
+                  <GenericParameterAssignment id="tap:NRT_Standard@conditions_of_travel@return_back" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef ref="ntx:condition_of_use" versionRef="ntx:v1.0"/>
+                    <LimitationGroupingType>AND</LimitationGroupingType>
+                    <limitations>
+                      <RoundTrip id="tap:NRT_Standard@conditions_of_travel@return_back" version="1.0">
+                        <Name>Return Trip</Name>
+                        <TripType>return</TripType>
+                      </RoundTrip>
+                      <FrequencyOfUse id="tap:NRT_Standard@conditions_of_travel@return_back" version="1.0">
+                        <Name>One trip no transfers</Name>
+                        <FrequencyOfUseType>single</FrequencyOfUseType>
+                        <MaximalFrequency>1</MaximalFrequency>
+                      </FrequencyOfUse>
+                      <Interchanging id="tap:NRT_Standard@conditions_of_travel@return_back" version="1.0">
+                        <CanInterchange>true</CanInterchange>
+                        <CanBreakJourney>false</CanBreakJourney>
+                        <CrossBorder>false</CrossBorder>
+                      </Interchanging>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+              </fareStructureElements>
+              <groupsOfDistanceMatrixElements>
+                <GroupOfDistanceMatrixElements id="tap:series" version="1.0">
+                  <members>
+                    <DistanceMatrixElement id="tap:Lille+Valenciennes" version="1.0">
+                      <validityConditions>
+                        <AvailabilityCondition id="tap:Lille+Valenciennes" version="1.0">
+                          <FromDate>2011-01-01T00:00:00Z</FromDate>
+                          <ToDate>2014-01-01T00:00:00Z</ToDate>
+                          <IsAvailable>true</IsAvailable>
+                        </AvailabilityCondition>
+                      </validityConditions>
+                      <StartStopPointView>
+                        <FareScheduledStopPointRef ref="tap:999123"/>
+                        <Name lang="de">Lille</Name>
+                        <ShortName lang="de">Lille</ShortName>
+                      </StartStopPointView>
+                      <EndStopPointView>
+                        <FareScheduledStopPointRef ref="tap:99234"/>
+                        <Name lang="de">Valenciennes</Name>
+                        <ShortName lang="de">Valenciennes</ShortName>
+                      </EndStopPointView>
+                      <seriesConstraints>
+                        <SeriesConstraint id="tap:Lille+Valenciennes" version="1.0" order="1">
+                          <PricingRuleRef version="any" ref="tap:route"/>
+                          <Itinerary>Lille * Valenciennes</Itinerary>
+                          <SeriesType>stationToStation</SeriesType>
+                          <FirstClassDistance>19</FirstClassDistance>
+                          <SecondClassDistance>20</SecondClassDistance>
+                        </SeriesConstraint>
+                      </seriesConstraints>
+                      <tariffs>
+                        <TariffRef version="1.0" ref="tap:NRT_Standard"/>
+                        <TariffRef version="1.0" ref="tap:NRT_Group"/>
+                      </tariffs>
+                    </DistanceMatrixElement>
+                  </members>
+                </GroupOfDistanceMatrixElements>
+              </groupsOfDistanceMatrixElements>
+              <fareTables>
+                <StandardFareTableRef version="1.0" ref="tap:Lille+Valenciennes@Individual"/>
+              </fareTables>
+            </Tariff>
+            <Tariff id="tap:NRT_Group" version="1.0">
+              <Name>Fare table 2</Name>
+              <OperatorRef version="any" ref="tap:0105"/>
+              <TypeOfTariffRef version="any" ref="tap:B.1.1:04"/>
+              <TariffBasis>group</TariffBasis>
+              <ReturnFareTwiceSingle>true</ReturnFareTwiceSingle>
+              <fareStructureElements>
+                <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@access"/>
+                <FareStructureElement id="tap:NRT_Group@eligibility" version="1.0">
+                  <Name>Eligible user types</Name>
+                  <GenericParameterAssignment id="tap:NRT_Group@eligibility" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef ref="ntx:eligible" versionRef="ntx:v1.0"/>
+                    <LimitationGroupingType>XOR</LimitationGroupingType>
+                    <limitations>
+                      <GroupTicket id="tap:group" version="any">
+                        <Name>Group ticket</Name>
+                        <prices>
+                          <UsageParameterPrice id="tap:group" version="any">
+                            <DiscountingRuleRef version="any" ref="tap:20%"/>
+                          </UsageParameterPrice>
+                        </prices>
+                        <MinimumNumberOfPersons>3</MinimumNumberOfPersons>
+                        <MaximumNumberOfPersons>10</MaximumNumberOfPersons>
+                      </GroupTicket>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@classes_of_use"/>
+                <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@conditions_of_travel@single"/>
+                <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@conditions_of_travel@return_out"/>
+                <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@conditions_of_travel@return_back"/>
+              </fareStructureElements>
+              <groupsOfDistanceMatrixElements>
+                <GroupOfDistanceMatrixElementsRef version="1.0" ref="tap:series"/>
+              </groupsOfDistanceMatrixElements>
+              <fareTables>
+                <StandardFareTableRef version="1.0" ref="tap:Lille+Valenciennes@Group"/>
+              </fareTables>
+            </Tariff>
+          </tariffs>
+          <fareProducts>
+            <PreassignedFareProduct id="tap:Nrt_Product@Single_trip" version="1.0">
+              <Name>Standard Single  </Name>
+              <validableElements>
+                <ValidableElement id="tap:NRT_Product@single_trip@travel" version="1.0">
+                  <Name>Ride on a train</Name>
+                  <fareStructureElements>
+                    <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@access"/>
+                    <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@eligibility"/>
+                    <FareStructureElementRef version="1.0" ref="tap:NRT_Group@eligibility"/>
+                    <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@classes_of_use"/>
+                    <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@conditions_of_travel@single"/>
+                  </fareStructureElements>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="tap:NRT_Product@single_trip@domestic_train_ride" version="1.0" order="1">
+                  <Name>Product covers domestic trips</Name>
+                  <IsFirstInSequence>true</IsFirstInSequence>
+                  <IsLastInSequence>true</IsLastInSequence>
+                  <ValidableElementRef version="1.0" ref="tap:NRT_Product@single_trip@travel"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+            </PreassignedFareProduct>
+            <PreassignedFareProduct id="tap:Nrt_Product@Return_trip" version="1.0">
+              <Name>Standard Return</Name>
+              <validableElements>
+                <ValidableElement id="tap:NRT_Product@Return_trip@travel@out" version="1.0">
+                  <Name>Ride on a train</Name>
+                  <fareStructureElements>
+                    <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@access"/>
+                    <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@eligibility"/>
+                    <FareStructureElementRef version="1.0" ref="tap:NRT_Group@eligibility"/>
+                    <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@classes_of_use"/>
+                    <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@conditions_of_travel@return_out"/>
+                  </fareStructureElements>
+                </ValidableElement>
+                <ValidableElement id="tap:NRT_Product@Return_trip@travel@back" version="1.0">
+                  <Name>Ride on a train</Name>
+                  <fareStructureElements>
+                    <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@access"/>
+                    <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@eligibility"/>
+                    <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@classes_of_use"/>
+                    <FareStructureElementRef version="1.0" ref="tap:NRT_Standard@conditions_of_travel@return_back"/>
+                  </fareStructureElements>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="tap:NRT_Product@single_trip@travel@out" version="1.0" order="1">
+                  <Name>Product covers domestic trips</Name>
+                  <IsFirstInSequence>true</IsFirstInSequence>
+                  <IsLastInSequence>false</IsLastInSequence>
+                  <ValidableElementRef version="1.0" ref="tap:NRT_Product@Return_trip@travel@out"/>
+                </AccessRightInProduct>
+                <AccessRightInProduct id="tap:NRT_Product@single_trip@travel@back" version="1.0" order="2">
+                  <Name>Product covers domestic trips</Name>
+                  <IsFirstInSequence>false</IsFirstInSequence>
+                  <IsLastInSequence>true</IsLastInSequence>
+                  <ValidableElementRef version="1.0" ref="tap:NRT_Product@Return_trip@travel@back"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+            </PreassignedFareProduct>
+          </fareProducts>
+          <salesOfferPackages>
+            <SalesOfferPackage id="tap:Nrt_Product@Single_trip-SOP" version="1.0">
+              <Name>Standard Fare</Name>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="tap:Nrt_Product@Single_trip-SOP" version="1.0" order="1">
+                  <PreassignedFareProductRef version="1.0" ref="tap:Nrt_Product@Single_trip"/>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="tap:Nrt_Product@Return_trip-SOP" version="1.0">
+              <Name>Standard Fare</Name>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="tap:Nrt_Product@Return_trip-SOP" version="1.0" order="1">
+                  <PreassignedFareProductRef version="1.0" ref="tap:Nrt_Product@Return_trip"/>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+          </salesOfferPackages>
+        </FareFrame>
+        <FarePriceFrame id="tap:NRT_Example@prices" modification="revise" version="1.0">
+          <prerequisites>
+            <FareFrameRef version="1.0" ref="tap:NRT_Example@products"/>
+          </prerequisites>
+          <PricingParameterSet id="tap:tap" version="any">
+            <pricingRules>
+              <PricingRule id="tap:route" version="any">
+                <Name>Tap Route based pricing</Name>
+              </PricingRule>
+              <PricingRule id="tap:distance" version="any">
+                <Name>Tap Distance based pricing</Name>
+              </PricingRule>
+              <DiscountingRule id="tap:20%" version="any">
+                <DiscountAsPercentage>20</DiscountAsPercentage>
+              </DiscountingRule>
+              <DiscountingRule id="tap:25%" version="any">
+                <DiscountAsPercentage>25</DiscountAsPercentage>
+              </DiscountingRule>
+            </pricingRules>
+          </PricingParameterSet>
+          <fareTables>
+            <FareTable id="tap:NRT_Tariff" version="1.0">
+              <Name>NRT Fares </Name>
+              <PurposeOfGroupingRef version="any" ref="tap:route"/>
+              <pricesFor>
+                <PreassignedFareProductRef version="1.0" ref="tap:Nrt_Product@Single_trip"/>
+                <PreassignedFareProductRef version="1.0" ref="tap:Nrt_Product@Return_trip"/>
+              </pricesFor>
+              <includes>
+                <StandardFareTable id="tap:Lille+Valenciennes@Individual" version="1.0">
+                  <Name>Standard point to point Fares for  Lille to Valenciennce </Name>
+                  <pricesFor>
+                    <UserProfileRef version="any" ref="tap:adult"/>
+                    <DistanceMatrixElementRef version="1.0" ref="tap:Lille+Valenciennes"/>
+                  </pricesFor>
+                  <usedIn>
+                    <TariffRef version="1.0" ref="tap:NRT_Standard"/>
+                  </usedIn>
+                  <FirstClassSingle>15.00</FirstClassSingle>
+                  <SecondClassSingle>10.00</SecondClassSingle>
+                  <FirstClassReturn>22.00</FirstClassReturn>
+                  <SecondClassReturn>15.00</SecondClassReturn>
+                </StandardFareTable>
+                <StandardFareTable id="tap:Lille+Valenciennes@Group" version="1.0">
+                  <Name>Group point to point Fares for  Lille to Valenciennes </Name>
+                  <pricesFor>
+                    <GroupTicketRef version="any" ref="tap:group"/>
+                    <DistanceMatrixElementRef version="1.0" ref="tap:Lille+Valenciennes"/>
+                  </pricesFor>
+                  <usedIn>
+                    <TariffRef version="1.0" ref="tap:NRT_Group"/>
+                  </usedIn>
+                  <FirstClassSingle>15.00</FirstClassSingle>
+                  <SecondClassSingle>10.00</SecondClassSingle>
+                  <FirstClassReturn>22.00</FirstClassReturn>
+                  <SecondClassReturn>15.00</SecondClassReturn>
+                </StandardFareTable>
+              </includes>
+            </FareTable>
+          </fareTables>
+        </FarePriceFrame>
+        <ResourceFrame id="tap:Common_resources" version="1.0">
+          <typesOfValue>
+            <TypeOfFrame id="uic:B1" version="any">
+              <Name>NRT Fares</Name>
+            </TypeOfFrame>
+            <ValueSet id="tap:Purposes_of_Grouping" version="any" classOfValues="PurposeOfGrouping">
+              <Name>Fare Table Types </Name>
+              <values>
+                <PurposeOfGrouping id="tap:distance" version="any">
+                  <Name>H DistanceRoute Fare Price Table</Name>
+                </PurposeOfGrouping>
+                <PurposeOfGrouping id="tap:route" version="any">
+                  <Name>I Route Fare Price Table</Name>
+                </PurposeOfGrouping>
+                <PurposeOfGrouping id="tap:set" version="any">
+                  <Name>J Set  Fare Price Table</Name>
+                </PurposeOfGrouping>
+              </values>
+            </ValueSet>
+            <ValueSet id="tap:Types_of_Concession" version="any" classOfValues="TypeOfConcession">
+              <Name>Types of concession</Name>
+              <values>
+                <TypeOfConcession id="tap:adult" version="any">
+                  <Name>Adult</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="tap:child" version="any">
+                  <Name>Child</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="tap:staff" version="any">
+                  <Name>Staff</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="tap:student" version="any">
+                  <Name>Student</Name>
+                </TypeOfConcession>
+              </values>
+            </ValueSet>
+            <ValueSet id="tap:Types_of_Tariff" version="any" classOfValues="TypeOfTariff">
+              <Name>Types of concession</Name>
+              <values>
+                <TypeOfTariff id="tap:B.1.1:01" version="any">
+                  <Name>TCV Full Fare</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="tap:B.1.1:02" version="any">
+                  <Name>Distance based Fare</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="tap:B.1.1:03" version="any">
+                  <Name>MarketFare</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="tap:B.1.1:04" version="any">
+                  <Name>Group Fare</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="tap:B.1.1:05" version="any">
+                  <Name>Surcharges</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="tap:B.1.1:06" version="any">
+                  <Name>Supplements</Name>
+                </TypeOfTariff>
+              </values>
+            </ValueSet>
+            <ValueSet id="tap:Classes_of_Use" version="any" classOfValues="ClassOfUse">
+              <Name>Classes of Use</Name>
+              <values>
+                <ClassOfUse id="tap:first" version="any">
+                  <Name>Firt calss</Name>
+                </ClassOfUse>
+                <ClassOfUse id="tap:second" version="any">
+                  <Name>Second </Name>
+                </ClassOfUse>
+              </values>
+            </ValueSet>
+            <ValueSet id="tap:Types_of_AccessRightAssignment" version="any" classOfValues="TypeOfAccessRightAssignment">
+              <Name>Types of  Access right Assignment</Name>
+              <values>
+                <TypeOfAccessRightAssignment id="tap:eligible" version="any">
+                  <Name>Eligible for  a product or discount</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="tap:can_access" version="any">
+                  <Name>Grants access rights  to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="tap:can_access_if_purchased" version="any">
+                  <Name>Right defines a property that may be Accesssed if pourchased</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="tap:condition_of_use" version="any">
+                  <Name>Defines a condition or restriction on use</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="tap:condition_of_sale" version="any">
+                  <Name>Defines a condition or restriction on purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="tap:can_purchase" version="any">
+                  <Name>Gives right to purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="tap:can_use+pay_for" version="any">
+                  <Name>Givesability  to purchase automatically using smartcard</Name>
+                </TypeOfAccessRightAssignment>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <Operator id="tap:0003" version="any">
+              <PublicCode>UIC</PublicCode>
+              <Name>International Union of Railways</Name>
+              <ShortName>UIC</ShortName>
+              <ValidityPeriod>
+                <FromDate>2001-01-01T00:00:00Z</FromDate>
+                <ToDate>2020-01-01T00:00:00Z</ToDate>
+              </ValidityPeriod>
+            </Operator>
+            <Operator id="tap:0105" version="any">
+              <PublicCode>SNCF</PublicCode>
+              <Name>Societe Nationale des chemins de fer</Name>
+            </Operator>
+          </organisations>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

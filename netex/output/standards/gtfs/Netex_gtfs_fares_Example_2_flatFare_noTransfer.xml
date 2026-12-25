@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <Description>Example 2 of GTFS Agency  data</Description>
+  <dataObjects>
+    <CompositeFrame id="mygtfsxm:DTA" version="1">
+      <validityConditions>
+        <ValidBetween>
+          <FromDate>2011-12-30T00:00:00Z</FromDate>
+        </ValidBetween>
+      </validityConditions>
+      <Name>GTFS Example 2 : Flat Fare, No Transfers</Name>
+      <TypeOfFrameRef ref="gtfs:GTFS_profile@composite" versionRef="gtfs:1.5"/>
+      <codespaces>
+        <Codespace id="mygtfsxm">
+          <Xmlns>mygtfsxm</Xmlns>
+          <XmlnsUrl>http://www.demoagency.com/</XmlnsUrl>
+          <Description>Demo Agency</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mygtfsxm"/>
+        <DefaultCurrency>USD</DefaultCurrency>
+      </FrameDefaults>
+      <frames>
+        <FareFrame id="mygtfsxm:only_fare" version="any">
+          <tariffs>
+            <Tariff id="mygtfsxm:only_fare" version="any">
+              <TypeOfTariffRef ref="gtfs:flat" versionRef="gtfs:1.5"/>
+              <fareStructureElements>
+                <FareStructureElement id="mygtfsxm:only_fare@access" version="any">
+                  <GenericParameterAssignment id="mygtfsxm:only_fare@access" version="any" order="1">
+                    <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
+                    <validityParameters>
+                      <VehicleModes>bus</VehicleModes>
+                      <AuthorityRef ref="mygtfsxm:DTA" versionRef="authority.txt"/>
+                    </validityParameters>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="mygtfsxm:only_fare@conditions_of_travel" version="any">
+                  <Name>Conditions of travel</Name>
+                  <GenericParameterAssignment id="mygtfsxm:only_fare@conditions_of_travel" version="any" order="1">
+                    <Name>Conditions of travel</Name>
+                    <LimitationGroupingType>AND</LimitationGroupingType>
+                    <limitations>
+                      <UsageValidityPeriod id="mygtfsxm:only_fare@conditions_of_travel@validity" version="any">
+                        <UsageEnd>endOfRide</UsageEnd>
+                      </UsageValidityPeriod>
+                      <FrequencyOfUse id="mygtfsxm:only_fare@conditions_of_travel@frequency" version="any">
+                        <FrequencyOfUseType>single</FrequencyOfUseType>
+                      </FrequencyOfUse>
+                      <Interchanging id="mygtfsxm:only_fare@conditions_of_travel@interchanging" version="any">
+                        <CanInterchange>false</CanInterchange>
+                        <MaximumNumberOfInterchanges>0</MaximumNumberOfInterchanges>
+                      </Interchanging>
+                      <PurchaseWindow id="mygtfsxm:only_fare@purchase" version="any">
+                        <PurchaseMoment>beforeBoarding</PurchaseMoment>
+                      </PurchaseWindow>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+              </fareStructureElements>
+              <priceGroups>
+                <PriceGroupRef version="any" ref="mygtfsxm:only_fare"/>
+              </priceGroups>
+            </Tariff>
+          </tariffs>
+          <fareProducts>
+            <PreassignedFareProduct id="mygtfsxm:only_fare" version="any">
+              <validableElements>
+                <ValidableElement id="mygtfsxm:only_fare" version="any">
+                  <fareStructureElements>
+                    <FareStructureElementRef version="any" ref="mygtfsxm:only_fare@access"/>
+                    <FareStructureElementRef version="any" ref="mygtfsxm:only_fare@conditions_of_travel"/>
+                  </fareStructureElements>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="mygtfsxm:only_fare" version="any" order="1">
+                  <ValidableElementRef version="any" ref="mygtfsxm:only_fare"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+            </PreassignedFareProduct>
+          </fareProducts>
+          <priceGroups>
+            <PriceGroup id="mygtfsxm:only_fare" version="any">
+              <members>
+                <FareProductPrice id="mygtfsxm:only_fare" version="any">
+                  <Amount>1.0</Amount>
+                  <Currency>USD</Currency>
+                  <PreassignedFareProductRef version="any" ref="mygtfsxm:only_fare"/>
+                </FareProductPrice>
+              </members>
+            </PriceGroup>
+          </priceGroups>
+        </FareFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

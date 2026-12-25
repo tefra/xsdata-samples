@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:siri="http://www.siri.org.uk/siri">
+  <PublicationTimestamp>2022-01-17T09:30:46Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2022-12-17T09:30:47Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+  </PublicationRequest>
+  <Description>UIC Location data example</Description>
+  <dataObjects>
+    <ResourceFrame id="TSDUPD-example_UIC- Operators)" version="1">
+      <Name>Operators referenced in this data set.  NOte this could be dropped an external references used</Name>
+      <codespaces>
+        <Codespace id="uic_cs">
+          <Xmlns>uic</Xmlns>
+          <XmlnsUrl>http://www.uic.org/</XmlnsUrl>
+          <Description>UIC data</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="uic_cs"/>
+      </FrameDefaults>
+      <organisations>
+        <Operator id="uic:0087" version="any"/>
+      </organisations>
+    </ResourceFrame>
+    <CompositeFrame id="TSDUPD-example_PARIS" version="1">
+      <Description>Draft example to map a TSDUPD location PARIS EXAMPLE into NeTEx.</Description>
+      <codespaces>
+        <Codespace id="op5_cs">
+          <Xmlns>op5</Xmlns>
+          <XmlnsUrl>http://www.operator.fr/</XmlnsUrl>
+          <Description>Operator data</Description>
+        </Codespace>
+        <CodespaceRef ref="uic_cs"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op5_cs"/>
+      </FrameDefaults>
+      <frames>
+        <SiteFrame id="TSDUPD-example_PARIS" version="any" responsibilitySetRef="0087">
+          <topographicPlaces>
+            <TopographicPlace id="Paris" version="any">
+              <Descriptor>
+                <Name>Paris</Name>
+              </Descriptor>
+              <CountryRef ref="fr"/>
+            </TopographicPlace>
+          </topographicPlaces>
+        </SiteFrame>
+        <ServiceFrame id="TSDUPD-example_PARIS" version="any" responsibilitySetRef="0087">
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="uic:008711300" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS EST</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008727100" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS NORD</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008727102" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">GARE DU NORD</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008727103" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">GARE DU NORD SURFACE</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008738400" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS ST LAZARE</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008739100" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS MONTPARNASSE 1 ET 2</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008739110" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS MONTPARNASSE 3 VAURIGARD</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008754700" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS AUSTERLITZ</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008754702" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS AUSTERLITZ RER C</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008768600" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS GARE DE LYON</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008768603" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">GARE DE LYON BANLIEU</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008768666" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS BERCY</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="uic:008775858" version="any" responsibilitySetRef="0087">
+              <ValidBetween>
+                <FromDate>2021-02-11T00:00:00</FromDate>
+                <ToDate>2999-12-31T23:59:59</ToDate>
+              </ValidBetween>
+              <Name lang="fr">PARIS GARE DE LYON RER</Name>
+              <tariffZones>
+                <TariffZoneRef version="any" ref="uic:008724855"/>
+              </tariffZones>
+              <StopType>railStation</StopType>
+              <CountryRef ref="fr"/>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <tariffZones>
+            <TariffZone id="uic:008724855" version="any" responsibilitySetRef="0087">
+              <Name lang="fr">Paris</Name>
+              <Description>Paris AGglomeration of stations</Description>
+              <members>
+                <ScheduledStopPointRef version="any" ref="uic:008711300">PARIS EST</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008727100">PARIS NORD</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008727103">GARE DU NORD</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008738400">GARE DU NORD SURFACE</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008738400">PARIS ST LAZARE</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008739100">PARIS MONTPARNASSE 1 ET 2</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008739110">PARIS MONTPARNASSE 3 VAURIGARD</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008754700">PARIS AUSTERLITZ</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008754702">PARIS AUSTERLITZ RER C</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008768600">PARIS GARE DE LYON</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008768603">GARE DE LYON BANLIEU</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008768666">PARIS BERCY</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="uic:008775858">PARIS GARE DE LYON RER</ScheduledStopPointRef>
+              </members>
+            </TariffZone>
+          </tariffZones>
+        </ServiceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

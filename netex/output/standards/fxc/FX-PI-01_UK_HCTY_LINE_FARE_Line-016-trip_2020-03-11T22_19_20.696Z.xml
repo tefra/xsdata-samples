@@ -1,0 +1,2637 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:siri="http://www.siri.org.uk/siri" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1">
+  <PublicationTimestamp>2020-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2020-12-17T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+    <Description>Request for HCTY line_16.</Description>
+    <topics>
+      <NetworkFrameTopic>
+        <selectionValidityConditions>
+          <AvailabilityCondition id="r1" version="any">
+            <FromDate>2020-01-01T00:00:00Z</FromDate>
+          </AvailabilityCondition>
+        </selectionValidityConditions>
+        <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_FARE_OFFER:FXCP"/>
+        <NetworkFilterByValue>
+          <objectReferences>
+            <OperatorRef version="1.0" ref="noc:HCTY">noc:137122</OperatorRef>
+            <LineRef version="1.0" ref="016"/>
+          </objectReferences>
+        </NetworkFilterByValue>
+      </NetworkFrameTopic>
+    </topics>
+    <RequestPolicy>
+      <RequestDetail>AllWithXref</RequestDetail>
+    </RequestPolicy>
+  </PublicationRequest>
+  <Description>Example  of simple point to point fares</Description>
+  <dataObjects>
+    <CompositeFrame id="epd:UK:HCTY:CompositeFrame_UK_PI_LINE_FARE_OFFER:Trip@Line_16:op" dataSourceRef="operator" version="1.0" responsibilitySetRef="tariffs">
+      <ValidBetween>
+        <FromDate>2020-01-01T00:00:00</FromDate>
+        <ToDate>2022-12-31T12:00:00</ToDate>
+      </ValidBetween>
+      <Name>Fares for Line_16</Name>
+      <Description>HCTY Line16 is a accessible as a single trip fare.  Prices are given zone to zone, where each zone is a linear group of stops, i.e. fare stage. ,  </Description>
+      <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_FARE_OFFER:FXCP"/>
+      <codespaces>
+        <CodespaceRef ref="napt"/>
+        <CodespaceRef ref="naptStop"/>
+        <CodespaceRef ref="nptgLocality"/>
+        <CodespaceRef ref="nptgUkAdministrativeArea"/>
+        <CodespaceRef ref="noc"/>
+        <CodespaceRef ref="op"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="op"/>
+        <DefaultDataSourceRef version="1.0" ref="operator"/>
+        <DefaultCurrency>GBP</DefaultCurrency>
+      </FrameDefaults>
+      <prerequisites>
+        <CompositeFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc"/>
+      </prerequisites>
+      <frames>
+        <ResourceFrame id="epd:UK:HCTY:ResourceFrame_UK_PI_COMMON:op" dataSourceRef="operator" version="1.0" responsibilitySetRef="network_data">
+          <Name>Operator specific common resources</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_COMMON:FXCP"/>
+          <codespaces>
+            <Codespace id="op">
+              <Xmlns>op</Xmlns>
+              <XmlnsUrl>http://www.connexionsbuses.com/routes-fares/16-acomb-hamilton-drive-york/</XmlnsUrl>
+              <Description>Operator data</Description>
+            </Codespace>
+          </codespaces>
+          <prerequisites>
+            <ResourceFrameRef version="fxc:v1.0" ref="fxc:UK_Bus_Tariffs@Common_Resources"/>
+          </prerequisites>
+          <dataSources>
+            <DataSource id="operator" version="1.0">
+              <Email>operations@connexionsbuses.com</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="tariffs" version="1.0">
+              <Name>Operator Tariffs</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="tariff_data@creates" version="1.0">
+                  <DataRoleType>creates</DataRoleType>
+                  <StakeholderRoleType>fareManagement</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="1.0" ref="noc:HCTY">Harrogate Coach Travel Ltd</ResponsibleOrganisationRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="network_data" version="1.0">
+              <Name>Operator data</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="network_data@creates" version="1.0">
+                  <DataRoleType>creates</DataRoleType>
+                  <StakeholderRoleType>planning</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="1.0" ref="noc:HCTY">Harrogate Coach Travel Ltd</ResponsibleOrganisationRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="Branding" version="1.0" classOfValues="Branding">
+              <Name>Operator Branding</Name>
+              <values>
+                <Branding id="HCTY@brand" version="1.0">
+                  <Name>Connexions</Name>
+                  <Url>https://en.wikipedia.org/wiki/Connexionsbuses#/media/File:ConnexionsBuses.svg</Url>
+                </Branding>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <Operator id="noc:HCTY" version="1.0">
+              <privateCodes>
+                <PrivateCode>noc:10327</PrivateCode>
+              </privateCodes>
+              <PublicCode>HCTY</PublicCode>
+              <Name>Connexions Buses</Name>
+              <ShortName>HCTY</ShortName>
+              <TradingName>Harrogate Coach Travel Ltd</TradingName>
+              <ContactDetails>
+                <Phone>01423 339600</Phone>
+              </ContactDetails>
+              <OrganisationType>operator</OrganisationType>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-ENG"/>
+              <Address>
+                <BuildingName>Unit 3</BuildingName>
+                <Street>Southfield Lane</Street>
+                <Town>Tockwith</Town>
+                <PostCode>YO26 7QP</PostCode>
+                <PostalRegion>York</PostalRegion>
+              </Address>
+              <PrimaryMode>bus</PrimaryMode>
+              <CustomerServiceContactDetails>
+                <Email>operations@connexionsbuses.com</Email>
+              </CustomerServiceContactDetails>
+            </Operator>
+          </organisations>
+          <groupsOfEntities>
+            <GroupOfServices id="YYBO016" version="1.0">
+              <Name>Services for Line 16</Name>
+              <Description>Acomb – Hamilton Drive – York</Description>
+              <Origin>
+                <Name>Acomb</Name>
+              </Origin>
+              <Destination>
+                <Name>York</Name>
+              </Destination>
+            </GroupOfServices>
+          </groupsOfEntities>
+        </ResourceFrame>
+        <SiteFrame id="epd:UK:HCTY:SiteFrame_UK_PI_NETWORK:Line_16:op" dataSourceRef="nptg:dft" version="1.0" responsibilitySetRef="nptg:data">
+          <Name>NPTG localities used by Route</Name>
+          <Description>This frame contains the NPTG locality definitions used by the stops  the service. It Could also be exchanged separately.</Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP:FXCP"/>
+          <prerequisites>
+            <ResourceFrameRef version="1.0" ref="epd:UK:HCTY:ResourceFrame_UK_PI_COMMON:op"/>
+          </prerequisites>
+          <topographicPlaces>
+            <TopographicPlace id="nptgLocality:E0055251" created="2005-10-05T10:45:19Z" changed="2005-10-05T10:45:19Z" version="0" responsibilitySetRef="nptgAdminArea:068">
+              <Centroid>
+                <Location id="nptgLocality:E0055251">
+                  <gml:pos srsName="UKOS">376748.0 452260.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="nptg:v2.1">EXTERNAL</ParentZoneRef>
+              <Descriptor>
+                <Name lang="EN">York</Name>
+              </Descriptor>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-ENG"/>
+            </TopographicPlace>
+            <TopographicPlace id="nptgLocality:E0043573" created="2005-10-05T10:45:19Z" changed="2005-10-05T10:45:19Z" version="0" responsibilitySetRef="nptgAdminArea:068">
+              <Centroid>
+                <Location id="nptgLocality:E0043573">
+                  <gml:pos srsName="UKOS">457239.0 451260.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="nptg:v2.1">EXTERNAL</ParentZoneRef>
+              <Descriptor>
+                <Name lang="EN">Acomb</Name>
+                <Qualify>
+                  <QualifierName>York</QualifierName>
+                  <TopographicPlaceRef version="0" ref="nptgLocality:E0055251"/>
+                </Qualify>
+              </Descriptor>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-ENG"/>
+            </TopographicPlace>
+            <TopographicPlace id="nptgLocality:E0043596" created="2005-10-05T10:45:19Z" changed="2005-10-05T10:45:19Z" version="0" responsibilitySetRef="nptgAdminArea:068">
+              <Centroid>
+                <Location id="nptgLocality:E0043596">
+                  <gml:pos srsName="UKOS">458484.0 451536.0</gml:pos>
+                </Location>
+              </Centroid>
+              <ParentZoneRef ref="nptgUkDistrict:310" versionRef="nptg:v2.1">EXTERNAL</ParentZoneRef>
+              <Descriptor>
+                <Name lang="EN">Holgate</Name>
+              </Descriptor>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-ENG"/>
+            </TopographicPlace>
+          </topographicPlaces>
+        </SiteFrame>
+        <ServiceFrame id="epd:UK:HCTY:ServiceFrame_UK_PI_NETWORK:Line_16:op" dataSourceRef="operator" version="1.0" responsibilitySetRef="tariffs">
+          <Name/>
+          <Description>This frame contains the stop and line definitions for the service. It Could also be exchanged separately.</Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP"/>
+          <prerequisites>
+            <SiteFrameRef version="1.0" ref="epd:UK:HCTY:SiteFrame_UK_PI_NETWORK:Line_16:op"/>
+          </prerequisites>
+          <lines>
+            <Line id="016" version="1.0">
+              <privateCodes>
+                <PrivateCode type="noc">10327</PrivateCode>
+              </privateCodes>
+              <Name>HCTY Line 16</Name>
+              <Description>Acomb – Hamilton Drive – York</Description>
+              <Url>http://www.connexionsbuses.com/routes-fares/16-acomb-hamilton-drive-york/</Url>
+              <PublicCode>16</PublicCode>
+              <OperatorRef version="1.0" ref="noc:HCTY">noc:137122</OperatorRef>
+            </Line>
+          </lines>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="naptStop:3290YYA03623" version="any">
+              <Name>Queenswood Grove</Name>
+              <NameSuffix>adj</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043596">Holgate</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00077" version="any">
+              <Name>Kingsthorpe</Name>
+              <NameSuffix>o/s 79 Green Ln</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043573">Acomb</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00928" version="any">
+              <Name>Acomb Green Lane</Name>
+              <ShortName>Green Lane</ShortName>
+              <NameSuffix>o/s 1a</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043573">Acomb</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00075" version="any">
+              <Name>Green Lane</Name>
+              <NameSuffix>opp 5</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043573">Acomb</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00076" version="any">
+              <Name>Harold Court</Name>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043573">Acomb</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00809" version="any">
+              <Name>Kingsthorpe</Name>
+              <NameSuffix>o/s 44 Green Ln</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043573">Acomb</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00870" version="any">
+              <Name>Queenswood Grove</Name>
+              <NameSuffix>opp</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043596">Holgate</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00359" version="any">
+              <Name>Mattison Way</Name>
+              <NameSuffix>adj</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043596">Holgate</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00358" version="any">
+              <Name>Mattison Way</Name>
+              <NameSuffix>opp</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043596">Holgate</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00357" version="any">
+              <Name>Campbell Avenue</Name>
+              <NameSuffix>opp</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043596">Holgate</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA01666" version="any">
+              <Name>Campbell Avenue</Name>
+              <NameSuffix>adj</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043596">Holgate</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA01606" version="any">
+              <Name>Collingwood Avenue</Name>
+              <NameSuffix>Southbound</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043596">Holgate</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA01611" version="any">
+              <Name>Hob Moor Drive</Name>
+              <NameSuffix>o/s 41</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043596">Holgate</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA01609" version="any">
+              <Name>Holly Bank Road</Name>
+              <NameSuffix>SW-bound</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043596">Holgate</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA03583" version="any">
+              <Name>Barbara Grove</Name>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043596">Holgate</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00195" version="any">
+              <Name>Holgate Hill</Name>
+              <NameSuffix>opp Hollybank House</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043596">Holgate</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00152" version="any">
+              <Name>Blossom Street</Name>
+              <NameSuffix>BB</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0055251"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00141" version="any">
+              <Name>Rail Station</Name>
+              <NameSuffix>RB</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0055251"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00149" version="any">
+              <Name>Blossom Street</Name>
+              <NameSuffix>BC</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0055251"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00136" version="any">
+              <Name>Rail Station</Name>
+              <NameSuffix>RH</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0055251"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00103" version="any">
+              <Name>Piccadilly</Name>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0055251"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00100" version="any">
+              <Name>Low Ousegate</Name>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0055251"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00924" version="any">
+              <Name>Rougier Street</Name>
+              <NameSuffix>CH</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0055251"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00099" version="any">
+              <Name>Micklegate</Name>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0055251"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00107" version="any">
+              <Name>Merchantgate</Name>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0055251"/>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00193" version="any">
+              <Name>Cambridge Street</Name>
+              <NameSuffix>opp Mount Ephraim</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0055251">York</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00194" version="any">
+              <Name>Cambridge Street</Name>
+              <NameSuffix>adj</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0055251">York</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00922" version="any">
+              <Name>Rougier Street</Name>
+              <NameSuffix>CB</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0055251">York</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA01607" version="any">
+              <Name>Collingwood Avenue</Name>
+              <NameSuffix>Northbound</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043596">Holgate</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA00192" version="any">
+              <Name>Holgate Hill</Name>
+              <NameSuffix>adj Holgate Bridge Gardens</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043596">Holgate</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA01610" version="any">
+              <Name>Hob Moor Drive</Name>
+              <NameSuffix>o/s 44</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043596">Holgate</TopographicPlaceRef>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="naptStop:3290YYA01608" version="any">
+              <Name>Holly Bank Road</Name>
+              <NameSuffix>NE-bound</NameSuffix>
+              <TopographicPlaceRef version="0" ref="nptgLocality:E0043596">Holgate</TopographicPlaceRef>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+        </ServiceFrame>
+        <FareFrame id="epd:UK:HCTY:FareFrame_UK_PI_FARE_NETWORK:Line_16:op" dataSourceRef="operator" version="1.0" responsibilitySetRef="network_data">
+          <Name>Harrogate Coaches Ltd Line 16</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP"/>
+          <prerequisites>
+            <ServiceFrameRef version="1.0" ref="epd:UK:HCTY:ServiceFrame_UK_PI_NETWORK:Line_16:op"/>
+          </prerequisites>
+          <fareZones>
+            <FareZone id="fs@Acomb_Green_Lane" version="1.0">
+              <Name>Acomb Green Lane</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA03623">Queenswood Grove (adj), Holgate</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00077">Kingsthorpe (o/s 79 Green Ln), Acomb</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00928">Green Lane (o/s la), Acomb</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00075">Green Lane (opp 5), Acomb</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00076">Harold Court, Acomb</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00809">Kingsthorpe (o/s 44 Green Lane), Acomb</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00870">Queenswood Grove (opp), Holgate</ScheduledStopPointRef>
+              </members>
+            </FareZone>
+            <FareZone id="fs@Mattison_Way" version="1.0">
+              <Name>Mattison Way</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00359">Mattison Way (adj), Holgate</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00358">Mattison Way (opp), Holgate</ScheduledStopPointRef>
+              </members>
+            </FareZone>
+            <FareZone id="fs@Nursery_Drive" version="1.0">
+              <Name>Nursery Drive</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00357">Campbell Avenue (opp), Holgate</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01666">Campbell Avenue (adj), Holgate</ScheduledStopPointRef>
+              </members>
+            </FareZone>
+            <FareZone id="fs@Holl_Bank/Beech_Ave" version="1.0">
+              <Name>Holl Bank/Beech Ave</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01606">Collingwood Avenue (Southbound), Holgate</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01611">Hob Moor Drive (o/s 41), Holgate</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01609">Holly Bank Road (SW-Bound), Holgate</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01607">Collingwood Avenue (Northbound), Holgate</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01610">Hob Moor Drive (o/s 44), Holgate</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01608">Holly Bank Road (NE-bound), Holgate</ScheduledStopPointRef>
+              </members>
+            </FareZone>
+            <FareZone id="fs@Cambridge_Street_(York)" version="1.0">
+              <Name>Cambridge Street (York)</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA03583">Barbara Grove, Holgate</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00195">Holgate Hill (opp Hollybank House), Holgate</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00192">Holgate Hill (adj Holgate Bridge Gardens), Holgate</ScheduledStopPointRef>
+              </members>
+            </FareZone>
+            <FareZone id="fs@Blossom_Street" version="1.0">
+              <Name>Blossom Street</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00152">Blossom Street (BB), York</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00149">Blossom Street (BC), York</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00193">Cambridge Street(opp Mount Ephraim), York</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00194">Cambridge Street(adj), York</ScheduledStopPointRef>
+              </members>
+            </FareZone>
+            <FareZone id="fs@Rail_Station" version="1.0">
+              <Name>Rail Station</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00141">Rail Station (RB), York</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00136">Rail Station (RH), York</ScheduledStopPointRef>
+              </members>
+            </FareZone>
+            <FareZone id="fs@Piccadilly_(York)" version="1.0">
+              <Name>Piccadilly (York)</Name>
+              <members>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00103">Piccadilly, York</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00100">Low Ousegate, York</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00924">Rougier Street (CH), York</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00099">Micklegate, York</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00107">Merchantgate, York</ScheduledStopPointRef>
+                <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00922">Rougier Street(CB), York</ScheduledStopPointRef>
+              </members>
+            </FareZone>
+          </fareZones>
+          <seriesConstraints>
+            <SeriesConstraint id="HCTY@16@out-JP7-1" version="1.0">
+              <farePointsInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-04" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00075">Green Lane (opp 5), Acomb</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-05" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00076">Harold Court, Acomb</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-06" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00809">Kingsthorpe (o/s 44 Green Lane), Acomb</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-07" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00870">Queenswood Grove (opp), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-08" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00358">Mattison Way (opp), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-09" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00357">Campbell Avenue (opp), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-11" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01606">Collingwood Avenue (Southbound), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-12" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01610">Hob Moor Drive (o/s 44), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-13" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01608">Holly Bank Road (NE-Bound), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-14" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA03583">Barbara Grove, Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-15" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00195">Holgate Hill (opp Hollybank House), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-17" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00152">Blossom Street (BB), York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-18" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00141">Rail Station (RB), York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-19" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00924">Rougier Street (CH), York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-20" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00099">Micklegate, York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP7-21" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00107">Merchantgate, York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+              </farePointsInPattern>
+            </SeriesConstraint>
+            <SeriesConstraint id="HCTY@16@out-JP8-1" version="1.0">
+              <farePointsInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-01" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00075">Green Lane (opp 5), Acomb</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-02" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00076">Harold Court, Acomb</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-03" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00809">Kingsthorpe (o/s 44 Green Lane), Acomb</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-04" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00870">Queenswood Grove (opp), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-05" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00358">Mattison Way (opp), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-09" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00357">Campbell Avenue (opp), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-10" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01606">Collingwood Avenue (Southbound), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-11" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01610">Hob Moor Drive (o/s 44), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-12" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01608">Holly Bank Road, Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-14" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA03583">Barbara Grove, Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-15" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00195">Holgate Hill Holgate Hill (opp Hollybank House), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-16" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00194">Cambridge Street, York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-17" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00152">Blossom Street (BB), York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-18" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00141">Rail Street (RB), York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-19" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00924">Rougier Street (CH), York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-20" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00099">Micklegate, York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP8-21" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00107">Merchantgate, York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+              </farePointsInPattern>
+            </SeriesConstraint>
+            <SeriesConstraint id="HCTY@16@out-JP9-1" version="1.0">
+              <farePointsInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP9-01" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00075">Green Lane (opp 5), Acomb</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP9-02" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00076">Harold Court, Acomb</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP9-03" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00809">Kingsthorpe (o/s 44 Green Lane), Acomb</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP9-04" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00870">Queenswood Grove (opp), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP9-05" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00358">Mattison Way (opp), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP9-06" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00357">Campbell Avenue (opp), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP9-07" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA03583">Barbara Grove, Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP9-08" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00195">Holgate Hill (opp Hollybank House), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP9-09" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00194">Cambridge Street, York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP9-10" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00152">Blossom Street (BB), York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP9-11" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00141">Rail Station (RB), York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP9-12" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00924">Rougier Street (CH),York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP9-13" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00099">Micklegate, York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@out-JP9-14" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00107">Merchantgate, York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+              </farePointsInPattern>
+            </SeriesConstraint>
+            <SeriesConstraint id="HCTY@16@in-JP4-1" version="1.0">
+              <farePointsInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP4-01" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00103">Piccadilly, York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP4-02" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00100">Low Ousegate, York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP4-03" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00922">Rougier Street(CB), York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP4-04" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00136">Rail Station (RH), York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP4-05" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00149">Blossom Street (BC), York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP4-06" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00193">Cambridge Street, York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP4-07" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00192">Holgate Hill (adj Holgate Bridge Gardens), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP4-08" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01609">Holly Bank Road (SW-Bound), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP4-09" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01611">Hob Moor Drive (o/s 41), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP4-10" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01607">Collingwood Avenue (Northbound), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP4-11" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01666">Campbell Avenue (adj), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP4-13" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00359">Mattison Way (adj), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP4-14" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA03623">Queenswood Grove (adj), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP4-15" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00928">Green Lane (o/s la), Acomb</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+              </farePointsInPattern>
+            </SeriesConstraint>
+            <SeriesConstraint id="HCTY@16@in-JP5-1" version="1.0">
+              <farePointsInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP5-01" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00103">Piccadilly, York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP5-02" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00100">Low Ousegate, York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP5-03" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00922">Rougier Street(CB), York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP5-04" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00141">Rail Station (RB), York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP5-05" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00149">Blossom Street (BC), York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP5-06" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00193">Cambridge Street, York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP5-07" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00192">Holgate Hill (adj Holgate Bridge Gardens), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP5-08" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01609">Holly Bank Road (SW-Bound), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP5-09" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01611">Hob Moor Drive (o/s 41), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP5-10" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01607">Collingwood Avenue (Northbound), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP5-11" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01666">Campbell Avenue (adj), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP5-12" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00359">Mattison Way (adj), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP5-13" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA03623">Queenswood Grove (adj), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP5-14" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00077">Kingsthorpe (o/s 79 Green Ln), Acomb</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP5-15" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00928">Green Lane (o/s la), Acomb</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+              </farePointsInPattern>
+            </SeriesConstraint>
+            <SeriesConstraint id="HCTY@16@in-JP6-1" version="1.0">
+              <farePointsInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP6-01" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00103">Piccadilly, York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP6-02" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00100">Low Ousegate, York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP6-03" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00922">Rougier Street(CB), York</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP6-04" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00149">Blossom Street (BC), York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP6-05" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00193">Cambridge Street (opp Mount Ephraim), York</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP6-06" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00192">Holgate Hill (adj Holgate Bridge Gardens), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP6-08" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01609">Holly Bank Road (SW-Bound), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP6-09" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01611">Hob Moor Drive (o/s 41), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP6-10" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01607">Collingwood Avenue (Northbound), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP6-11" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA01666">Campbell Avenue (adj), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP6-12" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00359">Mattison Way (adj), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP6-13" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA03623">Queenswood Grove (adj), Holgate</ScheduledStopPointRef>
+                  <IsFareStage>true</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP6-14" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00077">Kingsthorpe (o/s 79 Green Ln), Acomb</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+                <FarePointInPattern id="HCTY@16@in-JP6-15" version="1.0">
+                  <ScheduledStopPointRef version="any" ref="naptStop:3290YYA00928">Green Lane (o/s la), Acomb</ScheduledStopPointRef>
+                  <IsFareStage>false</IsFareStage>
+                </FarePointInPattern>
+              </farePointsInPattern>
+            </SeriesConstraint>
+          </seriesConstraints>
+        </FareFrame>
+        <FareFrame id="epd:UK:HCTY:FareFrame_UK_PI_FARE_PRODUCT:Line_16:op" dataSourceRef="operator" version="1.0" responsibilitySetRef="tariffs">
+          <Name>HTCY   Line_16 Single fare product definition</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRODUCT:FXCP"/>
+          <prerequisites>
+            <FareFrameRef version="1.0" ref="epd:UK:HCTY:FareFrame_UK_PI_FARE_NETWORK:Line_16:op"/>
+          </prerequisites>
+          <tariffs>
+            <Tariff id="Tariff@single@Line_16" version="1.0">
+              <validityConditions>
+                <ValidBetween>
+                  <FromDate>2020-02-13T22:19:20.654Z</FromDate>
+                  <ToDate>2119-02-13T22:19:20.654Z</ToDate>
+                </ValidBetween>
+              </validityConditions>
+              <Name>HTCY Travel Ltd 16 - single Fares</Name>
+              <documentLinks>
+                <InfoLink typeOfInfoLink="fareSheet">http://www.connexionsbuses.com/content/uploads/2019/02/16-ad-sgl-2-19.pdf</InfoLink>
+                <InfoLink typeOfInfoLink="fareSheet">http://www.connexionsbuses.com/content/uploads/2019/02/16-ad-rtn-2-19.pdf</InfoLink>
+              </documentLinks>
+              <OperatorRef version="1.0" ref="noc:HCTY">noc:137122</OperatorRef>
+              <LineRef version="1.0" ref="016"/>
+              <TariffBasis>zoneToZone</TariffBasis>
+              <fareStructureElements>
+                <FareStructureElement id="Trip@access_zones_for_line" version="1.0">
+                  <Name>O/D pairs for Line_16</Name>
+                  <distanceMatrixElements>
+                    <DistanceMatrixElement id="Acomb_Green_Lane+Mattison_Way" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.10"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Acomb_Green_Lane"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Mattison_Way"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Acomb_Green_Lane+Nursery_Drive" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.10"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Acomb_Green_Lane"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Nursery_Drive"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Acomb_Green_Lane+Holl_Bank/Beech_Ave" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.10"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Acomb_Green_Lane"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Holl_Bank/Beech_Ave"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Acomb_Green_Lane+Cambridge_Street" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.70"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_2.40"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Acomb_Green_Lane"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Cambridge_Street_(York)"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Acomb_Green_Lane+Blossom_Street" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.70"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_2.40"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Acomb_Green_Lane"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Blossom_Street"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Acomb_Green_Lane+Rail_Station" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.70"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_2.40"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Acomb_Green_Lane"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Rail_Station"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Acomb_Green_Lane+Piccadilly_(York)" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.70"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_2.40"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Acomb_Green_Lane"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Piccadilly_(York)"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Mattison_Way+Nursery_Drive" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.10"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Mattison_Way"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Nursery_Drive"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Mattison_Way+Holl_Bank/Beech_Ave" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.10"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Mattison_Way"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Holl_Bank/Beech_Ave"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Mattison_Way+Cambridge_Street" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.70"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_2.40"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Mattison_Way"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Cambridge_Street_(York)"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Mattison_Way+Blossom_Street" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.70"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_2.40"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Mattison_Way"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Blossom_Street"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Mattison_Way+Rail_Station" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.70"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_2.40"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Mattison_Way"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Rail_Station"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Mattison_Way+Piccadilly_(York)" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.70"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_2.40"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Mattison_Way"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Piccadilly_(York)"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Nursery_Drive+Holl_Bank/Beech_Ave" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.10"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Nursery_Drive"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Holl_Bank/Beech_Ave"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Nursery_Drive+Cambridge_Street_(York)" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.10"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Nursery_Drive"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Cambridge_Street_(York)"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Nursery_Drive+Blossom_Street" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.10"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Nursery_Drive"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Blossom_Street"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Nursery_Drive+Rail_Station" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.70"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_2.40"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Nursery_Drive"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Rail_Station"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Nursery_Drive+Piccadilly_(York)" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.70"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_2.40"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Nursery_Drive"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Piccadilly_(York)"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Holl_Bank/Beech_Ave+Cambridge_Street" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.10"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Holl_Bank/Beech_Ave"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Cambridge_Street_(York)"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Holl_Bank/Beech_Ave+Blossom_Street" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.10"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Holl_Bank/Beech_Ave"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Blossom_Street"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Holl_Bank/Beech_Ave+Rail_Station" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.70"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_2.40"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Holl_Bank/Beech_Ave"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Rail_Station"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Holl_Bank/Beech_Ave+Piccadilly_(York)" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.70"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_2.40"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Holl_Bank/Beech_Ave"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Piccadilly_(York)"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Cambridge_Street_(York)+Blossom_Street" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.00"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Cambridge_Street_(York)"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Blossom_Street"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Cambridge_Street_(York)+Rail_Station" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.00"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Cambridge_Street_(York)"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Rail_Station"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Cambridge_Street_(York)+Piccadilly_(York)" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.00"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Cambridge_Street_(York)"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Piccadilly_(York)"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Blossom_Street+Rail_Station" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.00"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Blossom_Street"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Rail_Station"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Blossom_Street+Piccadilly_(York)" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.00"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Blossom_Street"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Piccadilly_(York)"/>
+                    </DistanceMatrixElement>
+                    <DistanceMatrixElement id="Rail_Station+Piccadilly_(York)" version="1.0">
+                      <priceGroups>
+                        <PriceGroupRef version="1.0" ref="single@price_band_1.00"/>
+                        <PriceGroupRef version="1.0" ref="return@price_band_1.60"/>
+                      </priceGroups>
+                      <StartTariffZoneRef version="1.0" ref="fs@Rail_Station"/>
+                      <EndTariffZoneRef version="1.0" ref="fs@Piccadilly_(York)"/>
+                    </DistanceMatrixElement>
+                  </distanceMatrixElements>
+                  <GenericParameterAssignment id="Tariff@single@lines-01" version="1.0">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
+                    <ValidityParameterAssignmentType>EQ</ValidityParameterAssignmentType>
+                    <validityParameters>
+                      <LineRef version="1.0" ref="016"/>
+                    </validityParameters>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="Trip@eligibility" version="1.0">
+                  <Name>eligible user types</Name>
+                  <GenericParameterAssignment id="Trip@eligibility-1" version="1.0">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:eligible"/>
+                    <LimitationGroupingType>XOR</LimitationGroupingType>
+                    <limitations>
+                      <UserProfile id="adult" version="1.0">
+                        <Name>Adult</Name>
+                        <Url>http://www.connexionsbuses.com/concessions/</Url>
+                        <MinimumAge>19</MinimumAge>
+                        <companionProfiles>
+                          <CompanionProfile id="adult@infant" version="1.0">
+                            <UserProfileRef version="1.0" ref="infant"/>
+                            <MinimumNumberOfPersons>0</MinimumNumberOfPersons>
+                            <MaximumNumberOfPersons>3</MaximumNumberOfPersons>
+                          </CompanionProfile>
+                        </companionProfiles>
+                      </UserProfile>
+                      <UserProfile id="infant" version="1.0">
+                        <Name>Infant</Name>
+                        <Description>Infant up to 5 years. Must be with adult</Description>
+                        <Url>http://www.connexionsbuses.com/concessions/</Url>
+                        <MaximumAge>5</MaximumAge>
+                        <DiscountBasis>free</DiscountBasis>
+                        <companionProfiles>
+                          <CompanionProfile id="adult" version="1.0">
+                            <UserProfileRef version="1.0" ref="adult"/>
+                            <MinimumNumberOfPersons>1</MinimumNumberOfPersons>
+                          </CompanionProfile>
+                        </companionProfiles>
+                      </UserProfile>
+                      <UserProfile id="youth" version="1.0">
+                        <Name>Youth</Name>
+                        <Description>Youth 5 to 19 </Description>
+                        <Url>http://www.connexionsbuses.com/concessions/</Url>
+                        <MinimumAge>6</MinimumAge>
+                        <MaximumAge>18</MaximumAge>
+                        <DiscountBasis>discount</DiscountBasis>
+                      </UserProfile>
+                      <UserProfile id="senior" version="1.0">
+                        <Name>Senior</Name>
+                        <Description> Senior over 60 with pass</Description>
+                        <Url>http://www.connexionsbuses.com/concessions/</Url>
+                        <MinimumAge>6</MinimumAge>
+                        <MaximumAge>18</MaximumAge>
+                        <ProofRequired>membershipCard</ProofRequired>
+                        <DiscountBasis>discount</DiscountBasis>
+                      </UserProfile>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="Trip@single@conditions_of_travel" version="1.0">
+                  <Name>Conditions of travel</Name>
+                  <GenericParameterAssignment id="Trip@single@conditions_of_travel-1" version="1.0">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:condition_of_use"/>
+                    <LimitationGroupingType>AND</LimitationGroupingType>
+                    <limitations>
+                      <RoundTrip id="Trip@travel@condition@direction" version="1.0">
+                        <Name>single Trip</Name>
+                        <TripType>single</TripType>
+                      </RoundTrip>
+                      <FrequencyOfUse id="Trip@single@oneTrip" version="1.0">
+                        <Name>One trip </Name>
+                        <FrequencyOfUseType>single</FrequencyOfUseType>
+                        <MaximalFrequency>1</MaximalFrequency>
+                      </FrequencyOfUse>
+                      <Interchanging id="Trip@single@NoTransfers" version="1.0">
+                        <Name>No Interchanging</Name>
+                        <MaximumNumberOfInterchanges>0</MaximumNumberOfInterchanges>
+                      </Interchanging>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="Trip@return@conditions_of_travel" version="1.0">
+                  <Name>Conditions of travel</Name>
+                  <GenericParameterAssignment id="Trip@return@conditions_of_travel-1" version="1.0">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:condition_of_use"/>
+                    <LimitationGroupingType>AND</LimitationGroupingType>
+                    <limitations>
+                      <RoundTrip id="Trip@return@condition@direction" version="1.0">
+                        <Name>return Trip</Name>
+                        <TripType>return</TripType>
+                      </RoundTrip>
+                      <FrequencyOfUse id="Trip@return@oneTrip" version="1.0">
+                        <Name>One trip no transfers</Name>
+                        <FrequencyOfUseType>single</FrequencyOfUseType>
+                        <MaximalFrequency>1</MaximalFrequency>
+                      </FrequencyOfUse>
+                      <Interchanging id="Trip@return@NoTransfers" version="1.0">
+                        <MaximumNumberOfInterchanges>0</MaximumNumberOfInterchanges>
+                      </Interchanging>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+              </fareStructureElements>
+            </Tariff>
+          </tariffs>
+          <fareProducts>
+            <PreassignedFareProduct id="Trip@single" version="1.0">
+              <Name>single Trip</Name>
+              <ChargingMomentType>beforeTravel</ChargingMomentType>
+              <OperatorRef version="1.0" ref="noc:HCTY">noc:137122</OperatorRef>
+              <validableElements>
+                <ValidableElement id="Trip@single@travel" version="1.0">
+                  <Name>single ride</Name>
+                  <fareStructureElements>
+                    <FareStructureElementRef version="1.0" ref="Trip@access_zones_for_line"/>
+                    <FareStructureElementRef version="1.0" ref="Trip@eligibility"/>
+                    <FareStructureElementRef version="1.0" ref="Trip@single@conditions_of_travel"/>
+                  </fareStructureElements>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="Trip@single-1" version="1.0">
+                  <ValidableElementRef version="1.0" ref="Trip@single@travel"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+              <ProductType>singleTrip</ProductType>
+            </PreassignedFareProduct>
+            <PreassignedFareProduct id="Trip@return" version="1.0">
+              <Name>return Trip</Name>
+              <ChargingMomentType>beforeTravel</ChargingMomentType>
+              <OperatorRef version="1.0" ref="noc:HCTY">noc:137122</OperatorRef>
+              <validableElements>
+                <ValidableElement id="Trip@return@travel" version="1.0">
+                  <Name>return ride</Name>
+                  <fareStructureElements>
+                    <FareStructureElementRef version="1.0" ref="Trip@access_zones_for_line"/>
+                    <FareStructureElementRef version="1.0" ref="Trip@eligibility"/>
+                    <FareStructureElementRef version="1.0" ref="Trip@return@conditions_of_travel"/>
+                  </fareStructureElements>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="Trip@return@outbound-1" version="1.0">
+                  <ValidableElementRef version="1.0" ref="Trip@return@travel"/>
+                </AccessRightInProduct>
+                <AccessRightInProduct id="Trip@return@inbound-2" version="1.0">
+                  <ValidableElementRef version="1.0" ref="Trip@return@travel"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+              <ProductType>dayReturnTrip</ProductType>
+            </PreassignedFareProduct>
+          </fareProducts>
+          <salesOfferPackages>
+            <SalesOfferPackage id="Trip@single-SOP@p-ticket" version="1.0">
+              <BrandingRef version="1.0" ref="HCTY@brand"/>
+              <Name/>
+              <TypeOfSalesOfferPackageRef version="fxc:v1.0" ref="fxc:standard_product@operator"/>
+              <distributionAssignments>
+                <DistributionAssignment id="Trip@single-SOP@p-ticket@atStop-1" version="10">
+                  <Name>atStop</Name>
+                  <Description>Pay for ticket atStop</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:at_stop"/>
+                  <DistributionChannelType>atStop</DistributionChannelType>
+                  <TicketingServiceFacilityList>purchase</TicketingServiceFacilityList>
+                  <PaymentMethods>cashAndCard</PaymentMethods>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:collect_from_machine"/>
+                </DistributionAssignment>
+                <DistributionAssignment id="Trip@single-SOP@p-ticket@onBoard-2" version="1.0">
+                  <Name>Onboard</Name>
+                  <Description>Pay for  ticket onboard</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:on_board"/>
+                  <DistributionChannelType>onBoard</DistributionChannelType>
+                  <TicketingServiceFacilityList>purchase</TicketingServiceFacilityList>
+                  <PaymentMethods>cashAndCard</PaymentMethods>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:collect_on_board"/>
+                </DistributionAssignment>
+              </distributionAssignments>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="Trip@single-SOP@p-ticket-1" version="1.0">
+                  <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                  <PreassignedFareProductRef version="1.0" ref="Trip@single"/>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="Trip@return-SOP@p-ticket" version="1.0">
+              <BrandingRef version="1.0" ref="HCTY@brand"/>
+              <Name/>
+              <TypeOfSalesOfferPackageRef version="fxc:v1.0" ref="fxc:standard_product@operator"/>
+              <distributionAssignments>
+                <DistributionAssignment id="Trip@return-SOP@p-ticket@atStop-1" version="10">
+                  <Name>atStop</Name>
+                  <Description>Pay for ticket atStop</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:at_stop"/>
+                  <DistributionChannelType>atStop</DistributionChannelType>
+                  <TicketingServiceFacilityList>purchase</TicketingServiceFacilityList>
+                  <PaymentMethods>cashAndCard</PaymentMethods>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:collect_from_machine"/>
+                </DistributionAssignment>
+                <DistributionAssignment id="Trip@return-SOP@p-ticket@onBoard-2" version="1.0">
+                  <Name>Onboard</Name>
+                  <Description>Pay for  ticket onboard</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:on_board"/>
+                  <DistributionChannelType>onBoard</DistributionChannelType>
+                  <TicketingServiceFacilityList>purchase</TicketingServiceFacilityList>
+                  <PaymentMethods>cashAndCard</PaymentMethods>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:collect_on_board"/>
+                </DistributionAssignment>
+              </distributionAssignments>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="Trip@return-SOP@p-ticket-1" version="1.0">
+                  <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                  <PreassignedFareProductRef version="1.0" ref="Trip@return"/>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+          </salesOfferPackages>
+        </FareFrame>
+        <FarePriceFrame id="epd:UK:HCTY:FareFrame_UK_PI_FARE_PRICE:Line_16:op" dataSourceRef="operator" version="1.0" responsibilitySetRef="tariffs">
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRICE:FXCP"/>
+          <FrameDefaults>
+            <DefaultCurrency>GBP</DefaultCurrency>
+          </FrameDefaults>
+          <prerequisites>
+            <FareFrameRef version="1.0" ref="epd:UK:HCTY:FareFrame_UK_PI_FARE_PRODUCT:Line_16:op"/>
+          </prerequisites>
+          <PricingParameterSet id="operator_pricing_rules" version="1.0">
+            <pricingRules>
+              <DiscountingRule id="discount@youth" version="1.0">
+                <DiscountAsPercentage>0.50</DiscountAsPercentage>
+              </DiscountingRule>
+              <DiscountingRule id="discount@senior" version="1.0">
+                <DiscountAsPercentage>0.50</DiscountAsPercentage>
+              </DiscountingRule>
+            </pricingRules>
+          </PricingParameterSet>
+          <priceGroups>
+            <PriceGroup id="single@price_band_1.00" version="1.0">
+              <members>
+                <UsageParameterPrice id="single@price_band_1.00@adult" version="1.0">
+                  <Amount>1.00</Amount>
+                  <UserProfileRef version="1.0" ref="adult"/>
+                </UsageParameterPrice>
+                <UsageParameterPrice id="single@price_band_1.00@youth" version="1.0">
+                  <Amount>0.50</Amount>
+                  <DiscountingRuleRef version="1.0" ref="discount@youth"/>
+                  <UserProfileRef version="1.0" ref="youth"/>
+                </UsageParameterPrice>
+              </members>
+            </PriceGroup>
+            <PriceGroup id="single@price_band_1.10" version="1.0">
+              <members>
+                <UsageParameterPrice id="single@price_band_1.10@adult" version="1.0">
+                  <Amount>1.10</Amount>
+                  <UserProfileRef version="1.0" ref="adult"/>
+                </UsageParameterPrice>
+                <UsageParameterPrice id="single@price_band_1.10@youth" version="1.0">
+                  <Amount>0.55</Amount>
+                  <DiscountingRuleRef version="1.0" ref="discount@youth"/>
+                  <UserProfileRef version="1.0" ref="youth"/>
+                </UsageParameterPrice>
+              </members>
+            </PriceGroup>
+            <PriceGroup id="single@price_band_1.70" version="1.0">
+              <members>
+                <UsageParameterPrice id="single@price_band_1.70@adult" version="1.0">
+                  <Amount>1.70</Amount>
+                  <UserProfileRef version="1.0" ref="adult"/>
+                </UsageParameterPrice>
+                <UsageParameterPrice id="single@price_band_1.70@youth" version="1.0">
+                  <Amount>0.85</Amount>
+                  <DiscountingRuleRef version="1.0" ref="discount@youth"/>
+                  <UserProfileRef version="1.0" ref="youth"/>
+                </UsageParameterPrice>
+              </members>
+            </PriceGroup>
+            <PriceGroup id="return@price_band_1.60" version="1.0">
+              <members>
+                <UsageParameterPrice id="return@price_band_1.60@adult" version="1.0">
+                  <Amount>1.60</Amount>
+                  <UserProfileRef version="1.0" ref="adult"/>
+                </UsageParameterPrice>
+                <UsageParameterPrice id="return@price_band_1.60@youth" version="1.0">
+                  <Amount>0.80</Amount>
+                  <DiscountingRuleRef version="1.0" ref="discount@youth"/>
+                  <UserProfileRef version="1.0" ref="youth"/>
+                </UsageParameterPrice>
+              </members>
+            </PriceGroup>
+            <PriceGroup id="return@price_band_2.40" version="1.0">
+              <members>
+                <UsageParameterPrice id="return@price_band_2.40@adult" version="1.0">
+                  <Amount>2.40</Amount>
+                  <UserProfileRef version="1.0" ref="adult"/>
+                </UsageParameterPrice>
+                <UsageParameterPrice id="return@price_band_2.40@youth" version="1.0">
+                  <Amount>1.20</Amount>
+                  <DiscountingRuleRef version="1.0" ref="discount@youth"/>
+                  <UserProfileRef version="1.0" ref="youth"/>
+                </UsageParameterPrice>
+              </members>
+            </PriceGroup>
+          </priceGroups>
+          <fareTables>
+            <FareTable id="Trip@single-SOP@p-ticket@Line_16" version="1.0">
+              <Name>Huddersfield - South Crosland</Name>
+              <Description>Fare prices</Description>
+              <pricesFor>
+                <PreassignedFareProductRef version="1.0" ref="Trip@single"/>
+                <SalesOfferPackageRef version="1.0" ref="Trip@single-SOP@p-ticket"/>
+              </pricesFor>
+              <usedIn>
+                <TariffRef version="1.0" ref="Tariff@single@Line_16"/>
+              </usedIn>
+              <specifics>
+                <LineRef version="1.0" ref="016"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+              </specifics>
+              <includes>
+                <FareTable id="Trip@single-SOP@p-ticket@Line_16@adult" version="1.0">
+                  <Name>Adult fares </Name>
+                  <Description>Adult single Fares - Organised as a fare triangle</Description>
+                  <pricesFor>
+                    <UserProfileRef version="1.0" ref="adult"/>
+                  </pricesFor>
+                  <rows>
+                    <FareTableRow id="Trip@single-SOP@p-ticket@Line_16@adult@r1@Piccadilly_(York)-1" version="1.0">
+                      <Name>Piccadilly (York)</Name>
+                      <representing>
+                        <FareZoneRef version="1.0" ref="fs@Piccadilly_(York)"/>
+                      </representing>
+                    </FareTableRow>
+                    <FareTableRow id="Trip@single-SOP@p-ticket@Line_16@adult@r2@Rail_Station-2" version="1.0">
+                      <Name>Rail Station</Name>
+                      <representing>
+                        <FareZoneRef version="1.0" ref="fs@Rail_Station"/>
+                      </representing>
+                    </FareTableRow>
+                    <FareTableRow id="Trip@single-SOP@p-ticket@Line_16@adult@r3@Blossom_Street-3" version="1.0">
+                      <Name>Blossom Street</Name>
+                      <representing>
+                        <FareZoneRef version="1.0" ref="fs@Blossom_Street"/>
+                      </representing>
+                    </FareTableRow>
+                    <FareTableRow id="Trip@single-SOP@p-ticket@Line_16@adult@r4@Cambridge_Street_(York)-4" version="1.0">
+                      <Name>Cambridge Street (York)</Name>
+                      <representing>
+                        <FareZoneRef version="1.0" ref="fs@Cambridge_Street_(York)"/>
+                      </representing>
+                    </FareTableRow>
+                    <FareTableRow id="Trip@single-SOP@p-ticket@Line_16@adult@r5@Holl_Bank/Beech_Ave-5" version="1.0">
+                      <Name>Holl Bank/Beech Ave</Name>
+                      <representing>
+                        <FareZoneRef version="1.0" ref="fs@Holl_Bank/Beech_Ave"/>
+                      </representing>
+                    </FareTableRow>
+                    <FareTableRow id="Trip@single-SOP@p-ticket@Line_16@adult@r6@Nursery_Drive-6" version="1.0">
+                      <Name>Nursery Drive</Name>
+                      <representing>
+                        <FareZoneRef version="1.0" ref="fs@Nursery_Drive"/>
+                      </representing>
+                    </FareTableRow>
+                    <FareTableRow id="Trip@single-SOP@p-ticket@Line_16@adult@r7@Mattison_Way-7" version="1.0">
+                      <Name>Mattison Way</Name>
+                      <representing>
+                        <FareZoneRef version="1.0" ref="fs@Mattison_Way"/>
+                      </representing>
+                    </FareTableRow>
+                  </rows>
+                  <includes>
+                    <FareTable id="Acomb_Green_Lane" version="1.0">
+                      <Name>Acomb Green Lane</Name>
+                      <Description>Column 1</Description>
+                      <specifics>
+                        <TariffZoneRef version="1.0" ref="fs@Acomb_Green_Lane"/>
+                      </specifics>
+                      <columns>
+                        <FareTableColumn id="Trip@single-SOP@p-ticket@Line_16@adult@c1@Acomb_Green_Lane-1" version="1.0">
+                          <Name>Acomb Green Lane</Name>
+                          <representing>
+                            <FareZoneRef version="1.0" ref="fs@Acomb_Green_Lane"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Acomb_Green_Lane-1" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Acomb_Green_Lane+Mattison_Way" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.10@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Acomb_Green_Lane+Mattison_Way"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c1@Acomb_Green_Lane" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r7@Mattison_Way" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Acomb_Green_Lane-2" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Acomb_Green_Lane+Nursery_Drive" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.10@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Acomb_Green_Lane+Nursery_Drive"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c1@Acomb_Green_Lane" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r6@Nursery_Drive" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Acomb_Green_Lane-3" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Acomb_Green_Lane+Holl_Bank/Beech_Ave" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.10@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Acomb_Green_Lane+Holl_Bank/Beech_Ave"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c1@Acomb_Green_Lane" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r5@Holl_Bank/Beech_Ave" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Acomb_Green_Lane-4" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Acomb_Green_Lane+Cambridge_Street" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.70@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Acomb_Green_Lane+Cambridge_Street"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c1@Acomb_Green_Lane" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r4@Cambridge_Street" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Acomb_Green_Lane-5" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Acomb_Green_Lane+Blossom_Street" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.70@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Acomb_Green_Lane+Blossom_Street"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c1@Acomb_Green_Lane" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r3@Blossom_Street" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Acomb_Green_Lane-6" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Acomb_Green_Lane+Rail_Station" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.70@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Acomb_Green_Lane+Rail_Station"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c1@Acomb_Green_Lane" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r2@Rail_Station" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Acomb_Green_Lane-7" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Acomb_Green_Lane+Piccadilly_(York)" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.70@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Acomb_Green_Lane+Piccadilly_(York)"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c1@Acomb_Green_Lane" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r1@Piccadilly_(York)" versionRef="1"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                    <FareTable id="Mattison_Way" version="1.0">
+                      <Name>Mattison Way</Name>
+                      <Description>Column 2</Description>
+                      <specifics>
+                        <TariffZoneRef version="1.0" ref="fs@Mattison_Way"/>
+                      </specifics>
+                      <columns>
+                        <FareTableColumn id="Trip@single-SOP@p-ticket@Line_16@adult@c2@Mattison_Way-2" version="1.0">
+                          <Name>Mattison Way</Name>
+                          <representing>
+                            <FareZoneRef version="1.0" ref="fs@Mattison_Way"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Mattison_Way-1" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Mattison_Way+Nursery_Drive" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.10@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Mattison_Way+Nursery_Drive"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c2@Mattison_Way" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r6@Nursery_Drive" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Mattison_Way-2" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Mattison_Way+Holl_Bank/Beech_Ave" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.10@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Mattison_Way+Holl_Bank/Beech_Ave"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c2@Mattison_Way" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r5@Holl_Bank/Beech_Ave" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Mattison_Way-3" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Mattison_Way+Cambridge_Street" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.70@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Mattison_Way+Cambridge_Street"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c2@Mattison_Way" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r4@Cambridge_Street" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Mattison_Way-4" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Mattison_Way+Blossom_Street" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.70@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Mattison_Way+Blossom_Street"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c2@Mattison_Way" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r3@Blossom_Street" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Mattison_Way-5" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Mattison_Way+Rail_Station" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.70@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Mattison_Way+Rail_Station"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c2@Mattison_Way" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r2@Rail_Station" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Mattison_Way-6" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Mattison_Way+Piccadilly_(York)" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.70@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Mattison_Way+Piccadilly_(York)"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c2@Mattison_Way" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r1@Piccadilly_(York)" versionRef="1"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                    <FareTable id="Nursery_Drive" version="1.0">
+                      <Name>Nursery Drive</Name>
+                      <Description>Column 3</Description>
+                      <specifics>
+                        <TariffZoneRef version="1.0" ref="fs@Nursery_Drive"/>
+                      </specifics>
+                      <columns>
+                        <FareTableColumn id="Trip@single-SOP@p-ticket@Line_16@adult@c3@Nursery_Drive-3" version="1.0">
+                          <Name>Nursery Drive</Name>
+                          <representing>
+                            <FareZoneRef version="1.0" ref="fs@Nursery_Drive"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Nursery_Drive-1" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Nursery_Drive+Holl_Bank/Beech_Ave" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.10@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Nursery_Drive+Holl_Bank/Beech_Ave"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c3@Nursery_Drive" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r5@Holl_Bank/Beech_Ave" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Nursery_Drive-2" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Nursery_Drive+Cambridge_Street_(York)" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.10@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Nursery_Drive+Cambridge_Street_(York)"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c3@Nursery_Drive" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r4@Cambridge_Street_(York)" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Nursery_Drive-3" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Nursery_Drive+Blossom_Street" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.10@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Nursery_Drive+Blossom_Street"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c3@Nursery_Drive" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r3@Blossom_Street" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Nursery_Drive-4" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Nursery_Drive+Rail_Station" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.70@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Nursery_Drive+Rail_Station"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c3@Nursery_Drive" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r2@Rail_Station" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Nursery_Drive-5" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Nursery_Drive+Piccadilly_(York)" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.70@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Nursery_Drive+Piccadilly_(York)"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c3@Nursery_Drive" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r1@Piccadilly_(York)" versionRef="1"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                    <FareTable id="Holl_Bank/Beech_Ave+Cambridge_Street" version="1.0">
+                      <Name>Holl Bank/Beech Ave</Name>
+                      <Description>Column 4</Description>
+                      <specifics>
+                        <TariffZoneRef version="1.0" ref="fs@Holl_Bank/Beech_Ave"/>
+                      </specifics>
+                      <columns>
+                        <FareTableColumn id="Trip@single-SOP@p-ticket@Line_16@adult@c4@Holl_Bank/Beech_Ave-4" version="1.0">
+                          <Name>Holl Bank/Beech Ave</Name>
+                          <representing>
+                            <FareZoneRef version="1.0" ref="fs@Nursery_Drive"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Holl_Bank/Beech_Ave-1" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Holl_Bank/Beech_Ave+Cambridge_Street" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.10@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Holl_Bank/Beech_Ave+Cambridge_Street"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c4@Holl_Bank/Beech_Ave" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r4@Cambridge_Street" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Holl_Bank/Beech_Ave-2" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Holl_Bank/Beech_Ave+Blossom_Street" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.10@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Holl_Bank/Beech_Ave+Blossom_Street"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c4@Holl_Bank/Beech_Ave" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r3@Blossom_Street" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Holl_Bank/Beech_Ave-3" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Holl_Bank/Beech_Ave+Rail_Station" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.70@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Holl_Bank/Beech_Ave+Rail_Station"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c4@Holl_Bank/Beech_Ave" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r2@Rail_Station" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Holl_Bank/Beech_Ave-4" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Holl_Bank/Beech_Ave+Piccadilly_(York)" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.70@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Holl_Bank/Beech_Ave+Piccadilly_(York)"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c4@Holl_Bank/Beech_Ave" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r1@Piccadilly_(York)" versionRef="1"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                    <FareTable id="Cambridge_Street_(York)" version="1.0">
+                      <Name>Cambridge Street (York)</Name>
+                      <Description>Column 5</Description>
+                      <specifics>
+                        <TariffZoneRef version="1.0" ref="fs@Cambridge_Street_(York)"/>
+                      </specifics>
+                      <columns>
+                        <FareTableColumn id="Trip@single-SOP@p-ticket@Line_16@adult@c5@Cambridge_Street_(York)-5" version="1.0">
+                          <Name>Cambridge Street (York)</Name>
+                          <representing>
+                            <FareZoneRef version="1.0" ref="fs@Cambridge_Street_(York)"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Cambridge_Street_(York)-1" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Cambridge_Street_(York)+Blossom_Street" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.00@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Cambridge_Street_(York)+Blossom_Street"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c5@Cambridge_Street_(York)" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r3@Blossom_Street" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Cambridge_Street_(York)-2" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Cambridge_Street_(York)+Rail_Station" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.00@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Cambridge_Street_(York)+Rail_Station"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c5@Cambridge_Street_(York)" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r2@Rail_Station" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Cambridge_Street_(York)-3" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Cambridge_Street_(York)+Piccadilly_(York)" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.00@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Cambridge_Street_(York)+Piccadilly_(York)"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c5@Cambridge_Street_(York)" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r1@Piccadilly_(York)" versionRef="1"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                    <FareTable id="Blossom_Street" version="1.0">
+                      <Name>Blossom Street</Name>
+                      <Description>Column 6</Description>
+                      <specifics>
+                        <TariffZoneRef version="1.0" ref="fs@Blossom_Street"/>
+                      </specifics>
+                      <columns>
+                        <FareTableColumn id="Trip@single-SOP@p-ticket@Line_16@adult@c6@Blossom_Street-6" version="1.0">
+                          <Name>Blossom Street</Name>
+                          <representing>
+                            <FareZoneRef version="1.0" ref="fs@Blossom_Street"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Blossom_Street-1" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Blossom_Street+Rail_Station" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.00@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Blossom_Street+Rail_Station"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c6@Blossom_Street" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r2@Rail_Station" versionRef="1"/>
+                        </Cell>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Blossom_Street-2" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Blossom_Street+Piccadilly_(York)" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.00@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Blossom_Street+Piccadilly_(York)"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c6@Blossom_Street" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r1@Piccadilly_(York)" versionRef="1"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                    <FareTable id="Rail_Station" version="1.0">
+                      <Name>Rail Station</Name>
+                      <Description>Column 7</Description>
+                      <specifics>
+                        <TariffZoneRef version="1.0" ref="fs@Rail_Station"/>
+                      </specifics>
+                      <columns>
+                        <FareTableColumn id="Trip@single-SOP@p-ticket@Line_16@adult@c7@Rail_Station-7" version="1.0">
+                          <Name>Rail Station</Name>
+                          <representing>
+                            <FareZoneRef version="1.0" ref="fs@Rail_Station"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="Trip@single-SOP@p-ticket@Line_16@adult@Rail_Station-1" version="1.0">
+                          <DistanceMatrixElementPrice id="Trip@single-SOP@p-ticket@Line_16@adult@Rail_Station+Piccadilly_(York)" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="single@price_band_1.00@adult"/>
+                            <DistanceMatrixElementRef version="1.0" ref="Rail_Station+Piccadilly_(York)"/>
+                          </DistanceMatrixElementPrice>
+                          <ColumnRef ref="Trip@single-SOP@p-ticket@Line_16@adult@c7@Rail_Station" versionRef="1"/>
+                          <RowRef ref="Trip@single-SOP@p-ticket@Line_16@adult@r1@Piccadilly_(York)" versionRef="1"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                  </includes>
+                </FareTable>
+              </includes>
+            </FareTable>
+          </fareTables>
+        </FarePriceFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc" dataSourceRef="fxc:common" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+      <ValidBetween>
+        <FromDate>2015-02-01T00:00:00</FromDate>
+        <ToDate>2020-12-31T12:00:00</ToDate>
+      </ValidBetween>
+      <Name>UK FXCP Passenger Information Profile common resources</Name>
+      <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc"/>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="fxc"/>
+        <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:common"/>
+        <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+      </FrameDefaults>
+      <frames>
+        <FareFrame id="fxc:Common_UK_Fare_Components" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>Common Country independent fare component</Name>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="fxc"/>
+            <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:common"/>
+            <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+          </FrameDefaults>
+          <PricingParameterSet id="fxc:Common_Resources" version="fxc:v1.0">
+            <priceUnits>
+              <PriceUnit id="fxc:GBP" version="fxc:v1.0">
+                <privateCodes>
+                  <PrivateCode>�</PrivateCode>
+                </privateCodes>
+                <Name>Pound Sterling</Name>
+                <Precision>2</Precision>
+              </PriceUnit>
+              <PriceUnit id="fxc:EUR" version="fxc:v1.0">
+                <privateCodes>
+                  <PrivateCode>�</PrivateCode>
+                </privateCodes>
+                <Name>Euro</Name>
+                <Precision>2</Precision>
+              </PriceUnit>
+            </priceUnits>
+          </PricingParameterSet>
+          <geographicalUnits>
+            <GeographicalUnit id="fxc:mi" version="fxc:v1.0">
+              <Name>Distance Unit Miles</Name>
+            </GeographicalUnit>
+            <GeographicalUnit id="fxc:km" version="fxc:v1.0">
+              <Name>Distance Unit Kilometres</Name>
+            </GeographicalUnit>
+            <GeographicalUnit id="fxc:unit_stage" version="fxc:v1.0">
+              <Name>Distance Unit Stage</Name>
+            </GeographicalUnit>
+          </geographicalUnits>
+          <usageParameters>
+            <UserProfile id="fxc:adult" version="fxc:v1.0">
+              <Name>Adult</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:none"/>
+              <companionProfiles>
+                <CompanionProfile id="fxc:adult@infant" version="fxc:v1.0">
+                  <UserProfileRef version="fxc:v1.0" ref="fxc:infant"/>
+                  <MinimumNumberOfPersons>0</MinimumNumberOfPersons>
+                  <MaximumNumberOfPersons>3</MaximumNumberOfPersons>
+                </CompanionProfile>
+              </companionProfiles>
+            </UserProfile>
+            <UserProfile id="fxc:child" version="fxc:v1.0">
+              <Name>Child</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:child"/>
+              <MinimumAge>5</MinimumAge>
+              <MaximumAge>15</MaximumAge>
+            </UserProfile>
+            <UserProfile id="fxc:infant" version="fxc:v1.0">
+              <Name>Infant</Name>
+              <Description>Up to three children under 5 years of age, accompanied by a fare paying adult or child passenger, and not occupying a seat, may travel free of charge on the Company's services.</Description>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:infant"/>
+              <MinimumAge>0</MinimumAge>
+              <MaximumAge>4</MaximumAge>
+              <DiscountBasis>free</DiscountBasis>
+              <companionProfiles>
+                <CompanionProfile id="fxc:infant@adult" version="fxc:v1.0">
+                  <UserProfileRef version="fxc:v1.0" ref="fxc:adult"/>
+                  <MinimumNumberOfPersons>1</MinimumNumberOfPersons>
+                  <MaximumNumberOfPersons>1</MaximumNumberOfPersons>
+                  <DiscountBasis>none</DiscountBasis>
+                </CompanionProfile>
+              </companionProfiles>
+            </UserProfile>
+            <UserProfile id="fxc:senior" version="fxc:v1.0">
+              <Name>Senior</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:senior"/>
+              <ProofRequired>membershipCard</ProofRequired>
+              <DiscountBasis>discount</DiscountBasis>
+            </UserProfile>
+          </usageParameters>
+          <distributionChannels>
+            <DistributionChannel id="fxc:online" version="fxc:v1.0">
+              <ShortName>Internet sales</ShortName>
+              <alternativeNames>
+                <AlternativeName id="fxc:online_de-1" version="fxc:v1.0">
+                  <Name lang="de">Internetverkauf</Name>
+                </AlternativeName>
+                <AlternativeName id="fxc:online_fr-1" version="fxc:v1.0">
+                  <Name lang="fr">A vendre par l'internet</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <DistributionChannelType>online</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:at_stop" version="fxc:v1.0">
+              <ShortName>In station sale by machine, counter or payg</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:self_service_ticket_machine" version="fxc:v1.0">
+              <ShortName>Automatic Ticket Machine</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:pay_as_you_go_device" version="fxc:v1.0">
+              <ShortName>Automatic Ticket Machine</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:at_counter" version="fxc:v1.0">
+              <ShortName>Ticket counter sale</ShortName>
+              <alternativeNames>
+                <AlternativeName id="fxc:at_counter_de-1" version="fxc:v1.0">
+                  <Name lang="de">Schalter</Name>
+                </AlternativeName>
+                <AlternativeName id="fxc:at_counter_fr-1" version="fxc:v1.0">
+                  <Name lang="fr">A vendre par le guichet</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <DistributionChannelType>atStop</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:on_board" version="fxc:v1.0">
+              <ShortName>on_board</ShortName>
+              <DistributionChannelType>onBoard</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:call_centre" version="fxc:v1.0">
+              <ShortName>Call Centre</ShortName>
+              <DistributionChannelType>telephone</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:operator_travel_shop" version="fxc:v1.0">
+              <ShortName>Operator Travel Shop</ShortName>
+              <DistributionChannelType>telephone</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:travel_agent" version="fxc:v1.0">
+              <ShortName>Travel Agent</ShortName>
+              <DistributionChannelType>agency</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:employee_organisation" version="fxc:v1.0">
+              <ShortName>Employee Organisation</ShortName>
+              <DistributionChannelType>other</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:statutory_organisation" version="fxc:v1.0">
+              <ShortName>Statutory Organisation</ShortName>
+              <DistributionChannelType>other</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+          </distributionChannels>
+          <fulfilmentMethods>
+            <FulfilmentMethod id="fxc:collect_on_board" version="fxc:v1.0">
+              <Name>Collect on board</Name>
+              <FulfilmentMethodType>conductor</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:hand_written_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_from_machine" version="fxc:v1.0">
+              <Name>Collect from machine</Name>
+              <FulfilmentMethodType>ticketMachine</FulfilmentMethodType>
+              <RequiresBookingReference>true</RequiresBookingReference>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_at_counter" version="fxc:v1.0">
+              <Name>Collect at counter</Name>
+              <FulfilmentMethodType>ticketOffice</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:hand_written_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_from_agent" version="fxc:v1.0">
+              <Name>Travel agent issues ticket directly</Name>
+              <FulfilmentMethodType>agent</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:electronic_document"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:mobile_app" version="fxc:v1.0">
+              <Name>Mobile App</Name>
+              <FulfilmentMethodType>mobileApp</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:mobile_app_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:self_print" version="fxc:v1.0">
+              <Name>Self Print</Name>
+              <FulfilmentMethodType>selfprint</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:self_print_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:electronic_document"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:online_propagation" version="fxc:v1.0">
+              <Name>Online propagation</Name>
+              <FulfilmentMethodType>validator</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:mobile_app_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:email" version="fxc:v1.0">
+              <Name>EMAIL</Name>
+              <FulfilmentMethodType>email</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:self_print_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:post" version="fxc:v1.0">
+              <Name>Send ticket by post</Name>
+              <FulfilmentMethodType>post</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:courier" version="fxc:v1.0">
+              <Name>Send ticket by courier</Name>
+              <FulfilmentMethodType>other</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+          </fulfilmentMethods>
+          <typesOfTravelDocuments>
+            <TypeOfTravelDocument id="fxc:distribution_channel_dependent" version="fxc:v1.0">
+              <Name>Depends on channel used</Name>
+              <MediaType>other</MediaType>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:printed_ticket" version="fxc:v1.0">
+              <Name>Printed Ticket</Name>
+              <MediaType>paperTicket</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:hand_written_ticket" version="fxc:v1.0">
+              <Name>Hand written ticket</Name>
+              <MediaType>paperTicket</MediaType>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:magstripe_printed_ticket" version="fxc:v1.0">
+              <Name>Printed Ticket with magnetic Stripe</Name>
+              <MediaType>paperTicket</MediaType>
+              <MachineReadable>magneticStrip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:self_print_ticket" version="fxc:v1.0">
+              <MediaType>selfPrintPaperTicket</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:pass" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>barCode</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:mobile_app_ticket" version="fxc:v1.0">
+              <MediaType>mobileApp</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:smart_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>nfc chip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:contactless_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>nfc chip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:electronic_document" version="fxc:v1.0">
+              <MediaType>none</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:membership_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>none</MachineReadable>
+            </TypeOfTravelDocument>
+          </typesOfTravelDocuments>
+        </FareFrame>
+        <ResourceFrame id="fxc:UK_Bus_Tariffs@Common_Resources" dataSourceRef="fxc:common" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>NaBT Common Country independent code values</Name>
+          <codespaces>
+            <Codespace id="fxc">
+              <Xmlns>fxc</Xmlns>
+              <XmlnsUrl>http://farexchange.org.uk/fxc</XmlnsUrl>
+              <Description>National Bus Tariff Profile metadata</Description>
+            </Codespace>
+            <Codespace id="napt">
+              <Xmlns>napt</Xmlns>
+              <XmlnsUrl>http://naptan.org.uk/napt</XmlnsUrl>
+              <Description>NaPTAN metadata</Description>
+            </Codespace>
+            <Codespace id="naptStop">
+              <Xmlns>naptStop</Xmlns>
+              <XmlnsUrl>http://naptan.org.uk/stops</XmlnsUrl>
+              <Description>T stop data</Description>
+            </Codespace>
+            <Codespace id="nptg">
+              <Xmlns>nptg</Xmlns>
+              <XmlnsUrl>http://nptg.org.uk/</XmlnsUrl>
+              <Description>National Public Transport gazetteer</Description>
+            </Codespace>
+            <Codespace id="nptgLocality">
+              <Xmlns>nptgLocality</Xmlns>
+              <XmlnsUrl>http://nptg.org.uk/locations</XmlnsUrl>
+              <Description>National Public Transport gazetteer locations</Description>
+            </Codespace>
+            <Codespace id="nptgTariffZone">
+              <Xmlns>nptgTariffZone</Xmlns>
+              <XmlnsUrl>http://nptg.org.uk/tariffZones</XmlnsUrl>
+              <Description>National Public Transport gazetteer plus bus zones</Description>
+            </Codespace>
+            <Codespace id="nptgUkAdministrativeArea">
+              <Xmlns>nptgUkAdministrativeArea</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/adminAreas</XmlnsUrl>
+              <Description>UK National Public Transport gazetteer. Codes of administrative areas, are unique within the UK.</Description>
+            </Codespace>
+            <Codespace id="noc">
+              <Xmlns>noc</Xmlns>
+              <XmlnsUrl>http://www.traveline.co.uk/noc</XmlnsUrl>
+              <Description>UKnational operator codes</Description>
+            </Codespace>
+          </codespaces>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="fxc"/>
+            <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:common"/>
+            <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+            <DefaultLocale>
+              <TimeZoneOffset>0</TimeZoneOffset>
+              <TimeZone>GMT</TimeZone>
+              <SummerTimeZoneOffset>1</SummerTimeZoneOffset>
+              <SummerTimeZone>BST</SummerTimeZone>
+              <DefaultLanguage>en</DefaultLanguage>
+            </DefaultLocale>
+            <DefaultLocationSystem>WGS84</DefaultLocationSystem>
+            <DefaultSystemOfUnits>SiKilometresAndMetres</DefaultSystemOfUnits>
+            <DefaultCurrency>GBP</DefaultCurrency>
+          </FrameDefaults>
+          <dataSources>
+            <DataSource id="fxc:common" version="fxc:v1.0">
+              <Email>standards@nptg.org.uk</Email>
+            </DataSource>
+            <DataSource id="nptg:dft" version="1.0"/>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="fxc:FXC_metadata" version="fxc:v1.0">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="fxc:FXC_metadata:DfT" version="fxc:v1.0">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="fxc:v1.0" ref="fxc:DfT"/>
+                  <ResponsibleAreaRef ref="fxc:UK">TODO</ResponsibleAreaRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="fxc:Types_of_Specific_Frame_Basic" version="fxc:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of FXC Specific  Frame Basic </Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_COMMON:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP  common Local resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_CALENDAR:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP  Service calendar</Name>
+                  <FrameClassRef nameOfClass="ServiceCalendarFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Stops: NapTAN Stop Place  and NPTG Locations Frame</Name>
+                  <FrameClassRef nameOfClass="SiteFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_TIMETABLE:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Tietable: N</Name>
+                  <FrameClassRef nameOfClass="TimetableFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile common resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Offer_Frame_Basic" version="fxc::v2.4" classOfValues="TypeOfFrame">
+              <Name>Types of UK Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc" version="fxc:v1.0">
+                  <Name>UK FXCP composite used to group other UKmetadta</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Specific_Frame_for_Fares" version="fxc:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of FXC Specific  Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_COMMON:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile fare common paramaters</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_NETWORK:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile fare network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRODUCT:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Fare Porducts Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRICE:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Fare Prices Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Offer_Frame_for_Fares" version="fxc:v1.0" classOfValues="TypeOfFrame">
+              <Name>Types of UK Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container NETWORK OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:PointOfInterestClassification" version="fxc:v1.0" classOfValues="PointOfInterestClassification">
+              <Name>Types of POI</Name>
+              <values>
+                <PointOfInterestClassification id="fxc:operator_travel_shop" version="fxc:v1.0">
+                  <Name>Travel Shop</Name>
+                </PointOfInterestClassification>
+                <PointOfInterestClassification id="fxc:tourist_information_centre" version="fxc:v1.0">
+                  <Name>Tourist Information Centre</Name>
+                </PointOfInterestClassification>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:TypeOfFareZone" version="fxc:v1.0" classOfValues="TypeOfZone">
+              <Name>Types of Fare Zone</Name>
+              <values>
+                <TypeOfZone id="fxc:fare_zone@operator" version="fxc:v1.0">
+                  <Name>Operator defined zone</Name>
+                </TypeOfZone>
+                <TypeOfZone id="fxc:fare_zone@multi_operator" version="fxc:v1.0">
+                  <Name>MultiOperator defined zone</Name>
+                </TypeOfZone>
+                <TypeOfZone id="fxc:fare_zone@concessionary" version="fxc:v1.0">
+                  <Name>Concessionary scheme zone</Name>
+                </TypeOfZone>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:TypesOfProductCategory" version="fxc:v1.0" classOfValues="TypeOfProductCategory">
+              <Name>Types of Product Category</Name>
+              <values>
+                <TypeOfProductCategory id="fxc:urban_bus" version="fxc:v1.0">
+                  <Name>Urban Bus</Name>
+                </TypeOfProductCategory>
+                <TypeOfProductCategory id="fxc:rural_bus" version="fxc:v1.0">
+                  <Name>Rural Bus</Name>
+                </TypeOfProductCategory>
+                <TypeOfProductCategory id="fxc:park_and_ride" version="fxc:v1.0">
+                  <Name>Rural Bus</Name>
+                </TypeOfProductCategory>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:PurposesOfGrouping" version="fxc:v1.0" classOfValues="PurposeOfGrouping">
+              <Name>Purposes of Grouping</Name>
+              <values>
+                <PurposeOfGrouping id="fxc:route_exclusion" version="fxc:v1.0">
+                  <Name>Routes to be ommited</Name>
+                </PurposeOfGrouping>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:ChargingMoments" version="fxc:v1.0" classOfValues="ChargingMoment">
+              <Name>Charging Moments</Name>
+              <values>
+                <ChargingMoment id="fxc:prepayment" version="fxc:v1.0">
+                  <Name>Prepaid</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@pay_as_you_go" version="fxc:v1.0">
+                  <Name>Prepaid - pay as you go</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@bundled" version="fxc:v1.0">
+                  <Name>Prepaid - paid along with a base product</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@free" version="fxc:v1.0">
+                  <Name>Prepaid - free issue</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc::post_payment" version="fxc:v1.0">
+                  <Name>Prepaid</Name>
+                </ChargingMoment>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:TypesOfFareProduct@trip" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types Of Fare Product - Trip</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@trip@short_hop" version="fxc:v1.0">
+                  <Name>Short hop fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@trip@single" version="fxc:v1.0">
+                  <Name>single fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:era:standard_product@trip@time_limited" version="fxc:v1.0">
+                  <Name>Time Limited fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:special_product@Trip@period_single" version="fxc:v1.0">
+                  <Name>Period single fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:era:special_produc@tript@day_single" version="fxc:v1.0">
+                  <Name>Day retirn fare</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:TypesOfFareProduct@pass" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types Of Fare Product - Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@pass@day" version="fxc:v1.0">
+                  <Name>day pass - till end of fare day</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@pass@24H" version="fxc:v1.0">
+                  <Name>24H from time of activation</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@pass@period" version="fxc:v1.0">
+                  <Name>Pass for a specifed period</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:TypesOfFareProduct@carnet" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types Of Fare Product - Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@carnet@trips" version="fxc:v1.0">
+                  <Name>Carnet of trips.</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@carnet@days" version="fxc:v1.0">
+                  <Name>Carnet of 1 day' passes.</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:TypesOfFareProduct@discount" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types Of Fare Product - Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@discount@sales" version="fxc:v1.0">
+                  <Name>Sales discount righty</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@discount@usage" version="fxc:v1.0">
+                  <Name>Usage discount rights</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:TypesOfFareProduct@stored_value" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types Of Fare Product  - Epurse</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@stored_value@epurse" version="fxc:v1.0">
+                  <Name>Epurse</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:TypesOfSalesOfferPackage" version="fxc:v1.0" classOfValues="TypeOfSalesOfferPackage">
+              <Name>Types Of Sales Offer  Product</Name>
+              <values>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@all_operators" version="fxc:v1.0">
+                  <Name>Product is standrad and supported by all operators</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@multi_operator" version="fxc:v1.0">
+                  <Name>Product is standrad and supported by all operators</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@operator" version="fxc:v1.0">
+                  <Name>single operator standard product</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:special_product@operator" version="fxc:v1.0">
+                  <Name>single operator special product</Name>
+                </TypeOfSalesOfferPackage>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:ClassesOfUse" version="fxc:v1.0" classOfValues="ClassOfUse">
+              <Name>Classes of Use</Name>
+              <values>
+                <ClassOfUse id="fxc:first" version="fxc:v1.0">
+                  <Name>First Class</Name>
+                </ClassOfUse>
+                <ClassOfUse id="fxc:second" version="fxc:v1.0">
+                  <Name>Second Class</Name>
+                </ClassOfUse>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:TypesOfProjection" version="fxc:v1.0" classOfValues="TypeOfProjection">
+              <Name>TypesOf Projection</Name>
+              <values>
+                <TypeOfProjection id="fxc:tariff_zone_border" version="fxc:v1.0">
+                  <Name>The boundary stops for a fare_zone</Name>
+                </TypeOfProjection>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:TypesOfFareContractEntry" version="fxc:v1.0" classOfValues="TypeOfFareContractEntry">
+              <Name>Types of fare contract entry</Name>
+              <values>
+                <TypeOfFareContractEntry id="fxc:product_purchase" version="fxc:v1.0">
+                  <Name>Purchase</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:product_refund" version="fxc:v1.0">
+                  <Name>Refund</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:online_purchase" version="fxc:v1.0">
+                  <Name>Online Purchase</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:on_board_purchase" version="fxc:v1.0">
+                  <Name>Cash Purchase</Name>
+                </TypeOfFareContractEntry>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:TypesOfConcession" version="fxc:v1.0" classOfValues="TypeOfConcession">
+              <Name>Types of concession</Name>
+              <values>
+                <TypeOfConcession id="fxc:none" version="fxc:v1.0">
+                  <Name>Adult</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:infant" version="fxc:v1.0">
+                  <Name>Infant</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:child" version="fxc:v1.0">
+                  <Name>Child</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:youth" version="fxc:v1.0">
+                  <Name>Youth</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:school_pupil" version="fxc:v1.0">
+                  <Name>School pupil</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:student" version="fxc:v1.0">
+                  <Name>Student</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:young_adult" version="fxc:v1.0">
+                  <Name>Youth</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:senior" version="fxc:v1.0">
+                  <Name>Senior</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:registered_disabled" version="fxc:v1.0">
+                  <Name>Registered disabled</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:animal" version="fxc:v1.0">
+                  <Name>Animal</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:social" version="fxc:v1.0">
+                  <Name>Social</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:statutory" version="fxc:v1.0">
+                  <Name>Statutory</Name>
+                </TypeOfConcession>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:TypesOfTariff" version="fxc:v1.0" classOfValues="TypeOfTariff">
+              <Name>Types of Tariff</Name>
+              <values>
+                <TypeOfTariff id="fxc:Distance_kilometers" version="fxc:v1.0">
+                  <Name>Kilometer Distance Kilometers</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:flat" version="fxc:v1.0">
+                  <Name>Flat</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:point_to_point" version="fxc:v1.0">
+                  <Name>Point to point</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:zonal" version="fxc:v1.0">
+                  <Name>Zonal</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:section" version="fxc:v1.0">
+                  <Name>Section</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:banded" version="fxc:v1.0">
+                  <Name>Section</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:stored_value" version="fxc:v1.0">
+                  <Name>Stored value</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:multitrip" version="fxc:v1.0">
+                  <Name>Multitrip carnet</Name>
+                </TypeOfTariff>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:TypesOfAccessRightAssignment" version="fxc:v1.0" classOfValues="TypeOfAccessRightAssignment">
+              <Name>Types of Access right Assignment</Name>
+              <values>
+                <TypeOfAccessRightAssignment id="fxc:eligible" version="fxc:v1.0">
+                  <Name>Eligible for a product or discount</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access" version="fxc:v1.0">
+                  <Name>Grants access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:cannot_access" version="fxc:v1.0">
+                  <Name>Revokes access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:must_access" version="fxc:v1.0">
+                  <Name>Requires access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access_when" version="fxc:v1.0">
+                  <Name>Grants access rights to use or travel during some period</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access_if_purchased" version="fxc:v1.0">
+                  <Name>Right defines a property that may be Accessed if purchased</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_use_with_type_of_travel_document" version="fxc:v1.0">
+                  <Name>Right defines tyoe travel document condition</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:condition_of_use" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on use</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:condition_of_sale" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase" version="fxc:v1.0">
+                  <Name>Gives right to purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase_when" version="fxc:v1.0">
+                  <Name>Specifies when a purchase can be made</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase_where" version="fxc:v1.0">
+                  <Name>Specifies where a purchase can be made</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:gives_entitlement" version="fxc:v1.0">
+                  <Name>Gives right to other products</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:prerequisites" version="fxc:v1.0">
+                  <Name>Requires right to other products</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:penalties" version="fxc:v1.0">
+                  <Name>Penalties for misuuse</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_use_to_pay_for" version="fxc:v1.0">
+                  <Name>Gives ability to purchase automatically using</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:payment_schedule" version="fxc:v1.0">
+                  <Name>Specifies if subscription or single payment</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:reservation_condition" version="fxc:v1.0">
+                  <Name>Indicates need for reservation</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:distribution_channel_restriction" version="fxc:v1.0">
+                  <Name>Constrains availability for distribution by a channel</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:takes_properties_from_group" version="fxc:v1.0">
+                  <Name>Takes properties from group package</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:quota_applies" version="fxc:v1.0">
+                  <Name>Quota applies</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:validity_chaining" version="fxc:v1.0">
+                  <Name>Quota applies</Name>
+                </TypeOfAccessRightAssignment>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <GeneralOrganisation id="fxc:DfT" version="fxc:v1.0">
+              <Name>Department for Transport</Name>
+              <ShortName>DfT</ShortName>
+              <OrganisationType>statutoryBody</OrganisationType>
+            </GeneralOrganisation>
+            <Operator id="uic:operator:1170" version="fxc:v1.0">
+              <PublicCode>ATOC</PublicCode>
+              <Name>Association of Train Operating Companies Limited</Name>
+              <ShortName>UIC</ShortName>
+              <ValidityPeriod>
+                <FromDate>2001-01-01T00:00:00Z</FromDate>
+                <ToDate>2020-01-01T00:00:00Z</ToDate>
+              </ValidityPeriod>
+              <CountryRef ref="uk" refPrincipality="GB-UKM"/>
+            </Operator>
+            <Operator id="uic:Station_Management:0070" version="fxc:v1.0">
+              <PublicCode>NR</PublicCode>
+              <Name>Network Rail Limited</Name>
+              <ShortName>Network Rail</ShortName>
+              <ValidityPeriod>
+                <FromDate>2003-09-22T00:00:00Z</FromDate>
+                <ToDate>2020-01-01T00:00:00Z</ToDate>
+              </ValidityPeriod>
+              <CountryRef ref="uk" refPrincipality="GB-UKM"/>
+            </Operator>
+          </organisations>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.04:NO-NeTEx-networktimetable:1.0">
+  <PublicationTimestamp>2016-05-20T15:03:03Z</PublicationTimestamp>
+  <ParticipantRef>RUT</ParticipantRef>
+  <Description>Ruter linje 61A: Tveita Solfjellet</Description>
+  <dataObjects>
+    <CompositeFrame id="RUT:Norway:CompositeFrame:0061" created="2015-12-13T00:00:00Z" version="any">
+      <ValidBetween/>
+      <codespaces>
+        <Codespace id="ruter">
+          <Xmlns>RUT</Xmlns>
+          <XmlnsUrl>http://www.ruter.no/</XmlnsUrl>
+        </Codespace>
+        <Codespace id="nsr">
+          <Xmlns>NSR</Xmlns>
+          <XmlnsUrl>http://www.rutebanken.no/nasjonltstoppestedregister</XmlnsUrl>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="ruter"/>
+        <DefaultLocale>
+          <TimeZone>CET</TimeZone>
+          <SummerTimeZone>CEST</SummerTimeZone>
+          <DefaultLanguage>no</DefaultLanguage>
+        </DefaultLocale>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="RUT:ResourceFrame:RF1" version="any">
+          <organisations>
+            <Authority id="RUT:Company:0" version="any">
+              <CompanyNumber>991609407</CompanyNumber>
+              <Name>Ruter#</Name>
+              <LegalName>RUTER AS</LegalName>
+              <OrganisationType>authority</OrganisationType>
+            </Authority>
+            <Operator id="RUT:Company:1" version="any">
+              <CompanyNumber>985615616</CompanyNumber>
+              <Name>Unibuss</Name>
+              <LegalName>UNIBUSS AS</LegalName>
+              <ContactDetails>
+                <Phone>0047 177</Phone>
+                <Url>http://www.ruter.no</Url>
+                <FurtherDetails>Kontaktskjema på websider</FurtherDetails>
+              </ContactDetails>
+            </Operator>
+          </organisations>
+        </ResourceFrame>
+        <SiteFrame id="RUT:SiteFrame:SF01" version="any">
+          <stopPlaces>
+            <StopPlace id="NSR:StopPlace:03011537" version="any">
+              <Name>Larsbråten</Name>
+              <quays>
+                <Quay id="NSR:Quay:0301153701" version="any"/>
+              </quays>
+            </StopPlace>
+            <StopPlace id="NSR:StopPlace:03011525" version="any">
+              <Name>Tveita bedriftsområde</Name>
+              <quays>
+                <Quay id="NSR:Quay:0301152501" version="any"/>
+                <Quay id="NSR:Quay:0301152502" version="any"/>
+              </quays>
+            </StopPlace>
+            <StopPlace id="NSR:StopPlace:03011536" version="any">
+              <Name>Solfjellet</Name>
+              <quays>
+                <Quay id="NSR:Quay:0301153601" version="any"/>
+              </quays>
+            </StopPlace>
+            <StopPlace id="NSR:StopPlace:03011522" version="any">
+              <Name>Tveita</Name>
+              <quays>
+                <Quay id="NSR:Quay:0301152202" version="any"/>
+              </quays>
+            </StopPlace>
+            <StopPlace id="NSR:StopPlace:03011521" version="any">
+              <Name>Tveita T</Name>
+              <quays>
+                <Quay id="NSR:Quay:0301152101" version="any"/>
+                <Quay id="NSR:Quay:0301152102" version="any"/>
+              </quays>
+            </StopPlace>
+          </stopPlaces>
+        </SiteFrame>
+        <ServiceFrame id="RUT:ServiceFrame:0061" version="any">
+          <Network id="RUT:GroupOfLine:RuterBuss" changed="2015-12-13T00:00:00Z" version="any">
+            <Name>Ruter#</Name>
+          </Network>
+          <directions>
+            <Direction id="RUT:Route:0061101:Direction" version="any">
+              <Name>Rundtur</Name>
+              <DirectionType>clockwise</DirectionType>
+            </Direction>
+          </directions>
+          <routePoints>
+            <RoutePoint id="RUT:RoutePoint:0061101A0A0061101001" version="any">
+              <projections>
+                <PointProjection id="RUT:PointProjection:0061101A0A0061101001" version="any">
+                  <ProjectToPointRef version="any" ref="RUT:ScheduledStopPoint:0061101001"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RUT:RoutePoint:0061101A2A0061101003" version="any">
+              <projections>
+                <PointProjection id="RUT:PointProjection:0061101A2A0061101003" version="any">
+                  <ProjectToPointRef version="any" ref="RUT:ScheduledStopPoint:0061101003"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RUT:RoutePoint:0061101A3A0061101004" version="any">
+              <projections>
+                <PointProjection id="RUT:PointProjection:0061101A3A0061101004" version="any">
+                  <ProjectToPointRef version="any" ref="RUT:ScheduledStopPoint:0061101004"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+            <RoutePoint id="RUT:RoutePoint:0061101A6A0061101007" version="any">
+              <projections>
+                <PointProjection id="RUT:PointProjection:0061101A6A0061101007" version="any">
+                  <ProjectToPointRef version="any" ref="RUT:ScheduledStopPoint:0061101007"/>
+                </PointProjection>
+              </projections>
+            </RoutePoint>
+          </routePoints>
+          <routes>
+            <Route id="RUT:Route:0061101" version="any">
+              <Name>Tveita - Solfjellet - Larsbråten - Tveita</Name>
+              <LineRef ref="RUT:Line:0061"/>
+              <DirectionRef version="any" ref="RUT:Route:0061101:Direction"/>
+              <pointsInSequence>
+                <PointOnRoute id="RUT:PointOnRoute:0061101001-0" version="any" order="1">
+                  <RoutePointRef version="any" ref="RUT:RoutePoint:0061101A0A0061101001"/>
+                </PointOnRoute>
+                <PointOnRoute id="RUT:PointOnRoute:0061101003-2" version="any" order="2">
+                  <RoutePointRef version="any" ref="RUT:RoutePoint:0061101A2A0061101003"/>
+                </PointOnRoute>
+                <PointOnRoute id="RUT:PointOnRoute:0061101004-3" version="any" order="3">
+                  <RoutePointRef version="any" ref="RUT:RoutePoint:0061101A3A0061101004"/>
+                </PointOnRoute>
+                <PointOnRoute id="RUT:PointOnRoute:0061101007-6" version="any" order="4">
+                  <RoutePointRef version="any" ref="RUT:RoutePoint:0061101A6A0061101007"/>
+                </PointOnRoute>
+              </pointsInSequence>
+            </Route>
+          </routes>
+          <lines>
+            <Line id="RUT:Line:0061" version="any">
+              <Name>Tveita T</Name>
+              <TransportMode>bus</TransportMode>
+              <PublicCode>61A</PublicCode>
+              <OperatorRef ref="RUT:Company:1"/>
+              <routes>
+                <RouteRef version="any" ref="RUT:Route:0061101"/>
+              </routes>
+              <Presentation>
+                <infoLinks>
+                  <InfoLink typeOfInfoLink="resource">http://test.com</InfoLink>
+                  <InfoLink typeOfInfoLink="info">http://test.com</InfoLink>
+                </infoLinks>
+              </Presentation>
+            </Line>
+          </lines>
+          <destinationDisplays>
+            <DestinationDisplay id="RUT:DestinationDisplay:DST_Solfjellet" version="any">
+              <FrontText>Solfjellet</FrontText>
+            </DestinationDisplay>
+            <DestinationDisplay id="RUT:DestinationDisplay:DST_TveitaT" version="any">
+              <FrontText>Tveita T</FrontText>
+            </DestinationDisplay>
+          </destinationDisplays>
+          <scheduledStopPoints>
+            <ScheduledStopPoint id="RUT:ScheduledStopPoint:0061101001" version="any">
+              <Name>Tveita T</Name>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RUT:ScheduledStopPoint:0061101002" version="any">
+              <Name>Tveita bedriftsområde</Name>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RUT:ScheduledStopPoint:0061101003" version="any">
+              <Name>Solfjellet</Name>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RUT:ScheduledStopPoint:0061101004" version="any">
+              <Name>Larsbråten</Name>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RUT:ScheduledStopPoint:0061101005" version="any">
+              <Name>Tveita bedriftsområde</Name>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RUT:ScheduledStopPoint:0061101006" version="any">
+              <Name>Tveita</Name>
+            </ScheduledStopPoint>
+            <ScheduledStopPoint id="RUT:ScheduledStopPoint:0061101007" version="any">
+              <Name>Tveita T</Name>
+            </ScheduledStopPoint>
+          </scheduledStopPoints>
+          <stopAssignments>
+            <PassengerStopAssignment id="RUT:PassengerStopAssignment:0061101001" version="any" order="1">
+              <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:0061101001"/>
+              <StopPlaceRef version="any" ref="NSR:StopPlace:03011521"/>
+              <QuayRef version="any" ref="NSR:Quay:0301152101"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RUT:PassengerStopAssignment:0061101002" version="any" order="2">
+              <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:0061101002"/>
+              <StopPlaceRef version="any" ref="NSR:StopPlace:03011525"/>
+              <QuayRef version="any" ref="NSR:Quay:0301152501"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RUT:PassengerStopAssignment:0061101003" version="any" order="3">
+              <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:0061101003"/>
+              <StopPlaceRef version="any" ref="NSR:StopPlace:03011536"/>
+              <QuayRef version="any" ref="NSR:Quay:0301153601"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RUT:PassengerStopAssignment:0061101004" version="any" order="4">
+              <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:0061101004"/>
+              <StopPlaceRef version="any" ref="NSR:StopPlace:03011537"/>
+              <QuayRef version="any" ref="NSR:Quay:0301153701"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RUT:PassengerStopAssignment:0061101005" version="any" order="5">
+              <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:0061101005"/>
+              <StopPlaceRef version="any" ref="NSR:StopPlace:03011525"/>
+              <QuayRef version="any" ref="NSR:Quay:0301152502"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RUT:PassengerStopAssignment:0061101006" version="any" order="6">
+              <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:0061101006"/>
+              <StopPlaceRef version="any" ref="NSR:StopPlace:03011522"/>
+              <QuayRef version="any" ref="NSR:Quay:0301152202"/>
+            </PassengerStopAssignment>
+            <PassengerStopAssignment id="RUT:PassengerStopAssignment:0061101007" version="any" order="7">
+              <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:0061101007"/>
+              <StopPlaceRef version="any" ref="NSR:StopPlace:03011521"/>
+              <QuayRef version="any" ref="NSR:Quay:0301152102"/>
+            </PassengerStopAssignment>
+          </stopAssignments>
+          <journeyPatterns>
+            <JourneyPattern id="RUT:JourneyPattern:0061101" version="any">
+              <RouteRef version="any" ref="RUT:Route:0061101"/>
+              <pointsInSequence>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:0061101001" version="any" order="1">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:0061101001"/>
+                  <ForAlighting>false</ForAlighting>
+                  <DestinationDisplayRef ref="RUT:DestinationDisplay:DST_Solfjellet"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:0061101002" version="any" order="2">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:0061101002"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:0061101003" version="any" order="3">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:0061101003"/>
+                  <DestinationDisplayRef ref="RUT:DestinationDisplay:DST_TveitaT"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:0061101004" version="any" order="4">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:0061101004"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:0061101005" version="any" order="5">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:0061101005"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:0061101006" version="any" order="6">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:0061101006"/>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:0061101007" version="any" order="7">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:0061101007"/>
+                  <ForBoarding>false</ForBoarding>
+                </StopPointInJourneyPattern>
+                <StopPointInJourneyPattern id="RUT:StopPointInJourneyPattern:0061101008" version="any" order="8">
+                  <ScheduledStopPointRef version="any" ref="RUT:ScheduledStopPoint:0061101007"/>
+                  <ForBoarding>false</ForBoarding>
+                </StopPointInJourneyPattern>
+              </pointsInSequence>
+            </JourneyPattern>
+          </journeyPatterns>
+          <notices>
+            <Notice id="RUT:Notice:1" version="any">
+              <Text>I boligveiene kan buss 61A også stoppe utenom de faste holdeplassene. Husk å gi stoppsignal!</Text>
+            </Notice>
+          </notices>
+          <noticeAssignments>
+            <NoticeAssignment id="RUT:NoticeAssignment:1" version="any" order="1">
+              <NoticeRef ref="RUT:Notice:1"/>
+              <NoticedObjectRef ref="RUT:Route:0061101"/>
+            </NoticeAssignment>
+          </noticeAssignments>
+        </ServiceFrame>
+        <ServiceCalendarFrame id="RUT:ServiceCalendarFrame:SCF01" version="any">
+          <ServiceCalendar id="RUT:ServiceCalendar:1" version="any">
+            <Name>Ukedager inkludert lørdag, hver hele time kvart over</Name>
+            <dayTypes>
+              <DayType id="RUT:DayType:MonSat" version="any">
+                <Name>Ukedager og lørdager</Name>
+                <properties>
+                  <PropertyOfDay>
+                    <DaysOfWeek>Monday Tuesday Wednesday Thursday Friday Saturday</DaysOfWeek>
+                  </PropertyOfDay>
+                </properties>
+              </DayType>
+            </dayTypes>
+            <timebands>
+              <Timeband id="RUT:Timeband:TM15" version="any">
+                <StartTime>00:15:00</StartTime>
+                <EndTime>00:15:00</EndTime>
+              </Timeband>
+            </timebands>
+          </ServiceCalendar>
+        </ServiceCalendarFrame>
+        <TimetableFrame id="RUT:TimetableFrame:TF02" version="any">
+          <validityConditions>
+            <ValidBetween>
+              <FromDate>2016-01-10T00:00:00</FromDate>
+              <ToDate>2016-12-20T00:00:00</ToDate>
+            </ValidBetween>
+          </validityConditions>
+          <vehicleJourneys>
+            <TemplateServiceJourney id="RUT:TemplateServiceJourney:0061" version="any">
+              <dayTypes>
+                <DayTypeRef version="any" ref="RUT:DayType:MonSat"/>
+              </dayTypes>
+              <JourneyPatternRef version="any" ref="RUT:JourneyPattern:0061101"/>
+              <LineRef version="any" ref="RUT:Line:0061"/>
+              <passingTimes>
+                <TimetabledPassingTime id="RUT:TemplateServiceJourney:0061_0061101001" version="any">
+                  <StopPointInJourneyPatternRef version="any" ref="RUT:StopPointInJourneyPattern:0061101001"/>
+                  <DepartureTime>00:15:00</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="RUT:TemplateServiceJourney:0061_0061101002" version="any">
+                  <StopPointInJourneyPatternRef ref="RUT:StopPointInJourneyPattern:0061101002"/>
+                  <DepartureTime>00:17:00</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="RUT:TemplateServiceJourney:0061_0061101003" version="any">
+                  <StopPointInJourneyPatternRef ref="RUT:StopPointInJourneyPattern:0061101003"/>
+                  <DepartureTime>00:21:00</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="RUT:TemplateServiceJourney:0061_0061101004" version="any">
+                  <StopPointInJourneyPatternRef ref="RUT:StopPointInJourneyPattern:0061101004"/>
+                  <DepartureTime>00:24:00</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="RUT:TemplateServiceJourney:0061_0061101005" version="any">
+                  <StopPointInJourneyPatternRef ref="RUT:StopPointInJourneyPattern:0061101005"/>
+                  <DepartureTime>00:27:00</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="RUT:TemplateServiceJourney:0061_0061101006" version="any">
+                  <StopPointInJourneyPatternRef ref="RUT:StopPointInJourneyPattern:0061101006"/>
+                  <DepartureTime>00:28:00</DepartureTime>
+                </TimetabledPassingTime>
+                <TimetabledPassingTime id="RUT:TemplateServiceJourney:0061_0061101007" version="any">
+                  <StopPointInJourneyPatternRef ref="RUT:StopPointInJourneyPattern:0061101007"/>
+                  <ArrivalTime>00:31:00</ArrivalTime>
+                </TimetabledPassingTime>
+              </passingTimes>
+              <frequencyGroups>
+                <RhythmicalJourneyGroup id="RUT:RhythmicalJourneyGroup:1" version="any">
+                  <Name>Every hour, 15 minutes past the hour</Name>
+                  <FirstDepartureTime>09:15:00</FirstDepartureTime>
+                  <LastDepartureTime>14:15:00</LastDepartureTime>
+                  <timebands>
+                    <TimebandRef version="any" ref="RUT:Timeband:TM15"/>
+                  </timebands>
+                </RhythmicalJourneyGroup>
+              </frequencyGroups>
+            </TemplateServiceJourney>
+          </vehicleJourneys>
+        </TimetableFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

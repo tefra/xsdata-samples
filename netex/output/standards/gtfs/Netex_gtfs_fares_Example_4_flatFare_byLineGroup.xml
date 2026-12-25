@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2001-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRefreshInterval>P3M</PublicationRefreshInterval>
+  <Description>Example 4 of GTFS Agency Fare  data</Description>
+  <dataObjects>
+    <CompositeFrame id="mygtfsxm:DTA" version="1">
+      <validityConditions>
+        <ValidBetween>
+          <FromDate>2011-12-30T00:00:00Z</FromDate>
+        </ValidBetween>
+      </validityConditions>
+      <Name>GTFS Example 4: Flat Fare, by Line</Name>
+      <TypeOfFrameRef version="gtfs:1.5" ref="gtfs:GTFS_profile@composite"/>
+      <codespaces>
+        <Codespace id="mygtfsxm">
+          <Xmlns>mygtfsxm</Xmlns>
+          <XmlnsUrl>http://www.demoagency.com/</XmlnsUrl>
+          <Description>Demo Agency</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mygtfsxm"/>
+        <DefaultCurrency>USD</DefaultCurrency>
+      </FrameDefaults>
+      <frames>
+        <FareFrame id="mygtfsxm:local_fare" version="any">
+          <tariffs>
+            <Tariff id="mygtfsxm:local_fare" version="any">
+              <TypeOfTariffRef version="gtfs:1.5" ref="gtfs:flat"/>
+              <fareStructureElements>
+                <FareStructureElement id="mygtfsxm:local_fare@access" version="any">
+                  <GenericParameterAssignment id="mygtfsxm:local_fare@access" version="any" order="1">
+                    <TypeOfAccessRightAssignmentRef ref="ntx:can_access" versionRef="ntx:v1.0"/>
+                    <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
+                    <validityParameters>
+                      <VehicleModes>bus</VehicleModes>
+                      <AuthorityRef ref="mygtfsxm:DTA"/>
+                    </validityParameters>
+                    <includes>
+                      <GenericParameterAssignment id="mygtfsxm:local_fare@access@details" version="any" order="1">
+                        <TypeOfAccessRightAssignmentRef ref="ntx:can_access" versionRef="ntx:v1.0"/>
+                        <ValidityParameterGroupingType>XOR</ValidityParameterGroupingType>
+                        <validityParameters>
+                          <LineRef ref="mygtfsxm:Route_1" versionRef="routes.txt">gtfs:route_id</LineRef>
+                        </validityParameters>
+                      </GenericParameterAssignment>
+                    </includes>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="mygtfsxm:local_fare@conditions_of_travel" version="any">
+                  <Name>Conditions of travel</Name>
+                  <GenericParameterAssignment id="mygtfsxm:local_fare@conditions_of_travel" version="any" order="1">
+                    <Name>Conditions of travel</Name>
+                    <TypeOfAccessRightAssignmentRef ref="ntx:condition_of_use" versionRef="ntx:v1.0"/>
+                    <LimitationGroupingType>AND</LimitationGroupingType>
+                    <limitations>
+                      <UsageValidityPeriod id="mygtfsxm:local_fare@validity" version="any">
+                        <UsageEnd>endOfRide</UsageEnd>
+                      </UsageValidityPeriod>
+                      <Interchanging id="mygtfsxm:local_fare@interchanging" version="any">
+                        <CanInterchange>false</CanInterchange>
+                        <MaximumNumberOfInterchanges>10</MaximumNumberOfInterchanges>
+                      </Interchanging>
+                      <PurchaseWindow id="mygtfsxm:local_fare@purchase" version="any">
+                        <PurchaseMoment>beforeBoarding</PurchaseMoment>
+                      </PurchaseWindow>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+              </fareStructureElements>
+              <priceGroups>
+                <PriceGroupRef version="any" ref="mygtfsxm:local_fare"/>
+              </priceGroups>
+            </Tariff>
+          </tariffs>
+          <fareProducts>
+            <PreassignedFareProduct id="mygtfsxm:local_fare" version="any">
+              <Name>Single flat fare to ride as long as you like on the DTA</Name>
+              <ChargingMomentRef version="gtfs:1.5" ref="gtfs:0"/>
+              <validableElements>
+                <ValidableElement id="mygtfsxm:local_fare" version="any">
+                  <fareStructureElements>
+                    <FareStructureElementRef version="any" ref="mygtfsxm:local_fare@access"/>
+                    <FareStructureElementRef version="any" ref="mygtfsxm:local_fare@conditions_of_travel"/>
+                  </fareStructureElements>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="mygtfsxm:local_fare" version="any" order="1">
+                  <ValidableElementRef version="any" ref="mygtfsxm:local_fare"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+            </PreassignedFareProduct>
+          </fareProducts>
+          <priceGroups>
+            <PriceGroup id="mygtfsxm:local_fare" version="any">
+              <Name>local_fare  1.75  USD  0  0</Name>
+              <members>
+                <FareProductPrice id="mygtfsxm:local_fare" version="any">
+                  <Amount>1.75</Amount>
+                  <Currency>USD</Currency>
+                  <PreassignedFareProductRef version="any" ref="mygtfsxm:local_fare"/>
+                </FareProductPrice>
+              </members>
+            </PriceGroup>
+          </priceGroups>
+        </FareFrame>
+        <FareFrame id="mygtfsxm:express_fare" version="any">
+          <tariffs>
+            <Tariff id="mygtfsxm:express_fare" version="any">
+              <TypeOfTariffRef version="gtfs:1.5" ref="gtfs:flat"/>
+              <fareStructureElements>
+                <FareStructureElement id="mygtfsxm:express_fare@access" version="any">
+                  <GenericParameterAssignment id="mygtfsxm:express_fare@access" version="any" order="1">
+                    <TypeOfAccessRightAssignmentRef ref="ntx:can_access" versionRef="ntx:v1.0"/>
+                    <ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
+                    <validityParameters>
+                      <VehicleModes>bus</VehicleModes>
+                      <AuthorityRef ref="mygtfsxm:DTA"/>
+                    </validityParameters>
+                    <includes>
+                      <GenericParameterAssignment id="mygtfsxm:express_fare@access@details" version="any" order="1">
+                        <TypeOfAccessRightAssignmentRef ref="ntx:can_access" versionRef="ntx:v1.0"/>
+                        <ValidityParameterGroupingType>XOR</ValidityParameterGroupingType>
+                        <validityParameters>
+                          <LineRef ref="mygtfsxm:Route_2" versionRef="routes.txt">gtfs:route_id</LineRef>
+                          <LineRef ref="mygtfsxm:Route_3" versionRef="routes.txt">gtfs:route_id</LineRef>
+                        </validityParameters>
+                      </GenericParameterAssignment>
+                    </includes>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="mygtfsxm:express_fare@conditions_of_travel" version="any">
+                  <Name>Conditions of travel</Name>
+                  <GenericParameterAssignment id="mygtfsxm:express_fare@conditions_of_travel" version="any" order="1">
+                    <Name>Conditions of travel</Name>
+                    <TypeOfAccessRightAssignmentRef ref="ntx:condition_of_use" versionRef="ntx:v1.0"/>
+                    <LimitationGroupingType>AND</LimitationGroupingType>
+                    <limitations>
+                      <UsageValidityPeriod id="mygtfsxm:express_fare@validity" version="any">
+                        <UsageEnd>endOfRide</UsageEnd>
+                      </UsageValidityPeriod>
+                      <Interchanging id="mygtfsxm:express_fare@interchanging" version="any">
+                        <CanInterchange>false</CanInterchange>
+                        <MaximumNumberOfInterchanges>0</MaximumNumberOfInterchanges>
+                      </Interchanging>
+                      <PurchaseWindow id="mygtfsxm:express_fare@purchase" version="any">
+                        <PurchaseMoment>beforeBoarding</PurchaseMoment>
+                      </PurchaseWindow>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+              </fareStructureElements>
+              <priceGroups>
+                <PriceGroupRef version="any" ref="mygtfsxm:express_fare"/>
+              </priceGroups>
+            </Tariff>
+          </tariffs>
+          <fareProducts>
+            <PreassignedFareProduct id="mygtfsxm:express_fare" version="any">
+              <Name>Single flat fare to ride as long as you like on the DTA</Name>
+              <validableElements>
+                <ValidableElement id="mygtfsxm:express_fare" version="any">
+                  <fareStructureElements>
+                    <FareStructureElementRef version="any" ref="mygtfsxm:express_fare@access"/>
+                    <FareStructureElementRef version="any" ref="mygtfsxm:express_fare@conditions_of_travel"/>
+                  </fareStructureElements>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="mygtfsxm:express_fare" version="any" order="1">
+                  <ValidableElementRef version="any" ref="mygtfsxm:express_fare"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+            </PreassignedFareProduct>
+          </fareProducts>
+          <priceGroups>
+            <PriceGroup id="mygtfsxm:express_fare" version="any">
+              <Name>express_fare  5.00  USD  0  0</Name>
+              <members>
+                <FareProductPrice id="mygtfsxm:express_fare" version="any">
+                  <Amount>5.00</Amount>
+                  <Currency>USD</Currency>
+                  <PreassignedFareProductRef version="any" ref="mygtfsxm:express_fare"/>
+                </FareProductPrice>
+              </members>
+            </PriceGroup>
+          </priceGroups>
+        </FareFrame>
+        <ResourceFrame id="mygtfsxm:DTA@agency" version="any">
+          <organisations>
+            <Authority id="mygtfsxm:DTA" version="any">
+              <Name>Demo Transit Authority</Name>
+              <ContactDetails>
+                <Url>http://code.google.com/p/googletransitdatafeed/wiki/FareExamples</Url>
+              </ContactDetails>
+            </Authority>
+          </organisations>
+        </ResourceFrame>
+        <ResourceFrame id="gtfs:GTFS" version="gtfs:1.5">
+          <Name>Built-in GTFS Code Values</Name>
+          <codespaces>
+            <Codespace id="gtfs">
+              <Xmlns>gtfs</Xmlns>
+              <XmlnsUrl>http://www.google.com/transit/gtfs</XmlnsUrl>
+              <Description>GTFS code values</Description>
+            </Codespace>
+          </codespaces>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="gtfs"/>
+          </FrameDefaults>
+          <typesOfValue>
+            <ValueSet id="gtfs:Charging_Moments" version="gtfs:1.5" classOfValues="ChargingMoment">
+              <Name>GTFS Built in  Charging Methods: FareAttribute@payment_method</Name>
+              <values>
+                <ChargingMoment id="gtfs:0" version="gtfs:1.5">
+                  <Name>Pay on Boarding</Name>
+                </ChargingMoment>
+                <ChargingMoment id="gtfs:1" version="gtfs:1.5">
+                  <Name>Fare must be paid before boarding</Name>
+                </ChargingMoment>
+              </values>
+            </ValueSet>
+            <ValueSet id="gtfs:GTFS_Types_of_Frame" version="gtfs:1.5" classOfValues="TypeOfFrame">
+              <Name>GTFS Built in Types of Frame</Name>
+              <values>
+                <TypeOfFrame id="gtfs:GTFS_profile@composite" changed="2011-01-20T00:00:00" version="gtfs:1.5">
+                  <Name>GTFS Built in Types of Frame - flat fare structure</Name>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="gtfs:GTFS_Types_of_Tariff" version="gtfs:1.5" classOfValues="TypeOfTariff">
+              <Name>GTFS Built in Types of Frame</Name>
+              <values>
+                <TypeOfTariff id="gtfs:flat" changed="2011-01-20T00:00:00" version="gtfs:1.5">
+                  <Name>GTFS Built in Types of Tariff - flat fare  </Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="gtfs:point_to_point" changed="2011-01-20T00:00:00" version="gtfs:1.5">
+                  <Name>GTFS Built in Types of Tariff - fpoint to point</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="gtfs:zone_sequence" changed="2011-01-20T00:00:00" version="gtfs:1.5">
+                  <Name>GTFS Built in Types of Tariff - zone sequence </Name>
+                </TypeOfTariff>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

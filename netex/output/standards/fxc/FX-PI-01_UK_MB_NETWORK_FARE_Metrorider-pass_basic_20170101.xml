@@ -1,0 +1,2590 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:siri="http://www.siri.org.uk/siri" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1">
+  <PublicationTimestamp>2017-12-17T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>SYS001</ParticipantRef>
+  <PublicationRequest>
+    <RequestTimestamp>2017-12-17T09:30:46Z</RequestTimestamp>
+    <ParticipantRef>SYS002</ParticipantRef>
+    <Description>Request for Metrobus   pass fares</Description>
+    <topics>
+      <NetworkFrameTopic>
+        <selectionValidityConditions>
+          <AvailabilityCondition id="r1" version="any">
+            <FromDate>2017-01-01T00:00:00Z</FromDate>
+          </AvailabilityCondition>
+        </selectionValidityConditions>
+        <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_FARE_OFFER:FXCP"/>
+        <NetworkFilterByValue>
+          <objectReferences>
+            <OperatorRef version="1.0" ref="noc:METR"/>
+            <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@pass@period"/>
+            <PreassignedFareProductRef version="1.0" ref="mb:Pass@Metrorider"/>
+          </objectReferences>
+        </NetworkFilterByValue>
+      </NetworkFrameTopic>
+    </topics>
+    <RequestPolicy>
+      <RequestDetail>AllWithXref</RequestDetail>
+    </RequestPolicy>
+  </PublicationRequest>
+  <PublicationRefreshInterval>P1M</PublicationRefreshInterval>
+  <Description>Example of simple zonal pass fares.</Description>
+  <dataObjects>
+    <CompositeFrame id="epd:UK:Metrobus:CompositeFrame_UK_PI_NETWORK_FARE_OFFER:Pass@Metrorider:mb" dataSourceRef="mb:metrobus" version="1.0" responsibilitySetRef="mb:tariffs">
+      <ValidBetween>
+        <FromDate>2017-01-01T00:00:00</FromDate>
+        <ToDate>2020-12-31T12:00:00</ToDate>
+      </ValidBetween>
+      <Name>Metrorider - Fares Example</Name>
+      <Description>This is an example showing how one might encode part of the Metrorider fare table for a zonal pass of different durations  in NeTEx.</Description>
+      <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_FARE_OFFER:FXCP"/>
+      <codespaces>
+        <CodespaceRef ref="epd_data"/>
+        <CodespaceRef ref="fxc_metadata"/>
+        <CodespaceRef ref="naptStop_data"/>
+        <CodespaceRef ref="nptgLocality_data"/>
+        <CodespaceRef ref="noc_data"/>
+        <CodespaceRef ref="mb_data"/>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="mb_data"/>
+        <DefaultDataSourceRef version="1.0" ref="mb:metrobus"/>
+        <DefaultResponsibilitySetRef version="1.0" ref="mb:tariffs"/>
+        <DefaultCurrency>GBP</DefaultCurrency>
+      </FrameDefaults>
+      <prerequisites>
+        <CompositeFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc"/>
+      </prerequisites>
+      <frames>
+        <ResourceFrame id="epd:UK:Metrobus:ResourceFrame_UK_PI_COMMON:Metrobus:mb" dataSourceRef="mb:metrobus" version="1.0" responsibilitySetRef="mb:network_data">
+          <Name>Operator specific common resources</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_COMMON:FXCP"/>
+          <codespaces>
+            <Codespace id="mb_data">
+              <Xmlns>mb</Xmlns>
+              <XmlnsUrl>http://www.metrobus.co.uk/</XmlnsUrl>
+              <Description>Metrobus data.</Description>
+            </Codespace>
+          </codespaces>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="mb_data"/>
+            <DefaultResponsibilitySetRef version="1.0" ref="mb:network_data"/>
+            <DefaultCurrency>GBP</DefaultCurrency>
+          </FrameDefaults>
+          <dataSources>
+            <DataSource id="mb:metrobus" version="1.0">
+              <Email>feedback@metrobus.co.uk</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="mb:tariffs" version="1.0">
+              <Name>Operator tariff data</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="mb:tariff_data@creates" version="1.0">
+                  <DataRoleType>creates</DataRoleType>
+                  <StakeholderRoleType>fareManagement</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="1.0" ref="noc:METR">METR</ResponsibleOrganisationRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="mb:network_data" version="1.0">
+              <Name>Operator Network data</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="mb:network_data@creates" version="1.0">
+                  <DataRoleType>creates</DataRoleType>
+                  <StakeholderRoleType>planning</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="1.0" ref="noc:METR">METR</ResponsibleOrganisationRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="mb:Branding" version="1.0" classOfValues="Branding">
+              <Name>Operator Branding</Name>
+              <values>
+                <Branding id="mb:Metrobus@brand" version="1.0">
+                  <Name>Metrobus</Name>
+                  <Url>https://www.metrobus.co.uk/static/images/colorways/metrobus/logo.png</Url>
+                </Branding>
+              </values>
+            </ValueSet>
+            <ValueSet nameOfClass="TypeOfTravelDocument" id="mb:TypeOfTravelDocument" version="1.0">
+              <values>
+                <TypeOfTravelDocument id="mb:cash-ticket" version="1.0">
+                  <Name>Bought on the bus with Cash</Name>
+                  <Description>Paper ticket.</Description>
+                  <Url>https://www.metrobus.co.uk/cash-fares-detail/</Url>
+                  <IsSmartCard>false</IsSmartCard>
+                  <MediaType>paperTicket</MediaType>
+                </TypeOfTravelDocument>
+                <TypeOfTravelDocument id="mb:m-ticket" version="1.0">
+                  <Name>Stored on your mobile phone as m-tickets</Name>
+                  <Url>https://www.metrobus.co.uk/mobile-ticket-introduction/</Url>
+                  <IsSmartCard>false</IsSmartCard>
+                  <MediaType>mobileApp</MediaType>
+                </TypeOfTravelDocument>
+                <TypeOfTravelDocument id="mb:the-key" version="1.0">
+                  <Name>loaded on opur smart card the key</Name>
+                  <IsSmartCard>true</IsSmartCard>
+                  <MediaType>smartCard</MediaType>
+                  <MachineReadable>nfc</MachineReadable>
+                </TypeOfTravelDocument>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <Operator id="noc:METR" version="1.0">
+              <privateCodes>
+                <PrivateCode type="nocn">nocn:137122</PrivateCode>
+              </privateCodes>
+              <PublicCode>METR</PublicCode>
+              <Name>Metrobus</Name>
+              <ShortName>Metrobus</ShortName>
+              <TradingName>Metrobus Ltd</TradingName>
+              <ContactDetails>
+                <Phone>01293 449191</Phone>
+              </ContactDetails>
+              <OrganisationType>operator</OrganisationType>
+              <Address>
+                <Street>Wheatstone Close</Street>
+                <Town>Crawley</Town>
+                <PostCode>RH10 9UA</PostCode>
+                <PostalRegion>West Sussex</PostalRegion>
+              </Address>
+              <PrimaryMode>bus</PrimaryMode>
+            </Operator>
+          </organisations>
+        </ResourceFrame>
+        <FareFrame id="epd:UK:Metrobus:FareFrame_UK_PI_FARE_NETWORK:Metrorider@pass:mb" version="1.0" responsibilitySetRef="mb:network_data">
+          <Name>Metrorider &amp; M  network </Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_NETWORK:FXCP"/>
+          <FrameDefaults>
+            <DefaultResponsibilitySetRef version="1.0" ref="mb:network_data"/>
+          </FrameDefaults>
+          <prerequisites>
+            <ResourceFrameRef version="1.0" ref="epd:UK:Metrobus:ResourceFrame_UK_PI_COMMON:Metrobus:mb"/>
+          </prerequisites>
+          <fareZones>
+            <FareZone id="mb:metrorider@Crawley" version="1.0">
+              <Name>Crawley</Name>
+              <Description>Crawley Metrorider zone.</Description>
+              <members>
+                <ScheduledStopPointRef ref="naptStop:4400CY0037">Brettingham Close, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0038">Neptune Close, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0039">Mercury Close, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0040">Sullivan Drive, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0042">Bewbush Roundabout, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0073">Dorsten Square</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0023">Colwyn Close, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0025">Ellman Road, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0047">Henshaw Close, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0037">Brettingham Close, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0038">Neptune Close, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0039">Mercury Close, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0040">Sullivan Drive, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0042">Bewbush Roundabout, Bewbush</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0050">Gossops Green Shops, Gossops Green</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0053">Craigans, Gossops Green</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0054">Overdene Drive, Gossops Green</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0119">The Mardens, Ifield</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0330">Ambulance Station, West Green (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0334">The Apple Tree, West Green (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0336">Crawley Hospital, West Green (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0338">Smalls Lane, Crawley (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0339">Orchard Street, Crawley (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0305">Broadway,Crawley (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0292">Bus Station, rawley (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0514">Arora Hotel, Southgate (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0127">Southgate Avenue, Southgate (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0083">Southgate Parade, Southgate (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0081">Barrington Road, Southgate (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0032">Wensleydale, Southgate (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0034">Downland Place, Southgate (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0036">Clayton Hill, Southgate (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0077">Cheals Roundabout, Gossops Green</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0124">Broadfield Drive, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0109">Sandringham Road, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0110">Seymour Schools, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0113">Trefoil Crescent, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0090">Pelham Drive, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0092">Creasys Drive North, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0277">Creasys Drive West, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0275">Creasys Drive South, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0448">Creasys Drive East,Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0099">Bishopstone Walk, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400CY0102">William Morris Way, Broadfield (WSusx)</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400HR0501">Parish Lane, Pease Pottage</ScheduledStopPointRef>
+                <ScheduledStopPointRef ref="naptStop:4400HR0500">The Black Swan, Pease Pottage</ScheduledStopPointRef>
+              </members>
+              <types>
+                <TypeOfZoneRef version="fxc:v1.0" ref="fxc:fare_zone@operator"/>
+              </types>
+              <projections>
+                <TopographicProjectionRef ref="nptgLocality:E0057699">Crawley</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0026638">Gossops Green</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0026633">Bewbush</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0026644">Tilgate</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0026807">Pease Pottage</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:N0080543">Kilnwood Vale</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:N0077376">Broadfield</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:N0077379">Southgate</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:N0077377">Ifield</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0026640">Ifield Green</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0026641">Lowfield Heath</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0026642">Pound Hill</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0026643">Three Bridges</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0051790">Horley</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:N0061432">Manor Royal</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:N0077380">Furnace Green</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:N0077381">Langley Green</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:N0077384">County Oak</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:N0077385">Northgate</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:N0077386">Maidenbower</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0051782">Charlwood</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0026775">Copthorne</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0026647">West Green</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0025475">Hookwood</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:N0061431">Gatwick Airport</TopographicProjectionRef>
+              </projections>
+              <ScopingMethod>explicitStops</ScopingMethod>
+            </FareZone>
+            <FareZone id="mb:metrorider@Horsham" version="1.0">
+              <Name>Horsham</Name>
+              <Description>Horsham Metrorider zone.</Description>
+              <types>
+                <TypeOfZoneRef version="fxc:v1.0" ref="fxc:fare_zone@operator"/>
+              </types>
+              <projections>
+                <TopographicProjectionRef ref="nptgLocality:E0056833">Horsham</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0052179">Warnham</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0052157">Broadbridge Heath</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0052173">Southwater</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0026708">Littlehaven</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0026723">Oakhill</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:N0076889">Roffey</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0026745">The Common</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0052164">North Heath</TopographicProjectionRef>
+              </projections>
+              <ScopingMethod>explicitStops</ScopingMethod>
+            </FareZone>
+            <FareZone id="mb:metrorider@RedhillAndReigate" version="1.0">
+              <Name>Redhill &amp; Reigate</Name>
+              <Description>Redhill and Reigate Metrorider zone.</Description>
+              <types>
+                <TypeOfZoneRef version="fxc:v1.0" ref="fxc:fare_zone@operator"/>
+              </types>
+              <projections>
+                <TopographicProjectionRef ref="nptgLocality:E0035386">Redhill</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0025564">Reigate</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0025555">Merstham</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0025568">South Merstham</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0025565">Salfords</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0025569">South Park</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0025576">Whitebushes</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0025532">Earlswood</TopographicProjectionRef>
+                <TopographicProjectionRef ref="nptgLocality:E0025578">Woodhatch</TopographicProjectionRef>
+              </projections>
+              <ScopingMethod>explicitStops</ScopingMethod>
+            </FareZone>
+          </fareZones>
+        </FareFrame>
+        <FareFrame id="epd:UK:Metrobus:FareFrame_UK_PI_FARE_PRODUCT:Metrorider@pass:mb" version="1.0" responsibilitySetRef="mb:tariffs">
+          <Name>Metrorider &amp; Metrovoyager fare products and  </Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRODUCT:FXCP"/>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="mb_data"/>
+            <DefaultResponsibilitySetRef version="1.0" ref="mb:tariffs"/>
+          </FrameDefaults>
+          <prerequisites>
+            <FareFrameRef version="1.0" ref="epd:UK:Metrobus:FareFrame_UK_PI_FARE_NETWORK:Metrorider@pass:mb"/>
+          </prerequisites>
+          <tariffs>
+            <Tariff id="mb:Tariff@Metrorider" version="1.0">
+              <validityConditions>
+                <ValidBetween>
+                  <FromDate>2017-01-01T00:00:00Z</FromDate>
+                  <ToDate>2018-01-01T00:00:00Z</ToDate>
+                </ValidBetween>
+              </validityConditions>
+              <Name>Metrorider - Tariff</Name>
+              <Description>Metro rider single zone tariff.</Description>
+              <documentLinks>
+                <InfoLink typeOfInfoLink="fareSheet">http://assets.goaheadbus.com/media/cms_page_media/3111/FARES%20CHART%20FOR%20WEB%20Jan%202017%20Proof%203.pdf</InfoLink>
+              </documentLinks>
+              <OperatorRef version="1.0" ref="noc:METR">noc:137122</OperatorRef>
+              <TypeOfTariffRef version="fxc:v1.0" ref="fxc:zonal"/>
+              <geographicalIntervals>
+                <GeographicalInterval id="mb:Tariff@Metrorider@1zone" version="1.0">
+                  <Name>Travel in one zone</Name>
+                  <NumberOfUnits>1</NumberOfUnits>
+                  <IntervalType>tariffZone</IntervalType>
+                </GeographicalInterval>
+              </geographicalIntervals>
+              <timeIntervals>
+                <TimeInterval id="mb:Tariff@Metrorider@60minutes" version="1.0">
+                  <Name>60 minute</Name>
+                  <Duration>PT1H</Duration>
+                </TimeInterval>
+                <TimeInterval id="mb:Tariff@Metrorider@1day" version="1.0">
+                  <Name>1 day</Name>
+                  <StartTime>00:00:00</StartTime>
+                  <EndTime>23:59:59</EndTime>
+                  <Duration>P1D</Duration>
+                </TimeInterval>
+                <TimeInterval id="mb:Tariff@Metrorider@2day" version="1.0">
+                  <Name>2 day, consecutive</Name>
+                  <StartTime>00:00:00</StartTime>
+                  <EndTime>23:59:59</EndTime>
+                  <DayOffset>1</DayOffset>
+                  <Duration>P2D</Duration>
+                </TimeInterval>
+                <TimeInterval id="mb:Tariff@Metrorider@3day" version="1.0">
+                  <Name>3 day, consecutive</Name>
+                  <StartTime>00:00:00</StartTime>
+                  <EndTime>23:59:59</EndTime>
+                  <DayOffset>2</DayOffset>
+                  <Duration>P3D</Duration>
+                </TimeInterval>
+                <TimeInterval id="mb:Tariff@Metrorider@1week" version="1.0">
+                  <Name>1 week</Name>
+                  <Duration>P7D</Duration>
+                </TimeInterval>
+                <TimeInterval id="mb:Tariff@Metrorider@4week" version="1.0">
+                  <Name>4 week</Name>
+                  <Duration>P28D</Duration>
+                </TimeInterval>
+                <TimeInterval id="mb:Tariff@Metrorider@13week" version="1.0">
+                  <Name>13 week</Name>
+                  <Duration>P91D</Duration>
+                </TimeInterval>
+                <TimeInterval id="mb:Tariff@Metrorider@1year" version="1.0">
+                  <Name>Annual</Name>
+                  <Duration>P1Y</Duration>
+                </TimeInterval>
+                <TimeInterval id="mb:Tariff@Metrorider@evening" version="1.0">
+                  <Name>Evening</Name>
+                  <StartTime>18:00:00Z</StartTime>
+                  <EndTime>02:00:00Z</EndTime>
+                  <DayOffset>1</DayOffset>
+                </TimeInterval>
+              </timeIntervals>
+              <fareStructureElements>
+                <FareStructureElement id="mb:Tariff@Metrorider@access_zones" version="1.0">
+                  <Name>Availablel zones</Name>
+                  <Description>single zone.</Description>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:access"/>
+                  <GenericParameterAssignment id="mb:Tariff@Metrorider@access_zones" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:can_access"/>
+                    <ValidityParameterGroupingType>XOR</ValidityParameterGroupingType>
+                    <validityParameters>
+                      <FareZoneRef version="1.0" ref="mb:metrorider@Crawley"/>
+                      <FareZoneRef version="1.0" ref="mb:metrorider@Horsham"/>
+                      <FareZoneRef version="1.0" ref="mb:metrorider@RedhillAndReigate"/>
+                    </validityParameters>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="mb:Tariff@Metrorider@eligibility" version="1.0">
+                  <Name>Eligible user types</Name>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:eligibility"/>
+                  <GenericParameterAssignment id="mb:Tariff@Metrorider@eligibility" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:eligible"/>
+                    <LimitationGroupingType>XOR</LimitationGroupingType>
+                    <limitations>
+                      <UserProfile id="mb:adult" version="1.0">
+                        <Name>Adult</Name>
+                        <prices>
+                          <UsageParameterPrice id="mb:adult" version="1.0"/>
+                        </prices>
+                        <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:none"/>
+                      </UserProfile>
+                      <UserProfile id="mb:child" version="1.0">
+                        <Name>Child</Name>
+                        <Description>5-13 year olds are normally charged half adult fare on singles and returns. Discounts are available on Metrorider and Metrovoyager ticktes. 14 &amp; 15 year olds may travel at child rate on any Metrobus service, if one of the advertised proofs of age is supplied.</Description>
+                        <prices>
+                          <UsageParameterPrice id="mb:child" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="mb:adult"/>
+                            <DiscountingRuleRef version="1.0" ref="mb:half_price"/>
+                          </UsageParameterPrice>
+                        </prices>
+                        <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:child"/>
+                        <MinimumAge>6</MinimumAge>
+                        <MaximumAge>15</MaximumAge>
+                      </UserProfile>
+                      <UserProfile id="mb:student" version="1.0">
+                        <Name>Student</Name>
+                        <prices>
+                          <UsageParameterPrice id="mb:student" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="mb:adult"/>
+                            <DiscountingRuleRef version="1.0" ref="mb:half_price"/>
+                          </UsageParameterPrice>
+                        </prices>
+                        <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:student"/>
+                        <ProofRequired>membershipCard</ProofRequired>
+                      </UserProfile>
+                      <UserProfile id="mb:registered_disabled" version="1.0">
+                        <Name>Disabled</Name>
+                        <prices>
+                          <UsageParameterPrice id="mb:registered_disabled" version="1.0">
+                            <UsageParameterPriceRef version="1.0" ref="mb:adult"/>
+                            <DiscountingRuleRef version="1.0" ref="mb:free"/>
+                          </UsageParameterPrice>
+                        </prices>
+                        <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:registered_disabled"/>
+                        <ProofRequired>membershipCard</ProofRequired>
+                      </UserProfile>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="mb:Tariff@Metrorider@groups" version="1.0">
+                  <Name>Available group tickets</Name>
+                  <Description>Family ticket only for 1 day, cash or m-ticket.</Description>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:groups"/>
+                  <GenericParameterAssignment id="mb:Tariff@Metrorider@groups" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:eligible"/>
+                    <LimitationGroupingType>XOR</LimitationGroupingType>
+                    <limitations>
+                      <GroupTicket id="mb:family" version="1.0">
+                        <Name>Family</Name>
+                        <Description>Up to 5 people. Minimum of 1 adult &amp; maximum of 2 adults.</Description>
+                        <MaximumNumberOfPersons>5</MaximumNumberOfPersons>
+                        <companionProfiles>
+                          <CompanionProfile id="mb:family@adult" version="1.0">
+                            <UserProfileRef version="1.0" ref="mb:adult"/>
+                            <MinimumNumberOfPersons>1</MinimumNumberOfPersons>
+                            <MaximumNumberOfPersons>2</MaximumNumberOfPersons>
+                          </CompanionProfile>
+                          <CompanionProfile id="mb:family@child" version="1.0">
+                            <UserProfileRef version="1.0" ref="mb:child"/>
+                            <MinimumNumberOfPersons>1</MinimumNumberOfPersons>
+                            <MaximumNumberOfPersons>4</MaximumNumberOfPersons>
+                          </CompanionProfile>
+                        </companionProfiles>
+                      </GroupTicket>
+                      <GroupTicket id="mb:duo" version="1.0">
+                        <Name>Duo</Name>
+                        <Description>2 adults.</Description>
+                        <MaximumNumberOfPersons>2</MaximumNumberOfPersons>
+                        <companionProfiles>
+                          <CompanionProfile id="mb:family@duo" version="1.0">
+                            <UserProfileRef version="1.0" ref="mb:adult"/>
+                            <MinimumNumberOfPersons>2</MinimumNumberOfPersons>
+                            <MaximumNumberOfPersons>2</MaximumNumberOfPersons>
+                          </CompanionProfile>
+                        </companionProfiles>
+                      </GroupTicket>
+                    </limitations>
+                    <ValidityParameterGroupingType>XOR</ValidityParameterGroupingType>
+                    <validityParameters>
+                      <TypeOfTravelDocumentRef version="1.0" ref="mb:cash-ticket"/>
+                      <TypeOfTravelDocumentRef version="1.0" ref="mb:m-ticket"/>
+                    </validityParameters>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1day"/>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+                <FareStructureElement id="mb:Tariff@Metrorider@durations" version="1.0">
+                  <Name>Available duration combination- </Name>
+                  <Description>All periods allowed, 60 mins, but no evening - used in for some mticket, single metrorider zone.</Description>
+                  <TypeOfFareStructureElementRef version="fxc:v1.0" ref="fxc:durations"/>
+                  <timeIntervals>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1day"/>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@2day"/>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@3day"/>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1week"/>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@4week"/>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@13week"/>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@evening"/>
+                  </timeIntervals>
+                </FareStructureElement>
+                <FareStructureElement id="mb:Tariff@Metrorider@conditions_of_travel" version="1.0">
+                  <Name>Conditions of travel</Name>
+                  <GenericParameterAssignment id="mb:Tariff@Metrorider@conditions_of_travel" version="1.0" order="1">
+                    <TypeOfAccessRightAssignmentRef version="fxc:v1.0" ref="fxc:condition_of_use"/>
+                    <LimitationGroupingType>AND</LimitationGroupingType>
+                    <limitations>
+                      <UsageValidityPeriod id="op:Tariff@FirstPass@validity" version="1.0">
+                        <Name>User can choose start and end</Name>
+                        <UsageTrigger>specifiedStartDate</UsageTrigger>
+                        <UsageEnd>productExpiry</UsageEnd>
+                        <ActivationMeans>automaticByTime</ActivationMeans>
+                        <UsageStartConstraintType>variable</UsageStartConstraintType>
+                      </UsageValidityPeriod>
+                      <Transferability id="mb:Pass@Metrorider@transferability" version="1.0">
+                        <Name>Ticket is not transferable</Name>
+                        <CanTransfer>false</CanTransfer>
+                      </Transferability>
+                      <FrequencyOfUse id="mb:Pass@Metrorider@frequency" version="1.0">
+                        <FrequencyOfUseType>unlimited</FrequencyOfUseType>
+                      </FrequencyOfUse>
+                      <Interchanging id="mb:Pass@Metrorider@interchanging" version="1.0">
+                        <CanInterchange>true</CanInterchange>
+                      </Interchanging>
+                    </limitations>
+                  </GenericParameterAssignment>
+                </FareStructureElement>
+              </fareStructureElements>
+            </Tariff>
+          </tariffs>
+          <fareProducts>
+            <PreassignedFareProduct id="mb:Pass@Metrorider" version="1.0">
+              <Name>Metrorider Pass</Name>
+              <ChargingMomentType>beforeTravel</ChargingMomentType>
+              <typesOfFareProduct>
+                <TypeOfFareProductRef version="fxc:v1.0" ref="fxc:standard_product@pass@period"/>
+              </typesOfFareProduct>
+              <OperatorRef version="1.0" ref="noc:METR">noc:137122</OperatorRef>
+              <validableElements>
+                <ValidableElement id="mb:Pass@Metrorider@travel" version="1.0">
+                  <Name>Unlimited rides available for specifed periods</Name>
+                  <fareStructureElements>
+                    <FareStructureElementRef version="1.0" ref="mb:Tariff@Metrorider@access_zones"/>
+                    <FareStructureElementRef version="1.0" ref="mb:Tariff@Metrorider@eligibility"/>
+                    <FareStructureElementRef version="1.0" ref="mb:Tariff@Metrorider@durations"/>
+                    <FareStructureElementRef version="1.0" ref="mb:Tariff@Metrorider@conditions_of_travel"/>
+                  </fareStructureElements>
+                </ValidableElement>
+              </validableElements>
+              <accessRightsInProduct>
+                <AccessRightInProduct id="mb:Pass@Metrorider@travel" version="1.0" order="1">
+                  <ValidableElementRef version="1.0" ref="mb:Pass@Metrorider@travel"/>
+                </AccessRightInProduct>
+              </accessRightsInProduct>
+              <ProductType>periodPass</ProductType>
+            </PreassignedFareProduct>
+          </fareProducts>
+          <salesOfferPackages>
+            <SalesOfferPackage id="mb:Metrorider-SOP@p-ticket" version="1.0">
+              <BrandingRef version="1.0" ref="mb:Metrobus@brand"/>
+              <Name>Crawley Metrorider - paper ticket</Name>
+              <Description>Unlimited Travel in the Crawley Metrorider area. Student and evening Tickets available.</Description>
+              <distributionAssignments>
+                <DistributionAssignment id="mb:Pass@Metrorider-GSOP@p-ticket@on_board" version="1.0" order="1">
+                  <Name>Onboard</Name>
+                  <Description>Pay for ticket onboard.</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:on_board"/>
+                  <PaymentMethods>cash contactlessPaymentCard contactlessTravelCard</PaymentMethods>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:collect_on_board"/>
+                </DistributionAssignment>
+                <DistributionAssignment id="mb:Pass@Metrorider-GSOP@p-ticket@online_post" version="1.0" order="1">
+                  <Name>By Post</Name>
+                  <Description>Preorder online and collect at stop machine.</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:online"/>
+                  <PaymentMethods>cash debitCard creditCard cheque</PaymentMethods>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:post"/>
+                </DistributionAssignment>
+                <DistributionAssignment id="mb:Pass@Metrorider-GSOP@p-ticket@travel_shop" version="1.0" order="1">
+                  <Name>Travel shop</Name>
+                  <Description>Buy in travel shop.</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:operator_travel_shop"/>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:collect_at_counter"/>
+                </DistributionAssignment>
+              </distributionAssignments>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="mb:Metrorider-SOP@p-ticket" version="1.0" order="3">
+                  <TypeOfTravelDocumentRef version="1.0" ref="mb:the-key"/>
+                  <PreassignedFareProductRef version="1.0" ref="mb:Pass@Metrorider"/>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="mb:Metrorider-SOP@m-ticket" version="1.0">
+              <BrandingRef version="1.0" ref="mb:Metrobus@brand"/>
+              <Name>Crawley Metrorider - mobile app</Name>
+              <Description>Unlimited Travel in the Crawley Metrorider area. Student and evening Tickets available.</Description>
+              <distributionAssignments>
+                <DistributionAssignment id="mb:Pass@Metrorider-GSOP@m-ticket@mobile_app" version="1.0" order="1">
+                  <Name>Mobile app</Name>
+                  <Description>Pay for pass online with mobile app.</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:online"/>
+                  <PaymentMethods>debitCard creditCard mobilePhone</PaymentMethods>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:mobile_app"/>
+                </DistributionAssignment>
+              </distributionAssignments>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="mb:Metrorider-SOP@m-ticket" version="1.0" order="1">
+                  <TypeOfTravelDocumentRef version="1.0" ref="mb:m-ticket"/>
+                  <PreassignedFareProductRef version="1.0" ref="mb:Pass@Metrorider"/>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="mb:Metrorider-SOP@smartcard" version="1.0">
+              <BrandingRef version="1.0" ref="mb:Metrobus@brand"/>
+              <Name>Crawley Metrorider - smartcard</Name>
+              <Description>Unlimited Travel in the Crawley Metrorider area. Student and evening Tickets available.</Description>
+              <distributionAssignments>
+                <DistributionAssignment id="mb:Pass@Metrorider-GSOP@smartcard@online" version="1.0" order="1">
+                  <Name>Online</Name>
+                  <Description>Order pass online and update online.</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:online"/>
+                  <PaymentMethods>cash debitCard creditCard cheque mobilePhone</PaymentMethods>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:online_propagation"/>
+                </DistributionAssignment>
+                <DistributionAssignment id="mb:Pass@Metrorider-GSOP@smartcard@travel_shop" version="1.0" order="1">
+                  <Name>Travel shop</Name>
+                  <Description>Pay for pass on  at travelshop.</Description>
+                  <DistributionChannelRef version="fxc:v1.0" ref="fxc:operator_travel_shop"/>
+                  <PaymentMethods>cash debitCard creditCard cheque mobilePhone</PaymentMethods>
+                  <FulfilmentMethodRef version="fxc:v1.0" ref="fxc:collect_at_counter"/>
+                </DistributionAssignment>
+              </distributionAssignments>
+              <salesOfferPackageElements>
+                <SalesOfferPackageElement id="mb:Metrorider-SOP@smartcard" version="1.0" order="1">
+                  <TypeOfTravelDocumentRef version="1.0" ref="mb:the-key"/>
+                  <PreassignedFareProductRef version="1.0" ref="mb:Pass@Metrorider"/>
+                </SalesOfferPackageElement>
+              </salesOfferPackageElements>
+            </SalesOfferPackage>
+          </salesOfferPackages>
+        </FareFrame>
+        <FarePriceFrame id="epd:UK:Metrobus:FareFrame_UK_PI_FARE_PRICE:Metrorider@pass:mb" version="1.0" responsibilitySetRef="mb:tariffs">
+          <Name>Metrorider prices</Name>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRICE:FXCP"/>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="mb_data"/>
+            <DefaultResponsibilitySetRef version="1.0" ref="mb:tariffs"/>
+          </FrameDefaults>
+          <prerequisites>
+            <FareFrameRef version="1.0" ref="epd:UK:Metrobus:FareFrame_UK_PI_FARE_PRODUCT:Metrorider@pass:mb"/>
+          </prerequisites>
+          <PricingParameterSet id="mb:Pass@Metrorider" version="1.0">
+            <pricingRules>
+              <DiscountingRule id="mb:half_price" version="1.0">
+                <Name>Discount for child fares&gt;</Name>
+                <DiscountAsPercentage>50</DiscountAsPercentage>
+              </DiscountingRule>
+              <DiscountingRule id="mb:free" version="1.0">
+                <DiscountAsPercentage>100</DiscountAsPercentage>
+              </DiscountingRule>
+            </pricingRules>
+          </PricingParameterSet>
+          <fareTables>
+            <FareTable id="mb:Pass@metrorider" version="1.0">
+              <Name>metrorider Fares</Name>
+              <pricesFor>
+                <PreassignedFareProductRef version="1.0" ref="mb:Pass@Metrorider"/>
+              </pricesFor>
+              <usedIn>
+                <TariffRef version="1.0" ref="mb:Tariff@Metrorider"/>
+              </usedIn>
+              <rows>
+                <FareTableRow id="mb:metrorider@60minutes" version="1.0" order="1">
+                  <Name>60 Minutes</Name>
+                  <representing>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@60minutes"/>
+                  </representing>
+                </FareTableRow>
+                <FareTableRow id="mb:metrorider@1day" version="1.0" order="2">
+                  <Name>1 day</Name>
+                  <representing>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1day"/>
+                  </representing>
+                </FareTableRow>
+                <FareTableRow id="mb:metrorider@2day" version="1.0" order="3">
+                  <Name>3 day</Name>
+                  <representing>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@2day"/>
+                  </representing>
+                </FareTableRow>
+                <FareTableRow id="mb:metrorider@3day" version="1.0" order="4">
+                  <Name>4 day</Name>
+                  <representing>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@3day"/>
+                  </representing>
+                </FareTableRow>
+                <FareTableRow id="mb:metrorider@1week" version="1.0" order="5">
+                  <Name>1 week</Name>
+                  <representing>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1week"/>
+                  </representing>
+                </FareTableRow>
+                <FareTableRow id="mb:metrorider@4week" version="1.0" order="6">
+                  <Name>4 week</Name>
+                  <representing>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@4week"/>
+                  </representing>
+                </FareTableRow>
+                <FareTableRow id="mb:metrorider@13week" version="1.0" order="7">
+                  <Name>13 week</Name>
+                  <representing>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@13week"/>
+                  </representing>
+                </FareTableRow>
+                <FareTableRow id="mb:metrorider@1year" version="1.0" order="8">
+                  <Name>1 year</Name>
+                  <representing>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1year"/>
+                  </representing>
+                </FareTableRow>
+                <FareTableRow id="mb:metrorider@evening" version="1.0" order="9">
+                  <Name>Evening</Name>
+                  <representing>
+                    <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@evening"/>
+                  </representing>
+                </FareTableRow>
+              </rows>
+              <includes>
+                <FareTable id="mb:metrorider@p-ticket" version="1.0">
+                  <Name>Metrorider - Cash</Name>
+                  <pricesFor>
+                    <SalesOfferPackageRef version="1.0" ref="mb:Metrorider-SOP@p-ticket"/>
+                  </pricesFor>
+                  <specifics>
+                    <TypeOfTravelDocumentRef version="1.0" ref="mb:cash-ticket"/>
+                  </specifics>
+                  <columns>
+                    <FareTableColumn id="mb:metrorider@p-ticket" version="1.0">
+                      <Name>Cash</Name>
+                      <representing>
+                        <TypeOfTravelDocumentRef version="1.0" ref="mb:cash-ticket"/>
+                      </representing>
+                    </FareTableColumn>
+                  </columns>
+                  <includes>
+                    <FareTable id="mb:metrorider@p-ticket@adult" version="1.0">
+                      <Name>Metrorider - Cash - Adult</Name>
+                      <limitations>
+                        <UserProfileRef version="1.0" ref="mb:adult"/>
+                      </limitations>
+                      <columns>
+                        <FareTableColumn id="mb:metrorider@p-ticket@adult" version="1.0">
+                          <Name>Adult</Name>
+                          <representing>
+                            <TypeOfTravelDocumentRef version="1.0" ref="mb:cash-ticket"/>
+                            <UserProfileRef version="1.0" ref="mb:adult"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="mb:metrorider@p-ticket@adult@1day" version="1.0" order="1">
+                          <TimeIntervalPrice id="mb:metrorider@p-ticket@adult@1day" version="1.0">
+                            <Amount>4.90</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1day"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1day"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@p-ticket@adult@1week" version="1.0" order="2">
+                          <TimeIntervalPrice id="mb:metrorider@p-ticket@adult@1week" version="1.0">
+                            <Amount>20.00</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1week"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1week"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@p-ticket@adult@evening" version="1.0" order="3">
+                          <TimeIntervalPrice id="mb:metrorider@p-ticket@adult@evening" version="1.0">
+                            <Amount>4.00</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@evening"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@evening"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                    <FareTable id="mb:metrorider@p-ticket@child" version="1.0">
+                      <Name>Metrorider - Cash - Child</Name>
+                      <limitations>
+                        <UserProfileRef version="1.0" ref="mb:child"/>
+                      </limitations>
+                      <columns>
+                        <FareTableColumn id="mb:metrorider@p-ticket@child" version="1.0">
+                          <Name>Child</Name>
+                          <representing>
+                            <UserProfileRef version="1.0" ref="mb:child"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="mb:metrorider@p-ticket@child@1day" version="1.0" order="1">
+                          <TimeIntervalPrice id="mb:metrorider@p-ticket@child@1day" version="1.0">
+                            <Amount>2.70</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1day"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1day"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@p-ticket@child@1week" version="1.0" order="2">
+                          <TimeIntervalPrice id="mb:metrorider@p-ticket@child@1week" version="1.0">
+                            <Amount>11.00</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1week"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1week"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                    <FareTable id="mb:metrorider@p-ticket@family" version="1.0">
+                      <Name>Metrorider - Cash - Family</Name>
+                      <limitations>
+                        <GroupTicketRef version="1.0" ref="mb:family"/>
+                      </limitations>
+                      <columns>
+                        <FareTableColumn id="mb:metrorider@p-ticket@family" version="1.0">
+                          <Name>Family</Name>
+                          <representing>
+                            <GroupTicketRef version="1.0" ref="mb:family"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="mb:metrorider@p-ticket@family@1day" version="1.0" order="1">
+                          <TimeIntervalPrice id="mb:metrorider@p-ticket@family@1day" version="1.0">
+                            <Amount>9.00</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1day"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1day"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                  </includes>
+                </FareTable>
+                <FareTable id="mb:metrorider@m-ticket" version="1.0">
+                  <Name>Metrorider - - m-ticket</Name>
+                  <pricesFor>
+                    <SalesOfferPackageRef version="1.0" ref="mb:Metrorider-SOP@m-ticket"/>
+                  </pricesFor>
+                  <specifics>
+                    <TypeOfTravelDocumentRef version="1.0" ref="mb:m-ticket"/>
+                  </specifics>
+                  <columns>
+                    <FareTableColumn id="mb:metrorider@m-ticket" version="1.0">
+                      <Name>m-ticket</Name>
+                      <representing>
+                        <TypeOfTravelDocumentRef version="1.0" ref="mb:m-ticket"/>
+                      </representing>
+                    </FareTableColumn>
+                  </columns>
+                  <includes>
+                    <FareTable id="mb:metrorider@m-ticket@adult" version="1.0">
+                      <Name>Metrorider - m-ticket - Adult</Name>
+                      <limitations>
+                        <UserProfileRef version="1.0" ref="mb:adult"/>
+                      </limitations>
+                      <columns>
+                        <FareTableColumn id="mb:metrorider@m-ticket@adult" version="1.0">
+                          <Name>Adult</Name>
+                          <representing>
+                            <UserProfileRef version="1.0" ref="mb:adult"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="mb:metrorider@m-ticket@adult@60minutes" version="1.0" order="1">
+                          <TimeIntervalPrice id="mb:metrorider@m-ticket@adult@60minutes" version="1.0">
+                            <Amount>2.20</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@60minutes"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@60minutes"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@m-ticket@adult@1day" version="1.0" order="2">
+                          <TimeIntervalPrice id="mb:metrorider@m-ticket@adult@1day" version="1.0">
+                            <Amount>4.20</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1day"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1day"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@m-ticket@adult@2day" version="1.0" order="3">
+                          <TimeIntervalPrice id="mb:metrorider@m-ticket@adult@2day" version="1.0">
+                            <Amount>7.90</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@2day"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@2day"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@m-ticket@adult@3day" version="1.0" order="4">
+                          <TimeIntervalPrice id="mb:metrorider@m-ticket@adult@3day" version="1.0">
+                            <Amount>11.50</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@3day"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@3day"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@m-ticket@adult@1week" version="1.0" order="5">
+                          <TimeIntervalPrice id="mb:metrorider@m-ticket@adult@1week" version="1.0">
+                            <Amount>18.00</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1week"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1week"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@m-ticket@adult@4week" version="1.0" order="6">
+                          <TimeIntervalPrice id="mb:metrorider@m-ticket@adult@4week" version="1.0">
+                            <Amount>59.00</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@4week"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@4week"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@m-ticket@adult@evening" version="1.0" order="7">
+                          <TimeIntervalPrice id="mb:metrorider@m-ticket@adult@evening" version="1.0">
+                            <Amount>3.70</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@evening"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@evening"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                    <FareTable id="mb:metrorider@m-ticket@child" version="1.0">
+                      <Name>Metrorider - m-ticket - Child</Name>
+                      <limitations>
+                        <UserProfileRef version="1.0" ref="mb:child"/>
+                      </limitations>
+                      <columns>
+                        <FareTableColumn id="mb:metrorider@m-ticket@child" version="1.0">
+                          <Name>Child</Name>
+                          <representing>
+                            <UserProfileRef version="1.0" ref="mb:child"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="mb:metrorider@m-ticket@child@60minutes" version="1.0" order="1">
+                          <TimeIntervalPrice id="mb:metrorider@m-ticket@child@60minutes" version="1.0">
+                            <Amount>1.10</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@60minutes"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@60minutes"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@m-ticket@child@1day" version="1.0" order="2">
+                          <TimeIntervalPrice id="mb:metrorider@m-ticket@child@1day" version="1.0">
+                            <Amount>2.35</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1day"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1day"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@m-ticket@child@2day" version="1.0" order="3">
+                          <TimeIntervalPrice id="mb:metrorider@m-ticket@child@2day" version="1.0">
+                            <Amount>4.45</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@2day"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@2day"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@m-ticket@child@3day" version="1.0" order="4">
+                          <TimeIntervalPrice id="mb:metrorider@m-ticket@child@3day" version="1.0">
+                            <Amount>6.45</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@3day"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@3day"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@m-ticket@child@1week" version="1.0" order="5">
+                          <TimeIntervalPrice id="mb:metrorider@m-ticket@child@1week" version="1.0">
+                            <Amount>9.75</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1week"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1week"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@m-ticket@child@4week" version="1.0" order="6">
+                          <TimeIntervalPrice id="mb:metrorider@m-ticket@child@4week" version="1.0">
+                            <Amount>32.50</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@4week"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@4week"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                    <FareTable id="mb:metrorider@m-ticket@family" version="1.0">
+                      <Name>Metrorider - m-ticket - Family</Name>
+                      <limitations>
+                        <GroupTicketRef version="1.0" ref="mb:family"/>
+                      </limitations>
+                      <columns>
+                        <FareTableColumn id="mb:metrorider@m-ticket@family" version="1.0">
+                          <Name>Family</Name>
+                          <representing>
+                            <GroupTicketRef version="1.0" ref="mb:family"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="mb:metrorider@m-ticket@family@1day" version="1.0" order="1">
+                          <TimeIntervalPrice id="mb:metrorider@m-ticket@family@1day" version="1.0">
+                            <Amount>9.00</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1day"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1day"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                    <FareTable id="mb:metrorider@m-ticket@duo" version="1.0">
+                      <Name>Metrorider - m-ticket - Duo</Name>
+                      <limitations>
+                        <GroupTicketRef version="1.0" ref="mb:duo"/>
+                      </limitations>
+                      <columns>
+                        <FareTableColumn id="mb:metrorider@m-ticket@duo" version="1.0">
+                          <Name>Duo</Name>
+                          <representing>
+                            <GroupTicketRef version="1.0" ref="mb:duo"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="mb:metrorider@m-ticket@duo@1day" version="1.0" order="1">
+                          <TimeIntervalPrice id="mb:metrorider@m-ticket@duo@1day" version="1.0">
+                            <Amount>7.90</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1day"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1day"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                  </includes>
+                </FareTable>
+                <FareTable id="mb:metrorider@smartcard" version="1.0">
+                  <Name>Metrorider - - the-key</Name>
+                  <pricesFor>
+                    <SalesOfferPackageRef version="1.0" ref="mb:Metrorider-SOP@smartcard"/>
+                  </pricesFor>
+                  <specifics>
+                    <TypeOfTravelDocumentRef version="1.0" ref="mb:the-key"/>
+                  </specifics>
+                  <columns>
+                    <FareTableColumn id="mb:metrorider@smartcard" version="1.0">
+                      <Name>the-key</Name>
+                      <representing>
+                        <TypeOfTravelDocumentRef version="1.0" ref="mb:the-key"/>
+                      </representing>
+                    </FareTableColumn>
+                  </columns>
+                  <includes>
+                    <FareTable id="mb:metrorider@smartcard@adult" version="1.0">
+                      <Name>Metrorider - the-key - Adult</Name>
+                      <limitations>
+                        <UserProfileRef version="1.0" ref="mb:adult"/>
+                      </limitations>
+                      <columns>
+                        <FareTableColumn id="mb:metrorider@smartcard@adult" version="1.0">
+                          <Name>Adult</Name>
+                          <representing>
+                            <UserProfileRef version="1.0" ref="mb:adult"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="mb:metrorider@smartcard@adult@1day" version="1.0" order="1">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@adult@1day" version="1.0">
+                            <Amount>4.20</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1day"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1day"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@smartcard@adult@1week" version="1.0" order="2">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@adult@1week" version="1.0">
+                            <Amount>18.00</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1week"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1week"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@smartcard@adult@4week" version="1.0" order="3">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@adult@4week" version="1.0">
+                            <Amount>59.00</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@4week"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@4week"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@smartcard@adult@13week" version="1.0" order="4">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@adult@13week" version="1.0">
+                            <Amount>154.00</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@13week"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@13week"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@smartcard@adult@1year" version="1.0" order="5">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@adult@1year" version="1.0">
+                            <Amount>520.00</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1year"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1year"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@smartcard@adult@evening" version="1.0" order="6">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@adult@evening" version="1.0">
+                            <Amount>3.70</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@evening"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@evening"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                    <FareTable id="mb:metrorider@smartcard@child" version="1.0">
+                      <Name>Metrorider - the-key - Child</Name>
+                      <limitations>
+                        <UserProfileRef version="1.0" ref="mb:child"/>
+                      </limitations>
+                      <columns>
+                        <FareTableColumn id="mb:metrorider@smartcard@child" version="1.0">
+                          <Name>Child</Name>
+                          <representing>
+                            <UserProfileRef version="1.0" ref="mb:child"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="mb:metrorider@smartcard@child@1day" version="1.0" order="1">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@child@1day" version="1.0">
+                            <Amount>2.35</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1day"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1day"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@smartcard@child@1week" version="1.0" order="2">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@child@1week" version="1.0">
+                            <Amount>9.75</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1week"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1week"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@smartcard@child@4week" version="1.0" order="3">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@child@4week" version="1.0">
+                            <Amount>32.50</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@4week"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@4week"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@smartcard@child@13week" version="1.0" order="4">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@child@13week" version="1.0">
+                            <Amount>79.00</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@13week"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@13week"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@smartcard@child@1year" version="1.0" order="5">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@child@1year" version="1.0">
+                            <Amount>290.00</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1year"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1year"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                    <FareTable id="mb:metrorider@smartcard@student" version="1.0">
+                      <Name>Metrorider - the-key - Student</Name>
+                      <limitations>
+                        <UserProfileRef version="1.0" ref="mb:student"/>
+                      </limitations>
+                      <columns>
+                        <FareTableColumn id="mb:metrorider@smartcard@student" version="1.0">
+                          <Name>Student</Name>
+                          <representing>
+                            <UserProfileRef version="1.0" ref="mb:student"/>
+                          </representing>
+                        </FareTableColumn>
+                      </columns>
+                      <cells>
+                        <Cell id="mb:metrorider@smartcard@student@1day" version="1.0" order="1">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@student@1day" version="1.0">
+                            <Amount>3.15</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1day"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1day"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@smartcard@student@1week" version="1.0" order="2">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@student@1week" version="1.0">
+                            <Amount>13.50</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1week"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1week"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@smartcard@student@4week" version="1.0" order="3">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@student@4week" version="1.0">
+                            <Amount>44.25</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@4week"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@4week"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@smartcard@student@13week" version="1.0" order="4">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@student@13week" version="1.0">
+                            <Amount>115.50</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@13week"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@13week"/>
+                        </Cell>
+                        <Cell id="mb:metrorider@smartcard@student@1year" version="1.0" order="5">
+                          <TimeIntervalPrice id="mb:metrorider@smartcard@student@1year" version="1.0">
+                            <Amount>390.00</Amount>
+                            <TimeIntervalRef version="1.0" ref="mb:Tariff@Metrorider@1year"/>
+                          </TimeIntervalPrice>
+                          <RowRef version="1.0" ref="mb:metrorider@1year"/>
+                        </Cell>
+                      </cells>
+                    </FareTable>
+                  </includes>
+                </FareTable>
+              </includes>
+            </FareTable>
+          </fareTables>
+        </FarePriceFrame>
+      </frames>
+    </CompositeFrame>
+    <CompositeFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+      <ValidBetween>
+        <FromDate>2019-05-01T00:00:00</FromDate>
+        <ToDate>2022-12-31T12:00:00</ToDate>
+      </ValidBetween>
+      <Name>UK FXCP Passenger Information Profile common resources</Name>
+      <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc"/>
+      <codespaces>
+        <Codespace id="naptStop_data">
+          <Xmlns>naptStop</Xmlns>
+          <XmlnsUrl>http://www.naptan.org.uk/stops</XmlnsUrl>
+          <Description>UK National Public Transport Access Nodes: Stops.</Description>
+        </Codespace>
+        <Codespace id="noc_data">
+          <Xmlns>noc</Xmlns>
+          <XmlnsUrl>http://www.traveline.co.uk/noc</XmlnsUrl>
+          <Description>UK national operator codes</Description>
+        </Codespace>
+      </codespaces>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="fxc_metadata"/>
+        <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+        <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+      </FrameDefaults>
+      <frames>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA_FRAMES:FXCP:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>UK FXCP  Fare profile Frame types and codepaces</Name>
+          <codespaces>
+            <Codespace id="fxc_metadata">
+              <Xmlns>fxc</Xmlns>
+              <XmlnsUrl>netex.org.uk/fxc</XmlnsUrl>
+              <Description>UK FareXChange Profile metadata</Description>
+            </Codespace>
+            <Codespace id="epd_data">
+              <Xmlns>epd</Xmlns>
+              <XmlnsUrl>http://fnetex-cen.eu/epd</XmlnsUrl>
+              <Description>European Passenger Information profile data -use for UK frame names</Description>
+            </Codespace>
+          </codespaces>
+          <dataSources>
+            <DataSource id="fxc:dft" version="fxc:v1.0">
+              <Email>standards@netex.org.uk</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="fxc:FXC_metadata" version="fxc:v1.0">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="fxc:FXC_metadata:DfT" version="fxc:v1.0">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                  <ResponsibleOrganisationRef ref="nptg:DfT" versionRef="nptg:v2.1"/>
+                  <ResponsibleAreaRef ref="nptgUkRegion:GB" versionRef="nptg:v2.1"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="fxc:Types_of_Specific_Frame_Basic" version="fxc:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of FXC Specific  Frame Basic </Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_COMMON:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP  common Local resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_CALENDAR:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP  Service calendar</Name>
+                  <FrameClassRef nameOfClass="ServiceCalendarFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Stops: NapTAN Stop Place  and NPTG Locations Frame</Name>
+                  <FrameClassRef nameOfClass="SiteFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_TIMETABLE:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Tietable: N</Name>
+                  <FrameClassRef nameOfClass="TimetableFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile common resources</Name>
+                  <FrameClassRef nameOfClass="ResourceFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Offer_Frame_Basic" version="fxc::v2.4" classOfValues="TypeOfFrame">
+              <Name>Types of UK Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA_OFFER:FXCP:fxc" version="fxc:v1.0">
+                  <Name>UK FXCP composite used to group other UKmetadta</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Specific_Frame_for_Fares" version="fxc:1.0" classOfValues="TypeOfFrame">
+              <Name>Types of FXC Specific  Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_COMMON:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile fare common paramaters</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_NETWORK:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile fare network</Name>
+                  <FrameClassRef nameOfClass="ServiceFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRODUCT:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Fare Porducts Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_PRICE:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP Fare Prices Frame</Name>
+                  <FrameClassRef nameOfClass="FareFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Offer_Frame_for_Fares" version="fxc:v1.0" classOfValues="TypeOfFrame">
+              <Name>Types of UK Offer Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_STOP_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container STOP OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_LINE_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container LINE OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_NETWORK_FARE_OFFER:FXCP" version="fxc:v1.0">
+                  <Name>UK FXCP   composite container NETWORK OFFER</Name>
+                  <FrameClassRef nameOfClass="CompositeFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Transaction_Frame" version="fxc:v1.0" classOfValues="TypeOfFrame">
+              <Name>Types of UK Trasnaction  Frame</Name>
+              <values>
+                <TypeOfFrame id="fxc:UK:DFT:TypeOfFrame_UK_PI_FARE_TRANSACTIONS:FXCP" version="fxc:v1.0">
+                  <Name>UK Bus Profile Operator sample transactions</Name>
+                  <FrameClassRef nameOfClass="SalesTransactionFrame"/>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+        <FareFrame id="fxc:UK:DFT:FareFrame_UK_PI_METADATA:FareXChange:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>FXCP Values for Farexchange</Name>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="fxc_metadata"/>
+            <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+            <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+          </FrameDefaults>
+          <PricingParameterSet id="fxc:Common_Resources" version="fxc:v1.0">
+            <priceUnits>
+              <PriceUnit id="fxc:GBP" version="fxc:v1.0">
+                <privateCodes>
+                  <PrivateCode>£</PrivateCode>
+                </privateCodes>
+                <Name>Pound Sterling</Name>
+                <Precision>2</Precision>
+              </PriceUnit>
+              <PriceUnit id="fxc:EUR" version="fxc:v1.0">
+                <privateCodes>
+                  <PrivateCode>€</PrivateCode>
+                </privateCodes>
+                <Name>Euro</Name>
+                <Precision>2</Precision>
+              </PriceUnit>
+            </priceUnits>
+          </PricingParameterSet>
+          <geographicalUnits>
+            <GeographicalUnit id="fxc:mi" version="fxc:v1.0">
+              <Name>Distance Unit Miles</Name>
+            </GeographicalUnit>
+            <GeographicalUnit id="fxc:km" version="fxc:v1.0">
+              <Name>Distance Unit Kilometres</Name>
+            </GeographicalUnit>
+            <GeographicalUnit id="fxc:unit_stage" version="fxc:v1.0">
+              <Name>Distance Unit Stage</Name>
+            </GeographicalUnit>
+          </geographicalUnits>
+          <usageParameters>
+            <UserProfile id="fxc:adult" version="fxc:v1.0">
+              <Name>Adult</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:none"/>
+              <UserType>adult</UserType>
+              <DiscountBasis>none</DiscountBasis>
+              <companionProfiles>
+                <CompanionProfile id="fxc:adult@infant" version="fxc:v1.0">
+                  <UserProfileRef version="fxc:v1.0" ref="fxc:infant"/>
+                  <MinimumNumberOfPersons>0</MinimumNumberOfPersons>
+                  <MaximumNumberOfPersons>3</MaximumNumberOfPersons>
+                </CompanionProfile>
+              </companionProfiles>
+            </UserProfile>
+            <UserProfile id="fxc:child" version="fxc:v1.0">
+              <Name>Child</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:child"/>
+              <UserType>child</UserType>
+              <MinimumAge>5</MinimumAge>
+              <MaximumAge>15</MaximumAge>
+            </UserProfile>
+            <UserProfile id="fxc:infant" version="fxc:v1.0">
+              <Name>Infant</Name>
+              <Description>Up to three children under 5 years of age, accompanied by a fare paying adult or child passenger, and not occupying a seat, may travel free of charge on the Company’s services.</Description>
+              <prices>
+                <UsageParameterPrice id="fxc:infant" version="fxc:v1.0">
+                  <Amount>0</Amount>
+                </UsageParameterPrice>
+              </prices>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:infant"/>
+              <UserType>infant</UserType>
+              <MinimumAge>0</MinimumAge>
+              <MaximumAge>4</MaximumAge>
+              <DiscountBasis>free</DiscountBasis>
+              <companionProfiles>
+                <CompanionProfile id="fxc:infant@adult" version="fxc:v1.0">
+                  <UserProfileRef version="fxc:v1.0" ref="fxc:adult"/>
+                  <MinimumNumberOfPersons>1</MinimumNumberOfPersons>
+                  <MaximumNumberOfPersons>1</MaximumNumberOfPersons>
+                  <DiscountBasis>none</DiscountBasis>
+                </CompanionProfile>
+              </companionProfiles>
+            </UserProfile>
+            <UserProfile id="fxc:student" version="fxc:v1.0">
+              <Name>Student</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:student"/>
+              <UserType>student</UserType>
+              <ProofRequired>membershipCard</ProofRequired>
+              <DiscountBasis>discount</DiscountBasis>
+            </UserProfile>
+            <UserProfile id="fxc:senior" version="fxc:v1.0">
+              <Name>Senior</Name>
+              <TypeOfConcessionRef version="fxc:v1.0" ref="fxc:child"/>
+              <UserType>senior</UserType>
+              <MinimumAge>60</MinimumAge>
+            </UserProfile>
+          </usageParameters>
+          <distributionChannels>
+            <DistributionChannel id="fxc:online" version="fxc:v1.0">
+              <ShortName>Internet sales</ShortName>
+              <alternativeNames>
+                <AlternativeName id="fxc:online_de" version="fxc:v1.0" order="1">
+                  <Name lang="de">Internetverkauf</Name>
+                </AlternativeName>
+                <AlternativeName id="fxc:online_fr" version="fxc:v1.0" order="1">
+                  <Name lang="fr">A vendre par l'internet</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <DistributionChannelType>online</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:online_subscription" version="fxc:v1.0">
+              <ShortName>online autonatic subscription to renew</ShortName>
+              <DistributionChannelType>online</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:at_stop" version="fxc:v1.0">
+              <ShortName>In station sale by machine, counter or payg</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:self_service_ticket_machine" version="fxc:v1.0">
+              <ShortName>Automatic Ticket Machine</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:pay_as_you_go_device" version="fxc:v1.0">
+              <ShortName>Pay as you go device - eg smartcard</ShortName>
+              <DistributionChannelType>atStop</DistributionChannelType>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:at_counter" version="fxc:v1.0">
+              <ShortName>Ticket counter sale</ShortName>
+              <alternativeNames>
+                <AlternativeName id="fxc:at_counter_de" version="fxc:v1.0" order="1">
+                  <Name lang="de">Schalter</Name>
+                </AlternativeName>
+                <AlternativeName id="fxc:at_counter_fr" version="fxc:v1.0" order="1">
+                  <Name lang="fr">A vendre par le guichet</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <DistributionChannelType>atStop</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:on_board" version="fxc:v1.0">
+              <ShortName>on_board</ShortName>
+              <DistributionChannelType>onBoard</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:call_centre" version="fxc:v1.0">
+              <ShortName>Call Centre</ShortName>
+              <DistributionChannelType>telephone</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:operator_travel_shop" version="fxc:v1.0">
+              <ShortName>Operator Travel Shop</ShortName>
+              <DistributionChannelType>telephone</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:travel_agent" version="fxc:v1.0">
+              <ShortName>Travel Agent</ShortName>
+              <DistributionChannelType>agency</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:employee_organisation" version="fxc:v1.0">
+              <ShortName>Employee Organisation</ShortName>
+              <DistributionChannelType>other</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+            <DistributionChannel id="fxc:statutory_organisation" version="fxc:v1.0">
+              <ShortName>Statutory Organisation</ShortName>
+              <DistributionChannelType>other</DistributionChannelType>
+              <IsObligatory>false</IsObligatory>
+            </DistributionChannel>
+          </distributionChannels>
+          <fulfilmentMethods>
+            <FulfilmentMethod id="fxc:collect_on_board" version="fxc:v1.0">
+              <Name>Collect on board</Name>
+              <FulfilmentMethodType>conductor</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:hand_written_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_from_machine" version="fxc:v1.0">
+              <Name>Collect from machine</Name>
+              <FulfilmentMethodType>ticketMachine</FulfilmentMethodType>
+              <RequiresBookingReference>true</RequiresBookingReference>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_at_counter" version="fxc:v1.0">
+              <Name>Collect at counter</Name>
+              <FulfilmentMethodType>ticketOffice</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:hand_written_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:collect_from_agent" version="fxc:v1.0">
+              <Name>Travel agent issues ticket directly</Name>
+              <FulfilmentMethodType>agent</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:electronic_document"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:mobile_app" version="fxc:v1.0">
+              <Name>Mobile App</Name>
+              <FulfilmentMethodType>mobileApp</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:mobile_app_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:self_print" version="fxc:v1.0">
+              <Name>Self Print</Name>
+              <FulfilmentMethodType>selfprint</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:self_print_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:electronic_document"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:online_propagation" version="fxc:v1.0">
+              <Name>Online propagation</Name>
+              <FulfilmentMethodType>validator</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:mobile_app_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:email" version="fxc:v1.0">
+              <Name>EMAIL</Name>
+              <FulfilmentMethodType>email</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:self_print_ticket"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:post" version="fxc:v1.0">
+              <Name>Send ticket by post</Name>
+              <FulfilmentMethodType>post</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+            <FulfilmentMethod id="fxc:courier" version="fxc:v1.0">
+              <Name>Send ticket by courier</Name>
+              <FulfilmentMethodType>other</FulfilmentMethodType>
+              <typesOfTravelDocument>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:magstripe_printed_ticket"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:pass"/>
+                <TypeOfTravelDocumentRef version="fxc:v1.0" ref="fxc:smart_card"/>
+              </typesOfTravelDocument>
+            </FulfilmentMethod>
+          </fulfilmentMethods>
+          <typesOfTravelDocuments>
+            <TypeOfTravelDocument id="fxc:distribution_channel_dependent" version="fxc:v1.0">
+              <Name>Depends on channel used</Name>
+              <MediaType>other</MediaType>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:printed_ticket" version="fxc:v1.0">
+              <Name>Printed Ticket</Name>
+              <MediaType>paperTicket</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:hand_written_ticket" version="fxc:v1.0">
+              <Name>Hand written ticket</Name>
+              <MediaType>paperTicket</MediaType>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:magstripe_printed_ticket" version="fxc:v1.0">
+              <Name>Printed Ticket with magnetic Stripe</Name>
+              <MediaType>paperTicket</MediaType>
+              <MachineReadable>magneticStrip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:self_print_ticket" version="fxc:v1.0">
+              <MediaType>selfPrintPaperTicket</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:pass" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>barCode</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:mobile_app_ticket" version="fxc:v1.0">
+              <MediaType>mobileApp</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:smart_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>nfc chip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:contactless_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>nfc chip</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:electronic_document" version="fxc:v1.0">
+              <MediaType>none</MediaType>
+              <MachineReadable>ocr</MachineReadable>
+            </TypeOfTravelDocument>
+            <TypeOfTravelDocument id="fxc:membership_card" version="fxc:v1.0">
+              <MediaType>card</MediaType>
+              <MachineReadable>none</MachineReadable>
+            </TypeOfTravelDocument>
+          </typesOfTravelDocuments>
+        </FareFrame>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA:FareXChange:fxc" dataSourceRef="fxc:dft" version="fxc:v1.0" responsibilitySetRef="fxc:FXC_metadata">
+          <Name>FXCP - Fare profile  metadata</Name>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="fxc_metadata"/>
+            <DefaultDataSourceRef version="fxc:v1.0" ref="fxc:dft"/>
+            <DefaultResponsibilitySetRef version="fxc:v1.0" ref="fxc:FXC_metadata"/>
+            <DefaultLocale>
+              <TimeZoneOffset>0</TimeZoneOffset>
+              <TimeZone>GMT</TimeZone>
+              <SummerTimeZoneOffset>1</SummerTimeZoneOffset>
+              <SummerTimeZone>BST</SummerTimeZone>
+              <DefaultLanguage>en</DefaultLanguage>
+            </DefaultLocale>
+            <DefaultLocationSystem>WGS84</DefaultLocationSystem>
+            <DefaultSystemOfUnits>SiKilometresAndMetres</DefaultSystemOfUnits>
+            <DefaultCurrency>GBP</DefaultCurrency>
+          </FrameDefaults>
+          <typesOfValue>
+            <ValueSet id="fxc:PointsOfInterest_Classifications" version="fxc:v1.0" classOfValues="PointOfInterestClassification">
+              <Name>Types of POI</Name>
+              <values>
+                <PointOfInterestClassification id="fxc:operator_travel_shop" version="fxc:v1.0">
+                  <Name>Travel Shop</Name>
+                </PointOfInterestClassification>
+                <PointOfInterestClassification id="fxc:tourist_information_centre" version="fxc:v1.0">
+                  <Name>Tourist Information Centre</Name>
+                </PointOfInterestClassification>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareZone" version="fxc:v1.0" classOfValues="TypeOfZone">
+              <Name>Types of FARE ZONE</Name>
+              <values>
+                <TypeOfZone id="fxc:fare_zone@operator" version="fxc:v1.0">
+                  <Name>Operator defined zone</Name>
+                </TypeOfZone>
+                <TypeOfZone id="fxc:fare_zone@multi_operator" version="fxc:v1.0">
+                  <Name>MultiOperator defined zone</Name>
+                </TypeOfZone>
+                <TypeOfZone id="fxc:fare_zone@concessionary" version="fxc:v1.0">
+                  <Name>Concessionary scheme zone</Name>
+                </TypeOfZone>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_ProductCategory" version="fxc:v1.0" classOfValues="TypeOfProductCategory">
+              <Name>Types of PRODUCT CATEGORY</Name>
+              <values>
+                <TypeOfProductCategory id="fxc:urban_bus" version="fxc:v1.0">
+                  <Name>Urban Bus</Name>
+                </TypeOfProductCategory>
+                <TypeOfProductCategory id="fxc:rural_bus" version="fxc:v1.0">
+                  <Name>Rural Bus</Name>
+                </TypeOfProductCategory>
+                <TypeOfProductCategory id="fxc:park_and_ride" version="fxc:v1.0">
+                  <Name>Rural Bus</Name>
+                </TypeOfProductCategory>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:PurposesOfGrouping" version="fxc:v1.0" classOfValues="PurposeOfGrouping">
+              <Name>Purposes of Grouping</Name>
+              <values>
+                <PurposeOfGrouping id="fxc:route_exclusion" version="fxc:v1.0">
+                  <Name>Routes to be ommitted</Name>
+                </PurposeOfGrouping>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:ChargingMoments" version="fxc:v1.0" classOfValues="ChargingMoment">
+              <Name>Types of CHARGING MOMENT</Name>
+              <values>
+                <ChargingMoment id="fxc:prepayment" version="fxc:v1.0">
+                  <Name>Prepaid</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@pay_as_you_go" version="fxc:v1.0">
+                  <Name>Prepaid - pay as you go</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@bundled" version="fxc:v1.0">
+                  <Name>Prepaid - paid along with a base product</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc:prepayment@free" version="fxc:v1.0">
+                  <Name>Prepaid - free issue</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc::post_payment" version="fxc:v1.0">
+                  <Name>Postpaid</Name>
+                </ChargingMoment>
+                <ChargingMoment id="fxc::post_payment_periodic" version="fxc:v1.0">
+                  <Name>Postpaid</Name>
+                </ChargingMoment>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@trip" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types of FARE PRODUCT - Trip</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@trip@short_hop" version="fxc:v1.0">
+                  <Name>Short hop fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@trip@single" version="fxc:v1.0">
+                  <Name>Single fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:era:standard_product@trip@time_limited" version="fxc:v1.0">
+                  <Name>Time Limited fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:special_product@trip@period_return" version="fxc:v1.0">
+                  <Name>Period return fare</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:era:special_produc@trip@day_return" version="fxc:v1.0">
+                  <Name>Day retirn fare</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@pass" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types of FARE PRODUCT - Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@pass@day" version="fxc:v1.0">
+                  <Name>day pass - till end of fare day</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@pass@24H" version="fxc:v1.0">
+                  <Name>24H from time of activation</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@pass@period" version="fxc:v1.0">
+                  <Name>Pass for a specifed period</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@carnet" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types Of FARE PRODUC- Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@carnet@trips" version="fxc:v1.0">
+                  <Name>Carnet of trips.</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@carnet@days" version="fxc:v1.0">
+                  <Name>Carnet of 1 day' passes.</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@discount" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types Of FARE PRODUCT - Pass</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@discount@sales" version="fxc:v1.0">
+                  <Name>Sales discount righty</Name>
+                </TypeOfFareProduct>
+                <TypeOfFareProduct id="fxc:standard_product@discount@usage" version="fxc:v1.0">
+                  <Name>Usage discount rights</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareProduct@stored_value" version="fxc:v1.0" classOfValues="TypeOfFareProduct">
+              <Name>Types of FARE PRODUCT - Epurse</Name>
+              <values>
+                <TypeOfFareProduct id="fxc:standard_product@stored_value@epurse" version="fxc:v1.0">
+                  <Name>Epurse</Name>
+                </TypeOfFareProduct>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_SalesOfferPackage" version="fxc:v1.0" classOfValues="TypeOfSalesOfferPackage">
+              <Name>Types of SALES OFFER PACKAGE.</Name>
+              <values>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@all_operators" version="fxc:v1.0">
+                  <Name>Product is standard and supported by all operators</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@multi_operator" version="fxc:v1.0">
+                  <Name>Product is standrad and supported by all operators</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:standard_product@operator" version="fxc:v1.0">
+                  <Name>Single operator standard product</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="fxc:special_product@operator" version="fxc:v1.0">
+                  <Name>Single operator special product</Name>
+                </TypeOfSalesOfferPackage>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Classes_of_Use" version="fxc:v1.0" classOfValues="ClassOfUse">
+              <Name>Types of CLASS OF USE.</Name>
+              <values>
+                <ClassOfUse id="fxc:first" version="fxc:v1.0">
+                  <Name>First Class</Name>
+                </ClassOfUse>
+                <ClassOfUse id="fxc:second" version="fxc:v1.0">
+                  <Name>Second Class</Name>
+                </ClassOfUse>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Projection" version="fxc:v1.0" classOfValues="TypeOfProjection">
+              <Name>Types of PROJECTION</Name>
+              <values>
+                <TypeOfProjection id="fxc:tariff_zone_border" version="fxc:v1.0">
+                  <Name>The boundary stops for a fare_zone</Name>
+                </TypeOfProjection>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareContractEntry" version="fxc:v1.0" classOfValues="TypeOfFareContractEntry">
+              <Name>Types of FARE CONTRACT ENTRY</Name>
+              <values>
+                <TypeOfFareContractEntry id="fxc:product_purchase" version="fxc:v1.0">
+                  <Name>Purchase</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:product_refund" version="fxc:v1.0">
+                  <Name>Refund</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:online_purchase" version="fxc:v1.0">
+                  <Name>Online Purchase</Name>
+                </TypeOfFareContractEntry>
+                <TypeOfFareContractEntry id="fxc:on_board_purchase" version="fxc:v1.0">
+                  <Name>Cash Purchase</Name>
+                </TypeOfFareContractEntry>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Concession" version="fxc:v1.0" classOfValues="TypeOfConcession">
+              <Name>Types of CONCESSION</Name>
+              <values>
+                <TypeOfConcession id="fxc:none" version="fxc:v1.0">
+                  <Name>Adult</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:infant" version="fxc:v1.0">
+                  <Name>Infant</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:child" version="fxc:v1.0">
+                  <Name>Child</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:youth" version="fxc:v1.0">
+                  <Name>Youth</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:school_pupil" version="fxc:v1.0">
+                  <Name>School pupil</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:student" version="fxc:v1.0">
+                  <Name>Student</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:young_adult" version="fxc:v1.0">
+                  <Name>Youth</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:senior" version="fxc:v1.0">
+                  <Name>Senior</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:registered_disabled" version="fxc:v1.0">
+                  <Name>Registered disabled</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:animal" version="fxc:v1.0">
+                  <Name>Animal</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:social" version="fxc:v1.0">
+                  <Name>Social</Name>
+                </TypeOfConcession>
+                <TypeOfConcession id="fxc:statutory" version="fxc:v1.0">
+                  <Name>Statutory</Name>
+                </TypeOfConcession>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_Tariff" version="fxc:v1.0" classOfValues="TypeOfTariff">
+              <Name>Spatial Types of Tariff</Name>
+              <values>
+                <TypeOfTariff id="fxc:Distance_kilometers" version="fxc:v1.0">
+                  <Name>Kilometer Distance Kilometers</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:flat" version="fxc:v1.0">
+                  <Name>Flat</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:point_to_point" version="fxc:v1.0">
+                  <Name>Point to point</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:zone_to_zone" version="fxc:v1.0">
+                  <Name>Zone to Zone</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:zonal" version="fxc:v1.0">
+                  <Name>Zonal</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:section" version="fxc:v1.0">
+                  <Name>Section</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:banded" version="fxc:v1.0">
+                  <Name>Section</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:stored_value" version="fxc:v1.0">
+                  <Name>Stored value</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:discount" version="fxc:v1.0">
+                  <Name>Discount value</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:multitrip" version="fxc:v1.0">
+                  <Name>Multitrip carnet</Name>
+                </TypeOfTariff>
+                <TypeOfTariff id="fxc:identity_card" version="fxc:v1.0">
+                  <Name>SIdentity</Name>
+                </TypeOfTariff>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_FareStructureElement" version="fxc:v1.0" classOfValues="TypeOfFareStructureElement">
+              <Name>FXCP: Types of FARE STRUCTURE ELEMENT.</Name>
+              <values>
+                <TypeOfFareStructureElement id="fxc:access" version="fxc:v1.0">
+                  <Name>Access rights</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:access_when" version="fxc:v1.0">
+                  <Name>Fare demand :peak /off peak etc access rights to use or travel during some period</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:accepted_by" version="fxc:v1.0">
+                  <Name>Accepted by operator</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:eligibility" version="fxc:v1.0">
+                  <Name>Eligibility to purchase</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:groups" version="fxc:v1.0">
+                  <Name>Group tickets available</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:durations" version="fxc:v1.0">
+                  <Name>Time intervals</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:prerequisites" version="fxc:v1.0">
+                  <Name>Defines required entitlements</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:entitles" version="fxc:v1.0">
+                  <Name>Gives right to other products</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:sale_conditions" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on purchase</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:travel_conditions" version="fxc:v1.0">
+                  <Name>Condition on use</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:carnet_units" version="fxc:v1.0">
+                  <Name>Specifies units for purchase</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:outlets" version="fxc:v1.0">
+                  <Name>Specifies where a purchase can be made</Name>
+                </TypeOfFareStructureElement>
+                <TypeOfFareStructureElement id="fxc:quotas" version="fxc:v1.0">
+                  <Name>Quota applies</Name>
+                </TypeOfFareStructureElement>
+              </values>
+            </ValueSet>
+            <ValueSet id="fxc:Types_of_AccessRightAssignment" version="fxc:v1.0" classOfValues="TypeOfAccessRightAssignment">
+              <Name>Types of Access Right Assignment</Name>
+              <values>
+                <TypeOfAccessRightAssignment id="fxc:eligible" version="fxc:v1.0">
+                  <Name>Eligible for a product or discount</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access" version="fxc:v1.0">
+                  <Name>Grants access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:cannot_access" version="fxc:v1.0">
+                  <Name>Revokes access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:must_access" version="fxc:v1.0">
+                  <Name>Requires access rights to use or travel on</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access_when" version="fxc:v1.0">
+                  <Name>Grants access rights to use or travel during some period</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_access_if_purchased" version="fxc:v1.0">
+                  <Name>Right defines a property that may be Accessed if purchased</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_use_with_type_of_travel_document" version="fxc:v1.0">
+                  <Name>Right defines tyoe travel document condition</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:condition_of_use" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on use</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:condition_of_sale" version="fxc:v1.0">
+                  <Name>Defines a condition or restriction on purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase" version="fxc:v1.0">
+                  <Name>Gives right to purchase</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase_when" version="fxc:v1.0">
+                  <Name>Specifies when a purchase can be made</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_purchase_where" version="fxc:v1.0">
+                  <Name>Specifies where a purchase can be made</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:gives_entitlement" version="fxc:v1.0">
+                  <Name>Gives right to other products</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:prerequisites" version="fxc:v1.0">
+                  <Name>Requires right to other products</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:penalties" version="fxc:v1.0">
+                  <Name>Penalties for misuuse</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:can_use_to_pay_for" version="fxc:v1.0">
+                  <Name>Gives ability to purchase automatically using</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:payment_schedules" version="fxc:v1.0">
+                  <Name>Specifices if subscription or single payment</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:reservation_condition" version="fxc:v1.0">
+                  <Name>Indicates need for reservation</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:distribution_channel_restriction" version="fxc:v1.0">
+                  <Name>Constrains availability for distribution by a channel</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:use_before" version="fxc:v1.0">
+                  <Name>Takes properties from group package</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:quota_applies" version="fxc:v1.0">
+                  <Name>Quota applies</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:promotion_applies" version="fxc:v1.0">
+                  <Name>Promotion applies</Name>
+                </TypeOfAccessRightAssignment>
+                <TypeOfAccessRightAssignment id="fxc:validity_chaining" version="fxc:v1.0">
+                  <Name>Quota applies</Name>
+                </TypeOfAccessRightAssignment>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <GeneralOrganisation id="fxc:DfT" version="fxc:v1.0">
+              <Name>Department for Transport</Name>
+              <ShortName>DfT</ShortName>
+              <OrganisationType>statutoryBody</OrganisationType>
+            </GeneralOrganisation>
+            <Operator id="uic:operator:1170" version="fxc:v1.0">
+              <PublicCode>ATOC</PublicCode>
+              <Name>Association of Train Operating Companies Limited</Name>
+              <ShortName>UIC</ShortName>
+              <ValidityPeriod>
+                <FromDate>2001-01-01T00:00:00Z</FromDate>
+                <ToDate>2020-01-01T00:00:00Z</ToDate>
+              </ValidityPeriod>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-UKM"/>
+            </Operator>
+            <Operator id="uicStation_Management:0070" version="fxc:v1.0">
+              <PublicCode>NR</PublicCode>
+              <Name>Network Rail Limited</Name>
+              <ShortName>Network Rail</ShortName>
+              <ValidityPeriod>
+                <FromDate>2003-09-22T00:00:00Z</FromDate>
+                <ToDate>2020-01-01T00:00:00Z</ToDate>
+              </ValidityPeriod>
+              <CountryRef ref="uk" refPrincipality="iso3166-2:GB-UKM"/>
+            </Operator>
+          </organisations>
+          <groupsOfEntities>
+            <Layer id="fxc:fare_network+fare_products+fare_prices" version="fxc:v1.0">
+              <Name>Fares and fare prices</Name>
+            </Layer>
+            <Layer id="fxc:fare_network" version="fxc:v1.0">
+              <Name>Fares networks</Name>
+            </Layer>
+            <Layer id="fxc:fare_products" version="fxc:v1.0">
+              <Name>Fares ad fare prices</Name>
+            </Layer>
+            <Layer id="fxc:fare_prices" version="fxc:v1.0">
+              <Name>Fares and fare prices</Name>
+            </Layer>
+          </groupsOfEntities>
+        </ResourceFrame>
+        <ResourceFrame id="fxc:UK:DFT:ResourceFrame_UK_PI_METADATA:NPTG:nptg" dataSourceRef="nptg:dft" version="nptg:v2.1" responsibilitySetRef="nptg:NPTG_metadata">
+          <ValidBetween>
+            <FromDate>2004-01-01T00:00:00</FromDate>
+          </ValidBetween>
+          <Name>Static code values for UK NPTG data</Name>
+          <Description>This frame contains code  valuesused to validate the NPTG  </Description>
+          <TypeOfFrameRef version="fxc:v1.0" ref="fxc:UK:DFT:TypeOfFrame_UK_PI_METADATA:FXCP"/>
+          <codespaces>
+            <Codespace id="nptg_metadata">
+              <Xmlns>nptg</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/nptg</XmlnsUrl>
+              <Description>UK National Public Transport gazetteer     fixed codes.   .</Description>
+            </Codespace>
+            <Codespace id="nptgLocality_data">
+              <Xmlns>nptgLocality</Xmlns>
+              <XmlnsUrl>http://nptg.org.uk/locations</XmlnsUrl>
+              <Description>National Public Transport gazetteer locations</Description>
+            </Codespace>
+            <Codespace id="nptgTariffZone_data">
+              <Xmlns>nptgTariffZone</Xmlns>
+              <XmlnsUrl>http://nptg.org.uk/tariffZones</XmlnsUrl>
+              <Description>National Public Transport gazetteer plus bus zones</Description>
+            </Codespace>
+            <Codespace id="nptgAdminArea_data">
+              <Xmlns>nptgAdminArea</Xmlns>
+              <XmlnsUrl>http://www.nptg.org.uk/adminAreas</XmlnsUrl>
+              <Description>UK National Public Transport gazetteer. Codes of administrative areas, are unique within the UK.</Description>
+            </Codespace>
+          </codespaces>
+          <FrameDefaults>
+            <DefaultCodespaceRef ref="nptg_metadata"/>
+            <DefaultDataSourceRef version="nptg:v2.1" ref="nptg:dft"/>
+            <DefaultResponsibilitySetRef version="nptg:v2.1" ref="nptg:NPTG_metadata"/>
+          </FrameDefaults>
+          <dataSources>
+            <DataSource id="nptg:dft" version="nptg:v2.1">
+              <Email>standards@nptg.org.uk</Email>
+            </DataSource>
+          </dataSources>
+          <responsibilitySets>
+            <ResponsibilitySet id="nptg:NPTG_metadata" version="nptg:v2.1">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="nptg:NPTG_metadata" version="nptg:v2.1">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>dataRegistrar</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:DfT"/>
+                  <ResponsibleAreaRef ref="nptgUkRegion:GB" versionRef="0" xsi:type="TransportAdministrativeZoneRefStructure">UK</ResponsibleAreaRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+            <ResponsibilitySet id="nptg:NPTG_data" version="nptg:v2.1">
+              <Name>Common</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="nptg:NPTG_data" version="nptg:v2.1">
+                  <DataRoleType>creates distributes</DataRoleType>
+                  <StakeholderRoleType>entityLegalOwnership</StakeholderRoleType>
+                  <ResponsibleOrganisationRef version="nptg:v2.1" ref="nptg:DfT"/>
+                  <ResponsibleAreaRef ref="nptg:UK">TODO</ResponsibleAreaRef>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+          </responsibilitySets>
+          <typesOfValue>
+            <ValueSet id="nptg:UK_NPTG_profile@Types_of_frame" version="nptg:v2.1" classOfValues="TypeOfFrame">
+              <Name>Types of frame for UK NKTG profile</Name>
+              <values>
+                <TypeOfFrame id="nptg:UK_NPTG_profile_payload" version="nptg:v2.1">
+                  <Name>NPTG Locations and  Tariff Zones Frame</Name>
+                  <FrameClassRef nameOfClass="SiteFrame"/>
+                  <classes>
+                    <ClassInFrame nameOfClass="TopographicPlace">
+                      <Mandatory>required</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="_id">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_version">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_created">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_changed">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_modification">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_status">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Name">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Name.lang">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Centroid.Location.Longitude">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Centroid.Location.Latitude">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Centroid.Location.gml.pos">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Centroid.Location.Precision">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Descriptor.Name">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Descriptor.Name._lang">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Descriptor.ShortName">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Descriptor.ShortName._lang">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Descriptor.Qualifier">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Descriptor.Qualifier.Name._lang">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="TypeOfTopographicPlace">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                      <relationships>
+                        <ClassRelationshipInFrame name="responsibilitySet">
+                          <RelationshipRef nameOfClass="ResponsibilitySetRef"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>byReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="parentZone">
+                          <RelationshipRef nameOfClass="ParentZoneRef"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="placeTypes">
+                          <RelationshipRef nameOfClass="TypeOfPlaceRef"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="country">
+                          <RelationshipRef nameOfClass="CountryRef"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="parentTopographicPlace">
+                          <RelationshipRef nameOfClass="ParentTopographicPlaceRef"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="alternativeDescriptors">
+                          <RelationshipRef nameOfClass="TopographicPlaceDescriptor"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="adjacentLocalities">
+                          <RelationshipRef nameOfClass="TopographicPlaceRef"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="containedIn">
+                          <RelationshipRef nameOfClass="TopographicPlaceRef"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                      </relationships>
+                    </ClassInFrame>
+                    <ClassInFrame nameOfClass="TopographicPlaceDescriptor">
+                      <Mandatory>required</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="_id">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_version">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_created">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_changed">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_modification">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Name">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="ShortName">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Qualifier">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                      <relationships>
+                        <ClassRelationshipInFrame name="responsibilitySet">
+                          <RelationshipRef nameOfClass="ResponsibilitySetRef"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>byReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="containedIn">
+                          <RelationshipRef nameOfClass="TopographicPlaceRef"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                      </relationships>
+                    </ClassInFrame>
+                    <ClassInFrame nameOfClass="TariffZone">
+                      <Mandatory>required</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="_id">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_version">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_created">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_changed">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_modification">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Name">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Name._lang">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="PrivateCode">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                      <relationships>
+                        <ClassRelationshipInFrame name="types">
+                          <RelationshipRef nameOfClass="TypeOfZoneRef"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="country">
+                          <RelationshipRef nameOfClass="CountryRef"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>byReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="projection">
+                          <RelationshipRef nameOfClass="gml:Polygon"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>inline</Containment>
+                        </ClassRelationshipInFrame>
+                      </relationships>
+                    </ClassInFrame>
+                    <ClassInFrame nameOfClass="gml:Polygon">
+                      <Mandatory>required</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="_gml.id">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_srsName">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="gml.exterior.LinearRIng.pos">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                    </ClassInFrame>
+                  </classes>
+                  <ModificationSet>all</ModificationSet>
+                </TypeOfFrame>
+                <TypeOfFrame id="nptg:UK_NPTG_profile_admin_context" version="nptg:v2.1">
+                  <Name>NPTG Admin areas for NPTG </Name>
+                  <classes>
+                    <ClassInFrame nameOfClass="GeneralOrganisation">
+                      <Mandatory>required</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="Name">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                      <relationships>
+                        <ClassRelationshipInFrame name="parts">
+                          <RelationshipRef nameOfClass="OrganisationPart"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>inline</Containment>
+                        </ClassRelationshipInFrame>
+                      </relationships>
+                    </ClassInFrame>
+                    <ClassInFrame nameOfClass="OrganisationPart">
+                      <Mandatory>required</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="Name">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="PublicCode">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                      <relationships>
+                        <ClassRelationshipInFrame name="administrativeZones">
+                          <RelationshipRef nameOfClass="TransportAdministrativeZone"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>inline</Containment>
+                        </ClassRelationshipInFrame>
+                      </relationships>
+                    </ClassInFrame>
+                    <ClassInFrame nameOfClass="TransportAdministrativeZone">
+                      <Mandatory>required</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="_id">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_version">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_created">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_changed">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_modification">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="Name">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="ShortName">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="PrivateCode">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                      <relationships>
+                        <ClassRelationshipInFrame name="types">
+                          <RelationshipRef nameOfClass="TypeOfZoneRef"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="projections">
+                          <RelationshipRef nameOfClass="TopographicProjection"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>inline</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="subzones">
+                          <RelationshipRef nameOfClass="TransportAdministrativeZone"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>inline</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="codespaceAssignments">
+                          <RelationshipRef nameOfClass="CodespaceAssignment"/>
+                          <Mandatory>optional</Mandatory>
+                          <Containment>inline</Containment>
+                        </ClassRelationshipInFrame>
+                      </relationships>
+                    </ClassInFrame>
+                    <ClassInFrame nameOfClass="CodespaceAssignment">
+                      <Mandatory>optional</Mandatory>
+                      <attributes>
+                        <ClassAttributeInFrame name="_id">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="_version">
+                          <Mandatory>required</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="CodePrefix">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="StartValue">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                        <ClassAttributeInFrame name="EndValue">
+                          <Mandatory>optional</Mandatory>
+                        </ClassAttributeInFrame>
+                      </attributes>
+                      <relationships>
+                        <ClassRelationshipInFrame name="codespace">
+                          <RelationshipRef nameOfClass="CodespaceRef"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>byReference</Containment>
+                        </ClassRelationshipInFrame>
+                        <ClassRelationshipInFrame name="typeOfCodespaceAssignment">
+                          <RelationshipRef nameOfClass="TypeOfCodespaceAssignmentRef"/>
+                          <Mandatory>required</Mandatory>
+                          <Containment>byVersionedReference</Containment>
+                        </ClassRelationshipInFrame>
+                      </relationships>
+                    </ClassInFrame>
+                  </classes>
+                  <ModificationSet>all</ModificationSet>
+                </TypeOfFrame>
+              </values>
+            </ValueSet>
+            <ValueSet id="nptg:UK_NPTG_profile@Place_types" version="nptg:v2.1" classOfValues="TypeOfPlace">
+              <Name>NPTG Place Types   s</Name>
+              <values>
+                <TypeOfPlace id="nptg:SourceLocalityType@Lo" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Lo</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@Co" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Co</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@Pa" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Pa</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@ar" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = ar</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@Add" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = Add</Name>
+                </TypeOfPlace>
+                <TypeOfPlace id="nptg:SourceLocalityType@U" version="nptg:v2.1">
+                  <Name>NPTG Source Loc  = U</Name>
+                </TypeOfPlace>
+              </values>
+            </ValueSet>
+            <ValueSet id="nptg:UK_NPTG_profile@Organisation_part_types" version="nptg:v2.1" classOfValues="TypeOfZone">
+              <Name>NPTG Organisation Part Types   s</Name>
+              <values>
+                <TypeOfZone id="nptg:UkRegion" version="nptg:v2.1">
+                  <Name>An NPTG Region</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:AdministrativeArea@National" version="nptg:v2.1">
+                  <Name>An NPTG Administrative Area with National scope (e.g. 910, 920 etc)</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:AdministrativeArea@Local" version="nptg:v2.1">
+                  <Name>An NPTG Administrative Area with Local scope</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:UkDistrict" version="nptg:v2.1">
+                  <Name>An NPTG District</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:UkLocality" version="nptg:v2.1">
+                  <Name>An NPTG Locality</Name>
+                </TypeOfZone>
+                <TypeOfZone id="nptg:PlusBusZone" version="nptg:v2.1">
+                  <Name>An PlusBus Tariff Zone</Name>
+                </TypeOfZone>
+              </values>
+            </ValueSet>
+            <ValueSet id="nptg:UK_NPTG_profile@Sms_codes" version="nptg:v2.1" classOfValues="TypeOfCodespaceAssignment">
+              <Name>NPTG Codespace Assignment Types</Name>
+              <values>
+                <TypeOfCodespaceAssignment id="nptg:naptan_prefix" version="nptg:v2.1">
+                  <Name>NPTG Stop prefix</Name>
+                </TypeOfCodespaceAssignment>
+                <TypeOfCodespaceAssignment id="nptg:naptan_sms" version="nptg:v2.1">
+                  <Name>NPTG  Stop SMS prefix</Name>
+                </TypeOfCodespaceAssignment>
+                <TypeOfCodespaceAssignment id="nptg:naptan_cleardown" version="nptg:v2.1">
+                  <Name>NPTG  stop cleardown range  </Name>
+                </TypeOfCodespaceAssignment>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+          <organisations>
+            <GeneralOrganisation id="nptg:DfT" version="nptg:v2.1" responsibilitySetRef="nptg:NPTG">
+              <Name>Department for Transport</Name>
+            </GeneralOrganisation>
+          </organisations>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

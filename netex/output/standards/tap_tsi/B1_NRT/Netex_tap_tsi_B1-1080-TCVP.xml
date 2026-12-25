@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:siri="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PublicationTimestamp>2013-06-24T09:30:47Z</PublicationTimestamp>
+  <ParticipantRef>1080</ParticipantRef>
+  <dataObjects>
+    <CompositeFrame id="B1:1080" version="1">
+      <frames>
+        <FareFrame id="B1:TCVP:1080" version="any">
+          <Name>B.1 NRT fare based  example  for RU 1080 - Fare table description </Name>
+          <salesOfferPackages>
+            <SalesOfferPackage id="2000" version="01" derivedFromVersionRef="0000" responsibilitySetRef="1080">
+              <validityConditions>
+                <ValidBetween>
+                  <FromDate>2012-12-09T00:00:00Z</FromDate>
+                  <ToDate>2099-12-31T24:00:00Z</ToDate>
+                </ValidBetween>
+              </validityConditions>
+              <Name>Flexpreis</Name>
+              <alternativeNames>
+                <AlternativeName>
+                  <Name lang="fr">Flexpreis</Name>
+                </AlternativeName>
+                <AlternativeName>
+                  <Name lang="de">Flexpreis</Name>
+                </AlternativeName>
+                <AlternativeName>
+                  <Name lang="en">Flexpreis</Name>
+                </AlternativeName>
+                <AlternativeName>
+                  <Name lang="ru">Flexpreis</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <TypeOfSalesOfferPackageRef version="any" ref="01"/>
+              <ConditionSummary>
+                <TariffBasis>route</TariffBasis>
+              </ConditionSummary>
+              <validityParameterAssignments>
+                <GenericParameterAssignment id="2000" version="any">
+                  <limitations>
+                    <GroupTicket id="2000" version="01">
+                      <prices>
+                        <UsageParameterPrice id="2000" version="01">
+                          <PriceUnitRef version="any" ref="EUR"/>
+                          <DiscountingRule id="2000" version="01">
+                            <DiscountAsPercentage>0</DiscountAsPercentage>
+                          </DiscountingRule>
+                        </UsageParameterPrice>
+                      </prices>
+                      <MinimumNumberOfPersons>1</MinimumNumberOfPersons>
+                      <MaximumNumberOfPersons>1</MaximumNumberOfPersons>
+                    </GroupTicket>
+                    <RoundTrip id="2000" version="any">
+                      <DoubleSingleFare>true</DoubleSingleFare>
+                    </RoundTrip>
+                  </limitations>
+                </GenericParameterAssignment>
+              </validityParameterAssignments>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="2002" version="01" derivedFromVersionRef="0000" responsibilitySetRef="1080">
+              <validityConditions>
+                <ValidBetween>
+                  <FromDate>2012-12-09T00:00:00Z</FromDate>
+                  <ToDate>2099-12-31T24:00:00Z</ToDate>
+                </ValidBetween>
+              </validityConditions>
+              <Name>Privatbahnen</Name>
+              <alternativeNames>
+                <AlternativeName>
+                  <Name lang="fr">Chemins de fer priv_         P</Name>
+                </AlternativeName>
+                <AlternativeName>
+                  <Name lang="de">Privatbahnen</Name>
+                </AlternativeName>
+                <AlternativeName>
+                  <Name lang="en">Private Railways</Name>
+                </AlternativeName>
+                <AlternativeName>
+                  <Name lang="ru">Private Railways</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <TypeOfSalesOfferPackageRef version="any" ref="01"/>
+              <ConditionSummary>
+                <TariffBasis>route</TariffBasis>
+              </ConditionSummary>
+              <validityParameterAssignments>
+                <GenericParameterAssignment id="2002" version="any">
+                  <limitations>
+                    <GroupTicket id="2002" version="01">
+                      <prices>
+                        <UsageParameterPrice id="2002" version="01">
+                          <PriceUnitRef version="any" ref="EUR"/>
+                          <DiscountingRule id="2002" version="01">
+                            <DiscountAsPercentage>0</DiscountAsPercentage>
+                          </DiscountingRule>
+                        </UsageParameterPrice>
+                      </prices>
+                      <MinimumNumberOfPersons>1</MinimumNumberOfPersons>
+                      <MaximumNumberOfPersons>1</MaximumNumberOfPersons>
+                    </GroupTicket>
+                    <RoundTrip id="2002" version="any">
+                      <DoubleSingleFare>true</DoubleSingleFare>
+                    </RoundTrip>
+                  </limitations>
+                </GenericParameterAssignment>
+              </validityParameterAssignments>
+            </SalesOfferPackage>
+            <SalesOfferPackage id="8888" version="01" derivedFromVersionRef="0000" responsibilitySetRef="1080">
+              <validityConditions>
+                <ValidBetween>
+                  <FromDate>2012-12-09T00:00:00Z</FromDate>
+                  <ToDate>2099-12-31T24:00:00Z</ToDate>
+                </ValidBetween>
+              </validityConditions>
+              <Name>Privatbahnen</Name>
+              <alternativeNames>
+                <AlternativeName>
+                  <Name lang="fr">Made up group</Name>
+                </AlternativeName>
+                <AlternativeName>
+                  <Name lang="de">Made up group</Name>
+                </AlternativeName>
+                <AlternativeName>
+                  <Name lang="en">Made up group</Name>
+                </AlternativeName>
+                <AlternativeName>
+                  <Name lang="ru">Made up group</Name>
+                </AlternativeName>
+              </alternativeNames>
+              <TypeOfSalesOfferPackageRef version="any" ref="01"/>
+              <ConditionSummary>
+                <TariffBasis>route</TariffBasis>
+              </ConditionSummary>
+              <validityParameterAssignments>
+                <GenericParameterAssignment id="8888" version="any">
+                  <limitations>
+                    <GroupTicket id="8888" version="01">
+                      <prices>
+                        <UsageParameterPrice id="8888" version="01">
+                          <PriceUnitRef version="any" ref="EUR"/>
+                          <DiscountingRule id="8888" version="01">
+                            <DiscountAsPercentage>25</DiscountAsPercentage>
+                          </DiscountingRule>
+                        </UsageParameterPrice>
+                      </prices>
+                      <MinimumNumberOfPersons>10</MinimumNumberOfPersons>
+                      <MaximumNumberOfPersons>20</MaximumNumberOfPersons>
+                    </GroupTicket>
+                    <RoundTrip id="8888" version="any">
+                      <DoubleSingleFare>true</DoubleSingleFare>
+                    </RoundTrip>
+                  </limitations>
+                </GenericParameterAssignment>
+              </validityParameterAssignments>
+            </SalesOfferPackage>
+          </salesOfferPackages>
+        </FareFrame>
+        <ResourceFrame id="B1:Common:Resources" version="any">
+          <typesOfValue>
+            <PriceUnit id="EUR" version="any">
+              <Name>Euros</Name>
+            </PriceUnit>
+            <ValueSet id="tap:PurposeOfGrouping" version="any" classOfValues="PurposeOfGrouping">
+              <Name>Fare Table Types </Name>
+              <values>
+                <PurposeOfGrouping id="tap:distance" version="any">
+                  <Name>H DistanceRoute Fare Price Table</Name>
+                </PurposeOfGrouping>
+                <PurposeOfGrouping id="tap:route" version="any">
+                  <Name>I Route Fare Price Table</Name>
+                </PurposeOfGrouping>
+                <PurposeOfGrouping id="tap:set" version="any">
+                  <Name>J Set  Fare Price Table</Name>
+                </PurposeOfGrouping>
+              </values>
+            </ValueSet>
+            <ValueSet nameOfClass="TypeOfSalesOfferPackage" id="tapB1:TypeOfSalesOfferPackage" version="any">
+              <Name>Allowed values for TypeOfSalesOfferPackagef  code list B.1.1
+Fare type </Name>
+              <values>
+                <TypeOfSalesOfferPackage id="01" version="any">
+                  <Name>TCV Full Fare</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="02" version="any">
+                  <Name>Distance Based Fare</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="03" version="any">
+                  <Name>Market Fare</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="04" version="any">
+                  <Name>Group Fare</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="05" version="any">
+                  <Name>Supplement</Name>
+                </TypeOfSalesOfferPackage>
+                <TypeOfSalesOfferPackage id="06" version="any">
+                  <Name>Surcharge</Name>
+                </TypeOfSalesOfferPackage>
+              </values>
+            </ValueSet>
+          </typesOfValue>
+        </ResourceFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+
