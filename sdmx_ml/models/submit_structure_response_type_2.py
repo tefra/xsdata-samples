@@ -20,8 +20,7 @@ class SubmitStructureResponseType2(RegistryInterfaceType):
     class Meta:
         name = "SubmitStructureResponseType"
 
-    choice: SubmitStructureResponseType1 | None = field(
-        default=None,
+    choice: SubmitStructureResponseType1 = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -31,5 +30,5 @@ class SubmitStructureResponseType2(RegistryInterfaceType):
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message",
                 },
             ),
-        },
+        }
     )

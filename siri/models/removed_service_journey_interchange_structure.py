@@ -59,8 +59,7 @@ class RemovedServiceJourneyInterchangeStructure(
     :ivar distributor_departure_stop_ref:
     """
 
-    interchange_code_or_interchange_ref: InterchangeRef | None = field(
-        default=None,
+    interchange_code_or_interchange_ref: InterchangeRef = field(
         metadata={
             "type": "Elements",
             "choices": (
@@ -70,7 +69,7 @@ class RemovedServiceJourneyInterchangeStructure(
                     "namespace": "http://www.siri.org.uk/siri",
                 },
             ),
-        },
+        }
     )
     extra_interchange_or_cancellation: Any = field(
         init=False,
