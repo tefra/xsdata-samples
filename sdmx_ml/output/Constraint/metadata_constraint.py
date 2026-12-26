@@ -1,5 +1,6 @@
 from sdmx_ml.models.constraint_attachment_type import ConstraintAttachmentType
-from sdmx_ml.models.member_selection_type import MemberSelectionType
+from sdmx_ml.models.metadata_attribute_value_set_type import MetadataAttributeValueSetType
+from sdmx_ml.models.metadata_constraint_attachment_type import MetadataConstraintAttachmentType
 from sdmx_ml.models.metadata_constraint_type import MetadataConstraintType
 from sdmx_ml.models.metadata_constraints_type import MetadataConstraintsType
 from sdmx_ml.models.metadata_target_region_type import MetadataTargetRegionType
@@ -39,7 +40,7 @@ obj = Structure(
                     ),
                     version='1.0',
                     agency_id='DEMO',
-                    constraint_attachment=ConstraintAttachmentType(
+                    constraint_attachment=MetadataConstraintAttachmentType(
                         choice=(
                             ConstraintAttachmentType.Metadataflow(
                                 value='urn:sdmx:org.sdmx.infomodel.metadatastructure.Metadataflow=ECB:EXR(1.0)'
@@ -49,7 +50,7 @@ obj = Structure(
                     metadata_target_region=(
                         MetadataTargetRegionType(
                             component=(
-                                MemberSelectionType(
+                                MetadataAttributeValueSetType(
                                     value_or_time_range=(
                                         SimpleComponentValueType(
                                             value='Allowed_Value_1'
@@ -63,7 +64,7 @@ obj = Structure(
                                     ),
                                     id='METADATA_ATT1'
                                 ),
-                                MemberSelectionType(
+                                MetadataAttributeValueSetType(
                                     value_or_time_range=(
                                         SimpleComponentValueType(
                                             value='Allowed_SubValue_1'

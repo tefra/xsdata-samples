@@ -3,6 +3,9 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from sdmx_ml.models.component_type import ComponentType
+from sdmx_ml.models.measure_representation_type import (
+    MeasureRepresentationType,
+)
 
 __NAMESPACE__ = "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure"
 
@@ -22,4 +25,12 @@ class MeasureBaseType(ComponentType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
             "pattern": r".+\.conceptscheme\.Concept=.+",
         }
+    )
+    local_representation: MeasureRepresentationType | None = field(
+        default=None,
+        metadata={
+            "name": "LocalRepresentation",
+            "type": "Element",
+            "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+        },
     )

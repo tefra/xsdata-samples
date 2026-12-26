@@ -160,7 +160,7 @@
           <ns1:AttributeList>
             <ns1:Attribute id="ERRORCODE">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS(1.0).ERRORCODE</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+              <ns1:LocalRepresentation minOccurs="0">
                 <ns1:TextFormat/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
@@ -169,7 +169,7 @@
             </ns1:Attribute>
             <ns1:Attribute id="SEVERITY">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS(1.0).SEVERITY</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+              <ns1:LocalRepresentation minOccurs="0">
                 <ns1:TextFormat textType="Integer" minValue="0" maxValue="10"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>

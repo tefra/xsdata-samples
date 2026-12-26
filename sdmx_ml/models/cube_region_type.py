@@ -3,6 +3,8 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Any
 
+from sdmx_ml.models.component_value_set_type import ComponentValueSetType
+from sdmx_ml.models.cube_region_key_type import CubeRegionKeyType
 from sdmx_ml.models.region_type import RegionType
 
 __NAMESPACE__ = "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure"
@@ -19,6 +21,22 @@ class CubeRegionType(RegionType):
     more details on how a region is defined.
     """
 
+    key_value: tuple[CubeRegionKeyType, ...] = field(
+        default_factory=tuple,
+        metadata={
+            "name": "KeyValue",
+            "type": "Element",
+            "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+        },
+    )
+    component: tuple[ComponentValueSetType, ...] = field(
+        default_factory=tuple,
+        metadata={
+            "name": "Component",
+            "type": "Element",
+            "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+        },
+    )
     valid_from: Any = field(
         init=False,
         default=None,

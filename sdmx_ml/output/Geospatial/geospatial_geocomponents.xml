@@ -44,7 +44,7 @@
           <ns1:AttributeList urn="urn:sdmx:org.sdmx.infomodel.datastructure.AttributeDescriptor=EXAMPLE:DSD_GEO_EXAMPLE(1.0).AttributeDescriptor">
             <ns1:Attribute id="AREA" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=EXAMPLE:DSD_GEO_EXAMPLE(1.0).AREA">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).AREA</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+              <ns1:LocalRepresentation minOccurs="0">
                 <ns1:TextFormat textType="GeospatialInformation" isSequence="false"/>
               </ns1:LocalRepresentation>
               <ns1:ConceptRole>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:SDMX_CONCEPT_ROLES(1+.0.0).GEO</ns1:ConceptRole>

@@ -3,7 +3,9 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Any
 
+from sdmx_ml.models.data_component_value_type import DataComponentValueType
 from sdmx_ml.models.member_selection_type import MemberSelectionType
+from sdmx_ml.models.time_range_value_type import TimeRangeValueType
 
 __NAMESPACE__ = "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure"
 
@@ -24,6 +26,26 @@ class DataComponentValueSetType(MemberSelectionType):
     at the root of the report structure.
     """
 
+    value_or_time_range: tuple[
+        DataComponentValueType | TimeRangeValueType, ...
+    ] = field(
+        default_factory=tuple,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "Value",
+                    "type": DataComponentValueType,
+                    "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+                },
+                {
+                    "name": "TimeRange",
+                    "type": TimeRangeValueType,
+                    "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+                },
+            ),
+        },
+    )
     valid_from: Any = field(
         init=False,
         default=None,

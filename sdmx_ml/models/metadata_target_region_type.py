@@ -3,6 +3,9 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Any
 
+from sdmx_ml.models.metadata_attribute_value_set_type import (
+    MetadataAttributeValueSetType,
+)
 from sdmx_ml.models.region_type import RegionType
 
 __NAMESPACE__ = "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure"
@@ -41,6 +44,7 @@ class MetadataTargetRegionType(RegionType):
         the definition of the region. Note that any given key component
         must only be referenced once in the region.
     :ivar annotations:
+    :ivar component:
     """
 
     key_value: Any = field(
@@ -55,5 +59,13 @@ class MetadataTargetRegionType(RegionType):
         default=None,
         metadata={
             "type": "Ignore",
+        },
+    )
+    component: tuple[MetadataAttributeValueSetType, ...] = field(
+        default_factory=tuple,
+        metadata={
+            "name": "Component",
+            "type": "Element",
+            "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
