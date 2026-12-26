@@ -212,20 +212,25 @@ class CompoundTrainStructure:
 
     @dataclass(kw_only=True)
     class TrainsInCompoundTrain:
-        train_in_compound_train_ref: list[TrainInCompoundTrainRef] = field(
+        train_in_compound_train_ref_or_train_in_compound_train: list[
+            TrainInCompoundTrainRef | TrainInCompoundTrain
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "TrainInCompoundTrainRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        train_in_compound_train: list[TrainInCompoundTrain] = field(
-            default_factory=list,
-            metadata={
-                "name": "TrainInCompoundTrain",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "TrainInCompoundTrainRef",
+                        "type": TrainInCompoundTrainRef,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "TrainInCompoundTrain",
+                        "type": TrainInCompoundTrain,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
             },
         )
 
@@ -243,27 +248,29 @@ class CompoundTrainStructure:
 
     @dataclass(kw_only=True)
     class Facilities:
-        vehicle_feature: list[VehicleFeature] = field(
+        vehicle_feature_or_facility_or_facility_ref: list[
+            VehicleFeature | FacilityStructure | FacilityRef
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "VehicleFeature",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        facility: list[FacilityStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "Facility",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        facility_ref: list[FacilityRef] = field(
-            default_factory=list,
-            metadata={
-                "name": "FacilityRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "VehicleFeature",
+                        "type": VehicleFeature,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "Facility",
+                        "type": FacilityStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "FacilityRef",
+                        "type": FacilityRef,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
             },
         )

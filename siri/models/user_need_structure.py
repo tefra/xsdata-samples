@@ -17,51 +17,44 @@ class UserNeedStructure:
     """
     Type for of a specific need.
 
-    :ivar mobility_need: Passenger mobility USER NEED for which
-        SUITABILITY is specified.
-    :ivar psychosensory_need: Passenger mobility USER NEED for which
-        SUITABILITY is specified.
-    :ivar medical_need: Passenger medical USER NEED for which
-        SUITABILITY is specified.
-    :ivar encumbrance_need: Passenger enceumbrance USER NEED for which
-        SUITABILITY is specified.
+    :ivar choice:
     :ivar excluded: Whether USER NEED is included or excluded. Default
         is 'included'.
     :ivar need_ranking: Relative ranking of USER NEED on a sclae 1-5
     :ivar extensions: Extensions to USETR NEED.
     """
 
-    mobility_need: MobilityEnumeration | None = field(
-        default=None,
+    choice: (
+        MobilityEnumeration
+        | PyschosensoryNeedEnumeration
+        | MedicalNeedEnumeration
+        | EncumbranceEnumeration
+    ) = field(
         metadata={
-            "name": "MobilityNeed",
-            "type": "Element",
-            "namespace": "http://www.ifopt.org.uk/acsb",
-        },
-    )
-    psychosensory_need: PyschosensoryNeedEnumeration | None = field(
-        default=None,
-        metadata={
-            "name": "PsychosensoryNeed",
-            "type": "Element",
-            "namespace": "http://www.ifopt.org.uk/acsb",
-        },
-    )
-    medical_need: MedicalNeedEnumeration | None = field(
-        default=None,
-        metadata={
-            "name": "MedicalNeed",
-            "type": "Element",
-            "namespace": "http://www.ifopt.org.uk/acsb",
-        },
-    )
-    encumbrance_need: EncumbranceEnumeration | None = field(
-        default=None,
-        metadata={
-            "name": "EncumbranceNeed",
-            "type": "Element",
-            "namespace": "http://www.ifopt.org.uk/acsb",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "MobilityNeed",
+                    "type": MobilityEnumeration,
+                    "namespace": "http://www.ifopt.org.uk/acsb",
+                },
+                {
+                    "name": "PsychosensoryNeed",
+                    "type": PyschosensoryNeedEnumeration,
+                    "namespace": "http://www.ifopt.org.uk/acsb",
+                },
+                {
+                    "name": "MedicalNeed",
+                    "type": MedicalNeedEnumeration,
+                    "namespace": "http://www.ifopt.org.uk/acsb",
+                },
+                {
+                    "name": "EncumbranceNeed",
+                    "type": EncumbranceEnumeration,
+                    "namespace": "http://www.ifopt.org.uk/acsb",
+                },
+            ),
+        }
     )
     excluded: bool | None = field(
         default=None,

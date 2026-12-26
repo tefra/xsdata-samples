@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from siri.models.aimed_flexible_area import AimedFlexibleArea
 from siri.models.aimed_flexible_area_ref import AimedFlexibleAreaRef
@@ -25,32 +26,7 @@ class StopAssignmentStructure:
     Type for assignment of a SCHEDULED STOP POINT to a physical location,
     in particular to a QUAY or BOARDING POSITION. (since SIRI 2.0).
 
-    :ivar aimed_quay_ref: Physical QUAY to use according to the planned
-        timetable. (since SIRI 2.0)
-    :ivar aimed_quay_name: Scheduled Platform name. Can be used to
-        indicate platform change. (since SIRI 2.0)
-    :ivar expected_quay_ref: Physical QUAY to use according to the real-
-        time prediction. (since SIRI 2.0)
-    :ivar expected_quay_name: Expected Platform name. Can be used to
-        indicate real-time prediction. (since SIRI 2.1)
-    :ivar actual_quay_ref: Physical QUAY actually used. (since SIRI 2.0)
-    :ivar actual_quay_name: Actual Platform name. Can be used to
-        indicate recorded platform. (since SIRI 2.1)
-    :ivar quay_type:
-    :ivar aimed_boarding_position_ref: Physical BOARDING POSITION to use
-        according to the planned timetable.
-    :ivar aimed_boarding_position_name: Scheduled BOARDING POSITION
-        name. Can be used to indicate boarding position change.
-    :ivar expected_boarding_position_ref: Physical BOARDING POSITION to
-        use according to the real-time prediction.
-    :ivar expected_boarding_position_name: Expected BOARDING POSITION
-        name. Can be used to indicate real-time prediction.
-    :ivar actual_boarding_position_ref: Actually recorded BOARDING
-        POSITION. Can be used to indicate the actually used boarding
-        position.
-    :ivar actual_boarding_position_name: Recorded BOARDING POSITION
-        name. Can be used to indicate the actually used boarding
-        position.
+    :ivar choice:
     :ivar aimed_flexible_area:
     :ivar aimed_flexible_area_ref:
     :ivar aimed_location_name:
@@ -66,115 +42,114 @@ class StopAssignmentStructure:
         the actually recorded location or flexible area.
     """
 
-    aimed_quay_ref: QuayRefStructure2 | None = field(
-        default=None,
-        metadata={
-            "name": "AimedQuayRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    aimed_quay_name: list[NaturalLanguageStringStructure] = field(
+    choice: list[
+        StopAssignmentStructure.AimedQuayRef
+        | StopAssignmentStructure.AimedQuayName
+        | StopAssignmentStructure.ExpectedQuayRef
+        | StopAssignmentStructure.ExpectedQuayName
+        | StopAssignmentStructure.ActualQuayRef
+        | StopAssignmentStructure.ActualQuayName
+        | QuayType
+        | StopAssignmentStructure.AimedBoardingPositionRef
+        | StopAssignmentStructure.AimedBoardingPositionName
+        | StopAssignmentStructure.ExpectedBoardingPositionRef
+        | StopAssignmentStructure.ExpectedBoardingPositionName
+        | StopAssignmentStructure.ActualBoardingPositionRef
+        | StopAssignmentStructure.ActualBoardingPositionName
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "AimedQuayName",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "AimedQuayRef",
+                    "type": ForwardRef("StopAssignmentStructure.AimedQuayRef"),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "AimedQuayName",
+                    "type": ForwardRef(
+                        "StopAssignmentStructure.AimedQuayName"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ExpectedQuayRef",
+                    "type": ForwardRef(
+                        "StopAssignmentStructure.ExpectedQuayRef"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ExpectedQuayName",
+                    "type": ForwardRef(
+                        "StopAssignmentStructure.ExpectedQuayName"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ActualQuayRef",
+                    "type": ForwardRef(
+                        "StopAssignmentStructure.ActualQuayRef"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ActualQuayName",
+                    "type": ForwardRef(
+                        "StopAssignmentStructure.ActualQuayName"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "QuayType",
+                    "type": QuayType,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "AimedBoardingPositionRef",
+                    "type": ForwardRef(
+                        "StopAssignmentStructure.AimedBoardingPositionRef"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "AimedBoardingPositionName",
+                    "type": ForwardRef(
+                        "StopAssignmentStructure.AimedBoardingPositionName"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ExpectedBoardingPositionRef",
+                    "type": ForwardRef(
+                        "StopAssignmentStructure.ExpectedBoardingPositionRef"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ExpectedBoardingPositionName",
+                    "type": ForwardRef(
+                        "StopAssignmentStructure.ExpectedBoardingPositionName"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ActualBoardingPositionRef",
+                    "type": ForwardRef(
+                        "StopAssignmentStructure.ActualBoardingPositionRef"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ActualBoardingPositionName",
+                    "type": ForwardRef(
+                        "StopAssignmentStructure.ActualBoardingPositionName"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
-    )
-    expected_quay_ref: QuayRefStructure2 | None = field(
-        default=None,
-        metadata={
-            "name": "ExpectedQuayRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    expected_quay_name: list[NaturalLanguageStringStructure] = field(
-        default_factory=list,
-        metadata={
-            "name": "ExpectedQuayName",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    actual_quay_ref: QuayRefStructure2 | None = field(
-        default=None,
-        metadata={
-            "name": "ActualQuayRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    actual_quay_name: list[NaturalLanguageStringStructure] = field(
-        default_factory=list,
-        metadata={
-            "name": "ActualQuayName",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    quay_type: QuayType | None = field(
-        default=None,
-        metadata={
-            "name": "QuayType",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    aimed_boarding_position_ref: BoardingPositionRefStructure2 | None = field(
-        default=None,
-        metadata={
-            "name": "AimedBoardingPositionRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    aimed_boarding_position_name: list[NaturalLanguageStringStructure] = field(
-        default_factory=list,
-        metadata={
-            "name": "AimedBoardingPositionName",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    expected_boarding_position_ref: BoardingPositionRefStructure2 | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "ExpectedBoardingPositionRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-    )
-    expected_boarding_position_name: list[NaturalLanguageStringStructure] = (
-        field(
-            default_factory=list,
-            metadata={
-                "name": "ExpectedBoardingPositionName",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-    )
-    actual_boarding_position_ref: BoardingPositionRefStructure2 | None = field(
-        default=None,
-        metadata={
-            "name": "ActualBoardingPositionRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    actual_boarding_position_name: list[NaturalLanguageStringStructure] = (
-        field(
-            default_factory=list,
-            metadata={
-                "name": "ActualBoardingPositionName",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
     )
     aimed_flexible_area: AimedFlexibleArea | None = field(
         default=None,
@@ -248,3 +223,51 @@ class StopAssignmentStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
+
+    @dataclass(kw_only=True)
+    class AimedQuayRef(QuayRefStructure2):
+        pass
+
+    @dataclass(kw_only=True)
+    class AimedQuayName(NaturalLanguageStringStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class ExpectedQuayRef(QuayRefStructure2):
+        pass
+
+    @dataclass(kw_only=True)
+    class ExpectedQuayName(NaturalLanguageStringStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class ActualQuayRef(QuayRefStructure2):
+        pass
+
+    @dataclass(kw_only=True)
+    class ActualQuayName(NaturalLanguageStringStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class AimedBoardingPositionRef(BoardingPositionRefStructure2):
+        pass
+
+    @dataclass(kw_only=True)
+    class AimedBoardingPositionName(NaturalLanguageStringStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class ExpectedBoardingPositionRef(BoardingPositionRefStructure2):
+        pass
+
+    @dataclass(kw_only=True)
+    class ExpectedBoardingPositionName(NaturalLanguageStringStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class ActualBoardingPositionRef(BoardingPositionRefStructure2):
+        pass
+
+    @dataclass(kw_only=True)
+    class ActualBoardingPositionName(NaturalLanguageStringStructure):
+        pass

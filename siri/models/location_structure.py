@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from decimal import Decimal
+from typing import ForwardRef
 
 from siri.models.coordinates_structure import CoordinatesStructure
 
@@ -16,13 +17,7 @@ class LocationStructure:
     May be expressed in concrete WGS 84 Coordinates or any gml compatible
     point coordinates format.
 
-    :ivar longitude: Longitude from Greenwich Meridian. -180 (West) to
-        +180 (East). Decimal degrees, e.g. 2.356
-    :ivar latitude: Latitude from equator. -90 (South) to +90 (North).
-        Decimal degrees, e.g. 56.356
-    :ivar altitude: Altitude metres from sea level.
-    :ivar coordinates: Coordinates of points in a GML compatible format,
-        as indicated by srsName attribute.
+    :ivar choice:
     :ivar precision: Precision for point measurement. In meters.
     :ivar id: Identifier of POINT.
     :ivar srs_name: identifier of data reference system for geocodes if
@@ -30,42 +25,39 @@ class LocationStructure:
         If not specified taken from system configuration.
     """
 
-    longitude: Decimal | None = field(
-        default=None,
+    choice: list[
+        LocationStructure.Longitude
+        | LocationStructure.Latitude
+        | LocationStructure.Altitude
+        | CoordinatesStructure
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "Longitude",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "min_inclusive": Decimal(-180),
-            "max_inclusive": Decimal(180),
-        },
-    )
-    latitude: Decimal | None = field(
-        default=None,
-        metadata={
-            "name": "Latitude",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "min_inclusive": Decimal(-90),
-            "max_inclusive": Decimal(90),
-        },
-    )
-    altitude: Decimal | None = field(
-        default=None,
-        metadata={
-            "name": "Altitude",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "min_inclusive": Decimal(-1000),
-            "max_inclusive": Decimal(5000),
-        },
-    )
-    coordinates: CoordinatesStructure | None = field(
-        default=None,
-        metadata={
-            "name": "Coordinates",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "Longitude",
+                    "type": ForwardRef("LocationStructure.Longitude"),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Latitude",
+                    "type": ForwardRef("LocationStructure.Latitude"),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Altitude",
+                    "type": ForwardRef("LocationStructure.Altitude"),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Coordinates",
+                    "type": CoordinatesStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+            "min_occurs": 1,
+            "max_occurs": 3,
         },
     )
     precision: int | None = field(
@@ -89,3 +81,30 @@ class LocationStructure:
             "type": "Attribute",
         },
     )
+
+    @dataclass(kw_only=True)
+    class Longitude:
+        value: Decimal = field(
+            metadata={
+                "min_inclusive": Decimal(-180),
+                "max_inclusive": Decimal(180),
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class Latitude:
+        value: Decimal = field(
+            metadata={
+                "min_inclusive": Decimal(-90),
+                "max_inclusive": Decimal(90),
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class Altitude:
+        value: Decimal = field(
+            metadata={
+                "min_inclusive": Decimal(-1000),
+                "max_inclusive": Decimal(5000),
+            }
+        )

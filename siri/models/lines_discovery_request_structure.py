@@ -20,14 +20,7 @@ class LinesDiscoveryRequestStructure(AbstractDiscoveryRequestStructure):
     """
     Requests for LINE data for use in service requests.
 
-    :ivar bounding_box: Rectangle containing stops of lines be returned.
-        (since SIRI 2.0)
-    :ivar circle: Circle containing stops for lines be returned. Point
-        indicates centre, precision indicates radius (since SIRI 2.0)
-    :ivar place_ref: Filter the results to include only lines for stops
-        associated with the place. (since SIRI 2.0)
-    :ivar line_direction_ref: Reference to line for which details are to
-        be returned (v2.0)
+    :ivar choice:
     :ivar operator_ref: Filter the results to include only Stop d run by
         the specified OPERATOR. (since SIRI 2.0)
     :ivar language: Preferred languages in which to return text values.
@@ -38,36 +31,38 @@ class LinesDiscoveryRequestStructure(AbstractDiscoveryRequestStructure):
     :ivar version: Version number of request. Fixed
     """
 
-    bounding_box: BoundingBoxStructure | None = field(
+    choice: (
+        BoundingBoxStructure
+        | LocationStructure
+        | str
+        | LineDirectionStructure
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "BoundingBox",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    circle: LocationStructure | None = field(
-        default=None,
-        metadata={
-            "name": "Circle",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    place_ref: str | None = field(
-        default=None,
-        metadata={
-            "name": "PlaceRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    line_direction_ref: LineDirectionStructure | None = field(
-        default=None,
-        metadata={
-            "name": "LineDirectionRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "BoundingBox",
+                    "type": BoundingBoxStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Circle",
+                    "type": LocationStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "PlaceRef",
+                    "type": str,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "LineDirectionRef",
+                    "type": LineDirectionStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     operator_ref: OperatorRefStructure | None = field(

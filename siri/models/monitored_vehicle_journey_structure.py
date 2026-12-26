@@ -93,9 +93,7 @@ class MonitoredVehicleJourneyStructure:
         to a DESTINATION DISPLAY. (Unbounded since SIRI 2.0)
     :ivar external_line_ref: Alternative identifier of LINE that an
         external system may associate with journey.
-    :ivar branding_ref: Reference to a BRANDING. (since SIRI 2.1)
-    :ivar branding: An arbitrary marketing classification. (since SIRI
-        2.1)
+    :ivar branding_ref_or_branding:
     :ivar operator_ref: OPERATOR of a VEHICLE JOURNEY. Note that the
         operator may change over the course of a journey. This should
         show the operator for the current point in the journey. Use
@@ -332,20 +330,24 @@ class MonitoredVehicleJourneyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    branding_ref: BrandingRefStructure | None = field(
+    branding_ref_or_branding: (
+        BrandingRefStructure | BrandingStructure | None
+    ) = field(
         default=None,
         metadata={
-            "name": "BrandingRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    branding: BrandingStructure | None = field(
-        default=None,
-        metadata={
-            "name": "Branding",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "BrandingRef",
+                    "type": BrandingRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Branding",
+                    "type": BrandingStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     operator_ref: OperatorRefStructure | None = field(
@@ -902,57 +904,70 @@ class MonitoredVehicleJourneyStructure:
 
     @dataclass(kw_only=True)
     class TrainElements:
-        train_element_ref: list[TrainElementRef] = field(
+        train_element_ref_or_train_element: list[
+            TrainElementRef | TrainElement
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "TrainElementRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        train_element: list[TrainElement] = field(
-            default_factory=list,
-            metadata={
-                "name": "TrainElement",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "TrainElementRef",
+                        "type": TrainElementRef,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "TrainElement",
+                        "type": TrainElement,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
             },
         )
 
     @dataclass(kw_only=True)
     class Trains:
-        train_ref: list[object] = field(
+        train_ref_or_train: list[object | Train] = field(
             default_factory=list,
             metadata={
-                "name": "TrainRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        train: list[Train] = field(
-            default_factory=list,
-            metadata={
-                "name": "Train",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "TrainRef",
+                        "type": object,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "Train",
+                        "type": Train,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
             },
         )
 
     @dataclass(kw_only=True)
     class CompoundTrains:
-        compound_train_ref: list[object] = field(
-            default_factory=list,
-            metadata={
-                "name": "CompoundTrainRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        compound_train: list[CompoundTrain] = field(
-            default_factory=list,
-            metadata={
-                "name": "CompoundTrain",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
+        compound_train_ref_or_compound_train: list[object | CompoundTrain] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "type": "Elements",
+                    "choices": (
+                        {
+                            "name": "CompoundTrainRef",
+                            "type": object,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                        {
+                            "name": "CompoundTrain",
+                            "type": CompoundTrain,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                    ),
+                    "min_occurs": 1,
+                },
+            )
         )

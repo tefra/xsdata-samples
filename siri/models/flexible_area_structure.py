@@ -17,36 +17,29 @@ class FlexibleAreaStructure:
     in cases where a pre-booked service allows pick-up/drop-off anywhere in
     a designated area and provides a possible interchange to a
     higher-frequency service.
-
-    :ivar bounding_box: Flexible area specified as a rectangular
-        bounding box.
-    :ivar circular_area: Flexible area specified as a circular area
-        (center coordinates and radius).
-    :ivar polygon: Flexible area specified as a gml:Polygon that
-        consists of an interior and exterior linear ring.
     """
 
-    bounding_box: BoundingBoxStructure | None = field(
-        default=None,
+    bounding_box_or_circular_area_or_polygon: (
+        BoundingBoxStructure | CircularAreaStructure | Polygon
+    ) = field(
         metadata={
-            "name": "BoundingBox",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    circular_area: CircularAreaStructure | None = field(
-        default=None,
-        metadata={
-            "name": "CircularArea",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    polygon: Polygon | None = field(
-        default=None,
-        metadata={
-            "name": "Polygon",
-            "type": "Element",
-            "namespace": "http://www.opengis.net/gml/3.2",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "BoundingBox",
+                    "type": BoundingBoxStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "CircularArea",
+                    "type": CircularAreaStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Polygon",
+                    "type": Polygon,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+            ),
+        }
     )

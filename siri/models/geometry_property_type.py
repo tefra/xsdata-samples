@@ -24,29 +24,30 @@ class GeometryPropertyType:
     type for such a geometry property is GeometryPropertyType.
     """
 
-    polygon: Polygon | None = field(
-        default=None,
-        metadata={
-            "name": "Polygon",
-            "type": "Element",
-            "namespace": "http://www.opengis.net/gml/3.2",
-        },
-    )
-    line_string: LineString | None = field(
-        default=None,
-        metadata={
-            "name": "LineString",
-            "type": "Element",
-            "namespace": "http://www.opengis.net/gml/3.2",
-        },
-    )
-    point: Point | None = field(
-        default=None,
-        metadata={
-            "name": "Point",
-            "type": "Element",
-            "namespace": "http://www.opengis.net/gml/3.2",
-        },
+    polygon_or_line_string_or_point: Polygon | LineString | Point | None = (
+        field(
+            default=None,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "Polygon",
+                        "type": Polygon,
+                        "namespace": "http://www.opengis.net/gml/3.2",
+                    },
+                    {
+                        "name": "LineString",
+                        "type": LineString,
+                        "namespace": "http://www.opengis.net/gml/3.2",
+                    },
+                    {
+                        "name": "Point",
+                        "type": Point,
+                        "namespace": "http://www.opengis.net/gml/3.2",
+                    },
+                ),
+            },
+        )
     )
     nil_reason: str | NilReasonEnumerationValue | None = field(
         default=None,

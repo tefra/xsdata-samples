@@ -34,11 +34,9 @@ class AbstractServiceJourneyInterchangeStructure:
     A planned SERVICE JOURNEY INTERCHANGE between two journeys. (since SIRI
     2.0).
 
-    :ivar interchange_code:
-    :ivar interchange_ref:
+    :ivar interchange_code_or_interchange_ref:
     :ivar connection_link_ref:
-    :ivar extra_interchange:
-    :ivar cancellation:
+    :ivar extra_interchange_or_cancellation:
     :ivar reason_for_removal:
     :ivar feeder_ref:
     :ivar feeder_arrival_stop_ref:
@@ -74,20 +72,24 @@ class AbstractServiceJourneyInterchangeStructure:
     :ivar extensions:
     """
 
-    interchange_code: InterchangeCode | None = field(
+    interchange_code_or_interchange_ref: (
+        InterchangeCode | InterchangeRef | None
+    ) = field(
         default=None,
         metadata={
-            "name": "InterchangeCode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    interchange_ref: InterchangeRef | None = field(
-        default=None,
-        metadata={
-            "name": "InterchangeRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "InterchangeCode",
+                    "type": InterchangeCode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "InterchangeRef",
+                    "type": InterchangeRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     connection_link_ref: ConnectionLinkRef | None = field(
@@ -98,21 +100,23 @@ class AbstractServiceJourneyInterchangeStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    extra_interchange: ExtraInterchange | None = field(
+    extra_interchange_or_cancellation: ExtraInterchange | bool | None = field(
         default=None,
         metadata={
-            "name": "ExtraInterchange",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    cancellation: bool | None = field(
-        default=None,
-        metadata={
-            "name": "Cancellation",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "empty_value": "false",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ExtraInterchange",
+                    "type": ExtraInterchange,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Cancellation",
+                    "type": bool,
+                    "namespace": "http://www.siri.org.uk/siri",
+                    "empty_value": "false",
+                },
+            ),
         },
     )
     reason_for_removal: ReasonForRemoval | None = field(

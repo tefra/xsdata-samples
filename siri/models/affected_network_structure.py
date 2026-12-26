@@ -45,26 +45,9 @@ class AffectedNetworkStructure:
         affected. Should correspond to any structured description in the
         AffectedLines element. (Unbounded since SIRI 2.0)
     :ivar vehicle_mode:
-    :ivar air_submode:
-    :ivar bus_submode:
-    :ivar coach_submode:
-    :ivar metro_submode:
-    :ivar rail_submode:
-    :ivar tram_submode:
-    :ivar water_submode:
-    :ivar telecabin_submode:
+    :ivar choice:
     :ivar access_mode:
-    :ivar all_lines: All LINEs in the network are affected. DEPRECATED
-        since SIRI 2.1
-    :ivar selected_routes: Only some ROUTEs are affected, LINE level
-        information not available. See the RoutesAffected element for
-        textual description.
-    :ivar affected_section: Only some COMMON SECTIONs are affected, LINE
-        level information not available.
-    :ivar affected_line: Information about the individual LINEs in the
-        network that are affected. If not explicitly overridden, modes
-        and submodes will be defaulted to any values present (i) in the
-        AffectedNetwork (ii) In the general context.
+    :ivar choice_1:
     :ivar extensions:
     """
 
@@ -108,68 +91,62 @@ class AffectedNetworkStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    air_submode: AirSubmode | None = field(
+    choice: (
+        AirSubmode
+        | BusSubmode
+        | CoachSubmode
+        | MetroSubmode
+        | RailSubmode
+        | TramSubmode
+        | WaterSubmode
+        | TelecabinSubmode
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "AirSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    bus_submode: BusSubmode | None = field(
-        default=None,
-        metadata={
-            "name": "BusSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    coach_submode: CoachSubmode | None = field(
-        default=None,
-        metadata={
-            "name": "CoachSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    metro_submode: MetroSubmode | None = field(
-        default=None,
-        metadata={
-            "name": "MetroSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    rail_submode: RailSubmode | None = field(
-        default=None,
-        metadata={
-            "name": "RailSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    tram_submode: TramSubmode | None = field(
-        default=None,
-        metadata={
-            "name": "TramSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    water_submode: WaterSubmode | None = field(
-        default=None,
-        metadata={
-            "name": "WaterSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    telecabin_submode: TelecabinSubmode | None = field(
-        default=None,
-        metadata={
-            "name": "TelecabinSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "AirSubmode",
+                    "type": AirSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "BusSubmode",
+                    "type": BusSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "CoachSubmode",
+                    "type": CoachSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "MetroSubmode",
+                    "type": MetroSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "RailSubmode",
+                    "type": RailSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "TramSubmode",
+                    "type": TramSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "WaterSubmode",
+                    "type": WaterSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "TelecabinSubmode",
+                    "type": TelecabinSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     access_mode: AccessModesEnumeration | None = field(
@@ -180,36 +157,38 @@ class AffectedNetworkStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    all_lines: EmptyType | None = field(
-        default=None,
-        metadata={
-            "name": "AllLines",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    selected_routes: list[AffectedRouteStructure] = field(
+    choice_1: list[
+        EmptyType
+        | AffectedRouteStructure
+        | AffectedSectionStructure
+        | AffectedLineStructure
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "SelectedRoutes",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    affected_section: list[AffectedSectionStructure] = field(
-        default_factory=list,
-        metadata={
-            "name": "AffectedSection",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    affected_line: list[AffectedLineStructure] = field(
-        default_factory=list,
-        metadata={
-            "name": "AffectedLine",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "AllLines",
+                    "type": EmptyType,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "SelectedRoutes",
+                    "type": AffectedRouteStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "AffectedSection",
+                    "type": AffectedSectionStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "AffectedLine",
+                    "type": AffectedLineStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+            "min_occurs": 1,
         },
     )
     extensions: Extensions1 | None = field(

@@ -34,9 +34,7 @@ class TerminateSubscriptionRequestStructure(AuthenticatedRequestStructure):
         message. (since SIRI 2.0)
     :ivar subscriber_ref: Participant identifier of Subscriber.
         Subscription ref will be unique within this.
-    :ivar all: Terminate all subscriptions for the requestor.
-    :ivar subscription_ref: Terminate the subscription identfiied by the
-        reference.
+    :ivar all_or_subscription_ref:
     :ivar extensions:
     """
 
@@ -87,20 +85,25 @@ class TerminateSubscriptionRequestStructure(AuthenticatedRequestStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    all: EmptyType | None = field(
-        default=None,
-        metadata={
-            "name": "All",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    subscription_ref: list[SubscriptionQualifierStructure] = field(
+    all_or_subscription_ref: list[
+        EmptyType | SubscriptionQualifierStructure
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "SubscriptionRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "All",
+                    "type": EmptyType,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "SubscriptionRef",
+                    "type": SubscriptionQualifierStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+            "min_occurs": 1,
         },
     )
     extensions: Extensions1 | None = field(

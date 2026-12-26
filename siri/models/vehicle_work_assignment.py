@@ -20,9 +20,7 @@ class VehicleWorkAssignment:
     :ivar driver_ref: A reference to the DRIVER or Crew currently logged
         in to operate a monitored VEHICLE.
     :ivar driver_name: The name of the Driver or Crew
-    :ivar dated_block_ref: Reference to a DATED BLOCK
-    :ivar dated_vehicle_journey_ref: Reference to a DATED VEHICLE
-        JOURNEY
+    :ivar dated_block_ref_or_dated_vehicle_journey_ref:
     """
 
     vehicle_ref: VehicleRef = field(
@@ -57,19 +55,22 @@ class VehicleWorkAssignment:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    dated_block_ref: BlockRefStructure | None = field(
-        default=None,
+    dated_block_ref_or_dated_vehicle_journey_ref: (
+        BlockRefStructure | FramedVehicleJourneyRefStructure
+    ) = field(
         metadata={
-            "name": "DatedBlockRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    dated_vehicle_journey_ref: FramedVehicleJourneyRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "DatedVehicleJourneyRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "DatedBlockRef",
+                    "type": BlockRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "DatedVehicleJourneyRef",
+                    "type": FramedVehicleJourneyRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )

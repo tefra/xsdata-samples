@@ -60,27 +60,24 @@ class VehicleMonitoringServicePermissionStructure(AbstractPermissionStructure):
 
     @dataclass(kw_only=True)
     class VehicleMonitoringPermissions:
-        """
-        :ivar allow_all:
-        :ivar vehicle_monitor_permission: Participant's permission for
-            this Vehicle Monitor (DISPLAY SSIGNMENT).
-        """
-
-        allow_all: AllowAll | None = field(
-            default=None,
+        allow_all_or_vehicle_monitor_permission: list[
+            AllowAll | VehicleMonitorPermissionStructure
+        ] = field(
+            default_factory=list,
             metadata={
-                "name": "AllowAll",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "AllowAll",
+                        "type": AllowAll,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "VehicleMonitorPermission",
+                        "type": VehicleMonitorPermissionStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
             },
-        )
-        vehicle_monitor_permission: list[VehicleMonitorPermissionStructure] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "VehicleMonitorPermission",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
         )

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from xsdata.models.datatype import XmlDateTime, XmlDuration
 
@@ -32,9 +33,7 @@ class ControlActionFilterStructure:
     :ivar operational_unit_ref: OPERATIONAL UNIT responsible for
         managing services.
     :ivar network_ref: Reference to a NETWORK.
-    :ivar line_ref: Filter the results to include only the given line.
-    :ivar lines: Filter the results to include only situations along the
-        given LINEs.
+    :ivar line_ref_or_lines:
     :ivar include_driver_messages: Whether Driver Messages shall be
         included in the answer (default no)
     :ivar include_vehicle_detectings: Whether Vehicle Detecting shall be
@@ -90,21 +89,27 @@ class ControlActionFilterStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    line_ref: list[LineRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "LineRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    lines: ControlActionFilterStructure.Lines | None = field(
-        default=None,
-        metadata={
-            "name": "Lines",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+    line_ref_or_lines: list[LineRef | ControlActionFilterStructure.Lines] = (
+        field(
+            default_factory=list,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "LineRef",
+                        "type": LineRef,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "Lines",
+                        "type": ForwardRef(
+                            "ControlActionFilterStructure.Lines"
+                        ),
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+            },
+        )
     )
     include_driver_messages: bool | None = field(
         default=None,

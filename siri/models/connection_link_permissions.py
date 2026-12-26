@@ -14,28 +14,27 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 class ConnectionLinkPermissions:
     """
     The CONNECTION links that the participant may access.
-
-    :ivar allow_all:
-    :ivar connection_link_permission: Participant's permission for this
-        CONNECTION link.
     """
 
     class Meta:
         namespace = "http://www.siri.org.uk/siri"
 
-    allow_all: AllowAll | None = field(
-        default=None,
+    allow_all_or_connection_link_permission: list[
+        AllowAll | ConnectionLinkPermissionStructure
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "AllowAll",
-            "type": "Element",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "AllowAll",
+                    "type": AllowAll,
+                },
+                {
+                    "name": "ConnectionLinkPermission",
+                    "type": ConnectionLinkPermissionStructure,
+                },
+            ),
+            "min_occurs": 1,
         },
-    )
-    connection_link_permission: list[ConnectionLinkPermissionStructure] = (
-        field(
-            default_factory=list,
-            metadata={
-                "name": "ConnectionLinkPermission",
-                "type": "Element",
-            },
-        )
     )

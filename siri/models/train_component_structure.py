@@ -26,8 +26,7 @@ class TrainComponentStructure:
         passenger orientation.
     :ivar description: Description of TRAIN COMPONENT, e.g. "Front
         Carriage 1st Class".
-    :ivar train_element_ref:
-    :ivar train_element:
+    :ivar train_element_ref_or_train_element:
     :ivar reversed_orientation: Whether orientation of TRAIN ELEMENT
         within TRAIN is reversed or not. Default is 'false', i.e., they
         have the same orientation (usually forward in the direction of
@@ -65,21 +64,22 @@ class TrainComponentStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    train_element_ref: TrainElementRef | None = field(
-        default=None,
+    train_element_ref_or_train_element: TrainElementRef | TrainElement = field(
         metadata={
-            "name": "TrainElementRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    train_element: TrainElement | None = field(
-        default=None,
-        metadata={
-            "name": "TrainElement",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "TrainElementRef",
+                    "type": TrainElementRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "TrainElement",
+                    "type": TrainElement,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )
     reversed_orientation: bool | None = field(
         default=None,

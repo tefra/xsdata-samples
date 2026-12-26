@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from xsdata.models.datatype import XmlDateTime, XmlDuration
 
@@ -27,70 +28,10 @@ class EstimatedServiceJourneyInterchangeStructure:
     """
     Type for Estimated SERVICE JOURNEY INTERCHANGE.
 
-    :ivar interchange_ref:
-    :ivar interchange_code: Identifier of ESTIMATED SERVICE JOURNEY
-        INTERCHANGE in case it is an addition to the plan. (since SIRI
-        2.1)
-    :ivar connection_link_ref: Reference to a physical CONNECTION LINK
-        over which the SERVICE JOURNEY INTERCHANGE takes place. (since
-        SIRI 2.0)
-    :ivar feeder_journey_ref: Reference to a connecting feeder VEHICLE
-        JOURNEY. (since SIRI 2.0)
-    :ivar feeder_arrival_stop_ref: SCHEDULED STOP POINT at which feeder
-        journey arrives. Assuming, for example, that the feeder is
-        redirected to another QUAY by a dispositive measure in order to
-        shorten the transfer time, how do we communicate this change in
-        the interchange? If the STOP POINTs are modelled QUAY accurate,
-        FeederArrivalStopRef should always reference the STOP POINT of
-        the new/expected QUAY (which was transmitted in the ESTIMATED
-        VEHICLE JOURNEY). (since SIRI 2.1)
-    :ivar feeder_visit_number: Sequence of visit to Feeder stop within
-        Feeder JOURNEY PATTERN.
-    :ivar feeder_stop_order: For implementations in which the overall
-        order is not defined by VISIT NUMBER, i.e. in case
-        VisitNumberIsOrder is set to false, ORDER can be used to
-        associate the stop order instead. ORDER is also used together
-        with VISIT NUMBER in scenarios where an extra CALL is inserted
-        as a result of despatching alterations. Because such an extra
-        CALL may have the same VisitNumber as another (cancelled) CALL,
-        the STOP ORDER is needed. (since SIRI 2.1)
-    :ivar aimed_arrival_time_of_feeder: Planned time at which feeder
-        VEHICLE is scheduled to arrive. (since SIRI 2.1)
-    :ivar distributor_journey_ref: Reference to a connecting distributor
-        VEHICLE JOURNEY. (since SIRI 2.0)
-    :ivar distributor_departure_stop_ref: SCHEDULED STOP POINT at which
-        distributor journey departs. Assuming that the distributor is
-        directed to another QUAY (and that STOP POINTs are modelled QUAY
-        accurate), DistributorDepartureStopRef should always reference
-        the STOP POINT of the new/expected QUAY (which was transmitted
-        in the ESTIMATED VEHICLE JOURNEY). (since SIRI 2.1)
-    :ivar distributor_visit_number: Sequence of visit to Distributor
-        stop within Distributor JOURNEY PATTERN.
-    :ivar distributor_stop_order: For implementations in which the
-        overall order is not defined by VISIT NUMBER, i.e. in case
-        VisitNumberIsOrder is set to false, ORDER can be used to
-        associate the stop order instead. ORDER is also used together
-        with VISIT NUMBER in scenarios where an extra CALL is inserted
-        as a result of despatching alterations. Because such an extra
-        CALL may have the same VisitNumber as another (cancelled) CALL,
-        the STOP ORDER is needed. (since SIRI 2.1)
-    :ivar aimed_departure_time_of_distributor: Planned time at which
-        distributor VEHICLE is scheduled to depart. (since SIRI 2.1)
-    :ivar stay_seated: Whether the passenger can remain in VEHICLE (i.e.
-        BLOCKlinking). Default is 'false': the passenger must change
-        vehicles for this connection.
-    :ivar guaranteed: Whether the SERVICE JOURNEY INTERCHANGE is
-        guaranteed. Default is 'false'; SERVICE JOURNEY INTERCHANGE is
-        not guaranteed.
-    :ivar advertised: Whether the SERVICE JOURNEY INTERCHANGE is
-        advertised as a connection. Default is 'false'.
+    :ivar choice:
     :ivar interchange_status: Whether this interchange is planned,
         updated, additional or cancelled. (since SIRI 2.1)
-    :ivar will_not_wait: Distributor will not wait, i.e., connection is
-        not guaranteed or broken. SIRI 2.0
-    :ivar will_wait: Details about how (long) the distributor services
-        may be held in order to guarantee the connection. (since SIRI
-        2.0)
+    :ivar will_not_wait_or_will_wait:
     :ivar expected_arrival_time_of_feeder: Time at which feeder VEHICLE
         is expected to arrive. (since SIRI 2.1)
     :ivar expected_departure_time_of_distributor: Time at which
@@ -113,135 +54,137 @@ class EstimatedServiceJourneyInterchangeStructure:
     :ivar extensions:
     """
 
-    interchange_ref: InterchangeRef | None = field(
-        default=None,
+    choice: list[
+        InterchangeRef
+        | str
+        | ConnectionLinkRefStructure
+        | EstimatedServiceJourneyInterchangeStructure.FeederJourneyRef
+        | EstimatedServiceJourneyInterchangeStructure.FeederArrivalStopRef
+        | EstimatedServiceJourneyInterchangeStructure.FeederVisitNumber
+        | EstimatedServiceJourneyInterchangeStructure.FeederStopOrder
+        | EstimatedServiceJourneyInterchangeStructure.AimedArrivalTimeOfFeeder
+        | EstimatedServiceJourneyInterchangeStructure.DistributorJourneyRef
+        | EstimatedServiceJourneyInterchangeStructure.DistributorDepartureStopRef
+        | EstimatedServiceJourneyInterchangeStructure.DistributorVisitNumber
+        | EstimatedServiceJourneyInterchangeStructure.DistributorStopOrder
+        | EstimatedServiceJourneyInterchangeStructure.AimedDepartureTimeOfDistributor
+        | EstimatedServiceJourneyInterchangeStructure.StaySeated
+        | EstimatedServiceJourneyInterchangeStructure.Guaranteed
+        | EstimatedServiceJourneyInterchangeStructure.Advertised
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "InterchangeRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    interchange_code: str | None = field(
-        default=None,
-        metadata={
-            "name": "InterchangeCode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    connection_link_ref: ConnectionLinkRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "ConnectionLinkRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    feeder_journey_ref: ConnectingJourneyRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "FeederJourneyRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    feeder_arrival_stop_ref: StopPointRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "FeederArrivalStopRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    feeder_visit_number: int | None = field(
-        default=None,
-        metadata={
-            "name": "FeederVisitNumber",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    feeder_stop_order: int | None = field(
-        default=None,
-        metadata={
-            "name": "FeederStopOrder",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    aimed_arrival_time_of_feeder: XmlDateTime | None = field(
-        default=None,
-        metadata={
-            "name": "AimedArrivalTimeOfFeeder",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    distributor_journey_ref: ConnectingJourneyRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "DistributorJourneyRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    distributor_departure_stop_ref: StopPointRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "DistributorDepartureStopRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    distributor_visit_number: int | None = field(
-        default=None,
-        metadata={
-            "name": "DistributorVisitNumber",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    distributor_stop_order: int | None = field(
-        default=None,
-        metadata={
-            "name": "DistributorStopOrder",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    aimed_departure_time_of_distributor: XmlDateTime | None = field(
-        default=None,
-        metadata={
-            "name": "AimedDepartureTimeOfDistributor",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    stay_seated: bool | None = field(
-        default=None,
-        metadata={
-            "name": "StaySeated",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "empty_value": "false",
-        },
-    )
-    guaranteed: bool | None = field(
-        default=None,
-        metadata={
-            "name": "Guaranteed",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "empty_value": "false",
-        },
-    )
-    advertised: bool | None = field(
-        default=None,
-        metadata={
-            "name": "Advertised",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "empty_value": "false",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "InterchangeRef",
+                    "type": InterchangeRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "InterchangeCode",
+                    "type": str,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ConnectionLinkRef",
+                    "type": ConnectionLinkRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "FeederJourneyRef",
+                    "type": ForwardRef(
+                        "EstimatedServiceJourneyInterchangeStructure.FeederJourneyRef"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "FeederArrivalStopRef",
+                    "type": ForwardRef(
+                        "EstimatedServiceJourneyInterchangeStructure.FeederArrivalStopRef"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "FeederVisitNumber",
+                    "type": ForwardRef(
+                        "EstimatedServiceJourneyInterchangeStructure.FeederVisitNumber"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "FeederStopOrder",
+                    "type": ForwardRef(
+                        "EstimatedServiceJourneyInterchangeStructure.FeederStopOrder"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "AimedArrivalTimeOfFeeder",
+                    "type": ForwardRef(
+                        "EstimatedServiceJourneyInterchangeStructure.AimedArrivalTimeOfFeeder"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "DistributorJourneyRef",
+                    "type": ForwardRef(
+                        "EstimatedServiceJourneyInterchangeStructure.DistributorJourneyRef"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "DistributorDepartureStopRef",
+                    "type": ForwardRef(
+                        "EstimatedServiceJourneyInterchangeStructure.DistributorDepartureStopRef"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "DistributorVisitNumber",
+                    "type": ForwardRef(
+                        "EstimatedServiceJourneyInterchangeStructure.DistributorVisitNumber"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "DistributorStopOrder",
+                    "type": ForwardRef(
+                        "EstimatedServiceJourneyInterchangeStructure.DistributorStopOrder"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "AimedDepartureTimeOfDistributor",
+                    "type": ForwardRef(
+                        "EstimatedServiceJourneyInterchangeStructure.AimedDepartureTimeOfDistributor"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "StaySeated",
+                    "type": ForwardRef(
+                        "EstimatedServiceJourneyInterchangeStructure.StaySeated"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Guaranteed",
+                    "type": ForwardRef(
+                        "EstimatedServiceJourneyInterchangeStructure.Guaranteed"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Advertised",
+                    "type": ForwardRef(
+                        "EstimatedServiceJourneyInterchangeStructure.Advertised"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+            "min_occurs": 1,
+            "max_occurs": 15,
         },
     )
     interchange_status: InterchangeStatusEnumeration | None = field(
@@ -252,21 +195,22 @@ class EstimatedServiceJourneyInterchangeStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    will_not_wait: EmptyType | None = field(
-        default=None,
+    will_not_wait_or_will_wait: EmptyType | WillWaitStructure = field(
         metadata={
-            "name": "WillNotWait",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    will_wait: WillWaitStructure | None = field(
-        default=None,
-        metadata={
-            "name": "WillWait",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "WillNotWait",
+                    "type": EmptyType,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "WillWait",
+                    "type": WillWaitStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )
     expected_arrival_time_of_feeder: XmlDateTime | None = field(
         default=None,
@@ -348,3 +292,55 @@ class EstimatedServiceJourneyInterchangeStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
+
+    @dataclass(kw_only=True)
+    class FeederJourneyRef(ConnectingJourneyRefStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class FeederArrivalStopRef(StopPointRefStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class FeederVisitNumber:
+        value: int = field()
+
+    @dataclass(kw_only=True)
+    class FeederStopOrder:
+        value: int = field()
+
+    @dataclass(kw_only=True)
+    class AimedArrivalTimeOfFeeder:
+        value: XmlDateTime = field()
+
+    @dataclass(kw_only=True)
+    class DistributorJourneyRef(ConnectingJourneyRefStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class DistributorDepartureStopRef(StopPointRefStructure):
+        pass
+
+    @dataclass(kw_only=True)
+    class DistributorVisitNumber:
+        value: int = field()
+
+    @dataclass(kw_only=True)
+    class DistributorStopOrder:
+        value: int = field()
+
+    @dataclass(kw_only=True)
+    class AimedDepartureTimeOfDistributor:
+        value: XmlDateTime = field()
+
+    @dataclass(kw_only=True)
+    class StaySeated:
+        value: bool = field(default=False)
+
+    @dataclass(kw_only=True)
+    class Guaranteed:
+        value: bool = field(default=False)
+
+    @dataclass(kw_only=True)
+    class Advertised:
+        value: bool = field(default=False)

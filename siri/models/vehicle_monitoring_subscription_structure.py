@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from xsdata.models.datatype import XmlDuration
 
@@ -24,15 +25,7 @@ class VehicleMonitoringSubscriptionStructure(AbstractSubscriptionStructure):
         data, i.e. additions, modifications and deletions. If false or
         omitted, each subscription response will contain the full
         information as specified in this request.
-    :ivar change_before_updates: The amount of change to the VEHICLE
-        expected arrival time at next stop that can happen before an
-        update is sent (i.e. if ChangeBeforeUpdate is set to 2 minutes,
-        the subscriber will not be told that a bus is 30 seconds delayed
-        - an update will only be sent when the bus is at least 2 minutes
-        delayed).
-    :ivar update_interval: Time interval in seconds in which new data is
-        to be transmitted. If unspecified, default to system
-        configuration.
+    :ivar change_before_updates_or_update_interval:
     :ivar extensions:
     """
 
@@ -52,21 +45,30 @@ class VehicleMonitoringSubscriptionStructure(AbstractSubscriptionStructure):
             "empty_value": "false",
         },
     )
-    change_before_updates: XmlDuration | None = field(
+    change_before_updates_or_update_interval: (
+        VehicleMonitoringSubscriptionStructure.ChangeBeforeUpdates
+        | VehicleMonitoringSubscriptionStructure.UpdateInterval
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "ChangeBeforeUpdates",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    update_interval: XmlDuration | None = field(
-        default=None,
-        metadata={
-            "name": "UpdateInterval",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "min_inclusive": XmlDuration("PT0S"),
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ChangeBeforeUpdates",
+                    "type": ForwardRef(
+                        "VehicleMonitoringSubscriptionStructure.ChangeBeforeUpdates"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "UpdateInterval",
+                    "type": ForwardRef(
+                        "VehicleMonitoringSubscriptionStructure.UpdateInterval"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     extensions: Extensions1 | None = field(
@@ -77,3 +79,15 @@ class VehicleMonitoringSubscriptionStructure(AbstractSubscriptionStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
+
+    @dataclass(kw_only=True)
+    class ChangeBeforeUpdates:
+        value: XmlDuration = field()
+
+    @dataclass(kw_only=True)
+    class UpdateInterval:
+        value: XmlDuration = field(
+            metadata={
+                "min_inclusive": XmlDuration("PT0S"),
+            }
+        )

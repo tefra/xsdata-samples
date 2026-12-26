@@ -243,46 +243,53 @@ class TrainStructure:
 
     @dataclass(kw_only=True)
     class Facilities:
-        vehicle_feature: list[VehicleFeature] = field(
+        vehicle_feature_or_facility_or_facility_ref: list[
+            VehicleFeature | FacilityStructure | FacilityRef
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "VehicleFeature",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        facility: list[FacilityStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "Facility",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        facility_ref: list[FacilityRef] = field(
-            default_factory=list,
-            metadata={
-                "name": "FacilityRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "VehicleFeature",
+                        "type": VehicleFeature,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "Facility",
+                        "type": FacilityStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "FacilityRef",
+                        "type": FacilityRef,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
             },
         )
 
     @dataclass(kw_only=True)
     class TrainComponents:
-        train_component_ref: list[TrainComponentRef] = field(
+        train_component_ref_or_train_component: list[
+            TrainComponentRef | TrainComponent
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "TrainComponentRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        train_component: list[TrainComponent] = field(
-            default_factory=list,
-            metadata={
-                "name": "TrainComponent",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "TrainComponentRef",
+                        "type": TrainComponentRef,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "TrainComponent",
+                        "type": TrainComponent,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
             },
         )

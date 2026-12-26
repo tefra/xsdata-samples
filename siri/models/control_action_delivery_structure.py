@@ -153,8 +153,7 @@ class ControlActionDeliveryStructure(AbstractServiceDeliveryStructure):
             :ivar description: Contains a generic textual description of
                 the Control Action Set (reason for creation the set,
                 etc.)
-            :ivar master_control_case_ref:
-            :ivar situation_ref:
+            :ivar master_control_case_ref_or_situation_ref:
             :ivar added_control_actions: Codes of Control Actions added
                 to the set (group)
             :ivar removed_control_actions: Codes of Control Actions
@@ -184,21 +183,24 @@ class ControlActionDeliveryStructure(AbstractServiceDeliveryStructure):
                     "namespace": "http://www.siri.org.uk/siri",
                 },
             )
-            master_control_case_ref: ControlActionRefStructure | None = field(
-                default=None,
+            master_control_case_ref_or_situation_ref: (
+                ControlActionRefStructure | SituationRef
+            ) = field(
                 metadata={
-                    "name": "MasterControlCaseRef",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-            situation_ref: SituationRef | None = field(
-                default=None,
-                metadata={
-                    "name": "SituationRef",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
+                    "type": "Elements",
+                    "choices": (
+                        {
+                            "name": "MasterControlCaseRef",
+                            "type": ControlActionRefStructure,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                        {
+                            "name": "SituationRef",
+                            "type": SituationRef,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                    ),
+                }
             )
             added_control_actions: (
                 ControlActionDeliveryStructure.GroupsOfControlActions.GroupOfControlActions.AddedControlActions
@@ -282,9 +284,7 @@ class ControlActionDeliveryStructure(AbstractServiceDeliveryStructure):
         @dataclass(kw_only=True)
         class RevokedControlAction:
             """
-            :ivar control_action_ref: Control Action Code
-            :ivar item_identifier_ref: Itemidentifier of an update of
-                the ControlAction (only that update is revoked)
+            :ivar control_action_ref_or_item_identifier_ref:
             :ivar revoked_from_date_time: Time at which the
                 ControlAction has been revoke, or will be revoked.
             :ivar source_note: This is a note including a hint of who
@@ -292,21 +292,24 @@ class ControlActionDeliveryStructure(AbstractServiceDeliveryStructure):
                 organisational unit of the information provider
             """
 
-            control_action_ref: ControlActionRef | None = field(
-                default=None,
+            control_action_ref_or_item_identifier_ref: (
+                ControlActionRef | ItemRefStructure
+            ) = field(
                 metadata={
-                    "name": "ControlActionRef",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-            item_identifier_ref: ItemRefStructure | None = field(
-                default=None,
-                metadata={
-                    "name": "ItemIdentifierRef",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
+                    "type": "Elements",
+                    "choices": (
+                        {
+                            "name": "ControlActionRef",
+                            "type": ControlActionRef,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                        {
+                            "name": "ItemIdentifierRef",
+                            "type": ItemRefStructure,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                    ),
+                }
             )
             revoked_from_date_time: XmlDateTime | None = field(
                 default=None,

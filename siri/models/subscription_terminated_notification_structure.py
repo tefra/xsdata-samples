@@ -19,44 +19,38 @@ class SubscriptionTerminatedNotificationStructure(ProducerResponseStructure):
     """
     Type for Notification to terminate a subscription or subscriptions.
 
-    :ivar subscriber_ref: Unique identifier of Subscriber - reference to
-        a Participant.
-    :ivar subscription_filter_ref: Unique identifier of Subscription
-        filter to which this subscription is assigned. If there is onlya
-        single filter, then can be omitted.
-    :ivar subscription_ref: Reference to a service subscription: unique
-        within Service and Subscriber.
+    :ivar subscriber_ref_or_subscription_filter_ref_or_subscription_ref:
     :ivar errror_condition: Text description providing additional
         information about the reason for the subscription termination.
     :ivar extensions:
     """
 
-    subscriber_ref: list[ParticipantRefStructure] = field(
+    subscriber_ref_or_subscription_filter_ref_or_subscription_ref: list[
+        ParticipantRefStructure
+        | SubscriptionFilterRefStructure
+        | SubscriptionRefStructure
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "SubscriberRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "sequence": 1,
-        },
-    )
-    subscription_filter_ref: list[SubscriptionFilterRefStructure] = field(
-        default_factory=list,
-        metadata={
-            "name": "SubscriptionFilterRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "sequence": 1,
-        },
-    )
-    subscription_ref: list[SubscriptionRefStructure] = field(
-        default_factory=list,
-        metadata={
-            "name": "SubscriptionRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "SubscriberRef",
+                    "type": ParticipantRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "SubscriptionFilterRef",
+                    "type": SubscriptionFilterRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "SubscriptionRef",
+                    "type": SubscriptionRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
             "min_occurs": 1,
-            "sequence": 1,
         },
     )
     errror_condition: ErrorConditionStructure | None = field(

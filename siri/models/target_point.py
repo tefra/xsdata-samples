@@ -14,37 +14,34 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 @dataclass(kw_only=True)
 class TargetPoint:
     """
-    :ivar stop_point_ref:
-    :ivar stop_place_ref:
-    :ivar arbitrary_point: Current geospatial location of VEHICLE.
-        Measured to front of vehicle.
+    :ivar stop_point_ref_or_stop_place_ref_or_arbitrary_point:
     :ivar quay_ref: Reference to a QUAY
     :ivar timing_point:
     """
 
-    stop_point_ref: StopPointRef | None = field(
-        default=None,
+    stop_point_ref_or_stop_place_ref_or_arbitrary_point: (
+        StopPointRef | StopPlaceRef | LocationStructure
+    ) = field(
         metadata={
-            "name": "StopPointRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    stop_place_ref: StopPlaceRef | None = field(
-        default=None,
-        metadata={
-            "name": "StopPlaceRef",
-            "type": "Element",
-            "namespace": "http://www.ifopt.org.uk/ifopt",
-        },
-    )
-    arbitrary_point: LocationStructure | None = field(
-        default=None,
-        metadata={
-            "name": "arbitraryPoint",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "StopPointRef",
+                    "type": StopPointRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "StopPlaceRef",
+                    "type": StopPlaceRef,
+                    "namespace": "http://www.ifopt.org.uk/ifopt",
+                },
+                {
+                    "name": "arbitraryPoint",
+                    "type": LocationStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )
     quay_ref: QuayRefStructure1 | None = field(
         default=None,

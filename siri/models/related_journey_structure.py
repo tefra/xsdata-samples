@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from siri.models.connecting_journey_ref_structure import (
     ConnectingJourneyRefStructure,
@@ -15,27 +16,24 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class RelatedJourneyStructure(ConnectingJourneyRefStructure):
-    """
-    :ivar call_info: Information about the stop at which the JOURNEY is
-        related to another JOURNEY. (since SIRI 2.1)
-    :ivar journey_parts: Information about the JOURNEY PARTs for which
-        the JOURNEY has a JOURNEY RELATION. (since SIRI 2.1)
-    """
-
-    call_info: RelatedCallStructure | None = field(
+    call_info_or_journey_parts: (
+        RelatedCallStructure | RelatedJourneyStructure.JourneyParts | None
+    ) = field(
         default=None,
         metadata={
-            "name": "CallInfo",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    journey_parts: RelatedJourneyStructure.JourneyParts | None = field(
-        default=None,
-        metadata={
-            "name": "JourneyParts",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "CallInfo",
+                    "type": RelatedCallStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "JourneyParts",
+                    "type": ForwardRef("RelatedJourneyStructure.JourneyParts"),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
 

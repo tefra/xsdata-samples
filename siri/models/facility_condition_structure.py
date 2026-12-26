@@ -26,8 +26,7 @@ class FacilityConditionStructure:
     Description of any change concerning a MONITORED FACILITY New structure
     defined in SIRI XSD 1.1 for Facilities Management.
 
-    :ivar facility: Facility affected by condition.
-    :ivar facility_ref:
+    :ivar facility_or_facility_ref:
     :ivar facility_status: Status of Facility.
     :ivar monitored_counting:
     :ivar facility_updated_position: New position of the Facility
@@ -43,21 +42,22 @@ class FacilityConditionStructure:
     :ivar extensions:
     """
 
-    facility: FacilityStructure | None = field(
-        default=None,
+    facility_or_facility_ref: FacilityStructure | FacilityRef = field(
         metadata={
-            "name": "Facility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    facility_ref: FacilityRef | None = field(
-        default=None,
-        metadata={
-            "name": "FacilityRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "Facility",
+                    "type": FacilityStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "FacilityRef",
+                    "type": FacilityRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )
     facility_status: FacilityStatusStructure = field(
         metadata={

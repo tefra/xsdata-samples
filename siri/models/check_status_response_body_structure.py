@@ -87,26 +87,28 @@ class CheckStatusResponseBodyStructure:
     @dataclass(kw_only=True)
     class ErrorCondition:
         """
-        :ivar service_not_available_error:
-        :ivar other_error:
+        :ivar service_not_available_error_or_other_error:
         :ivar description: Text description of error.
         """
 
-        service_not_available_error: ServiceNotAvailableError | None = field(
-            default=None,
+        service_not_available_error_or_other_error: (
+            ServiceNotAvailableError | OtherError
+        ) = field(
             metadata={
-                "name": "ServiceNotAvailableError",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        other_error: OtherError | None = field(
-            default=None,
-            metadata={
-                "name": "OtherError",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ServiceNotAvailableError",
+                        "type": ServiceNotAvailableError,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "OtherError",
+                        "type": OtherError,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+            }
         )
         description: ErrorDescriptionStructure | None = field(
             default=None,

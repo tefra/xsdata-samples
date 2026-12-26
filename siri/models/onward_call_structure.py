@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from xsdata.models.datatype import XmlDateTime
 
@@ -69,25 +70,7 @@ class OnwardCallStructure(AbstractMonitoredCallStructure):
     :ivar vehicle_at_stop:
     :ivar timing_point:
     :ivar aimed_arrival_time:
-    :ivar expected_arrival_time:
-    :ivar latest_expected_arrival_time: Latest time at which a VEHICLE
-        will arrive at stop. (since SIRI 2.1)
-    :ivar expected_arrival_prediction_quality: Prediction quality,
-        either as approximate level, or more quantitative percentile
-        range of predictions that will fall within a given range of
-        times. (since SIRI 2.0)
-    :ivar arrival_prediction_unknown: If the producer is (temporarily)
-        not able to deliver real-time predictions (e.g. because of a
-        connection loss), he has various options (and combinations of
-        them) to inform the consumer: (i) set Monitored to 'false' (ii)
-        transmit ExpectedArrivalTime together with
-        "PredictionInaccurate=true" (iii) drop/omit ExpectedArrivalTime
-        (iv) set ArrivalStatus to 'noReport' However, this might
-        introduce ambiguity: e.g. option (iii) might be interpreted as
-        "on time" by one consumer, but also as "indefinite delay" by
-        another consumer. To avoid this, the producer should transmit
-        xxxPredictionUnknown instead of any expected times. (since SIRI
-        2.1)
+    :ivar choice:
     :ivar arrival_status:
     :ivar arrival_cancellation_reason:
     :ivar arrival_proximity_text:
@@ -101,34 +84,7 @@ class OnwardCallStructure(AbstractMonitoredCallStructure):
     :ivar arrival_orientation_relative_to_quay:
     :ivar arrival_operator_refs:
     :ivar aimed_departure_time:
-    :ivar expected_departure_time:
-    :ivar provisional_expected_departure_time: Expected departure time
-        of VEHICLE without waiting time due to operational actions. For
-        people at stop this would normally be shown if different from
-        Expected departure time. So if service decides not to wait may
-        leave earlier than expected departure time (since SIRI 2.0).
-    :ivar earliest_expected_departure_time: Earliest time at which
-        VEHICLE may leave the stop. Used to secure connections. Used for
-        passenger announcements. Passengers must be at boarding point by
-        this time to be sure of catching VEHICLE. i.e. "Vehicle will not
-        leave before this time" - may be revised from original aimed
-        time. (since SIRI 2.0)
-    :ivar expected_departure_prediction_quality: Prediction quality,
-        either as approximate level, or more quantitative percentile
-        range of predictions that will fall within a given range of
-        times. (since SIRI 2.0)
-    :ivar departure_prediction_unknown: If the producer is (temporarily)
-        not able to deliver real-time predictions (e.g. because of a
-        connection loss), he has various options (and combinations of
-        them) to inform the consumer: (i) set Monitored to 'false' (ii)
-        transmit ExpectedDepartureTime together with
-        "PredictionInaccurate=true" (iii) drop/omit
-        ExpectedDepartureTime (iv) set DepartureStatus to 'noReport'
-        However, this might introduce ambiguity: e.g. option (iii) might
-        be interpreted as "on time" by one consumer, but also as
-        "indefinite delay" by another consumer. To avoid this, the
-        producer should transmit xxxPredictionUnknown instead of any
-        expected times. (since SIRI 2.1)
+    :ivar choice_1:
     :ivar aimed_latest_passenger_access_time:
     :ivar expected_latest_passenger_access_time:
     :ivar departure_status:
@@ -139,10 +95,7 @@ class OnwardCallStructure(AbstractMonitoredCallStructure):
     :ivar departure_stop_assignment:
     :ivar departure_formation_assignment:
     :ivar departure_orientation_relative_to_quay:
-    :ivar expected_departure_occupancy:
-    :ivar expected_departure_capacities:
-    :ivar recorded_departure_occupancy:
-    :ivar recorded_departure_capacities:
+    :ivar choice_2:
     :ivar departure_operator_refs:
     :ivar aimed_headway_interval:
     :ivar expected_headway_interval:
@@ -181,38 +134,38 @@ class OnwardCallStructure(AbstractMonitoredCallStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    expected_arrival_time: ExpectedArrivalTime | None = field(
-        default=None,
+    choice: list[
+        ExpectedArrivalTime
+        | XmlDateTime
+        | PredictionQualityStructure
+        | EmptyType
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "ExpectedArrivalTime",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    latest_expected_arrival_time: XmlDateTime | None = field(
-        default=None,
-        metadata={
-            "name": "LatestExpectedArrivalTime",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    expected_arrival_prediction_quality: PredictionQualityStructure | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "ExpectedArrivalPredictionQuality",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-    )
-    arrival_prediction_unknown: EmptyType | None = field(
-        default=None,
-        metadata={
-            "name": "ArrivalPredictionUnknown",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ExpectedArrivalTime",
+                    "type": ExpectedArrivalTime,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "LatestExpectedArrivalTime",
+                    "type": XmlDateTime,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ExpectedArrivalPredictionQuality",
+                    "type": PredictionQualityStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ArrivalPredictionUnknown",
+                    "type": EmptyType,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+            "max_occurs": 3,
         },
     )
     arrival_status: ArrivalStatus | None = field(
@@ -297,46 +250,48 @@ class OnwardCallStructure(AbstractMonitoredCallStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    expected_departure_time: ExpectedDepartureTime | None = field(
-        default=None,
+    choice_1: list[
+        ExpectedDepartureTime
+        | OnwardCallStructure.ProvisionalExpectedDepartureTime
+        | OnwardCallStructure.EarliestExpectedDepartureTime
+        | PredictionQualityStructure
+        | EmptyType
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "ExpectedDepartureTime",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    provisional_expected_departure_time: XmlDateTime | None = field(
-        default=None,
-        metadata={
-            "name": "ProvisionalExpectedDepartureTime",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    earliest_expected_departure_time: XmlDateTime | None = field(
-        default=None,
-        metadata={
-            "name": "EarliestExpectedDepartureTime",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    expected_departure_prediction_quality: (
-        PredictionQualityStructure | None
-    ) = field(
-        default=None,
-        metadata={
-            "name": "ExpectedDeparturePredictionQuality",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    departure_prediction_unknown: EmptyType | None = field(
-        default=None,
-        metadata={
-            "name": "DeparturePredictionUnknown",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ExpectedDepartureTime",
+                    "type": ExpectedDepartureTime,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ProvisionalExpectedDepartureTime",
+                    "type": ForwardRef(
+                        "OnwardCallStructure.ProvisionalExpectedDepartureTime"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "EarliestExpectedDepartureTime",
+                    "type": ForwardRef(
+                        "OnwardCallStructure.EarliestExpectedDepartureTime"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ExpectedDeparturePredictionQuality",
+                    "type": PredictionQualityStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "DeparturePredictionUnknown",
+                    "type": EmptyType,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+            "max_occurs": 4,
         },
     )
     aimed_latest_passenger_access_time: (
@@ -425,36 +380,37 @@ class OnwardCallStructure(AbstractMonitoredCallStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    expected_departure_occupancy: list[ExpectedDepartureOccupancy] = field(
+    choice_2: list[
+        ExpectedDepartureOccupancy
+        | ExpectedDepartureCapacities
+        | RecordedDepartureOccupancy
+        | RecordedDepartureCapacities
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "ExpectedDepartureOccupancy",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    expected_departure_capacities: list[ExpectedDepartureCapacities] = field(
-        default_factory=list,
-        metadata={
-            "name": "ExpectedDepartureCapacities",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    recorded_departure_occupancy: list[RecordedDepartureOccupancy] = field(
-        default_factory=list,
-        metadata={
-            "name": "RecordedDepartureOccupancy",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    recorded_departure_capacities: list[RecordedDepartureCapacities] = field(
-        default_factory=list,
-        metadata={
-            "name": "RecordedDepartureCapacities",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ExpectedDepartureOccupancy",
+                    "type": ExpectedDepartureOccupancy,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ExpectedDepartureCapacities",
+                    "type": ExpectedDepartureCapacities,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "RecordedDepartureOccupancy",
+                    "type": RecordedDepartureOccupancy,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "RecordedDepartureCapacities",
+                    "type": RecordedDepartureCapacities,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     departure_operator_refs: list[DepartureOperatorRefs] = field(
@@ -505,3 +461,11 @@ class OnwardCallStructure(AbstractMonitoredCallStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
+
+    @dataclass(kw_only=True)
+    class ProvisionalExpectedDepartureTime:
+        value: XmlDateTime = field()
+
+    @dataclass(kw_only=True)
+    class EarliestExpectedDepartureTime:
+        value: XmlDateTime = field()

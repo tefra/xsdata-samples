@@ -22,12 +22,7 @@ class StopPointsDiscoveryRequestStructure(AbstractDiscoveryRequestStructure):
     """
     Requests for stop reference data for use in service requests.
 
-    :ivar bounding_box: Rectangle containing stops be returned. (since
-        SIRI 2.0)
-    :ivar circle: Circle containing stops be returned. Point indicates
-        centre, precision indicates radius (since SIRI 2.0)
-    :ivar place_ref: Filter the results to include only stops associated
-        with the PLACE. (since SIRI 2.0)
+    :ivar bounding_box_or_circle_or_place_ref:
     :ivar operator_ref: Filter the results to include only stops run by
         the specified OPERATOR. (since SIRI 2.0)
     :ivar line_ref: Filter the results to include only stops for the
@@ -40,28 +35,29 @@ class StopPointsDiscoveryRequestStructure(AbstractDiscoveryRequestStructure):
     :ivar version: Version number of request. Fixed
     """
 
-    bounding_box: BoundingBoxStructure | None = field(
+    bounding_box_or_circle_or_place_ref: (
+        BoundingBoxStructure | LocationStructure | str | None
+    ) = field(
         default=None,
         metadata={
-            "name": "BoundingBox",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    circle: LocationStructure | None = field(
-        default=None,
-        metadata={
-            "name": "Circle",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    place_ref: str | None = field(
-        default=None,
-        metadata={
-            "name": "PlaceRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "BoundingBox",
+                    "type": BoundingBoxStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Circle",
+                    "type": LocationStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "PlaceRef",
+                    "type": str,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     operator_ref: OperatorRefStructure | None = field(

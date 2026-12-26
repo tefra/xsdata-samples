@@ -51,10 +51,7 @@ class AffectedVehicleJourneyStructure:
     """
     Type for information about a VEHICLE JOURNEY affected by a SITUATION.
 
-    :ivar framed_vehicle_journey_ref: Refercence to a VEHICLE JOURENY
-        framed by the day. SIRI 2.0
-    :ivar vehicle_journey_ref: DEPRECATED (SIRI 2.1) - use only
-        FramedVehicleJourneyRef
+    :ivar framed_vehicle_journey_ref_or_vehicle_journey_ref:
     :ivar dated_vehicle_journey_ref: Reference to a specific DATED
         VEHICLE JOURNEY affected by a SITUATION.
     :ivar journey_name: Name of journey affected by a SITUATION.
@@ -100,22 +97,24 @@ class AffectedVehicleJourneyStructure:
     :ivar extensions:
     """
 
-    framed_vehicle_journey_ref: FramedVehicleJourneyRefStructure | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "FramedVehicleJourneyRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-    )
-    vehicle_journey_ref: list[VehicleJourneyRefStructure] = field(
+    framed_vehicle_journey_ref_or_vehicle_journey_ref: list[
+        FramedVehicleJourneyRefStructure | VehicleJourneyRefStructure
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "VehicleJourneyRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "FramedVehicleJourneyRef",
+                    "type": FramedVehicleJourneyRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "VehicleJourneyRef",
+                    "type": VehicleJourneyRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     dated_vehicle_journey_ref: list[DatedVehicleJourneyRefStructure] = field(

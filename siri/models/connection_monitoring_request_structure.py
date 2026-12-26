@@ -38,9 +38,7 @@ class ConnectionMonitoringRequestStructure(
         depart within this time span will be returned.
     :ivar connection_link_ref: CONNECTION LINK for which data is to be
         supplied.
-    :ivar connecting_time_filter: Return only journeys for the specified
-        time.
-    :ivar connecting_journey_filter: Return only the specified journeys.
+    :ivar connecting_time_filter_or_connecting_journey_filter:
     :ivar language: Preferred languages in which to return text values.
     :ivar include_translations:
     :ivar connection_monitoring_detail_level: Level of detail to include
@@ -65,20 +63,25 @@ class ConnectionMonitoringRequestStructure(
             "namespace": "http://www.siri.org.uk/siri",
         }
     )
-    connecting_time_filter: ConnectingTimeFilterStructure | None = field(
-        default=None,
-        metadata={
-            "name": "ConnectingTimeFilter",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    connecting_journey_filter: list[ConnectingJourneyFilterStructure] = field(
+    connecting_time_filter_or_connecting_journey_filter: list[
+        ConnectingTimeFilterStructure | ConnectingJourneyFilterStructure
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "ConnectingJourneyFilter",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ConnectingTimeFilter",
+                    "type": ConnectingTimeFilterStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ConnectingJourneyFilter",
+                    "type": ConnectingJourneyFilterStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+            "min_occurs": 1,
         },
     )
     language: list[str] = field(

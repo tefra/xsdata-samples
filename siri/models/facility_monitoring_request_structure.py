@@ -49,9 +49,7 @@ class FacilityMonitoringRequestStructure(
     :ivar line_ref:
     :ivar stop_point_ref:
     :ivar connection_link_ref:
-    :ivar framed_vehicle_journey_ref: Refercence to a VEHICLE JOURNEY
-        framed by the day. SIRI 2.0
-    :ivar vehicle_journey_ref:
+    :ivar framed_vehicle_journey_ref_or_vehicle_journey_ref:
     :ivar interchange_ref:
     :ivar vehicle_ref:
     :ivar stop_place_ref: Reference to a STOP PLACE.
@@ -125,22 +123,24 @@ class FacilityMonitoringRequestStructure(
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    framed_vehicle_journey_ref: FramedVehicleJourneyRefStructure | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "FramedVehicleJourneyRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-    )
-    vehicle_journey_ref: VehicleJourneyRef | None = field(
+    framed_vehicle_journey_ref_or_vehicle_journey_ref: (
+        FramedVehicleJourneyRefStructure | VehicleJourneyRef | None
+    ) = field(
         default=None,
         metadata={
-            "name": "VehicleJourneyRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "FramedVehicleJourneyRef",
+                    "type": FramedVehicleJourneyRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "VehicleJourneyRef",
+                    "type": VehicleJourneyRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     interchange_ref: InterchangeRef | None = field(

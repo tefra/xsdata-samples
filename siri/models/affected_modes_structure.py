@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from siri.models.access_modes_enumeration import AccessModesEnumeration
 from siri.models.air_submode import AirSubmode
@@ -21,25 +22,24 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 class AffectedModesStructure:
     """
     Type for TRANSPORT MODEs affecetd by a SITUATION.
-
-    :ivar all_modes: All known modes for stop.
-    :ivar mode: Mode affected by SITUATION.
     """
 
-    all_modes: EmptyType | None = field(
-        default=None,
-        metadata={
-            "name": "AllModes",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    mode: list[AffectedModesStructure.Mode] = field(
+    all_modes_or_mode: list[EmptyType | AffectedModesStructure.Mode] = field(
         default_factory=list,
         metadata={
-            "name": "Mode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "AllModes",
+                    "type": EmptyType,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Mode",
+                    "type": ForwardRef("AffectedModesStructure.Mode"),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
 
@@ -53,68 +53,62 @@ class AffectedModesStructure:
                 "namespace": "http://www.siri.org.uk/siri",
             },
         )
-        air_submode: AirSubmode | None = field(
+        choice: (
+            AirSubmode
+            | BusSubmode
+            | CoachSubmode
+            | MetroSubmode
+            | RailSubmode
+            | TramSubmode
+            | WaterSubmode
+            | TelecabinSubmode
+            | None
+        ) = field(
             default=None,
             metadata={
-                "name": "AirSubmode",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        bus_submode: BusSubmode | None = field(
-            default=None,
-            metadata={
-                "name": "BusSubmode",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        coach_submode: CoachSubmode | None = field(
-            default=None,
-            metadata={
-                "name": "CoachSubmode",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        metro_submode: MetroSubmode | None = field(
-            default=None,
-            metadata={
-                "name": "MetroSubmode",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        rail_submode: RailSubmode | None = field(
-            default=None,
-            metadata={
-                "name": "RailSubmode",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        tram_submode: TramSubmode | None = field(
-            default=None,
-            metadata={
-                "name": "TramSubmode",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        water_submode: WaterSubmode | None = field(
-            default=None,
-            metadata={
-                "name": "WaterSubmode",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        telecabin_submode: TelecabinSubmode | None = field(
-            default=None,
-            metadata={
-                "name": "TelecabinSubmode",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "AirSubmode",
+                        "type": AirSubmode,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "BusSubmode",
+                        "type": BusSubmode,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "CoachSubmode",
+                        "type": CoachSubmode,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "MetroSubmode",
+                        "type": MetroSubmode,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "RailSubmode",
+                        "type": RailSubmode,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "TramSubmode",
+                        "type": TramSubmode,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "WaterSubmode",
+                        "type": WaterSubmode,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "TelecabinSubmode",
+                        "type": TelecabinSubmode,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
             },
         )
         access_mode: AccessModesEnumeration | None = field(

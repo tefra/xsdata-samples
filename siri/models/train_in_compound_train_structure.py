@@ -31,8 +31,7 @@ class TrainInCompoundTrainStructure:
         individual TRAIN NUMBER, can be used for seat reservations and
         passenger orientation.
     :ivar description: Description of TRAIN IN COMPOUND TRAIN.
-    :ivar train_ref:
-    :ivar train:
+    :ivar train_ref_or_train:
     :ivar origin_ref:
     :ivar origin_name: Name of the origin of the journey. (Unbounded
         since SIRI 2.0)
@@ -94,21 +93,22 @@ class TrainInCompoundTrainStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    train_ref: TrainRef | None = field(
-        default=None,
+    train_ref_or_train: TrainRef | Train = field(
         metadata={
-            "name": "TrainRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    train: Train | None = field(
-        default=None,
-        metadata={
-            "name": "Train",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "TrainRef",
+                    "type": TrainRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Train",
+                    "type": Train,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )
     origin_ref: OriginRef | None = field(
         default=None,

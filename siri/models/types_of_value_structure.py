@@ -15,19 +15,22 @@ class TypesOfValueStructure:
     2.1).
     """
 
-    value_set: list[ValueSet] = field(
+    value_set_or_type_of_value: list[ValueSet | TypeOfValue] = field(
         default_factory=list,
         metadata={
-            "name": "ValueSet",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    type_of_value: list[TypeOfValue] = field(
-        default_factory=list,
-        metadata={
-            "name": "TypeOfValue",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ValueSet",
+                    "type": ValueSet,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "TypeOfValue",
+                    "type": TypeOfValue,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+            "min_occurs": 1,
         },
     )

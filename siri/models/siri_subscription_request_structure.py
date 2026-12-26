@@ -47,113 +47,79 @@ class SiriSubscriptionRequestStructure:
     Used for WSDL exchanges.
     """
 
-    production_timetable_subscription_request: list[
+    choice: list[
         ProductionTimetableSubscriptionRequest
+        | EstimatedTimetableSubscriptionRequest
+        | StopTimetableSubscriptionRequest
+        | StopMonitoringSubscriptionRequest
+        | VehicleMonitoringSubscriptionRequest
+        | ConnectionTimetableSubscriptionRequest
+        | ConnectionMonitoringSubscriptionRequest
+        | GeneralMessageSubscriptionRequest
+        | FacilityMonitoringSubscriptionRequest
+        | SituationExchangeSubscriptionRequest
+        | ControlActionSubscriptionRequest
     ] = field(
         default_factory=list,
         metadata={
-            "name": "ProductionTimetableSubscriptionRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    estimated_timetable_subscription_request: list[
-        EstimatedTimetableSubscriptionRequest
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "EstimatedTimetableSubscriptionRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    stop_timetable_subscription_request: list[
-        StopTimetableSubscriptionRequest
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "StopTimetableSubscriptionRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    stop_monitoring_subscription_request: list[
-        StopMonitoringSubscriptionRequest
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "StopMonitoringSubscriptionRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    vehicle_monitoring_subscription_request: list[
-        VehicleMonitoringSubscriptionRequest
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "VehicleMonitoringSubscriptionRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    connection_timetable_subscription_request: list[
-        ConnectionTimetableSubscriptionRequest
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "ConnectionTimetableSubscriptionRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    connection_monitoring_subscription_request: list[
-        ConnectionMonitoringSubscriptionRequest
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "ConnectionMonitoringSubscriptionRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    general_message_subscription_request: list[
-        GeneralMessageSubscriptionRequest
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "GeneralMessageSubscriptionRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    facility_monitoring_subscription_request: list[
-        FacilityMonitoringSubscriptionRequest
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "FacilityMonitoringSubscriptionRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    situation_exchange_subscription_request: list[
-        SituationExchangeSubscriptionRequest
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "SituationExchangeSubscriptionRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    control_action_subscription_request: list[
-        ControlActionSubscriptionRequest
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "ControlActionSubscriptionRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ProductionTimetableSubscriptionRequest",
+                    "type": ProductionTimetableSubscriptionRequest,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "EstimatedTimetableSubscriptionRequest",
+                    "type": EstimatedTimetableSubscriptionRequest,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "StopTimetableSubscriptionRequest",
+                    "type": StopTimetableSubscriptionRequest,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "StopMonitoringSubscriptionRequest",
+                    "type": StopMonitoringSubscriptionRequest,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "VehicleMonitoringSubscriptionRequest",
+                    "type": VehicleMonitoringSubscriptionRequest,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ConnectionTimetableSubscriptionRequest",
+                    "type": ConnectionTimetableSubscriptionRequest,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ConnectionMonitoringSubscriptionRequest",
+                    "type": ConnectionMonitoringSubscriptionRequest,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "GeneralMessageSubscriptionRequest",
+                    "type": GeneralMessageSubscriptionRequest,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "FacilityMonitoringSubscriptionRequest",
+                    "type": FacilityMonitoringSubscriptionRequest,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "SituationExchangeSubscriptionRequest",
+                    "type": SituationExchangeSubscriptionRequest,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ControlActionSubscriptionRequest",
+                    "type": ControlActionSubscriptionRequest,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+            "min_occurs": 1,
         },
     )

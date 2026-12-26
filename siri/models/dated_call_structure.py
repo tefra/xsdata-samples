@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from siri.models.aimed_arrival_time import AimedArrivalTime
 from siri.models.aimed_departure_time import AimedDepartureTime
@@ -53,15 +54,7 @@ class DatedCallStructure:
     :ivar order:
     :ivar stop_point_name: Name of SCHEDULED STOP POINT. (Unbounded
         since SIRI 2.0)
-    :ivar extra_call: Whether this DATED CALL is an addition to the
-        plan. Can only be used when both participants recognise the same
-        schedule version. If omitted, defaults to false: the journey is
-        not an addition.
-    :ivar cancellation: Whether this DATED CALL is a cancellation of a
-        previously announced call (or planned according to the long-term
-        timetable). Can only be used when both participants recognise
-        the same schedule version. If omitted, defaults to 'false': the
-        journey is not cancelled.
+    :ivar extra_call_or_cancellation:
     :ivar timing_point:
     :ivar boarding_stretch: Whether this is a Hail and Ride Stop.
         Default is 'false'.
@@ -131,22 +124,24 @@ class DatedCallStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    extra_call: bool | None = field(
+    extra_call_or_cancellation: (
+        DatedCallStructure.ExtraCall | DatedCallStructure.Cancellation | None
+    ) = field(
         default=None,
         metadata={
-            "name": "ExtraCall",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "empty_value": "false",
-        },
-    )
-    cancellation: bool | None = field(
-        default=None,
-        metadata={
-            "name": "Cancellation",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "empty_value": "false",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ExtraCall",
+                    "type": ForwardRef("DatedCallStructure.ExtraCall"),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Cancellation",
+                    "type": ForwardRef("DatedCallStructure.Cancellation"),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     timing_point: TimingPoint | None = field(
@@ -349,3 +344,11 @@ class DatedCallStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
+
+    @dataclass(kw_only=True)
+    class ExtraCall:
+        value: bool = field(default=False)
+
+    @dataclass(kw_only=True)
+    class Cancellation:
+        value: bool = field(default=False)

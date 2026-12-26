@@ -51,282 +51,184 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 class Siri:
     """
     SIRI Service Interface for Real-time Operation.
-
-    :ivar service_request:
-    :ivar subscription_request:
-    :ivar terminate_subscription_request:
-    :ivar data_ready_notification:
-    :ivar data_supply_request:
-    :ivar check_status_request:
-    :ivar heartbeat_notification:
-    :ivar capabilities_request:
-    :ivar stop_points_request:
-    :ivar lines_request:
-    :ivar service_features_request:
-    :ivar product_categories_request:
-    :ivar vehicle_features_request:
-    :ivar info_channel_request:
-    :ivar facility_request:
-    :ivar connection_links_request:
-    :ivar subscription_response:
-    :ivar terminate_subscription_response:
-    :ivar subscription_terminated_notification:
-    :ivar data_ready_acknowledgement:
-    :ivar service_delivery:
-    :ivar data_received_acknowledgement:
-    :ivar check_status_response:
-    :ivar capabilities_response: Responses with the capabilities of an
-        implementation. Answers a CapabilityRequest.
-    :ivar stop_points_delivery:
-    :ivar lines_delivery:
-    :ivar product_categories_delivery:
-    :ivar service_features_delivery:
-    :ivar vehicle_features_delivery:
-    :ivar info_channel_delivery:
-    :ivar facility_delivery:
-    :ivar connection_links_delivery:
-    :ivar extensions:
-    :ivar version:
     """
 
     class Meta:
         namespace = "http://www.siri.org.uk/siri"
 
-    service_request: ServiceRequest | None = field(
-        default=None,
-        metadata={
-            "name": "ServiceRequest",
-            "type": "Element",
-        },
-    )
-    subscription_request: SubscriptionRequest1 | None = field(
-        default=None,
-        metadata={
-            "name": "SubscriptionRequest",
-            "type": "Element",
-        },
-    )
-    terminate_subscription_request: TerminateSubscriptionRequest | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "TerminateSubscriptionRequest",
-                "type": "Element",
-            },
-        )
-    )
-    data_ready_notification: DataReadyNotification | None = field(
-        default=None,
-        metadata={
-            "name": "DataReadyNotification",
-            "type": "Element",
-        },
-    )
-    data_supply_request: DataSupplyRequest1 | None = field(
-        default=None,
-        metadata={
-            "name": "DataSupplyRequest",
-            "type": "Element",
-        },
-    )
-    check_status_request: CheckStatusRequest1 | None = field(
-        default=None,
-        metadata={
-            "name": "CheckStatusRequest",
-            "type": "Element",
-        },
-    )
-    heartbeat_notification: HeartbeatNotification | None = field(
-        default=None,
-        metadata={
-            "name": "HeartbeatNotification",
-            "type": "Element",
-        },
-    )
-    capabilities_request: CapabilitiesRequest | None = field(
-        default=None,
-        metadata={
-            "name": "CapabilitiesRequest",
-            "type": "Element",
-        },
-    )
-    stop_points_request: StopPointsRequest | None = field(
-        default=None,
-        metadata={
-            "name": "StopPointsRequest",
-            "type": "Element",
-        },
-    )
-    lines_request: LinesRequest | None = field(
-        default=None,
-        metadata={
-            "name": "LinesRequest",
-            "type": "Element",
-        },
-    )
-    service_features_request: ServiceFeaturesRequest | None = field(
-        default=None,
-        metadata={
-            "name": "ServiceFeaturesRequest",
-            "type": "Element",
-        },
-    )
-    product_categories_request: ProductCategoriesRequest | None = field(
-        default=None,
-        metadata={
-            "name": "ProductCategoriesRequest",
-            "type": "Element",
-        },
-    )
-    vehicle_features_request: VehicleFeaturesRequest | None = field(
-        default=None,
-        metadata={
-            "name": "VehicleFeaturesRequest",
-            "type": "Element",
-        },
-    )
-    info_channel_request: InfoChannelRequest | None = field(
-        default=None,
-        metadata={
-            "name": "InfoChannelRequest",
-            "type": "Element",
-        },
-    )
-    facility_request: FacilityRequest | None = field(
-        default=None,
-        metadata={
-            "name": "FacilityRequest",
-            "type": "Element",
-        },
-    )
-    connection_links_request: ConnectionLinksRequest | None = field(
-        default=None,
-        metadata={
-            "name": "ConnectionLinksRequest",
-            "type": "Element",
-        },
-    )
-    subscription_response: SubscriptionResponse | None = field(
-        default=None,
-        metadata={
-            "name": "SubscriptionResponse",
-            "type": "Element",
-        },
-    )
-    terminate_subscription_response: TerminateSubscriptionResponse | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "TerminateSubscriptionResponse",
-                "type": "Element",
-            },
-        )
-    )
-    subscription_terminated_notification: (
-        SubscriptionTerminatedNotification | None
+    choice: (
+        ServiceRequest
+        | SubscriptionRequest1
+        | TerminateSubscriptionRequest
+        | DataReadyNotification
+        | DataSupplyRequest1
+        | CheckStatusRequest1
+        | HeartbeatNotification
+        | CapabilitiesRequest
+        | StopPointsRequest
+        | LinesRequest
+        | ServiceFeaturesRequest
+        | ProductCategoriesRequest
+        | VehicleFeaturesRequest
+        | InfoChannelRequest
+        | FacilityRequest
+        | ConnectionLinksRequest
+        | SubscriptionResponse
+        | TerminateSubscriptionResponse
+        | SubscriptionTerminatedNotification
+        | DataReadyAcknowledgement
+        | ServiceDelivery
+        | DataReceivedAcknowledgement
+        | CheckStatusResponse
+        | CapabilitiesResponse
+        | StopPointsDelivery
+        | LinesDelivery
+        | ProductCategoriesDelivery
+        | ServiceFeaturesDelivery
+        | VehicleFeaturesDelivery
+        | InfoChannelDelivery
+        | FacilityDelivery
+        | ConnectionLinksDelivery
+        | Extensions1
+        | None
     ) = field(
         default=None,
         metadata={
-            "name": "SubscriptionTerminatedNotification",
-            "type": "Element",
-        },
-    )
-    data_ready_acknowledgement: DataReadyAcknowledgement | None = field(
-        default=None,
-        metadata={
-            "name": "DataReadyAcknowledgement",
-            "type": "Element",
-        },
-    )
-    service_delivery: ServiceDelivery | None = field(
-        default=None,
-        metadata={
-            "name": "ServiceDelivery",
-            "type": "Element",
-        },
-    )
-    data_received_acknowledgement: DataReceivedAcknowledgement | None = field(
-        default=None,
-        metadata={
-            "name": "DataReceivedAcknowledgement",
-            "type": "Element",
-        },
-    )
-    check_status_response: CheckStatusResponse | None = field(
-        default=None,
-        metadata={
-            "name": "CheckStatusResponse",
-            "type": "Element",
-        },
-    )
-    capabilities_response: CapabilitiesResponse | None = field(
-        default=None,
-        metadata={
-            "name": "CapabilitiesResponse",
-            "type": "Element",
-        },
-    )
-    stop_points_delivery: StopPointsDelivery | None = field(
-        default=None,
-        metadata={
-            "name": "StopPointsDelivery",
-            "type": "Element",
-        },
-    )
-    lines_delivery: LinesDelivery | None = field(
-        default=None,
-        metadata={
-            "name": "LinesDelivery",
-            "type": "Element",
-        },
-    )
-    product_categories_delivery: ProductCategoriesDelivery | None = field(
-        default=None,
-        metadata={
-            "name": "ProductCategoriesDelivery",
-            "type": "Element",
-        },
-    )
-    service_features_delivery: ServiceFeaturesDelivery | None = field(
-        default=None,
-        metadata={
-            "name": "ServiceFeaturesDelivery",
-            "type": "Element",
-        },
-    )
-    vehicle_features_delivery: VehicleFeaturesDelivery | None = field(
-        default=None,
-        metadata={
-            "name": "VehicleFeaturesDelivery",
-            "type": "Element",
-        },
-    )
-    info_channel_delivery: InfoChannelDelivery | None = field(
-        default=None,
-        metadata={
-            "name": "InfoChannelDelivery",
-            "type": "Element",
-        },
-    )
-    facility_delivery: FacilityDelivery | None = field(
-        default=None,
-        metadata={
-            "name": "FacilityDelivery",
-            "type": "Element",
-        },
-    )
-    connection_links_delivery: ConnectionLinksDelivery | None = field(
-        default=None,
-        metadata={
-            "name": "ConnectionLinksDelivery",
-            "type": "Element",
-        },
-    )
-    extensions: Extensions1 | None = field(
-        default=None,
-        metadata={
-            "name": "Extensions",
-            "type": "Element",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ServiceRequest",
+                    "type": ServiceRequest,
+                },
+                {
+                    "name": "SubscriptionRequest",
+                    "type": SubscriptionRequest1,
+                },
+                {
+                    "name": "TerminateSubscriptionRequest",
+                    "type": TerminateSubscriptionRequest,
+                },
+                {
+                    "name": "DataReadyNotification",
+                    "type": DataReadyNotification,
+                },
+                {
+                    "name": "DataSupplyRequest",
+                    "type": DataSupplyRequest1,
+                },
+                {
+                    "name": "CheckStatusRequest",
+                    "type": CheckStatusRequest1,
+                },
+                {
+                    "name": "HeartbeatNotification",
+                    "type": HeartbeatNotification,
+                },
+                {
+                    "name": "CapabilitiesRequest",
+                    "type": CapabilitiesRequest,
+                },
+                {
+                    "name": "StopPointsRequest",
+                    "type": StopPointsRequest,
+                },
+                {
+                    "name": "LinesRequest",
+                    "type": LinesRequest,
+                },
+                {
+                    "name": "ServiceFeaturesRequest",
+                    "type": ServiceFeaturesRequest,
+                },
+                {
+                    "name": "ProductCategoriesRequest",
+                    "type": ProductCategoriesRequest,
+                },
+                {
+                    "name": "VehicleFeaturesRequest",
+                    "type": VehicleFeaturesRequest,
+                },
+                {
+                    "name": "InfoChannelRequest",
+                    "type": InfoChannelRequest,
+                },
+                {
+                    "name": "FacilityRequest",
+                    "type": FacilityRequest,
+                },
+                {
+                    "name": "ConnectionLinksRequest",
+                    "type": ConnectionLinksRequest,
+                },
+                {
+                    "name": "SubscriptionResponse",
+                    "type": SubscriptionResponse,
+                },
+                {
+                    "name": "TerminateSubscriptionResponse",
+                    "type": TerminateSubscriptionResponse,
+                },
+                {
+                    "name": "SubscriptionTerminatedNotification",
+                    "type": SubscriptionTerminatedNotification,
+                },
+                {
+                    "name": "DataReadyAcknowledgement",
+                    "type": DataReadyAcknowledgement,
+                },
+                {
+                    "name": "ServiceDelivery",
+                    "type": ServiceDelivery,
+                },
+                {
+                    "name": "DataReceivedAcknowledgement",
+                    "type": DataReceivedAcknowledgement,
+                },
+                {
+                    "name": "CheckStatusResponse",
+                    "type": CheckStatusResponse,
+                },
+                {
+                    "name": "CapabilitiesResponse",
+                    "type": CapabilitiesResponse,
+                },
+                {
+                    "name": "StopPointsDelivery",
+                    "type": StopPointsDelivery,
+                },
+                {
+                    "name": "LinesDelivery",
+                    "type": LinesDelivery,
+                },
+                {
+                    "name": "ProductCategoriesDelivery",
+                    "type": ProductCategoriesDelivery,
+                },
+                {
+                    "name": "ServiceFeaturesDelivery",
+                    "type": ServiceFeaturesDelivery,
+                },
+                {
+                    "name": "VehicleFeaturesDelivery",
+                    "type": VehicleFeaturesDelivery,
+                },
+                {
+                    "name": "InfoChannelDelivery",
+                    "type": InfoChannelDelivery,
+                },
+                {
+                    "name": "FacilityDelivery",
+                    "type": FacilityDelivery,
+                },
+                {
+                    "name": "ConnectionLinksDelivery",
+                    "type": ConnectionLinksDelivery,
+                },
+                {
+                    "name": "Extensions",
+                    "type": Extensions1,
+                },
+            ),
         },
     )
     version: str = field(

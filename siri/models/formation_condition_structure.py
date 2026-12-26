@@ -25,17 +25,10 @@ class FormationConditionStructure:
     Type for FORMATION CONDITION. (since SIRI 2.1).
 
     :ivar compound_train_ref:
-    :ivar train_ref:
-    :ivar train_in_compound_train_ref:
-    :ivar train_element_ref:
-    :ivar train_component_ref:
+    :ivar train_ref_or_train_in_compound_train_ref:
+    :ivar train_element_ref_or_train_component_ref:
     :ivar entrance_to_vehicle_ref:
-    :ivar formation_status: Status of formation, e.g., whether it has
-        changed compared to the plan, certain VEHICLEs or features are
-        missing or extra VEHICLEs are added.
-    :ivar vehicle_in_formation_status: Status of a VEHICLE within
-        formation, e.g., whether a VEHICLE is open, booked or has
-        defective doors.
+    :ivar formation_status_or_vehicle_in_formation_status:
     :ivar situation_ref:
     :ivar recommended_action: Information on recommendations for
         passengers on how to deal with the formation change.
@@ -50,36 +43,44 @@ class FormationConditionStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    train_ref: TrainRef | None = field(
+    train_ref_or_train_in_compound_train_ref: (
+        TrainRef | TrainInCompoundTrainRef | None
+    ) = field(
         default=None,
         metadata={
-            "name": "TrainRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "TrainRef",
+                    "type": TrainRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "TrainInCompoundTrainRef",
+                    "type": TrainInCompoundTrainRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
-    train_in_compound_train_ref: TrainInCompoundTrainRef | None = field(
+    train_element_ref_or_train_component_ref: (
+        TrainElementRef | TrainComponentRef | None
+    ) = field(
         default=None,
         metadata={
-            "name": "TrainInCompoundTrainRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    train_element_ref: TrainElementRef | None = field(
-        default=None,
-        metadata={
-            "name": "TrainElementRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    train_component_ref: TrainComponentRef | None = field(
-        default=None,
-        metadata={
-            "name": "TrainComponentRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "TrainElementRef",
+                    "type": TrainElementRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "TrainComponentRef",
+                    "type": TrainComponentRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     entrance_to_vehicle_ref: EntranceToVehicleRef | None = field(
@@ -90,23 +91,24 @@ class FormationConditionStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    formation_status: FormationStatusStructure | None = field(
-        default=None,
+    formation_status_or_vehicle_in_formation_status: (
+        FormationStatusStructure | VehicleInFormationStatusStructure
+    ) = field(
         metadata={
-            "name": "FormationStatus",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    vehicle_in_formation_status: VehicleInFormationStatusStructure | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "VehicleInFormationStatus",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "FormationStatus",
+                    "type": FormationStatusStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "VehicleInFormationStatus",
+                    "type": VehicleInFormationStatusStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )
     situation_ref: SituationRef | None = field(
         default=None,
