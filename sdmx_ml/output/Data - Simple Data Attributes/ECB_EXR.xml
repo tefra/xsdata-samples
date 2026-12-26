@@ -6,7 +6,7 @@
     <ns0:Prepared>2021-03-08T22:05:13Z</ns0:Prepared>
     <ns0:Sender id="Unknown"/>
     <ns0:Receiver id="ANONYMOUS"/>
-    <ns0:Structure structureID="ECB_EXR_1_0" namespace="urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0):ObsLevelDim:TIME_PERIOD" dimensionAtObservation="TIME_PERIOD">
+    <ns0:Structure structureID="ECB_EXR_1_0" namespace="urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0):ObsLevelDim:TIME_PERIOD" dimensionAtObservation="TIME_PERIOD" explicitMeasures="false">
       <ns1:StructureUsage xmlns:ns1="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0)</ns1:StructureUsage>
     </ns0:Structure>
     <ns0:DataSetAction>Information</ns0:DataSetAction>

@@ -9,10 +9,10 @@
   </ns0:Header>
   <ns0:Structures>
     <ns1:DataStructures xmlns:ns1="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure">
-      <ns1:DataStructure id="ECB_EXR" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=ECB:ECB_EXR(1.0)" version="1.0" agencyID="ECB">
-        <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">Exchange Rates</ns2:Name>
+      <ns1:DataStructure id="ECB_EXR" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=ECB:ECB_EXR(1.0)" version="1.0" agencyID="ECB" isPartialLanguage="false" isExternalReference="false" evolvingStructure="false">
+        <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="en">Exchange Rates</ns2:Name>
         <ns1:DataStructureComponents>
-          <ns1:DimensionList urn="urn:sdmx:org.sdmx.infomodel.datastructure.DimensionDescriptor=ECB:ECB_EXR(1.0).DimensionDescriptor">
+          <ns1:DimensionList id="DimensionDescriptor" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DimensionDescriptor=ECB:ECB_EXR(1.0).DimensionDescriptor">
             <ns1:Dimension id="FREQ" urn="urn:sdmx:org.sdmx.infomodel.datastructure.Dimension=ECB:ECB_EXR(1.0).FREQ" position="1">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).FREQ</ns1:ConceptIdentity>
               <ns1:LocalRepresentation>
@@ -43,10 +43,10 @@
                 <ns1:Enumeration>urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_EXR_SUFFIX(1.0)</ns1:Enumeration>
               </ns1:LocalRepresentation>
             </ns1:Dimension>
-            <ns1:TimeDimension urn="urn:sdmx:org.sdmx.infomodel.datastructure.TimeDimension=ECB:ECB_EXR(1.0).TIME_PERIOD">
+            <ns1:TimeDimension id="TIME_PERIOD" urn="urn:sdmx:org.sdmx.infomodel.datastructure.TimeDimension=ECB:ECB_EXR(1.0).TIME_PERIOD">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).TIME_PERIOD</ns1:ConceptIdentity>
               <ns1:LocalRepresentation>
-                <ns1:TextFormat/>
+                <ns1:TextFormat textType="ObservationalTimePeriod"/>
               </ns1:LocalRepresentation>
             </ns1:TimeDimension>
           </ns1:DimensionList>
@@ -64,295 +64,295 @@
               <ns1:DimensionReference>EXR_SUFFIX</ns1:DimensionReference>
             </ns1:GroupDimension>
           </ns1:Group>
-          <ns1:AttributeList urn="urn:sdmx:org.sdmx.infomodel.datastructure.AttributeDescriptor=ECB:ECB_EXR(1.0).AttributeDescriptor">
+          <ns1:AttributeList id="AttributeDescriptor" urn="urn:sdmx:org.sdmx.infomodel.datastructure.AttributeDescriptor=ECB:ECB_EXR(1.0).AttributeDescriptor">
             <ns1:Attribute id="TIME_FORMAT" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).TIME_FORMAT" usage="mandatory">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).TIME_FORMAT</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation>
-                <ns1:TextFormat minLength="3" maxLength="3"/>
+              <ns1:LocalRepresentation minOccurs="1" maxOccurs="1">
+                <ns1:TextFormat textType="String" minLength="3" maxLength="3" isMultiLingual="false"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>FREQ</ns1:Dimension>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">FREQ</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
             <ns1:Attribute id="OBS_STATUS" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).OBS_STATUS" usage="mandatory">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).OBS_STATUS</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation>
+              <ns1:LocalRepresentation minOccurs="1" maxOccurs="1">
                 <ns1:Enumeration>urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_OBS_STATUS(1.0)</ns1:Enumeration>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
                 <ns1:Observation/>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="OBS_CONF" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).OBS_CONF">
+            <ns1:Attribute id="OBS_CONF" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).OBS_CONF" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).OBS_CONF</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
                 <ns1:Enumeration>urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_OBS_CONF(1.0)</ns1:Enumeration>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
                 <ns1:Observation/>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="OBS_PRE_BREAK" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).OBS_PRE_BREAK">
+            <ns1:Attribute id="OBS_PRE_BREAK" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).OBS_PRE_BREAK" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).OBS_PRE_BREAK</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
-                <ns1:TextFormat maxLength="15"/>
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+                <ns1:TextFormat textType="String" maxLength="15" isMultiLingual="false"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
                 <ns1:Observation/>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="OBS_COM" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).OBS_COM">
+            <ns1:Attribute id="OBS_COM" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).OBS_COM" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).OBS_COM</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
-                <ns1:TextFormat maxLength="1050"/>
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+                <ns1:TextFormat textType="String" maxLength="1050" isMultiLingual="false"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
                 <ns1:Observation/>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="BREAKS" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).BREAKS">
+            <ns1:Attribute id="BREAKS" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).BREAKS" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).BREAKS</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
-                <ns1:TextFormat maxLength="350"/>
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+                <ns1:TextFormat textType="String" maxLength="350" isMultiLingual="false"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>FREQ</ns1:Dimension>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">FREQ</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
             <ns1:Attribute id="COLLECTION" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).COLLECTION" usage="mandatory">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).COLLECTION</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation>
+              <ns1:LocalRepresentation minOccurs="1" maxOccurs="1">
                 <ns1:Enumeration>urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_COLLECTION(1.0)</ns1:Enumeration>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>FREQ</ns1:Dimension>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">FREQ</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="COMPILING_ORG" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).COMPILING_ORG">
+            <ns1:Attribute id="COMPILING_ORG" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).COMPILING_ORG" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).COMPILING_ORG</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
                 <ns1:Enumeration>urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_ORGANISATION(1.0)</ns1:Enumeration>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>FREQ</ns1:Dimension>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">FREQ</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="DISS_ORG" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).DISS_ORG">
+            <ns1:Attribute id="DISS_ORG" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).DISS_ORG" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).DISS_ORG</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
                 <ns1:Enumeration>urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_ORGANISATION(1.0)</ns1:Enumeration>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>FREQ</ns1:Dimension>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">FREQ</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="DOM_SER_IDS" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).DOM_SER_IDS">
+            <ns1:Attribute id="DOM_SER_IDS" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).DOM_SER_IDS" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).DOM_SER_IDS</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
-                <ns1:TextFormat maxLength="70"/>
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+                <ns1:TextFormat textType="String" maxLength="70" isMultiLingual="false"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>FREQ</ns1:Dimension>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">FREQ</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="PUBL_ECB" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).PUBL_ECB">
+            <ns1:Attribute id="PUBL_ECB" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).PUBL_ECB" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).PUBL_ECB</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
-                <ns1:TextFormat maxLength="1050"/>
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+                <ns1:TextFormat textType="String" maxLength="1050" isMultiLingual="false"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>FREQ</ns1:Dimension>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">FREQ</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="PUBL_MU" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).PUBL_MU">
+            <ns1:Attribute id="PUBL_MU" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).PUBL_MU" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).PUBL_MU</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
-                <ns1:TextFormat maxLength="1050"/>
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+                <ns1:TextFormat textType="String" maxLength="1050" isMultiLingual="false"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>FREQ</ns1:Dimension>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">FREQ</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="PUBL_PUBLIC" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).PUBL_PUBLIC">
+            <ns1:Attribute id="PUBL_PUBLIC" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).PUBL_PUBLIC" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).PUBL_PUBLIC</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
-                <ns1:TextFormat maxLength="1050"/>
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+                <ns1:TextFormat textType="String" maxLength="1050" isMultiLingual="false"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>FREQ</ns1:Dimension>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">FREQ</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="UNIT_INDEX_BASE" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).UNIT_INDEX_BASE">
+            <ns1:Attribute id="UNIT_INDEX_BASE" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).UNIT_INDEX_BASE" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).UNIT_INDEX_BASE</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
-                <ns1:TextFormat maxLength="35"/>
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+                <ns1:TextFormat textType="String" maxLength="35" isMultiLingual="false"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>FREQ</ns1:Dimension>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">FREQ</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="COMPILATION" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).COMPILATION">
+            <ns1:Attribute id="COMPILATION" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).COMPILATION" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).COMPILATION</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
-                <ns1:TextFormat maxLength="1050"/>
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+                <ns1:TextFormat textType="String" maxLength="1050" isMultiLingual="false"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="COVERAGE" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).COVERAGE">
+            <ns1:Attribute id="COVERAGE" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).COVERAGE" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).COVERAGE</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
-                <ns1:TextFormat maxLength="350"/>
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+                <ns1:TextFormat textType="String" maxLength="350" isMultiLingual="false"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
             <ns1:Attribute id="DECIMALS" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).DECIMALS" usage="mandatory">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).DECIMALS</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation>
+              <ns1:LocalRepresentation minOccurs="1" maxOccurs="1">
                 <ns1:Enumeration>urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_DECIMALS(1.0)</ns1:Enumeration>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="NAT_TITLE" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).NAT_TITLE">
+            <ns1:Attribute id="NAT_TITLE" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).NAT_TITLE" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).NAT_TITLE</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation>
-                <ns1:TextFormat maxLength="350"/>
+              <ns1:LocalRepresentation minOccurs="1" maxOccurs="1">
+                <ns1:TextFormat textType="String" maxLength="350" isMultiLingual="false"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="SOURCE_AGENCY" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).SOURCE_AGENCY">
+            <ns1:Attribute id="SOURCE_AGENCY" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).SOURCE_AGENCY" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).SOURCE_AGENCY</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation>
+              <ns1:LocalRepresentation minOccurs="1" maxOccurs="1">
                 <ns1:Enumeration>urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_ORGANISATION(1.0)</ns1:Enumeration>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="SOURCE_PUB" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).SOURCE_PUB">
+            <ns1:Attribute id="SOURCE_PUB" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).SOURCE_PUB" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).SOURCE_PUB</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
-                <ns1:TextFormat maxLength="350"/>
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+                <ns1:TextFormat textType="String" maxLength="350" isMultiLingual="false"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
-            <ns1:Attribute id="TITLE" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).TITLE">
+            <ns1:Attribute id="TITLE" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).TITLE" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).TITLE</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
-                <ns1:TextFormat maxLength="200" isMultiLingual="true"/>
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+                <ns1:TextFormat textType="String" maxLength="200" isMultiLingual="true"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
             <ns1:Attribute id="TITLE_COMPL" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).TITLE_COMPL" usage="mandatory">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).TITLE_COMPL</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation>
-                <ns1:TextFormat maxLength="1050"/>
+              <ns1:LocalRepresentation minOccurs="1" maxOccurs="1">
+                <ns1:TextFormat textType="String" maxLength="1050" isMultiLingual="false"/>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
             <ns1:Attribute id="UNIT" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).UNIT" usage="mandatory">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).UNIT</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation>
+              <ns1:LocalRepresentation minOccurs="1" maxOccurs="1">
                 <ns1:Enumeration>urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_UNIT(1.0)</ns1:Enumeration>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
             <ns1:Attribute id="UNIT_MULT" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).UNIT_MULT" usage="mandatory">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).UNIT_MULT</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation>
+              <ns1:LocalRepresentation minOccurs="1" maxOccurs="1">
                 <ns1:Enumeration>urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_UNIT_MULT(1.0)</ns1:Enumeration>
               </ns1:LocalRepresentation>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>CURRENCY</ns1:Dimension>
-                <ns1:Dimension>CURRENCY_DENOM</ns1:Dimension>
-                <ns1:Dimension>EXR_TYPE</ns1:Dimension>
-                <ns1:Dimension>EXR_SUFFIX</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY</ns1:Dimension>
+                <ns1:Dimension optional="false">CURRENCY_DENOM</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_TYPE</ns1:Dimension>
+                <ns1:Dimension optional="false">EXR_SUFFIX</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
           </ns1:AttributeList>
-          <ns1:MeasureList urn="urn:sdmx:org.sdmx.infomodel.datastructure.MeasureDescriptor=ECB:ECB_EXR(1.0).MeasureDescriptor">
+          <ns1:MeasureList id="MeasureDescriptor" urn="urn:sdmx:org.sdmx.infomodel.datastructure.MeasureDescriptor=ECB:ECB_EXR(1.0).MeasureDescriptor">
             <ns1:Measure id="OBS_VALUE" urn="urn:sdmx:org.sdmx.infomodel.datastructure.Measure=ECB:ECB_EXR(1.0).OBS_VALUE" usage="mandatory">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).OBS_VALUE</ns1:ConceptIdentity>
             </ns1:Measure>

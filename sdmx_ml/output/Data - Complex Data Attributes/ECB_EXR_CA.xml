@@ -6,7 +6,7 @@
     <ns0:Prepared>2021-03-08T22:05:13Z</ns0:Prepared>
     <ns0:Sender id="Unknown"/>
     <ns0:Receiver id="ANONYMOUS"/>
-    <ns0:Structure structureID="ECB_EXR_COMPLEX_ATTRIBUTES_1_0" namespace="urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0):ObsLevelDim:TIME_PERIOD" dimensionAtObservation="TIME_PERIOD">
+    <ns0:Structure structureID="ECB_EXR_COMPLEX_ATTRIBUTES_1_0" namespace="urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0):ObsLevelDim:TIME_PERIOD" dimensionAtObservation="TIME_PERIOD" explicitMeasures="false">
       <ns1:StructureUsage xmlns:ns1="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0)</ns1:StructureUsage>
     </ns0:Structure>
     <ns0:DataSetAction>Information</ns0:DataSetAction>
@@ -18,11 +18,11 @@
     <Series FREQ="A" CURRENCY="CAD" CURRENCY_DENOM="EUR" EXR_TYPE="SP00" EXR_SUFFIX="A" TIME_FORMAT="P1Y" COLLECTION="A" DECIMALS="4" TITLE_COMPL="ECB reference exchange rate, Canadian dollar/Euro, 2:15 pm (C.E.T.)" UNIT="CAD" UNIT_MULT="0">
       <Comp id="TITLE">
         <Value>
-          <ns2:Text xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">Some English Text</ns2:Text>
+          <ns2:Text xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="en">Some English Text</ns2:Text>
           <ns2:Text xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="fr">Quelques textes en anglais</ns2:Text>
         </Value>
         <Value>
-          <ns2:Text xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">Additional English Text where lang defaults to en</ns2:Text>
+          <ns2:Text xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="en">Additional English Text where lang defaults to en</ns2:Text>
           <ns2:Text xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="fr">Texte anglais supplémentaire</ns2:Text>
         </Value>
       </Comp>

@@ -9,9 +9,9 @@
   </ns0:Header>
   <ns0:Structures>
     <ns1:Dataflows xmlns:ns1="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure">
-      <ns1:Dataflow id="EXR" urn="urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0)" version="1.0" agencyID="ECB">
-        <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">ECB Exchange Rates</ns2:Name>
-        <ns2:Description xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">ECB Exchange Rates - example of a 'non-country-specific' data source</ns2:Description>
+      <ns1:Dataflow id="EXR" urn="urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0)" version="1.0" agencyID="ECB" isPartialLanguage="false" isExternalReference="false">
+        <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="en">ECB Exchange Rates</ns2:Name>
+        <ns2:Description xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="en">ECB Exchange Rates - example of a 'non-country-specific' data source</ns2:Description>
         <ns1:Structure>urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=ECB:EXR(1.0)</ns1:Structure>
       </ns1:Dataflow>
     </ns1:Dataflows>

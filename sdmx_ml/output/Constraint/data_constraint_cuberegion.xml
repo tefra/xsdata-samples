@@ -9,160 +9,160 @@
   </ns0:Header>
   <ns0:Structures>
     <ns1:DataConstraints xmlns:ns1="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure">
-      <ns1:DataConstraint id="EXR_CONSTRAINTS" urn="urn:sdmx:org.sdmx.infomodel.registry.DataConstraint=ECB:EXR_CONSTRAINTS(1.0)" version="1.0" agencyID="ECB">
-        <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">Allowed data constraints for the EXR dataflow.</ns2:Name>
+      <ns1:DataConstraint id="EXR_CONSTRAINTS" urn="urn:sdmx:org.sdmx.infomodel.registry.DataConstraint=ECB:EXR_CONSTRAINTS(1.0)" version="1.0" agencyID="ECB" isPartialLanguage="false" isExternalReference="false">
+        <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="en">Allowed data constraints for the EXR dataflow.</ns2:Name>
         <ns1:ConstraintAttachment>
           <ns1:Dataflow>urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0)</ns1:Dataflow>
         </ns1:ConstraintAttachment>
-        <ns1:CubeRegion>
-          <ns1:KeyValue id="CURRENCY_DENOM">
-            <ns1:Value validFrom="2008">ATS</ns1:Value>
-            <ns1:Value validFrom="2008" validTo="2009">CHF</ns1:Value>
-            <ns1:Value>HRK</ns1:Value>
-            <ns1:Value>ITL</ns1:Value>
-            <ns1:Value>MXN</ns1:Value>
-            <ns1:Value>LVL</ns1:Value>
-            <ns1:Value>MTL</ns1:Value>
-            <ns1:Value>CLP</ns1:Value>
-            <ns1:Value>ZAR</ns1:Value>
-            <ns1:Value>AUD</ns1:Value>
-            <ns1:Value>ILS</ns1:Value>
-            <ns1:Value>IDR</ns1:Value>
-            <ns1:Value>TRY</ns1:Value>
-            <ns1:Value>CYP</ns1:Value>
-            <ns1:Value>HKD</ns1:Value>
-            <ns1:Value>AED</ns1:Value>
-            <ns1:Value>TWD</ns1:Value>
-            <ns1:Value>EUR</ns1:Value>
-            <ns1:Value>DKK</ns1:Value>
-            <ns1:Value>CAD</ns1:Value>
-            <ns1:Value>MYR</ns1:Value>
-            <ns1:Value>BGN</ns1:Value>
-            <ns1:Value>EEK</ns1:Value>
-            <ns1:Value>NOK</ns1:Value>
-            <ns1:Value>RON</ns1:Value>
-            <ns1:Value>MAD</ns1:Value>
-            <ns1:Value>IEP</ns1:Value>
-            <ns1:Value>CZK</ns1:Value>
-            <ns1:Value>GRD</ns1:Value>
-            <ns1:Value>SEK</ns1:Value>
-            <ns1:Value>UAH</ns1:Value>
-            <ns1:Value>SIT</ns1:Value>
-            <ns1:Value>PTE</ns1:Value>
-            <ns1:Value>ARS</ns1:Value>
-            <ns1:Value>LTL</ns1:Value>
-            <ns1:Value>SAR</ns1:Value>
-            <ns1:Value>NLG</ns1:Value>
-            <ns1:Value>INR</ns1:Value>
-            <ns1:Value>CNY</ns1:Value>
-            <ns1:Value>THB</ns1:Value>
-            <ns1:Value>KRW</ns1:Value>
-            <ns1:Value>JPY</ns1:Value>
-            <ns1:Value>PLN</ns1:Value>
-            <ns1:Value>GBP</ns1:Value>
-            <ns1:Value>HUF</ns1:Value>
-            <ns1:Value>PHP</ns1:Value>
-            <ns1:Value>LUF</ns1:Value>
-            <ns1:Value>RUB</ns1:Value>
-            <ns1:Value>ISK</ns1:Value>
-            <ns1:Value>BEF</ns1:Value>
-            <ns1:Value>ESP</ns1:Value>
-            <ns1:Value>COP</ns1:Value>
-            <ns1:Value>USD</ns1:Value>
-            <ns1:Value>FIM</ns1:Value>
-            <ns1:Value>DEM</ns1:Value>
-            <ns1:Value>DZD</ns1:Value>
-            <ns1:Value>SGD</ns1:Value>
-            <ns1:Value>SKK</ns1:Value>
-            <ns1:Value>PEN</ns1:Value>
-            <ns1:Value>NZD</ns1:Value>
-            <ns1:Value>FRF</ns1:Value>
-            <ns1:Value>BRL</ns1:Value>
+        <ns1:CubeRegion include="true">
+          <ns1:KeyValue id="CURRENCY_DENOM" include="true">
+            <ns1:Value cascadeValues="false" validFrom="2008">ATS</ns1:Value>
+            <ns1:Value cascadeValues="false" validFrom="2008" validTo="2009">CHF</ns1:Value>
+            <ns1:Value cascadeValues="false">HRK</ns1:Value>
+            <ns1:Value cascadeValues="false">ITL</ns1:Value>
+            <ns1:Value cascadeValues="false">MXN</ns1:Value>
+            <ns1:Value cascadeValues="false">LVL</ns1:Value>
+            <ns1:Value cascadeValues="false">MTL</ns1:Value>
+            <ns1:Value cascadeValues="false">CLP</ns1:Value>
+            <ns1:Value cascadeValues="false">ZAR</ns1:Value>
+            <ns1:Value cascadeValues="false">AUD</ns1:Value>
+            <ns1:Value cascadeValues="false">ILS</ns1:Value>
+            <ns1:Value cascadeValues="false">IDR</ns1:Value>
+            <ns1:Value cascadeValues="false">TRY</ns1:Value>
+            <ns1:Value cascadeValues="false">CYP</ns1:Value>
+            <ns1:Value cascadeValues="false">HKD</ns1:Value>
+            <ns1:Value cascadeValues="false">AED</ns1:Value>
+            <ns1:Value cascadeValues="false">TWD</ns1:Value>
+            <ns1:Value cascadeValues="false">EUR</ns1:Value>
+            <ns1:Value cascadeValues="false">DKK</ns1:Value>
+            <ns1:Value cascadeValues="false">CAD</ns1:Value>
+            <ns1:Value cascadeValues="false">MYR</ns1:Value>
+            <ns1:Value cascadeValues="false">BGN</ns1:Value>
+            <ns1:Value cascadeValues="false">EEK</ns1:Value>
+            <ns1:Value cascadeValues="false">NOK</ns1:Value>
+            <ns1:Value cascadeValues="false">RON</ns1:Value>
+            <ns1:Value cascadeValues="false">MAD</ns1:Value>
+            <ns1:Value cascadeValues="false">IEP</ns1:Value>
+            <ns1:Value cascadeValues="false">CZK</ns1:Value>
+            <ns1:Value cascadeValues="false">GRD</ns1:Value>
+            <ns1:Value cascadeValues="false">SEK</ns1:Value>
+            <ns1:Value cascadeValues="false">UAH</ns1:Value>
+            <ns1:Value cascadeValues="false">SIT</ns1:Value>
+            <ns1:Value cascadeValues="false">PTE</ns1:Value>
+            <ns1:Value cascadeValues="false">ARS</ns1:Value>
+            <ns1:Value cascadeValues="false">LTL</ns1:Value>
+            <ns1:Value cascadeValues="false">SAR</ns1:Value>
+            <ns1:Value cascadeValues="false">NLG</ns1:Value>
+            <ns1:Value cascadeValues="false">INR</ns1:Value>
+            <ns1:Value cascadeValues="false">CNY</ns1:Value>
+            <ns1:Value cascadeValues="false">THB</ns1:Value>
+            <ns1:Value cascadeValues="false">KRW</ns1:Value>
+            <ns1:Value cascadeValues="false">JPY</ns1:Value>
+            <ns1:Value cascadeValues="false">PLN</ns1:Value>
+            <ns1:Value cascadeValues="false">GBP</ns1:Value>
+            <ns1:Value cascadeValues="false">HUF</ns1:Value>
+            <ns1:Value cascadeValues="false">PHP</ns1:Value>
+            <ns1:Value cascadeValues="false">LUF</ns1:Value>
+            <ns1:Value cascadeValues="false">RUB</ns1:Value>
+            <ns1:Value cascadeValues="false">ISK</ns1:Value>
+            <ns1:Value cascadeValues="false">BEF</ns1:Value>
+            <ns1:Value cascadeValues="false">ESP</ns1:Value>
+            <ns1:Value cascadeValues="false">COP</ns1:Value>
+            <ns1:Value cascadeValues="false">USD</ns1:Value>
+            <ns1:Value cascadeValues="false">FIM</ns1:Value>
+            <ns1:Value cascadeValues="false">DEM</ns1:Value>
+            <ns1:Value cascadeValues="false">DZD</ns1:Value>
+            <ns1:Value cascadeValues="false">SGD</ns1:Value>
+            <ns1:Value cascadeValues="false">SKK</ns1:Value>
+            <ns1:Value cascadeValues="false">PEN</ns1:Value>
+            <ns1:Value cascadeValues="false">NZD</ns1:Value>
+            <ns1:Value cascadeValues="false">FRF</ns1:Value>
+            <ns1:Value cascadeValues="false">BRL</ns1:Value>
           </ns1:KeyValue>
-          <ns1:KeyValue id="EXR_TYPE">
-            <ns1:Value>NRP0</ns1:Value>
-            <ns1:Value>NN00</ns1:Value>
-            <ns1:Value>NRD0</ns1:Value>
-            <ns1:Value>NRU1</ns1:Value>
-            <ns1:Value>NRC0</ns1:Value>
-            <ns1:Value>ERU0</ns1:Value>
-            <ns1:Value>EN00</ns1:Value>
-            <ns1:Value>ERD0</ns1:Value>
-            <ns1:Value>ERU1</ns1:Value>
-            <ns1:Value>ERC0</ns1:Value>
-            <ns1:Value>SP00</ns1:Value>
-            <ns1:Value>ERP0</ns1:Value>
+          <ns1:KeyValue id="EXR_TYPE" include="true">
+            <ns1:Value cascadeValues="false">NRP0</ns1:Value>
+            <ns1:Value cascadeValues="false">NN00</ns1:Value>
+            <ns1:Value cascadeValues="false">NRD0</ns1:Value>
+            <ns1:Value cascadeValues="false">NRU1</ns1:Value>
+            <ns1:Value cascadeValues="false">NRC0</ns1:Value>
+            <ns1:Value cascadeValues="false">ERU0</ns1:Value>
+            <ns1:Value cascadeValues="false">EN00</ns1:Value>
+            <ns1:Value cascadeValues="false">ERD0</ns1:Value>
+            <ns1:Value cascadeValues="false">ERU1</ns1:Value>
+            <ns1:Value cascadeValues="false">ERC0</ns1:Value>
+            <ns1:Value cascadeValues="false">SP00</ns1:Value>
+            <ns1:Value cascadeValues="false">ERP0</ns1:Value>
           </ns1:KeyValue>
-          <ns1:KeyValue id="EXR_SUFFIX">
-            <ns1:Value>P</ns1:Value>
-            <ns1:Value>A</ns1:Value>
-            <ns1:Value>R</ns1:Value>
-            <ns1:Value>S</ns1:Value>
-            <ns1:Value>T</ns1:Value>
-            <ns1:Value>E</ns1:Value>
+          <ns1:KeyValue id="EXR_SUFFIX" include="true">
+            <ns1:Value cascadeValues="false">P</ns1:Value>
+            <ns1:Value cascadeValues="false">A</ns1:Value>
+            <ns1:Value cascadeValues="false">R</ns1:Value>
+            <ns1:Value cascadeValues="false">S</ns1:Value>
+            <ns1:Value cascadeValues="false">T</ns1:Value>
+            <ns1:Value cascadeValues="false">E</ns1:Value>
           </ns1:KeyValue>
-          <ns1:KeyValue id="FREQ">
-            <ns1:Value>A</ns1:Value>
-            <ns1:Value>Q</ns1:Value>
-            <ns1:Value>D</ns1:Value>
-            <ns1:Value>H</ns1:Value>
-            <ns1:Value>M</ns1:Value>
+          <ns1:KeyValue id="FREQ" include="true">
+            <ns1:Value cascadeValues="false">A</ns1:Value>
+            <ns1:Value cascadeValues="false">Q</ns1:Value>
+            <ns1:Value cascadeValues="false">D</ns1:Value>
+            <ns1:Value cascadeValues="false">H</ns1:Value>
+            <ns1:Value cascadeValues="false">M</ns1:Value>
           </ns1:KeyValue>
-          <ns1:KeyValue id="CURRENCY">
-            <ns1:Value>CHF</ns1:Value>
-            <ns1:Value>HRK</ns1:Value>
-            <ns1:Value>MXN</ns1:Value>
-            <ns1:Value>LVL</ns1:Value>
-            <ns1:Value>MTL</ns1:Value>
-            <ns1:Value>E02</ns1:Value>
-            <ns1:Value>E01</ns1:Value>
-            <ns1:Value>E03</ns1:Value>
-            <ns1:Value>ZAR</ns1:Value>
-            <ns1:Value>AUD</ns1:Value>
-            <ns1:Value>ILS</ns1:Value>
-            <ns1:Value>IDR</ns1:Value>
-            <ns1:Value>TRY</ns1:Value>
-            <ns1:Value>CYP</ns1:Value>
-            <ns1:Value>HKD</ns1:Value>
-            <ns1:Value>TWD</ns1:Value>
-            <ns1:Value>DKK</ns1:Value>
-            <ns1:Value>CAD</ns1:Value>
-            <ns1:Value>MYR</ns1:Value>
-            <ns1:Value>BGN</ns1:Value>
-            <ns1:Value>EEK</ns1:Value>
-            <ns1:Value>NOK</ns1:Value>
-            <ns1:Value>H37</ns1:Value>
-            <ns1:Value>RON</ns1:Value>
-            <ns1:Value>MAD</ns1:Value>
-            <ns1:Value>CZK</ns1:Value>
-            <ns1:Value>GRD</ns1:Value>
-            <ns1:Value>SEK</ns1:Value>
-            <ns1:Value>SIT</ns1:Value>
-            <ns1:Value>ARS</ns1:Value>
-            <ns1:Value>LTL</ns1:Value>
-            <ns1:Value>H42</ns1:Value>
-            <ns1:Value>H01</ns1:Value>
-            <ns1:Value>H00</ns1:Value>
-            <ns1:Value>H03</ns1:Value>
-            <ns1:Value>H02</ns1:Value>
-            <ns1:Value>INR</ns1:Value>
-            <ns1:Value>CNY</ns1:Value>
-            <ns1:Value>THB</ns1:Value>
-            <ns1:Value>KRW</ns1:Value>
-            <ns1:Value>JPY</ns1:Value>
-            <ns1:Value>PLN</ns1:Value>
-            <ns1:Value>GBP</ns1:Value>
-            <ns1:Value>HUF</ns1:Value>
-            <ns1:Value>PHP</ns1:Value>
-            <ns1:Value>RUB</ns1:Value>
-            <ns1:Value>ISK</ns1:Value>
-            <ns1:Value>USD</ns1:Value>
-            <ns1:Value>DZD</ns1:Value>
-            <ns1:Value>EGP</ns1:Value>
-            <ns1:Value>SGD</ns1:Value>
-            <ns1:Value>SKK</ns1:Value>
-            <ns1:Value>NZD</ns1:Value>
-            <ns1:Value>BRL</ns1:Value>
+          <ns1:KeyValue id="CURRENCY" include="true">
+            <ns1:Value cascadeValues="false">CHF</ns1:Value>
+            <ns1:Value cascadeValues="false">HRK</ns1:Value>
+            <ns1:Value cascadeValues="false">MXN</ns1:Value>
+            <ns1:Value cascadeValues="false">LVL</ns1:Value>
+            <ns1:Value cascadeValues="false">MTL</ns1:Value>
+            <ns1:Value cascadeValues="false">E02</ns1:Value>
+            <ns1:Value cascadeValues="false">E01</ns1:Value>
+            <ns1:Value cascadeValues="false">E03</ns1:Value>
+            <ns1:Value cascadeValues="false">ZAR</ns1:Value>
+            <ns1:Value cascadeValues="false">AUD</ns1:Value>
+            <ns1:Value cascadeValues="false">ILS</ns1:Value>
+            <ns1:Value cascadeValues="false">IDR</ns1:Value>
+            <ns1:Value cascadeValues="false">TRY</ns1:Value>
+            <ns1:Value cascadeValues="false">CYP</ns1:Value>
+            <ns1:Value cascadeValues="false">HKD</ns1:Value>
+            <ns1:Value cascadeValues="false">TWD</ns1:Value>
+            <ns1:Value cascadeValues="false">DKK</ns1:Value>
+            <ns1:Value cascadeValues="false">CAD</ns1:Value>
+            <ns1:Value cascadeValues="false">MYR</ns1:Value>
+            <ns1:Value cascadeValues="false">BGN</ns1:Value>
+            <ns1:Value cascadeValues="false">EEK</ns1:Value>
+            <ns1:Value cascadeValues="false">NOK</ns1:Value>
+            <ns1:Value cascadeValues="false">H37</ns1:Value>
+            <ns1:Value cascadeValues="false">RON</ns1:Value>
+            <ns1:Value cascadeValues="false">MAD</ns1:Value>
+            <ns1:Value cascadeValues="false">CZK</ns1:Value>
+            <ns1:Value cascadeValues="false">GRD</ns1:Value>
+            <ns1:Value cascadeValues="false">SEK</ns1:Value>
+            <ns1:Value cascadeValues="false">SIT</ns1:Value>
+            <ns1:Value cascadeValues="false">ARS</ns1:Value>
+            <ns1:Value cascadeValues="false">LTL</ns1:Value>
+            <ns1:Value cascadeValues="false">H42</ns1:Value>
+            <ns1:Value cascadeValues="false">H01</ns1:Value>
+            <ns1:Value cascadeValues="false">H00</ns1:Value>
+            <ns1:Value cascadeValues="false">H03</ns1:Value>
+            <ns1:Value cascadeValues="false">H02</ns1:Value>
+            <ns1:Value cascadeValues="false">INR</ns1:Value>
+            <ns1:Value cascadeValues="false">CNY</ns1:Value>
+            <ns1:Value cascadeValues="false">THB</ns1:Value>
+            <ns1:Value cascadeValues="false">KRW</ns1:Value>
+            <ns1:Value cascadeValues="false">JPY</ns1:Value>
+            <ns1:Value cascadeValues="false">PLN</ns1:Value>
+            <ns1:Value cascadeValues="false">GBP</ns1:Value>
+            <ns1:Value cascadeValues="false">HUF</ns1:Value>
+            <ns1:Value cascadeValues="false">PHP</ns1:Value>
+            <ns1:Value cascadeValues="false">RUB</ns1:Value>
+            <ns1:Value cascadeValues="false">ISK</ns1:Value>
+            <ns1:Value cascadeValues="false">USD</ns1:Value>
+            <ns1:Value cascadeValues="false">DZD</ns1:Value>
+            <ns1:Value cascadeValues="false">EGP</ns1:Value>
+            <ns1:Value cascadeValues="false">SGD</ns1:Value>
+            <ns1:Value cascadeValues="false">SKK</ns1:Value>
+            <ns1:Value cascadeValues="false">NZD</ns1:Value>
+            <ns1:Value cascadeValues="false">BRL</ns1:Value>
           </ns1:KeyValue>
         </ns1:CubeRegion>
       </ns1:DataConstraint>
