@@ -61,7 +61,6 @@ SUITES = {
     "tpdb": "tpdb/repo/xml/xtc.xsd",
     "ubl": "ubl/schemas/maindoc",
     "voko": "voko/dtd",
-    "xcbl": "xcbl/schemas",
 }
 
 
