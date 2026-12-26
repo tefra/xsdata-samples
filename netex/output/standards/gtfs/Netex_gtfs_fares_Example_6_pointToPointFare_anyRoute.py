@@ -329,9 +329,11 @@ obj = PublicationDelivery(
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
                                                             choice=[
-                                                                [
-                                                                    AllPublicTransportModesEnumeration.BUS,
-                                                                ],
+                                                                ValidityParametersRelStructure.VehicleModes(
+                                                                    value=[
+                                                                        AllPublicTransportModesEnumeration.BUS,
+                                                                    ]
+                                                                ),
                                                                 AuthorityRef(
                                                                     value='',
                                                                     ref='mygtfsxm:Authority:DTA'

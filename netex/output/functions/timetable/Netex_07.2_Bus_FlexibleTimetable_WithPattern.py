@@ -1723,10 +1723,12 @@ obj = PublicationDelivery(
                                                 ref='myfs'
                                             ),
                                             choice_1=[
-                                                [
-                                                    BookingMethodEnumeration.ONLINE,
-                                                    BookingMethodEnumeration.CALL_OFFICE,
-                                                ],
+                                                FlexibleServicePropertiesVersionStructure.BookingMethods(
+                                                    value=[
+                                                        BookingMethodEnumeration.ONLINE,
+                                                        BookingMethodEnumeration.CALL_OFFICE,
+                                                    ]
+                                                ),
                                                 BookingAccessEnumeration.PUBLIC,
                                                 XmlTime(16, 0, 0, 0, 0),
                                                 FlexibleServicePropertiesVersionStructure.MinimumBookingPeriod(
@@ -1965,10 +1967,12 @@ obj = PublicationDelivery(
                                                 ref='myfs'
                                             ),
                                             choice_1=[
-                                                [
-                                                    BookingMethodEnumeration.ONLINE,
-                                                    BookingMethodEnumeration.CALL_OFFICE,
-                                                ],
+                                                FlexibleServicePropertiesVersionStructure.BookingMethods(
+                                                    value=[
+                                                        BookingMethodEnumeration.ONLINE,
+                                                        BookingMethodEnumeration.CALL_OFFICE,
+                                                    ]
+                                                ),
                                                 BookingAccessEnumeration.PUBLIC,
                                                 XmlTime(16, 0, 0, 0, 0),
                                                 FlexibleServicePropertiesVersionStructure.MinimumBookingPeriod(

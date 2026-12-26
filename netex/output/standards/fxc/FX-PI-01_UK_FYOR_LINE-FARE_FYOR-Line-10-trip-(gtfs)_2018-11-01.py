@@ -9941,9 +9941,11 @@ obj = PublicationDelivery(
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
                                                             choice=[
-                                                                [
-                                                                    AllPublicTransportModesEnumeration.BUS,
-                                                                ],
+                                                                ValidityParametersRelStructure.VehicleModes(
+                                                                    value=[
+                                                                        AllPublicTransportModesEnumeration.BUS,
+                                                                    ]
+                                                                ),
                                                             ]
                                                         )
                                                     )

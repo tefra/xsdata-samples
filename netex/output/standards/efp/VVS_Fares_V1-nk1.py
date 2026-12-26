@@ -2909,9 +2909,11 @@ obj = PublicationDelivery(
                                                                     order=1,
                                                                     validity_parameters=ValidityParametersRelStructure(
                                                                         choice=[
-                                                                            [
-                                                                                AllModesEnumeration.RAIL,
-                                                                            ],
+                                                                            ValidityParametersRelStructure.TransportModes(
+                                                                                value=[
+                                                                                    AllModesEnumeration.RAIL,
+                                                                                ]
+                                                                            ),
                                                                             TransportSubmode(
                                                                                 choice=RailSubmode(
                                                                                     value=RailSubmodeEnumeration.REGIONAL_RAIL
@@ -2941,10 +2943,12 @@ obj = PublicationDelivery(
                                                                     order=2,
                                                                     validity_parameters=ValidityParametersRelStructure(
                                                                         choice=[
-                                                                            [
-                                                                                AllModesEnumeration.BUS,
-                                                                                AllModesEnumeration.METRO,
-                                                                            ],
+                                                                            ValidityParametersRelStructure.TransportModes(
+                                                                                value=[
+                                                                                    AllModesEnumeration.BUS,
+                                                                                    AllModesEnumeration.METRO,
+                                                                                ]
+                                                                            ),
                                                                             TransportSubmode(
                                                                                 choice=RailSubmode(
                                                                                     value=RailSubmodeEnumeration.LOCAL

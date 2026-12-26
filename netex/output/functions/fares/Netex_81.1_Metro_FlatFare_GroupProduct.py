@@ -218,9 +218,11 @@ obj = PublicationDelivery(
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.XOR,
                                                         validity_parameters=ValidityParametersRelStructure(
                                                             choice=[
-                                                                [
-                                                                    AllPublicTransportModesEnumeration.METRO,
-                                                                ],
+                                                                ValidityParametersRelStructure.VehicleModes(
+                                                                    value=[
+                                                                        AllPublicTransportModesEnumeration.METRO,
+                                                                    ]
+                                                                ),
                                                                 OperatorRef(
                                                                     value='',
                                                                     version='any',
