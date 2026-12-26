@@ -7,7 +7,10 @@ from sdmx_ml.models.concept_scheme_type import ConceptSchemeType
 from sdmx_ml.models.concept_schemes_type import ConceptSchemesType
 from sdmx_ml.models.constraint_attachment_type import ConstraintAttachmentType
 from sdmx_ml.models.contact_type_1 import ContactType1
+from sdmx_ml.models.cube_key_value_type import CubeKeyValueType
+from sdmx_ml.models.cube_region_key_type import CubeRegionKeyType
 from sdmx_ml.models.cube_region_type import CubeRegionType
+from sdmx_ml.models.data_constraint_attachment_type import DataConstraintAttachmentType
 from sdmx_ml.models.data_constraint_type import DataConstraintType
 from sdmx_ml.models.data_constraints_type import DataConstraintsType
 from sdmx_ml.models.data_structure_components import DataStructureComponents
@@ -22,12 +25,10 @@ from sdmx_ml.models.item_type import Agency
 from sdmx_ml.models.item_type import Concept
 from sdmx_ml.models.measure import Measure
 from sdmx_ml.models.measure_list import MeasureList
-from sdmx_ml.models.member_selection_type import MemberSelectionType
 from sdmx_ml.models.name import Name
 from sdmx_ml.models.party_type import PartyType
-from sdmx_ml.models.representation_type import RepresentationType
 from sdmx_ml.models.sender_type import SenderType
-from sdmx_ml.models.simple_component_value_type import SimpleComponentValueType
+from sdmx_ml.models.simple_data_structure_representation_type import SimpleDataStructureRepresentationType
 from sdmx_ml.models.structure import Structure
 from sdmx_ml.models.structure_header_type import StructureHeaderType
 from sdmx_ml.models.structures_type import StructuresType
@@ -222,7 +223,7 @@ obj = Structure(
                     ),
                     version='1.0',
                     agency_id='EXAMPLE',
-                    constraint_attachment=ConstraintAttachmentType(
+                    constraint_attachment=DataConstraintAttachmentType(
                         choice=(
                             ConstraintAttachmentType.Dataflow(
                                 value='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=EXAMPLE:LABOUR_ISIC(1.0)'
@@ -232,9 +233,9 @@ obj = Structure(
                     cube_region=(
                         CubeRegionType(
                             key_value=(
-                                MemberSelectionType(
+                                CubeRegionKeyType(
                                     value_or_time_range=(
-                                        SimpleComponentValueType(
+                                        CubeKeyValueType(
                                             value='ISIC4_%'
                                         ),
                                     ),
@@ -259,7 +260,7 @@ obj = Structure(
                     ),
                     version='1.0',
                     agency_id='EXAMPLE',
-                    constraint_attachment=ConstraintAttachmentType(
+                    constraint_attachment=DataConstraintAttachmentType(
                         choice=(
                             ConstraintAttachmentType.Dataflow(
                                 value='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=EXAMPLE:LABOUR_NACE(1.0)'
@@ -269,9 +270,9 @@ obj = Structure(
                     cube_region=(
                         CubeRegionType(
                             key_value=(
-                                MemberSelectionType(
+                                CubeRegionKeyType(
                                     value_or_time_range=(
-                                        SimpleComponentValueType(
+                                        CubeKeyValueType(
                                             value='NACE2_%'
                                         ),
                                     ),
@@ -352,7 +353,7 @@ obj = Structure(
                                     id='ACTIVITY',
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Dimension=EXAMPLE:LABOUR(1.0).ACTIVITY',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).ACTIVITY',
-                                    local_representation=RepresentationType(
+                                    local_representation=SimpleDataStructureRepresentationType(
                                         text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=EXAMPLE:CL_ACTIVITY(1.0)',
                                         )

@@ -1,8 +1,11 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from sdmx_ml.models.base_dimension_type import BaseDimensionType
+from sdmx_ml.models.simple_data_structure_representation_type import (
+    SimpleDataStructureRepresentationType,
+)
 
 __NAMESPACE__ = "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure"
 
@@ -24,3 +27,12 @@ class DimensionType(BaseDimensionType):
     representation are necessary, since the dimension may take these from
     the referenced concept.
     """
+
+    local_representation: SimpleDataStructureRepresentationType | None = field(
+        default=None,
+        metadata={
+            "name": "LocalRepresentation",
+            "type": "Element",
+            "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+        },
+    )

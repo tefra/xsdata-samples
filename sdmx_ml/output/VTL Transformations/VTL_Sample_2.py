@@ -1,4 +1,5 @@
 from decimal import Decimal
+from sdmx_ml.models.basic_component_text_format_type import BasicComponentTextFormatType
 from sdmx_ml.models.codelist_type import CodelistType
 from sdmx_ml.models.codelists_type import CodelistsType
 from sdmx_ml.models.concept_representation import ConceptRepresentation
@@ -28,16 +29,15 @@ from sdmx_ml.models.measure import Measure
 from sdmx_ml.models.measure_list import MeasureList
 from sdmx_ml.models.name import Name
 from sdmx_ml.models.party_type import PartyType
-from sdmx_ml.models.representation_type import RepresentationType
 from sdmx_ml.models.ruleset_scheme_type import RulesetSchemeType
 from sdmx_ml.models.ruleset_schemes_type import RulesetSchemesType
 from sdmx_ml.models.sender_type import SenderType
+from sdmx_ml.models.simple_data_structure_representation_type import SimpleDataStructureRepresentationType
 from sdmx_ml.models.standard_from_vtl_mapping_method_type import StandardFromVtlMappingMethodType
 from sdmx_ml.models.standard_to_vtl_mapping_method_type import StandardToVtlMappingMethodType
 from sdmx_ml.models.structure import Structure
 from sdmx_ml.models.structure_header_type import StructureHeaderType
 from sdmx_ml.models.structures_type import StructuresType
-from sdmx_ml.models.text_format_type import TextFormatType
 from sdmx_ml.models.time_dimension import TimeDimension
 from sdmx_ml.models.time_dimension_representation_type import TimeDimensionRepresentationType
 from sdmx_ml.models.time_text_format_type import TimeTextFormatType
@@ -183,7 +183,7 @@ obj = Structure(
                             ),
                             core_representation=ConceptRepresentation(
                                 text_format_or_enumeration_or_enumeration_format=(
-                                    TextFormatType(
+                                    BasicComponentTextFormatType(
                                         text_type=DataType.NUMERIC
                                     ),
                                 )
@@ -198,7 +198,7 @@ obj = Structure(
                             ),
                             core_representation=ConceptRepresentation(
                                 text_format_or_enumeration_or_enumeration_format=(
-                                    TextFormatType(
+                                    BasicComponentTextFormatType(
                                         text_type=DataType.NUMERIC
                                     ),
                                 )
@@ -225,7 +225,7 @@ obj = Structure(
                             ),
                             core_representation=ConceptRepresentation(
                                 text_format_or_enumeration_or_enumeration_format=(
-                                    TextFormatType(
+                                    BasicComponentTextFormatType(
                                         text_type=DataType.NUMERIC,
                                         min_value=Decimal(0),
                                         max_value=Decimal(100)
@@ -242,7 +242,7 @@ obj = Structure(
                             ),
                             core_representation=ConceptRepresentation(
                                 text_format_or_enumeration_or_enumeration_format=(
-                                    TextFormatType(
+                                    BasicComponentTextFormatType(
                                         text_type=DataType.NUMERIC,
                                         min_value=Decimal(0),
                                         max_value=Decimal(100)
@@ -369,7 +369,7 @@ obj = Structure(
                                 Dimension(
                                     id='GEO_AREA',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS2(1.0).GEO_AREA',
-                                    local_representation=RepresentationType(
+                                    local_representation=SimpleDataStructureRepresentationType(
                                         text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CL_AREA(1.0)',
                                         )
@@ -410,7 +410,7 @@ obj = Structure(
                                 Dimension(
                                     id='GEO_AREA',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS2(1.0).GEO_AREA',
-                                    local_representation=RepresentationType(
+                                    local_representation=SimpleDataStructureRepresentationType(
                                         text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CL_AREA(1.0)',
                                         )
@@ -419,7 +419,7 @@ obj = Structure(
                                 Dimension(
                                     id='MEASURE_DIMENSION',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS2(1.0).MEASURE_DIMENSION',
-                                    local_representation=RepresentationType(
+                                    local_representation=SimpleDataStructureRepresentationType(
                                         text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CS2R1(1.0)',
                                         )

@@ -2,6 +2,8 @@ from decimal import Decimal
 from sdmx_ml.models.attribute_2 import Attribute2
 from sdmx_ml.models.attribute_list import AttributeList
 from sdmx_ml.models.attribute_relationship_type import AttributeRelationshipType
+from sdmx_ml.models.attribute_representation_type import AttributeRepresentationType
+from sdmx_ml.models.basic_component_text_format_type import BasicComponentTextFormatType
 from sdmx_ml.models.codelist_type import CodelistType
 from sdmx_ml.models.codelists_type import CodelistsType
 from sdmx_ml.models.concept_scheme_type import ConceptSchemeType
@@ -29,16 +31,16 @@ from sdmx_ml.models.name import Name
 from sdmx_ml.models.name_personalisation_scheme_type import NamePersonalisationSchemeType
 from sdmx_ml.models.name_personalisation_schemes_type import NamePersonalisationSchemesType
 from sdmx_ml.models.party_type import PartyType
-from sdmx_ml.models.representation_type import RepresentationType
 from sdmx_ml.models.ruleset_scheme_type import RulesetSchemeType
 from sdmx_ml.models.ruleset_schemes_type import RulesetSchemesType
 from sdmx_ml.models.sender_type import SenderType
+from sdmx_ml.models.simple_component_text_format_type import SimpleComponentTextFormatType
+from sdmx_ml.models.simple_data_structure_representation_type import SimpleDataStructureRepresentationType
 from sdmx_ml.models.standard_from_vtl_mapping_method_type import StandardFromVtlMappingMethodType
 from sdmx_ml.models.standard_to_vtl_mapping_method_type import StandardToVtlMappingMethodType
 from sdmx_ml.models.structure import Structure
 from sdmx_ml.models.structure_header_type import StructureHeaderType
 from sdmx_ml.models.structures_type import StructuresType
-from sdmx_ml.models.text_format_type import TextFormatType
 from sdmx_ml.models.time_dimension import TimeDimension
 from sdmx_ml.models.time_dimension_representation_type import TimeDimensionRepresentationType
 from sdmx_ml.models.time_text_format_type import TimeTextFormatType
@@ -329,7 +331,7 @@ obj = Structure(
                                 Dimension(
                                     id='SECTOR',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS(1.0).SECTOR',
-                                    local_representation=RepresentationType(
+                                    local_representation=SimpleDataStructureRepresentationType(
                                         text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CL_SECTOR(1.0)',
                                         )
@@ -338,7 +340,7 @@ obj = Structure(
                                 Dimension(
                                     id='COUNTRY',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS(1.0).COUNTRY',
-                                    local_representation=RepresentationType(
+                                    local_representation=SimpleDataStructureRepresentationType(
                                         text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CL_AREA(1.0)',
                                         )
@@ -379,7 +381,7 @@ obj = Structure(
                                 Dimension(
                                     id='SECTOR',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS(1.0).SECTOR',
-                                    local_representation=RepresentationType(
+                                    local_representation=SimpleDataStructureRepresentationType(
                                         text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CL_SECTOR(1.0)',
                                         )
@@ -388,7 +390,7 @@ obj = Structure(
                                 Dimension(
                                     id='COUNTRY',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS(1.0).COUNTRY',
-                                    local_representation=RepresentationType(
+                                    local_representation=SimpleDataStructureRepresentationType(
                                         text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CL_AREA(1.0)',
                                         )
@@ -397,9 +399,9 @@ obj = Structure(
                                 Dimension(
                                     id='RULEID',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS(1.0).RULEID',
-                                    local_representation=RepresentationType(
+                                    local_representation=SimpleDataStructureRepresentationType(
                                         text_format_or_enumeration_or_enumeration_format=(
-                                            TextFormatType(
+                                            SimpleComponentTextFormatType(
 
                                             ),
                                         )
@@ -420,14 +422,13 @@ obj = Structure(
                                 Attribute2(
                                     id='ERRORCODE',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS(1.0).ERRORCODE',
-                                    local_representation=RepresentationType(
+                                    local_representation=AttributeRepresentationType(
                                         text_format_or_enumeration_or_enumeration_format=(
-                                            TextFormatType(
+                                            BasicComponentTextFormatType(
 
                                             ),
                                         ),
-                                        min_occurs=0,
-                                        max_occurs=1
+                                        min_occurs=0
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
                                         choice=(
@@ -440,16 +441,15 @@ obj = Structure(
                                 Attribute2(
                                     id='SEVERITY',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS(1.0).SEVERITY',
-                                    local_representation=RepresentationType(
+                                    local_representation=AttributeRepresentationType(
                                         text_format_or_enumeration_or_enumeration_format=(
-                                            TextFormatType(
+                                            BasicComponentTextFormatType(
                                                 text_type=DataType.INTEGER,
                                                 min_value=Decimal(0),
                                                 max_value=Decimal(10)
                                             ),
                                         ),
-                                        min_occurs=0,
-                                        max_occurs=1
+                                        min_occurs=0
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
                                         choice=(

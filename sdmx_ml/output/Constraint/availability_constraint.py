@@ -2,11 +2,11 @@ from sdmx_ml.models.availability_constraint_attachment_type import AvailabilityC
 from sdmx_ml.models.availability_constraint_type import AvailabilityConstraintType
 from sdmx_ml.models.availability_constraints_type import AvailabilityConstraintsType
 from sdmx_ml.models.constraint_attachment_type import ConstraintAttachmentType
+from sdmx_ml.models.cube_key_value_type import CubeKeyValueType
+from sdmx_ml.models.cube_region_key_type import CubeRegionKeyType
 from sdmx_ml.models.cube_region_type import CubeRegionType
-from sdmx_ml.models.member_selection_type import MemberSelectionType
 from sdmx_ml.models.party_type import PartyType
 from sdmx_ml.models.sender_type import SenderType
-from sdmx_ml.models.simple_component_value_type import SimpleComponentValueType
 from sdmx_ml.models.structure import Structure
 from sdmx_ml.models.structure_header_type import StructureHeaderType
 from sdmx_ml.models.structures_type import StructuresType
@@ -39,443 +39,443 @@ obj = Structure(
                     ),
                     cube_region=CubeRegionType(
                         key_value=(
-                            MemberSelectionType(
+                            CubeRegionKeyType(
                                 value_or_time_range=(
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ATS'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='CHF'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='HRK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ITL'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='MXN'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='LVL'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='MTL'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='CLP'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ZAR'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='AUD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ILS'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='IDR'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='TRY'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='CYP'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='HKD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='AED'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='TWD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='EUR'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='DKK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='CAD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='MYR'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='BGN'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='EEK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='NOK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='RON'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='MAD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='IEP'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='CZK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='GRD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='SEK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='UAH'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='SIT'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='PTE'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ARS'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='LTL'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='SAR'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='NLG'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='INR'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='CNY'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='THB'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='KRW'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='JPY'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='PLN'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='GBP'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='HUF'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='PHP'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='LUF'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='RUB'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ISK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='BEF'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ESP'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='COP'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='USD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='FIM'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='DEM'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='DZD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='SGD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='SKK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='PEN'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='NZD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='FRF'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='BRL'
                                     ),
                                 ),
                                 id='CURRENCY_DENOM'
                             ),
-                            MemberSelectionType(
+                            CubeRegionKeyType(
                                 value_or_time_range=(
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='NRP0'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='NN00'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='NRD0'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='NRU1'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='NRC0'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ERU0'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='EN00'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ERD0'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ERU1'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ERC0'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='SP00'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ERP0'
                                     ),
                                 ),
                                 id='EXR_TYPE'
                             ),
-                            MemberSelectionType(
+                            CubeRegionKeyType(
                                 value_or_time_range=(
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='P'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='A'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='R'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='S'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='T'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='E'
                                     ),
                                 ),
                                 id='EXR_SUFFIX'
                             ),
-                            MemberSelectionType(
+                            CubeRegionKeyType(
                                 value_or_time_range=(
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='A'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='Q'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='D'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='H'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='M'
                                     ),
                                 ),
                                 id='FREQ'
                             ),
-                            MemberSelectionType(
+                            CubeRegionKeyType(
                                 value_or_time_range=(
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='CHF'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='HRK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='MXN'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='LVL'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='MTL'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='E02'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='E01'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='E03'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ZAR'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='AUD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ILS'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='IDR'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='TRY'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='CYP'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='HKD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='TWD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='DKK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='CAD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='MYR'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='BGN'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='EEK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='NOK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='H37'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='RON'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='MAD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='CZK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='GRD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='SEK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='SIT'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ARS'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='LTL'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='H42'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='H01'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='H00'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='H03'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='H02'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='INR'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='CNY'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='THB'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='KRW'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='JPY'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='PLN'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='GBP'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='HUF'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='PHP'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='RUB'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='ISK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='USD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='DZD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='EGP'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='SGD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='SKK'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='NZD'
                                     ),
-                                    SimpleComponentValueType(
+                                    CubeKeyValueType(
                                         value='BRL'
                                     ),
                                 ),

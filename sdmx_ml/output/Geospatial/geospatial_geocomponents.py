@@ -1,6 +1,8 @@
 from sdmx_ml.models.attribute_2 import Attribute2
 from sdmx_ml.models.attribute_list import AttributeList
 from sdmx_ml.models.attribute_relationship_type import AttributeRelationshipType
+from sdmx_ml.models.attribute_representation_type import AttributeRepresentationType
+from sdmx_ml.models.basic_component_text_format_type import BasicComponentTextFormatType
 from sdmx_ml.models.concept_scheme_type import ConceptSchemeType
 from sdmx_ml.models.concept_schemes_type import ConceptSchemesType
 from sdmx_ml.models.data_structure_components import DataStructureComponents
@@ -16,12 +18,11 @@ from sdmx_ml.models.measure_list import MeasureList
 from sdmx_ml.models.name import Name
 from sdmx_ml.models.optional_local_dimension_reference_type import OptionalLocalDimensionReferenceType
 from sdmx_ml.models.party_type import PartyType
-from sdmx_ml.models.representation_type import RepresentationType
 from sdmx_ml.models.sender_type import SenderType
+from sdmx_ml.models.simple_data_structure_representation_type import SimpleDataStructureRepresentationType
 from sdmx_ml.models.structure import Structure
 from sdmx_ml.models.structure_header_type import StructureHeaderType
 from sdmx_ml.models.structures_type import StructuresType
-from sdmx_ml.models.text_format_type import TextFormatType
 from sdmx_ml.models.time_dimension import TimeDimension
 from sdmx_ml.models.time_dimension_representation_type import TimeDimensionRepresentationType
 from sdmx_ml.models.time_text_format_type import TimeTextFormatType
@@ -111,7 +112,7 @@ obj = Structure(
                                     id='INDICATOR',
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Dimension=EXAMPLE:DSD_GEO_EXAMPLE(1.0).INDICATOR',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).INDICATOR',
-                                    local_representation=RepresentationType(
+                                    local_representation=SimpleDataStructureRepresentationType(
                                         text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=EXAMPLE:CL_INDICATOR(1.0)',
                                         )
@@ -136,15 +137,14 @@ obj = Structure(
                                     id='AREA',
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=EXAMPLE:DSD_GEO_EXAMPLE(1.0).AREA',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).AREA',
-                                    local_representation=RepresentationType(
+                                    local_representation=AttributeRepresentationType(
                                         text_format_or_enumeration_or_enumeration_format=(
-                                            TextFormatType(
+                                            BasicComponentTextFormatType(
                                                 text_type=DataType.GEOSPATIAL_INFORMATION,
                                                 is_sequence=False
                                             ),
                                         ),
-                                        min_occurs=0,
-                                        max_occurs=1
+                                        min_occurs=0
                                     ),
                                     concept_role=(
                                         'urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:SDMX_CONCEPT_ROLES(1+.0.0).GEO',
