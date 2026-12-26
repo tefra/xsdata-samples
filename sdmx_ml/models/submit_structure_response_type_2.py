@@ -1,7 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 from sdmx_ml.models.registry_interface_type import RegistryInterfaceType
 
@@ -17,11 +16,3 @@ class SubmitStructureResponseType2(RegistryInterfaceType):
 
     class Meta:
         name = "SubmitStructureResponseType"
-
-    choice_1: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )

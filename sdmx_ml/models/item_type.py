@@ -152,14 +152,6 @@ class BaseOrganisationType(ItemType):
     the OrganisationType.
     """
 
-    choice_1: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
-
 
 @dataclass(frozen=True, kw_only=True)
 class CategoryType(ItemType):
@@ -170,14 +162,6 @@ class CategoryType(ItemType):
     Category element represents a set of nested categories which are child
     categories.
     """
-
-    choice_1: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
 
 
 @dataclass(frozen=True, kw_only=True)
@@ -191,14 +175,6 @@ class CodeType(ItemType):
     through the use of annotations.
     """
 
-    choice_1: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
-
 
 @dataclass(frozen=True, kw_only=True)
 class ConceptBaseType(ItemType):
@@ -208,14 +184,6 @@ class ConceptBaseType(ItemType):
     the id.
     """
 
-    choice_1: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
-
 
 @dataclass(frozen=True, kw_only=True)
 class ReportingCategoryBaseType(ItemType):
@@ -223,14 +191,6 @@ class ReportingCategoryBaseType(ItemType):
     ReportingCategoryBaseType is an abstract base type that serves as the
     basis for the ReportingCategoryType.
     """
-
-    choice_1: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
 
 
 @dataclass(frozen=True, kw_only=True)
@@ -738,14 +698,6 @@ class OrganisationUnitType(OrganisationType):
     organisation unit can specify a relationship with another organisation
     unit from the same scheme which is its parent organisation.
     """
-
-    choice_1: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
 
 
 @dataclass(frozen=True, kw_only=True)

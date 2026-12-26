@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Any
 
 from sdmx_ml.models.organisation_scheme_type import OrganisationSchemeType
 
@@ -21,20 +20,6 @@ class DataConsumerSchemeType(OrganisationSchemeType):
     may define a relationship with another organisation in the scheme.
     """
 
-    choice_2: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
-    choice_3: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
     id: str = field(
         init=False,
         default="DATA_CONSUMERS",

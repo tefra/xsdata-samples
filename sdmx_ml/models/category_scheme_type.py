@@ -1,7 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 from sdmx_ml.models.item_scheme_type import ItemSchemeType
 
@@ -18,11 +17,3 @@ class CategorySchemeType(ItemSchemeType):
     objects have in common. This provides for a simple, leveled hierarchy
     or categories.
     """
-
-    choice_1: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )

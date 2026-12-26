@@ -14,26 +14,8 @@ class DataKeyValueType(MemberSelectionType):
     """
     DataKeyValueType is a type for providing one or more dimension values
     for the purpose of defining a distinct data key.
-
-    :ivar time_range: TimeValue provides a value for a component which
-        has a time representation. This is repeatable to allow for a
-        range to be specified, although a single value can also be
-        provided. An operator is available on this to indicate whether
-        the specified value indicates an exact value or the
-        beginning/end of a range (inclusive or exclusive).
-    :ivar value:
-    :ivar include:
-    :ivar valid_from:
-    :ivar valid_to:
     """
 
-    time_range: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
     value: tuple[SimpleKeyValueType, ...] = field(
         default_factory=tuple,
         metadata={

@@ -25,13 +25,6 @@ class ServiceJourneyInterchangeStructure(
     2.0).
     """
 
-    interchange_ref: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
     reason_for_removal: Any = field(
         init=False,
         default=None,

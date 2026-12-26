@@ -1,7 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 from sdmx_ml.models.vtl_definition_scheme_type import VtlDefinitionSchemeType
 
@@ -16,11 +15,3 @@ class RulesetSchemeBaseType(VtlDefinitionSchemeType):
 
     It restricts the item types to be only rulesets.
     """
-
-    choice_1: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )

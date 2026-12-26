@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Any
 
 from sdmx_ml.models.component_list_type import ComponentListType
 from sdmx_ml.models.metadata_attribute_type import MetadataAttribute
@@ -18,20 +17,12 @@ class MetadataAttributeListType(ComponentListType):
     It comprises a set of metadata attributes that can be defined as a
     hierarchy.
 
-    :ivar choice_1:
     :ivar metadata_attribute:
     :ivar id: The id attribute is provided in this case for
         completeness. However, its value is fixed to
         MetadataAttributeDescriptor.
     """
 
-    choice_1: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
     metadata_attribute: tuple[MetadataAttribute, ...] = field(
         default_factory=tuple,
         metadata={
