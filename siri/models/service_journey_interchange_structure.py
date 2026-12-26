@@ -12,6 +12,7 @@ from siri.models.distributor_departure_stop_ref import (
 from siri.models.distributor_ref import DistributorRef
 from siri.models.feeder_arrival_stop_ref import FeederArrivalStopRef
 from siri.models.feeder_ref import FeederRef
+from siri.models.interchange_code import InterchangeCode
 
 __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
@@ -25,6 +26,19 @@ class ServiceJourneyInterchangeStructure(
     2.0).
     """
 
+    interchange_code_or_interchange_ref: InterchangeCode | None = field(
+        default=None,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "InterchangeCode",
+                    "type": InterchangeCode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        },
+    )
     reason_for_removal: Any = field(
         init=False,
         default=None,

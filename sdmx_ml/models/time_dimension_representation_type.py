@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import Any
 
 from sdmx_ml.models.simple_data_structure_representation_type import (
     SimpleDataStructureRepresentationType,
@@ -19,6 +20,13 @@ class TimeDimensionRepresentationType(SimpleDataStructureRepresentationType):
     Enumerated values are not allowed.
     """
 
+    text_format_or_enumeration_or_enumeration_format: Any = field(
+        init=False,
+        default=None,
+        metadata={
+            "type": "Ignore",
+        },
+    )
     text_format: TimeTextFormatType = field(
         metadata={
             "name": "TextFormat",

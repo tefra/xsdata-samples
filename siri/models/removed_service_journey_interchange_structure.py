@@ -12,6 +12,7 @@ from siri.models.distributor_departure_stop_ref import (
 from siri.models.distributor_ref import DistributorRef
 from siri.models.feeder_arrival_stop_ref import FeederArrivalStopRef
 from siri.models.feeder_ref import FeederRef
+from siri.models.interchange_ref import InterchangeRef
 from siri.models.reason_for_removal import ReasonForRemoval
 
 __NAMESPACE__ = "http://www.siri.org.uk/siri"
@@ -28,6 +29,7 @@ class RemovedServiceJourneyInterchangeStructure(
 
     Careful: Removal is different from Cancellation. (since SIRI 2.1).
 
+    :ivar interchange_code_or_interchange_ref:
     :ivar extra_interchange_or_cancellation:
     :ivar stay_seated: Whether the passenger can remain in VEHICLE (i.e.
         BLOCKlinking). Default is 'false': the passenger must change
@@ -57,6 +59,19 @@ class RemovedServiceJourneyInterchangeStructure(
     :ivar distributor_departure_stop_ref:
     """
 
+    interchange_code_or_interchange_ref: InterchangeRef | None = field(
+        default=None,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "InterchangeRef",
+                    "type": InterchangeRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        },
+    )
     extra_interchange_or_cancellation: Any = field(
         init=False,
         default=None,

@@ -152,6 +152,21 @@ class BaseOrganisationType(ItemType):
     the OrganisationType.
     """
 
+    choice: tuple[str, ...] = field(
+        default_factory=tuple,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "Parent",
+                    "type": str,
+                    "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+                    "pattern": r"[A-Za-z0-9_@$\-]+",
+                },
+            ),
+        },
+    )
+
 
 @dataclass(frozen=True, kw_only=True)
 class CategoryType(ItemType):
@@ -162,6 +177,20 @@ class CategoryType(ItemType):
     Category element represents a set of nested categories which are child
     categories.
     """
+
+    choice: tuple[Category, ...] = field(
+        default_factory=tuple,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "Category",
+                    "type": ForwardRef("Category"),
+                    "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+                },
+            ),
+        },
+    )
 
 
 @dataclass(frozen=True, kw_only=True)
@@ -175,6 +204,21 @@ class CodeType(ItemType):
     through the use of annotations.
     """
 
+    choice: tuple[str, ...] = field(
+        default_factory=tuple,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "Parent",
+                    "type": str,
+                    "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+                    "pattern": r"[A-Za-z0-9_@$\-]+",
+                },
+            ),
+        },
+    )
+
 
 @dataclass(frozen=True, kw_only=True)
 class ConceptBaseType(ItemType):
@@ -184,6 +228,21 @@ class ConceptBaseType(ItemType):
     the id.
     """
 
+    choice: tuple[str, ...] = field(
+        default_factory=tuple,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "Parent",
+                    "type": str,
+                    "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+                    "pattern": r"[A-Za-z0-9_@$\-]+",
+                },
+            ),
+        },
+    )
+
 
 @dataclass(frozen=True, kw_only=True)
 class ReportingCategoryBaseType(ItemType):
@@ -191,6 +250,20 @@ class ReportingCategoryBaseType(ItemType):
     ReportingCategoryBaseType is an abstract base type that serves as the
     basis for the ReportingCategoryType.
     """
+
+    choice: tuple[ReportingCategory, ...] = field(
+        default_factory=tuple,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ReportingCategory",
+                    "type": ForwardRef("ReportingCategory"),
+                    "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+                },
+            ),
+        },
+    )
 
 
 @dataclass(frozen=True, kw_only=True)
