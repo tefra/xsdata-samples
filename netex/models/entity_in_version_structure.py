@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 from dataclasses import dataclass, field
 from typing import Any, ForwardRef
 
@@ -555,7 +555,14 @@ class ValidityRuleParameterVersionStructure(ValidityConditionVersionStructure):
             default=None,
             metadata={
                 "type": "Wildcard",
-                "namespace": "http://www.netex.org.uk/netex",
+                "namespace": "##any",
+            },
+        )
+        any_attributes: Mapping[str, str] = field(
+            default_factory=dict,
+            metadata={
+                "type": "Attributes",
+                "namespace": "##any",
             },
         )
 
@@ -565,7 +572,14 @@ class ValidityRuleParameterVersionStructure(ValidityConditionVersionStructure):
             default=None,
             metadata={
                 "type": "Wildcard",
-                "namespace": "http://www.netex.org.uk/netex",
+                "namespace": "##any",
+            },
+        )
+        any_attributes: Mapping[str, str] = field(
+            default_factory=dict,
+            metadata={
+                "type": "Attributes",
+                "namespace": "##any",
             },
         )
 

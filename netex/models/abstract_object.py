@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from collections.abc import Mapping
 from dataclasses import dataclass, field
 
 __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
@@ -14,6 +15,13 @@ class AbstractObject:
         default=None,
         metadata={
             "type": "Wildcard",
+            "namespace": "##any",
+        },
+    )
+    any_attributes: Mapping[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
             "namespace": "##any",
         },
     )
