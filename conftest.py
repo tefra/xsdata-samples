@@ -1,11 +1,11 @@
 import gc
+import importlib
 import json
 from pathlib import Path
 from typing import Any
 
 import pytest
 from xsdata.formats.dataclass.context import XmlContext
-from xsdata.formats.dataclass.parsers import JsonParser, XmlParser
 from xsdata.formats.dataclass.serializers import (
     JsonSerializer,
     PycodeSerializer,
@@ -78,9 +78,18 @@ def serializer_config():
     return SerializerConfig(indent="  ", ignore_default_attributes=True)
 
 
+@pytest.fixture(scope="session")
+def parsers(output_format):
+    # The pydantic parsers need a lot less memory for big schemas, e.g. netex
+    if output_format == "pydantic":
+        return importlib.import_module("xsdata_pydantic.bindings")
+
+    return importlib.import_module("xsdata.formats.dataclass.parsers")
+
+
 @pytest.fixture
-def xml_parser(xml_context):
-    return XmlParser(context=xml_context)
+def xml_parser(parsers, xml_context):
+    return parsers.XmlParser(context=xml_context)
 
 
 @pytest.fixture
@@ -94,8 +103,8 @@ def code_serializer(xml_context, serializer_config):
 
 
 @pytest.fixture
-def json_parser(xml_context):
-    return JsonParser(context=xml_context)
+def json_parser(parsers, xml_context):
+    return parsers.JsonParser(context=xml_context)
 
 
 @pytest.fixture
