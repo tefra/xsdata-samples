@@ -9,68 +9,68 @@
   </ns0:Header>
   <ns0:Structures>
     <ns1:DataConstraints xmlns:ns1="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure">
-      <ns1:DataConstraint id="CN_SERIES_SDG_GLC" urn="urn:sdmx:org.sdmx.infomodel.registry.DataConstraint=IAEG-SDGs:CN_SERIES_SDG_GLC(1.18)" version="1.18" agencyID="IAEG-SDGs">
-        <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">SDG Series Level content constraints sub example</ns2:Name>
-        <ns2:Description xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">Sub-example of SDG Series Level content constraints for the Country Global Dataflow. They define which dimensions/codes are enabled for a set of series.</ns2:Description>
+      <ns1:DataConstraint id="CN_SERIES_SDG_GLC" urn="urn:sdmx:org.sdmx.infomodel.registry.DataConstraint=IAEG-SDGs:CN_SERIES_SDG_GLC(1.18)" version="1.18" agencyID="IAEG-SDGs" isPartialLanguage="false" isExternalReference="false">
+        <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="en">SDG Series Level content constraints sub example</ns2:Name>
+        <ns2:Description xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="en">Sub-example of SDG Series Level content constraints for the Country Global Dataflow. They define which dimensions/codes are enabled for a set of series.</ns2:Description>
         <ns1:ConstraintAttachment>
           <ns1:Dataflow>urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=IAEG-SDGs:DF_SDG_GLC(1.18)</ns1:Dataflow>
         </ns1:ConstraintAttachment>
         <ns1:DataKeySet isIncluded="true">
-          <ns1:Key>
-            <ns1:KeyValue id="SERIES">
+          <ns1:Key include="true">
+            <ns1:KeyValue id="SERIES" include="true">
               <ns1:Value>SI_POV_DAY1</ns1:Value>
               <ns1:Value>SI_POV_EMP1</ns1:Value>
             </ns1:KeyValue>
-            <ns1:KeyValue id="UNIT_MEASURE">
+            <ns1:KeyValue id="UNIT_MEASURE" include="true">
               <ns1:Value>PT</ns1:Value>
             </ns1:KeyValue>
-            <ns1:KeyValue id="UNIT_MULT">
+            <ns1:KeyValue id="UNIT_MULT" include="true">
               <ns1:Value>0</ns1:Value>
             </ns1:KeyValue>
-            <ns1:KeyValue id="COMPOSITE_BREAKDOWN">
+            <ns1:KeyValue id="COMPOSITE_BREAKDOWN" include="true">
               <ns1:Value>_T</ns1:Value>
               <ns1:Value>MS_MIGRANT</ns1:Value>
               <ns1:Value>MS_NOMIGRANT</ns1:Value>
               <ns1:Value>MS_EUMIGRANT</ns1:Value>
               <ns1:Value>MS_NONEUMIGRANT</ns1:Value>
             </ns1:KeyValue>
-            <ns1:KeyValue id="INCOME_WEALTH_QUANTILE">
+            <ns1:KeyValue id="INCOME_WEALTH_QUANTILE" include="true">
               <ns1:Value>_T</ns1:Value>
             </ns1:KeyValue>
-            <ns1:KeyValue id="PRODUCT">
+            <ns1:KeyValue id="PRODUCT" include="true">
               <ns1:Value>_T</ns1:Value>
             </ns1:KeyValue>
-            <ns1:KeyValue id="ACTIVITY">
+            <ns1:KeyValue id="ACTIVITY" include="true">
               <ns1:Value>_T</ns1:Value>
             </ns1:KeyValue>
           </ns1:Key>
-          <ns1:Key>
-            <ns1:KeyValue id="SERIES">
+          <ns1:Key include="true">
+            <ns1:KeyValue id="SERIES" include="true">
               <ns1:Value>FB_BNK_ACCSS_ILF</ns1:Value>
               <ns1:Value>FB_BNK_ACCSS_OLF</ns1:Value>
             </ns1:KeyValue>
-            <ns1:KeyValue id="UNIT_MEASURE">
+            <ns1:KeyValue id="UNIT_MEASURE" include="true">
               <ns1:Value>PT</ns1:Value>
             </ns1:KeyValue>
-            <ns1:KeyValue id="UNIT_MULT">
+            <ns1:KeyValue id="UNIT_MULT" include="true">
               <ns1:Value>0</ns1:Value>
             </ns1:KeyValue>
-            <ns1:KeyValue id="AGE">
+            <ns1:KeyValue id="AGE" include="true">
               <ns1:Value>Y15T24</ns1:Value>
               <ns1:Value>Y_GE15</ns1:Value>
               <ns1:Value>Y_GE25</ns1:Value>
             </ns1:KeyValue>
-            <ns1:KeyValue id="COMPOSITE_BREAKDOWN">
+            <ns1:KeyValue id="COMPOSITE_BREAKDOWN" include="true">
               <ns1:Value>_T</ns1:Value>
               <ns1:Value>MS_MIGRANT</ns1:Value>
               <ns1:Value>MS_NOMIGRANT</ns1:Value>
               <ns1:Value>MS_EUMIGRANT</ns1:Value>
               <ns1:Value>MS_NONEUMIGRANT</ns1:Value>
             </ns1:KeyValue>
-            <ns1:KeyValue id="PRODUCT">
+            <ns1:KeyValue id="PRODUCT" include="true">
               <ns1:Value>_T</ns1:Value>
             </ns1:KeyValue>
-            <ns1:KeyValue id="ACTIVITY">
+            <ns1:KeyValue id="ACTIVITY" include="true">
               <ns1:Value>_T</ns1:Value>
             </ns1:KeyValue>
           </ns1:Key>

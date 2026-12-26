@@ -9,52 +9,52 @@
   </ns0:Header>
   <ns0:Structures>
     <ns1:ConceptSchemes xmlns:ns1="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure">
-      <ns1:ConceptScheme id="CS_EXAMPLE" urn="urn:sdmx:org.sdmx.infomodel.conceptscheme.ConceptScheme=EXAMPLE:CS_EXAMPLE(1.0)" version="1.0" agencyID="EXAMPLE">
-        <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">Example concepts</ns2:Name>
-        <ns2:Description xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">Example concepts</ns2:Description>
+      <ns1:ConceptScheme id="CS_EXAMPLE" urn="urn:sdmx:org.sdmx.infomodel.conceptscheme.ConceptScheme=EXAMPLE:CS_EXAMPLE(1.0)" version="1.0" agencyID="EXAMPLE" isPartialLanguage="false" isExternalReference="false" isPartial="false">
+        <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="en">Example concepts</ns2:Name>
+        <ns2:Description xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="en">Example concepts</ns2:Description>
         <ns1:Concept id="ACTIVITY" urn="urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).ACTIVITY">
-          <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">Labour force activity</ns2:Name>
+          <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="en">Labour force activity</ns2:Name>
         </ns1:Concept>
         <ns1:Concept id="INDICATOR" urn="urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).INDICATOR">
-          <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">Labour force indicator</ns2:Name>
+          <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="en">Labour force indicator</ns2:Name>
         </ns1:Concept>
         <ns1:Concept id="AREA" urn="urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).AREA">
-          <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">Geographical area</ns2:Name>
+          <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="en">Geographical area</ns2:Name>
         </ns1:Concept>
       </ns1:ConceptScheme>
     </ns1:ConceptSchemes>
     <ns1:DataStructures xmlns:ns1="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure">
-      <ns1:DataStructure id="DSD_GEO_EXAMPLE" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=EXAMPLE:DSD_GEO_EXAMPLE(1.0)" version="1.0" agencyID="EXAMPLE">
-        <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">Geographic coordinates example</ns2:Name>
+      <ns1:DataStructure id="DSD_GEO_EXAMPLE" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=EXAMPLE:DSD_GEO_EXAMPLE(1.0)" version="1.0" agencyID="EXAMPLE" isPartialLanguage="false" isExternalReference="false" evolvingStructure="false">
+        <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="en">Geographic coordinates example</ns2:Name>
         <ns1:DataStructureComponents>
-          <ns1:DimensionList urn="urn:sdmx:org.sdmx.infomodel.datastructure.DimensionDescriptor=EXAMPLE:DSD_GEO_EXAMPLE(1.0).DimensionDescriptor">
+          <ns1:DimensionList id="DimensionDescriptor" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DimensionDescriptor=EXAMPLE:DSD_GEO_EXAMPLE(1.0).DimensionDescriptor">
             <ns1:Dimension id="INDICATOR" urn="urn:sdmx:org.sdmx.infomodel.datastructure.Dimension=EXAMPLE:DSD_GEO_EXAMPLE(1.0).INDICATOR" position="1">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).INDICATOR</ns1:ConceptIdentity>
               <ns1:LocalRepresentation>
                 <ns1:Enumeration>urn:sdmx:org.sdmx.infomodel.codelist.Codelist=EXAMPLE:CL_INDICATOR(1.0)</ns1:Enumeration>
               </ns1:LocalRepresentation>
             </ns1:Dimension>
-            <ns1:TimeDimension urn="urn:sdmx:org.sdmx.infomodel.datastructure.TimeDimension=EXAMPLE:DSD_GEO_EXAMPLE(1.0).TIME_PERIOD">
+            <ns1:TimeDimension id="TIME_PERIOD" urn="urn:sdmx:org.sdmx.infomodel.datastructure.TimeDimension=EXAMPLE:DSD_GEO_EXAMPLE(1.0).TIME_PERIOD">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).TIME_PERIOD</ns1:ConceptIdentity>
               <ns1:LocalRepresentation>
-                <ns1:TextFormat/>
+                <ns1:TextFormat textType="ObservationalTimePeriod"/>
               </ns1:LocalRepresentation>
             </ns1:TimeDimension>
           </ns1:DimensionList>
-          <ns1:AttributeList urn="urn:sdmx:org.sdmx.infomodel.datastructure.AttributeDescriptor=EXAMPLE:DSD_GEO_EXAMPLE(1.0).AttributeDescriptor">
-            <ns1:Attribute id="AREA" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=EXAMPLE:DSD_GEO_EXAMPLE(1.0).AREA">
+          <ns1:AttributeList id="AttributeDescriptor" urn="urn:sdmx:org.sdmx.infomodel.datastructure.AttributeDescriptor=EXAMPLE:DSD_GEO_EXAMPLE(1.0).AttributeDescriptor">
+            <ns1:Attribute id="AREA" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=EXAMPLE:DSD_GEO_EXAMPLE(1.0).AREA" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).AREA</ns1:ConceptIdentity>
-              <ns1:LocalRepresentation minOccurs="0">
-                <ns1:TextFormat textType="GeospatialInformation" isSequence="false"/>
+              <ns1:LocalRepresentation minOccurs="0" maxOccurs="1">
+                <ns1:TextFormat textType="GeospatialInformation" isSequence="false" isMultiLingual="false"/>
               </ns1:LocalRepresentation>
               <ns1:ConceptRole>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:SDMX_CONCEPT_ROLES(1+.0.0).GEO</ns1:ConceptRole>
               <ns1:AttributeRelationship>
-                <ns1:Dimension>INDICATOR</ns1:Dimension>
+                <ns1:Dimension optional="false">INDICATOR</ns1:Dimension>
               </ns1:AttributeRelationship>
             </ns1:Attribute>
           </ns1:AttributeList>
-          <ns1:MeasureList urn="urn:sdmx:org.sdmx.infomodel.datastructure.MeasureDescriptor=EXAMPLE:DSD_GEO_EXAMPLE(1.0).MeasureDescriptor">
-            <ns1:Measure id="OBS_VALUE" urn="urn:sdmx:org.sdmx.infomodel.datastructure.Measure=EXAMPLE:DSD_GEO_EXAMPLE(1.0).OBS_VALUE">
+          <ns1:MeasureList id="MeasureDescriptor" urn="urn:sdmx:org.sdmx.infomodel.datastructure.MeasureDescriptor=EXAMPLE:DSD_GEO_EXAMPLE(1.0).MeasureDescriptor">
+            <ns1:Measure id="OBS_VALUE" urn="urn:sdmx:org.sdmx.infomodel.datastructure.Measure=EXAMPLE:DSD_GEO_EXAMPLE(1.0).OBS_VALUE" usage="optional">
               <ns1:ConceptIdentity>urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).OBS_VALUE</ns1:ConceptIdentity>
             </ns1:Measure>
           </ns1:MeasureList>

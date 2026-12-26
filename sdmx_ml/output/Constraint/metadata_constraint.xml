@@ -9,19 +9,19 @@
   </ns0:Header>
   <ns0:Structures>
     <ns1:MetadataConstraints xmlns:ns1="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure">
-      <ns1:MetadataConstraint id="DEMO_CONSTRAINT" urn="urn:sdmx:org.sdmx.infomodel.registry.MetadataConstraint=DEMO:DEMO_CONSTRAINT(1.0)" version="1.0" agencyID="DEMO">
-        <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common">Allowed data constraints for the EXR dataflow.</ns2:Name>
+      <ns1:MetadataConstraint id="DEMO_CONSTRAINT" urn="urn:sdmx:org.sdmx.infomodel.registry.MetadataConstraint=DEMO:DEMO_CONSTRAINT(1.0)" version="1.0" agencyID="DEMO" isPartialLanguage="false" isExternalReference="false">
+        <ns2:Name xmlns:ns2="http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common" xml:lang="en">Allowed data constraints for the EXR dataflow.</ns2:Name>
         <ns1:ConstraintAttachment>
           <ns1:Metadataflow>urn:sdmx:org.sdmx.infomodel.metadatastructure.Metadataflow=ECB:EXR(1.0)</ns1:Metadataflow>
         </ns1:ConstraintAttachment>
-        <ns1:MetadataTargetRegion>
-          <ns1:Component id="METADATA_ATT1">
-            <ns1:Value>Allowed_Value_1</ns1:Value>
-            <ns1:Value>Allowed_Value_2</ns1:Value>
-            <ns1:Value>Allowed_Value_3</ns1:Value>
+        <ns1:MetadataTargetRegion include="true">
+          <ns1:Component id="METADATA_ATT1" include="true">
+            <ns1:Value cascadeValues="false">Allowed_Value_1</ns1:Value>
+            <ns1:Value cascadeValues="false">Allowed_Value_2</ns1:Value>
+            <ns1:Value cascadeValues="false">Allowed_Value_3</ns1:Value>
           </ns1:Component>
-          <ns1:Component id="METADATA_ATT1.SUB_ATT1">
-            <ns1:Value>Allowed_SubValue_1</ns1:Value>
+          <ns1:Component id="METADATA_ATT1.SUB_ATT1" include="true">
+            <ns1:Value cascadeValues="false">Allowed_SubValue_1</ns1:Value>
           </ns1:Component>
         </ns1:MetadataTargetRegion>
       </ns1:MetadataConstraint>

@@ -2,6 +2,7 @@ from pathlib import Path
 
 import pytest
 from lxml import etree
+from xsdata.formats.dataclass.serializers.config import SerializerConfig
 
 from sdmx_ml.models import *
 
@@ -14,6 +15,12 @@ samples = [
 schema = here.joinpath("repo/schemas/SDMXMessage.xsd")
 
 validator = etree.XMLSchema(etree.parse(str(schema)))
+
+
+@pytest.fixture
+def serializer_config():
+    # Write the default attributes too, the schema prohibits some of them
+    return SerializerConfig(indent="  ")
 
 
 @pytest.mark.parametrize("sample", samples)
