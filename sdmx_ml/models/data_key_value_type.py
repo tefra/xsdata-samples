@@ -16,6 +16,13 @@ class DataKeyValueType(MemberSelectionType):
     for the purpose of defining a distinct data key.
     """
 
+    value_or_time_range: Any = field(
+        init=False,
+        default=None,
+        metadata={
+            "type": "Ignore",
+        },
+    )
     value: tuple[SimpleKeyValueType, ...] = field(
         default_factory=tuple,
         metadata={

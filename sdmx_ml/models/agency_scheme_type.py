@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from sdmx_ml.models.item_type import Agency
 from sdmx_ml.models.organisation_scheme_type import OrganisationSchemeType
 
 __NAMESPACE__ = "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure"
@@ -22,6 +23,19 @@ class AgencySchemeType(OrganisationSchemeType):
     scheme.
     """
 
+    choice_1: tuple[Agency, ...] = field(
+        default_factory=tuple,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "Agency",
+                    "type": Agency,
+                    "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+                },
+            ),
+        },
+    )
     id: str = field(
         init=False,
         default="AGENCIES",

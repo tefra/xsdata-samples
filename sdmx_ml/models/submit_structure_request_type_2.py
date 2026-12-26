@@ -21,6 +21,13 @@ class SubmitStructureRequestType2(RegistryInterfaceType):
     class Meta:
         name = "SubmitStructureRequestType"
 
+    choice: Any = field(
+        init=False,
+        default=None,
+        metadata={
+            "type": "Ignore",
+        },
+    )
     footer: Any = field(
         init=False,
         default=None,

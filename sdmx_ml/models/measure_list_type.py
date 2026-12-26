@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import Any
 
 from sdmx_ml.models.component_list_type import ComponentListType
 from sdmx_ml.models.measure import Measure
@@ -15,6 +16,13 @@ class MeasureListType(ComponentListType):
     data structure definition.
     """
 
+    choice: Any = field(
+        init=False,
+        default=None,
+        metadata={
+            "type": "Ignore",
+        },
+    )
     measure: tuple[Measure, ...] = field(
         default_factory=tuple,
         metadata={

@@ -1,8 +1,9 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from sdmx_ml.models.item_scheme_type import ItemSchemeType
+from sdmx_ml.models.item_type import Category
 
 __NAMESPACE__ = "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure"
 
@@ -17,3 +18,17 @@ class CategorySchemeType(ItemSchemeType):
     objects have in common. This provides for a simple, leveled hierarchy
     or categories.
     """
+
+    choice: tuple[Category, ...] = field(
+        default_factory=tuple,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "Category",
+                    "type": Category,
+                    "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+                },
+            ),
+        },
+    )

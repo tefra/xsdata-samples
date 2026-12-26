@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from sdmx_ml.models.item_type import MetadataProvider
 from sdmx_ml.models.organisation_scheme_type import OrganisationSchemeType
 
 __NAMESPACE__ = "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure"
@@ -20,6 +21,19 @@ class MetadataProviderSchemeType(OrganisationSchemeType):
     may define a relationship with another organisation in the scheme.
     """
 
+    choice_1: tuple[MetadataProvider, ...] = field(
+        default_factory=tuple,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "MetadataProvider",
+                    "type": MetadataProvider,
+                    "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
+                },
+            ),
+        },
+    )
     id: str = field(
         init=False,
         default="METADATA_PROVIDERS",

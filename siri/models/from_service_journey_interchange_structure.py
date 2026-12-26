@@ -8,6 +8,7 @@ from siri.models.abstract_service_journey_interchange_structure import (
 )
 from siri.models.feeder_arrival_stop_ref import FeederArrivalStopRef
 from siri.models.feeder_ref import FeederRef
+from siri.models.interchange_code import InterchangeCode
 
 __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
@@ -20,6 +21,19 @@ class FromServiceJourneyInterchangeStructure(
     A planned SERVICE JOURNEY INTERCHANGE from a journey. (since SIRI 2.0).
     """
 
+    interchange_code_or_interchange_ref: InterchangeCode | None = field(
+        default=None,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "InterchangeCode",
+                    "type": InterchangeCode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        },
+    )
     extra_interchange_or_cancellation: Any = field(
         init=False,
         default=None,

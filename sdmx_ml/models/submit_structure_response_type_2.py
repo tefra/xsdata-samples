@@ -1,8 +1,11 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from sdmx_ml.models.registry_interface_type import RegistryInterfaceType
+from sdmx_ml.models.submit_structure_response_type_1 import (
+    SubmitStructureResponseType1,
+)
 
 __NAMESPACE__ = "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message"
 
@@ -16,3 +19,17 @@ class SubmitStructureResponseType2(RegistryInterfaceType):
 
     class Meta:
         name = "SubmitStructureResponseType"
+
+    choice: SubmitStructureResponseType1 | None = field(
+        default=None,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "SubmitStructureResponse",
+                    "type": SubmitStructureResponseType1,
+                    "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message",
+                },
+            ),
+        },
+    )
