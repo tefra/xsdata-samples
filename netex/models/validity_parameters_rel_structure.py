@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .access_space_ref import AccessSpaceRef
 from .address_ref import AddressRef
@@ -226,8 +227,8 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
         name = "validityParameters_RelStructure"
 
     choice: Sequence[
-        Sequence[AllPublicTransportModesEnumeration]
-        | Sequence[AllModesEnumeration]
+        ValidityParametersRelStructure.VehicleModes
+        | ValidityParametersRelStructure.TransportModes
         | TransportSubmode
         | PersonalModeOfOperationRef
         | VehiclePoolingRef
@@ -414,7 +415,7 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
         | DistributionChannelTypeEnumeration
         | DistributionChannelRef
         | GroupOfDistributionChannelsRef
-        | Sequence[FulfilmentMethodTypeEnumeration]
+        | ValidityParametersRelStructure.FulfilmentMethodType
         | FulfilmentMethodRef
         | PaymentMethodEnumeration
         | TypeOfPaymentMethodRef
@@ -425,17 +426,17 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             "choices": (
                 {
                     "name": "VehicleModes",
-                    "type": Sequence[AllPublicTransportModesEnumeration],
+                    "type": ForwardRef(
+                        "ValidityParametersRelStructure.VehicleModes"
+                    ),
                     "namespace": "http://www.netex.org.uk/netex",
-                    "default_factory": list,
-                    "tokens": True,
                 },
                 {
                     "name": "TransportModes",
-                    "type": Sequence[AllModesEnumeration],
+                    "type": ForwardRef(
+                        "ValidityParametersRelStructure.TransportModes"
+                    ),
                     "namespace": "http://www.netex.org.uk/netex",
-                    "default_factory": list,
-                    "tokens": True,
                 },
                 {
                     "name": "TransportSubmode",
@@ -1370,10 +1371,10 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
                 },
                 {
                     "name": "FulfilmentMethodType",
-                    "type": Sequence[FulfilmentMethodTypeEnumeration],
+                    "type": ForwardRef(
+                        "ValidityParametersRelStructure.FulfilmentMethodType"
+                    ),
                     "namespace": "http://www.netex.org.uk/netex",
-                    "default_factory": list,
-                    "tokens": True,
                 },
                 {
                     "name": "FulfilmentMethodRef",
@@ -1393,3 +1394,30 @@ class ValidityParametersRelStructure(OneToManyRelationshipStructure):
             ),
         },
     )
+
+    @dataclass(kw_only=True)
+    class VehicleModes:
+        value: Sequence[AllPublicTransportModesEnumeration] = field(
+            default_factory=list,
+            metadata={
+                "tokens": True,
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class TransportModes:
+        value: Sequence[AllModesEnumeration] = field(
+            default_factory=list,
+            metadata={
+                "tokens": True,
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class FulfilmentMethodType:
+        value: Sequence[FulfilmentMethodTypeEnumeration] = field(
+            default_factory=list,
+            metadata={
+                "tokens": True,
+            },
+        )

@@ -1290,9 +1290,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -1334,9 +1336,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -1372,9 +1376,11 @@ obj = PublicationDelivery(
                                                             FareClass(
                                                                 value=FareClassEnumeration.ECONOMY_CLASS
                                                             ),
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -1397,9 +1403,11 @@ obj = PublicationDelivery(
                                                             FareClass(
                                                                 value=FareClassEnumeration.FIRST_CLASS
                                                             ),
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),

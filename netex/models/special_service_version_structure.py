@@ -230,10 +230,10 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
     choice: Sequence[
         BookingArrangementsRelStructure
         | ContactStructure
-        | Sequence[BookingMethodEnumeration]
+        | SpecialServiceVersionStructure.BookingMethods
         | BookingAccessEnumeration
         | PurchaseWhenEnumeration
-        | Sequence[PurchaseMomentEnumeration]
+        | SpecialServiceVersionStructure.BuyWhen
         | XmlTime
         | SpecialServiceVersionStructure.MinimumBookingPeriod
         | SpecialServiceVersionStructure.MaximumBookingPeriod
@@ -256,10 +256,10 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
                 },
                 {
                     "name": "BookingMethods",
-                    "type": Sequence[BookingMethodEnumeration],
+                    "type": ForwardRef(
+                        "SpecialServiceVersionStructure.BookingMethods"
+                    ),
                     "namespace": "http://www.netex.org.uk/netex",
-                    "default_factory": list,
-                    "tokens": True,
                 },
                 {
                     "name": "BookingAccess",
@@ -273,10 +273,10 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
                 },
                 {
                     "name": "BuyWhen",
-                    "type": Sequence[PurchaseMomentEnumeration],
+                    "type": ForwardRef(
+                        "SpecialServiceVersionStructure.BuyWhen"
+                    ),
                     "namespace": "http://www.netex.org.uk/netex",
-                    "default_factory": list,
-                    "tokens": True,
                 },
                 {
                     "name": "LatestBookingTime",
@@ -315,6 +315,24 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
     @dataclass(kw_only=True)
     class MaximumBookingPeriod:
         value: XmlDuration = field()
+
+    @dataclass(kw_only=True)
+    class BookingMethods:
+        value: Sequence[BookingMethodEnumeration] = field(
+            default_factory=list,
+            metadata={
+                "tokens": True,
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class BuyWhen:
+        value: Sequence[PurchaseMomentEnumeration] = field(
+            default_factory=list,
+            metadata={
+                "tokens": True,
+            },
+        )
 
     @dataclass(kw_only=True)
     class MinimumBookingPeriod:

@@ -55265,9 +55265,11 @@ obj = PublicationDelivery(
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),

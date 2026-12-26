@@ -2046,9 +2046,11 @@ obj = PublicationDelivery(
                                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                                     choice=[
-                                                                                        [
-                                                                                            AllModesEnumeration.METRO,
-                                                                                        ],
+                                                                                        ValidityParametersRelStructure.TransportModes(
+                                                                                            value=[
+                                                                                                AllModesEnumeration.METRO,
+                                                                                            ]
+                                                                                        ),
                                                                                         AuthorityRef(
                                                                                             value='',
                                                                                             version='any',
@@ -2074,9 +2076,11 @@ obj = PublicationDelivery(
                                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                                     choice=[
-                                                                                        [
-                                                                                            AllModesEnumeration.RAIL,
-                                                                                        ],
+                                                                                        ValidityParametersRelStructure.TransportModes(
+                                                                                            value=[
+                                                                                                AllModesEnumeration.RAIL,
+                                                                                            ]
+                                                                                        ),
                                                                                         TransportSubmode(
                                                                                             choice=RailSubmode(
                                                                                                 value=RailSubmodeEnumeration.LOCAL
@@ -2159,10 +2163,12 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     validity_parameters=ValidityParametersRelStructure(
                                                                         choice=[
-                                                                            [
-                                                                                AllModesEnumeration.BUS,
-                                                                                AllModesEnumeration.TRAM,
-                                                                            ],
+                                                                            ValidityParametersRelStructure.TransportModes(
+                                                                                value=[
+                                                                                    AllModesEnumeration.BUS,
+                                                                                    AllModesEnumeration.TRAM,
+                                                                                ]
+                                                                            ),
                                                                             AuthorityRef(
                                                                                 value='',
                                                                                 version='any',
@@ -2251,9 +2257,11 @@ obj = PublicationDelivery(
                                                                                 version='any',
                                                                                 ref='idfm:funi_de_Montmartre'
                                                                             ),
-                                                                            [
-                                                                                AllModesEnumeration.FUNICULAR,
-                                                                            ],
+                                                                            ValidityParametersRelStructure.TransportModes(
+                                                                                value=[
+                                                                                    AllModesEnumeration.FUNICULAR,
+                                                                                ]
+                                                                            ),
                                                                             AuthorityRef(
                                                                                 value='',
                                                                                 version='any',
@@ -2778,9 +2786,11 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameters=ValidityParametersRelStructure(
                                                             choice=[
-                                                                [
-                                                                    AllModesEnumeration.BUS,
-                                                                ],
+                                                                ValidityParametersRelStructure.TransportModes(
+                                                                    value=[
+                                                                        AllModesEnumeration.BUS,
+                                                                    ]
+                                                                ),
                                                                 TransportSubmode(
                                                                     choice=BusSubmode(
                                                                         value=BusSubmodeEnumeration.NIGHT_BUS
@@ -2912,9 +2922,11 @@ obj = PublicationDelivery(
                                                         ),
                                                         validity_parameters=ValidityParametersRelStructure(
                                                             choice=[
-                                                                [
-                                                                    AllModesEnumeration.BUS,
-                                                                ],
+                                                                ValidityParametersRelStructure.TransportModes(
+                                                                    value=[
+                                                                        AllModesEnumeration.BUS,
+                                                                    ]
+                                                                ),
                                                                 TransportSubmode(
                                                                     choice=BusSubmode(
                                                                         value=BusSubmodeEnumeration.NIGHT_BUS
@@ -3387,10 +3399,12 @@ obj = PublicationDelivery(
                                                                 order=1,
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllModesEnumeration.METRO,
-                                                                            AllModesEnumeration.RAIL,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.TransportModes(
+                                                                            value=[
+                                                                                AllModesEnumeration.METRO,
+                                                                                AllModesEnumeration.RAIL,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 ),
                                                                 time_interval_ref_or_parking_charge_band_ref_or_time_structure_factor_ref=TimeIntervalRef(
@@ -3410,10 +3424,12 @@ obj = PublicationDelivery(
                                                                 order=2,
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllModesEnumeration.BUS,
-                                                                            AllModesEnumeration.TRAM,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.TransportModes(
+                                                                            value=[
+                                                                                AllModesEnumeration.BUS,
+                                                                                AllModesEnumeration.TRAM,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 ),
                                                                 time_interval_ref_or_parking_charge_band_ref_or_time_structure_factor_ref=TimeIntervalRef(
@@ -3569,9 +3585,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllModesEnumeration.BUS,
-                                                            ],
+                                                            ValidityParametersRelStructure.TransportModes(
+                                                                value=[
+                                                                    AllModesEnumeration.BUS,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -4063,9 +4081,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllModesEnumeration.BUS,
-                                                            ],
+                                                            ValidityParametersRelStructure.TransportModes(
+                                                                value=[
+                                                                    AllModesEnumeration.BUS,
+                                                                ]
+                                                            ),
                                                             AuthorityRef(
                                                                 value='',
                                                                 version='any',
@@ -4089,9 +4109,11 @@ obj = PublicationDelivery(
                                                                 validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllModesEnumeration.TRAM,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.TransportModes(
+                                                                            value=[
+                                                                                AllModesEnumeration.TRAM,
+                                                                            ]
+                                                                        ),
                                                                         LineRef(
                                                                             value='',
                                                                             version='any',

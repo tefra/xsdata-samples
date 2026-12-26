@@ -284,9 +284,11 @@ obj = PublicationDelivery(
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
                                                             choice=[
-                                                                [
-                                                                    AllPublicTransportModesEnumeration.RAIL,
-                                                                ],
+                                                                ValidityParametersRelStructure.VehicleModes(
+                                                                    value=[
+                                                                        AllPublicTransportModesEnumeration.RAIL,
+                                                                    ]
+                                                                ),
                                                             ]
                                                         ),
                                                         includes=GenericParameterAssignmentsRelStructure(

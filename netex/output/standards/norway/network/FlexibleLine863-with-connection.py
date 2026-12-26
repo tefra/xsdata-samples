@@ -34,6 +34,7 @@ from netex.models.flexible_area import FlexibleArea
 from netex.models.flexible_line import FlexibleLine
 from netex.models.flexible_line_ref import FlexibleLineRef
 from netex.models.flexible_line_type_enumeration import FlexibleLineTypeEnumeration
+from netex.models.flexible_line_version_structure import FlexibleLineVersionStructure
 from netex.models.flexible_stop_assignment import FlexibleStopAssignment
 from netex.models.flexible_stop_place import FlexibleStopPlace
 from netex.models.flexible_stop_place_ref import FlexibleStopPlaceRef
@@ -624,9 +625,11 @@ obj = PublicationDelivery(
                                             ContactStructure(
                                                 phone='04144'
                                             ),
-                                            [
-                                                BookingMethodEnumeration.CALL_OFFICE,
-                                            ],
+                                            FlexibleLineVersionStructure.BookingMethods(
+                                                value=[
+                                                    BookingMethodEnumeration.CALL_OFFICE,
+                                                ]
+                                            ),
                                             PurchaseWhenEnumeration.UNTIL_PREVIOUS_DAY,
                                             XmlTime(12, 0, 0, 0),
                                             MultilingualString(

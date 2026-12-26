@@ -9089,9 +9089,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.METRO,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.METRO,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -9125,11 +9127,13 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.BUS,
-                                                                AllPublicTransportModesEnumeration.TRAM,
-                                                                AllPublicTransportModesEnumeration.WATER,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.BUS,
+                                                                    AllPublicTransportModesEnumeration.TRAM,
+                                                                    AllPublicTransportModesEnumeration.WATER,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -9223,9 +9227,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -9464,14 +9470,16 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                                AllPublicTransportModesEnumeration.METRO,
-                                                                AllPublicTransportModesEnumeration.BUS,
-                                                                AllPublicTransportModesEnumeration.TRAM,
-                                                                AllPublicTransportModesEnumeration.WATER,
-                                                                AllPublicTransportModesEnumeration.CABLEWAY,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                    AllPublicTransportModesEnumeration.METRO,
+                                                                    AllPublicTransportModesEnumeration.BUS,
+                                                                    AllPublicTransportModesEnumeration.TRAM,
+                                                                    AllPublicTransportModesEnumeration.WATER,
+                                                                    AllPublicTransportModesEnumeration.CABLEWAY,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -9876,9 +9884,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.RAIL,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.RAIL,
+                                                                            ]
+                                                                        ),
                                                                         TransportSubmode(
                                                                             choice=RailSubmode(
                                                                                 value=RailSubmodeEnumeration.SUBURBAN_RAILWAY
@@ -9908,9 +9918,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.METRO,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.METRO,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -9930,10 +9942,12 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.BUS,
-                                                                            AllPublicTransportModesEnumeration.TRAM,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.BUS,
+                                                                                AllPublicTransportModesEnumeration.TRAM,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -9953,9 +9967,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.WATER,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.WATER,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -9975,9 +9991,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.CABLEWAY,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.CABLEWAY,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -10414,9 +10432,11 @@ obj = PublicationDelivery(
                                                                 charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.WATER,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.WATER,
+                                                                            ]
+                                                                        ),
                                                                         GroupOfLinesRef(
                                                                             value='',
                                                                             version='any',
@@ -10437,9 +10457,11 @@ obj = PublicationDelivery(
                                                                 charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.CABLEWAY,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.CABLEWAY,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -10563,9 +10585,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.RAIL,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.RAIL,
+                                                                            ]
+                                                                        ),
                                                                         TransportSubmode(
                                                                             choice=RailSubmode(
                                                                                 value=RailSubmodeEnumeration.SUBURBAN_RAILWAY
@@ -10595,13 +10619,15 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.BUS,
-                                                                            AllPublicTransportModesEnumeration.METRO,
-                                                                            AllPublicTransportModesEnumeration.TRAM,
-                                                                            AllPublicTransportModesEnumeration.WATER,
-                                                                            AllPublicTransportModesEnumeration.CABLEWAY,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.BUS,
+                                                                                AllPublicTransportModesEnumeration.METRO,
+                                                                                AllPublicTransportModesEnumeration.TRAM,
+                                                                                AllPublicTransportModesEnumeration.WATER,
+                                                                                AllPublicTransportModesEnumeration.CABLEWAY,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -11248,12 +11274,14 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.METRO,
-                                                                            AllPublicTransportModesEnumeration.TRAM,
-                                                                            AllPublicTransportModesEnumeration.BUS,
-                                                                            AllPublicTransportModesEnumeration.CABLEWAY,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.METRO,
+                                                                                AllPublicTransportModesEnumeration.TRAM,
+                                                                                AllPublicTransportModesEnumeration.BUS,
+                                                                                AllPublicTransportModesEnumeration.CABLEWAY,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -11273,9 +11301,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.RAIL,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.RAIL,
+                                                                            ]
+                                                                        ),
                                                                         FareZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -11300,9 +11330,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.RAIL,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.RAIL,
+                                                                            ]
+                                                                        ),
                                                                         FareZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -11333,9 +11365,11 @@ obj = PublicationDelivery(
                                                                 charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.WATER,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.WATER,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -12116,9 +12150,11 @@ obj = PublicationDelivery(
                                                     order=2,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -12370,9 +12406,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.BUS,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.BUS,
+                                                                            ]
+                                                                        ),
                                                                         TypeOfServiceRef(
                                                                             value='',
                                                                             version='any',
@@ -12402,9 +12440,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.METRO,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.METRO,
+                                                                            ]
+                                                                        ),
                                                                         NetworkRef(
                                                                             value='',
                                                                             version='any',
@@ -12429,9 +12469,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.TRAM,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.TRAM,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -12461,9 +12503,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.WATER,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.WATER,
+                                                                            ]
+                                                                        ),
                                                                         GroupOfLinesRef(
                                                                             value='',
                                                                             version='any',
@@ -12498,9 +12542,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.CABLEWAY,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.CABLEWAY,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -12534,9 +12580,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.RAIL,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.RAIL,
+                                                                            ]
+                                                                        ),
                                                                         FareZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -12566,9 +12614,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.RAIL,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.RAIL,
+                                                                            ]
+                                                                        ),
                                                                         FareZoneRef(
                                                                             value='',
                                                                             version='any',
@@ -12603,9 +12653,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.RAIL,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.RAIL,
+                                                                            ]
+                                                                        ),
                                                                         GroupOfOperatorsRef(
                                                                             value='',
                                                                             version='any',
@@ -12631,9 +12683,11 @@ obj = PublicationDelivery(
                                                                 charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.RAIL,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.RAIL,
+                                                                            ]
+                                                                        ),
                                                                         OperatorRef(
                                                                             value='',
                                                                             version='any',
@@ -12681,10 +12735,12 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.BUS,
-                                                                            AllPublicTransportModesEnumeration.TRAM,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.BUS,
+                                                                                AllPublicTransportModesEnumeration.TRAM,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -12704,9 +12760,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.CABLEWAY,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.CABLEWAY,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -12978,9 +13036,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.METRO,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.METRO,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -13001,10 +13061,12 @@ obj = PublicationDelivery(
                                                                 charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.BUS,
-                                                                            AllPublicTransportModesEnumeration.TRAM,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.BUS,
+                                                                                AllPublicTransportModesEnumeration.TRAM,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -13025,9 +13087,11 @@ obj = PublicationDelivery(
                                                                 charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.RAIL,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.RAIL,
+                                                                            ]
+                                                                        ),
                                                                         GroupOfLinesRef(
                                                                             value='',
                                                                             version='any',
@@ -13230,10 +13294,12 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.METRO,
-                                                                            AllPublicTransportModesEnumeration.BUS,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.METRO,
+                                                                                AllPublicTransportModesEnumeration.BUS,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -13248,9 +13314,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.TRAM,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.TRAM,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -13265,9 +13333,11 @@ obj = PublicationDelivery(
                                                                 ),
                                                                 validity_parameters=ValidityParametersRelStructure(
                                                                     choice=[
-                                                                        [
-                                                                            AllPublicTransportModesEnumeration.RAIL,
-                                                                        ],
+                                                                        ValidityParametersRelStructure.VehicleModes(
+                                                                            value=[
+                                                                                AllPublicTransportModesEnumeration.RAIL,
+                                                                            ]
+                                                                        ),
                                                                     ]
                                                                 )
                                                             ),
@@ -13454,9 +13524,11 @@ obj = PublicationDelivery(
                                                     order=3,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.BUS,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.BUS,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -15520,9 +15592,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.METRO,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.METRO,
+                                                                                        ]
+                                                                                    ),
                                                                                 ]
                                                                             )
                                                                         ),
@@ -15557,9 +15631,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.METRO,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.METRO,
+                                                                                        ]
+                                                                                    ),
                                                                                 ]
                                                                             )
                                                                         ),
@@ -27983,9 +28059,11 @@ obj = PublicationDelivery(
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.METRO,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.METRO,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -28037,9 +28115,11 @@ obj = PublicationDelivery(
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.METRO,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.METRO,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -28588,9 +28668,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.RAIL,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.RAIL,
+                                                                                        ]
+                                                                                    ),
                                                                                     FareZoneRef(
                                                                                         value='',
                                                                                         version='any',
@@ -28646,9 +28728,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.RAIL,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.RAIL,
+                                                                                        ]
+                                                                                    ),
                                                                                     FareZoneRef(
                                                                                         value='',
                                                                                         version='any',
@@ -28686,9 +28770,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.METRO,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.METRO,
+                                                                                        ]
+                                                                                    ),
                                                                                     FareZoneRef(
                                                                                         value='',
                                                                                         version='any',
@@ -28749,9 +28835,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.RAIL,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.RAIL,
+                                                                                        ]
+                                                                                    ),
                                                                                 ]
                                                                             )
                                                                         ),
@@ -28789,9 +28877,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.METRO,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.METRO,
+                                                                                        ]
+                                                                                    ),
                                                                                     TariffZoneRef(
                                                                                         value='',
                                                                                         version='any',
@@ -28842,9 +28932,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.RAIL,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.RAIL,
+                                                                                        ]
+                                                                                    ),
                                                                                     FareZoneRef(
                                                                                         value='',
                                                                                         version='any',
@@ -32870,9 +32962,11 @@ obj = PublicationDelivery(
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -32895,9 +32989,11 @@ obj = PublicationDelivery(
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                             TransportSubmode(
                                                                 choice=RailSubmode(
                                                                     value=RailSubmodeEnumeration.LOCAL
@@ -32934,10 +33030,12 @@ obj = PublicationDelivery(
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.METRO,
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.METRO,
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -33319,9 +33417,11 @@ obj = PublicationDelivery(
                                                     charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -33351,9 +33451,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.METRO,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.METRO,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -33493,9 +33595,11 @@ obj = PublicationDelivery(
                                                     charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -33525,9 +33629,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.METRO,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.METRO,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -33645,9 +33751,11 @@ obj = PublicationDelivery(
                                                     charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -33677,9 +33785,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.METRO,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.METRO,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -33885,9 +33995,11 @@ obj = PublicationDelivery(
                                                     charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -33917,9 +34029,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.METRO,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.METRO,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -34059,9 +34173,11 @@ obj = PublicationDelivery(
                                                     charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -34091,9 +34207,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.METRO,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.METRO,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -34233,9 +34351,11 @@ obj = PublicationDelivery(
                                                     charging_basis=ChargingBasisEnumeration.DISCOUNTED,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.RAIL,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.RAIL,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -34265,9 +34385,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.METRO,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.METRO,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -35199,10 +35321,12 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.BUS,
-                                                                AllPublicTransportModesEnumeration.TRAM,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.BUS,
+                                                                    AllPublicTransportModesEnumeration.TRAM,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -35260,9 +35384,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.BUS,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.BUS,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -35394,9 +35520,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.WATER,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.WATER,
+                                                                                        ]
+                                                                                    ),
                                                                                 ]
                                                                             )
                                                                         ),
@@ -35442,9 +35570,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.WATER,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.WATER,
+                                                                                        ]
+                                                                                    ),
                                                                                 ]
                                                                             )
                                                                         ),
@@ -35490,9 +35620,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.WATER,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.WATER,
+                                                                                        ]
+                                                                                    ),
                                                                                 ]
                                                                             )
                                                                         ),
@@ -35564,9 +35696,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.WATER,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.WATER,
+                                                                                        ]
+                                                                                    ),
                                                                                 ]
                                                                             )
                                                                         ),
@@ -36209,9 +36343,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.WATER,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.WATER,
+                                                                                        ]
+                                                                                    ),
                                                                                 ]
                                                                             )
                                                                         ),
@@ -37202,9 +37338,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.WATER,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.WATER,
+                                                                                        ]
+                                                                                    ),
                                                                                     GroupOfLinesRef(
                                                                                         value='',
                                                                                         ref='ea:RiverBus'
@@ -37446,9 +37584,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.WATER,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.WATER,
+                                                                                        ]
+                                                                                    ),
                                                                                 ]
                                                                             )
                                                                         ),
@@ -37757,9 +37897,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.WATER,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.WATER,
+                                                                                        ]
+                                                                                    ),
                                                                                 ]
                                                                             )
                                                                         ),
@@ -38089,9 +38231,11 @@ obj = PublicationDelivery(
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.WATER,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.WATER,
+                                                                ]
+                                                            ),
                                                             TransportSubmode(
                                                                 choice=WaterSubmode(
                                                                     value=WaterSubmodeEnumeration.RIVER_BUS
@@ -38175,9 +38319,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.WATER,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.WATER,
+                                                                ]
+                                                            ),
                                                             TransportSubmode(
                                                                 choice=WaterSubmode(
                                                                     value=WaterSubmodeEnumeration.SIGHTSEEING_SERVICE
@@ -38214,9 +38360,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.WATER,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.WATER,
+                                                                ]
+                                                            ),
                                                             TransportSubmode(
                                                                 choice=WaterSubmode(
                                                                     value=WaterSubmodeEnumeration.SHUTTLE_FERRY_SERVICE
@@ -38639,9 +38787,11 @@ obj = PublicationDelivery(
                                                     ),
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.WATER,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.WATER,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),
@@ -38972,9 +39122,11 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             validity_parameters=ValidityParametersRelStructure(
                                                                                 choice=[
-                                                                                    [
-                                                                                        AllPublicTransportModesEnumeration.CABLEWAY,
-                                                                                    ],
+                                                                                    ValidityParametersRelStructure.VehicleModes(
+                                                                                        value=[
+                                                                                            AllPublicTransportModesEnumeration.CABLEWAY,
+                                                                                        ]
+                                                                                    ),
                                                                                 ]
                                                                             )
                                                                         ),
@@ -39391,9 +39543,11 @@ obj = PublicationDelivery(
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.CABLEWAY,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.CABLEWAY,
+                                                                ]
+                                                            ),
                                                             TransportSubmode(
                                                                 choice=TelecabinSubmode(
                                                                     value=TelecabinSubmodeEnumeration.TELECABIN
@@ -39426,9 +39580,11 @@ obj = PublicationDelivery(
                                                     order=1,
                                                     validity_parameters=ValidityParametersRelStructure(
                                                         choice=[
-                                                            [
-                                                                AllPublicTransportModesEnumeration.CABLEWAY,
-                                                            ],
+                                                            ValidityParametersRelStructure.VehicleModes(
+                                                                value=[
+                                                                    AllPublicTransportModesEnumeration.CABLEWAY,
+                                                                ]
+                                                            ),
                                                         ]
                                                     )
                                                 ),

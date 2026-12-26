@@ -598,9 +598,11 @@ obj = PublicationDelivery(
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.AND,
                                                         validity_parameters=ValidityParametersRelStructure(
                                                             choice=[
-                                                                [
-                                                                    AllPublicTransportModesEnumeration.RAIL,
-                                                                ],
+                                                                ValidityParametersRelStructure.VehicleModes(
+                                                                    value=[
+                                                                        AllPublicTransportModesEnumeration.RAIL,
+                                                                    ]
+                                                                ),
                                                                 TransportSubmode(
                                                                     choice=RailSubmode(
                                                                         value=RailSubmodeEnumeration.LONG_DISTANCE
@@ -1294,9 +1296,11 @@ obj = PublicationDelivery(
                                                         order=1,
                                                         validity_parameters=ValidityParametersRelStructure(
                                                             choice=[
-                                                                [
-                                                                    AllModesEnumeration.RAIL,
-                                                                ],
+                                                                ValidityParametersRelStructure.TransportModes(
+                                                                    value=[
+                                                                        AllModesEnumeration.RAIL,
+                                                                    ]
+                                                                ),
                                                                 TransportSubmode(
                                                                     choice=RailSubmode(
                                                                         value=RailSubmodeEnumeration.HIGH_SPEED_RAIL
@@ -4959,9 +4963,11 @@ obj = PublicationDelivery(
                                                         validity_parameter_grouping_type=LogicalOperationEnumeration.OR,
                                                         validity_parameters=ValidityParametersRelStructure(
                                                             choice=[
-                                                                [
-                                                                    AllPublicTransportModesEnumeration.RAIL,
-                                                                ],
+                                                                ValidityParametersRelStructure.VehicleModes(
+                                                                    value=[
+                                                                        AllPublicTransportModesEnumeration.RAIL,
+                                                                    ]
+                                                                ),
                                                             ]
                                                         ),
                                                         includes_grouping_type=LogicalOperationEnumeration.OR,
