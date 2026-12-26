@@ -32,8 +32,8 @@ class Vortaro:
             "type": "Element",
         },
     )
-    art: Art | None = field(
-        default=None,
+    art: list[Art] = field(
+        default_factory=list,
         metadata={
             "type": "Element",
         },
