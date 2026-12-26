@@ -27,9 +27,7 @@ class MonitoredCountingStructure:
     :ivar type_of_counted_feature: Open ended type or refined
         classification of what is counted (complement to the information
         coming from the facility type itself)
-    :ivar count: Counted value
-    :ivar percentage: Value as a percentage (0.0 to 100.0) of the
-        maximum possible value
+    :ivar count_or_percentage:
     :ivar trend: Trend of the count
     :ivar accuracy: Accuracy of the count, as a percentage (0.0 to
         100.0), the percentage being a + or - maximum deviation from the
@@ -63,22 +61,23 @@ class MonitoredCountingStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    count: int | None = field(
-        default=None,
+    count_or_percentage: int | Decimal = field(
         metadata={
-            "name": "Count",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    percentage: Decimal | None = field(
-        default=None,
-        metadata={
-            "name": "Percentage",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "min_inclusive": Decimal(0),
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "Count",
+                    "type": int,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Percentage",
+                    "type": Decimal,
+                    "namespace": "http://www.siri.org.uk/siri",
+                    "min_inclusive": Decimal(0),
+                },
+            ),
+        }
     )
     trend: CountingTrendEnumeration | None = field(
         default=None,

@@ -72,8 +72,7 @@ class RecordedCallStructure:
     :ivar order:
     :ivar stop_point_name: Name of SCHEDULED STOP POINT. (Unbounded
         since SIRI 2.0)
-    :ivar extra_call:
-    :ivar cancellation:
+    :ivar extra_call_or_cancellation:
     :ivar prediction_inaccurate:
     :ivar prediction_inaccurate_reason:
     :ivar occupancy:
@@ -168,21 +167,23 @@ class RecordedCallStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    extra_call: ExtraCall | None = field(
+    extra_call_or_cancellation: ExtraCall | bool | None = field(
         default=None,
         metadata={
-            "name": "ExtraCall",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    cancellation: bool | None = field(
-        default=None,
-        metadata={
-            "name": "Cancellation",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "empty_value": "false",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ExtraCall",
+                    "type": ExtraCall,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Cancellation",
+                    "type": bool,
+                    "namespace": "http://www.siri.org.uk/siri",
+                    "empty_value": "false",
+                },
+            ),
         },
     )
     prediction_inaccurate: PredictionInaccurate | None = field(

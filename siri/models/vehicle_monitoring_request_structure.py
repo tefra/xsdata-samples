@@ -29,10 +29,7 @@ class VehicleMonitoringRequestStructure(
 
     :ivar vehicle_monitoring_ref: A predefined scope for making VEHICLE
         requests.
-    :ivar vehicle_ref: Reference to a specific VEHICLE about which data
-        is requested.
-    :ivar line_ref: Filter the results to include only vehicles for the
-        specific LINE.
+    :ivar vehicle_ref_or_line_ref:
     :ivar direction_ref: Filter the results to include only VEHICLEs
         going to this DIRECTION.
     :ivar language: Preferred languages in which to return text values.
@@ -60,21 +57,25 @@ class VehicleMonitoringRequestStructure(
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    vehicle_ref: VehicleRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "VehicleRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    line_ref: LineRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "LineRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+    vehicle_ref_or_line_ref: VehicleRefStructure | LineRefStructure | None = (
+        field(
+            default=None,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "VehicleRef",
+                        "type": VehicleRefStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "LineRef",
+                        "type": LineRefStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+            },
+        )
     )
     direction_ref: DirectionRefStructure | None = field(
         default=None,

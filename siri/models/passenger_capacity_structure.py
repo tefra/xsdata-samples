@@ -26,10 +26,8 @@ class PassengerCapacityStructure:
     2.1).
 
     :ivar compound_train_ref:
-    :ivar train_ref:
-    :ivar train_in_compound_train_ref:
-    :ivar train_element_ref:
-    :ivar train_component_ref:
+    :ivar train_ref_or_train_in_compound_train_ref:
+    :ivar train_element_ref_or_train_component_ref:
     :ivar entrance_to_vehicle_ref:
     :ivar fare_class: Fare class in VEHICLE for which occupancy or
         capacities are specified.
@@ -60,36 +58,44 @@ class PassengerCapacityStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    train_ref: TrainRef | None = field(
+    train_ref_or_train_in_compound_train_ref: (
+        TrainRef | TrainInCompoundTrainRef | None
+    ) = field(
         default=None,
         metadata={
-            "name": "TrainRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "TrainRef",
+                    "type": TrainRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "TrainInCompoundTrainRef",
+                    "type": TrainInCompoundTrainRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
-    train_in_compound_train_ref: TrainInCompoundTrainRef | None = field(
+    train_element_ref_or_train_component_ref: (
+        TrainElementRef | TrainComponentRef | None
+    ) = field(
         default=None,
         metadata={
-            "name": "TrainInCompoundTrainRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    train_element_ref: TrainElementRef | None = field(
-        default=None,
-        metadata={
-            "name": "TrainElementRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    train_component_ref: TrainComponentRef | None = field(
-        default=None,
-        metadata={
-            "name": "TrainComponentRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "TrainElementRef",
+                    "type": TrainElementRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "TrainComponentRef",
+                    "type": TrainComponentRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     entrance_to_vehicle_ref: EntranceToVehicleRef | None = field(

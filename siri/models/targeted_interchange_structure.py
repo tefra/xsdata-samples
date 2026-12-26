@@ -27,13 +27,8 @@ class TargetedInterchangeStructure:
     :ivar interchange_code:
     :ivar distributor_vehicle_journey_ref: Reference to a (dated)
         distributor VEHICLE JOURNEY.
-    :ivar distributor_connection_link_ref: Reference to a physical
-        CONNECTION LINK over which the SERVICE JOURNEY INTERCHANGE takes
-        place.
-    :ivar distributor_connection_link: Link to Interchange stop from
-        which the distributor journey departs. If omitted: the
-        distributor journey stop is the same as the feeder journey stop,
-        i.e. that of theh dated call.
+    :ivar
+        distributor_connection_link_ref_or_distributor_connection_link:
     :ivar distributor_visit_number:
     :ivar distributor_order: For implementations for which Order is not
         used for VisitNumber, (i.e. if VisitNumberIsOrder is false) then
@@ -77,23 +72,24 @@ class TargetedInterchangeStructure:
             "namespace": "http://www.siri.org.uk/siri",
         }
     )
-    distributor_connection_link_ref: ConnectionLinkRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "DistributorConnectionLinkRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    distributor_connection_link: (
-        ContextualisedConnectionLinkStructure | None
+    distributor_connection_link_ref_or_distributor_connection_link: (
+        ConnectionLinkRefStructure | ContextualisedConnectionLinkStructure
     ) = field(
-        default=None,
         metadata={
-            "name": "DistributorConnectionLink",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "DistributorConnectionLinkRef",
+                    "type": ConnectionLinkRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "DistributorConnectionLink",
+                    "type": ContextualisedConnectionLinkStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )
     distributor_visit_number: DistributorVisitNumber | None = field(
         default=None,

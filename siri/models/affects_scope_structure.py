@@ -127,26 +127,25 @@ class AffectsScopeStructure:
 
     @dataclass(kw_only=True)
     class Operators:
-        """
-        :ivar all_operators: All OPERATORs. DEPRECATED since SIRI 2.1
-        :ivar affected_operator: Operators of services affected by
-            SITUATION.
-        """
-
-        all_operators: EmptyType | None = field(
-            default=None,
-            metadata={
-                "name": "AllOperators",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        affected_operator: list[AffectedOperatorStructure] = field(
+        all_operators_or_affected_operator: list[
+            EmptyType | AffectedOperatorStructure
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "AffectedOperator",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "AllOperators",
+                        "type": EmptyType,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "AffectedOperator",
+                        "type": AffectedOperatorStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
             },
         )
 

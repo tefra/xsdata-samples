@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from siri.models.direct_position_type import DirectPositionType
 from siri.models.pos import Pos
@@ -10,27 +11,31 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class EnvelopeType:
-    lower_corner: DirectPositionType | None = field(
-        default=None,
-        metadata={
-            "name": "lowerCorner",
-            "type": "Element",
-            "namespace": "http://www.opengis.net/gml/3.2",
-        },
-    )
-    upper_corner: DirectPositionType | None = field(
-        default=None,
-        metadata={
-            "name": "upperCorner",
-            "type": "Element",
-            "namespace": "http://www.opengis.net/gml/3.2",
-        },
-    )
-    pos: list[Pos] = field(
+    lower_corner_or_upper_corner_or_pos: list[
+        EnvelopeType.LowerCorner | EnvelopeType.UpperCorner | Pos
+    ] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-            "namespace": "http://www.opengis.net/gml/3.2",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "lowerCorner",
+                    "type": ForwardRef("EnvelopeType.LowerCorner"),
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+                {
+                    "name": "upperCorner",
+                    "type": ForwardRef("EnvelopeType.UpperCorner"),
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                },
+                {
+                    "name": "pos",
+                    "type": Pos,
+                    "namespace": "http://www.opengis.net/gml/3.2",
+                    "max_occurs": 2,
+                },
+            ),
+            "min_occurs": 2,
             "max_occurs": 2,
         },
     )
@@ -48,3 +53,11 @@ class EnvelopeType:
             "type": "Attribute",
         },
     )
+
+    @dataclass(kw_only=True)
+    class LowerCorner(DirectPositionType):
+        pass
+
+    @dataclass(kw_only=True)
+    class UpperCorner(DirectPositionType):
+        pass

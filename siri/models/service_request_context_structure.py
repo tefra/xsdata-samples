@@ -39,10 +39,7 @@ class ServiceRequestContextStructure:
     :ivar data_name_spaces: Default names pace used to scope data
         identifiers.
     :ivar language: Preferred languages in which to return text values.
-    :ivar wgs_decimal_degrees: Geospatial coordinates are given as Wgs
-        84 Latiude and longitude, decimial degrees of arc.
-    :ivar gml_coordinate_format: Name of GML Coordinate format used for
-        Geospatial points in responses.
+    :ivar wgs_decimal_degrees_or_gml_coordinate_format:
     :ivar distance_units: Units for Distance Type. Default is metres.
         (since SIRI 2.0)
     :ivar velocity_units: Units for Distance Type. Default is metres per
@@ -145,21 +142,25 @@ class ServiceRequestContextStructure:
             "empty_value": "en",
         },
     )
-    wgs_decimal_degrees: EmptyType | None = field(
-        default=None,
-        metadata={
-            "name": "WgsDecimalDegrees",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    gml_coordinate_format: str | None = field(
-        default=None,
-        metadata={
-            "name": "GmlCoordinateFormat",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+    wgs_decimal_degrees_or_gml_coordinate_format: EmptyType | str | None = (
+        field(
+            default=None,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "WgsDecimalDegrees",
+                        "type": EmptyType,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "GmlCoordinateFormat",
+                        "type": str,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+            },
+        )
     )
     distance_units: str | None = field(
         default=None,

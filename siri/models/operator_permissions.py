@@ -14,26 +14,27 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 class OperatorPermissions:
     """
     The OPERATOR data that the participant may access.
-
-    :ivar allow_all:
-    :ivar operator_permission: Participant's permission for this
-        OPERATOR.
     """
 
     class Meta:
         namespace = "http://www.siri.org.uk/siri"
 
-    allow_all: AllowAll | None = field(
-        default=None,
-        metadata={
-            "name": "AllowAll",
-            "type": "Element",
-        },
-    )
-    operator_permission: list[OperatorPermissionStructure] = field(
+    allow_all_or_operator_permission: list[
+        AllowAll | OperatorPermissionStructure
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "OperatorPermission",
-            "type": "Element",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "AllowAll",
+                    "type": AllowAll,
+                },
+                {
+                    "name": "OperatorPermission",
+                    "type": OperatorPermissionStructure,
+                },
+            ),
+            "min_occurs": 1,
         },
     )

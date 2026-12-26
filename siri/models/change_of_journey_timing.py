@@ -20,9 +20,7 @@ class ChangeOfJourneyTiming:
     :ivar dated_vehicle_journey_ref:
     :ivar type_of_change: Type/reason for the change (respacing,
         resorption, etc.)
-    :ivar relative_time: Changes to subsequent Calls can be applied
-        using different change models. MINIMAL, LINEAR, STATISTIC
-    :ivar timed_calls:
+    :ivar relative_time_or_timed_calls:
     """
 
     dated_vehicle_journey_ref: FramedVehicleJourneyRefStructure = field(
@@ -39,19 +37,20 @@ class ChangeOfJourneyTiming:
             "namespace": "http://www.siri.org.uk/siri",
         }
     )
-    relative_time: RelativeTime | None = field(
-        default=None,
+    relative_time_or_timed_calls: RelativeTime | TimedCalls = field(
         metadata={
-            "name": "RelativeTime",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    timed_calls: TimedCalls | None = field(
-        default=None,
-        metadata={
-            "name": "TimedCalls",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "RelativeTime",
+                    "type": RelativeTime,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "TimedCalls",
+                    "type": TimedCalls,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )

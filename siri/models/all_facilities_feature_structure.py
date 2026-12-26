@@ -30,133 +30,107 @@ class AllFacilitiesFeatureStructure:
     Description of the features of any of the available facilities.
     """
 
-    access_facility: AccessFacility | None = field(
-        default=None,
+    choice: (
+        AccessFacility
+        | AccommodationFacility
+        | AssistanceFacility
+        | FareClassFacility
+        | HireFacility
+        | LuggageFacility
+        | MobilityFacility
+        | NuisanceFacility
+        | ParkingFacility
+        | PassengerCommsFacility
+        | PassengerInformationFacility
+        | RefreshmentFacility
+        | ReservedSpaceFacility
+        | RetailFacility
+        | SanitaryFacility
+        | TicketingFacility
+    ) = field(
         metadata={
-            "name": "AccessFacility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    accommodation_facility: AccommodationFacility | None = field(
-        default=None,
-        metadata={
-            "name": "AccommodationFacility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    assistance_facility: AssistanceFacility | None = field(
-        default=None,
-        metadata={
-            "name": "AssistanceFacility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    fare_class_facility: FareClassFacility | None = field(
-        default=None,
-        metadata={
-            "name": "FareClassFacility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    hire_facility: HireFacility | None = field(
-        default=None,
-        metadata={
-            "name": "HireFacility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    luggage_facility: LuggageFacility | None = field(
-        default=None,
-        metadata={
-            "name": "LuggageFacility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    mobility_facility: MobilityFacility | None = field(
-        default=None,
-        metadata={
-            "name": "MobilityFacility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    nuisance_facility: NuisanceFacility | None = field(
-        default=None,
-        metadata={
-            "name": "NuisanceFacility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    parking_facility: ParkingFacility | None = field(
-        default=None,
-        metadata={
-            "name": "ParkingFacility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    passenger_comms_facility: PassengerCommsFacility | None = field(
-        default=None,
-        metadata={
-            "name": "PassengerCommsFacility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    passenger_information_facility: PassengerInformationFacility | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "PassengerInformationFacility",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-    )
-    refreshment_facility: RefreshmentFacility | None = field(
-        default=None,
-        metadata={
-            "name": "RefreshmentFacility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    reserved_space_facility: ReservedSpaceFacility | None = field(
-        default=None,
-        metadata={
-            "name": "ReservedSpaceFacility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    retail_facility: RetailFacility | None = field(
-        default=None,
-        metadata={
-            "name": "RetailFacility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    sanitary_facility: SanitaryFacility | None = field(
-        default=None,
-        metadata={
-            "name": "SanitaryFacility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    ticketing_facility: TicketingFacility | None = field(
-        default=None,
-        metadata={
-            "name": "TicketingFacility",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "AccessFacility",
+                    "type": AccessFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "AccommodationFacility",
+                    "type": AccommodationFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "AssistanceFacility",
+                    "type": AssistanceFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "FareClassFacility",
+                    "type": FareClassFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "HireFacility",
+                    "type": HireFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "LuggageFacility",
+                    "type": LuggageFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "MobilityFacility",
+                    "type": MobilityFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "NuisanceFacility",
+                    "type": NuisanceFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ParkingFacility",
+                    "type": ParkingFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "PassengerCommsFacility",
+                    "type": PassengerCommsFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "PassengerInformationFacility",
+                    "type": PassengerInformationFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "RefreshmentFacility",
+                    "type": RefreshmentFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ReservedSpaceFacility",
+                    "type": ReservedSpaceFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "RetailFacility",
+                    "type": RetailFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "SanitaryFacility",
+                    "type": SanitaryFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "TicketingFacility",
+                    "type": TicketingFacility,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )

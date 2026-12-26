@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from xsdata.models.datatype import XmlDateTime, XmlDuration
 
@@ -79,14 +80,7 @@ class SituationExchangeRequestStructure(
         currently within their publication window should be included.
         Otherwise all incidents will be included. Default is false
     :ivar vehicle_mode:
-    :ivar air_submode:
-    :ivar bus_submode:
-    :ivar coach_submode:
-    :ivar metro_submode:
-    :ivar rail_submode:
-    :ivar tram_submode:
-    :ivar water_submode:
-    :ivar telecabin_submode:
+    :ivar choice:
     :ivar access_mode:
     :ivar severity: Severity filter value to apply: only SITUATIONs with
         a severity greater than or equal to the specified value will be
@@ -110,18 +104,14 @@ class SituationExchangeRequestStructure(
     :ivar operational_unit_ref: OPERATIONAL UNIT responsible for
         managing services.
     :ivar network_ref: Reference to a NETWORK.
-    :ivar line_ref: Filter the results to include only the given line.
-    :ivar lines: Filter the results to include only situations along the
-        given LINEs.
+    :ivar line_ref_or_lines:
     :ivar stop_point_ref:
     :ivar connection_link_ref:
     :ivar facility_ref:
     :ivar stop_place_ref: Reference to a STOP PLACE.
     :ivar stop_place_component_ref: Reference to part of a STOP PLACE.
         (since SIRI 2.0)
-    :ivar framed_vehicle_journey_ref: Refercence to a VEHICLE JOURNEY
-        framed by the day. SIRI 2.0
-    :ivar vehicle_journey_ref:
+    :ivar framed_vehicle_journey_ref_or_vehicle_journey_ref:
     :ivar interchange_ref:
     :ivar vehicle_ref:
     :ivar country_ref: Reference to a COUNTRY where incident takes place
@@ -187,68 +177,62 @@ class SituationExchangeRequestStructure(
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    air_submode: AirSubmode | None = field(
+    choice: (
+        AirSubmode
+        | BusSubmode
+        | CoachSubmode
+        | MetroSubmode
+        | RailSubmode
+        | TramSubmode
+        | WaterSubmode
+        | TelecabinSubmode
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "AirSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    bus_submode: BusSubmode | None = field(
-        default=None,
-        metadata={
-            "name": "BusSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    coach_submode: CoachSubmode | None = field(
-        default=None,
-        metadata={
-            "name": "CoachSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    metro_submode: MetroSubmode | None = field(
-        default=None,
-        metadata={
-            "name": "MetroSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    rail_submode: RailSubmode | None = field(
-        default=None,
-        metadata={
-            "name": "RailSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    tram_submode: TramSubmode | None = field(
-        default=None,
-        metadata={
-            "name": "TramSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    water_submode: WaterSubmode | None = field(
-        default=None,
-        metadata={
-            "name": "WaterSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    telecabin_submode: TelecabinSubmode | None = field(
-        default=None,
-        metadata={
-            "name": "TelecabinSubmode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "AirSubmode",
+                    "type": AirSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "BusSubmode",
+                    "type": BusSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "CoachSubmode",
+                    "type": CoachSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "MetroSubmode",
+                    "type": MetroSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "RailSubmode",
+                    "type": RailSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "TramSubmode",
+                    "type": TramSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "WaterSubmode",
+                    "type": WaterSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "TelecabinSubmode",
+                    "type": TelecabinSubmode,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     access_mode: AccessModesEnumeration | None = field(
@@ -342,20 +326,26 @@ class SituationExchangeRequestStructure(
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    line_ref: list[LineRef] = field(
+    line_ref_or_lines: list[
+        LineRef | SituationExchangeRequestStructure.Lines
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "LineRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    lines: SituationExchangeRequestStructure.Lines | None = field(
-        default=None,
-        metadata={
-            "name": "Lines",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "LineRef",
+                    "type": LineRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Lines",
+                    "type": ForwardRef(
+                        "SituationExchangeRequestStructure.Lines"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     stop_point_ref: list[StopPointRef] = field(
@@ -398,22 +388,24 @@ class SituationExchangeRequestStructure(
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    framed_vehicle_journey_ref: FramedVehicleJourneyRefStructure | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "FramedVehicleJourneyRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-    )
-    vehicle_journey_ref: VehicleJourneyRef | None = field(
+    framed_vehicle_journey_ref_or_vehicle_journey_ref: (
+        FramedVehicleJourneyRefStructure | VehicleJourneyRef | None
+    ) = field(
         default=None,
         metadata={
-            "name": "VehicleJourneyRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "FramedVehicleJourneyRef",
+                    "type": FramedVehicleJourneyRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "VehicleJourneyRef",
+                    "type": VehicleJourneyRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     interchange_ref: InterchangeRef | None = field(

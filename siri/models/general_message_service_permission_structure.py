@@ -42,25 +42,24 @@ class GeneralMessageServicePermissionStructure(AbstractPermissionStructure):
 
     @dataclass(kw_only=True)
     class InfoChannelPermissions:
-        """
-        :ivar allow_all:
-        :ivar info_channel_permission: Participant's permission for this
-            InfoChannel.
-        """
-
-        allow_all: AllowAll | None = field(
-            default=None,
-            metadata={
-                "name": "AllowAll",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        info_channel_permission: list[InfoChannelPermissionStructure] = field(
+        allow_all_or_info_channel_permission: list[
+            AllowAll | InfoChannelPermissionStructure
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "InfoChannelPermission",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "AllowAll",
+                        "type": AllowAll,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "InfoChannelPermission",
+                        "type": InfoChannelPermissionStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
             },
         )

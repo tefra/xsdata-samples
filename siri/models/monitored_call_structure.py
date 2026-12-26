@@ -115,8 +115,7 @@ class MonitoredCallStructure(AbstractMonitoredCallStructure):
         GroupOfControlActions it is assumed that the reference is valid
         for all the ControlActions of the group.
     :ivar aimed_arrival_time:
-    :ivar actual_arrival_time:
-    :ivar expected_arrival_time:
+    :ivar actual_arrival_time_or_expected_arrival_time:
     :ivar latest_expected_arrival_time: Latest time at which a VEHICLE
         will arrive at stop. (since SIRI 2.0)
     :ivar arrival_status:
@@ -132,8 +131,7 @@ class MonitoredCallStructure(AbstractMonitoredCallStructure):
     :ivar arrival_orientation_relative_to_quay:
     :ivar arrival_operator_refs:
     :ivar aimed_departure_time:
-    :ivar actual_departure_time:
-    :ivar expected_departure_time:
+    :ivar actual_departure_time_or_expected_departure_time:
     :ivar provisional_expected_departure_time: Expected departure time
         of VEHICLE without waiting time due to operational actions. For
         people at stop this would normally be shown if different from
@@ -156,10 +154,7 @@ class MonitoredCallStructure(AbstractMonitoredCallStructure):
     :ivar departure_stop_assignment:
     :ivar departure_formation_assignment:
     :ivar departure_orientation_relative_to_quay:
-    :ivar expected_departure_occupancy:
-    :ivar expected_departure_capacities:
-    :ivar recorded_departure_occupancy:
-    :ivar recorded_departure_capacities:
+    :ivar choice:
     :ivar departure_operator_refs:
     :ivar aimed_headway_interval:
     :ivar expected_headway_interval:
@@ -314,20 +309,24 @@ class MonitoredCallStructure(AbstractMonitoredCallStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    actual_arrival_time: ActualArrivalTime | None = field(
+    actual_arrival_time_or_expected_arrival_time: (
+        ActualArrivalTime | ExpectedArrivalTime | None
+    ) = field(
         default=None,
         metadata={
-            "name": "ActualArrivalTime",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    expected_arrival_time: ExpectedArrivalTime | None = field(
-        default=None,
-        metadata={
-            "name": "ExpectedArrivalTime",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ActualArrivalTime",
+                    "type": ActualArrivalTime,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ExpectedArrivalTime",
+                    "type": ExpectedArrivalTime,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     latest_expected_arrival_time: XmlDateTime | None = field(
@@ -420,20 +419,24 @@ class MonitoredCallStructure(AbstractMonitoredCallStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    actual_departure_time: ActualDepartureTime | None = field(
+    actual_departure_time_or_expected_departure_time: (
+        ActualDepartureTime | ExpectedDepartureTime | None
+    ) = field(
         default=None,
         metadata={
-            "name": "ActualDepartureTime",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    expected_departure_time: ExpectedDepartureTime | None = field(
-        default=None,
-        metadata={
-            "name": "ExpectedDepartureTime",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ActualDepartureTime",
+                    "type": ActualDepartureTime,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ExpectedDepartureTime",
+                    "type": ExpectedDepartureTime,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     provisional_expected_departure_time: XmlDateTime | None = field(
@@ -548,36 +551,37 @@ class MonitoredCallStructure(AbstractMonitoredCallStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    expected_departure_occupancy: list[ExpectedDepartureOccupancy] = field(
+    choice: list[
+        ExpectedDepartureOccupancy
+        | ExpectedDepartureCapacities
+        | RecordedDepartureOccupancy
+        | RecordedDepartureCapacities
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "ExpectedDepartureOccupancy",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    expected_departure_capacities: list[ExpectedDepartureCapacities] = field(
-        default_factory=list,
-        metadata={
-            "name": "ExpectedDepartureCapacities",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    recorded_departure_occupancy: list[RecordedDepartureOccupancy] = field(
-        default_factory=list,
-        metadata={
-            "name": "RecordedDepartureOccupancy",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    recorded_departure_capacities: list[RecordedDepartureCapacities] = field(
-        default_factory=list,
-        metadata={
-            "name": "RecordedDepartureCapacities",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ExpectedDepartureOccupancy",
+                    "type": ExpectedDepartureOccupancy,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ExpectedDepartureCapacities",
+                    "type": ExpectedDepartureCapacities,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "RecordedDepartureOccupancy",
+                    "type": RecordedDepartureOccupancy,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "RecordedDepartureCapacities",
+                    "type": RecordedDepartureCapacities,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     departure_operator_refs: list[DepartureOperatorRefs] = field(

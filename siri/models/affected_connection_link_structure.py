@@ -32,16 +32,7 @@ class AffectedConnectionLinkStructure:
         by a SITUATION.
     :ivar connection_name: Name of CONNECTION link affected by a
         SITUATION.
-    :ivar all_lines:
-    :ivar line_ref:
-    :ivar published_line_name:
-    :ivar connecting_stop_point_ref: Reference to other connecting STOP
-        POINT of a CONNECTION link. If blank, both feeder and
-        distributor vehicles go to same stop. Reference to a STOP POINT.
-    :ivar connecting_stop_point_name: Name of other connecting STOP
-        POINT of a CONNECTION link. Derivable from StopRef. (Unbounded
-        since SIRI 2.0)
-    :ivar connecting_zone_ref: Zone in which connecting stop lies.
+    :ivar choice:
     :ivar connection_direction: Direction of SERVICE JOURNEY
         INTERCHANGE. Default is 'both'.
     :ivar affected_path_link: PATH LINKs affected by a SITUATION.
@@ -64,52 +55,49 @@ class AffectedConnectionLinkStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    all_lines: EmptyType | None = field(
-        default=None,
-        metadata={
-            "name": "AllLines",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    line_ref: LineRef | None = field(
-        default=None,
-        metadata={
-            "name": "LineRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    published_line_name: list[PublishedLineName] = field(
+    choice: list[
+        EmptyType
+        | LineRef
+        | PublishedLineName
+        | StopPointRefStructure
+        | NaturalLanguageStringStructure
+        | ZoneRefStructure
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "PublishedLineName",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    connecting_stop_point_ref: StopPointRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "ConnectingStopPointRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    connecting_stop_point_name: list[NaturalLanguageStringStructure] = field(
-        default_factory=list,
-        metadata={
-            "name": "ConnectingStopPointName",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    connecting_zone_ref: ZoneRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "ConnectingZoneRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "AllLines",
+                    "type": EmptyType,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "LineRef",
+                    "type": LineRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "PublishedLineName",
+                    "type": PublishedLineName,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ConnectingStopPointRef",
+                    "type": StopPointRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ConnectingStopPointName",
+                    "type": NaturalLanguageStringStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ConnectingZoneRef",
+                    "type": ZoneRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     connection_direction: ConnectionDirectionEnumeration | None = field(

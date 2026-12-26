@@ -73,9 +73,7 @@ class TimetabledFeederArrivalCancellationStructure(
         to a DESTINATION DISPLAY. (Unbounded since SIRI 2.0)
     :ivar external_line_ref: Alternative identifier of LINE that an
         external system may associate with journey.
-    :ivar branding_ref: Reference to a BRANDING. (since SIRI 2.1)
-    :ivar branding: An arbitrary marketing classification. (since SIRI
-        2.1)
+    :ivar branding_ref_or_branding:
     :ivar reason: Reason for deletion. (Unbounded since SIRI 2.0)
     :ivar extensions:
     """
@@ -212,20 +210,24 @@ class TimetabledFeederArrivalCancellationStructure(
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    branding_ref: BrandingRefStructure | None = field(
+    branding_ref_or_branding: (
+        BrandingRefStructure | BrandingStructure | None
+    ) = field(
         default=None,
         metadata={
-            "name": "BrandingRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    branding: BrandingStructure | None = field(
-        default=None,
-        metadata={
-            "name": "Branding",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "BrandingRef",
+                    "type": BrandingRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Branding",
+                    "type": BrandingStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     reason: list[NaturalLanguageStringStructure] = field(

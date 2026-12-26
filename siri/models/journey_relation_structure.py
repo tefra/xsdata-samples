@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from siri.models.journey_relation_type_enumeration import (
     JourneyRelationTypeEnumeration,
@@ -19,10 +20,7 @@ class JourneyRelationStructure:
     """
     :ivar journey_relation_type: Specifies the type of the relation,
         e.g., joining, splitting, replacement etc. (since SIRI 2.1)
-    :ivar call_info: Information about the stop at which the JOURNEY is
-        related to another JOURNEY. (since SIRI 2.1)
-    :ivar journey_parts: Information about the JOURNEY PARTs for which
-        the JOURNEY has a JOURNEY RELATION. (since SIRI 2.1)
+    :ivar call_info_or_journey_parts:
     :ivar related_journey:
     """
 
@@ -33,21 +31,26 @@ class JourneyRelationStructure:
             "namespace": "http://www.siri.org.uk/siri",
         }
     )
-    call_info: RelatedCallStructure | None = field(
-        default=None,
+    call_info_or_journey_parts: (
+        RelatedCallStructure | JourneyRelationStructure.JourneyParts
+    ) = field(
         metadata={
-            "name": "CallInfo",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    journey_parts: JourneyRelationStructure.JourneyParts | None = field(
-        default=None,
-        metadata={
-            "name": "JourneyParts",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "CallInfo",
+                    "type": RelatedCallStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "JourneyParts",
+                    "type": ForwardRef(
+                        "JourneyRelationStructure.JourneyParts"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )
     related_journey: list[RelatedJourney] = field(
         default_factory=list,

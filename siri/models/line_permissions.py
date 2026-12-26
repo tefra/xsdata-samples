@@ -12,25 +12,27 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 class LinePermissions:
     """
     The LINEs that the participant may access.
-
-    :ivar allow_all:
-    :ivar line_permission: Participant's permission for this LINE.
     """
 
     class Meta:
         namespace = "http://www.siri.org.uk/siri"
 
-    allow_all: AllowAll | None = field(
-        default=None,
-        metadata={
-            "name": "AllowAll",
-            "type": "Element",
-        },
-    )
-    line_permission: list[LinePermissionStructure] = field(
-        default_factory=list,
-        metadata={
-            "name": "LinePermission",
-            "type": "Element",
-        },
+    allow_all_or_line_permission: list[AllowAll | LinePermissionStructure] = (
+        field(
+            default_factory=list,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "AllowAll",
+                        "type": AllowAll,
+                    },
+                    {
+                        "name": "LinePermission",
+                        "type": LinePermissionStructure,
+                    },
+                ),
+                "min_occurs": 1,
+            },
+        )
     )

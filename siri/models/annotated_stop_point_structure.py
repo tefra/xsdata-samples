@@ -113,49 +113,48 @@ class AnnotatedStopPointStructure:
 
     @dataclass(kw_only=True)
     class Features:
-        """
-        :ivar service_feature: Description of Service features of stop.
-        :ivar service_feature_ref:
-        """
-
-        service_feature: list[ServiceFeatureStructure] = field(
+        service_feature_or_service_feature_ref: list[
+            ServiceFeatureStructure | ServiceFeatureRef
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "ServiceFeature",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        service_feature_ref: list[ServiceFeatureRef] = field(
-            default_factory=list,
-            metadata={
-                "name": "ServiceFeatureRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ServiceFeature",
+                        "type": ServiceFeatureStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "ServiceFeatureRef",
+                        "type": ServiceFeatureRef,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
             },
         )
 
     @dataclass(kw_only=True)
     class Lines:
-        """
-        :ivar line_ref: Reference to a LINE that calls at stop.
-        :ivar line_direction: Reference to a LINE that calls at stop.
-            and its direction (since SIRI 2.0)
-        """
-
-        line_ref: list[LineRefStructure] = field(
+        line_ref_or_line_direction: list[
+            LineRefStructure | LineDirectionStructure
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "LineRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        line_direction: list[LineDirectionStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "LineDirection",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "LineRef",
+                        "type": LineRefStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "LineDirection",
+                        "type": LineDirectionStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
             },
         )

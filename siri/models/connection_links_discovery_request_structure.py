@@ -25,12 +25,7 @@ class ConnectionLinksDiscoveryRequestStructure(
     Requests for CONNECTION LINK data for use in service requests. (since
     SIRI 2.0).
 
-    :ivar bounding_box: Rectangle containing stops of ConnectionLinks be
-        returned.
-    :ivar circle: Circle containing stops for ConnectionLinks be
-        returned. Point indicates centre, precision indicates radius
-    :ivar place_ref: Filter the results to include only ConnectionLinks
-        for stops associated with the place.
+    :ivar bounding_box_or_circle_or_place_ref:
     :ivar line_ref: Filter the results to include only ConnectionLinks
         for stops associated with the specified line.
     :ivar operator_ref: Filter the results to include only Stop d run by
@@ -43,28 +38,29 @@ class ConnectionLinksDiscoveryRequestStructure(
     :ivar version: Version number of request. Fixed
     """
 
-    bounding_box: BoundingBoxStructure | None = field(
+    bounding_box_or_circle_or_place_ref: (
+        BoundingBoxStructure | LocationStructure | str | None
+    ) = field(
         default=None,
         metadata={
-            "name": "BoundingBox",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    circle: LocationStructure | None = field(
-        default=None,
-        metadata={
-            "name": "Circle",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    place_ref: str | None = field(
-        default=None,
-        metadata={
-            "name": "PlaceRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "BoundingBox",
+                    "type": BoundingBoxStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Circle",
+                    "type": LocationStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "PlaceRef",
+                    "type": str,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     line_ref: LineRefStructure | None = field(

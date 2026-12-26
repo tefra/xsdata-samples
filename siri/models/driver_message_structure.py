@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from xsdata.models.datatype import XmlDateTime
 
@@ -40,11 +41,7 @@ class DriverMessageStructure(AbstractIdentifiedItemStructure):
         unopen ended.
     :ivar situation_ref:
     :ivar message_heading: Title of the message.
-    :ivar message_contents: Messages, possibly multiple if multiple
-        languages are to be used
-    :ivar message_code: Code corresponding to the message: the code can
-        be used to replace the message content; it has to be agreed
-        between participant ahead of the exchange
+    :ivar message_contents_or_message_code:
     :ivar originated_by_driver: if TRUE means that the message was
         originated by the driver (default FALSE, meaning that the
         Message is sent to the driver)
@@ -97,21 +94,26 @@ class DriverMessageStructure(AbstractIdentifiedItemStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    message_contents: DriverMessageStructure.MessageContents | None = field(
-        default=None,
+    message_contents_or_message_code: (
+        DriverMessageStructure.MessageContents | str
+    ) = field(
         metadata={
-            "name": "MessageContents",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    message_code: str | None = field(
-        default=None,
-        metadata={
-            "name": "MessageCode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "MessageContents",
+                    "type": ForwardRef(
+                        "DriverMessageStructure.MessageContents"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "MessageCode",
+                    "type": str,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )
     originated_by_driver: bool | None = field(
         default=None,
@@ -165,107 +167,89 @@ class DriverMessageStructure(AbstractIdentifiedItemStructure):
 
     @dataclass(kw_only=True)
     class DriverScope:
-        """
-        :ivar employee_ref: Reference to the concerned employee (most
-            probably the driver)
-        :ivar duty_ref: Reference to the concerned duty (work to be
-            performed by a driver on a particular day)
-        :ivar vehicle_ref:
-        :ivar vehicle_journey_ref:
-        :ivar direction_of_line_ref: Reference to the direction of the
-            VEHICLE JOURNEY
-        :ivar line_ref:
-        :ivar transport_authority_ref: AUTHORITY to which the VEHICLE
-            JOURNEY belongs
-        :ivar time_scope: Time scope of the DATED VEHICLE JOURNEY
-        :ivar operator_ref: Reference to the OPERATOR of the DATED
-            VEHICLE JOURNEY to cancel
-        :ivar dated_vehicle_journey_ref: Identification of the DATED
-            VEHICLE JOURNEY to cancel
-        """
+        choice: list[
+            DriverMessageStructure.DriverScope.EmployeeRef
+            | DriverMessageStructure.DriverScope.DutyRef
+            | VehicleRef
+            | VehicleJourneyRef
+            | DirectionRefStructure
+            | LineRef
+            | AuthorityRefStructure
+            | ValidityConditionStructure
+            | OperatorRefStructure
+            | FramedVehicleJourneyRefStructure
+        ] = field(
+            default_factory=list,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "EmployeeRef",
+                        "type": ForwardRef(
+                            "DriverMessageStructure.DriverScope.EmployeeRef"
+                        ),
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "DutyRef",
+                        "type": ForwardRef(
+                            "DriverMessageStructure.DriverScope.DutyRef"
+                        ),
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "VehicleRef",
+                        "type": VehicleRef,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "VehicleJourneyRef",
+                        "type": VehicleJourneyRef,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "DirectionOfLineRef",
+                        "type": DirectionRefStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "LineRef",
+                        "type": LineRef,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "TransportAuthorityRef",
+                        "type": AuthorityRefStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "TimeScope",
+                        "type": ValidityConditionStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "OperatorRef",
+                        "type": OperatorRefStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "DatedVehicleJourneyRef",
+                        "type": FramedVehicleJourneyRefStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
+                "max_occurs": 3,
+            },
+        )
 
-        employee_ref: str | None = field(
-            default=None,
-            metadata={
-                "name": "EmployeeRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        duty_ref: str | None = field(
-            default=None,
-            metadata={
-                "name": "DutyRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        vehicle_ref: VehicleRef | None = field(
-            default=None,
-            metadata={
-                "name": "VehicleRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        vehicle_journey_ref: VehicleJourneyRef | None = field(
-            default=None,
-            metadata={
-                "name": "VehicleJourneyRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        direction_of_line_ref: DirectionRefStructure | None = field(
-            default=None,
-            metadata={
-                "name": "DirectionOfLineRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        line_ref: LineRef | None = field(
-            default=None,
-            metadata={
-                "name": "LineRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        transport_authority_ref: AuthorityRefStructure | None = field(
-            default=None,
-            metadata={
-                "name": "TransportAuthorityRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        time_scope: ValidityConditionStructure | None = field(
-            default=None,
-            metadata={
-                "name": "TimeScope",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        operator_ref: OperatorRefStructure | None = field(
-            default=None,
-            metadata={
-                "name": "OperatorRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        dated_vehicle_journey_ref: FramedVehicleJourneyRefStructure | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "DatedVehicleJourneyRef",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-        )
+        @dataclass(kw_only=True)
+        class EmployeeRef:
+            value: str = field()
+
+        @dataclass(kw_only=True)
+        class DutyRef:
+            value: str = field()
 
     @dataclass(kw_only=True)
     class MessageContents:

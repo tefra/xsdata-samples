@@ -25,15 +25,7 @@ class AbstractServiceDeliveryStructure(ResponseStructure):
     Type for Common elementd for a SIRI service delivery of the Form
     xxxDelivery.
 
-    :ivar request_message_ref: Arbitrary unique reference to the request
-        which gave rise to this message.
-    :ivar subscriber_ref: Unique identifier of Subscriber - reference to
-        a Participant.
-    :ivar subscription_filter_ref: Unique identifier of Subscription
-        filter to which this subscription is assigned. If there is onlya
-        single filter, then can be omitted.
-    :ivar subscription_ref: Reference to a service subscription: unique
-        within Service and Subscriber.
+    :ivar choice:
     :ivar delegator_address: Address of original Consumer, i.e.
         requesting system to which delegating response is to be
         returned. (since SIRI 2.0)
@@ -48,36 +40,38 @@ class AbstractServiceDeliveryStructure(ResponseStructure):
     :ivar default_language: Default language for text elements.
     """
 
-    request_message_ref: MessageRefStructure | None = field(
-        default=None,
+    choice: list[
+        MessageRefStructure
+        | ParticipantRefStructure
+        | SubscriptionFilterRefStructure
+        | SubscriptionRefStructure
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "RequestMessageRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    subscriber_ref: ParticipantRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "SubscriberRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    subscription_filter_ref: SubscriptionFilterRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "SubscriptionFilterRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    subscription_ref: SubscriptionRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "SubscriptionRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "RequestMessageRef",
+                    "type": MessageRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "SubscriberRef",
+                    "type": ParticipantRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "SubscriptionFilterRef",
+                    "type": SubscriptionFilterRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "SubscriptionRef",
+                    "type": SubscriptionRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+            "max_occurs": 3,
         },
     )
     delegator_address: str | None = field(

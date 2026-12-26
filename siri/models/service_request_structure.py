@@ -39,101 +39,85 @@ class ServiceRequestStructure(ContextualisedRequestStructure):
     SIRI Service Request.
     """
 
-    production_timetable_request: list[ProductionTimetableRequest1] = field(
+    choice: list[
+        ProductionTimetableRequest1
+        | EstimatedTimetableRequest1
+        | StopTimetableRequest1
+        | StopMonitoringMultipleRequest1
+        | StopMonitoringRequest1
+        | VehicleMonitoringRequest1
+        | ConnectionTimetableRequest1
+        | ConnectionMonitoringRequest1
+        | GeneralMessageRequest1
+        | FacilityMonitoringRequest1
+        | SituationExchangeRequest1
+        | ControlActionRequest1
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "ProductionTimetableRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    estimated_timetable_request: list[EstimatedTimetableRequest1] = field(
-        default_factory=list,
-        metadata={
-            "name": "EstimatedTimetableRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    stop_timetable_request: list[StopTimetableRequest1] = field(
-        default_factory=list,
-        metadata={
-            "name": "StopTimetableRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    stop_monitoring_multiple_request: list[StopMonitoringMultipleRequest1] = (
-        field(
-            default_factory=list,
-            metadata={
-                "name": "StopMonitoringMultipleRequest",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-    )
-    stop_monitoring_request: list[StopMonitoringRequest1] = field(
-        default_factory=list,
-        metadata={
-            "name": "StopMonitoringRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    vehicle_monitoring_request: list[VehicleMonitoringRequest1] = field(
-        default_factory=list,
-        metadata={
-            "name": "VehicleMonitoringRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    connection_timetable_request: list[ConnectionTimetableRequest1] = field(
-        default_factory=list,
-        metadata={
-            "name": "ConnectionTimetableRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    connection_monitoring_request: list[ConnectionMonitoringRequest1] = field(
-        default_factory=list,
-        metadata={
-            "name": "ConnectionMonitoringRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    general_message_request: list[GeneralMessageRequest1] = field(
-        default_factory=list,
-        metadata={
-            "name": "GeneralMessageRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    facility_monitoring_request: list[FacilityMonitoringRequest1] = field(
-        default_factory=list,
-        metadata={
-            "name": "FacilityMonitoringRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    situation_exchange_request: list[SituationExchangeRequest1] = field(
-        default_factory=list,
-        metadata={
-            "name": "SituationExchangeRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    control_action_request: list[ControlActionRequest1] = field(
-        default_factory=list,
-        metadata={
-            "name": "ControlActionRequest",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ProductionTimetableRequest",
+                    "type": ProductionTimetableRequest1,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "EstimatedTimetableRequest",
+                    "type": EstimatedTimetableRequest1,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "StopTimetableRequest",
+                    "type": StopTimetableRequest1,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "StopMonitoringMultipleRequest",
+                    "type": StopMonitoringMultipleRequest1,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "StopMonitoringRequest",
+                    "type": StopMonitoringRequest1,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "VehicleMonitoringRequest",
+                    "type": VehicleMonitoringRequest1,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ConnectionTimetableRequest",
+                    "type": ConnectionTimetableRequest1,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ConnectionMonitoringRequest",
+                    "type": ConnectionMonitoringRequest1,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "GeneralMessageRequest",
+                    "type": GeneralMessageRequest1,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "FacilityMonitoringRequest",
+                    "type": FacilityMonitoringRequest1,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "SituationExchangeRequest",
+                    "type": SituationExchangeRequest1,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ControlActionRequest",
+                    "type": ControlActionRequest1,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+            "min_occurs": 1,
         },
     )

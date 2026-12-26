@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from xsdata.models.datatype import XmlDateTime
 
@@ -52,51 +53,9 @@ class ControlActionStructure(AbstractControlActionHeaderStructure):
         expressed in data (for CONTROL CENTER and PASSENGER information)
     :ivar message_to_driver: Contains additional information, specific
         for the driver, that can not be expressed in data.
-    :ivar journey_creation: CONTROL ACTION consisting in adding a
-        completely new DATED VEHICLE JOURNEY
-    :ivar journey_cancellation: CONTROL ACTION consisting in deleting a
-        DATED VEHICLE JOURNEY from the latest valid plan.
-    :ivar partial_journey_cancellation: CONTROL ACTION consisting in
-        assigning a JOURNEY PATTERN that is a subset of the original
-        JOURNEY PATTERN to a DATED VEHICLE JOURNEY; thus specifically
-        expressing that a part of a DATED VEHICLE JOURNEY has been
-        cancelled. Can be used for shortened journeys and when stops are
-        bypassed by certain journeys
-    :ivar flexible_journey_activation: CONTROL ACTION consisting in
-        activating a DATED VEHICLE JOURNEY that has an activation (i.e.
-        booking) pre-condition.
-    :ivar change_of_journey_pattern: A CONTROL ACTION consisting in
-        assigning a new JOURNEY PATTERN (and possibly the ROUTE
-        supporting it) to a DATED VEHICLE JOURNEY. Can be used when
-        stops are replaced by other stops on certain journeys
-    :ivar change_of_journey_timing: Simplified view mixing Transmodel,’s
-        RESPACING, RESORPTION, DEPARTURE LAG and DEPARTURE EXCHANGE (all
-        resulting in some changes in the passing times)
-    :ivar change_of_stop_point_status: This report can be used when a
-        stop is closed for all journeys.
-    :ivar interchange_creation: CONTROL ACTION consisting in adding a
-        completely new DATED VEHICLE JOURNEY INTERCHANGE between a
-        feeder DATED VEHICLE JOURNEY and a distributor DATED VEHICLE
-        JOURNEY
-    :ivar interchange_cancellation: CONTROL ACTION consisting in
-        deleting a DATED VEHICLE JOURNEY INTERCHANGE from the latest
-        valid plan so that a distributor DATED VEHICLE JOURNEY no longer
-        needs to wait for a feeder DATED VEHICLE JOURNEY.
-    :ivar interchange_modification: CONTROL ACTION expressing that the
-        duration a distributor DATED VEHICLE JOURNEY needs to wait for a
-        feeder DATED VEHICLE JOURNEY in a DATED VEHICLE JOURNEY
-        INTERCHANGE is changed or that a different DATED VEHICLE JOURNEY
-        is to wait for the feeder.
-    :ivar vehicle_work_assignment: The assignment, or the cancellation
-        of an assignment, of a LOGICAL VEHICLE to a planned work,
-        represented as DATED BLOCKs or as DATED VEHICLE JOURNEYs. This
-        assignment may be overridden by a further assignment.
-    :ivar situation_ref:
-    :ivar situation_description:
-    :ivar needs_associated_passenger_information: Whether some passenger
-        information shall be associated to this CONTROL ACTION (meaning
-        that if no SituationRef is associated, then some information
-        shall be created)
+    :ivar choice:
+    :ivar
+        situation_ref_or_situation_description_or_needs_associated_passenger_information:
     :ivar extensions:
     """
 
@@ -140,120 +99,110 @@ class ControlActionStructure(AbstractControlActionHeaderStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    journey_creation: JourneyCreation | None = field(
-        default=None,
-        metadata={
-            "name": "JourneyCreation",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    journey_cancellation: JourneyCancellation | None = field(
-        default=None,
-        metadata={
-            "name": "JourneyCancellation",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    partial_journey_cancellation: CallCancellationActionStructure | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "PartialJourneyCancellation",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-    )
-    flexible_journey_activation: FlexibleJourneyActivation | None = field(
-        default=None,
-        metadata={
-            "name": "FlexibleJourneyActivation",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    change_of_journey_pattern: JourneyPatternModification | None = field(
-        default=None,
-        metadata={
-            "name": "ChangeOfJourneyPattern",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    change_of_journey_timing: ChangeOfJourneyTiming | None = field(
-        default=None,
-        metadata={
-            "name": "ChangeOfJourneyTiming",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    change_of_stop_point_status: ChangeOfStopPointStatus | None = field(
-        default=None,
-        metadata={
-            "name": "ChangeOfStopPointStatus",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    interchange_creation: ExtraConnection | None = field(
-        default=None,
-        metadata={
-            "name": "InterchangeCreation",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    interchange_cancellation: CancelledConnection | None = field(
-        default=None,
-        metadata={
-            "name": "InterchangeCancellation",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    interchange_modification: ModifiedConnection | None = field(
-        default=None,
-        metadata={
-            "name": "InterchangeModification",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    vehicle_work_assignment: VehicleWorkAssignment | None = field(
-        default=None,
-        metadata={
-            "name": "VehicleWorkAssignment",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    situation_ref: SituationRef | None = field(
-        default=None,
-        metadata={
-            "name": "SituationRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    situation_description: (
-        ControlActionStructure.SituationDescription | None
+    choice: (
+        JourneyCreation
+        | JourneyCancellation
+        | CallCancellationActionStructure
+        | FlexibleJourneyActivation
+        | JourneyPatternModification
+        | ChangeOfJourneyTiming
+        | ChangeOfStopPointStatus
+        | ExtraConnection
+        | CancelledConnection
+        | ModifiedConnection
+        | VehicleWorkAssignment
+        | None
     ) = field(
         default=None,
         metadata={
-            "name": "SituationDescription",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "JourneyCreation",
+                    "type": JourneyCreation,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "JourneyCancellation",
+                    "type": JourneyCancellation,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "PartialJourneyCancellation",
+                    "type": CallCancellationActionStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "FlexibleJourneyActivation",
+                    "type": FlexibleJourneyActivation,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ChangeOfJourneyPattern",
+                    "type": JourneyPatternModification,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ChangeOfJourneyTiming",
+                    "type": ChangeOfJourneyTiming,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ChangeOfStopPointStatus",
+                    "type": ChangeOfStopPointStatus,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "InterchangeCreation",
+                    "type": ExtraConnection,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "InterchangeCancellation",
+                    "type": CancelledConnection,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "InterchangeModification",
+                    "type": ModifiedConnection,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "VehicleWorkAssignment",
+                    "type": VehicleWorkAssignment,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
-    needs_associated_passenger_information: bool | None = field(
+    situation_ref_or_situation_description_or_needs_associated_passenger_information: (
+        SituationRef
+        | ControlActionStructure.SituationDescription
+        | bool
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "NeedsAssociatedPassengerInformation",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "SituationRef",
+                    "type": SituationRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "SituationDescription",
+                    "type": ForwardRef(
+                        "ControlActionStructure.SituationDescription"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "NeedsAssociatedPassengerInformation",
+                    "type": bool,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     extensions: Extensions1 | None = field(

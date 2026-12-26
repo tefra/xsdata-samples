@@ -43,26 +43,28 @@ class DataReadyResponseStructure(ConsumerResponseEndpointStructure):
     @dataclass(kw_only=True)
     class ErrorCondition:
         """
-        :ivar unknown_subscription_error:
-        :ivar other_error:
+        :ivar unknown_subscription_error_or_other_error:
         :ivar description: Text description of error.
         """
 
-        unknown_subscription_error: UnknownSubscriptionError | None = field(
-            default=None,
+        unknown_subscription_error_or_other_error: (
+            UnknownSubscriptionError | OtherError
+        ) = field(
             metadata={
-                "name": "UnknownSubscriptionError",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        other_error: OtherError | None = field(
-            default=None,
-            metadata={
-                "name": "OtherError",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "UnknownSubscriptionError",
+                        "type": UnknownSubscriptionError,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "OtherError",
+                        "type": OtherError,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+            }
         )
         description: ErrorDescriptionStructure | None = field(
             default=None,

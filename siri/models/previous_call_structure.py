@@ -43,20 +43,24 @@ class PreviousCallStructure(AbstractMonitoredCallStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    actual_arrival_time: ActualArrivalTime | None = field(
+    actual_arrival_time_or_expected_arrival_time: (
+        ActualArrivalTime | ExpectedArrivalTime | None
+    ) = field(
         default=None,
         metadata={
-            "name": "ActualArrivalTime",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    expected_arrival_time: ExpectedArrivalTime | None = field(
-        default=None,
-        metadata={
-            "name": "ExpectedArrivalTime",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ActualArrivalTime",
+                    "type": ActualArrivalTime,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ExpectedArrivalTime",
+                    "type": ExpectedArrivalTime,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     aimed_departure_time: AimedDepartureTime | None = field(
@@ -67,20 +71,24 @@ class PreviousCallStructure(AbstractMonitoredCallStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    actual_departure_time: ActualDepartureTime | None = field(
+    actual_departure_time_or_expected_departure_time: (
+        ActualDepartureTime | ExpectedDepartureTime | None
+    ) = field(
         default=None,
         metadata={
-            "name": "ActualDepartureTime",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    expected_departure_time: ExpectedDepartureTime | None = field(
-        default=None,
-        metadata={
-            "name": "ExpectedDepartureTime",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ActualDepartureTime",
+                    "type": ActualDepartureTime,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ExpectedDepartureTime",
+                    "type": ExpectedDepartureTime,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     recorded_departure_occupancy: list[RecordedDepartureOccupancy] = field(

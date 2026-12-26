@@ -33,133 +33,93 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 class SiriServiceDeliveryStructure:
     """
     Type for a SIRI SIRI Functional Service Delivery types.Used for WSDL.
-
-    :ivar included_situation_exchange_delivery:
-    :ivar production_timetable_delivery:
-    :ivar estimated_timetable_delivery:
-    :ivar stop_timetable_delivery:
-    :ivar stop_monitoring_delivery: Delivery for Stop Event service.
-    :ivar vehicle_monitoring_delivery: Delivery for Vehicle Activity
-        Service.
-    :ivar connection_timetable_delivery:
-    :ivar connection_monitoring_feeder_delivery: Delivery for Connection
-        Protection Fetcher Service.
-    :ivar connection_monitoring_distributor_delivery: Delivery for
-        Connection Protection Fetcher Service.
-    :ivar general_message_delivery: Delivery for general Message
-        service.
-    :ivar facility_monitoring_delivery:
-    :ivar situation_exchange_delivery:
-    :ivar control_action_delivery:
     """
 
-    included_situation_exchange_delivery: list[
+    choice: list[
         IncludedSituationExchangeDelivery
+        | ProductionTimetableDelivery
+        | EstimatedTimetableDelivery
+        | StopTimetableDelivery
+        | StopMonitoringDelivery
+        | VehicleMonitoringDelivery
+        | ConnectionTimetableDelivery
+        | ConnectionMonitoringFeederDelivery
+        | ConnectionMonitoringDistributorDelivery
+        | GeneralMessageDelivery
+        | FacilityMonitoringDelivery
+        | SituationExchangeDelivery
+        | ControlActionDelivery
     ] = field(
         default_factory=list,
         metadata={
-            "name": "IncludedSituationExchangeDelivery",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    production_timetable_delivery: list[ProductionTimetableDelivery] = field(
-        default_factory=list,
-        metadata={
-            "name": "ProductionTimetableDelivery",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    estimated_timetable_delivery: list[EstimatedTimetableDelivery] = field(
-        default_factory=list,
-        metadata={
-            "name": "EstimatedTimetableDelivery",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    stop_timetable_delivery: list[StopTimetableDelivery] = field(
-        default_factory=list,
-        metadata={
-            "name": "StopTimetableDelivery",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    stop_monitoring_delivery: list[StopMonitoringDelivery] = field(
-        default_factory=list,
-        metadata={
-            "name": "StopMonitoringDelivery",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    vehicle_monitoring_delivery: list[VehicleMonitoringDelivery] = field(
-        default_factory=list,
-        metadata={
-            "name": "VehicleMonitoringDelivery",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    connection_timetable_delivery: list[ConnectionTimetableDelivery] = field(
-        default_factory=list,
-        metadata={
-            "name": "ConnectionTimetableDelivery",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    connection_monitoring_feeder_delivery: list[
-        ConnectionMonitoringFeederDelivery
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "ConnectionMonitoringFeederDelivery",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    connection_monitoring_distributor_delivery: list[
-        ConnectionMonitoringDistributorDelivery
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "ConnectionMonitoringDistributorDelivery",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    general_message_delivery: list[GeneralMessageDelivery] = field(
-        default_factory=list,
-        metadata={
-            "name": "GeneralMessageDelivery",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    facility_monitoring_delivery: list[FacilityMonitoringDelivery] = field(
-        default_factory=list,
-        metadata={
-            "name": "FacilityMonitoringDelivery",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    situation_exchange_delivery: list[SituationExchangeDelivery] = field(
-        default_factory=list,
-        metadata={
-            "name": "SituationExchangeDelivery",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    control_action_delivery: list[ControlActionDelivery] = field(
-        default_factory=list,
-        metadata={
-            "name": "ControlActionDelivery",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "IncludedSituationExchangeDelivery",
+                    "type": IncludedSituationExchangeDelivery,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ProductionTimetableDelivery",
+                    "type": ProductionTimetableDelivery,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "EstimatedTimetableDelivery",
+                    "type": EstimatedTimetableDelivery,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "StopTimetableDelivery",
+                    "type": StopTimetableDelivery,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "StopMonitoringDelivery",
+                    "type": StopMonitoringDelivery,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "VehicleMonitoringDelivery",
+                    "type": VehicleMonitoringDelivery,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ConnectionTimetableDelivery",
+                    "type": ConnectionTimetableDelivery,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ConnectionMonitoringFeederDelivery",
+                    "type": ConnectionMonitoringFeederDelivery,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ConnectionMonitoringDistributorDelivery",
+                    "type": ConnectionMonitoringDistributorDelivery,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "GeneralMessageDelivery",
+                    "type": GeneralMessageDelivery,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "FacilityMonitoringDelivery",
+                    "type": FacilityMonitoringDelivery,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "SituationExchangeDelivery",
+                    "type": SituationExchangeDelivery,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ControlActionDelivery",
+                    "type": ControlActionDelivery,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+            "min_occurs": 1,
         },
     )

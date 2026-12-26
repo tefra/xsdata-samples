@@ -50,11 +50,11 @@
                   <StopName xml:lang="EN">Charley Square</StopName>
                   <StopAreaRef>SA2001</StopAreaRef>
                   <Lines>
-                    <LineRef>44</LineRef>
                     <LineDirection>
                       <LineRef>Line564</LineRef>
                       <DirectionRef>NORTH</DirectionRef>
                     </LineDirection>
+                    <LineRef>44</LineRef>
                   </Lines>
                   <Location>
                     <Longitude>0.13</Longitude>

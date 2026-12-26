@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from xsdata.models.datatype import XmlDateTime, XmlDuration
 
@@ -86,24 +87,8 @@ class EstimatedVehicleJourneyStructure:
     :ivar line_ref: Reference to a LINE.
     :ivar direction_ref: Reference to a LINE DIRECTION DIRECTION,
         typically outward or return.
-    :ivar framed_vehicle_journey_ref: Identifier of a VEHICLE JOURNEY
-        within data Horizon of a service.
-    :ivar dated_vehicle_journey_ref: Reference to a dated VEHICLE
-        JOURNEY. This will be 'framed' i.e. be with the data context of
-        the ESTIMATED Timetable.
-    :ivar dated_vehicle_journey_indirect_ref: Additionally, identify the
-        VEHICLE JOURNEY by origin and destination and the scheduled
-        times at these stops.
-    :ivar estimated_vehicle_journey_code: If this is the first message
-        for an unplanned 'extra' VEHICLE JOURNEY, a new and unique code
-        must be given for it. ExtraJourney should be set to 'true'.
-    :ivar extra_journey: Whether this VEHICLE JOURNEY is an addition to
-        the planning data already sent. Default is 'false': i.e. not an
-        additional journey.
-    :ivar cancellation: Whether this VEHICLE JOURNEY is a deletion of a
-        previous scheduled journey. Default is 'false': this is not a
-        VEHICLE JOURNEY that has been cancelled. An Extra Journey may be
-        deleted.
+    :ivar choice:
+    :ivar extra_journey_or_cancellation:
     :ivar journey_pattern_ref: Identifier of JOURNEY PATTERN that
         journey follows.
     :ivar journey_pattern_name: Name of Journey Pattern
@@ -118,9 +103,7 @@ class EstimatedVehicleJourneyStructure:
         to a DESTINATION DISPLAY. (Unbounded since SIRI 2.0)
     :ivar external_line_ref: Alternative identifier of LINE that an
         external system may associate with journey.
-    :ivar branding_ref: Reference to a BRANDING. (since SIRI 2.1)
-    :ivar branding: An arbitrary marketing classification. (since SIRI
-        2.1)
+    :ivar branding_ref_or_branding:
     :ivar origin_ref:
     :ivar origin_name: Name of the origin of the journey. (Unbounded
         since SIRI 2.0)
@@ -289,58 +272,65 @@ class EstimatedVehicleJourneyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         }
     )
-    framed_vehicle_journey_ref: FramedVehicleJourneyRefStructure | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "FramedVehicleJourneyRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-    )
-    dated_vehicle_journey_ref: DatedVehicleJourneyRefStructure | None = field(
-        default=None,
+    choice: list[
+        FramedVehicleJourneyRefStructure
+        | DatedVehicleJourneyRefStructure
+        | DatedVehicleJourneyIndirectRefStructure
+        | str
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "DatedVehicleJourneyRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "FramedVehicleJourneyRef",
+                    "type": FramedVehicleJourneyRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "DatedVehicleJourneyRef",
+                    "type": DatedVehicleJourneyRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "DatedVehicleJourneyIndirectRef",
+                    "type": DatedVehicleJourneyIndirectRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "EstimatedVehicleJourneyCode",
+                    "type": str,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+            "min_occurs": 1,
+            "max_occurs": 2,
         },
     )
-    dated_vehicle_journey_indirect_ref: (
-        DatedVehicleJourneyIndirectRefStructure | None
+    extra_journey_or_cancellation: (
+        EstimatedVehicleJourneyStructure.ExtraJourney
+        | EstimatedVehicleJourneyStructure.Cancellation
+        | None
     ) = field(
         default=None,
         metadata={
-            "name": "DatedVehicleJourneyIndirectRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    estimated_vehicle_journey_code: str | None = field(
-        default=None,
-        metadata={
-            "name": "EstimatedVehicleJourneyCode",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    extra_journey: bool | None = field(
-        default=None,
-        metadata={
-            "name": "ExtraJourney",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "empty_value": "false",
-        },
-    )
-    cancellation: bool | None = field(
-        default=None,
-        metadata={
-            "name": "Cancellation",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "empty_value": "false",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ExtraJourney",
+                    "type": ForwardRef(
+                        "EstimatedVehicleJourneyStructure.ExtraJourney"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Cancellation",
+                    "type": ForwardRef(
+                        "EstimatedVehicleJourneyStructure.Cancellation"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     journey_pattern_ref: JourneyPatternRefStructure | None = field(
@@ -407,20 +397,24 @@ class EstimatedVehicleJourneyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    branding_ref: BrandingRefStructure | None = field(
+    branding_ref_or_branding: (
+        BrandingRefStructure | BrandingStructure | None
+    ) = field(
         default=None,
         metadata={
-            "name": "BrandingRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    branding: BrandingStructure | None = field(
-        default=None,
-        metadata={
-            "name": "Branding",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "BrandingRef",
+                    "type": BrandingRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Branding",
+                    "type": BrandingStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     origin_ref: OriginRef | None = field(
@@ -1013,57 +1007,78 @@ class EstimatedVehicleJourneyStructure:
 
     @dataclass(kw_only=True)
     class TrainElements:
-        train_element_ref: list[TrainElementRef] = field(
+        train_element_ref_or_train_element: list[
+            TrainElementRef | TrainElement
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "TrainElementRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        train_element: list[TrainElement] = field(
-            default_factory=list,
-            metadata={
-                "name": "TrainElement",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "TrainElementRef",
+                        "type": TrainElementRef,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "TrainElement",
+                        "type": TrainElement,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
             },
         )
 
     @dataclass(kw_only=True)
     class Trains:
-        train_ref: list[object] = field(
+        train_ref_or_train: list[object | Train] = field(
             default_factory=list,
             metadata={
-                "name": "TrainRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        train: list[Train] = field(
-            default_factory=list,
-            metadata={
-                "name": "Train",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "TrainRef",
+                        "type": object,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "Train",
+                        "type": Train,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
             },
         )
 
     @dataclass(kw_only=True)
     class CompoundTrains:
-        compound_train_ref: list[object] = field(
-            default_factory=list,
-            metadata={
-                "name": "CompoundTrainRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
+        compound_train_ref_or_compound_train: list[object | CompoundTrain] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "type": "Elements",
+                    "choices": (
+                        {
+                            "name": "CompoundTrainRef",
+                            "type": object,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                        {
+                            "name": "CompoundTrain",
+                            "type": CompoundTrain,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                    ),
+                    "min_occurs": 1,
+                },
+            )
         )
-        compound_train: list[CompoundTrain] = field(
-            default_factory=list,
-            metadata={
-                "name": "CompoundTrain",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
+
+    @dataclass(kw_only=True)
+    class ExtraJourney:
+        value: bool = field(default=False)
+
+    @dataclass(kw_only=True)
+    class Cancellation:
+        value: bool = field(default=False)

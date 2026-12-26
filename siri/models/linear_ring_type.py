@@ -12,26 +12,29 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class LinearRingType(AbstractRingType):
-    pos: list[Pos] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.opengis.net/gml/3.2",
-        },
-    )
-    point_property: list[PointProperty] = field(
-        default_factory=list,
-        metadata={
-            "name": "pointProperty",
-            "type": "Element",
-            "namespace": "http://www.opengis.net/gml/3.2",
-        },
-    )
-    pos_list: PosList | None = field(
-        default=None,
-        metadata={
-            "name": "posList",
-            "type": "Element",
-            "namespace": "http://www.opengis.net/gml/3.2",
-        },
+    pos_or_point_property_or_pos_list: list[Pos | PointProperty | PosList] = (
+        field(
+            default_factory=list,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "pos",
+                        "type": Pos,
+                        "namespace": "http://www.opengis.net/gml/3.2",
+                    },
+                    {
+                        "name": "pointProperty",
+                        "type": PointProperty,
+                        "namespace": "http://www.opengis.net/gml/3.2",
+                    },
+                    {
+                        "name": "posList",
+                        "type": PosList,
+                        "namespace": "http://www.opengis.net/gml/3.2",
+                    },
+                ),
+                "min_occurs": 1,
+            },
+        )
     )

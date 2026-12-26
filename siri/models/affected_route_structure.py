@@ -104,10 +104,7 @@ class AffectedRouteStructure:
         :ivar affected_only: Indicates whether the list of STOP POINTS
             contains all STOP POINTS of ROUTE or only affected by
             SITUATION.
-        :ivar affected_stop_point: Stop Point of the ROUTE
-        :ivar link_projection_to_next_stop_point: GIs projection of Link
-            to the next provided StopPoint. NB Line here means Geometry
-            Polyline, not Transmodel Transport Line.
+        :ivar affected_stop_point_or_link_projection_to_next_stop_point:
         """
 
         affected_only: bool | None = field(
@@ -119,28 +116,26 @@ class AffectedRouteStructure:
                 "empty_value": "false",
             },
         )
-        affected_stop_point: list[AffectedStopPointWithoutLineStructure] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "AffectedStopPoint",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                    "min_occurs": 1,
-                    "sequence": 1,
-                },
-            )
-        )
-        link_projection_to_next_stop_point: list[LinkProjectionStructure] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "LinkProjectionToNextStopPoint",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                    "sequence": 1,
-                },
-            )
+        affected_stop_point_or_link_projection_to_next_stop_point: list[
+            AffectedStopPointWithoutLineStructure | LinkProjectionStructure
+        ] = field(
+            default_factory=list,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "AffectedStopPoint",
+                        "type": AffectedStopPointWithoutLineStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "LinkProjectionToNextStopPoint",
+                        "type": LinkProjectionStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
+            },
         )
 
     @dataclass(kw_only=True)

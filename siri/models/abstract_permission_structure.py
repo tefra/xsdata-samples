@@ -13,28 +13,28 @@ class AbstractPermissionStructure:
     """
     Type for Abstract Permission.
 
-    :ivar all_participants: Parmissions apply by default to All
-        participants. May be overridden by other separate permissions
-        for individual.
-    :ivar participant_ref: Permission applies to specified participant.
+    :ivar all_participants_or_participant_ref:
     :ivar general_capabilities: Permissions for general capabilities.
     """
 
-    all_participants: EmptyType | None = field(
-        default=None,
+    all_participants_or_participant_ref: (
+        EmptyType | ParticipantRefStructure
+    ) = field(
         metadata={
-            "name": "AllParticipants",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    participant_ref: ParticipantRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "ParticipantRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "AllParticipants",
+                    "type": EmptyType,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ParticipantRef",
+                    "type": ParticipantRefStructure,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )
     general_capabilities: (
         AbstractPermissionStructure.GeneralCapabilities | None

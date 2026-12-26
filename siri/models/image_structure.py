@@ -12,27 +12,27 @@ class ImageStructure:
     """
     Type for image.
 
-    :ivar image_ref: Reference to an image.
-    :ivar image_binary: Embedded image.
+    :ivar image_ref_or_image_binary:
     :ivar image_content: Categorisation of image content.
     """
 
-    image_ref: str | None = field(
-        default=None,
+    image_ref_or_image_binary: str | bytes = field(
         metadata={
-            "name": "ImageRef",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    image_binary: bytes | None = field(
-        default=None,
-        metadata={
-            "name": "ImageBinary",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-            "format": "base64",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ImageRef",
+                    "type": str,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ImageBinary",
+                    "type": bytes,
+                    "namespace": "http://www.siri.org.uk/siri",
+                    "format": "base64",
+                },
+            ),
+        }
     )
     image_content: ImageContentEnumeration | None = field(
         default=None,

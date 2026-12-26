@@ -18,30 +18,27 @@ class ConnectionMonitoringDeliveriesStructure:
     Type for Deliveries for Connection Monitoring Service.
 
     Used in WSDL.
-
-    :ivar connection_monitoring_feeder_delivery: Delivery for Connection
-        Protection Feeder Service.
-    :ivar connection_monitoring_distributor_delivery: Delivery for
-        Connection Protection Distributor i.e. Fetcher Service.
     """
 
-    connection_monitoring_feeder_delivery: list[
+    connection_monitoring_feeder_delivery_or_connection_monitoring_distributor_delivery: list[
         ConnectionMonitoringFeederDelivery
+        | ConnectionMonitoringDistributorDelivery
     ] = field(
         default_factory=list,
         metadata={
-            "name": "ConnectionMonitoringFeederDelivery",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    connection_monitoring_distributor_delivery: list[
-        ConnectionMonitoringDistributorDelivery
-    ] = field(
-        default_factory=list,
-        metadata={
-            "name": "ConnectionMonitoringDistributorDelivery",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ConnectionMonitoringFeederDelivery",
+                    "type": ConnectionMonitoringFeederDelivery,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "ConnectionMonitoringDistributorDelivery",
+                    "type": ConnectionMonitoringDistributorDelivery,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+            "min_occurs": 1,
         },
     )

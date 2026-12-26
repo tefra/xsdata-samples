@@ -60,25 +60,24 @@ class StopMonitoringServicePermissionStructure(AbstractPermissionStructure):
 
     @dataclass(kw_only=True)
     class StopMonitorPermissions:
-        """
-        :ivar allow_all:
-        :ivar stop_monitor_permission: Participant's permission for this
-            Monitoring Point (LOGICAL DISPLAY)
-        """
-
-        allow_all: AllowAll | None = field(
-            default=None,
-            metadata={
-                "name": "AllowAll",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        stop_monitor_permission: list[StopMonitorPermissionStructure] = field(
+        allow_all_or_stop_monitor_permission: list[
+            AllowAll | StopMonitorPermissionStructure
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "StopMonitorPermission",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "AllowAll",
+                        "type": AllowAll,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "StopMonitorPermission",
+                        "type": StopMonitorPermissionStructure,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+                "min_occurs": 1,
             },
         )

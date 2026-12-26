@@ -73,23 +73,8 @@ class RoadSituationElementStructure(SituationElementStructure):
         within the overall validity period(s). For example, Sunday.
     :ivar publication_window: Publication Window for SITUATION if
         different from validity period.
-    :ivar alert_cause:
-    :ivar unknown_reason: DEPRECATED since SIRI 2.1 - use only
-        AlertCause.
-    :ivar miscellaneous_reason: DEPRECATED since SIRI 2.1 - use only
-        AlertCause.
-    :ivar personnel_reason: DEPRECATED since SIRI 2.1 - use only
-        AlertCause.
-    :ivar equipment_reason: DEPRECATED since SIRI 2.1 - use only
-        AlertCause.
-    :ivar environment_reason: DEPRECATED since SIRI 2.1 - use only
-        AlertCause.
-    :ivar undefined_reason: DEPRECATED since SIRI 2.1 - use only
-        AlertCause.
-    :ivar miscellaneous_sub_reason:
-    :ivar personnel_sub_reason:
-    :ivar equipment_sub_reason:
-    :ivar environment_sub_reason:
+    :ivar choice:
+    :ivar choice_1:
     :ivar public_event_reason: Structured classification of Public
         Event, from which a standardized message can be generated.
     :ivar reason_name: Textual classification of nature of SITUATION,
@@ -224,92 +209,88 @@ class RoadSituationElementStructure(SituationElementStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    alert_cause: AlertCause | None = field(
-        default=None,
+    choice: (
+        AlertCause
+        | UnknownReason
+        | MiscellaneousReason
+        | PersonnelReason
+        | EquipmentReason
+        | EnvironmentReason
+        | UndefinedReason
+    ) = field(
         metadata={
-            "name": "AlertCause",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "AlertCause",
+                    "type": AlertCause,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "UnknownReason",
+                    "type": UnknownReason,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "MiscellaneousReason",
+                    "type": MiscellaneousReason,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "PersonnelReason",
+                    "type": PersonnelReason,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "EquipmentReason",
+                    "type": EquipmentReason,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "EnvironmentReason",
+                    "type": EnvironmentReason,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "UndefinedReason",
+                    "type": UndefinedReason,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )
-    unknown_reason: UnknownReason | None = field(
+    choice_1: (
+        MiscellaneousSubReason
+        | PersonnelSubReason
+        | EquipmentSubReason
+        | EnvironmentSubReason
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "UnknownReason",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    miscellaneous_reason: MiscellaneousReason | None = field(
-        default=None,
-        metadata={
-            "name": "MiscellaneousReason",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    personnel_reason: PersonnelReason | None = field(
-        default=None,
-        metadata={
-            "name": "PersonnelReason",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    equipment_reason: EquipmentReason | None = field(
-        default=None,
-        metadata={
-            "name": "EquipmentReason",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    environment_reason: EnvironmentReason | None = field(
-        default=None,
-        metadata={
-            "name": "EnvironmentReason",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    undefined_reason: UndefinedReason | None = field(
-        default=None,
-        metadata={
-            "name": "UndefinedReason",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    miscellaneous_sub_reason: MiscellaneousSubReason | None = field(
-        default=None,
-        metadata={
-            "name": "MiscellaneousSubReason",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    personnel_sub_reason: PersonnelSubReason | None = field(
-        default=None,
-        metadata={
-            "name": "PersonnelSubReason",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    equipment_sub_reason: EquipmentSubReason | None = field(
-        default=None,
-        metadata={
-            "name": "EquipmentSubReason",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    environment_sub_reason: EnvironmentSubReason | None = field(
-        default=None,
-        metadata={
-            "name": "EnvironmentSubReason",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "MiscellaneousSubReason",
+                    "type": MiscellaneousSubReason,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "PersonnelSubReason",
+                    "type": PersonnelSubReason,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "EquipmentSubReason",
+                    "type": EquipmentSubReason,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "EnvironmentSubReason",
+                    "type": EnvironmentSubReason,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     public_event_reason: PublicEventTypeEnum | None = field(
@@ -552,23 +533,8 @@ class RoadSituationElementStructure(SituationElementStructure):
         @dataclass(kw_only=True)
         class Reason:
             """
-            :ivar alert_cause:
-            :ivar unknown_reason: DEPRECATED since SIRI 2.1 - use only
-                AlertCause.
-            :ivar miscellaneous_reason: DEPRECATED since SIRI 2.1 - use
-                only AlertCause.
-            :ivar personnel_reason: DEPRECATED since SIRI 2.1 - use only
-                AlertCause.
-            :ivar equipment_reason: DEPRECATED since SIRI 2.1 - use only
-                AlertCause.
-            :ivar environment_reason: DEPRECATED since SIRI 2.1 - use
-                only AlertCause.
-            :ivar undefined_reason: DEPRECATED since SIRI 2.1 - use only
-                AlertCause.
-            :ivar miscellaneous_sub_reason:
-            :ivar personnel_sub_reason:
-            :ivar equipment_sub_reason:
-            :ivar environment_sub_reason:
+            :ivar choice:
+            :ivar choice_1:
             :ivar public_event_reason: Structured classification of
                 Public Event, from which a standardized message can be
                 generated.
@@ -590,92 +556,88 @@ class RoadSituationElementStructure(SituationElementStructure):
                 of the group.
             """
 
-            alert_cause: AlertCause | None = field(
-                default=None,
+            choice: (
+                AlertCause
+                | UnknownReason
+                | MiscellaneousReason
+                | PersonnelReason
+                | EquipmentReason
+                | EnvironmentReason
+                | UndefinedReason
+            ) = field(
                 metadata={
-                    "name": "AlertCause",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
+                    "type": "Elements",
+                    "choices": (
+                        {
+                            "name": "AlertCause",
+                            "type": AlertCause,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                        {
+                            "name": "UnknownReason",
+                            "type": UnknownReason,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                        {
+                            "name": "MiscellaneousReason",
+                            "type": MiscellaneousReason,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                        {
+                            "name": "PersonnelReason",
+                            "type": PersonnelReason,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                        {
+                            "name": "EquipmentReason",
+                            "type": EquipmentReason,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                        {
+                            "name": "EnvironmentReason",
+                            "type": EnvironmentReason,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                        {
+                            "name": "UndefinedReason",
+                            "type": UndefinedReason,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                    ),
+                }
             )
-            unknown_reason: UnknownReason | None = field(
+            choice_1: (
+                MiscellaneousSubReason
+                | PersonnelSubReason
+                | EquipmentSubReason
+                | EnvironmentSubReason
+                | None
+            ) = field(
                 default=None,
                 metadata={
-                    "name": "UnknownReason",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-            miscellaneous_reason: MiscellaneousReason | None = field(
-                default=None,
-                metadata={
-                    "name": "MiscellaneousReason",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-            personnel_reason: PersonnelReason | None = field(
-                default=None,
-                metadata={
-                    "name": "PersonnelReason",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-            equipment_reason: EquipmentReason | None = field(
-                default=None,
-                metadata={
-                    "name": "EquipmentReason",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-            environment_reason: EnvironmentReason | None = field(
-                default=None,
-                metadata={
-                    "name": "EnvironmentReason",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-            undefined_reason: UndefinedReason | None = field(
-                default=None,
-                metadata={
-                    "name": "UndefinedReason",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-            miscellaneous_sub_reason: MiscellaneousSubReason | None = field(
-                default=None,
-                metadata={
-                    "name": "MiscellaneousSubReason",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-            personnel_sub_reason: PersonnelSubReason | None = field(
-                default=None,
-                metadata={
-                    "name": "PersonnelSubReason",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-            equipment_sub_reason: EquipmentSubReason | None = field(
-                default=None,
-                metadata={
-                    "name": "EquipmentSubReason",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-            environment_sub_reason: EnvironmentSubReason | None = field(
-                default=None,
-                metadata={
-                    "name": "EnvironmentSubReason",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
+                    "type": "Elements",
+                    "choices": (
+                        {
+                            "name": "MiscellaneousSubReason",
+                            "type": MiscellaneousSubReason,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                        {
+                            "name": "PersonnelSubReason",
+                            "type": PersonnelSubReason,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                        {
+                            "name": "EquipmentSubReason",
+                            "type": EquipmentSubReason,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                        {
+                            "name": "EnvironmentSubReason",
+                            "type": EnvironmentSubReason,
+                            "namespace": "http://www.siri.org.uk/siri",
+                        },
+                    ),
                 },
             )
             public_event_reason: PublicEventTypeEnum | None = field(

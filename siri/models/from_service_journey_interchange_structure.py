@@ -27,14 +27,7 @@ class FromServiceJourneyInterchangeStructure(
             "type": "Ignore",
         },
     )
-    extra_interchange: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
-    cancellation: Any = field(
+    extra_interchange_or_cancellation: Any = field(
         init=False,
         default=None,
         metadata={

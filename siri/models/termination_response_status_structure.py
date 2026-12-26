@@ -103,46 +103,41 @@ class TerminationResponseStatusStructure:
     @dataclass(kw_only=True)
     class ErrorCondition:
         """
-        :ivar capability_not_supported_error:
-        :ivar unknown_subscriber_error:
-        :ivar unknown_subscription_error:
-        :ivar other_error:
+        :ivar choice:
         :ivar description: Text description of error.
         """
 
-        capability_not_supported_error: CapabilityNotSupportedError | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "CapabilityNotSupportedError",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-        )
-        unknown_subscriber_error: UnknownSubscriberError | None = field(
-            default=None,
+        choice: (
+            CapabilityNotSupportedError
+            | UnknownSubscriberError
+            | UnknownSubscriptionError
+            | OtherError
+        ) = field(
             metadata={
-                "name": "UnknownSubscriberError",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        unknown_subscription_error: UnknownSubscriptionError | None = field(
-            default=None,
-            metadata={
-                "name": "UnknownSubscriptionError",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        other_error: OtherError | None = field(
-            default=None,
-            metadata={
-                "name": "OtherError",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CapabilityNotSupportedError",
+                        "type": CapabilityNotSupportedError,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "UnknownSubscriberError",
+                        "type": UnknownSubscriberError,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "UnknownSubscriptionError",
+                        "type": UnknownSubscriptionError,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "OtherError",
+                        "type": OtherError,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+            }
         )
         description: ErrorDescriptionStructure | None = field(
             default=None,

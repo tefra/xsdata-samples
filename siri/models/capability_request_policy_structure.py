@@ -15,10 +15,7 @@ class CapabilityRequestPolicyStructure:
     :ivar national_language: National languages supported by service.
     :ivar translations: Whether producer can provide multiple
         translations of NL text elements (since SIRI 2.0)
-    :ivar gml_coordinate_format: Name of GML Coordinate format used for
-        Geospatial points in responses.
-    :ivar wgs_decimal_degrees: Geospatial coordinates are given as Wgs
-        84 Latiude and longitude, decimial degrees of arc.
+    :ivar gml_coordinate_format_or_wgs_decimal_degrees:
     """
 
     national_language: list[str] = field(
@@ -38,19 +35,20 @@ class CapabilityRequestPolicyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    gml_coordinate_format: str | None = field(
-        default=None,
+    gml_coordinate_format_or_wgs_decimal_degrees: str | EmptyType = field(
         metadata={
-            "name": "GmlCoordinateFormat",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    wgs_decimal_degrees: EmptyType | None = field(
-        default=None,
-        metadata={
-            "name": "WgsDecimalDegrees",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "GmlCoordinateFormat",
+                    "type": str,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "WgsDecimalDegrees",
+                    "type": EmptyType,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        }
     )

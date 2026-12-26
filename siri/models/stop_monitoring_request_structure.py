@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from xsdata.models.datatype import XmlDateTime, XmlDuration
 
@@ -58,21 +59,8 @@ class StopMonitoringRequestStructure(
         Interval are returned. The MinimumStopVisits parameter can be
         used to reduce the the number of entries for each LINE within
         the total returned.
-    :ivar minimum_stop_visits_per_line: The minimum number of Stop
-        Visits for a given LINE to include in a given delivery. If there
-        are more Visits within the LookAheadInterval than allowed by
-        MaximumStopVisits and a MinimumStopVisits value is specified,
-        then at least the minimum number will be delivered for each
-        LINE. I.e Stop Visits will be included even if the Stop Visits
-        are later than those for some other LINE for which the minimum
-        number of Stop Visits has already been supplied. This allows the
-        Consumer to obtain at least one entry for every available LINE
-        with vehicles approaching the stop. Only STOP Visits within the
-        Look ahead Interval are returned.
-    :ivar minimum_stop_visits_per_line_via: The minimum number of Stop
-        Visits for a given LINE and VIA combination to include in a
-        given delivery. As for MinimumStopVisitsPerLine but with Via
-        also taken into account. (since SIRI 2.0)
+    :ivar
+        minimum_stop_visits_per_line_or_minimum_stop_visits_per_line_via:
     :ivar maximum_text_length: Maximum length of text to return for text
         elements. Default is 30.
     :ivar stop_monitoring_detail_level: Level of detail to include in
@@ -177,20 +165,30 @@ class StopMonitoringRequestStructure(
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    minimum_stop_visits_per_line: int | None = field(
+    minimum_stop_visits_per_line_or_minimum_stop_visits_per_line_via: (
+        StopMonitoringRequestStructure.MinimumStopVisitsPerLine
+        | StopMonitoringRequestStructure.MinimumStopVisitsPerLineVia
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "MinimumStopVisitsPerLine",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
-    )
-    minimum_stop_visits_per_line_via: int | None = field(
-        default=None,
-        metadata={
-            "name": "MinimumStopVisitsPerLineVia",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "MinimumStopVisitsPerLine",
+                    "type": ForwardRef(
+                        "StopMonitoringRequestStructure.MinimumStopVisitsPerLine"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "MinimumStopVisitsPerLineVia",
+                    "type": ForwardRef(
+                        "StopMonitoringRequestStructure.MinimumStopVisitsPerLineVia"
+                    ),
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
         },
     )
     maximum_text_length: int | None = field(
@@ -280,3 +278,11 @@ class StopMonitoringRequestStructure(
                 "namespace": "http://www.siri.org.uk/siri",
             },
         )
+
+    @dataclass(kw_only=True)
+    class MinimumStopVisitsPerLine:
+        value: int = field()
+
+    @dataclass(kw_only=True)
+    class MinimumStopVisitsPerLineVia:
+        value: int = field()
