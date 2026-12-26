@@ -655,12 +655,11 @@ class PaymentRequestDetail:
             "type": "Element",
         },
     )
-    receiving_fispecific_id: list[ReceivingFispecificId] = field(
-        default_factory=list,
+    receiving_fispecific_id: ReceivingFispecificId | None = field(
+        default=None,
         metadata={
             "name": "ReceivingFISpecificID",
             "type": "Element",
-            "max_occurs": 2,
         },
     )
     originating_fispecific_id: OriginatingFispecificId | None = field(

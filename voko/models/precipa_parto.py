@@ -12,20 +12,20 @@ class PrecipaParto:
     class Meta:
         name = "precipa-parto"
 
-    parto: Parto | None = field(
-        default=None,
+    parto: list[Parto] = field(
+        default_factory=list,
         metadata={
             "type": "Element",
         },
     )
-    sekcio: Sekcio | None = field(
-        default=None,
+    sekcio: list[Sekcio] = field(
+        default_factory=list,
         metadata={
             "type": "Element",
         },
     )
-    art: Art | None = field(
-        default=None,
+    art: list[Art] = field(
+        default_factory=list,
         metadata={
             "type": "Element",
         },

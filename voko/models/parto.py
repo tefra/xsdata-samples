@@ -17,14 +17,14 @@ class Parto:
             "type": "Attribute",
         },
     )
-    sekcio: Sekcio | None = field(
-        default=None,
+    sekcio: list[Sekcio] = field(
+        default_factory=list,
         metadata={
             "type": "Element",
         },
     )
-    art: Art | None = field(
-        default=None,
+    art: list[Art] = field(
+        default_factory=list,
         metadata={
             "type": "Element",
         },
