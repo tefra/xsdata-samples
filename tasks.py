@@ -48,6 +48,7 @@ SUITES = {
         "ihe/ITI-Info/wsdl/XDS.b_DocumentRepository.wsdl"
     ),
     "ipxact": "ipxact/schemas/index.xsd",
+    "musicxml": "musicxml/musicxml/schema/partwise.dtd",
     "netex": "netex/NeTEx/xsd/NeTEx_publication.xsd",
     "nfe": "nfe/schemas",
     "npo": "npo/schemas/rs.poms.omroep.nl/v1/schema/api_2013.xsd",
