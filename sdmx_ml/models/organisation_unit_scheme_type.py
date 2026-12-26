@@ -1,7 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 from sdmx_ml.models.organisation_scheme_type import OrganisationSchemeType
 
@@ -17,18 +16,3 @@ class OrganisationUnitSchemeType(OrganisationSchemeType):
     Organisations in this scheme are assigned no particular role, and may
     in fact exist within the other type of organisation schemes as well.
     """
-
-    choice_2: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
-    choice_3: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )

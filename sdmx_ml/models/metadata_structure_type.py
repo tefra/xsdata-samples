@@ -1,7 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 from sdmx_ml.models.structure_type_abstract import StructureTypeAbstract
 
@@ -16,11 +15,3 @@ class MetadataStructureType(StructureTypeAbstract):
     their structure and usage when used to collect or disseminate reference
     metadata.
     """
-
-    data_structure_components: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )

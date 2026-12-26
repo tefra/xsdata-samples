@@ -22,13 +22,6 @@ class ToServiceJourneyInterchangeStructure(
     A planned SERVICE JOURNEY INTERCHANGE to a journey. (since SIRI 2.0).
     """
 
-    interchange_ref: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
     extra_interchange_or_cancellation: Any = field(
         init=False,
         default=None,

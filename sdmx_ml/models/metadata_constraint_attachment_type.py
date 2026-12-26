@@ -1,7 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 from sdmx_ml.models.constraint_attachment_type import ConstraintAttachmentType
 
@@ -14,11 +13,3 @@ class MetadataConstraintAttachmentType(ConstraintAttachmentType):
     MetadataConstraintAttachmentType restricts the base
     ConstraintAttachmentType to only allow artefacts related to metadata.
     """
-
-    choice_1: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )

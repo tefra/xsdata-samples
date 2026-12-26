@@ -1,7 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 from sdmx_ml.models.item_scheme_type import ItemSchemeType
 
@@ -18,11 +17,3 @@ class ConceptSchemeType(ItemSchemeType):
     objects have in common. It contains a collection of concept
     definitions, that may be arranged in simple hierarchies.
     """
-
-    choice_1: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )

@@ -1,7 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 from sdmx_ml.models.item_scheme_type import ItemSchemeType
 
@@ -16,11 +15,3 @@ class ReportingTaxonomyType(ItemSchemeType):
     report where each component can be described by an independent
     structure or structure usage description.
     """
-
-    choice_1: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )

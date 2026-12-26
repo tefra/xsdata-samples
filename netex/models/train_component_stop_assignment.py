@@ -17,14 +17,14 @@ class TrainComponentStopAssignment(
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
-    vehicle_journey_stop_assignment_ref_or_passenger_stop_assignment_ref_1: Any = field(
+    train_ref: Any = field(
         init=False,
         default=None,
         metadata={
             "type": "Ignore",
         },
     )
-    train_ref_1: Any = field(
+    vehicle_journey_stop_assignment_ref_or_passenger_stop_assignment_ref: Any = field(
         init=False,
         default=None,
         metadata={

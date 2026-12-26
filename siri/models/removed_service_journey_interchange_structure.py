@@ -28,7 +28,6 @@ class RemovedServiceJourneyInterchangeStructure(
 
     Careful: Removal is different from Cancellation. (since SIRI 2.1).
 
-    :ivar interchange_code:
     :ivar extra_interchange_or_cancellation:
     :ivar stay_seated: Whether the passenger can remain in VEHICLE (i.e.
         BLOCKlinking). Default is 'false': the passenger must change
@@ -58,13 +57,6 @@ class RemovedServiceJourneyInterchangeStructure(
     :ivar distributor_departure_stop_ref:
     """
 
-    interchange_code: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
     extra_interchange_or_cancellation: Any = field(
         init=False,
         default=None,

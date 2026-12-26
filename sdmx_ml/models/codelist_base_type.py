@@ -1,7 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 from sdmx_ml.models.item_scheme_type import ItemSchemeType
 
@@ -16,11 +15,3 @@ class CodelistBaseType(ItemSchemeType):
     A codelist is defined as a list from which some statistical concepts
     (coded concepts) take their values.
     """
-
-    choice_1: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
