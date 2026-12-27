@@ -11,6 +11,9 @@
       <kap>
         <ofc>*</ofc>
         <tld/>i</kap>
+      <gra>
+        <vspec>x</vspec>
+      </gra>
       <snc mrk="esper.0i.KOMUNE">
         <dif>
           <ref tip="super" cel="kred.0i">Kredi</ref>, ke tio, kion oni deziras, realiĝos:
@@ -102,9 +105,6 @@
       <ref cel="sopir.0i">sopiri</ref>.
     </refgrp>
       </snc>
-      <gra>
-        <vspec>x</vspec>
-      </gra>
       <trd lng="af">hoop</trd>
       <trd lng="am">ተስፋ</trd>
       <trd lng="ar">نأمل</trd>
@@ -115,10 +115,19 @@
       <trd lng="ca">esperar<klr tip="amb"> (tenir esperança)</klr>
       </trd>
       <trd lng="co">speru</trd>
+      <trdgrp lng="cs">
+        <trd>doufat</trd>,
+    <trd>mít naději</trd>,
+    <trd>očekávat</trd>
+      </trdgrp>
       <trd lng="cy">gobeithio</trd>
       <trd lng="da">håber</trd>
       <trd lng="de">hoffen</trd>
       <trd lng="en">hope</trd>
+      <trdgrp lng="es">
+        <trd>esperar</trd>,
+    <trd>tener esperanza</trd>
+      </trdgrp>
       <trd lng="et">loodan</trd>
       <trd lng="eu">espero</trd>
       <trd lng="fr">espérer</trd>
@@ -132,7 +141,16 @@
       <trd lng="hmn">cia siab</trd>
       <trd lng="hr">nadam</trd>
       <trd lng="ht">espere</trd>
+      <trdgrp lng="hu">
+        <trd>remél</trd>,
+    <trd>bizakodik</trd>
+      </trdgrp>
       <trd lng="hy">հուսով</trd>
+      <trdgrp lng="id">
+        <trd>ber<ind>harap</ind>
+        </trd>,
+    <trd>meng<ind>harap</ind>kan</trd>
+      </trdgrp>
       <trd lng="ig">nwere olileanya</trd>
       <trd lng="is">vona</trd>
       <trd lng="ja">希望 <pr>きぼう</pr>
@@ -164,10 +182,27 @@
       <trd lng="nl">hopen</trd>
       <trd lng="ny">ndikuyembekeza</trd>
       <trd lng="pa">ਆਸ ਹੈ</trd>
+      <trdgrp lng="pl">
+        <trd>mieć <ind>nadzieję</ind>
+        </trd>,
+    <trd>spodziewać się</trd>
+      </trdgrp>
       <trd lng="ps">هيله</trd>
+      <trdgrp lng="pt">
+        <trd>esperar</trd>,
+    <trd>ter <ind>esperança</ind> de</trd>
+      </trdgrp>
+      <trdgrp lng="ru">
+        <trd>надеяться</trd>,
+    <trd>уповать</trd>
+      </trdgrp>
       <trd lng="rw">ibyiringiro</trd>
       <trd lng="sd">اميد</trd>
       <trd lng="si">බලාපොරොත්තුව</trd>
+      <trdgrp lng="sk">
+        <trd>dúfať</trd>,
+    <trd>očakávať</trd>
+      </trdgrp>
       <trd lng="sl">upam,</trd>
       <trd lng="sm">faamoemoe</trd>
       <trd lng="sn">tarisiro</trd>
@@ -189,45 +224,10 @@
       <trd lng="xh">ithemba</trd>
       <trd lng="yi">האָפענונℷ</trd>
       <trd lng="yo">lero</trd>
-      <trd lng="zu">ngethemba</trd>
-      <trdgrp lng="cs">
-        <trd>doufat</trd>,
-    <trd>mít naději</trd>,
-    <trd>očekávat</trd>
-      </trdgrp>
-      <trdgrp lng="es">
-        <trd>esperar</trd>,
-    <trd>tener esperanza</trd>
-      </trdgrp>
-      <trdgrp lng="hu">
-        <trd>remél</trd>,
-    <trd>bizakodik</trd>
-      </trdgrp>
-      <trdgrp lng="id">
-        <trd>ber<ind>harap</ind>
-        </trd>,
-    <trd>meng<ind>harap</ind>kan</trd>
-      </trdgrp>
-      <trdgrp lng="pl">
-        <trd>mieć <ind>nadzieję</ind>
-        </trd>,
-    <trd>spodziewać się</trd>
-      </trdgrp>
-      <trdgrp lng="pt">
-        <trd>esperar</trd>,
-    <trd>ter <ind>esperança</ind> de</trd>
-      </trdgrp>
-      <trdgrp lng="ru">
-        <trd>надеяться</trd>,
-    <trd>уповать</trd>
-      </trdgrp>
-      <trdgrp lng="sk">
-        <trd>dúfať</trd>,
-    <trd>očakávať</trd>
-      </trdgrp>
       <trdgrp lng="zh">
         <trd>希望</trd>
       </trdgrp>
+      <trd lng="zu">ngethemba</trd>
     </drv>
     <drv mrk="esper.0o">
       <kap>
@@ -324,8 +324,16 @@
       </ekz>
         </dif>
       </snc>
+      <trdgrp lng="be">
+        <trd>надзея</trd>,
+    <trd>спадзяваньне</trd>
+      </trdgrp>
       <trd lng="bo">རེ་བ་</trd>
       <trd lng="ca">esperança</trd>
+      <trdgrp lng="cs">
+        <trd>naděje</trd>,
+    <trd>naděje</trd>
+      </trdgrp>
       <trd lng="de">Hoffnung</trd>
       <trd lng="es">esperanza</trd>
       <trd lng="fr">espoir</trd>
@@ -334,24 +342,16 @@
       <trd lng="id">
         <ind>harap</ind>an</trd>
       <trd lng="ils" kod="M539x553S2ff00482x483S11a10524x506S11a19491x522S26a20509x539"/>
-      <trd lng="nl">hoop</trd>
-      <trd lng="pl">nadzieja</trd>
-      <trd lng="ru">надежда</trd>
-      <trd lng="sgn" kod="M521x580S2ff00482x483S36d00479x525S11a10499x536S11a18483x536S20500494x569">r@38*</trd>
-      <trdgrp lng="be">
-        <trd>надзея</trd>,
-    <trd>спадзяваньне</trd>
-      </trdgrp>
-      <trdgrp lng="cs">
-        <trd>naděje</trd>,
-    <trd>naděje</trd>
-      </trdgrp>
       <trdgrp lng="ja">
         <trd>希望  <pr>きぼう</pr>
         </trd>,
     <trd>期待  <pr>きたい</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">hoop</trd>
+      <trd lng="pl">nadzieja</trd>
+      <trd lng="ru">надежда</trd>
+      <trd lng="sgn" kod="M521x580S2ff00482x483S36d00479x525S11a10499x536S11a18483x536S20500494x569">r@38*</trd>
       <trdgrp lng="sk">
         <trd>nádej</trd>,
     <trd>očakávanie</trd>,
@@ -416,17 +416,6 @@
       </ekz>
         </dif>
       </snc>
-      <trd lng="cs">asi <klr>(snad)</klr>
-      </trd>
-      <trd lng="de">hoffentlich</trd>
-      <trd lng="es">esperable</trd>
-      <trd lng="fr">espérons que...</trd>
-      <trd lng="he">בתקווה</trd>
-      <trd lng="hu">remélhetően</trd>
-      <trd lng="nl">hopelijk</trd>
-      <trd lng="sk">asi</trd>
-      <trd lng="zh">但愿 <pr>dànyuàn</pr>
-      </trd>
       <trdgrp lng="be">
         <trd>можна
     <ind>спадзявацца</ind>
@@ -438,6 +427,13 @@
         </trd>,
     <trd>esperem</trd>
       </trdgrp>
+      <trd lng="cs">asi <klr>(snad)</klr>
+      </trd>
+      <trd lng="de">hoffentlich</trd>
+      <trd lng="es">esperable</trd>
+      <trd lng="fr">espérons que...</trd>
+      <trd lng="he">בתקווה</trd>
+      <trd lng="hu">remélhetően</trd>
       <trdgrp lng="id">
         <trd>mudah-mudahan</trd>,
     <trd>semoga</trd>
@@ -447,6 +443,7 @@
         </trd>,
     <trd>たぶん</trd>
       </trdgrp>
+      <trd lng="nl">hopelijk</trd>
       <trdgrp lng="pl">
         <trd>przypuszczalnie</trd>,
     <trd>prawdopodobnie</trd>
@@ -455,10 +452,13 @@
         <trd>можно надеяться</trd>,
     <trd>возможно</trd>
       </trdgrp>
+      <trd lng="sk">asi</trd>
       <trdgrp lng="uk">
         <trd>можливо</trd>,
     <trd>можна сподіватися</trd>
       </trdgrp>
+      <trd lng="zh">但愿 <pr>dànyuàn</pr>
+      </trd>
     </drv>
     <drv mrk="esper.0iga">
       <kap>
@@ -512,8 +512,6 @@
       </snc>
       <trd lng="be">абнадзейлівы</trd>
       <trd lng="ca">esperançador</trd>
-      <trd lng="he">מבטיח</trd>
-      <trd lng="nl">hoopvol</trd>
       <trdgrp lng="cs">
         <trd>nadějný</trd>,
     <trd>povzbudivý</trd>
@@ -528,6 +526,7 @@
         </trd>,
     <trd>prometteur</trd>
       </trdgrp>
+      <trd lng="he">מבטיח</trd>
       <trdgrp lng="hu">
         <trd>reménykeltő</trd>,
     <trd>bíztató</trd>,
@@ -540,6 +539,7 @@
     <trd>期待させる  <pr>きたいさせる</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">hoopvol</trd>
       <trdgrp lng="pl">
         <trd>dający <ind>nadzieję</ind>
         </trd>,
@@ -581,6 +581,9 @@
           </lok>
         </fnt>
       </kap>
+      <gra>
+        <vspec>x</vspec>
+      </gra>
       <snc mrk="esper.mal0i.KOMUNE">
         <dif>
       Tute perdi <tld/>on:
@@ -614,23 +617,14 @@
         </dif>
         <ref tip="vid" cel="pesimi1.0o">pesimismo</ref>
       </snc>
-      <gra>
-        <vspec>x</vspec>
-      </gra>
       <trd lng="be">абезнадзейвацца</trd>
-      <trd lng="cs">zoufat</trd>
-      <trd lng="de">verzweifeln</trd>
-      <trd lng="he">להתייאש</trd>
-      <trd lng="id">putus asa</trd>
-      <trd lng="nl">wanhopen</trd>
-      <trd lng="sk">zúfať</trd>
-      <trd lng="zh">嗒 <pr>tà</pr>
-      </trd>
       <trdgrp lng="ca">
         <trd>desesperar-se</trd>,
     <trd>perdre <ind>esperança</ind>
         </trd>
       </trdgrp>
+      <trd lng="cs">zoufat</trd>
+      <trd lng="de">verzweifeln</trd>
       <trdgrp lng="en">
         <trd>lose hope</trd>,
     <trd>despair</trd>
@@ -641,16 +635,19 @@
     <trd>se <ind>désespérer</ind>
         </trd>
       </trdgrp>
+      <trd lng="he">להתייאש</trd>
       <trdgrp lng="hu">
         <trd>kétségbe esik</trd>,
     <trd>reményét veszti</trd>
       </trdgrp>
+      <trd lng="id">putus asa</trd>
       <trdgrp lng="ja">
         <trd>絶望する  <pr>ぜつぼうする</pr>
         </trd>,
     <trd>失望する  <pr>しつぼうする</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">wanhopen</trd>
       <trdgrp lng="pl">
         <trd>rozpaczać</trd>,
     <trd>stracić <ind>nadzieję</ind>
@@ -663,6 +660,9 @@
         <trd>отчаяться</trd>,
     <trd>потерять надежду</trd>
       </trdgrp>
+      <trd lng="sk">zúfať</trd>
+      <trd lng="zh">嗒 <pr>tà</pr>
+      </trd>
     </drv>
     <drv mrk="esper.mal0o">
       <kap>mal<tld/>o</kap>
@@ -719,30 +719,30 @@
       </ekz>
         </dif>
       </snc>
+      <trdgrp lng="be">
+        <trd>роспач</trd>,
+    <trd>безнадзейнасьць</trd>
+      </trdgrp>
       <trd lng="ca">desesperació</trd>
+      <trdgrp lng="cs">
+        <trd>beznaděj</trd>,
+    <trd>zoufalství</trd>
+      </trdgrp>
       <trd lng="de">Verzweifelung</trd>
       <trd lng="fr">désespoir</trd>
       <trd lng="he">יאוש</trd>
       <trd lng="id">
         <baz>putus asa</baz>keputusasaan</trd>
-      <trd lng="nl">wanhoop</trd>
-      <trd lng="pl">rozpacz</trd>
-      <trd lng="ru">отчаяние</trd>
-      <trd lng="sk">zúfalstvo</trd>
-      <trdgrp lng="be">
-        <trd>роспач</trd>,
-    <trd>безнадзейнасьць</trd>
-      </trdgrp>
-      <trdgrp lng="cs">
-        <trd>beznaděj</trd>,
-    <trd>zoufalství</trd>
-      </trdgrp>
       <trdgrp lng="ja">
         <trd>絶望  <pr>ぜつぼう</pr>
         </trd>,
     <trd>失望  <pr>しつぼう</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">wanhoop</trd>
+      <trd lng="pl">rozpacz</trd>
+      <trd lng="ru">отчаяние</trd>
+      <trd lng="sk">zúfalstvo</trd>
       <trdgrp lng="zh">
         <trd>慾絕 <pr>yùjué</pr>
         </trd>,
@@ -786,24 +786,24 @@
       </ekz>
         </dif>
       </snc>
-      <trd lng="ca">de <ind>desesperació</ind>
-      </trd>
-      <trd lng="he">נוֹאָשׁ</trd>
-      <trd lng="pl">rozpaczliwy</trd>
       <trdgrp lng="be">
         <trd>роспачны</trd>,
     <trd>безнадзейны</trd>
       </trdgrp>
+      <trd lng="ca">de <ind>desesperació</ind>
+      </trd>
       <trdgrp lng="cs">
         <trd>beznadějný</trd>,
     <trd>zoufalý</trd>
       </trdgrp>
+      <trd lng="he">נוֹאָשׁ</trd>
       <trdgrp lng="ja">
         <trd>絶望的な  <pr>ぜつぼうてきな</pr>
         </trd>,
     <trd>絶望した  <pr>ぜつぼうした</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">rozpaczliwy</trd>
       <trdgrp lng="ru">
         <trd>бенадёжный</trd>,
     <trd>отчаянный</trd>
@@ -827,6 +827,9 @@
           <kap>sen<tld/>igi</kap>
         </var>
       </kap>
+      <gra>
+        <vspec>tr</vspec>
+      </gra>
       <snc mrk="esper.mal0igi.KOMUNE">
         <dif>
       Senigi je <tld/>o:
@@ -893,25 +896,19 @@
       </ekz>
         </dif>
       </snc>
-      <gra>
-        <vspec>tr</vspec>
-      </gra>
       <trd lng="be">абезнадзейваць</trd>
       <trd lng="ca">desesperar</trd>
       <trd lng="cs">přivádět k zoufalství</trd>
       <trd lng="de">verzweifeln lassen</trd>
       <trd lng="fr">désespérer<klr tip="ind"> (tr. dir.)</klr>
       </trd>
-      <trd lng="ja">失望させる  <pr>しつぼうさせる</pr>
-      </trd>
-      <trd lng="nl">de <ind>hoop</ind> doen varen</trd>
-      <trd lng="ru">привести в
-  отчаяние</trd>
-      <trd lng="sk">vohnať do zúfalstva</trd>
       <trdgrp lng="hu">
         <trd>kétségbe ejt</trd>,
     <trd>reménytelenné tesz</trd>
       </trdgrp>
+      <trd lng="ja">失望させる  <pr>しつぼうさせる</pr>
+      </trd>
+      <trd lng="nl">de <ind>hoop</ind> doen varen</trd>
       <trdgrp lng="pl">
         <trd>popadać w <ind>rozpacz</ind>
         </trd>,
@@ -921,6 +918,9 @@
           <ind>nadziei</ind>
         </trd>
       </trdgrp>
+      <trd lng="ru">привести в
+  отчаяние</trd>
+      <trd lng="sk">vohnať do zúfalstva</trd>
     </drv>
     <drv mrk="esper.sen0a">
       <kap>sen<tld/>a</kap>
@@ -997,11 +997,11 @@
       <trd lng="fr">désespéré<klr> (adj.)</klr>
       </trd>
       <trd lng="id">putus asa</trd>
-      <trd lng="sk">beznádejný</trd>
       <trdgrp lng="pl">
         <trd>beznadziejny</trd>,
     <trd>zrozpaczony</trd>
       </trdgrp>
+      <trd lng="sk">beznádejný</trd>
       <trdgrp lng="zh">
         <trd>无望 <klr>(wú wàng)</klr>
         </trd>

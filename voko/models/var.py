@@ -24,28 +24,28 @@ class Var:
             "type": "Element",
         }
     )
-    uzo: list[Uzo] = field(
+    choice: list[Uzo | Klr | Ekz | Rim] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-        },
-    )
-    klr: list[Klr] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    ekz: list[Ekz] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    rim: list[Rim] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "uzo",
+                    "type": Uzo,
+                },
+                {
+                    "name": "klr",
+                    "type": Klr,
+                },
+                {
+                    "name": "ekz",
+                    "type": Ekz,
+                },
+                {
+                    "name": "rim",
+                    "type": Rim,
+                },
+            ),
         },
     )
 

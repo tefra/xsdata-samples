@@ -40,99 +40,92 @@ class Subsnc:
             "type": "Attribute",
         },
     )
-    fnt: list[Fnt] = field(
+    choice: list[
+        Fnt
+        | Gra
+        | Uzo
+        | Dif
+        | Ekz
+        | Rim
+        | Ref
+        | Refgrp
+        | Trd
+        | Trdgrp
+        | Bld
+        | Adm
+        | Url
+        | Mlg
+        | Lstref
+        | Tezrad
+    ] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-        },
-    )
-    gra: list[Gra] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    uzo: list[Uzo] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    dif: list[Dif] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    ekz: list[Ekz] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    rim: list[Rim] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    ref: list[Ref] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    refgrp: list[Refgrp] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    trd: list[Trd] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    trdgrp: list[Trdgrp] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    bld: list[Bld] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    adm: list[Adm] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    url: list[Url] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    mlg: list[Mlg] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    lstref: list[Lstref] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    tezrad: list[Tezrad] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "fnt",
+                    "type": Fnt,
+                },
+                {
+                    "name": "gra",
+                    "type": Gra,
+                },
+                {
+                    "name": "uzo",
+                    "type": Uzo,
+                },
+                {
+                    "name": "dif",
+                    "type": Dif,
+                },
+                {
+                    "name": "ekz",
+                    "type": Ekz,
+                },
+                {
+                    "name": "rim",
+                    "type": Rim,
+                },
+                {
+                    "name": "ref",
+                    "type": Ref,
+                },
+                {
+                    "name": "refgrp",
+                    "type": Refgrp,
+                },
+                {
+                    "name": "trd",
+                    "type": Trd,
+                },
+                {
+                    "name": "trdgrp",
+                    "type": Trdgrp,
+                },
+                {
+                    "name": "bld",
+                    "type": Bld,
+                },
+                {
+                    "name": "adm",
+                    "type": Adm,
+                },
+                {
+                    "name": "url",
+                    "type": Url,
+                },
+                {
+                    "name": "mlg",
+                    "type": Mlg,
+                },
+                {
+                    "name": "lstref",
+                    "type": Lstref,
+                },
+                {
+                    "name": "tezrad",
+                    "type": Tezrad,
+                },
+            ),
         },
     )

@@ -181,6 +181,10 @@
       <trd lng="bs">vode</trd>
       <trd lng="ca">aigua</trd>
       <trd lng="co">acqua</trd>
+      <trdgrp lng="cs">
+        <trd>aqua</trd>,
+    <trd>voda</trd>
+      </trdgrp>
       <trd lng="cv">шыв</trd>
       <trd lng="cy">dŵr</trd>
       <trd lng="da">vand</trd>
@@ -204,6 +208,10 @@
       <trd lng="hr">voda</trd>
       <trd lng="ht">dlo</trd>
       <trd lng="hy">ջուր</trd>
+      <trdgrp lng="id">
+        <trd>air</trd>,
+    <trd>tirta</trd>
+      </trdgrp>
       <trd lng="ig">mmiri</trd>
       <trd lng="is">vatn</trd>
       <trd lng="it">acqua</trd>
@@ -271,14 +279,6 @@
       <trd lng="zh">水<klr> [shuǐ]</klr>
       </trd>
       <trd lng="zu">kwamanzi</trd>
-      <trdgrp lng="cs">
-        <trd>aqua</trd>,
-    <trd>voda</trd>
-      </trdgrp>
-      <trdgrp lng="id">
-        <trd>air</trd>,
-    <trd>tirta</trd>
-      </trdgrp>
     </drv>
     <drv mrk="akv.0a">
       <kap>
@@ -372,21 +372,21 @@
       </ekz>
         </dif>
         <trd lng="br">dourek</trd>
-        <trd lng="en">watery</trd>
-        <trd lng="id">
-          <baz>air</baz>berair</trd>
-        <trd lng="nl">waterig</trd>
-        <trd lng="ru">водяной</trd>
-        <trd lng="sv">vatten-</trd>
         <trdgrp lng="ca">
           <trd>aquós</trd>,
       <trd>d'aigua</trd>
         </trdgrp>
+        <trd lng="en">watery</trd>
         <trdgrp lng="fr">
           <trd>d'<ind>eau</ind>
           </trd>,
       <trd>aqueux</trd>
         </trdgrp>
+        <trd lng="id">
+          <baz>air</baz>berair</trd>
+        <trd lng="nl">waterig</trd>
+        <trd lng="ru">водяной</trd>
+        <trd lng="sv">vatten-</trd>
       </snc>
       <snc mrk="akv.0a.funkcianta">
         <dif>
@@ -509,28 +509,28 @@
         <trd lng="en">water</trd>
         <trd lng="id">akuatik</trd>
       </snc>
+      <trdgrp lng="be">
+        <trd>водны</trd>,
+    <trd>вадзяны</trd>
+      </trdgrp>
       <trd lng="cs">vodní</trd>
       <trd lng="de">Wasser-</trd>
       <trd lng="he">מימי</trd>
       <trd lng="id">... <ind>air</ind>
       </trd>
-      <trd lng="pl">wodny</trd>
-      <trd lng="pt">aquático</trd>
-      <trd lng="sk">vodný</trd>
-      <trdgrp lng="be">
-        <trd>водны</trd>,
-    <trd>вадзяны</trd>
-      </trdgrp>
       <trdgrp lng="ja">
         <trd>水の  <pr>すいの</pr>
         </trd>,
     <trd>水生の  <pr>すいせいの</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">wodny</trd>
+      <trd lng="pt">aquático</trd>
       <trdgrp lng="ro">
         <trd>acvatic</trd>,
     <trd>apătos</trd>
       </trdgrp>
+      <trd lng="sk">vodný</trd>
     </drv>
     <drv mrk="akv.0i">
       <kap>
@@ -571,18 +571,12 @@
           </trd>
         </trdgrp>
       </snc>
-      <trd lng="ca">regar</trd>
-      <trd lng="cs">zavlažovat</trd>
-      <trd lng="es">regar</trd>
-      <trd lng="fr">arroser</trd>
-      <trd lng="he">להשקות</trd>
-      <trd lng="ja">水を注ぐ  <pr>すいをそそぐ</pr>
-      </trd>
-      <trd lng="sv">vattna</trd>
       <trdgrp lng="be">
         <trd>паліваць</trd>,
     <trd>арашаць</trd>
       </trdgrp>
+      <trd lng="ca">regar</trd>
+      <trd lng="cs">zavlažovat</trd>
       <trdgrp lng="de">
         <trd>gießen</trd>,
     <trd>wässern</trd>
@@ -593,10 +587,13 @@
     <trd>irrigate</trd>,
     <trd>water</trd>
       </trdgrp>
+      <trd lng="es">regar</trd>
       <trdgrp lng="fa">
         <trd>آب دادن</trd>,
     <trd>آبیاری کردن</trd>
       </trdgrp>
+      <trd lng="fr">arroser</trd>
+      <trd lng="he">להשקות</trd>
       <trdgrp lng="id">
         <trd>
           <baz>air</baz>mengairi</trd>,
@@ -607,6 +604,8 @@
     <trd>
           <baz>siram</baz>menyiram</trd>
       </trdgrp>
+      <trd lng="ja">水を注ぐ  <pr>すいをそそぐ</pr>
+      </trd>
       <trdgrp lng="pl">
         <trd>podlewać  <ind>wodą</ind>
         </trd>,
@@ -624,6 +623,7 @@
     <trd>zavlažiť</trd>,
     <trd>zavodniť</trd>
       </trdgrp>
+      <trd lng="sv">vattna</trd>
       <trdgrp lng="uk">
         <trd>зрошувати</trd>,
     <trd>поливати</trd>,
@@ -692,8 +692,6 @@
         </dif>
       </snc>
       <trd lng="be">вадазборнік</trd>
-      <trd lng="pt">corpo de água</trd>
-      <trd lng="th">แหล่งน้ำ</trd>
       <trdgrp lng="de">
         <trd>Wasserstelle</trd>,
       <trd>Wasserloch</trd>
@@ -717,11 +715,13 @@
       <trd>jednolita część  <ind>wód</ind>
         </trd>
       </trdgrp>
+      <trd lng="pt">corpo de água</trd>
       <trdgrp lng="ro">
         <trd>ape</trd>,
       <trd>corp de  <ind>apă</ind>
         </trd>
       </trdgrp>
+      <trd lng="th">แหล่งน้ำ</trd>
     </drv>
     <drv mrk="akv.0ero">
       <kap>
@@ -770,8 +770,16 @@
         </dif>
       </snc>
       <trd lng="be">кропля вады</trd>
+      <trdgrp lng="ca">
+        <trd>gota</trd>,
+    <trd>gota d’aigua</trd>
+      </trdgrp>
       <trd lng="cs">kapka vody</trd>
       <trd lng="de">Wassertropfen</trd>
+      <trdgrp lng="en">
+        <trd>water drop</trd>,
+    <trd>water droplet</trd>
+      </trdgrp>
       <trd lng="fa">قطرهٔ
   آب</trd>
       <trd lng="fr">goutte d'eau</trd>
@@ -786,14 +794,6 @@
       <trd lng="ru">капля воды</trd>
       <trd lng="sk">kvapka vody</trd>
       <trd lng="sv">vattendroppe</trd>
-      <trdgrp lng="ca">
-        <trd>gota</trd>,
-    <trd>gota d’aigua</trd>
-      </trdgrp>
-      <trdgrp lng="en">
-        <trd>water drop</trd>,
-    <trd>water droplet</trd>
-      </trdgrp>
     </drv>
     <drv mrk="akv.A0isto">
       <kap>
@@ -801,6 +801,8 @@
           <bib>PIV2</bib>
         </fnt>
       </kap>
+      <mlg>Aqr</mlg>
+      <mlg>♒︎</mlg>
       <snc mrk="akv.A0isto.AST">
         <uzo tip="fak">AST</uzo>
         <dif>
@@ -832,6 +834,10 @@
       </ekz>
         </dif>
         <ref tip="sin" cel="versx.V0isto">Verŝisto</ref>
+        <trdgrp lng="be">
+          <trd>Вадалей</trd>,
+      <trd>Вадаліў</trd>
+        </trdgrp>
         <trd lng="ca">Aquari</trd>
         <trd lng="de">Wassermann<klr tip="amb"> (Sternbild)</klr>
         </trd>
@@ -856,10 +862,6 @@
         <trd lng="ru">Водолей</trd>
         <trd lng="sk">Vodnár</trd>
         <trd lng="th">กลุ่มดาวคนแบกหม้อน้ำ</trd>
-        <trdgrp lng="be">
-          <trd>Вадалей</trd>,
-      <trd>Вадаліў</trd>
-        </trdgrp>
         <trdgrp lng="zh">
           <trd>宝瓶座 <pr>bǎopíngzuò</pr>
           </trd>,
@@ -875,8 +877,6 @@
   <trd>Delu</trd>,
   <trd>Kumba</trd>
       </trdgrp>
-      <mlg>Aqr</mlg>
-      <mlg>♒︎</mlg>
     </drv>
     <drv mrk="akv.0umi">
       <kap>
@@ -923,19 +923,14 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="zh">噗 <pr>pū</pr>
-        </trd>
         <trdgrp lng="th">
           <trd>รดน้ำ</trd>,
       <trd>สาดน้ำ</trd>,
       <trd>พรมน้ำ</trd>
         </trdgrp>
+        <trd lng="zh">噗 <pr>pū</pr>
+        </trd>
       </snc>
-      <trd lng="ca">regar</trd>
-      <trd lng="cs">zavlažovat</trd>
-      <trd lng="es">regar</trd>
-      <trd lng="he">להשקות</trd>
-      <trd lng="ru">поливать</trd>
       <trdgrp lng="be">
         <trd>паліваць</trd>,
     <trd>арашаць</trd>
@@ -945,6 +940,8 @@
         </trd>,
     <trd>dourañ</trd>
       </trdgrp>
+      <trd lng="ca">regar</trd>
+      <trd lng="cs">zavlažovat</trd>
       <trdgrp lng="de">
         <trd>gießen</trd>,
     <trd>wässern</trd>
@@ -955,6 +952,7 @@
     <trd>irrigate</trd>,
     <trd>water</trd>
       </trdgrp>
+      <trd lng="es">regar</trd>
       <trdgrp lng="fa">
         <trd>آب دادن</trd>,
     <trd>آبیاری کردن</trd>
@@ -963,6 +961,7 @@
         <trd>arroser</trd>,
     <trd>irriguer</trd>
       </trdgrp>
+      <trd lng="he">להשקות</trd>
       <trdgrp lng="id">
         <trd>
           <baz>air</baz>mengairi</trd>,
@@ -1000,6 +999,7 @@
     <trd>uda</trd>,
     <trd>stropi</trd>
       </trdgrp>
+      <trd lng="ru">поливать</trd>
       <trdgrp lng="sk">
         <trd>poliať</trd>,
     <trd>zavlažiť</trd>,
@@ -1056,21 +1056,21 @@
           </trd>
         </trdgrp>
       </snc>
-      <trd lng="de">Gießkanne</trd>
-      <trd lng="fr">arrosoir</trd>
-      <trd lng="id">
-        <baz>siram</baz>penyiram tanaman</trd>
-      <trd lng="pl"> konewka</trd>
-      <trd lng="ro">stropitoare</trd>
       <trdgrp lng="be">
         <trd>палівачка</trd>,
     <trd>лейка</trd>,
     <trd>брызкаўка</trd>
       </trdgrp>
+      <trd lng="de">Gießkanne</trd>
       <trdgrp lng="en">
         <trd>watering can</trd>,
     <trd>watering pot</trd>
       </trdgrp>
+      <trd lng="fr">arrosoir</trd>
+      <trd lng="id">
+        <baz>siram</baz>penyiram tanaman</trd>
+      <trd lng="pl"> konewka</trd>
+      <trd lng="ro">stropitoare</trd>
     </drv>
     <drv mrk="akv.0ujo">
       <kap>
@@ -1138,10 +1138,6 @@
           </ref>,
       <ref cel="cister.0o">cisterno</ref>
         </refgrp>
-        <trd lng="de">Wasserbehälter</trd>
-        <trd lng="en">basin</trd>
-        <trd lng="nl">watervat</trd>
-        <trd lng="th">อ่างเก็บน้ำ</trd>
         <trdgrp lng="be">
           <trd>рэзэрвуар</trd>,
       <trd>цыстэрна</trd>
@@ -1150,6 +1146,8 @@
           <trd>cisterna</trd>,
       <trd>aljub</trd>
         </trdgrp>
+        <trd lng="de">Wasserbehälter</trd>
+        <trd lng="en">basin</trd>
         <trdgrp lng="fa">
           <trd>آب‌انبار</trd>,
       <trd>مخزن آب</trd>
@@ -1165,6 +1163,7 @@
       <trd>
             <baz>tampung</baz>penampung air</trd>
         </trdgrp>
+        <trd lng="nl">watervat</trd>
         <trdgrp lng="pl">
           <trd>zbiornik<klr> wodny</klr>
           </trd>,
@@ -1191,6 +1190,7 @@
           <trd>цистерна</trd>,
       <trd>резервуар</trd>
         </trdgrp>
+        <trd lng="th">อ่างเก็บน้ำ</trd>
         <trdgrp lng="zh">
           <trd>塘 <pr>táng</pr>
           </trd>,
@@ -1236,26 +1236,26 @@
       <ref cel="basen.0o.GEOG">baseno<sncref/>
           </ref>
         </refgrp>
-        <trd lng="ca">massa d'aigua</trd>
-        <trd lng="de">Gewässer</trd>
-        <trd lng="fa">آبگیر</trd>
-        <trd lng="id">badan air</trd>
-        <trd lng="ru">водоём</trd>
         <trdgrp lng="be">
           <trd>рэзэрвуар
       <klr>(натуральны)</klr>
           </trd>,
       <trd>вадаём</trd>
         </trdgrp>
+        <trd lng="ca">massa d'aigua</trd>
+        <trd lng="de">Gewässer</trd>
         <trdgrp lng="en">
           <trd>water body</trd>,
       <trd>reservoir</trd>
         </trdgrp>
+        <trd lng="fa">آبگیر</trd>
+        <trd lng="id">badan air</trd>
         <trdgrp lng="nl">
           <trd>bekken<klr tip="ind"> (waterbekken)</klr>
           </trd>,
       <trd>waterbekken</trd>
         </trdgrp>
+        <trd lng="ru">водоём</trd>
         <trdgrp lng="zh">
           <trd>地面水 <pr>dìmiànshuǐ</pr>
           </trd>,
@@ -1268,7 +1268,6 @@
       <trd lng="cs">vodojem</trd>
       <trd lng="de">Wasserbecken</trd>
       <trd lng="he">מיכל מים</trd>
-      <trd lng="sk">vodojem</trd>
       <trdgrp lng="ja">
         <trd>水槽  <pr>すいそう</pr>
         </trd>,
@@ -1277,9 +1276,13 @@
     <trd>貯水池  <pr>ちょすいち</pr>
         </trd>
       </trdgrp>
+      <trd lng="sk">vodojem</trd>
     </drv>
     <drv mrk="akv.el0igxi">
       <kap>el<tld/>iĝi</kap>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
       <snc mrk="akv.el0igxi.KOMUNE">
         <dif>
       Eliri, aperi el <tld/>o:
@@ -1323,31 +1326,27 @@
       <trd>โพล่มาจากน้ำ</trd>
         </trdgrp>
       </snc>
-      <gra>
-        <vspec>ntr</vspec>
-      </gra>
-      <trd lng="ca">emergir</trd>
-      <trd lng="fr">émerger</trd>
-      <trd lng="id">muncul ke permukaan air</trd>
-      <trd lng="nl">uit het <ind>water</ind> komen</trd>
-      <trd lng="ru">всплыть</trd>
       <trdgrp lng="be">
         <trd>усплыць</trd>,
     <trd>выйсьці на
     паверхню вады</trd>,
     <trd>паказацца з вады</trd>
       </trdgrp>
+      <trd lng="ca">emergir</trd>
       <trdgrp lng="en">
         <trd>leave the water</trd>,
     <trd>emerge<klr> (out of water)</klr>
         </trd>
       </trdgrp>
+      <trd lng="fr">émerger</trd>
+      <trd lng="id">muncul ke permukaan air</trd>
       <trdgrp lng="ja">
         <trd>水から出る  <pr>すいからでる</pr>
         </trd>,
     <trd>浮き上がる  <pr>うきあがる</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">uit het <ind>water</ind> komen</trd>
       <trdgrp lng="pl">
         <trd>wynurzać się<klr> z wody</klr>
         </trd>
@@ -1360,6 +1359,7 @@
     <trd>iese din<ind>apă</ind>
         </trd>
       </trdgrp>
+      <trd lng="ru">всплыть</trd>
     </drv>
     <drv mrk="akv.en0igxi">
       <kap>
@@ -1422,11 +1422,6 @@
           </ref>
         </refgrp>
       </snc>
-      <trd lng="ja">水に浸る  <pr>すいにひたる</pr>
-      </trd>
-      <trd lng="nl">het <ind>water</ind> ingaan</trd>
-      <trd lng="pl">zanurzać się</trd>
-      <trd lng="ro">să se scufunde</trd>
       <trdgrp lng="be">
         <trd>апусьціцца ў ваду</trd>,
     <trd>зайсьці ў ваду</trd>
@@ -1449,6 +1444,11 @@
           <baz>selam</baz>menyelam</trd>,
     <trd>selam</trd>
       </trdgrp>
+      <trd lng="ja">水に浸る  <pr>すいにひたる</pr>
+      </trd>
+      <trd lng="nl">het <ind>water</ind> ingaan</trd>
+      <trd lng="pl">zanurzać się</trd>
+      <trd lng="ro">să se scufunde</trd>
       <trdgrp lng="uk">
         <trd>заходити у воду</trd>,
     <trd>занурюватися</trd>
@@ -1501,8 +1501,6 @@
       </ekz>
         </dif>
       </snc>
-      <trd lng="fr">déshydrater</trd>
-      <trd lng="nl">dehydrateren</trd>
       <trdgrp lng="de">
         <trd>entwässern</trd>,
     <trd>
@@ -1513,9 +1511,14 @@
         <trd>dewater</trd>,
     <trd>dehydrate</trd>
       </trdgrp>
+      <trd lng="fr">déshydrater</trd>
+      <trd lng="nl">dehydrateren</trd>
     </drv>
     <drv mrk="akv.sub0igi">
       <kap>sub<tld/>igi</kap>
+      <gra>
+        <vspec>tr</vspec>
+      </gra>
       <snc mrk="akv.sub0igi.KOMUNE">
         <dif>
       Kovri per <tld/>o, meti sub la <tld/>osurfacon:
@@ -1575,16 +1578,6 @@
           </trd>
         </trdgrp>
       </snc>
-      <gra>
-        <vspec>tr</vspec>
-      </gra>
-      <trd lng="ca">submergir</trd>
-      <trd lng="en">submerge</trd>
-      <trd lng="es">sumergir</trd>
-      <trd lng="id">
-        <baz>tenggelam</baz>menenggelamkan</trd>
-      <trd lng="nl">onder <ind>water</ind> zetten</trd>
-      <trd lng="ru">потопить</trd>
       <trdgrp lng="be">
         <trd>патапіць</trd>,
     <trd>апусьціць <klr>(у ваду)</klr>
@@ -1596,6 +1589,7 @@
     <trd>soubañ<klr> (en dour)</klr>
         </trd>
       </trdgrp>
+      <trd lng="ca">submergir</trd>
       <trdgrp lng="cs">
         <trd>ponořit</trd>,
     <trd>potopit do vody</trd>
@@ -1604,6 +1598,8 @@
         <trd>untertauchen</trd>,
     <trd>überschwemmen</trd>
       </trdgrp>
+      <trd lng="en">submerge</trd>
+      <trd lng="es">sumergir</trd>
       <trdgrp lng="fa">
         <trd>زیر <ind>آب</ind>
     بردن</trd>,
@@ -1616,12 +1612,15 @@
         </trd>,
     <trd>submerger</trd>
       </trdgrp>
+      <trd lng="id">
+        <baz>tenggelam</baz>menenggelamkan</trd>
       <trdgrp lng="ja">
         <trd>水没させる  <pr>すいぼつさせる</pr>
         </trd>,
     <trd>水に沈める  <pr>すいにしずめる</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">onder <ind>water</ind> zetten</trd>
       <trdgrp lng="pl">
         <trd>zanurzać w  <ind>wodzie</ind>
         </trd>,
@@ -1637,6 +1636,7 @@
         </trd>,
     <trd>îneca</trd>
       </trdgrp>
+      <trd lng="ru">потопить</trd>
       <trdgrp lng="sk">
         <trd>potopiť</trd>,
     <trd>potopiť vo vode</trd>,
@@ -1645,6 +1645,9 @@
     </drv>
     <drv mrk="akv.sub0igxi">
       <kap>sub<tld/>iĝi</kap>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
       <snc mrk="akv.sub0igxi.KOMUNE">
         <dif>
       Profundiĝi sub <tld/>osurfacon:
@@ -1706,28 +1709,21 @@
           </trd>
         </trdgrp>
       </snc>
-      <gra>
-        <vspec>ntr</vspec>
-      </gra>
-      <trd lng="br">
-    splujañ<klr tip="ind"> (dindan an dour)</klr>
-      </trd>
-      <trd lng="ca">submergir-se</trd>
-      <trd lng="en">become submerged</trd>
-      <trd lng="id">tenggelam</trd>
-      <trd lng="nl">ondergaan<klr tip="ind"> (onder water)</klr>
-      </trd>
-      <trd lng="sk">potopiť sa</trd>
       <trdgrp lng="be">
         <trd>затануць</trd>,
     <trd>апусьціцца <klr>(у
     ваду)</klr>
         </trd>
       </trdgrp>
+      <trd lng="br">
+    splujañ<klr tip="ind"> (dindan an dour)</klr>
+      </trd>
+      <trd lng="ca">submergir-se</trd>
       <trdgrp lng="de">
         <trd>untergehen</trd>,
     <trd>untertauchen</trd>
       </trdgrp>
+      <trd lng="en">become submerged</trd>
       <trdgrp lng="fa">
         <trd>در <ind>آب</ind> فرو
     رفتن</trd>,
@@ -1739,12 +1735,15 @@
     <trd>s'<ind>immerger</ind>
         </trd>
       </trdgrp>
+      <trd lng="id">tenggelam</trd>
       <trdgrp lng="ja">
         <trd>水没する  <pr>すいぼつする</pr>
         </trd>,
     <trd>水に沈む  <pr>すいにしずむ</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">ondergaan<klr tip="ind"> (onder water)</klr>
+      </trd>
       <trdgrp lng="pl">
         <trd>zanurzać się w  <ind>wodzie</ind>
         </trd>,
@@ -1764,6 +1763,7 @@
         <trd>затонуть</trd>,
     <trd>уйти под воду</trd>
       </trdgrp>
+      <trd lng="sk">potopiť sa</trd>
     </drv>
     <drv mrk="akv.sub0igxo">
       <kap>sub<tld/>iĝo</kap>
@@ -1821,11 +1821,6 @@
   ваду)</klr>
       </trd>
       <trd lng="ca">immersionisme</trd>
-      <trd lng="fr">immersion</trd>
-      <trd lng="id">selam<klr> (olahraga)</klr>
-      </trd>
-      <trd lng="nl">duiken<klr tip="ind"> (zn.)</klr>
-      </trd>
       <trdgrp lng="de">
         <trd>Eintauchen</trd>,
     <trd>Untergang <klr>(im Wasser)</klr>
@@ -1835,6 +1830,11 @@
         <trd>submerging</trd>,
     <trd>immersion</trd>
       </trdgrp>
+      <trd lng="fr">immersion</trd>
+      <trd lng="id">selam<klr> (olahraga)</klr>
+      </trd>
+      <trd lng="nl">duiken<klr tip="ind"> (zn.)</klr>
+      </trd>
       <trdgrp lng="pl">
         <trd>zanurzenie</trd>,
     <trd>zalew</trd>
@@ -1930,13 +1930,13 @@
       <trd lng="fr">plongeur</trd>
       <trd lng="id">
         <baz>selam</baz>penyelam</trd>
-      <trd lng="pl">pracownik podwodny</trd>
-      <trd lng="ro">muncitor subacvatic</trd>
       <trdgrp lng="ja">
         <trd>潜水夫  <pr>せんすいふ</pr>
         </trd>,
     <trd>ダイバー</trd>
       </trdgrp>
+      <trd lng="pl">pracownik podwodny</trd>
+      <trd lng="ro">muncitor subacvatic</trd>
       <trdgrp lng="uk">
         <trd>підводник</trd>,
     <trd>водолаз</trd>
@@ -1950,6 +1950,9 @@
           </lok>
         </fnt>
       </kap>
+      <gra>
+        <vspec>tr</vspec>
+      </gra>
       <snc mrk="akv.super0i.KOMUNE">
         <dif>
       Kovri per nenormala superfluo da <tld/>o,
@@ -1990,19 +1993,8 @@
           </trd>
         </trdgrp>
       </snc>
-      <gra>
-        <vspec>tr</vspec>
-      </gra>
       <trd lng="be">затапіць</trd>
       <trd lng="br">liñvañ</trd>
-      <trd lng="de">überschwemmen</trd>
-      <trd lng="fa">غرق در آب
-  کردن</trd>
-      <trd lng="fr">inonder</trd>
-      <trd lng="id">
-        <baz>banjir</baz>membanjiri</trd>
-      <trd lng="nl">overstromen</trd>
-      <trd lng="ru">затопить</trd>
       <trdgrp lng="ca">
         <trd>inundar</trd>,
     <trd>negar</trd>
@@ -2013,16 +2005,23 @@
     <trd>zatopit <klr>(povodeň)</klr>
         </trd>
       </trdgrp>
+      <trd lng="de">überschwemmen</trd>
       <trdgrp lng="en">
         <trd>flood</trd>,
     <trd>inundate</trd>
       </trdgrp>
+      <trd lng="fa">غرق در آب
+  کردن</trd>
+      <trd lng="fr">inonder</trd>
+      <trd lng="id">
+        <baz>banjir</baz>membanjiri</trd>
       <trdgrp lng="ja">
         <trd>あふれる</trd>,
     <trd>水浸しにする
     <pr>みずびたしにする</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">overstromen</trd>
       <trdgrp lng="pl">
         <trd>zalewać<klr> wodą</klr>
         </trd>,
@@ -2036,6 +2035,7 @@
         <trd>toarnă apă</trd>,
     <trd>afunda</trd>
       </trdgrp>
+      <trd lng="ru">затопить</trd>
       <trdgrp lng="sk">
         <trd>vytopiť</trd>,
     <trd>zaplaviť</trd>,
@@ -2089,8 +2089,6 @@
       <trd lng="be">навадненьне</trd>
       <trd lng="de">Überschwemmung</trd>
       <trd lng="en">flood</trd>
-      <trd lng="id">banjir</trd>
-      <trd lng="ru">наводнение</trd>
       <trdgrp lng="fr">
         <trd>crue</trd>,
     <trd>inondation</trd>
@@ -2099,6 +2097,7 @@
         <trd>áradás</trd>,
     <trd>árvíz</trd>
       </trdgrp>
+      <trd lng="id">banjir</trd>
       <trdgrp lng="ja">
         <trd>洪水  <pr>こうずい</pr>
         </trd>,
@@ -2113,6 +2112,7 @@
         <trd>inundație</trd>,
     <trd>revărsa</trd>
       </trdgrp>
+      <trd lng="ru">наводнение</trd>
     </drv>
     <drv mrk="akv.super0ego">
       <kap>super<tld/>ego</kap>
@@ -2160,17 +2160,6 @@
           </trd>
         </trdgrp>
       </snc>
-      <trd lng="de">Hochwasser</trd>
-      <trd lng="fa">سیل</trd>
-      <trd lng="fr">déluge</trd>
-      <trd lng="id">banjir bandang</trd>
-      <trd lng="ja">大洪水  <pr>だいこうずい</pr>
-      </trd>
-      <trd lng="nl">overstroming</trd>
-      <trd lng="pt">dilúvio</trd>
-      <trd lng="ru">потоп</trd>
-      <trd lng="th">น้ำท่วมใหญ่</trd>
-      <trd lng="uk">потоп</trd>
       <trdgrp lng="be">
         <trd>навадненьне</trd>,
     <trd>патоп</trd>
@@ -2187,22 +2176,33 @@
         <trd>záplava</trd>,
     <trd>zátopa</trd>
       </trdgrp>
+      <trd lng="de">Hochwasser</trd>
       <trdgrp lng="en">
         <trd>flood</trd>,
     <trd>deluge</trd>
       </trdgrp>
+      <trd lng="fa">سیل</trd>
+      <trd lng="fr">déluge</trd>
+      <trd lng="id">banjir bandang</trd>
+      <trd lng="ja">大洪水  <pr>だいこうずい</pr>
+      </trd>
+      <trd lng="nl">overstroming</trd>
       <trdgrp lng="pl">
         <trd>powódź</trd>,
     <trd>potop</trd>
       </trdgrp>
+      <trd lng="pt">dilúvio</trd>
       <trdgrp lng="ro">
         <trd>inundație</trd>,
     <trd>potop</trd>
       </trdgrp>
+      <trd lng="ru">потоп</trd>
       <trdgrp lng="sk">
         <trd>biblická potopa</trd>,
     <trd>potopa</trd>
       </trdgrp>
+      <trd lng="th">น้ำท่วมใหญ่</trd>
+      <trd lng="uk">потоп</trd>
     </drv>
     <drv mrk="akv.sur0igi">
       <kap>
@@ -2232,8 +2232,6 @@
       <trd lng="be">ставіць на
   <ind>ваду</ind>
       </trd>
-      <trd lng="id">
-        <baz>taruh</baz>menaruh di atas air</trd>
       <trdgrp lng="de">
         <trd>zu <ind>Wasser</ind> lassen</trd>,
     <trd>wassern</trd>,
@@ -2244,6 +2242,8 @@
     <trd>launch <klr>(put on water)</klr>
         </trd>
       </trdgrp>
+      <trd lng="id">
+        <baz>taruh</baz>menaruh di atas air</trd>
     </drv>
     <drv mrk="akv.sur0igxi">
       <kap>
@@ -2275,20 +2275,20 @@
       </ekz>
         </dif>
       </snc>
-      <trd lng="de">auftauchen</trd>
-      <trd lng="id">
-        <baz>taruh</baz>ditaruh di atas air</trd>
       <trdgrp lng="be">
         <trd>прывадняцца</trd>,
     <trd>дасягаць паверхні
     <ind>вады</ind>
         </trd>
       </trdgrp>
+      <trd lng="de">auftauchen</trd>
       <trdgrp lng="en">
         <trd>emerge<klr> (out of water)</klr>
         </trd>,
   <trd>surface</trd>
       </trdgrp>
+      <trd lng="id">
+        <baz>taruh</baz>ditaruh di atas air</trd>
       <trdgrp lng="ja">
         <trd>浮かび上がる  <pr>うかびあがる</pr>
         </trd>,
@@ -2298,6 +2298,9 @@
     </drv>
     <drv mrk="akv.tra0igi">
       <kap>tra<tld/>igi</kap>
+      <gra>
+        <vspec>tr</vspec>
+      </gra>
       <snc mrk="akv.tra0igi.AGR">
         <uzo tip="fak">AGR</uzo>
         <dif>
@@ -2318,9 +2321,11 @@
         <trd lng="zh">噗 <pr>pū</pr>
         </trd>
       </snc>
-      <gra>
-        <vspec>tr</vspec>
-      </gra>
+      <trdgrp lng="be">
+        <trd>абвадняць</trd>,
+    <trd>ірыгаваць</trd>,
+    <trd>арашаць</trd>
+      </trdgrp>
       <trd lng="br">
     dourañ<klr tip="ind"> (un dachenn douar)</klr>
       </trd>
@@ -2335,12 +2340,6 @@
       <trd lng="hu">öntöz</trd>
       <trd lng="id">
         <baz>air</baz>mengairi</trd>
-      <trd lng="pt">irrigar</trd>
-      <trdgrp lng="be">
-        <trd>абвадняць</trd>,
-    <trd>ірыгаваць</trd>,
-    <trd>арашаць</trd>
-      </trdgrp>
       <trdgrp lng="ja">
         <trd>水を引く  <pr>みずをひく</pr>
         </trd>,
@@ -2355,6 +2354,7 @@
         <trd>irygować</trd>,
     <trd>nawadniać</trd>
       </trdgrp>
+      <trd lng="pt">irrigar</trd>
       <trdgrp lng="ro">
         <trd>iriga</trd>,
     <trd>apă în jos</trd>
@@ -2370,6 +2370,7 @@
     </drv>
     <drv mrk="akv.fal0o">
       <kap>fal<tld/>o</kap>
+      <uzo tip="stl">ARK</uzo>
       <snc mrk="akv.fal0o.GEOG">
         <uzo tip="fak">GEOG</uzo>
         <dif>
@@ -2399,33 +2400,27 @@
           </trd>
         </trdgrp>
       </snc>
-      <uzo tip="stl">ARK</uzo>
       <trd lng="be">вадаспад</trd>
       <trd lng="bg">водопад</trd>
       <trd lng="br">lamm-dour</trd>
-      <trd lng="cs">vodopád</trd>
-      <trd lng="de">Wasserfall</trd>
-      <trd lng="es">cascada</trd>
-      <trd lng="fa">آبشار</trd>
-      <trd lng="id">air terjun</trd>
-      <trd lng="nl">waterval</trd>
-      <trd lng="ro">cascadă</trd>
-      <trd lng="ru">водопад</trd>
-      <trd lng="sk">vodopád</trd>
-      <trd lng="sv">vattenfall</trd>
-      <trd lng="uk">водоспад</trd>
       <trdgrp lng="ca">
         <trd>cascada</trd>,
     <trd>saltant</trd>
       </trdgrp>
+      <trd lng="cs">vodopád</trd>
+      <trd lng="de">Wasserfall</trd>
       <trdgrp lng="en">
         <trd>waterfall</trd>,
     <trd>cascade</trd>
       </trdgrp>
+      <trd lng="es">cascada</trd>
+      <trd lng="fa">آبشار</trd>
       <trdgrp lng="fr">
         <trd>cascade</trd>,
     <trd>chute d'eau</trd>
       </trdgrp>
+      <trd lng="id">air terjun</trd>
+      <trd lng="nl">waterval</trd>
       <trdgrp lng="pl">
         <trd>wodospad</trd>,
     <trd>siklawa</trd>
@@ -2435,6 +2430,11 @@
     <trd>cascata</trd>,
     <trd>queda-d'água</trd>
       </trdgrp>
+      <trd lng="ro">cascadă</trd>
+      <trd lng="ru">водопад</trd>
+      <trd lng="sk">vodopád</trd>
+      <trd lng="sv">vattenfall</trd>
+      <trd lng="uk">водоспад</trd>
     </drv>
     <drv mrk="akv.grund0o">
       <kap>grund<tld/>o</kap>
@@ -2531,16 +2531,16 @@
       <trd lng="ca">lleixiu</trd>
       <trd lng="cs">chlorová voda</trd>
       <trd lng="de">Chlorwasser</trd>
+      <trdgrp lng="en">
+        <trd>chlorine water</trd>,
+    <trd>chlorinated water</trd>
+      </trdgrp>
       <trd lng="fa">آب ژاول</trd>
       <trd lng="fr">eau de javel</trd>
       <trd lng="id">air berklorin</trd>
       <trd lng="pl">woda chlorowana</trd>
       <trd lng="ro">apă clorată</trd>
       <trd lng="sk">chlórová voda</trd>
-      <trdgrp lng="en">
-        <trd>chlorine water</trd>,
-    <trd>chlorinated water</trd>
-      </trdgrp>
     </drv>
     <drv mrk="akv.kolonja_0o">
       <kap>
@@ -2578,17 +2578,12 @@
         <ref tip="sin" cel="odekolon.0o">odekolono</ref>
       </snc>
       <trd lng="be">адэкалён</trd>
-      <trd lng="cs">kolínská voda</trd>
-      <trd lng="de">Kölnisch Wasser</trd>
-      <trd lng="ja">オーデコロン</trd>
-      <trd lng="pl">woda <ind>kolońska</ind>
-      </trd>
-      <trd lng="ru">одеколон</trd>
-      <trd lng="sk">kolínska voda</trd>
       <trdgrp lng="ca">
         <trd>colònia</trd>,
     <trd>aigua de colònia</trd>
       </trdgrp>
+      <trd lng="cs">kolínská voda</trd>
+      <trd lng="de">Kölnisch Wasser</trd>
       <trdgrp lng="en">
         <trd>cologne</trd>,
     <trd>eau de cologne</trd>,
@@ -2605,15 +2600,20 @@
         <trd>kolonye</trd>,
     <trd>kelonyo</trd>
       </trdgrp>
+      <trd lng="ja">オーデコロン</trd>
       <trdgrp lng="nl">
         <trd>eau de cologne</trd>
       </trdgrp>
+      <trd lng="pl">woda <ind>kolońska</ind>
+      </trd>
       <trdgrp lng="pt">
         <trd>água-de-colônia</trd>,
     <trd>colônia</trd>
         <trd>água-da-colônia</trd>
         <trd>água-de-cheiro</trd>
       </trdgrp>
+      <trd lng="ru">одеколон</trd>
+      <trd lng="sk">kolínska voda</trd>
     </drv>
     <drv mrk="akv.mar0o">
       <kap>mar<tld/>o</kap>
@@ -2733,7 +2733,6 @@
       <ref cel="sirop.0o">siropo</ref>
         </refgrp>
       </snc>
-      <trd lng="pl">miód pitny</trd>
       <trdgrp lng="be">
         <trd>медавуха</trd>,
     <trd>мядок <klr tip="amb">(напітак)</klr>
@@ -2762,6 +2761,7 @@
     <trd>蜂蜜酒  <pr>はちみつしゅ</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">miód pitny</trd>
       <trdgrp lng="ro">
         <trd>mied</trd>,
     <trd>hidromel</trd>
@@ -2822,6 +2822,10 @@
   <ind>вада</ind>
       </trd>
       <trd lng="ca">aigua mineral</trd>
+      <trdgrp lng="cs">
+        <trd>minerálka</trd>,
+    <trd>minerální voda</trd>
+      </trdgrp>
       <trd lng="de">Mineralwasser</trd>
       <trd lng="en">mineral water</trd>
       <trd lng="fr">eau minérale</trd>
@@ -2829,10 +2833,6 @@
       <trd lng="pl">woda mineralna</trd>
       <trd lng="pt">água mineral</trd>
       <trd lng="ro">apă minerală</trd>
-      <trdgrp lng="cs">
-        <trd>minerálka</trd>,
-    <trd>minerální voda</trd>
-      </trdgrp>
       <trdgrp lng="sk">
         <trd>kyselka</trd>,
     <trd>medokýš</trd>,
@@ -2900,12 +2900,12 @@
       </trd>
       <trd lng="pl">deszczówka  <klr>(woda)</klr>
       </trd>
-      <trd lng="ro">apă de ploaie</trd>
-      <trd lng="uk">дощівка</trd>
       <trdgrp lng="pt">
         <trd>água de chuva</trd>
         <trd>água pluvial</trd>
       </trdgrp>
+      <trd lng="ro">apă de ploaie</trd>
+      <trd lng="uk">дощівка</trd>
     </drv>
     <drv mrk="akv.roz0o">
       <kap>roz<tld/>o</kap>
@@ -2977,16 +2977,16 @@
           </trd>
         </trdgrp>
       </snc>
-      <trd lng="de">Abwasser</trd>
-      <trd lng="en">wastewater</trd>
-      <trd lng="fr">eaux usées</trd>
-      <trd lng="id">air limbah</trd>
-      <trd lng="pl">ściek</trd>
       <trdgrp lng="be">
         <trd>сьцёкавая <ind>вада</ind>
         </trd>,
     <trd>стцёкі</trd>
       </trdgrp>
+      <trd lng="de">Abwasser</trd>
+      <trd lng="en">wastewater</trd>
+      <trd lng="fr">eaux usées</trd>
+      <trd lng="id">air limbah</trd>
+      <trd lng="pl">ściek</trd>
       <trdgrp lng="ro">
         <trd>apă uzată</trd>,
     <trd>apă reziduală</trd>
@@ -3009,29 +3009,29 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="fr">bénitier</trd>
         <trdgrp lng="ca">
           <trd>beneitera</trd>,
       <trd>pica d'aigua beneita</trd>
         </trdgrp>
+        <trd lng="fr">bénitier</trd>
       </snc>
       <trd lng="be">крапільніца</trd>
+      <trdgrp lng="cs">
+        <trd>kropenka</trd>,
+    <trd>kropička <klr>(se svěcenou vodou)</klr>
+        </trd>
+      </trdgrp>
       <trd lng="de">Weihwasserbecken</trd>
+      <trdgrp lng="en">
+        <trd>holy water font</trd>,
+    <trd>stoup</trd>
+      </trdgrp>
       <trd lng="id">aspersorium</trd>
       <trd lng="ja">聖水盤  <pr>せいすいばん</pr>
       </trd>
       <trd lng="pl">kropielnica</trd>
       <trd lng="ro">agheasmatar</trd>
       <trd lng="sk">nádržka na svätenú vodu</trd>
-      <trdgrp lng="cs">
-        <trd>kropenka</trd>,
-    <trd>kropička <klr>(se svěcenou vodou)</klr>
-        </trd>
-      </trdgrp>
-      <trdgrp lng="en">
-        <trd>holy water font</trd>,
-    <trd>stoup</trd>
-      </trdgrp>
       <trdgrp lng="uk">
         <trd>посуд зі свяченою
     водою (у притворі
@@ -3063,12 +3063,6 @@
       </snc>
       <trd lng="be">содавая <ind>вада</ind>
       </trd>
-      <trd lng="id">air soda</trd>
-      <trd lng="ja">ソーダ水  <pr>ソーダすい</pr>
-      </trd>
-      <trd lng="pl">woda sodowa</trd>
-      <trd lng="ro">apă gazoasă</trd>
-      <trd lng="uk">газована вода</trd>
       <trdgrp lng="ca">
         <trd>soda</trd>,
     <trd>aigua amb gas</trd>
@@ -3097,6 +3091,9 @@
         <trd>eau gazeuse</trd>,
     <trd>soda</trd>
       </trdgrp>
+      <trd lng="id">air soda</trd>
+      <trd lng="ja">ソーダ水  <pr>ソーダすい</pr>
+      </trd>
       <trdgrp lng="kek">
         <trd>aaw</trd>
         <trd>kaxlan haʼ</trd>
@@ -3106,6 +3103,8 @@
         </trd>,
     <trd>spuitwater</trd>
       </trdgrp>
+      <trd lng="pl">woda sodowa</trd>
+      <trd lng="ro">apă gazoasă</trd>
       <trdgrp lng="ru">
         <trd>содовая
     вода</trd>,
@@ -3116,6 +3115,7 @@
         <trd>limonáda</trd>,
     <trd>sódovka</trd>
       </trdgrp>
+      <trd lng="uk">газована вода</trd>
     </drv>
     <drv mrk="akv.trink0o">
       <kap>trink<tld/>o</kap>
@@ -3173,12 +3173,12 @@
       <trd lng="ro">apă potabilă</trd>
       <trd lng="ru">питьевая
 вода</trd>
-      <trd lng="sv">dricksvatten</trd>
-      <trd lng="uk">питна вода</trd>
       <trdgrp lng="sk">
         <trd>pitná voda</trd>,
     <trd>voda na pitie</trd>
       </trdgrp>
+      <trd lng="sv">dricksvatten</trd>
+      <trd lng="uk">питна вода</trd>
     </drv>
     <drv mrk="akv.tualet0o">
       <kap>
@@ -3215,12 +3215,12 @@
       <trd lng="be">туалетная
   <ind>вада</ind>
       </trd>
-      <trd lng="de">Duftwasser</trd>
-      <trd lng="fr">eau de parfum</trd>
       <trdgrp lng="ca">
         <trd>colònia</trd>,
     <trd>aigua de colònia</trd>
       </trdgrp>
+      <trd lng="de">Duftwasser</trd>
+      <trd lng="fr">eau de parfum</trd>
       <trdgrp lng="id">
         <trd>air toilet<klr> (parfum)</klr>
         </trd>,
@@ -3268,13 +3268,13 @@
       <trd lng="fa">آب‌شناسی</trd>
       <trd lng="fr">hydrologie</trd>
       <trd lng="id">hidrologi</trd>
-      <trd lng="pl">hydrologia</trd>
-      <trd lng="ro">hidrologie</trd>
-      <trd lng="ru">гидрология</trd>
       <trdgrp lng="nl">
         <trd>waterbouwkunde</trd>,
     <trd>hydrologie</trd>
       </trdgrp>
+      <trd lng="pl">hydrologia</trd>
+      <trd lng="ro">hidrologie</trd>
+      <trd lng="ru">гидрология</trd>
     </drv>
     <drv mrk="akv.0osciencisto">
       <kap>
@@ -3291,10 +3291,6 @@
       <trd lng="de">Hydrologe</trd>
       <trd lng="en">hydrologist</trd>
       <trd lng="fa">آب‌شناس</trd>
-      <trd lng="it">idrologo</trd>
-      <trd lng="pl">hydrolog</trd>
-      <trd lng="ro">hidrolog</trd>
-      <trd lng="ru">гидролог</trd>
       <trdgrp lng="fr">
         <trd>hydrologiste</trd>,
     <trd>hydrologue</trd>
@@ -3303,10 +3299,14 @@
         <trd>hidrolog</trd>,
     <trd>ahli hidrologi</trd>
       </trdgrp>
+      <trd lng="it">idrologo</trd>
       <trdgrp lng="nl">
         <trd>waterbouwkundige</trd>,
     <trd>hydroloog</trd>
       </trdgrp>
+      <trd lng="pl">hydrolog</trd>
+      <trd lng="ro">hidrolog</trd>
+      <trd lng="ru">гидролог</trd>
     </drv>
   </art>
 </vortaro>

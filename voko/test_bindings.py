@@ -3,6 +3,7 @@ from pathlib import Path
 import pytest
 from lxml import etree
 
+from conftest import get_tags
 from voko.models import Vortaro
 
 here = Path(__file__).parent
@@ -11,6 +12,7 @@ output_dir = here.joinpath("output")
 samples_dir = here.joinpath("samples")
 samples = list(map(str, samples_dir.rglob("*.xml")))
 
+parser = etree.XMLParser(load_dtd=True, resolve_entities=True)
 dtd = etree.DTD(schemas.joinpath("vokoxml.dtd"))
 
 
@@ -33,3 +35,4 @@ def test_bindings(sample, xml_parser, xml_serializer):
     root = etree.XML(result.encode())
 
     dtd.assertValid(root)
+    assert get_tags(root) == get_tags(etree.parse(sample, parser).getroot())

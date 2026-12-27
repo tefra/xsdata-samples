@@ -76,11 +76,11 @@
       <ref cel="regul.0a.konforma">regula<sncref/>
           </ref>
         </refgrp>
-        <trd lng="ru">хороший</trd>
         <trdgrp lng="no">
           <trd>god</trd>,
       <trd>bra</trd>
         </trdgrp>
+        <trd lng="ru">хороший</trd>
       </snc>
       <snc mrk="bon.0a.kompetenta">
         <uzo tip="klr">(iu)</uzo>
@@ -293,6 +293,11 @@
       <trd lng="bs">dobro</trd>
       <trd lng="ca">bo</trd>
       <trd lng="co">bene</trd>
+      <trdgrp lng="cs">
+        <trd>dobrý</trd>,
+    <trd>hodný</trd>,
+    <trd>laskavý</trd>
+      </trdgrp>
       <trd lng="cv">аван</trd>
       <trd lng="cy">dda</trd>
       <trd lng="da">god</trd>
@@ -315,6 +320,10 @@
       <trd lng="ht">bon</trd>
       <trd lng="hy">լավ</trd>
       <trd lng="ia">bon</trd>
+      <trdgrp lng="id">
+        <trd>baik</trd>,
+    <trd>bagus</trd>
+      </trdgrp>
       <trd lng="ig">mma</trd>
       <trd lng="io">bona</trd>
       <trd lng="is">gott</trd>
@@ -384,15 +393,6 @@
       <trd lng="zh">好<klr> [hǎo]</klr>
       </trd>
       <trd lng="zu">okuhle</trd>
-      <trdgrp lng="cs">
-        <trd>dobrý</trd>,
-    <trd>hodný</trd>,
-    <trd>laskavý</trd>
-      </trdgrp>
-      <trdgrp lng="id">
-        <trd>baik</trd>,
-    <trd>bagus</trd>
-      </trdgrp>
     </drv>
     <drv mrk="bon.0e">
       <kap>
@@ -523,11 +523,11 @@
       <ref cel="jes.0">jes</ref>
         </refgrp>
         <trd lng="de">einverstanden!</trd>
-        <trd lng="no">greit</trd>
         <trdgrp lng="id">
           <trd>baiklah</trd>,
       <trd>oke</trd>
         </trdgrp>
+        <trd lng="no">greit</trd>
         <trdgrp lng="th">
           <trd>ตกลง</trd>,
       <trd>โอเค</trd>
@@ -550,6 +550,10 @@
       <trd lng="br">mat</trd>
       <trd lng="bs">dobro</trd>
       <trd lng="co">bè</trd>
+      <trdgrp lng="cs">
+        <trd>bon</trd>,
+    <trd>dobře</trd>
+      </trdgrp>
       <trd lng="cv">аван</trd>
       <trd lng="cy">yn dda</trd>
       <trd lng="da">godt</trd>
@@ -610,6 +614,10 @@
       <trd lng="rw">neza</trd>
       <trd lng="sd">چڱي</trd>
       <trd lng="si">හොඳින්</trd>
+      <trdgrp lng="sk">
+        <trd>dobre</trd>,
+    <trd>no</trd>
+      </trdgrp>
       <trd lng="sl">dobro</trd>
       <trd lng="sm">lelei</trd>
       <trd lng="sn">tsime</trd>
@@ -633,14 +641,6 @@
       <trd lng="yi">ℷעזונט</trd>
       <trd lng="yo">daradara</trd>
       <trd lng="zu">kahle</trd>
-      <trdgrp lng="cs">
-        <trd>bon</trd>,
-    <trd>dobře</trd>
-      </trdgrp>
-      <trdgrp lng="sk">
-        <trd>dobre</trd>,
-    <trd>no</trd>
-      </trdgrp>
     </drv>
     <drv mrk="bon.0i">
       <kap>
@@ -682,13 +682,13 @@
       <trd lng="be">быць <ind>добрым</ind>
       </trd>
       <trd lng="en">be good</trd>
-      <trd lng="nl">goed zijn</trd>
-      <trd lng="pl">być  <ind>dobrym</ind>
-      </trd>
       <trdgrp lng="id">
         <trd>baik</trd>,
     <trd>bagus</trd>
       </trdgrp>
+      <trd lng="nl">goed zijn</trd>
+      <trd lng="pl">być  <ind>dobrym</ind>
+      </trd>
     </drv>
     <drv mrk="bon.0o">
       <kap>
@@ -830,11 +830,6 @@
         </trdgrp>
       </snc>
       <trd lng="be">дабро</trd>
-      <trd lng="he">טוֹב</trd>
-      <trd lng="nl">iets <ind>goeds</ind>
-      </trd>
-      <trd lng="pl">dobro</trd>
-      <trd lng="tok">pona</trd>
       <trdgrp lng="br">
         <trd>mad</trd>,
     <trd>vad</trd>
@@ -849,11 +844,15 @@
     <trd>bien<klr tip="ind"> (opuesto a mal)</klr>
         </trd>
       </trdgrp>
+      <trd lng="he">טוֹב</trd>
       <trdgrp lng="ja">
         <trd>善  <pr>ぜん</pr>
         </trd>,
     <trd>ため</trd>
       </trdgrp>
+      <trd lng="nl">iets <ind>goeds</ind>
+      </trd>
+      <trd lng="pl">dobro</trd>
       <trdgrp lng="ru">
         <trd>добро</trd>,
     <trd>благо</trd>
@@ -863,6 +862,7 @@
     <trd>uzuri</trd>,
     <trd>faida</trd>
       </trdgrp>
+      <trd lng="tok">pona</trd>
       <trdgrp lng="uk">
         <trd>добро</trd>,
     <trd>благо</trd>
@@ -930,14 +930,6 @@
         </refgrp>
       </snc>
       <trd lng="be">дабро</trd>
-      <trd lng="he">טוֹב</trd>
-      <trd lng="ja">善行  <pr>ぜんこう</pr>
-      </trd>
-      <trd lng="nl">iets <ind>goeds</ind>
-      </trd>
-      <trd lng="pl">dobro</trd>
-      <trd lng="tok">pona</trd>
-      <trd lng="uk">добро</trd>
       <trdgrp lng="br">
         <trd>mad</trd>,
     <trd>vad</trd>
@@ -957,10 +949,16 @@
     <trd>bien<klr tip="ind"> (opp. au mal)</klr>
         </trd>
       </trdgrp>
+      <trd lng="he">טוֹב</trd>
       <trdgrp lng="id">
         <trd>hal baik</trd>,
     <trd>hal bagus</trd>
       </trdgrp>
+      <trd lng="ja">善行  <pr>ぜんこう</pr>
+      </trd>
+      <trd lng="nl">iets <ind>goeds</ind>
+      </trd>
+      <trd lng="pl">dobro</trd>
       <trdgrp lng="ru">
         <trd>добро</trd>,
     <trd>благо</trd>
@@ -970,6 +968,8 @@
     <trd>uzuri</trd>,
     <trd>faida</trd>
       </trdgrp>
+      <trd lng="tok">pona</trd>
+      <trd lng="uk">добро</trd>
     </drv>
     <drv mrk="bon.0eco">
       <kap>
@@ -1055,14 +1055,11 @@
       </ekz>
         </dif>
       </snc>
-      <trd lng="de">Güte</trd>
-      <trd lng="pl">dobroć</trd>
-      <trd lng="ro">bunătate</trd>
-      <trd lng="uk">доброта</trd>
       <trdgrp lng="be">
         <trd>дабрыня</trd>,
     <trd>дабраякаснасьць</trd>
       </trdgrp>
+      <trd lng="de">Güte</trd>
       <trdgrp lng="he">
         <trd>חסד</trd>,
     <trd>טוב</trd>
@@ -1079,6 +1076,9 @@
     <trd>善良さ  <pr>ぜんりょうさ</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">dobroć</trd>
+      <trd lng="ro">bunătate</trd>
+      <trd lng="uk">доброта</trd>
     </drv>
     <drv mrk="bon.0ulo">
       <kap>
@@ -1142,26 +1142,30 @@
         <refgrp>
           <ref cel="naiv.0ulo">naivulo</ref>
         </refgrp>
-        <trd lng="es">hombre bueno</trd>
-        <trd lng="fr">brave homme</trd>
-        <trd lng="nl">goeierd</trd>
-        <trd lng="sk">dobrák</trd>
         <trdgrp lng="de">
           <trd>Gutmensch</trd>,
       <trd>schlichtes <ind>Gemüt</ind>
           </trd>
         </trdgrp>
+        <trd lng="es">hombre bueno</trd>
+        <trd lng="fr">brave homme</trd>
+        <trd lng="nl">goeierd</trd>
         <trdgrp lng="ru">
           <trd>добряк</trd>,
       <trd>добрый
       человек</trd>
         </trdgrp>
+        <trd lng="sk">dobrák</trd>
       </snc>
       <trd lng="be">добры чалавек</trd>
       <trd lng="br">den <ind>mat</ind>
       </trd>
       <trd lng="cs">dobrák</trd>
       <trd lng="he">איש טוב</trd>
+      <trdgrp lng="id">
+        <trd>orang baik</trd>,
+    <trd>orang bagus</trd>
+      </trdgrp>
       <trd lng="io">bono</trd>
       <trd lng="ja">善人  <pr>ぜんにん</pr>
       </trd>
@@ -1170,10 +1174,6 @@
       <trd lng="uk">добряк</trd>
       <trd lng="zh">恩人 <pr>ēnrén</pr>
       </trd>
-      <trdgrp lng="id">
-        <trd>orang baik</trd>,
-    <trd>orang bagus</trd>
-      </trdgrp>
     </drv>
     <drv mrk="bon.mal0a">
       <kap>
@@ -1259,12 +1259,12 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="nl">slecht</trd>
-        <trd lng="no">slem</trd>
         <trdgrp lng="de">
           <trd>schlecht</trd>,
       <trd>unvorteilhaft</trd>
         </trdgrp>
+        <trd lng="nl">slecht</trd>
+        <trd lng="no">slem</trd>
         <trdgrp lng="zh">
           <trd>恶劣 <pr>èliè</pr>
           </trd>,
@@ -1298,11 +1298,11 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="nl">boos</trd>
         <trdgrp lng="de">
           <trd>böse</trd>,
       <trd>boshaft</trd>
         </trdgrp>
+        <trd lng="nl">boos</trd>
         <trdgrp lng="zh">
           <trd>邪恶 <pr>xiéè</pr>
           </trd>,
@@ -1318,11 +1318,19 @@
       <trd lng="am">መጥፎ</trd>
       <trd lng="ar">سيئة</trd>
       <trd lng="az">pis</trd>
+      <trdgrp lng="be">
+        <trd>дрэнны</trd>,
+    <trd>злы</trd>
+      </trdgrp>
       <trd lng="bn">খারাপ</trd>
       <trd lng="bo">སྡུག་ཆགས་</trd>
       <trd lng="br">fall</trd>
       <trd lng="bs">loše</trd>
       <trd lng="co">goffe</trd>
+      <trdgrp lng="cs">
+        <trd>zlý</trd>,
+    <trd>špatný</trd>
+      </trdgrp>
       <trd lng="cy">drwg</trd>
       <trd lng="da">dårlig</trd>
       <trd lng="de">schlecht</trd>
@@ -1343,6 +1351,11 @@
       <trd lng="ht">move</trd>
       <trd lng="hy">վատ</trd>
       <trd lng="ia">mal</trd>
+      <trdgrp lng="id">
+        <trd>buruk</trd>,
+    <trd>jelek</trd>,
+    <trd>jahat</trd>
+      </trdgrp>
       <trd lng="ig">ọjọọ</trd>
       <trd lng="io">mala</trd>
       <trd lng="is">slæmt</trd>
@@ -1378,6 +1391,10 @@
       <trd lng="rw">bibi</trd>
       <trd lng="sd">خراب</trd>
       <trd lng="si">නරක</trd>
+      <trdgrp lng="sk">
+        <trd>zlý</trd>,
+    <trd>špatný</trd>
+      </trdgrp>
       <trd lng="sl">slabo</trd>
       <trd lng="sm">leaga</trd>
       <trd lng="sn">zvakaipa</trd>
@@ -1389,6 +1406,10 @@
       <trd lng="ta">கெட்ட</trd>
       <trd lng="te">చెడు</trd>
       <trd lng="tg">бад</trd>
+      <trdgrp lng="th">
+        <trd>ไม่ดี</trd>,
+    <trd>แย่</trd>
+      </trdgrp>
       <trd lng="tl">masama</trd>
       <trd lng="tok">ike</trd>
       <trd lng="tt">начар</trd>
@@ -1401,27 +1422,6 @@
       <trd lng="yi">שלעכט</trd>
       <trd lng="yo">buburu</trd>
       <trd lng="zu">okubi</trd>
-      <trdgrp lng="be">
-        <trd>дрэнны</trd>,
-    <trd>злы</trd>
-      </trdgrp>
-      <trdgrp lng="cs">
-        <trd>zlý</trd>,
-    <trd>špatný</trd>
-      </trdgrp>
-      <trdgrp lng="id">
-        <trd>buruk</trd>,
-    <trd>jelek</trd>,
-    <trd>jahat</trd>
-      </trdgrp>
-      <trdgrp lng="sk">
-        <trd>zlý</trd>,
-    <trd>špatný</trd>
-      </trdgrp>
-      <trdgrp lng="th">
-        <trd>ไม่ดี</trd>,
-    <trd>แย่</trd>
-      </trdgrp>
     </drv>
     <drv mrk="bon.mal0o">
       <kap>mal<tld/>o</kap>
@@ -1574,8 +1574,6 @@
       </snc>
       <trd lng="be">зло</trd>
       <trd lng="en">evil</trd>
-      <trd lng="ru">зло</trd>
-      <trd lng="uk">зло</trd>
       <trdgrp lng="ja">
         <trd>悪  <pr>わる</pr>
         </trd>,
@@ -1586,6 +1584,8 @@
         <trd>zło</trd>,
     <trd>krzywda</trd>
       </trdgrp>
+      <trd lng="ru">зло</trd>
+      <trd lng="uk">зло</trd>
     </drv>
     <drv mrk="bon.mal0ajxo">
       <kap>mal<tld/>aĵo</kap>
@@ -1673,8 +1673,6 @@
       <trd>Schandtat</trd>
         </trdgrp>
       </snc>
-      <trd lng="ru">зло</trd>
-      <trd lng="uk">зло</trd>
       <trdgrp lng="be">
         <trd>зло</trd>,
     <trd>дрэнь</trd>
@@ -1698,6 +1696,8 @@
         </trd>,
     <trd>licho</trd>
       </trdgrp>
+      <trd lng="ru">зло</trd>
+      <trd lng="uk">зло</trd>
     </drv>
     <drv mrk="bon.mal0ega">
       <kap>mal<tld/>ega</kap>
@@ -1737,7 +1737,6 @@
       <trd>очень плохой</trd>
         </trdgrp>
       </snc>
-      <trd lng="pl">kiepski</trd>
       <trdgrp lng="be">
         <trd>вельмі дрэнны</trd>,
     <trd>гнюсны</trd>
@@ -1747,6 +1746,7 @@
     <trd>sangat jelek</trd>,
     <trd>sangat jahat</trd>
       </trdgrp>
+      <trd lng="pl">kiepski</trd>
       <trdgrp lng="uk">
         <trd>поганющий</trd>,
     <trd>дуже (або страшенно)
@@ -1759,6 +1759,9 @@
     <drv mrk="bon.mal0igi">
       <kap>
         <ofc>*</ofc>mal<tld/>igi</kap>
+      <gra>
+        <vspec>tr</vspec>
+      </gra>
       <snc mrk="bon.mal0igi.KOMUNE">
         <dif>
       Fari ion mal<tld/>a, <ref tip="sin" cel="difekt.0i">difekti</ref> ion:
@@ -1812,15 +1815,6 @@
       <ref cel="korupt.0i">korupti</ref>
         </refgrp>
       </snc>
-      <gra>
-        <vspec>tr</vspec>
-      </gra>
-      <trd lng="es">empeorar</trd>
-      <trd lng="id">
-        <baz>buruk</baz>memperburuk</trd>
-      <trd lng="io">maligar</trd>
-      <trd lng="nl">slecht maken</trd>
-      <trd lng="tok">ike</trd>
       <trdgrp lng="be">
         <trd>псаваць</trd>,
     <trd>сапсаваць</trd>,
@@ -1841,18 +1835,23 @@
     <trd>verschlimmern</trd>,
     <trd>verderben</trd>
       </trdgrp>
+      <trd lng="es">empeorar</trd>
       <trdgrp lng="fr">
         <trd>détériorer</trd>,
     <trd>abîmer<klr tip="ind">
     (détériorer)</klr>
         </trd>
       </trdgrp>
+      <trd lng="id">
+        <baz>buruk</baz>memperburuk</trd>
+      <trd lng="io">maligar</trd>
       <trdgrp lng="ja">
         <trd>悪くする  <pr>わるくする</pr>
         </trd>,
     <trd>改悪する  <pr>かいあくする</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">slecht maken</trd>
       <trdgrp lng="pl">
         <trd>pogarszać</trd>,
     <trd>psuć</trd>
@@ -1867,6 +1866,7 @@
         <trd>pokaziť</trd>,
     <trd>šarapatiť</trd>
       </trdgrp>
+      <trd lng="tok">ike</trd>
       <trdgrp lng="uk">
         <trd>погіршувати</trd>,
     <trd>псувати</trd>
@@ -1874,6 +1874,9 @@
     </drv>
     <drv mrk="bon.mal0igxi">
       <kap>mal<tld/>iĝi</kap>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
       <snc mrk="bon.mal0igxi.KOMUNE">
         <dif>
       Iĝi mal<tld/>a, ne funkcianta, difektita, misa:
@@ -1949,12 +1952,6 @@
           </trd>
         </trdgrp>
       </snc>
-      <gra>
-        <vspec>ntr</vspec>
-      </gra>
-      <trd lng="id">
-        <baz>buruk</baz>memburuk</trd>
-      <trd lng="pl">zepsuć</trd>
       <trdgrp lng="be">
         <trd>псавацца</trd>,
     <trd>сапсавацца</trd>,
@@ -1976,6 +1973,9 @@
     <trd>se <ind>gâter</ind>
         </trd>
       </trdgrp>
+      <trd lng="id">
+        <baz>buruk</baz>memburuk</trd>
+      <trd lng="pl">zepsuć</trd>
     </drv>
     <drv mrk="bon.plej0eco">
       <kap>plej<tld/>eco</kap>
@@ -1996,10 +1996,6 @@
       <ref cel="perfek.0a">perfekta</ref>
         </refgrp>
       </snc>
-      <trd lng="br">gwellañ<klr tip="ind"> (a.k.)</klr>
-      </trd>
-      <trd lng="fr">optimum<klr> (subst.)</klr>
-      </trd>
       <trdgrp lng="be">
         <trd>отпымум</trd>,
     <trd>найлепшыя
@@ -2007,11 +2003,15 @@
     <trd>найспрыяльнейшыя
     ўмовы</trd>
       </trdgrp>
+      <trd lng="br">gwellañ<klr tip="ind"> (a.k.)</klr>
+      </trd>
       <trdgrp lng="es">
         <trd>óptimo<klr> (subst.)</klr>
         </trd>,
     <trd>inmejorable</trd>
       </trdgrp>
+      <trd lng="fr">optimum<klr> (subst.)</klr>
+      </trd>
       <trdgrp lng="id">
         <trd>
           <baz>baik</baz>terbaik</trd>,
@@ -2114,35 +2114,33 @@
           </trd>
         </trdgrp>
       </snc>
-      <trd lng="br">gwellaat<klr tip="ind"> (v.k.)</klr>
-      </trd>
-      <trd lng="de">verbessern</trd>
-      <trd lng="es">mejorar</trd>
-      <trd lng="fr">améliorer</trd>
-      <trd lng="id">
-        <baz>baik</baz>memperbaiki</trd>
-      <trd lng="nl">verbeteren</trd>
-      <trd lng="sw">-boresha</trd>
-      <trd lng="tok">pona</trd>
       <trdgrp lng="be">
         <trd>паляпшаць</trd>,
     <trd>палепшыць</trd>
       </trdgrp>
+      <trd lng="br">gwellaat<klr tip="ind"> (v.k.)</klr>
+      </trd>
       <trdgrp lng="cs">
         <trd>napravit</trd>,
     <trd>upravit</trd>,
     <trd>zlepšit</trd>
       </trdgrp>
+      <trd lng="de">verbessern</trd>
       <trdgrp lng="en">
         <trd>enhance</trd>,
     <trd>improve</trd>
       </trdgrp>
+      <trd lng="es">mejorar</trd>
+      <trd lng="fr">améliorer</trd>
+      <trd lng="id">
+        <baz>baik</baz>memperbaiki</trd>
       <trdgrp lng="ja">
         <trd>改良する  <pr>かいりょうする</pr>
         </trd>,
     <trd>改善する  <pr>かいぜんする</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">verbeteren</trd>
       <trdgrp lng="no">
         <trd>forbedre</trd>,
     <trd>utbedre</trd>
@@ -2160,6 +2158,8 @@
     <trd>upraviť</trd>,
     <trd>zlepšiť</trd>
       </trdgrp>
+      <trd lng="sw">-boresha</trd>
+      <trd lng="tok">pona</trd>
       <trdgrp lng="uk">
         <trd>поліпшувати</trd>,
     <trd>покращувати</trd>,
@@ -2168,6 +2168,9 @@
     </drv>
     <drv mrk="bon.re0igi">
       <kap>re<tld/>igi</kap>
+      <gra>
+        <vspec>tr</vspec>
+      </gra>
       <snc mrk="bon.re0igi.KOMUNE">
         <dif>
       Meti denove en <tld/>an staton, <ref tip="sin" cel="ripar.0i">ripari</ref>:
@@ -2232,21 +2235,11 @@
           </trd>
         </trdgrp>
       </snc>
-      <gra>
-        <vspec>tr</vspec>
-      </gra>
-      <trd lng="br">dresañ</trd>
-      <trd lng="id">
-        <baz>baik</baz>memperbaiki kembali</trd>
-      <trd lng="io">ribonigar</trd>
-      <trd lng="nl">weer <ind>goedmaken</ind>
-      </trd>
-      <trd lng="no">reparere</trd>
-      <trd lng="ru">исправить</trd>
       <trdgrp lng="be">
         <trd>выпраўляць</trd>,
     <trd>рапараваць</trd>
       </trdgrp>
+      <trd lng="br">dresañ</trd>
       <trdgrp lng="cs">
         <trd>napravit</trd>,
     <trd>upravit</trd>,
@@ -2267,16 +2260,23 @@
     <trd>remettre en <ind>état</ind>
         </trd>
       </trdgrp>
+      <trd lng="id">
+        <baz>baik</baz>memperbaiki kembali</trd>
+      <trd lng="io">ribonigar</trd>
       <trdgrp lng="ja">
         <trd>修理する  <pr>しゅうりする</pr>
         </trd>,
     <trd>訂正する  <pr>ていせいする</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">weer <ind>goedmaken</ind>
+      </trd>
+      <trd lng="no">reparere</trd>
       <trdgrp lng="pl">
         <trd>polepszać</trd>,
     <trd>poprawiać</trd>
       </trdgrp>
+      <trd lng="ru">исправить</trd>
       <trdgrp lng="sk">
         <trd>napraviť</trd>,
     <trd>odčiniť</trd>,
@@ -2341,13 +2341,13 @@
       </trd>
       <trd lng="de">aller <ind>Wohl</ind>
       </trd>
-      <trd lng="id">
-        <baz>baik</baz>kebaikan bersama</trd>
-      <trd lng="pl">dobro wspólne</trd>
       <trdgrp lng="fr">
         <trd>bien commun</trd>,
     <trd>intérêt général</trd>
       </trdgrp>
+      <trd lng="id">
+        <baz>baik</baz>kebaikan bersama</trd>
+      <trd lng="pl">dobro wspólne</trd>
     </drv>
     <drv mrk="bon.mal0avida">
       <kap>mal<tld/>avida</kap>
@@ -2364,18 +2364,14 @@
       </ekz>
         </dif>
       </snc>
-      <trd lng="br">mennet <ind>fall</ind>
-      </trd>
-      <trd lng="de">gehässig</trd>
-      <trd lng="es">malintencionado</trd>
-      <trd lng="ja">悪意に満ちた
-  <pr>あくいにみちた</pr>
-      </trd>
-      <trd lng="pl">złośliwy</trd>
       <trdgrp lng="be">
         <trd>зласьлівы</trd>,
     <trd>зламысны</trd>
       </trdgrp>
+      <trd lng="br">mennet <ind>fall</ind>
+      </trd>
+      <trd lng="de">gehässig</trd>
+      <trd lng="es">malintencionado</trd>
       <trdgrp lng="fr">
         <trd>malveillant</trd>,
     <trd>malintentionné</trd>
@@ -2385,6 +2381,10 @@
     <trd>
           <baz>niat</baz>berniat buruk</trd>
       </trdgrp>
+      <trd lng="ja">悪意に満ちた
+  <pr>あくいにみちた</pr>
+      </trd>
+      <trd lng="pl">złośliwy</trd>
       <trdgrp lng="ru">
         <trd>злобный</trd>,
     <trd>недоброжелательный</trd>,

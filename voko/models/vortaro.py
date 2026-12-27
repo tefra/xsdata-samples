@@ -13,28 +13,28 @@ class Vortaro:
     class Meta:
         name = "vortaro"
 
-    prologo: Prologo | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-        },
-    )
-    precipa_parto: PrecipaParto | None = field(
-        default=None,
-        metadata={
-            "name": "precipa-parto",
-            "type": "Element",
-        },
-    )
-    epilogo: Epilogo | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-        },
-    )
-    art: list[Art] = field(
+    choice: list[Prologo | PrecipaParto | Epilogo | Art] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "prologo",
+                    "type": Prologo,
+                },
+                {
+                    "name": "precipa-parto",
+                    "type": PrecipaParto,
+                },
+                {
+                    "name": "epilogo",
+                    "type": Epilogo,
+                },
+                {
+                    "name": "art",
+                    "type": Art,
+                },
+            ),
+            "min_occurs": 1,
         },
     )

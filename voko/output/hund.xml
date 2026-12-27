@@ -11,6 +11,7 @@
       <kap>
         <ofc>*</ofc>
         <tld/>o</kap>
+      <uzo tip="fak">ZOO</uzo>
       <snc mrk="hund.0o.genro">
         <dif>
           <ref tip="lst" lst="voko:rabobestoj" cel="best.rabo0o">Rabobesto</ref>,
@@ -186,7 +187,6 @@
       </ekz>
         </dif>
       </snc>
-      <uzo tip="fak">ZOO</uzo>
       <trd lng="af">hond</trd>
       <trd lng="am">ውሻ</trd>
       <trd lng="ar">كَلْبٌ ج
@@ -197,6 +197,10 @@
       <trd lng="bo">ཁྱི་</trd>
       <trd lng="br">ki</trd>
       <trd lng="bs">pas</trd>
+      <trdgrp lng="ca">
+        <trd>gos</trd>,
+    <trd>ca</trd>
+      </trdgrp>
       <trd lng="co">ghjacaru</trd>
       <trd lng="cs">pes</trd>
       <trd lng="cv">йытӑ</trd>
@@ -222,6 +226,10 @@
       <trd lng="ht">chen</trd>
       <trd lng="hu">kutya</trd>
       <trd lng="hy">շուն</trd>
+      <trdgrp lng="id">
+        <trd>anjing</trd>,
+    <trd>kanina</trd>
+      </trdgrp>
       <trd lng="ig">nkịta</trd>
       <trd lng="io">hundo</trd>
       <trd lng="is">hundur</trd>
@@ -256,7 +264,15 @@
       <trd lng="pa">ਕੁੱਤੇ</trd>
       <trd lng="pl">pies</trd>
       <trd lng="ps">سپی</trd>
+      <trdgrp lng="pt">
+        <trd>cachorro</trd>,
+    <trd>cão</trd>
+      </trdgrp>
       <trd lng="ro">câine</trd>
+      <trdgrp lng="ru">
+        <trd>собака</trd>,
+    <trd>пёс</trd>
+      </trdgrp>
       <trd lng="rw">imbwa</trd>
       <trd lng="sd">ڪتو</trd>
       <trd lng="si">බල්ලා</trd>
@@ -285,29 +301,13 @@
       <trd lng="xh">inja</trd>
       <trd lng="yi">הונט</trd>
       <trd lng="yo">aja</trd>
-      <trd lng="zu">inja</trd>
-      <trdgrp lng="ca">
-        <trd>gos</trd>,
-    <trd>ca</trd>
-      </trdgrp>
-      <trdgrp lng="id">
-        <trd>anjing</trd>,
-    <trd>kanina</trd>
-      </trdgrp>
-      <trdgrp lng="pt">
-        <trd>cachorro</trd>,
-    <trd>cão</trd>
-      </trdgrp>
-      <trdgrp lng="ru">
-        <trd>собака</trd>,
-    <trd>пёс</trd>
-      </trdgrp>
       <trdgrp lng="zh">
         <trd>犬 <pr>quǎn</pr>
         </trd>,
     <trd>狗 <pr>gǒu</pr>
         </trd>
       </trdgrp>
+      <trd lng="zu">inja</trd>
     </drv>
     <drv mrk="hund.0a">
       <kap>
@@ -330,13 +330,13 @@
         <trd lng="cs">psí</trd>
         <trd lng="en">canine</trd>
         <trd lng="hu">kutya-</trd>
-        <trd lng="it">canino<klr> (agg.)</klr>
-        </trd>
         <trdgrp lng="id">
           <trd>... <ind>anjing</ind>
           </trd>,
       <trd>kanin</trd>
         </trdgrp>
+        <trd lng="it">canino<klr> (agg.)</klr>
+        </trd>
       </snc>
       <snc mrk="hund.0a.FIG">
         <uzo tip="stl">FIG</uzo>
@@ -363,28 +363,20 @@
         </dif>
         <trd lng="hu">kutya<klr tip="ind"> (átv.)</klr>
         </trd>
-        <trd lng="it">da <ind>cane</ind>
-        </trd>
-        <trd lng="pl">pieski</trd>
-        <trd lng="ro">câinelui </trd>
         <trdgrp lng="id">
           <trd>seperti anjing</trd>,
       <trd>layaknya anjing</trd>
         </trdgrp>
+        <trd lng="it">da <ind>cane</ind>
+        </trd>
+        <trd lng="pl">pieski</trd>
+        <trd lng="ro">câinelui </trd>
       </snc>
       <trd lng="be">сабачы</trd>
       <trd lng="br">-<ind>ki</ind>
       </trd>
       <trd lng="de">hündisch</trd>
       <trd lng="el">σκυλίσιος</trd>
-      <trd lng="io">hundala</trd>
-      <trd lng="nl">honds</trd>
-      <trd lng="pl">psi</trd>
-      <trd lng="pt">canino</trd>
-      <trd lng="ro">canin</trd>
-      <trd lng="ru">собачий</trd>
-      <trd lng="sk">psí</trd>
-      <trd lng="vo">dogik</trd>
       <trdgrp lng="es">
         <trd>perro</trd>,
     <trd>perra</trd>,
@@ -403,16 +395,24 @@
     <trd>de <ind>chien</ind>
         </trd>
       </trdgrp>
+      <trd lng="io">hundala</trd>
       <trdgrp lng="ja">
         <trd>犬の  <pr>いぬの</pr>
         </trd>,
     <trd>みじめな</trd>
       </trdgrp>
+      <trd lng="nl">honds</trd>
+      <trd lng="pl">psi</trd>
+      <trd lng="pt">canino</trd>
+      <trd lng="ro">canin</trd>
+      <trd lng="ru">собачий</trd>
+      <trd lng="sk">psí</trd>
       <trdgrp lng="uk">
         <trd>собачий</trd>,
     <trd>песячий</trd>,
     <trd>псячий</trd>
       </trdgrp>
+      <trd lng="vo">dogik</trd>
     </drv>
     <drv mrk="hund.0aro">
       <kap>
@@ -472,22 +472,17 @@
       </ekz>
         </dif>
       </snc>
+      <trdgrp lng="be">
+        <trd>шчаня</trd>,
+    <trd>шчанё</trd>,
+    <trd>шчанюк</trd>
+      </trdgrp>
       <trd lng="de">Welpe</trd>
       <trd lng="fr">chiot</trd>
       <trd lng="hu">kutyakölyök</trd>
       <trd lng="id">anak anjing</trd>
       <trd lng="ja">子犬  <pr>こいぬ</pr>
       </trd>
-      <trd lng="ro">cățel</trd>
-      <trd lng="ru">щенок</trd>
-      <trd lng="sv">valp</trd>
-      <trd lng="zh">小狗 <pr>xiǎogǒu</pr>
-      </trd>
-      <trdgrp lng="be">
-        <trd>шчаня</trd>,
-    <trd>шчанё</trd>,
-    <trd>шчанюк</trd>
-      </trdgrp>
       <trdgrp lng="nl">
         <trd>pup</trd>,
     <trd>puppy</trd>
@@ -496,6 +491,11 @@
         <trd>szczenię</trd>,
     <trd>szczeniak</trd>
       </trdgrp>
+      <trd lng="ro">cățel</trd>
+      <trd lng="ru">щенок</trd>
+      <trd lng="sv">valp</trd>
+      <trd lng="zh">小狗 <pr>xiǎogǒu</pr>
+      </trd>
     </drv>
     <drv mrk="hund.0ino">
       <kap>
@@ -530,6 +530,10 @@
       </snc>
       <trd lng="be">сука <klr tip="amb">(сабачая)</klr>
       </trd>
+      <trdgrp lng="de">
+        <trd>Hündin</trd>,
+    <trd>Fähe</trd>
+      </trdgrp>
       <trd lng="es">perra</trd>
       <trd lng="id">anjing betina</trd>
       <trd lng="io">hundino</trd>
@@ -539,10 +543,6 @@
       <trd lng="ro">cățea</trd>
       <trd lng="uk">сука</trd>
       <trd lng="vo">jidog</trd>
-      <trdgrp lng="de">
-        <trd>Hündin</trd>,
-    <trd>Fähe</trd>
-      </trdgrp>
     </drv>
     <drv mrk="hund.0ejo">
       <kap>
@@ -571,7 +571,20 @@
       </ekz>
         </dif>
       </snc>
+      <trdgrp lng="be">
+        <trd>псярня</trd>,
+    <trd>сабакарня</trd>
+      </trdgrp>
+      <trdgrp lng="ca">
+        <trd>gossera</trd>,
+    <trd>canera</trd>
+      </trdgrp>
       <trd lng="cs">psí bouda</trd>
+      <trdgrp lng="de">
+        <trd>Hundezwinger</trd>,
+    <trd>Zwinger <klr>(Hunde)</klr>
+        </trd>
+      </trdgrp>
       <trd lng="en">kennel</trd>
       <trd lng="es">caseta del perro</trd>
       <trd lng="fa">لانهٔ
@@ -582,24 +595,6 @@
       <trd lng="it">canile</trd>
       <trd lng="ja">犬小屋  <pr>いぬごや</pr>
       </trd>
-      <trd lng="sk">psia búda</trd>
-      <trd lng="tr">köpek kulübesi</trd>
-      <trd lng="uk">псарня</trd>
-      <trd lng="zh">狗屋 <pr>gǒuwū</pr>
-      </trd>
-      <trdgrp lng="be">
-        <trd>псярня</trd>,
-    <trd>сабакарня</trd>
-      </trdgrp>
-      <trdgrp lng="ca">
-        <trd>gossera</trd>,
-    <trd>canera</trd>
-      </trdgrp>
-      <trdgrp lng="de">
-        <trd>Hundezwinger</trd>,
-    <trd>Zwinger <klr>(Hunde)</klr>
-        </trd>
-      </trdgrp>
       <trdgrp lng="pl">
         <trd>buda dla <ind>psa</ind>
         </trd>,
@@ -610,6 +605,11 @@
         <trd>cubă pentru câini</trd>,
     <trd>casa de câine</trd>
       </trdgrp>
+      <trd lng="sk">psia búda</trd>
+      <trd lng="tr">köpek kulübesi</trd>
+      <trd lng="uk">псарня</trd>
+      <trd lng="zh">狗屋 <pr>gǒuwū</pr>
+      </trd>
     </drv>
     <drv mrk="hund.cxas0o">
       <kap>ĉas<tld/>o</kap>
@@ -630,8 +630,16 @@
       <trd lng="be">паляўнічы
   <ind>сабака</ind>
       </trd>
+      <trdgrp lng="br">
+        <trd>ki-chase</trd>,
+    <trd>ki-hemolc'h</trd>
+      </trdgrp>
       <trd lng="ca">gos de caça</trd>
       <trd lng="de">Jagdhund</trd>
+      <trdgrp lng="en">
+        <trd>hunting dog</trd>,
+    <trd>hunting hound</trd>
+      </trdgrp>
       <trd lng="es">perro de caza</trd>
       <trd lng="fa">سگ شکاری</trd>
       <trd lng="fr">chien de chasse</trd>
@@ -642,29 +650,21 @@
       <trd lng="ja">猟犬  <pr>りょうけん</pr>
       </trd>
       <trd lng="nl">jachthond</trd>
-      <trd lng="pt">cão de caça</trd>
-      <trd lng="ro">câine de vânătoare</trd>
-      <trd lng="ru">охотничья
-  собака</trd>
-      <trd lng="sv">jakthund</trd>
-      <trd lng="uk">мисливський
-  собака</trd>
-      <trdgrp lng="br">
-        <trd>ki-chase</trd>,
-    <trd>ki-hemolc'h</trd>
-      </trdgrp>
-      <trdgrp lng="en">
-        <trd>hunting dog</trd>,
-    <trd>hunting hound</trd>
-      </trdgrp>
       <trdgrp lng="pl">
         <trd>pies gończy</trd>,
     <trd>pies <ind>myśliwski</ind>
         </trd>
       </trdgrp>
+      <trd lng="pt">cão de caça</trd>
+      <trd lng="ro">câine de vânătoare</trd>
+      <trd lng="ru">охотничья
+  собака</trd>
+      <trd lng="sv">jakthund</trd>
       <trdgrp lng="tr">
         <trd>av köpeği</trd>
       </trdgrp>
+      <trd lng="uk">мисливський
+  собака</trd>
       <trdgrp lng="zh">
         <trd>猎犬 <pr>lièquǎn</pr>
         </trd>,
@@ -681,6 +681,7 @@
       <lok>FEL, Antverpeno, 2005</lok>
         </fnt>
       </kap>
+      <mlg>CVn</mlg>
       <snc mrk="hund.Cxas0oj.AST">
         <uzo tip="fak">AST</uzo>
         <dif>
@@ -704,6 +705,10 @@
       <trd lng="ca">constel·lació dels Llebrers</trd>
       <trd lng="de">Jagdhunde</trd>
       <trd lng="en">Canes Venatici</trd>
+      <trdgrp lng="es">
+        <trd>Los <ind>Perros</ind> de Caza</trd>,
+    <trd>Lebreles</trd>
+      </trdgrp>
       <trd lng="fa">تازیان<klr tip="ind">
   (صورت
   فلکی)</klr>
@@ -713,6 +718,11 @@
       </trd>
       <trd lng="id">Canes Venatici<klr tip="amb"> (konstelasi)</klr>
       </trd>
+      <trdgrp lng="it">
+        <trd>
+          <ind>Cani</ind> da caccia</trd>,
+   <trd>Levrieri</trd>
+      </trdgrp>
       <trd lng="ja">りょうけん座  <pr>りょうけんざ</pr>
       </trd>
       <trd lng="pl">Psy Gończe  <klr>(gwiazdozbiór)</klr>
@@ -725,16 +735,6 @@
       </trd>
       <trd lng="zh">猎犬座 <pr>Lièquǎnzuò</pr>
       </trd>
-      <trdgrp lng="es">
-        <trd>Los <ind>Perros</ind> de Caza</trd>,
-    <trd>Lebreles</trd>
-      </trdgrp>
-      <trdgrp lng="it">
-        <trd>
-          <ind>Cani</ind> da caccia</trd>,
-   <trd>Levrieri</trd>
-      </trdgrp>
-      <mlg>CVn</mlg>
     </drv>
     <drv mrk="hund.cxen0o">
       <kap>ĉen<tld/>o</kap>
@@ -766,7 +766,15 @@
   <ind>сабака</ind>
       </trd>
       <trd lng="br">ki-porzh</trd>
+      <trdgrp lng="de">
+        <trd>Kettenhund</trd>,
+    <trd>Wachhund</trd>
+      </trdgrp>
       <trd lng="es">perro guardián</trd>
+      <trdgrp lng="fa">
+        <trd>سگ نگهبان</trd>,
+    <trd>سگ پاسبان</trd>
+      </trdgrp>
       <trd lng="fr">chien de garde<klr tip="amb"> (à l'attache)</klr>
       </trd>
       <trd lng="id">anjing penjaga</trd>
@@ -775,21 +783,13 @@
       <trd lng="pl">pies podwórzowy</trd>
       <trd lng="pt">cão de guarda</trd>
       <trd lng="ro">câine de pază</trd>
-      <trd lng="zh">看家狗 <pr>kānjiāgǒu</pr>
-      </trd>
-      <trdgrp lng="de">
-        <trd>Kettenhund</trd>,
-    <trd>Wachhund</trd>
-      </trdgrp>
-      <trdgrp lng="fa">
-        <trd>سگ نگهبان</trd>,
-    <trd>سگ پاسبان</trd>
-      </trdgrp>
       <trdgrp lng="ru">
         <trd>цепная собака
     </trd>,
     <trd>цепной пёс</trd>
       </trdgrp>
+      <trd lng="zh">看家狗 <pr>kānjiāgǒu</pr>
+      </trd>
     </drv>
     <drv mrk="hund.vir0o">
       <kap>vir<tld/>o</kap>
@@ -815,11 +815,11 @@
       <trd lng="pl">samiec  <ind>psa</ind>
       </trd>
       <trd lng="ro">câine mascul</trd>
-      <trd lng="vo">hidog</trd>
       <trdgrp lng="uk">
         <trd>пес</trd>,
     <trd>собака (самець)</trd>
       </trdgrp>
+      <trd lng="vo">hidog</trd>
     </drv>
     <drv mrk="hund.dom0o">
       <kap>dom<tld/>o</kap>
@@ -856,14 +856,14 @@
       <trd lng="de">Haushund</trd>
       <trd lng="es">
         <ind>perro</ind> doméstico</trd>
-      <trd lng="it">
-        <ind>cane</ind> domestico</trd>
-      <trd lng="pl">pies domowy</trd>
-      <trd lng="ro">câine domestic</trd>
       <trdgrp lng="id">
         <trd>anjing rumah</trd>,
     <trd>anjing peliharaan</trd>
       </trdgrp>
+      <trd lng="it">
+        <ind>cane</ind> domestico</trd>
+      <trd lng="pl">pies domowy</trd>
+      <trd lng="ro">câine domestic</trd>
     </drv>
     <drv mrk="hund.gard0o">
       <kap>gard<tld/>o</kap>
@@ -920,8 +920,26 @@
       <trd lng="be">ганчак</trd>
       <trd lng="br">levran</trd>
       <trd lng="ca">llebrer</trd>
+      <trdgrp lng="cs">
+        <trd>chrt</trd>,
+    <trd>lovecký pes</trd>,
+    <trd>ohař</trd>
+      </trdgrp>
       <trd lng="de">Windhund</trd>
       <trd lng="el">λαγωνικό</trd>
+      <trdgrp lng="en">
+        <trd>harehound</trd>,
+    <trd>harrier <klr tip="amb">(dog)</klr>
+        </trd>
+      </trdgrp>
+      <trdgrp lng="es">
+        <trd>lebrel</trd>,
+    <trd>galgo</trd>
+      </trdgrp>
+      <trdgrp lng="fa">
+        <trd>تازی</trd>,
+    <trd>سگ تازی</trd>
+      </trdgrp>
       <trd lng="fr">lévrier</trd>
       <trd lng="hu">agár</trd>
       <trd lng="id">anjing pemburu</trd>
@@ -937,24 +955,6 @@
       <trd lng="uk">хорт</trd>
       <trd lng="zh">灰猎犬 <pr>huīlièquǎn</pr>
       </trd>
-      <trdgrp lng="cs">
-        <trd>chrt</trd>,
-    <trd>lovecký pes</trd>,
-    <trd>ohař</trd>
-      </trdgrp>
-      <trdgrp lng="en">
-        <trd>harehound</trd>,
-    <trd>harrier <klr tip="amb">(dog)</klr>
-        </trd>
-      </trdgrp>
-      <trdgrp lng="es">
-        <trd>lebrel</trd>,
-    <trd>galgo</trd>
-      </trdgrp>
-      <trdgrp lng="fa">
-        <trd>تازی</trd>,
-    <trd>سگ تازی</trd>
-      </trdgrp>
     </drv>
     <drv mrk="hund.mel0o">
       <kap>mel<tld/>o</kap>
@@ -983,18 +983,6 @@
       <trd lng="de">Dackel</trd>
       <trd lng="en">dachshund</trd>
       <trd lng="es">teckel</trd>
-      <trd lng="it">bassotto<klr> (cane)</klr>
-      </trd>
-      <trd lng="ja">ダックスフント</trd>
-      <trd lng="nl">dashond</trd>
-      <trd lng="pl">jamnik</trd>
-      <trd lng="pt">bassê</trd>
-      <trd lng="ro">dachshund</trd>
-      <trd lng="ru">такса <klr tip="amb">
-  (порода собак)</klr>
-      </trd>
-      <trd lng="sk">jazvečík</trd>
-      <trd lng="uk">такса</trd>
       <trdgrp lng="fa">
         <trd>سگ پاکوتاه</trd>,
     <trd>داکسوند</trd>
@@ -1012,6 +1000,18 @@
         <trd>anjing tekel</trd>,
     <trd>dachshund</trd>
       </trdgrp>
+      <trd lng="it">bassotto<klr> (cane)</klr>
+      </trd>
+      <trd lng="ja">ダックスフント</trd>
+      <trd lng="nl">dashond</trd>
+      <trd lng="pl">jamnik</trd>
+      <trd lng="pt">bassê</trd>
+      <trd lng="ro">dachshund</trd>
+      <trd lng="ru">такса <klr tip="amb">
+  (порода собак)</klr>
+      </trd>
+      <trd lng="sk">jazvečík</trd>
+      <trd lng="uk">такса</trd>
       <trdgrp lng="zh">
         <trd>猈 <pr>bà</pr>
         </trd>,
@@ -1053,27 +1053,27 @@
       <trd lng="cs">ovčácký pes</trd>
       <trd lng="de">Schäferhund</trd>
       <trd lng="en">sheep dog</trd>
+      <trdgrp lng="es">
+        <trd>perro pastor</trd>,
+    <trd>perro ovejero</trd>
+      </trdgrp>
       <trd lng="fa">سگ گله</trd>
       <trd lng="fr">chien de berger</trd>
       <trd lng="hu">juhászkutya</trd>
       <trd lng="id">anjing gembala</trd>
       <trd lng="it">
         <ind>cane</ind> pastore</trd>
+      <trdgrp lng="ja">
+        <trd>牧羊犬  <pr>ぼくようけん</pr>
+        </trd>,
+    <trd>シェパード</trd>
+      </trdgrp>
       <trd lng="nl">herdershond</trd>
       <trd lng="pl">owczarek</trd>
       <trd lng="pt">cão pastor</trd>
       <trd lng="ro">câine de stână</trd>
       <trd lng="ru">овчарка</trd>
       <trd lng="uk">вівчарка</trd>
-      <trdgrp lng="es">
-        <trd>perro pastor</trd>,
-    <trd>perro ovejero</trd>
-      </trdgrp>
-      <trdgrp lng="ja">
-        <trd>牧羊犬  <pr>ぼくようけん</pr>
-        </trd>,
-    <trd>シェパード</trd>
-      </trdgrp>
       <trdgrp lng="zh">
         <trd>牧羊犬 <pr>mùyángquǎn</pr>
         </trd>,
@@ -1124,6 +1124,9 @@
       </trd>
       <trd lng="fr">fox-terrier</trd>
       <trd lng="id">terrier</trd>
+      <trdgrp lng="it">
+        <trd>fox terrier</trd>, <trd>terrier</trd>
+      </trdgrp>
       <trd lng="ja">テリア</trd>
       <trd lng="pl">terier</trd>
       <trd lng="ro">terrier</trd>
@@ -1131,9 +1134,6 @@
   </trd>
       <trd lng="sk">norník</trd>
       <trd lng="uk">пінчер</trd>
-      <trdgrp lng="it">
-        <trd>fox terrier</trd>, <trd>terrier</trd>
-      </trdgrp>
       <trdgrp lng="zh">
         <trd>梗犬 <pr>gěngquǎn</pr>
         </trd>,
@@ -1150,6 +1150,7 @@
       <lok>FEL, Antverpeno, 2005</lok>
         </fnt>
       </kap>
+      <mlg>CMa</mlg>
       <snc mrk="hund.GrandaH0o.AST">
         <uzo tip="fak">AST</uzo>
         <dif>
@@ -1172,6 +1173,12 @@
       </trd>
       <trd lng="de">Großer Hund</trd>
       <trd lng="en">Canis Major</trd>
+      <trdgrp lng="es">
+        <trd>Canis Maior<klr> (constelación)</klr>
+        </trd>,
+    <trd>Can Mayor<klr> (constelación)</klr>
+        </trd>
+      </trdgrp>
       <trd lng="fr">Grand Chien<klr tip="ind"> (constellation)</klr>
       </trd>
       <trd lng="id">Canis Major<klr tip="amb"> (konstelasi)</klr>
@@ -1182,13 +1189,6 @@
       </trd>
       <trd lng="zh">大犬座 <pr>Dàquǎnzuò</pr>
       </trd>
-      <trdgrp lng="es">
-        <trd>Canis Maior<klr> (constelación)</klr>
-        </trd>,
-    <trd>Can Mayor<klr> (constelación)</klr>
-        </trd>
-      </trdgrp>
-      <mlg>CMa</mlg>
     </drv>
     <drv mrk="hund.MalgrandaH0o">
       <kap>Malgranda <tld lit="H"/>o
@@ -1199,6 +1199,7 @@
       <lok>FEL, Antverpeno, 2005</lok>
         </fnt>
       </kap>
+      <mlg>CMi</mlg>
       <snc mrk="hund.MalgrandaH0o.AST">
         <uzo tip="fak">AST</uzo>
         <dif>
@@ -1221,6 +1222,12 @@
       </trd>
       <trd lng="de">Kleiner Hund</trd>
       <trd lng="en">Canis Minor</trd>
+      <trdgrp lng="es">
+        <trd>Canis Minor<klr> (constelación)</klr>
+        </trd>,
+    <trd>Can Menor<klr> (constelación)</klr>
+        </trd>
+      </trdgrp>
       <trd lng="fr">Petit Chien<klr tip="ind"> (constellation)</klr>
       </trd>
       <trd lng="id">Canis Minor<klr tip="amb"> (konstelasi)</klr>
@@ -1231,13 +1238,6 @@
       </trd>
       <trd lng="zh">小犬座 <pr>Xiǎoquǎnzuò</pr>
       </trd>
-      <trdgrp lng="es">
-        <trd>Canis Minor<klr> (constelación)</klr>
-        </trd>,
-    <trd>Can Menor<klr> (constelación)</klr>
-        </trd>
-      </trdgrp>
-      <mlg>CMi</mlg>
     </drv>
   </art>
 </vortaro>

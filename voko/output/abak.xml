@@ -11,16 +11,24 @@
       <kap>
         <tld/>o</kap>
       <snc mrk="abak.0o.ARKI">
+        <uzo tip="fak">ARKI</uzo>
         <fnt>
           <bib>PVEF</bib>
         </fnt>
-        <uzo tip="fak">ARKI</uzo>
         <dif>
       Supera plata parto de kolona
       <ref tip="vid" cel="kapite.0o">kapitelo</ref>.
     </dif>
+        <trdgrp lng="be">
+          <trd>абак</trd>,
+      <trd>абака</trd>
+        </trdgrp>
         <trd lng="ca">àbac</trd>
         <trd lng="da">abacus</trd>
+        <trdgrp lng="de">
+          <trd>Säulenplatte</trd>,
+      <trd>Kapitelldeckplatte</trd>
+        </trdgrp>
         <trd lng="el">άβαξ</trd>
         <trd lng="en">abacus</trd>
         <trd lng="fa">سرستونی</trd>
@@ -28,40 +36,32 @@
         <trd lng="fr">abaque<klr tip="ind"> (architecture)</klr>
         </trd>
         <trd lng="hr">abak</trd>
-        <trd lng="it">abaco</trd>
-        <trd lng="nl">abacus</trd>
-        <trd lng="pt">ábaco</trd>
-        <trd lng="ru">абака</trd>
-        <trd lng="sk">abakus</trd>
-        <trdgrp lng="be">
-          <trd>абак</trd>,
-      <trd>абака</trd>
-        </trdgrp>
-        <trdgrp lng="de">
-          <trd>Säulenplatte</trd>,
-      <trd>Kapitelldeckplatte</trd>
-        </trdgrp>
         <trdgrp lng="hu">
           <trd>abakusz</trd>,
       <trd>fejlemez<klr> (oszlopfőn)</klr>
           </trd>
         </trdgrp>
+        <trd lng="it">abaco</trd>
         <trdgrp lng="ja">
           <trd>冠板  <pr>かむりいた</pr>
           </trd>
         </trdgrp>
+        <trd lng="nl">abacus</trd>
         <trdgrp lng="pl">
           <trd>abakus</trd>,
       <trd>abak</trd>,
       <trd>płyta głowicowa<klr> (kolumny)</klr>
           </trd>
         </trdgrp>
+        <trd lng="pt">ábaco</trd>
+        <trd lng="ru">абака</trd>
+        <trd lng="sk">abakus</trd>
       </snc>
       <snc mrk="abak.0o.kalkulilo">
+        <uzo tip="fak">MAT</uzo>
         <fnt>
           <bib>PV</bib>
         </fnt>
-        <uzo tip="fak">MAT</uzo>
         <dif>
           <ref tip="super" cel="kalkul.0ilo">Kalkulilo</ref>
       por plenumi aritmetikajn operaciojn,
@@ -84,22 +84,15 @@
             </fnt>.
       </ekz>
         </dif>
+        <ref tip="sub" cel="soroban.0o">sorobano</ref>
         <rim>
       Laŭ <fnt>
             <bib>BL</bib>
           </fnt>: Prefere diru <ke>kalkulilo</ke>.
     </rim>
-        <ref tip="sub" cel="soroban.0o">sorobano</ref>
         <trd lng="be">лічыльнікі</trd>
         <trd lng="bg">абакус</trd>
         <trd lng="ca">àbac</trd>
-        <trd lng="fi">helmitaulu</trd>
-        <trd lng="he">חשבוניה</trd>
-        <trd lng="pt">ábaco</trd>
-        <trd lng="ru">счёты</trd>
-        <trd lng="sk">počítadlo<klr>
-    (guličkové)</klr>
-        </trd>
         <trdgrp lng="da">
           <trd>regnebræt</trd>,
       <trd>kugleramme</trd>
@@ -116,11 +109,13 @@
           <trd>چتکه</trd>,
       <trd>چرتکه</trd>
         </trdgrp>
+        <trd lng="fi">helmitaulu</trd>
         <trdgrp lng="fr">
           <trd>abaque<klr tip="ind"> (boulier)</klr>
           </trd>,
       <trd>boulier</trd>
         </trdgrp>
+        <trd lng="he">חשבוניה</trd>
         <trdgrp lng="hr">
           <trd>abak</trd>
         </trdgrp>
@@ -152,24 +147,22 @@
       <trd>liczydło</trd>,
       <trd>tabliczka Pitagorasa</trd>
         </trdgrp>
+        <trd lng="pt">ábaco</trd>
+        <trd lng="ru">счёты</trd>
+        <trd lng="sk">počítadlo<klr>
+    (guličkové)</klr>
+        </trd>
       </snc>
       <snc mrk="abak.0o.grafika_tabela">
+        <uzo tip="fak">MAT</uzo>
         <fnt>
           <bib>PV</bib>
         </fnt>
-        <uzo tip="fak">MAT</uzo>
         <dif>
       Grafikaĵo aŭ tabelo, uzata por anstataŭi
       kalkulon en la solvo de kelkaj matematikaj
       aŭ teĥnikaj problemoj.
     </dif>
-        <trd lng="da">nomogram</trd>
-        <trd lng="de">Rechentafel</trd>
-        <trd lng="id">nomogram</trd>
-        <trd lng="nl">abacus</trd>
-        <trd lng="pl">nomogram</trd>
-        <trd lng="pt">ábaco</trd>
-        <trd lng="sk">matematická tabuľka</trd>
         <trdgrp lng="be">
           <trd>намаграма</trd>,
       <trd>матэматычная
@@ -181,6 +174,8 @@
       <trd>àbac</trd>,
       <trd>gràfic</trd>
         </trdgrp>
+        <trd lng="da">nomogram</trd>
+        <trd lng="de">Rechentafel</trd>
         <trdgrp lng="en">
           <trd>nomogram</trd>,
       <trd>chart</trd>
@@ -204,30 +199,35 @@
           <trd>nomogram</trd>,
       <trd>számolótábla</trd>
         </trdgrp>
+        <trd lng="id">nomogram</trd>
         <trdgrp lng="it">
           <trd>abaco</trd>,
       <trd>nomogramma</trd>,
       <trd>nomografo</trd>
         </trdgrp>
+        <trd lng="nl">abacus</trd>
+        <trd lng="pl">nomogram</trd>
+        <trd lng="pt">ábaco</trd>
         <trdgrp lng="ru">
           <trd>номограмма</trd>,
       <trd>математические
       таблицы</trd>
         </trdgrp>
+        <trd lng="sk">matematická tabuľka</trd>
       </snc>
-      <trd lng="es">ábaco</trd>
-      <trd lng="id">abakus</trd>
-      <trd lng="th">ลูกคิด</trd>
-      <trd lng="tr">abaküs</trd>
-      <trd lng="uk">абак</trd>
       <trdgrp lng="cs">
         <trd>abak</trd>,
     <trd>nomogram</trd>
       </trdgrp>
+      <trd lng="es">ábaco</trd>
+      <trd lng="id">abakus</trd>
       <trdgrp lng="sk">
         <trd>guľkové počítadlo</trd>,
     <trd>guľkové počítadlo, abakus</trd>
       </trdgrp>
+      <trd lng="th">ลูกคิด</trd>
+      <trd lng="tr">abaküs</trd>
+      <trd lng="uk">абак</trd>
       <trdgrp lng="zh">
         <trd>算盘 <pr>suànpán</pr>
         </trd>,

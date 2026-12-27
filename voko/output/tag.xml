@@ -156,11 +156,11 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="id">hari</trd>
         <trdgrp lng="be">
           <trd>дзень</trd>,
        <trd>дата</trd>
         </trdgrp>
+        <trd lng="id">hari</trd>
       </snc>
       <trd lng="af">dag</trd>
       <trd lng="am">ቀን</trd>
@@ -226,6 +226,9 @@
       <trd lng="pa">ਦਿਨ ਦੇ</trd>
       <trd lng="pl">dzień</trd>
       <trd lng="ps">ورځ</trd>
+      <trdgrp lng="pt">
+        <trd>dia</trd>,
+  </trdgrp>
       <trd lng="ro">zi<klr>(uă)</klr>
       </trd>
       <trd lng="ru">день</trd>
@@ -257,16 +260,13 @@
       <trd lng="xh">usuku</trd>
       <trd lng="yi">טאָℷ</trd>
       <trd lng="yo">ọjọ</trd>
-      <trd lng="zu">usuku</trd>
-      <trdgrp lng="pt">
-        <trd>dia</trd>,
-  </trdgrp>
       <trdgrp lng="zh">
         <trd>天 <pr>tiān</pr>
         </trd>,
     <trd>日 <pr>rì</pr>
         </trd>
       </trdgrp>
+      <trd lng="zu">usuku</trd>
     </drv>
     <drv mrk="tag.0a">
       <kap>
@@ -307,6 +307,14 @@
         </dif>
         <trd lng="be">дзённы</trd>
         <trd lng="cs">denní</trd>
+        <trdgrp lng="de">
+          <trd>Tages<klr>-</klr>
+          </trd>,
+      <trd>Tag<klr>-</klr>
+          </trd>,
+      <trd>am <ind>Tag(e)</ind>
+          </trd>
+        </trdgrp>
         <trd lng="en">daytime</trd>
         <trd lng="es">diurno</trd>
         <trd lng="fr">diurne</trd>
@@ -318,14 +326,6 @@
         <trd lng="ru">дневной</trd>
         <trd lng="sk">denný</trd>
         <trd lng="tr">gündüz</trd>
-        <trdgrp lng="de">
-          <trd>Tages<klr>-</klr>
-          </trd>,
-      <trd>Tag<klr>-</klr>
-          </trd>,
-      <trd>am <ind>Tag(e)</ind>
-          </trd>
-        </trdgrp>
       </snc>
       <snc mrk="tag.0a.tempo">
         <dif>
@@ -368,7 +368,6 @@
         <trd lng="be">-<ind>дзённы</ind>
         </trd>
       </snc>
-      <trd lng="uk">денний</trd>
       <trdgrp lng="de">
         <trd>am <ind>Tag</ind>
         </trd>,
@@ -383,6 +382,7 @@
     <trd>一日の  <pr>ひとにちの</pr>
         </trd>
       </trdgrp>
+      <trd lng="uk">денний</trd>
     </drv>
     <drv mrk="tag.0e">
       <kap>
@@ -416,6 +416,11 @@
         </dif>
       </snc>
       <trd lng="be">удзень</trd>
+      <trdgrp lng="de">
+        <trd>tags</trd>,
+    <trd>am <ind>Tag(e)</ind>
+        </trd>
+      </trdgrp>
       <trd lng="en">during the <ind>day</ind>
       </trd>
       <trd lng="es">durante el <ind>día</ind>
@@ -425,6 +430,14 @@
       <trd lng="he">ביום</trd>
       <trd lng="hu">nappal</trd>
       <trd lng="id">se<ind>hari</ind>an</trd>
+      <trdgrp lng="ja">
+        <trd>昼間に  <pr>ひるまに</pr>
+        </trd>,
+    <trd>日中に  <pr>にちちゅうに</pr>
+        </trd>,
+    <trd>一日に  <pr>ひとにちに</pr>
+        </trd>
+      </trdgrp>
       <trd lng="nl">overdag</trd>
       <trd lng="pl">w ciągu <ind>dnia</ind>
       </trd>
@@ -435,19 +448,6 @@
       </trd>
       <trd lng="tr">gündüzleyin</trd>
       <trd lng="uk">удень</trd>
-      <trdgrp lng="de">
-        <trd>tags</trd>,
-    <trd>am <ind>Tag(e)</ind>
-        </trd>
-      </trdgrp>
-      <trdgrp lng="ja">
-        <trd>昼間に  <pr>ひるまに</pr>
-        </trd>,
-    <trd>日中に  <pr>にちちゅうに</pr>
-        </trd>,
-    <trd>一日に  <pr>ひとにちに</pr>
-        </trd>
-      </trdgrp>
       <trdgrp lng="zh">
         <trd>白天 <pr>báitiān</pr>
         </trd>,
@@ -520,12 +520,12 @@
       <trd lng="ja">夜が明ける  <pr>よがあける</pr>
       </trd>
       <trd lng="nl">dag worden</trd>
-      <trd lng="ro">în zori</trd>
-      <trd lng="tr">gün ağarıyor</trd>
       <trdgrp lng="pl">
         <trd>dnieć</trd>,
     <trd>świtać</trd>
       </trdgrp>
+      <trd lng="ro">în zori</trd>
+      <trd lng="tr">gün ağarıyor</trd>
       <trdgrp lng="uk">
         <trd>дніти</trd>,
     <trd>розвиднятися</trd>,
@@ -560,13 +560,6 @@
         </dif>
         <ref tip="vid" cel="hierau.0o">hieraŭo</ref>
       </snc>
-      <trd lng="id">
-        <ind>hari</ind> sebelumnya</trd>
-      <trd lng="nl">dag voordien</trd>
-      <trd lng="pl">poprzedni <ind>dzień</ind>
-      </trd>
-      <trd lng="zh">前一天 <pr>qiányītiān</pr>
-      </trd>
       <trdgrp lng="be">
         <trd>учорашні дзень</trd>,
     <trd>папярэдні дзень</trd>
@@ -588,6 +581,11 @@
         </trd>,
     <trd>jour précédent</trd>
       </trdgrp>
+      <trd lng="id">
+        <ind>hari</ind> sebelumnya</trd>
+      <trd lng="nl">dag voordien</trd>
+      <trd lng="pl">poprzedni <ind>dzień</ind>
+      </trd>
       <trdgrp lng="ru">
         <trd>вчерашний день</trd>,
     <trd>прошедший день</trd>
@@ -597,9 +595,12 @@
     <trd>попередній день</trd>,
     <trd>учорашній день</trd>
       </trdgrp>
+      <trd lng="zh">前一天 <pr>qiányītiān</pr>
+      </trd>
     </drv>
     <drv mrk="tag.cxi0e">
       <kap>ĉi-<tld/>e</kap>
+      <uzo tip="stl">RAR</uzo>
       <snc mrk="tag.cxi0e.hodiaux">
         <dif>
           <ref tip="dif" cel="hodiau.0">Hodiaŭ</ref>:
@@ -626,7 +627,10 @@
       </ekz>
         </dif>
       </snc>
-      <uzo tip="stl">RAR</uzo>
+      <trdgrp lng="be">
+        <trd>сёньня</trd>,
+    <trd>сягодня</trd>
+      </trdgrp>
       <trd lng="de">heute</trd>
       <trd lng="es">este día</trd>
       <trd lng="fr">ce <ind>jour</ind>-ci</trd>
@@ -641,10 +645,6 @@
       <trd lng="tr">bu gün</trd>
       <trd lng="zh">今日 <pr>jīnrì</pr>
       </trd>
-      <trdgrp lng="be">
-        <trd>сёньня</trd>,
-    <trd>сягодня</trd>
-      </trdgrp>
     </drv>
     <drv mrk="tag.cxiu0a">
       <kap>ĉiu<tld/>a,
@@ -702,12 +702,6 @@
         <trd lng="en">daily</trd>
         <trd lng="es">cada día</trd>
         <trd lng="he">יומי</trd>
-        <trd lng="nl">dagelijks</trd>
-        <trd lng="pl">codzienny</trd>
-        <trd lng="ro">zilnic</trd>
-        <trd lng="ru">ежедневный
-    </trd>
-        <trd lng="sv">daglig</trd>
         <trdgrp lng="hu">
           <trd>napi</trd>,
       <trd>mindennapi</trd>
@@ -716,6 +710,12 @@
           <trd>harian</trd>,
       <trd>se<ind>tiap</ind> hari</trd>
         </trdgrp>
+        <trd lng="nl">dagelijks</trd>
+        <trd lng="pl">codzienny</trd>
+        <trd lng="ro">zilnic</trd>
+        <trd lng="ru">ежедневный
+    </trd>
+        <trd lng="sv">daglig</trd>
         <trdgrp lng="zh">
           <trd>天天 <pr>tiāntiān</pr>
           </trd>,
@@ -755,15 +755,11 @@
         </refgrp>
         <trd lng="be">абыдзенны</trd>
         <trd lng="de">alltäglich</trd>
-        <trd lng="he">יומיומי</trd>
-        <trd lng="nl">dagdagelijks</trd>
-        <trd lng="sv">vardaglig</trd>
-        <trd lng="zh">平日 <pr>píngrì</pr>
-        </trd>
         <trdgrp lng="en">
           <trd>everyday</trd>,
       <trd>casual</trd>
         </trdgrp>
+        <trd lng="he">יומיומי</trd>
         <trdgrp lng="hu">
           <trd>mindennapos</trd>,
       <trd>hétköznapi</trd>
@@ -772,6 +768,7 @@
           <trd>se<ind>hari</ind>-hari</trd>,
       <trd>kasual</trd>
         </trdgrp>
+        <trd lng="nl">dagdagelijks</trd>
         <trdgrp lng="pl">
           <trd>szary <ind>dzień</ind>
           </trd>,
@@ -784,16 +781,19 @@
           <trd>обыденный</trd>,
       <trd>каждодневный</trd>
         </trdgrp>
+        <trd lng="sv">vardaglig</trd>
+        <trd lng="zh">平日 <pr>píngrì</pr>
+        </trd>
       </snc>
       <trd lng="es">diario</trd>
       <trd lng="fr">quotidien</trd>
-      <trd lng="tr">günlük</trd>
       <trdgrp lng="ja">
         <trd>毎日の  <pr>まいにちの</pr>
         </trd>,
     <trd>日常の  <pr>にちじょうの</pr>
         </trd>
       </trdgrp>
+      <trd lng="tr">günlük</trd>
       <trdgrp lng="uk">
         <trd>щоденний</trd>,
     <trd>(про хліб ще)
@@ -895,11 +895,11 @@
         <klr>(у высакосны год)</klr>
       </trd>
       <trd lng="de">Schalttag</trd>
-      <trd lng="fr">jour intercalaire</trd>
       <trdgrp lng="en">
         <trd>leap day</trd>,
     <trd>intercalary day</trd>
       </trdgrp>
+      <trd lng="fr">jour intercalaire</trd>
     </drv>
     <drv mrk="tag.Danko0o">
       <kap>Danko<tld/>o</kap>
@@ -924,6 +924,10 @@
       <trd lng="be">Дзень
   дзякаваньня</trd>
       <trd lng="ca">dia d'acció de gràcies</trd>
+      <trdgrp lng="de">
+        <trd>Erntedankfest</trd>,
+    <trd>Dankfest</trd>
+      </trdgrp>
       <trd lng="en">Thanksgiving Day</trd>
       <trd lng="es">Día de Acción de <ind>Gracias</ind>
       </trd>
@@ -932,18 +936,14 @@
       <trd lng="id">
         <ind>Hari</ind> Thanksgiving</trd>
       <trd lng="nl">dankdag</trd>
-      <trd lng="pl">Święto Dziękczynienia</trd>
-      <trd lng="pt">Dia de acção de graças</trd>
-      <trd lng="ru">День
-  Благодарения</trd>
-      <trdgrp lng="de">
-        <trd>Erntedankfest</trd>,
-    <trd>Dankfest</trd>
-      </trdgrp>
       <trdgrp lng="no">
         <trd>høsttakkefest</trd>,
     <trd>takkefest</trd>
       </trdgrp>
+      <trd lng="pl">Święto Dziękczynienia</trd>
+      <trd lng="pt">Dia de acção de graças</trd>
+      <trd lng="ru">День
+  Благодарения</trd>
       <trdgrp lng="zh">
         <trd>感恩節 <pr>gǎnēnjié</pr>
         </trd>,
@@ -1012,6 +1012,11 @@
       </ekz>
         </dif>
       </snc>
+      <trdgrp lng="be">
+        <trd>дзень
+    нараджэньня</trd>,
+    <trd>дзень народзінаў</trd>
+      </trdgrp>
       <trd lng="bo">སྐྱེས་བ་དུས་ཆེན་</trd>
       <trd lng="de">Geburtstag</trd>
       <trd lng="en">birthday</trd>
@@ -1022,16 +1027,11 @@
         <ind>hari</ind> ulang tahun</trd>
       <trd lng="ja">誕生日  <pr>たんじょうび</pr>
       </trd>
-      <trd lng="uk">день народження</trd>
-      <trdgrp lng="be">
-        <trd>дзень
-    нараджэньня</trd>,
-    <trd>дзень народзінаў</trd>
-      </trdgrp>
       <trdgrp lng="nl">
         <trd>verjaardag</trd>,
     <trd>geboortedag</trd>
       </trdgrp>
+      <trd lng="uk">день народження</trd>
       <trdgrp lng="zh">
         <trd>誕 <pr>dàn</pr>
         </trd>,
@@ -1074,16 +1074,16 @@
       </snc>
       <trd lng="be">на наступны
   дзень</trd>
-      <trd lng="fr">le <ind>lendemain</ind>
-      </trd>
-      <trd lng="ru">на <ind>следующий
-  день</ind>
-      </trd>
       <trdgrp lng="de">
         <trd>am nächsten <ind>Tag</ind>
         </trd>,
     <trd>anderentags</trd>
       </trdgrp>
+      <trd lng="fr">le <ind>lendemain</ind>
+      </trd>
+      <trd lng="ru">на <ind>следующий
+  день</ind>
+      </trd>
       <trdgrp lng="zh">
         <trd>明日 <pr>míngrì</pr>
         </trd>,
@@ -1126,15 +1126,6 @@
         </dif>
         <ref tip="vid" cel="morgau.0o">morgaŭo</ref>
       </snc>
-      <trd lng="id">
-        <ind>hari</ind> berikutnya</trd>
-      <trd lng="ja">翌日  <pr>よくじつ</pr>
-      </trd>
-      <trd lng="nl">volgende <ind>dag</ind>
-      </trd>
-      <trd lng="tr">ertesi gün</trd>
-      <trd lng="zh">翌日 <pr>yìrì</pr>
-      </trd>
       <trdgrp lng="be">
         <trd>заўтрашні дзень</trd>,
     <trd>наступны дзень</trd>
@@ -1153,6 +1144,12 @@
         <trd>lendemain</trd>,
     <trd>jour suivant</trd>
       </trdgrp>
+      <trd lng="id">
+        <ind>hari</ind> berikutnya</trd>
+      <trd lng="ja">翌日  <pr>よくじつ</pr>
+      </trd>
+      <trd lng="nl">volgende <ind>dag</ind>
+      </trd>
       <trdgrp lng="pl">
         <trd>przyszły <ind>dzień</ind>
         </trd>,
@@ -1163,6 +1160,9 @@
         <trd>завтрашний день</trd>,
     <trd>следующий день</trd>
       </trdgrp>
+      <trd lng="tr">ertesi gün</trd>
+      <trd lng="zh">翌日 <pr>yìrì</pr>
+      </trd>
     </drv>
     <drv mrk="tag.unu0a">
       <kap>
@@ -1208,12 +1208,6 @@
       </trd>
       <trd lng="fr">ephémère<klr> (d'un jour)</klr>
       </trd>
-      <trd lng="nl">eendags-</trd>
-      <trd lng="pl">jednodniowy</trd>
-      <trd lng="ru">
-  однодневный</trd>
-      <trd lng="sk">jednodenný</trd>
-      <trd lng="uk">одноденний</trd>
       <trdgrp lng="hu">
         <trd>egynapos</trd>,
     <trd>napos</trd>
@@ -1225,10 +1219,17 @@
     <pr>ひとにちかぎりの</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">eendags-</trd>
+      <trd lng="pl">jednodniowy</trd>
+      <trd lng="ru">
+  однодневный</trd>
+      <trd lng="sk">jednodenný</trd>
+      <trd lng="uk">одноденний</trd>
     </drv>
     <drv mrk="tag.0ekajnokte">
       <kap>
         <tld/>e kaj nokte</kap>
+      <uzo tip="stl">FRAZ</uzo>
       <snc mrk="tag.0ekajnokte.cxiam">
         <dif>
           <ref tip="vid" cel="konsta.0e">Konstante</ref>, senĉese,
@@ -1258,8 +1259,16 @@
       </ekz>
         </dif>
       </snc>
-      <uzo tip="stl">FRAZ</uzo>
+      <trdgrp lng="be">
+        <trd>днём і ноччу</trd>,
+    <trd>дзень і ноч</trd>,
+    <trd>кругласутачна</trd>
+      </trdgrp>
       <trd lng="cs">ve dne v noci</trd>
+      <trdgrp lng="de">
+        <trd>Tag und Nacht</trd>,
+    <trd>tagaus tagein</trd>
+      </trdgrp>
       <trd lng="es">día y noche</trd>
       <trd lng="fr">jour et nuit</trd>
       <trd lng="id">
@@ -1270,15 +1279,6 @@
       <trd lng="sk">vo dne v noci</trd>
       <trd lng="tr">gündüz ve gece</trd>
       <trd lng="uk">удень і вночі</trd>
-      <trdgrp lng="be">
-        <trd>днём і ноччу</trd>,
-    <trd>дзень і ноч</trd>,
-    <trd>кругласутачна</trd>
-      </trdgrp>
-      <trdgrp lng="de">
-        <trd>Tag und Nacht</trd>,
-    <trd>tagaus tagein</trd>
-      </trdgrp>
       <trdgrp lng="zh">
         <trd>夜以繼日 <pr>yèyǐjìrì</pr>
         </trd>,
