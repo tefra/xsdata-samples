@@ -63,8 +63,8 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
           activate-environment: true
-          enable-cache: true
-          cache-dependency-glob: requirements.txt
+          # Restoring the cache takes longer than the downloads it saves
+          enable-cache: false
       - name: Install dependencies
         run: uv pip install -r requirements.txt
       - name: Generate Code
