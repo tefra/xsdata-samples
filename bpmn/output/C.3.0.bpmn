@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:itp="http://www.itp-commerce.com/BPMN2.0" xmlns:style="http://www.w4.eu/spec/DataComposer/20120927/Diagram/Style" xmlns:w4="http://www.w4.eu/spec/BPMN/20110701/MODEL" xmlns:w4graph="http://www.w4.eu/spec/BPMN/20110930/GRAPH" id="_5033f8b0-0396-494b-a52c-787034420443" name="C.3.0" targetNamespace="http://www.itp-commerce.com" exporter="W4_BPMN_Composer" exporterVersion="9.2.0.0" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL schemas/BPMN20.xsd" itp:version="1.0" itp:author="Stephan Fischli" itp:creationDate="04.11.2008 15:43:58" itp:modificationDate="26.03.2015 10:49:31" itp:createdWithVersion="5.2739.13641 SR6" itp:conformanceSubClass="Full" w4:version="1.0">
-  <resource id="Bpmn_Resource__7wrkBqGEeWDuOtG0oS24A" name="User"/>
   <process id="_8170787a-3207-434d-9bea-4787059f444f" name="Fridge Repair Process" processType="Private" isExecutable="true">
     <extensionElements>
       <itp:systemDefinedAttributes>
@@ -58,6 +57,20 @@
         </w4graph:root>
       </w4graph:graphStyle>
     </extensionElements>
+    <startEvent id="_cc9778bd-edd8-4df2-ba15-56c310f90e62" name="Receive customer request">
+      <extensionElements>
+        <itp:systemDefinedAttributes>
+          <attribute name="Hyperlinks" type="String" value="0 Hyperlinks"/>
+          <attribute name="ExternalId" type="String"/>
+        </itp:systemDefinedAttributes>
+        <w4graph:graphStyle>
+          <w4graph:basic background="109,183,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+          <w4graph:line routerType="Rectilinear" automaticRoute="true" closestRoute="false" avoidObstacleRoute="false"/>
+        </w4graph:graphStyle>
+      </extensionElements>
+      <outgoing>_a5af06ae-bd69-464d-bbaf-3d7418702d77</outgoing>
+      <messageEventDefinition id="Bpmn_MessageEventDefinition_vaRFsAO9EeWi8fS3WiOizw" messageRef="_6840c92f-f02c-46b3-9565-f5e5b1792ba0"/>
+    </startEvent>
     <userTask id="_c73a5f4a-72f1-4e11-bb40-2f98da75fb9a" name="Analyse customer request" startQuantity="2" completionQuantity="2" implementation="##WebService">
       <documentation id="Bpmn_Documentation_jcmzwe_bEeSGoscwBjzAjw">First contact with customer</documentation>
       <extensionElements>
@@ -103,6 +116,59 @@
       <incoming>_3fb323d5-2c59-487a-af63-804208f6c5cb</incoming>
       <outgoing>_c5756bb9-6e6f-42d1-8799-c2d673499eb8</outgoing>
     </userTask>
+    <endEvent id="_177bd313-c6c9-4df5-8f82-313beb30d2eb" name="Fridge replaced">
+      <extensionElements>
+        <itp:systemDefinedAttributes>
+          <attribute name="Hyperlinks" type="String" value="0 Hyperlinks"/>
+          <attribute name="ExternalId" type="String"/>
+        </itp:systemDefinedAttributes>
+        <w4graph:graphStyle>
+          <w4graph:basic background="190,0,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </extensionElements>
+      <incoming>_c5756bb9-6e6f-42d1-8799-c2d673499eb8</incoming>
+    </endEvent>
+    <exclusiveGateway id="_604be023-654c-44df-a64c-365254a100cd" name="Service type" gatewayDirection="Diverging">
+      <extensionElements>
+        <itp:systemDefinedAttributes>
+          <attribute name="Hyperlinks" type="String" value="0 Hyperlinks"/>
+          <attribute name="ExternalId" type="String"/>
+        </itp:systemDefinedAttributes>
+        <w4graph:graphStyle>
+          <w4graph:basic background="185,139,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </extensionElements>
+      <incoming>_acb2aca3-8851-48f0-b127-7b3c9db5e18d</incoming>
+      <outgoing>_b99800c3-c340-460c-a43e-098014a365d0</outgoing>
+      <outgoing>_437e5969-1e61-4cb9-aa76-4f8854f32eeb</outgoing>
+      <outgoing>_ada039b6-94dd-4a15-a6b1-c7fe662c64ee</outgoing>
+    </exclusiveGateway>
+    <endEvent id="_b3dc1906-d4d3-40c5-aaf6-5a74148ae887" name="Emergency repair completed">
+      <extensionElements>
+        <itp:systemDefinedAttributes>
+          <attribute name="Hyperlinks" type="String" value="0 Hyperlinks"/>
+          <attribute name="ExternalId" type="String"/>
+        </itp:systemDefinedAttributes>
+        <w4graph:graphStyle>
+          <w4graph:basic background="190,0,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </extensionElements>
+      <incoming>_cf380e47-1401-4e7e-b710-193b626e49eb</incoming>
+    </endEvent>
+    <exclusiveGateway id="_2b6bc88e-d3be-4704-87d1-c264bf704589" name="Service level" gatewayDirection="Diverging">
+      <extensionElements>
+        <itp:systemDefinedAttributes>
+          <attribute name="Hyperlinks" type="String" value="0 Hyperlinks"/>
+          <attribute name="ExternalId" type="String"/>
+        </itp:systemDefinedAttributes>
+        <w4graph:graphStyle>
+          <w4graph:basic background="185,139,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </extensionElements>
+      <incoming>_ada039b6-94dd-4a15-a6b1-c7fe662c64ee</incoming>
+      <outgoing>_cddf9325-a85b-4347-8c57-8b909fa77ae9</outgoing>
+      <outgoing>_be893987-caec-4605-b078-bd96b7cd6c12</outgoing>
+    </exclusiveGateway>
     <userTask id="_d034722f-751d-4f37-a3d7-47993822e979" name="Perform repair (standard level)" implementation="WebService">
       <documentation id="Bpmn_Documentation_jcoo8O_bEeSGoscwBjzAjw">Standard service level is common for most customer support.
 This level guarantees the fridge will be repaired in a reasonable amount of time.
@@ -147,6 +213,33 @@ This service level guarantees less than two days to solve the issue.</documentat
       <incoming>Bpmn_SequenceFlow_-dQQwBqHEeWDuOtG0oS24A</incoming>
       <outgoing>_d54c5707-af7a-4b36-a059-46681bbf0004</outgoing>
     </userTask>
+    <endEvent id="_dcee5c64-3010-4ee5-b480-bce856e6f29c" name="Repair completed">
+      <extensionElements>
+        <itp:systemDefinedAttributes>
+          <attribute name="Hyperlinks" type="String" value="0 Hyperlinks"/>
+          <attribute name="ExternalId" type="String"/>
+        </itp:systemDefinedAttributes>
+        <w4graph:graphStyle>
+          <w4graph:basic background="190,0,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </extensionElements>
+      <incoming>_435d9320-bbf4-48ad-aa56-16cb5483e95b</incoming>
+      <incoming>_d54c5707-af7a-4b36-a059-46681bbf0004</incoming>
+    </endEvent>
+    <exclusiveGateway id="_936c0bfa-5ebf-4546-8d1a-cce556148788" name="Successful?" gatewayDirection="Diverging">
+      <extensionElements>
+        <itp:systemDefinedAttributes>
+          <attribute name="Hyperlinks" type="String" value="0 Hyperlinks"/>
+          <attribute name="ExternalId" type="String"/>
+        </itp:systemDefinedAttributes>
+        <w4graph:graphStyle>
+          <w4graph:basic background="185,139,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </extensionElements>
+      <incoming>_b22c01a4-1eef-4f52-9b16-a201a9621619</incoming>
+      <outgoing>_cf380e47-1401-4e7e-b710-193b626e49eb</outgoing>
+      <outgoing>_3fb323d5-2c59-487a-af63-804208f6c5cb</outgoing>
+    </exclusiveGateway>
     <subProcess id="_cd6f230f-13c3-4027-aa3e-57de601a1ab2" itp:isCollapsed="true" itp:logicalSheetId="fc8f260a-6c44-4b3d-84e1-7a58181d251b" name="Perform emergency repair">
       <documentation id="Bpmn_Documentation_jcpQAO_bEeSGoscwBjzAjw">This is a special case for handling emergencies for clients such as Hospitals or Commercial fridges.</documentation>
       <extensionElements>
@@ -168,20 +261,6 @@ This service level guarantees less than two days to solve the issue.</documentat
       <incoming>Bpmn_SequenceFlow_tcbpgBqGEeWDuOtG0oS24A</incoming>
       <outgoing>_b22c01a4-1eef-4f52-9b16-a201a9621619</outgoing>
     </subProcess>
-    <startEvent id="_cc9778bd-edd8-4df2-ba15-56c310f90e62" name="Receive customer request">
-      <extensionElements>
-        <itp:systemDefinedAttributes>
-          <attribute name="Hyperlinks" type="String" value="0 Hyperlinks"/>
-          <attribute name="ExternalId" type="String"/>
-        </itp:systemDefinedAttributes>
-        <w4graph:graphStyle>
-          <w4graph:basic background="109,183,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
-          <w4graph:line routerType="Rectilinear" automaticRoute="true" closestRoute="false" avoidObstacleRoute="false"/>
-        </w4graph:graphStyle>
-      </extensionElements>
-      <outgoing>_a5af06ae-bd69-464d-bbaf-3d7418702d77</outgoing>
-      <messageEventDefinition id="Bpmn_MessageEventDefinition_vaRFsAO9EeWi8fS3WiOizw" messageRef="_6840c92f-f02c-46b3-9565-f5e5b1792ba0"/>
-    </startEvent>
     <sequenceFlow id="_acb2aca3-8851-48f0-b127-7b3c9db5e18d" sourceRef="_c73a5f4a-72f1-4e11-bb40-2f98da75fb9a" targetRef="_604be023-654c-44df-a64c-365254a100cd">
       <extensionElements>
         <itp:systemDefinedAttributes>
@@ -339,102 +418,6 @@ This service level guarantees less than two days to solve the issue.</documentat
         </w4graph:graphStyle>
       </extensionElements>
     </sequenceFlow>
-    <sequenceFlow id="Bpmn_SequenceFlow_tcbpgBqGEeWDuOtG0oS24A" sourceRef="Bpmn_BoundaryEvent_sS9gABqGEeWDuOtG0oS24A" targetRef="_cd6f230f-13c3-4027-aa3e-57de601a1ab2" isImmediate="true">
-      <extensionElements>
-        <w4graph:graphStyle>
-          <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
-          <w4graph:line routerType="Rectilinear" automaticRoute="false" closestRoute="false" avoidObstacleRoute="false"/>
-        </w4graph:graphStyle>
-      </extensionElements>
-    </sequenceFlow>
-    <sequenceFlow id="Bpmn_SequenceFlow_-dQQwBqHEeWDuOtG0oS24A" sourceRef="Bpmn_BoundaryEvent_LwKtwhqHEeWDuOtG0oS24A" targetRef="_6a34496f-8cf7-42e5-88a9-d1af98cc3cba" isImmediate="true">
-      <extensionElements>
-        <w4graph:graphStyle>
-          <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
-          <w4graph:line routerType="Rectilinear" automaticRoute="false" closestRoute="false" avoidObstacleRoute="false"/>
-        </w4graph:graphStyle>
-      </extensionElements>
-    </sequenceFlow>
-    <exclusiveGateway id="_604be023-654c-44df-a64c-365254a100cd" name="Service type" gatewayDirection="Diverging">
-      <extensionElements>
-        <itp:systemDefinedAttributes>
-          <attribute name="Hyperlinks" type="String" value="0 Hyperlinks"/>
-          <attribute name="ExternalId" type="String"/>
-        </itp:systemDefinedAttributes>
-        <w4graph:graphStyle>
-          <w4graph:basic background="185,139,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
-        </w4graph:graphStyle>
-      </extensionElements>
-      <incoming>_acb2aca3-8851-48f0-b127-7b3c9db5e18d</incoming>
-      <outgoing>_b99800c3-c340-460c-a43e-098014a365d0</outgoing>
-      <outgoing>_437e5969-1e61-4cb9-aa76-4f8854f32eeb</outgoing>
-      <outgoing>_ada039b6-94dd-4a15-a6b1-c7fe662c64ee</outgoing>
-    </exclusiveGateway>
-    <exclusiveGateway id="_2b6bc88e-d3be-4704-87d1-c264bf704589" name="Service level" gatewayDirection="Diverging">
-      <extensionElements>
-        <itp:systemDefinedAttributes>
-          <attribute name="Hyperlinks" type="String" value="0 Hyperlinks"/>
-          <attribute name="ExternalId" type="String"/>
-        </itp:systemDefinedAttributes>
-        <w4graph:graphStyle>
-          <w4graph:basic background="185,139,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
-        </w4graph:graphStyle>
-      </extensionElements>
-      <incoming>_ada039b6-94dd-4a15-a6b1-c7fe662c64ee</incoming>
-      <outgoing>_cddf9325-a85b-4347-8c57-8b909fa77ae9</outgoing>
-      <outgoing>_be893987-caec-4605-b078-bd96b7cd6c12</outgoing>
-    </exclusiveGateway>
-    <exclusiveGateway id="_936c0bfa-5ebf-4546-8d1a-cce556148788" name="Successful?" gatewayDirection="Diverging">
-      <extensionElements>
-        <itp:systemDefinedAttributes>
-          <attribute name="Hyperlinks" type="String" value="0 Hyperlinks"/>
-          <attribute name="ExternalId" type="String"/>
-        </itp:systemDefinedAttributes>
-        <w4graph:graphStyle>
-          <w4graph:basic background="185,139,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
-        </w4graph:graphStyle>
-      </extensionElements>
-      <incoming>_b22c01a4-1eef-4f52-9b16-a201a9621619</incoming>
-      <outgoing>_cf380e47-1401-4e7e-b710-193b626e49eb</outgoing>
-      <outgoing>_3fb323d5-2c59-487a-af63-804208f6c5cb</outgoing>
-    </exclusiveGateway>
-    <endEvent id="_177bd313-c6c9-4df5-8f82-313beb30d2eb" name="Fridge replaced">
-      <extensionElements>
-        <itp:systemDefinedAttributes>
-          <attribute name="Hyperlinks" type="String" value="0 Hyperlinks"/>
-          <attribute name="ExternalId" type="String"/>
-        </itp:systemDefinedAttributes>
-        <w4graph:graphStyle>
-          <w4graph:basic background="190,0,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
-        </w4graph:graphStyle>
-      </extensionElements>
-      <incoming>_c5756bb9-6e6f-42d1-8799-c2d673499eb8</incoming>
-    </endEvent>
-    <endEvent id="_b3dc1906-d4d3-40c5-aaf6-5a74148ae887" name="Emergency repair completed">
-      <extensionElements>
-        <itp:systemDefinedAttributes>
-          <attribute name="Hyperlinks" type="String" value="0 Hyperlinks"/>
-          <attribute name="ExternalId" type="String"/>
-        </itp:systemDefinedAttributes>
-        <w4graph:graphStyle>
-          <w4graph:basic background="190,0,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
-        </w4graph:graphStyle>
-      </extensionElements>
-      <incoming>_cf380e47-1401-4e7e-b710-193b626e49eb</incoming>
-    </endEvent>
-    <endEvent id="_dcee5c64-3010-4ee5-b480-bce856e6f29c" name="Repair completed">
-      <extensionElements>
-        <itp:systemDefinedAttributes>
-          <attribute name="Hyperlinks" type="String" value="0 Hyperlinks"/>
-          <attribute name="ExternalId" type="String"/>
-        </itp:systemDefinedAttributes>
-        <w4graph:graphStyle>
-          <w4graph:basic background="190,0,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
-        </w4graph:graphStyle>
-      </extensionElements>
-      <incoming>_435d9320-bbf4-48ad-aa56-16cb5483e95b</incoming>
-      <incoming>_d54c5707-af7a-4b36-a059-46681bbf0004</incoming>
-    </endEvent>
     <boundaryEvent id="Bpmn_BoundaryEvent_sS9gABqGEeWDuOtG0oS24A" name="2 hours" attachedToRef="_6a34496f-8cf7-42e5-88a9-d1af98cc3cba">
       <extensionElements>
         <w4graph:graphStyle>
@@ -447,6 +430,14 @@ This service level guarantees less than two days to solve the issue.</documentat
         <timeDuration id="Bpmn_FormalExpression_8pPK4BqGEeWDuOtG0oS24A" xsi:type="tFormalExpression" language="http://www.w3.org/1999/XPath">PT2H</timeDuration>
       </timerEventDefinition>
     </boundaryEvent>
+    <sequenceFlow id="Bpmn_SequenceFlow_tcbpgBqGEeWDuOtG0oS24A" sourceRef="Bpmn_BoundaryEvent_sS9gABqGEeWDuOtG0oS24A" targetRef="_cd6f230f-13c3-4027-aa3e-57de601a1ab2" isImmediate="true">
+      <extensionElements>
+        <w4graph:graphStyle>
+          <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+          <w4graph:line routerType="Rectilinear" automaticRoute="false" closestRoute="false" avoidObstacleRoute="false"/>
+        </w4graph:graphStyle>
+      </extensionElements>
+    </sequenceFlow>
     <boundaryEvent id="Bpmn_BoundaryEvent_LwKtwhqHEeWDuOtG0oS24A" attachedToRef="_d034722f-751d-4f37-a3d7-47993822e979">
       <extensionElements>
         <w4graph:graphStyle>
@@ -456,6 +447,14 @@ This service level guarantees less than two days to solve the issue.</documentat
       <outgoing>Bpmn_SequenceFlow_-dQQwBqHEeWDuOtG0oS24A</outgoing>
       <messageEventDefinition id="Bpmn_MessageEventDefinition_zhREUBqHEeWDuOtG0oS24A" messageRef="_6840c92f-f02c-46b3-9565-f5e5b1792ba0"/>
     </boundaryEvent>
+    <sequenceFlow id="Bpmn_SequenceFlow_-dQQwBqHEeWDuOtG0oS24A" sourceRef="Bpmn_BoundaryEvent_LwKtwhqHEeWDuOtG0oS24A" targetRef="_6a34496f-8cf7-42e5-88a9-d1af98cc3cba" isImmediate="true">
+      <extensionElements>
+        <w4graph:graphStyle>
+          <w4graph:basic background="255,255,255" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+          <w4graph:line routerType="Rectilinear" automaticRoute="false" closestRoute="false" avoidObstacleRoute="false"/>
+        </w4graph:graphStyle>
+      </extensionElements>
+    </sequenceFlow>
   </process>
   <message id="_6840c92f-f02c-46b3-9565-f5e5b1792ba0" name="Service Level">
     <extensionElements>
@@ -465,6 +464,7 @@ This service level guarantees less than two days to solve the issue.</documentat
       </itp:systemDefinedAttributes>
     </extensionElements>
   </message>
+  <resource id="Bpmn_Resource__7wrkBqGEeWDuOtG0oS24A" name="User"/>
   <bpmndi:BPMNDiagram name="Fridge Repair Process (1)" resolution="72.0" id="Bpmndi_BPMNDiagram_jcwkwO_bEeSGoscwBjzAjw">
     <bpmndi:BPMNPlane id="_1" bpmnElement="_8170787a-3207-434d-9bea-4787059f444f">
       <bpmndi:BPMNShape id="_1BF9B2F3-F30D-4FD6-A820-C247ADFA711C" itp:label="Receive customer request" itp:elementType="startEvent" color:background-color="#6db700" color:border-color="#000000" bpmnElement="_cc9778bd-edd8-4df2-ba15-56c310f90e62">
@@ -538,15 +538,6 @@ This service level guarantees less than two days to solve the issue.</documentat
         <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_jczBA-_bEeSGoscwBjzAjw" color:color="#000000" labelStyle="_ea62b61f-473a-454a-a9bc-14475ce28686">
           <dc:Bounds x="516.0" y="246.0" width="97.0" height="28.0"/>
         </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Bpmndi_BPMNShape_sUfxEBqGEeWDuOtG0oS24A" color:background-color="#2953e7" bpmnElement="Bpmn_BoundaryEvent_sS9gABqGEeWDuOtG0oS24A" isHorizontal="true" isMessageVisible="true">
-        <dc:Bounds x="552.0" y="463.0" width="24.0" height="24.0"/>
-        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_sUfxERqGEeWDuOtG0oS24A" labelStyle="Bpmndi_BPMNLabelStyle_sWbDsRqGEeWDuOtG0oS24A">
-          <dc:Bounds x="576.0" y="487.0" width="48.0" height="13.0"/>
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Bpmndi_BPMNShape_Lwzm8BqHEeWDuOtG0oS24A" color:background-color="#2953e7" bpmnElement="Bpmn_BoundaryEvent_LwKtwhqHEeWDuOtG0oS24A" isHorizontal="true" isMessageVisible="true">
-        <dc:Bounds x="552.0" y="631.0" width="24.0" height="24.0"/>
       </bpmndi:BPMNShape>
       <bpmndi:BPMNEdge id="_0F47EA76-94CD-4643-A488-490A89F16822" itp:label="(unnamed)" itp:elementType="sequenceFlow" color:border-color="#000000" bpmnElement="_acb2aca3-8851-48f0-b127-7b3c9db5e18d">
         <di:waypoint x="285.0" y="149.0"/>
@@ -625,6 +616,12 @@ This service level guarantees less than two days to solve the issue.</documentat
         <di:waypoint x="81.0" y="149.0"/>
         <di:waypoint x="164.0" y="149.0"/>
       </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="Bpmndi_BPMNShape_sUfxEBqGEeWDuOtG0oS24A" color:background-color="#2953e7" bpmnElement="Bpmn_BoundaryEvent_sS9gABqGEeWDuOtG0oS24A" isHorizontal="true" isMessageVisible="true">
+        <dc:Bounds x="552.0" y="463.0" width="24.0" height="24.0"/>
+        <bpmndi:BPMNLabel id="Bpmndi_BPMNLabel_sUfxERqGEeWDuOtG0oS24A" labelStyle="Bpmndi_BPMNLabelStyle_sWbDsRqGEeWDuOtG0oS24A">
+          <dc:Bounds x="576.0" y="487.0" width="48.0" height="13.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
       <bpmndi:BPMNEdge id="Bpmndi_BPMNEdge_tcukcBqGEeWDuOtG0oS24A" bpmnElement="Bpmn_SequenceFlow_tcbpgBqGEeWDuOtG0oS24A">
         <di:waypoint x="564.0" y="487.0"/>
         <di:waypoint x="564.0" y="517.0"/>
@@ -633,6 +630,9 @@ This service level guarantees less than two days to solve the issue.</documentat
         <di:waypoint x="532.0" y="342.0"/>
         <di:waypoint x="532.0" y="290.0"/>
       </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="Bpmndi_BPMNShape_Lwzm8BqHEeWDuOtG0oS24A" color:background-color="#2953e7" bpmnElement="Bpmn_BoundaryEvent_LwKtwhqHEeWDuOtG0oS24A" isHorizontal="true" isMessageVisible="true">
+        <dc:Bounds x="552.0" y="631.0" width="24.0" height="24.0"/>
+      </bpmndi:BPMNShape>
       <bpmndi:BPMNEdge id="Bpmndi_BPMNEdge_-dRe4BqHEeWDuOtG0oS24A" bpmnElement="Bpmn_SequenceFlow_-dQQwBqHEeWDuOtG0oS24A">
         <di:waypoint x="564.0" y="655.0"/>
         <di:waypoint x="564.0" y="674.0"/>

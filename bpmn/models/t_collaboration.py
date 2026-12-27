@@ -43,64 +43,62 @@ class TCollaboration(TRootElement):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    text_annotation: list[TextAnnotation] = field(
+    choice: list[TextAnnotation | Group | Association | Artifact] = field(
         default_factory=list,
         metadata={
-            "name": "textAnnotation",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "textAnnotation",
+                    "type": TextAnnotation,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "group",
+                    "type": Group,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "association",
+                    "type": Association,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "artifact",
+                    "type": Artifact,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+            ),
         },
     )
-    group: list[Group] = field(
+    choice_1: list[
+        SubConversation | Conversation | CallConversation | ConversationNode
+    ] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    association: list[Association] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    artifact: list[Artifact] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    sub_conversation: list[SubConversation] = field(
-        default_factory=list,
-        metadata={
-            "name": "subConversation",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    conversation: list[Conversation] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    call_conversation: list[CallConversation] = field(
-        default_factory=list,
-        metadata={
-            "name": "callConversation",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    conversation_node: list[ConversationNode] = field(
-        default_factory=list,
-        metadata={
-            "name": "conversationNode",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "subConversation",
+                    "type": SubConversation,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "conversation",
+                    "type": Conversation,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "callConversation",
+                    "type": CallConversation,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "conversationNode",
+                    "type": ConversationNode,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+            ),
         },
     )
     conversation_association: list[ConversationAssociation] = field(

@@ -51,92 +51,79 @@ class TThrowEvent(TEvent):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    timer_event_definition: list[TimerEventDefinition] = field(
+    choice: list[
+        TimerEventDefinition
+        | TerminateEventDefinition
+        | SignalEventDefinition
+        | MessageEventDefinition
+        | LinkEventDefinition
+        | EscalationEventDefinition
+        | ErrorEventDefinition
+        | ConditionalEventDefinition
+        | CompensateEventDefinition
+        | CancelEventDefinition
+        | EventDefinition
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "timerEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    terminate_event_definition: list[TerminateEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "terminateEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    signal_event_definition: list[SignalEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "signalEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    message_event_definition: list[MessageEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "messageEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    link_event_definition: list[LinkEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "linkEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    escalation_event_definition: list[EscalationEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "escalationEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    error_event_definition: list[ErrorEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "errorEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    conditional_event_definition: list[ConditionalEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "conditionalEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    compensate_event_definition: list[CompensateEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "compensateEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    cancel_event_definition: list[CancelEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "cancelEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    event_definition: list[EventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "eventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "timerEventDefinition",
+                    "type": TimerEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "terminateEventDefinition",
+                    "type": TerminateEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "signalEventDefinition",
+                    "type": SignalEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "messageEventDefinition",
+                    "type": MessageEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "linkEventDefinition",
+                    "type": LinkEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "escalationEventDefinition",
+                    "type": EscalationEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "errorEventDefinition",
+                    "type": ErrorEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "conditionalEventDefinition",
+                    "type": ConditionalEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "compensateEventDefinition",
+                    "type": CompensateEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "cancelEventDefinition",
+                    "type": CancelEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "eventDefinition",
+                    "type": EventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+            ),
         },
     )
     event_definition_ref: list[QName] = field(

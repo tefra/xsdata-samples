@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <semantic:definitions xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:bpsim="http://www.bpsim.org/schemas/1.0" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:semantic="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="_1373649889746" name="A.2.0" targetNamespace="http://www.trisotech.com/definitions/_1373649889746">
   <semantic:process id="WFP-6-" isExecutable="false">
+    <semantic:startEvent id="_6b5db6a9-037a-49ad-9201-09201e2aaa97" name="Start Event">
+      <semantic:outgoing>_b50f530c-3450-4e1a-b81f-ea346dc6e1cb</semantic:outgoing>
+    </semantic:startEvent>
     <semantic:task id="_5a972b87-735d-454a-b31c-f52fb3afc5c7" name="Task 1">
       <semantic:incoming>_b50f530c-3450-4e1a-b81f-ea346dc6e1cb</semantic:incoming>
       <semantic:outgoing>_fe74c141-8843-4b00-a704-5e5e13be53b0</semantic:outgoing>
     </semantic:task>
+    <semantic:endEvent id="_258f51eb-b764-4a71-b681-3a01cca14143" name="End Event">
+      <semantic:incoming>_a3d40a56-9b7f-417e-911e-d39e7f18b90c</semantic:incoming>
+      <semantic:incoming>_d4ce87c6-1373-45d6-a3b4-fbb2a04ee2e5</semantic:incoming>
+    </semantic:endEvent>
     <semantic:task id="_4f7d62d7-f0e6-46bc-be00-69e02da38f65" name="Task 2">
       <semantic:incoming>_f1478fb7-98c4-4c01-8c15-68bd04c91535</semantic:incoming>
       <semantic:outgoing>_a3d40a56-9b7f-417e-911e-d39e7f18b90c</semantic:outgoing>
@@ -13,13 +20,21 @@
       <semantic:incoming>_a1570a53-28d2-41b1-a3a2-3e50c00d747e</semantic:incoming>
       <semantic:outgoing>_e9ebc7c7-995d-46db-86ce-d823bc2b4687</semantic:outgoing>
     </semantic:task>
+    <semantic:exclusiveGateway id="_35fe57a7-1302-44e2-bf58-032f11af7ecb" name="Gateway&#10;(Split Flow)">
+      <semantic:incoming>_fe74c141-8843-4b00-a704-5e5e13be53b0</semantic:incoming>
+      <semantic:outgoing>_f1478fb7-98c4-4c01-8c15-68bd04c91535</semantic:outgoing>
+      <semantic:outgoing>_a1570a53-28d2-41b1-a3a2-3e50c00d747e</semantic:outgoing>
+      <semantic:outgoing>_20ebb3c1-5178-4c7c-a91d-23e58f2aa73b</semantic:outgoing>
+    </semantic:exclusiveGateway>
     <semantic:task id="_7d399717-1aba-47ac-8d7d-8aaa033255e0" name="Task 4">
       <semantic:incoming>_20ebb3c1-5178-4c7c-a91d-23e58f2aa73b</semantic:incoming>
       <semantic:outgoing>_698b593f-18eb-42ea-b8cd-bcd51e1514cc</semantic:outgoing>
     </semantic:task>
-    <semantic:startEvent id="_6b5db6a9-037a-49ad-9201-09201e2aaa97" name="Start Event">
-      <semantic:outgoing>_b50f530c-3450-4e1a-b81f-ea346dc6e1cb</semantic:outgoing>
-    </semantic:startEvent>
+    <semantic:exclusiveGateway id="_33c66216-391c-49c2-aa19-d8f0b7f5f91d" name="Gateway&#10;(Merge Flows)">
+      <semantic:incoming>_e9ebc7c7-995d-46db-86ce-d823bc2b4687</semantic:incoming>
+      <semantic:incoming>_698b593f-18eb-42ea-b8cd-bcd51e1514cc</semantic:incoming>
+      <semantic:outgoing>_d4ce87c6-1373-45d6-a3b4-fbb2a04ee2e5</semantic:outgoing>
+    </semantic:exclusiveGateway>
     <semantic:sequenceFlow id="_b50f530c-3450-4e1a-b81f-ea346dc6e1cb" name="" sourceRef="_6b5db6a9-037a-49ad-9201-09201e2aaa97" targetRef="_5a972b87-735d-454a-b31c-f52fb3afc5c7"/>
     <semantic:sequenceFlow id="_fe74c141-8843-4b00-a704-5e5e13be53b0" name="" sourceRef="_5a972b87-735d-454a-b31c-f52fb3afc5c7" targetRef="_35fe57a7-1302-44e2-bf58-032f11af7ecb"/>
     <semantic:sequenceFlow id="_f1478fb7-98c4-4c01-8c15-68bd04c91535" name="" sourceRef="_35fe57a7-1302-44e2-bf58-032f11af7ecb" targetRef="_4f7d62d7-f0e6-46bc-be00-69e02da38f65"/>
@@ -29,21 +44,6 @@
     <semantic:sequenceFlow id="_d4ce87c6-1373-45d6-a3b4-fbb2a04ee2e5" name="" sourceRef="_33c66216-391c-49c2-aa19-d8f0b7f5f91d" targetRef="_258f51eb-b764-4a71-b681-3a01cca14143"/>
     <semantic:sequenceFlow id="_a1570a53-28d2-41b1-a3a2-3e50c00d747e" name="" sourceRef="_35fe57a7-1302-44e2-bf58-032f11af7ecb" targetRef="_e6eb725a-34bc-45c7-aed0-9f9596cd7bee"/>
     <semantic:sequenceFlow id="_20ebb3c1-5178-4c7c-a91d-23e58f2aa73b" name="" sourceRef="_35fe57a7-1302-44e2-bf58-032f11af7ecb" targetRef="_7d399717-1aba-47ac-8d7d-8aaa033255e0"/>
-    <semantic:exclusiveGateway id="_35fe57a7-1302-44e2-bf58-032f11af7ecb" name="Gateway&#10;(Split Flow)">
-      <semantic:incoming>_fe74c141-8843-4b00-a704-5e5e13be53b0</semantic:incoming>
-      <semantic:outgoing>_f1478fb7-98c4-4c01-8c15-68bd04c91535</semantic:outgoing>
-      <semantic:outgoing>_a1570a53-28d2-41b1-a3a2-3e50c00d747e</semantic:outgoing>
-      <semantic:outgoing>_20ebb3c1-5178-4c7c-a91d-23e58f2aa73b</semantic:outgoing>
-    </semantic:exclusiveGateway>
-    <semantic:exclusiveGateway id="_33c66216-391c-49c2-aa19-d8f0b7f5f91d" name="Gateway&#10;(Merge Flows)">
-      <semantic:incoming>_e9ebc7c7-995d-46db-86ce-d823bc2b4687</semantic:incoming>
-      <semantic:incoming>_698b593f-18eb-42ea-b8cd-bcd51e1514cc</semantic:incoming>
-      <semantic:outgoing>_d4ce87c6-1373-45d6-a3b4-fbb2a04ee2e5</semantic:outgoing>
-    </semantic:exclusiveGateway>
-    <semantic:endEvent id="_258f51eb-b764-4a71-b681-3a01cca14143" name="End Event">
-      <semantic:incoming>_a3d40a56-9b7f-417e-911e-d39e7f18b90c</semantic:incoming>
-      <semantic:incoming>_d4ce87c6-1373-45d6-a3b4-fbb2a04ee2e5</semantic:incoming>
-    </semantic:endEvent>
   </semantic:process>
   <bpmndi:BPMNDiagram name="A.2.0" documentation="" resolution="96.00000267028808" id="Trisotech_Visio-_6">
     <bpmndi:BPMNPlane bpmnElement="WFP-6-">

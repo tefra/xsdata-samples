@@ -15,6 +15,14 @@
       <model:inputSet id="_cVHRcDOCEeSknpIVFCxNIQ"/>
       <model:outputSet id="_cVH4gDOCEeSknpIVFCxNIQ"/>
     </model:ioSpecification>
+    <model:startEvent id="_To9ZojOCEeSknpIVFCxNIQ" name="Start Event">
+      <model:extensionElements>
+        <w4graph:graphStyle>
+          <w4graph:basic background="109,183,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </model:extensionElements>
+      <model:outgoing>_To9Z5DOCEeSknpIVFCxNIQ</model:outgoing>
+    </model:startEvent>
     <model:task id="_To9ZpzOCEeSknpIVFCxNIQ" name="Task 1">
       <model:extensionElements>
         <w4graph:graphStyle>
@@ -24,6 +32,15 @@
       <model:incoming>_To9Z5DOCEeSknpIVFCxNIQ</model:incoming>
       <model:outgoing>_To9Z5zOCEeSknpIVFCxNIQ</model:outgoing>
     </model:task>
+    <model:endEvent id="_To9ZsTOCEeSknpIVFCxNIQ" name="End Event">
+      <model:extensionElements>
+        <w4graph:graphStyle>
+          <w4graph:basic background="190,0,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </model:extensionElements>
+      <model:incoming>_To9Z7TOCEeSknpIVFCxNIQ</model:incoming>
+      <model:incoming>_To9Z9jOCEeSknpIVFCxNIQ</model:incoming>
+    </model:endEvent>
     <model:task id="_To9ZtjOCEeSknpIVFCxNIQ" name="Task 2" default="Bpmn_SequenceFlow_edepQQbbEealeL5I4Yl3Dw">
       <model:extensionElements>
         <w4graph:graphStyle>
@@ -45,6 +62,17 @@
       <model:incoming>Bpmn_SequenceFlow_f9nmUQbbEealeL5I4Yl3Dw</model:incoming>
       <model:outgoing>_To9Z8DOCEeSknpIVFCxNIQ</model:outgoing>
     </model:task>
+    <model:exclusiveGateway id="_To9ZyjOCEeSknpIVFCxNIQ" name="Gateway&#13;&#10;(Split Flow)" default="_To9Z6jOCEeSknpIVFCxNIQ">
+      <model:extensionElements>
+        <w4graph:graphStyle>
+          <w4graph:basic background="185,139,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+        </w4graph:graphStyle>
+      </model:extensionElements>
+      <model:incoming>_To9Z5zOCEeSknpIVFCxNIQ</model:incoming>
+      <model:outgoing>_To9Z6jOCEeSknpIVFCxNIQ</model:outgoing>
+      <model:outgoing>_To9Z-TOCEeSknpIVFCxNIQ</model:outgoing>
+      <model:outgoing>_To9Z_DOCEeSknpIVFCxNIQ</model:outgoing>
+    </model:exclusiveGateway>
     <model:task id="_To9ZzzOCEeSknpIVFCxNIQ" name="Task 4" default="Bpmn_SequenceFlow_f9nmUQbbEealeL5I4Yl3Dw">
       <model:extensionElements>
         <w4graph:graphStyle>
@@ -55,14 +83,16 @@
       <model:outgoing>_To9Z8zOCEeSknpIVFCxNIQ</model:outgoing>
       <model:outgoing>Bpmn_SequenceFlow_f9nmUQbbEealeL5I4Yl3Dw</model:outgoing>
     </model:task>
-    <model:startEvent id="_To9ZojOCEeSknpIVFCxNIQ" name="Start Event">
+    <model:exclusiveGateway id="_To9Z2TOCEeSknpIVFCxNIQ" name="Gateway&#10;(Merge Flows)">
       <model:extensionElements>
         <w4graph:graphStyle>
-          <w4graph:basic background="109,183,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
+          <w4graph:basic background="185,139,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
         </w4graph:graphStyle>
       </model:extensionElements>
-      <model:outgoing>_To9Z5DOCEeSknpIVFCxNIQ</model:outgoing>
-    </model:startEvent>
+      <model:incoming>_To9Z8DOCEeSknpIVFCxNIQ</model:incoming>
+      <model:incoming>_To9Z8zOCEeSknpIVFCxNIQ</model:incoming>
+      <model:outgoing>_To9Z9jOCEeSknpIVFCxNIQ</model:outgoing>
+    </model:exclusiveGateway>
     <model:sequenceFlow id="_To9Z5DOCEeSknpIVFCxNIQ" name="" sourceRef="_To9ZojOCEeSknpIVFCxNIQ" targetRef="_To9ZpzOCEeSknpIVFCxNIQ">
       <model:extensionElements>
         <w4graph:graphStyle>
@@ -156,36 +186,6 @@
         </w4graph:graphStyle>
       </model:extensionElements>
     </model:sequenceFlow>
-    <model:exclusiveGateway id="_To9ZyjOCEeSknpIVFCxNIQ" name="Gateway&#13;&#10;(Split Flow)" default="_To9Z6jOCEeSknpIVFCxNIQ">
-      <model:extensionElements>
-        <w4graph:graphStyle>
-          <w4graph:basic background="185,139,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
-        </w4graph:graphStyle>
-      </model:extensionElements>
-      <model:incoming>_To9Z5zOCEeSknpIVFCxNIQ</model:incoming>
-      <model:outgoing>_To9Z6jOCEeSknpIVFCxNIQ</model:outgoing>
-      <model:outgoing>_To9Z-TOCEeSknpIVFCxNIQ</model:outgoing>
-      <model:outgoing>_To9Z_DOCEeSknpIVFCxNIQ</model:outgoing>
-    </model:exclusiveGateway>
-    <model:exclusiveGateway id="_To9Z2TOCEeSknpIVFCxNIQ" name="Gateway&#10;(Merge Flows)">
-      <model:extensionElements>
-        <w4graph:graphStyle>
-          <w4graph:basic background="185,139,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
-        </w4graph:graphStyle>
-      </model:extensionElements>
-      <model:incoming>_To9Z8DOCEeSknpIVFCxNIQ</model:incoming>
-      <model:incoming>_To9Z8zOCEeSknpIVFCxNIQ</model:incoming>
-      <model:outgoing>_To9Z9jOCEeSknpIVFCxNIQ</model:outgoing>
-    </model:exclusiveGateway>
-    <model:endEvent id="_To9ZsTOCEeSknpIVFCxNIQ" name="End Event">
-      <model:extensionElements>
-        <w4graph:graphStyle>
-          <w4graph:basic background="190,0,0" foreground="0,0,0" autoResize="false" borderColor="100,100,100" collapsed="false"/>
-        </w4graph:graphStyle>
-      </model:extensionElements>
-      <model:incoming>_To9Z7TOCEeSknpIVFCxNIQ</model:incoming>
-      <model:incoming>_To9Z9jOCEeSknpIVFCxNIQ</model:incoming>
-    </model:endEvent>
   </model:process>
   <di:BPMNDiagram name="A.2.1" id="Bpmndi_BPMNDiagram_--TXwH2BEeWQ6qGdY3x14w">
     <di:BPMNPlane id="plane__To9ZoDOCEeSknpIVFCxNIQ" bpmnElement="_To9ZoTOCEeSknpIVFCxNIQ">

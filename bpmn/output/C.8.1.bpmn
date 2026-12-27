@@ -1,6 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <semantic:definitions xmlns:semantic="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:dmn="http://www.omg.org/spec/DMN/20180521/MODEL/" xmlns:dmn12="http://www.omg.org/spec/DMN/20180521/MODEL/" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" xmlns:trisobpmn="http://www.trisotech.com/2014/triso/bpmn" xmlns:triso="http://www.trisotech.com/2015/triso/modeling" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:openapi="https://openapis.org/omg/extension/1.0" xmlns:boxedext="https://www.trisotech.com/spec/DMN/20191111/EXT/" xmlns:rss="http://purl.org/rss/2.0/" xmlns:bpsim="http://www.bpsim.org/schemas/1.0" xmlns:trisofeed="http://trisotech.com/feed" xmlns:drools="http://www.jboss.org/drools" xmlns:feel="https://www.omg.org/spec/DMN/20191111/FEEL/" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" xmlns:include1="http://www.trisotech.com/definitions/_195db244-42dd-4beb-ac9e-cc8a9b2b8643" xmlns:kp="http://knowprocess.com/bpmn" xmlns:ns1="https://www.omg.org/spec/DMN/20191111/MODEL/" xmlns:zeebe="http://camunda.org/schema/zeebe/1.0" xmlns="http://www.trisotech.com/definitions/_d4aecb6e-8641-4d7a-af45-dcfae1d639ea" id="_d4aecb6e-8641-4d7a-af45-dcfae1d639ea" name="Vacation Request" targetNamespace="http://www.trisotech.com/definitions/_d4aecb6e-8641-4d7a-af45-dcfae1d639ea" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/" typeLanguage="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" exporter="Workflow Modeler" exporterVersion="8.0.0" xml:lang="en" triso:translationLanguages="" trisobpmn:logoChoice="Default">
   <semantic:import namespace="http://www.trisotech.com/definitions/_195db244-42dd-4beb-ac9e-cc8a9b2b8643" location="Vacation Approval.dmn" importType="https://www.omg.org/spec/DMN/20191111/MODEL/"/>
+  <semantic:itemDefinition id="_triso-default-bpmnItemDefinition-string_id" triso:readOnly="false" triso:basicType="true" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="triso_string" structureRef="feel:string"/>
+  <semantic:itemDefinition id="_24ce0503-1c7a-41eb-bbfd-28f533e0268f" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition Number" structureRef="feel:number"/>
+  <semantic:itemDefinition id="_7d2aae2a-a2b3-4927-8865-154dcb88e7f1" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition Date" structureRef="feel:date"/>
+  <semantic:itemDefinition id="_e9f96a27-1ff4-4bc0-a846-9c244d08cae7" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" structureRef="feel:number"/>
+  <semantic:itemDefinition id="_bb207a19-f088-40e0-8f0a-f151c8002cf5" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" structureRef="feel:string"/>
+  <semantic:itemDefinition id="_356dbbe9-8dcf-436a-a5c9-26d618dd4b5a" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" structureRef="feel:string"/>
+  <semantic:itemDefinition id="_ae0f56cf-0cb4-43ec-8c77-16d0ba7b9642" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" structureRef="feel:string"/>
+  <semantic:itemDefinition id="_6a883e1e-df2f-42e3-bc04-d122469b52a3" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" structureRef="feel:string"/>
+  <semantic:itemDefinition id="_f6564795-5df9-4a0d-941e-72b937fcb877" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" structureRef="feel:number"/>
+  <semantic:itemDefinition id="_bbda4f78-e54c-434c-929c-81fbf14af93d" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" structureRef="feel:string"/>
+  <semantic:itemDefinition id="_68f999b9-915a-40d9-b3b0-78fd2b0d6b39" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition simon.1.simon.vacation" structureRef="simon.1.simon.vacation"/>
+  <semantic:itemDefinition id="_55a74c87-4810-4c82-a5c1-83cbfaf0d016" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition simon.1.simon.cvacation" structureRef="simon.1.simon.cvacation"/>
+  <semantic:itemDefinition id="_9f8358c3-1ac6-47cf-a768-6e90d4b81e7f" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition simon.1.simon.input_vacation" structureRef="simon.1.simon.input_vacation"/>
+  <semantic:itemDefinition id="_35aa1a98-77be-4b78-a590-ba5bafe10a58" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition ApprovalStatus" structureRef="ApprovalStatus"/>
+  <semantic:itemDefinition id="_52182389-d104-457d-b152-d312b38991f3" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition Vacation_Approval" structureRef="Vacation_Approval"/>
+  <semantic:itemDefinition id="_8a28ca0b-0650-47a2-a1d1-a1c1b72a0997" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition tEmployeeInformation" structureRef="tEmployeeInformation"/>
+  <semantic:error id="_bb1e92be-5879-4fbe-8efb-4f0c6ea64187" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" name="Not Found" errorCode="404"/>
+  <semantic:message id="_b4e85145-0a59-4799-bd6c-18a5cc2b041a" triso:allowProvidedAuth="false" triso:allowUrlOverride="false">
+    <semantic:extensionElements>
+      <openapi:parameter name="ToEmail" itemRef="_6a883e1e-df2f-42e3-bc04-d122469b52a3" in="body" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_ae68194f-c21d-4227-82e2-3196c4a9d54e"/>
+      <openapi:parameter name="FromEmail" itemRef="_ae0f56cf-0cb4-43ec-8c77-16d0ba7b9642" in="body" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_d6361b84-796a-48f8-a056-9af3983fe14d"/>
+      <openapi:parameter name="Subject" itemRef="_356dbbe9-8dcf-436a-a5c9-26d618dd4b5a" in="body" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_7ea780be-73b4-4f90-8d24-47aeb544faa0"/>
+      <openapi:parameter name="Body" itemRef="_bb207a19-f088-40e0-8f0a-f151c8002cf5" in="body" style="application/json" required="false" explode="false" useRichTextEditor="true" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_7e40320f-8779-4f5e-a519-06a7c640535d"/>
+    </semantic:extensionElements>
+  </semantic:message>
+  <semantic:message id="_322ee005-6121-4712-ba90-909f359b9b5b" openapi:produces="application/json" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" name="vacation" itemRef="_68f999b9-915a-40d9-b3b0-78fd2b0d6b39">
+    <semantic:extensionElements/>
+  </semantic:message>
+  <semantic:message id="_712b7cfb-332e-4df5-87ac-f5a44560c009" openapi:consumes="application/json" triso:allowProvidedAuth="false" triso:allowUrlOverride="false">
+    <semantic:extensionElements>
+      <openapi:parameter name="employeeId" itemRef="_24ce0503-1c7a-41eb-bbfd-28f533e0268f" in="path" style="application/json" required="true" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_cbf17f0a-63bb-44bc-a4a7-ce1ffc1d8d8d"/>
+    </semantic:extensionElements>
+  </semantic:message>
+  <semantic:message id="_fc36570a-8e3d-4802-8a9a-09263799c850" openapi:consumes="application/json" triso:allowProvidedAuth="false" triso:allowUrlOverride="false">
+    <semantic:extensionElements>
+      <openapi:parameter name="$filter" itemRef="_triso-default-bpmnItemDefinition-string_id" in="query" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_4e2fd2cf-c77d-465d-95bc-085256a00455"/>
+      <openapi:parameter name="$orderby" itemRef="_triso-default-bpmnItemDefinition-string_id" in="query" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_c464dfd6-aab7-4e6d-b2df-d3f9137b35fc"/>
+      <openapi:parameter name="$top" itemRef="_triso-default-bpmnItemDefinition-string_id" in="query" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_23d00b9b-466b-4fd8-85da-50e4b3c76bc5"/>
+      <openapi:parameter name="$skip" itemRef="_triso-default-bpmnItemDefinition-string_id" in="query" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_375a1990-a1f6-43ed-b482-e01d155e39be"/>
+      <openapi:parameter name="$count" itemRef="_triso-default-bpmnItemDefinition-string_id" in="query" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_623f3ce4-8566-42c8-93dd-32492d0efee1"/>
+      <openapi:parameter name="$select" itemRef="_triso-default-bpmnItemDefinition-string_id" in="query" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_5c3d8f6b-88c8-475b-8222-c50772b0afac"/>
+      <openapi:parameter name="$search" itemRef="_triso-default-bpmnItemDefinition-string_id" in="query" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_7681ec71-0fcd-4368-9689-4ada7d28be95"/>
+    </semantic:extensionElements>
+  </semantic:message>
+  <semantic:message id="_70e2fb1b-c19f-4c53-810c-46aaba76b4dc" openapi:produces="application/json" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" name="vacation" itemRef="_55a74c87-4810-4c82-a5c1-83cbfaf0d016">
+    <semantic:extensionElements/>
+  </semantic:message>
+  <semantic:message id="_42a34a80-8aa4-445c-820e-974f9b759a82" openapi:produces="application/json" openapi:in="header" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" name="OData-EntityId" itemRef="_triso-default-bpmnItemDefinition-string_id">
+    <semantic:extensionElements/>
+  </semantic:message>
+  <semantic:message id="_9f3c81a6-53b8-4809-b771-badf80c3777c" openapi:consumes="application/json" triso:allowProvidedAuth="false" triso:allowUrlOverride="false">
+    <semantic:extensionElements>
+      <openapi:parameter name="vacation" itemRef="_68f999b9-915a-40d9-b3b0-78fd2b0d6b39" in="body" style="application/json" required="true" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_f409c8e1-749a-400b-81af-df693f653ffa"/>
+      <openapi:parameter name="Prefer" itemRef="_triso-default-bpmnItemDefinition-string_id" in="header" defaultValue="return=minimal" style="application/json" required="true" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_0eff7f88-ea79-42a4-a5b3-c11036e413be"/>
+    </semantic:extensionElements>
+  </semantic:message>
+  <semantic:message id="_48402d3f-cbaf-4d40-aaa7-c7a4424f26f7" openapi:consumes="application/json" triso:allowProvidedAuth="false" triso:allowUrlOverride="false">
+    <semantic:extensionElements>
+      <openapi:parameter name="employeeId" itemRef="_24ce0503-1c7a-41eb-bbfd-28f533e0268f" in="path" style="application/json" required="true" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_429a9bc0-a05a-45c7-8217-8675b8806b69"/>
+      <openapi:parameter name="vacation" itemRef="_9f8358c3-1ac6-47cf-a768-6e90d4b81e7f" in="body" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_523fbd6a-2708-4b6a-8d75-8196e38773f2"/>
+    </semantic:extensionElements>
+  </semantic:message>
+  <semantic:message id="_298108a4-f565-4023-b8a8-20b0d0b4345a" openapi:consumes="application/json" triso:allowProvidedAuth="false" triso:allowUrlOverride="false">
+    <semantic:extensionElements>
+      <openapi:parameter name="employeeId" itemRef="_24ce0503-1c7a-41eb-bbfd-28f533e0268f" in="path" style="application/json" required="true" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_d3fd24ba-3943-4f3f-bcf6-a407c3cc02d4"/>
+    </semantic:extensionElements>
+  </semantic:message>
+  <semantic:interface id="_7df3e21f-23aa-455b-9851-de1fa89499c4" openapi:server="des://internal" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" name="Email System">
+    <semantic:operation id="_83f1c680-7e06-4a9a-9206-396ed8155a71" openapi:method="POST" triso:operation="true" openapi:path="/Do Nothing" name="Send Email (mock)">
+      <semantic:inMessageRef>_b4e85145-0a59-4799-bd6c-18a5cc2b041a</semantic:inMessageRef>
+      <semantic:outMessageRef>triso:unspecified</semantic:outMessageRef>
+    </semantic:operation>
+  </semantic:interface>
+  <semantic:interface id="_54b7cd6d-1e34-450f-8b7a-10567bdda33e" openapi:version="1.0" openapi:server="https://odata.triso.tech/simon/simon" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" name="HR System">
+    <semantic:extensionElements>
+      <openapi:securityScheme scheme="basic" type="http"/>
+    </semantic:extensionElements>
+    <semantic:operation id="_cedf6a3e-14a4-4a3e-9050-3bcdcaf5e5d4" openapi:method="GET" triso:operation="true" openapi:path="/vacation({employeeId})" name="Get vacation">
+      <semantic:inMessageRef>_712b7cfb-332e-4df5-87ac-f5a44560c009</semantic:inMessageRef>
+      <semantic:outMessageRef>_322ee005-6121-4712-ba90-909f359b9b5b</semantic:outMessageRef>
+    </semantic:operation>
+    <semantic:operation id="_dd434d56-40a4-4d63-8a22-58d8e5a5edc7" openapi:method="GET" triso:operation="true" openapi:path="/vacation" name="Find vacation">
+      <semantic:inMessageRef>_fc36570a-8e3d-4802-8a9a-09263799c850</semantic:inMessageRef>
+      <semantic:outMessageRef>_70e2fb1b-c19f-4c53-810c-46aaba76b4dc</semantic:outMessageRef>
+    </semantic:operation>
+    <semantic:operation id="_7a131a93-ab43-4078-98ba-49f6aa077cdd" openapi:method="POST" triso:operation="true" openapi:path="/vacation" name="Create vacation">
+      <semantic:inMessageRef>_9f3c81a6-53b8-4809-b771-badf80c3777c</semantic:inMessageRef>
+      <semantic:outMessageRef>_42a34a80-8aa4-445c-820e-974f9b759a82</semantic:outMessageRef>
+    </semantic:operation>
+    <semantic:operation id="_a0e96e19-a01f-4dde-b613-0b774e8d350b" openapi:method="PATCH" triso:operation="true" openapi:path="/vacation({employeeId})" name="Update vacation">
+      <semantic:inMessageRef>_48402d3f-cbaf-4d40-aaa7-c7a4424f26f7</semantic:inMessageRef>
+      <semantic:outMessageRef>triso:unspecified</semantic:outMessageRef>
+    </semantic:operation>
+    <semantic:operation id="_04bf649c-423c-4312-b813-cf585ce5a82f" openapi:method="DELETE" triso:operation="true" openapi:path="/vacation({employeeId})" name="Delete vacation">
+      <semantic:inMessageRef>_298108a4-f565-4023-b8a8-20b0d0b4345a</semantic:inMessageRef>
+      <semantic:outMessageRef>triso:unspecified</semantic:outMessageRef>
+    </semantic:operation>
+  </semantic:interface>
+  <semantic:collaboration id="Collaboration_1rz14um">
+    <semantic:participant id="Participant_04dpvds" triso:readOnly="false" name="Vacation Request" processRef="VacationRequestProcess">
+      <semantic:extensionElements>
+        <ns25:Assignee xmlns:ns25="http://www.boc-group.com">group(owner)</ns25:Assignee>
+      </semantic:extensionElements>
+    </semantic:participant>
+  </semantic:collaboration>
   <semantic:process id="VacationRequestProcess" triso:readOnly="false" triso:collectEnds="true" name="Vacation Request" isExecutable="true">
     <semantic:documentation>Vacation Request - BPMN MIWG demo for 2022</semantic:documentation>
     <semantic:extensionElements>
@@ -83,84 +188,6 @@
         <semantic:dataOutputRefs>_dac8ee76-f637-4fd9-8357-6a87fd11ef41</semantic:dataOutputRefs>
       </semantic:outputSet>
     </semantic:ioSpecification>
-    <semantic:userTask id="_79523269-7444-4b01-90e9-e23957a9d020" triso:readOnly="false" kp:formKey="ApproveVacation" name="Manually Approve Vacation">
-      <semantic:extensionElements>
-        <ns25:Tasks xmlns:ns25="http://www.boc-group.com">
-          <ns25:Task>
-            <ns25:TaskName>Manually Approve Vacation</ns25:TaskName>
-            <ns25:Description>The automatic approval resulted in "Manual Validation Required". Please check the Vacation Request and approve or decline it.</ns25:Description>
-          </ns25:Task>
-        </ns25:Tasks>
-        <zeebe:formDefinition formKey="camunda-forms:bpmn:userTaskForm_1m306cp"/>
-        <triso:dataInputBindings>
-          <ns1:context>
-            <ns1:contextEntry>
-              <ns1:variable id="_80f3ba96-6a21-420e-b5bb-34d064642248" name="Employee" triso:dataInputRef="_5b7fefeb-4c68-4d6a-98ed-530da72165e6" typeRef="feel:string"/>
-              <ns1:literalExpression id="_5fa2ca94-3ea5-4d10-8f34-d827ca8253c3" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
-                <ns1:text>Current Vacation Status.name</ns1:text>
-              </ns1:literalExpression>
-            </ns1:contextEntry>
-            <ns1:contextEntry>
-              <ns1:variable id="_4173880b-a3ae-41e9-8831-df027a1e4093" name="From" triso:dataInputRef="_40d4e009-34a4-401c-a8f7-acb2c6477e46" typeRef="feel:date"/>
-              <ns1:literalExpression id="_9bed9309-d5e1-4588-b386-0f3ce2f9f1ce" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
-                <ns1:text>From</ns1:text>
-              </ns1:literalExpression>
-            </ns1:contextEntry>
-            <ns1:contextEntry>
-              <ns1:variable id="_34a84a8c-f812-4aff-8185-b88eefe88662" name="Remaining Vacation Days" triso:dataInputRef="_f27bddd0-01a1-4ce9-a36c-f25f0d3085be" typeRef="feel:number"/>
-              <ns1:literalExpression id="_5cba8054-9875-411e-b79f-5e6b8d6a45a6" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
-                <ns1:text>Current Vacation Status.days</ns1:text>
-              </ns1:literalExpression>
-            </ns1:contextEntry>
-            <ns1:contextEntry>
-              <ns1:variable id="_34ae3a88-6c59-4568-ab46-424acf554173" name="To" triso:dataInputRef="_4573edc3-bdd5-4971-af84-5b4e1a5f9fd4" typeRef="feel:date"/>
-              <ns1:literalExpression id="_e45d95b2-30b9-481d-af9e-efd1cbc66140" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
-                <ns1:text>To</ns1:text>
-              </ns1:literalExpression>
-            </ns1:contextEntry>
-          </ns1:context>
-        </triso:dataInputBindings>
-      </semantic:extensionElements>
-      <semantic:incoming>_0a1c4f20-509f-4aeb-baf9-acc762f4fdf9</semantic:incoming>
-      <semantic:outgoing>_3c50d7bb-5ecc-4d34-82a9-a5fa41d9c018</semantic:outgoing>
-      <semantic:ioSpecification>
-        <semantic:dataInput id="_5b7fefeb-4c68-4d6a-98ed-530da72165e6" triso:readOnly="false" triso:hidden="false" name="Employee" itemSubjectRef="_triso-default-bpmnItemDefinition-string_id"/>
-        <semantic:dataInput id="_40d4e009-34a4-401c-a8f7-acb2c6477e46" triso:readOnly="false" triso:hidden="false" name="From" itemSubjectRef="_7d2aae2a-a2b3-4927-8865-154dcb88e7f1"/>
-        <semantic:dataInput id="_4573edc3-bdd5-4971-af84-5b4e1a5f9fd4" triso:readOnly="false" name="To" itemSubjectRef="_7d2aae2a-a2b3-4927-8865-154dcb88e7f1"/>
-        <semantic:dataInput id="_f27bddd0-01a1-4ce9-a36c-f25f0d3085be" triso:readOnly="false" triso:hidden="false" name="Remaining Vacation Days" itemSubjectRef="_24ce0503-1c7a-41eb-bbfd-28f533e0268f"/>
-        <semantic:dataOutput id="_415c6b4c-7a19-4205-a306-01266576041b" triso:readOnly="false" triso:hidden="false" name="Vacation Approval" itemSubjectRef="_35aa1a98-77be-4b78-a590-ba5bafe10a58"/>
-        <semantic:inputSet id="_4fd72db9-08e5-4aaf-8b1a-31b4f7e038ff">
-          <semantic:dataInputRefs>_5b7fefeb-4c68-4d6a-98ed-530da72165e6</semantic:dataInputRefs>
-          <semantic:dataInputRefs>_40d4e009-34a4-401c-a8f7-acb2c6477e46</semantic:dataInputRefs>
-          <semantic:dataInputRefs>_4573edc3-bdd5-4971-af84-5b4e1a5f9fd4</semantic:dataInputRefs>
-          <semantic:dataInputRefs>_f27bddd0-01a1-4ce9-a36c-f25f0d3085be</semantic:dataInputRefs>
-        </semantic:inputSet>
-        <semantic:outputSet id="_5537a8b8-9dbe-47e1-8373-1ccff5bd2004">
-          <semantic:dataOutputRefs>_415c6b4c-7a19-4205-a306-01266576041b</semantic:dataOutputRefs>
-        </semantic:outputSet>
-      </semantic:ioSpecification>
-      <semantic:dataInputAssociation id="_06dd6266-3084-46f1-b5fd-11ae71afdc68">
-        <semantic:sourceRef>_775c93ab-82e5-4a62-97f0-d305eda76c92</semantic:sourceRef>
-        <semantic:targetRef>_5b7fefeb-4c68-4d6a-98ed-530da72165e6</semantic:targetRef>
-      </semantic:dataInputAssociation>
-      <semantic:dataInputAssociation id="_760f223b-9115-45c9-a8d3-2088688398b0">
-        <semantic:sourceRef>_2bed4da9-f468-4fe0-a37c-ae5d4c17e323</semantic:sourceRef>
-        <semantic:targetRef>_40d4e009-34a4-401c-a8f7-acb2c6477e46</semantic:targetRef>
-      </semantic:dataInputAssociation>
-      <semantic:dataInputAssociation id="_1e8d5b09-9085-4230-ba1d-06d53b91e0ca">
-        <semantic:sourceRef>_103fd816-b422-420d-aec9-c28b54f620db</semantic:sourceRef>
-        <semantic:targetRef>_4573edc3-bdd5-4971-af84-5b4e1a5f9fd4</semantic:targetRef>
-      </semantic:dataInputAssociation>
-      <semantic:dataOutputAssociation id="_166012b2-dc8c-4b7c-b383-d8720d9433df">
-        <semantic:sourceRef>_415c6b4c-7a19-4205-a306-01266576041b</semantic:sourceRef>
-        <semantic:targetRef>_c2d108b2-e6c0-47e6-a3cb-aa5321bcaeaf</semantic:targetRef>
-      </semantic:dataOutputAssociation>
-      <semantic:potentialOwner id="_b7c60f92-2ce6-4b15-8237-3558a761c2f2">
-        <semantic:resourceAssignmentExpression id="_ac0fe901-da4a-4b3b-93e4-49df342fec22">
-          <semantic:formalExpression>manager</semantic:formalExpression>
-        </semantic:resourceAssignmentExpression>
-      </semantic:potentialOwner>
-    </semantic:userTask>
     <semantic:startEvent id="_b1625a52-aaf0-4694-86cb-7af891212ac6" triso:readOnly="false" kp:formKey="VacationRequest" kp:initiator="initiator" name="Vacation Request Received">
       <semantic:extensionElements>
         <ns25:Description xmlns:ns25="http://www.boc-group.com">This is a demonstration scenario for automation and shows how vacation request could be handled using business rules.</ns25:Description>
@@ -273,150 +300,111 @@
                 </semantic:transformation>
       </semantic:dataOutputAssociation>
     </semantic:serviceTask>
-    <semantic:serviceTask id="_4b72053b-8ebb-4ae6-99c6-7c93cf1c1d1b" triso:readOnly="false" name="Update Remaining Vacation" implementation="kp:http" operationRef="_a0e96e19-a01f-4dde-b613-0b774e8d350b">
+    <semantic:businessRuleTask id="_1a818a94-ba6f-413b-a7e8-6f8fd2a11e32" triso:readOnly="false" triso:linkedTermsId="" name="Vacation Approval" implementation="kp:dmn">
       <semantic:extensionElements>
-        <zeebe:taskDefinition type="update"/>
-        <kp:field name="requestMethod" stringValue="POST"/>
-        <kp:field expression="https://crm.knowprocess.com/miwg/contacts/${employeeBadgeNumber}/customFields" name="requestUrl" stringValue="https://crm.knowprocess.com/miwg/contacts//customFields"/>
-        <kp:field name="requestHeaders" stringValue="Content-Type:application/json"/>
-        <kp:field expression="{&quot;customFields&quot;:{&quot;vacationDays&quot;:${vacationDays}}}" name="requestBody"/>
-        <kp:field name="resultVariablePrefix" stringValue="upVacation1"/>
-        <kp:field name="saveRequestVariables" stringValue="false"/>
-        <kp:field name="saveResponseParameters" stringValue="true"/>
+        <triso:copyOfLink graphType="http://www.trisotech.com/graph/1.0/decision/element#DecisionService" graphURI="http://trisotech.com/graph/1.0/graph#2b0268c3-2180-4975-809c-c4e520a3ed03" id="_7b6ee8ba-d848-49c0-ba70-78466893287e" itemName="Vacation Approval" mimeType="application/vnd.triso-dmn+json" modelName="Vacation Approval" modelType="http://www.trisotech.com/graph/1.0/element#DMNModel" modelURI="http://www.trisotech.com/definitions/_195db244-42dd-4beb-ac9e-cc8a9b2b8643" uri="http://www.trisotech.com/definitions/_195db244-42dd-4beb-ac9e-cc8a9b2b8643#_d394e1e3-3bf5-4adc-880e-8ed9d46c2160"/>
+        <zeebe:taskDefinition type="DMN"/>
+        <zeebe:taskHeaders>
+          <zeebe:header key="decisionRef" value="_9ba1b7b0-c84d-484f-9203-3792edc6dcbd"/>
+        </zeebe:taskHeaders>
+        <zeebe:ioMapping>
+          <zeebe:output source="= Vacation Approval Status.Approval" target="Vacation Approval"/>
+          <zeebe:output source="= Vacation Approval Status.Reason" target="Reason"/>
+        </zeebe:ioMapping>
+        <kp:field name="decisionTableReferenceKey" stringValue="decision1"/>
+        <kp:field name="decisionTaskThrowErrorOnNoHits" stringValue="false"/>
         <triso:dataInputBindings>
           <ns1:context>
             <ns1:contextEntry>
-              <ns1:variable id="_0fa68c24-33f6-45b9-b390-8cf6146ee754" name="employeeId" triso:dataInputRef="_4b72053b-8ebb-4ae6-99c6-7c93cf1c1d1b_429a9bc0-a05a-45c7-8217-8675b8806b69_in" typeRef="feel:number"/>
-              <ns1:literalExpression id="_340d3c88-f7b8-498c-965c-87b5f647fe77" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
-                <ns1:text>Employee Badge Number</ns1:text>
+              <ns1:variable id="_f16c2f9e-fbd3-45fd-98b5-2e10da45df92" name="Days Remaining" triso:dataInputRef="_c86de5bd-bc4a-49e1-ad80-ae681712f235" typeRef="feel:number"/>
+              <ns1:literalExpression id="_05705b35-6dc5-4b54-b3a8-469dffc3700f" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
+                <ns1:text>Current Vacation Status.days</ns1:text>
               </ns1:literalExpression>
             </ns1:contextEntry>
             <ns1:contextEntry>
-              <ns1:variable id="_016f47b2-9713-4631-98ca-9c167be47c67" name="vacation" triso:dataInputRef="_4b72053b-8ebb-4ae6-99c6-7c93cf1c1d1b_523fbd6a-2708-4b6a-8d75-8196e38773f2_in" typeRef="simon.1.simon.input_vacation"/>
-              <ns1:context id="_122f4d07-2608-4904-97d3-0e171d492697">
-                <ns1:contextEntry>
-                  <ns1:variable id="_4c86f578-029a-4c00-b34e-d6cf0dc2a6d9" name="days" typeRef="feel:number"/>
-                  <ns1:literalExpression id="_fddc8686-9e10-4c11-9813-da3feaa49de0" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/" triso:unparsed="true">
-                    <ns1:text>Current Vacation Status.days - ((To -From).days)</ns1:text>
-                  </ns1:literalExpression>
-                </ns1:contextEntry>
-              </ns1:context>
+              <ns1:variable id="_6273c7e0-1782-4ce2-9bad-0530fa4dd593" name="From" triso:dataInputRef="_06570edb-e883-409d-a645-4392e91f5cdd" typeRef="feel:date"/>
+              <ns1:literalExpression id="_99b9ba0e-bb33-438e-991c-8e2e5455eb6f" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
+                <ns1:text>From</ns1:text>
+              </ns1:literalExpression>
+            </ns1:contextEntry>
+            <ns1:contextEntry>
+              <ns1:variable id="_b678272b-b5c4-481a-86ab-6204c72089ac" name="To" triso:dataInputRef="_efb47006-64e5-42cd-beb2-af36354e3875" typeRef="feel:date"/>
+              <ns1:literalExpression id="_8868e304-cbc4-48ae-b8a9-85ff9ece2773" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
+                <ns1:text>To</ns1:text>
+              </ns1:literalExpression>
             </ns1:contextEntry>
           </ns1:context>
         </triso:dataInputBindings>
       </semantic:extensionElements>
-      <semantic:incoming>_188d38f6-b73d-4c62-964b-affc6fe040c1</semantic:incoming>
-      <semantic:outgoing>_68ef27a7-011e-4ec0-ad45-41f52093de68</semantic:outgoing>
+      <semantic:incoming>_d79c991e-446c-47d1-ac9d-9d0113e35b93</semantic:incoming>
+      <semantic:outgoing>_ac1d82df-9bf6-404b-be70-b052e311f8b7</semantic:outgoing>
       <semantic:ioSpecification>
-        <semantic:dataInput id="_803ff266-47ce-45ea-b3e6-019916eddc71" triso:readOnly="false" name="Fixed input" itemSubjectRef="_24ce0503-1c7a-41eb-bbfd-28f533e0268f"/>
-        <semantic:dataOutput id="_3eb8a29c-a29f-4cf5-bab6-95b374f1b183" triso:readOnly="false" triso:hidden="false" name="Fixed output"/>
-        <semantic:inputSet id="_a129c4a1-10ff-4835-b36f-392feb105ebc">
-          <semantic:dataInputRefs>_803ff266-47ce-45ea-b3e6-019916eddc71</semantic:dataInputRefs>
+        <semantic:dataInput id="_c86de5bd-bc4a-49e1-ad80-ae681712f235" triso:readOnly="false" triso:hidden="false" name="Days Remaining" itemSubjectRef="_24ce0503-1c7a-41eb-bbfd-28f533e0268f"/>
+        <semantic:dataInput id="_06570edb-e883-409d-a645-4392e91f5cdd" triso:readOnly="false" triso:hidden="false" name="From" itemSubjectRef="_7d2aae2a-a2b3-4927-8865-154dcb88e7f1"/>
+        <semantic:dataInput id="_efb47006-64e5-42cd-beb2-af36354e3875" triso:readOnly="false" triso:hidden="false" name="To" itemSubjectRef="_7d2aae2a-a2b3-4927-8865-154dcb88e7f1"/>
+        <semantic:dataInput id="DI_Property_1jfswd4" triso:readOnly="false" name="__targetRef_placeholder"/>
+        <semantic:dataOutput id="_60979891-0a46-4a66-9043-492cd159a227" triso:readOnly="false" triso:hidden="false" name="Vacation Approval Status" itemSubjectRef="_52182389-d104-457d-b152-d312b38991f3"/>
+        <semantic:dataOutput id="DO_Property_1jfswd4" triso:readOnly="false" triso:hidden="false" name="__targetRef_placeholder"/>
+        <semantic:inputSet id="_b7c4db9c-d212-4893-b468-e4c275f868bb">
+          <semantic:dataInputRefs>_c86de5bd-bc4a-49e1-ad80-ae681712f235</semantic:dataInputRefs>
+          <semantic:dataInputRefs>_06570edb-e883-409d-a645-4392e91f5cdd</semantic:dataInputRefs>
+          <semantic:dataInputRefs>_efb47006-64e5-42cd-beb2-af36354e3875</semantic:dataInputRefs>
+          <semantic:dataInputRefs>DI_Property_1jfswd4</semantic:dataInputRefs>
         </semantic:inputSet>
-        <semantic:outputSet id="_cc1b25bf-8bc3-4d4c-af06-df2d6c9f7eef">
-          <semantic:dataOutputRefs>_3eb8a29c-a29f-4cf5-bab6-95b374f1b183</semantic:dataOutputRefs>
+        <semantic:outputSet id="_ebc20a5a-c487-4bd7-9d14-588dbd28961a">
+          <semantic:dataOutputRefs>_60979891-0a46-4a66-9043-492cd159a227</semantic:dataOutputRefs>
+          <semantic:dataOutputRefs>DO_Property_1jfswd4</semantic:dataOutputRefs>
         </semantic:outputSet>
       </semantic:ioSpecification>
-      <semantic:dataInputAssociation id="_8184912c-03a4-4c1c-a478-13b581231aa2">
-        <semantic:sourceRef>_8b9aa28f-5974-4087-9895-0467c25635dc</semantic:sourceRef>
-        <semantic:targetRef>_803ff266-47ce-45ea-b3e6-019916eddc71</semantic:targetRef>
-      </semantic:dataInputAssociation>
-      <semantic:dataInputAssociation id="_2c85e650-0096-4780-b6fe-f52a9654af77">
+      <semantic:dataInputAssociation id="_9425c610-3ef7-4a5c-bc39-e4242bd1d1a1">
         <semantic:sourceRef>_775c93ab-82e5-4a62-97f0-d305eda76c92</semantic:sourceRef>
-        <semantic:targetRef>_803ff266-47ce-45ea-b3e6-019916eddc71</semantic:targetRef>
+        <semantic:targetRef>_c86de5bd-bc4a-49e1-ad80-ae681712f235</semantic:targetRef>
       </semantic:dataInputAssociation>
-      <semantic:dataInputAssociation id="_2c7c930e-5b1c-4792-ba24-e4f80b6b1369">
-        <semantic:sourceRef>_103fd816-b422-420d-aec9-c28b54f620db</semantic:sourceRef>
-        <semantic:targetRef>_803ff266-47ce-45ea-b3e6-019916eddc71</semantic:targetRef>
-      </semantic:dataInputAssociation>
-      <semantic:dataInputAssociation id="_c5c828aa-9a42-4e96-8266-7b42fad69511">
+      <semantic:dataInputAssociation id="_d7aa7a34-bb93-49ae-87d7-f3ccd25add3f">
         <semantic:sourceRef>_2bed4da9-f468-4fe0-a37c-ae5d4c17e323</semantic:sourceRef>
-        <semantic:targetRef>_803ff266-47ce-45ea-b3e6-019916eddc71</semantic:targetRef>
+        <semantic:targetRef>_06570edb-e883-409d-a645-4392e91f5cdd</semantic:targetRef>
       </semantic:dataInputAssociation>
-    </semantic:serviceTask>
-    <semantic:serviceTask id="_5e16a4e0-0f23-482a-be47-d3edbc5741ba" triso:readOnly="false" name="Update Remaining Vacation" implementation="kp:http" operationRef="_a0e96e19-a01f-4dde-b613-0b774e8d350b">
+      <semantic:dataInputAssociation id="_bfe6b00e-a1ce-4b12-b868-f445ebc77d1d">
+        <semantic:sourceRef>_103fd816-b422-420d-aec9-c28b54f620db</semantic:sourceRef>
+        <semantic:targetRef>_efb47006-64e5-42cd-beb2-af36354e3875</semantic:targetRef>
+      </semantic:dataInputAssociation>
+      <semantic:dataOutputAssociation id="_3dcf2a50-5a30-4a47-956f-7962eb907737">
+        <semantic:sourceRef>_60979891-0a46-4a66-9043-492cd159a227</semantic:sourceRef>
+        <semantic:targetRef>_c2d108b2-e6c0-47e6-a3cb-aa5321bcaeaf</semantic:targetRef>
+        <semantic:transformation language="https://www.omg.org/spec/DMN/20191111/MODEL/">
+                    &lt;ns1:literalExpression xmlns:ns1="https://www.omg.org/spec/DMN/20191111/MODEL/" id="_06eb6996-5a49-4de7-a6f5-ac4f72dc253e" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/"&gt;&lt;ns1:text&gt;Vacation Approval Status.Approval&lt;/ns1:text&gt;&lt;/ns1:literalExpression&gt;
+                </semantic:transformation>
+      </semantic:dataOutputAssociation>
+      <semantic:dataOutputAssociation id="_66f6f24d-1cad-4c93-b9b3-b93193015a18">
+        <semantic:sourceRef>_60979891-0a46-4a66-9043-492cd159a227</semantic:sourceRef>
+        <semantic:targetRef>_dac8ee76-f637-4fd9-8357-6a87fd11ef41</semantic:targetRef>
+        <semantic:transformation language="https://www.omg.org/spec/DMN/20191111/MODEL/">
+                    &lt;ns1:literalExpression xmlns:ns1="https://www.omg.org/spec/DMN/20191111/MODEL/" id="_1ccc4a25-aca7-475b-bc42-f710be757403" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/"&gt;&lt;ns1:text&gt;Vacation Approval Status.Reason&lt;/ns1:text&gt;&lt;/ns1:literalExpression&gt;
+                </semantic:transformation>
+      </semantic:dataOutputAssociation>
+    </semantic:businessRuleTask>
+    <semantic:exclusiveGateway id="_42367c5f-d084-44ee-90c7-960d1ab02a3b" triso:readOnly="false" gatewayDirection="Diverging" default="_2a5ee73c-c495-48a0-945b-3dabab28ca91">
       <semantic:extensionElements>
-        <zeebe:taskDefinition type="update"/>
-        <kp:field name="requestMethod" stringValue="POST"/>
-        <kp:field expression="https://crm.knowprocess.com/miwg/contacts/${employeeBadgeNumber}/customFields" name="requestUrl" stringValue="https://knowprocess.com"/>
-        <kp:field name="requestHeaders" stringValue="Content-Type:application/json"/>
-        <kp:field expression="{&quot;customFields&quot;:{&quot;vacationDays&quot;:${vacationDays}}}" name="requestBody"/>
-        <kp:field name="resultVariablePrefix" stringValue="upVacation2"/>
-        <kp:field name="saveRequestVariables" stringValue="false"/>
-        <kp:field name="saveResponseParameters" stringValue="true"/>
-        <triso:dataInputBindings>
-          <ns1:context>
-            <ns1:contextEntry>
-              <ns1:variable id="_237856f2-45d0-48c8-975a-2902aeedd085" name="employeeId" triso:dataInputRef="_5e16a4e0-0f23-482a-be47-d3edbc5741ba_429a9bc0-a05a-45c7-8217-8675b8806b69_in" typeRef="feel:number"/>
-              <ns1:literalExpression id="_6ca22b42-e7b0-4aa5-ac55-a1f2bd1f1d83" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
-                <ns1:text>Employee Badge Number</ns1:text>
-              </ns1:literalExpression>
-            </ns1:contextEntry>
-            <ns1:contextEntry>
-              <ns1:variable id="_c1a5282b-8165-40e8-b2ec-2d6c5699698d" name="vacation" triso:dataInputRef="_5e16a4e0-0f23-482a-be47-d3edbc5741ba_523fbd6a-2708-4b6a-8d75-8196e38773f2_in" typeRef="simon.1.simon.input_vacation"/>
-              <ns1:context id="_6ca7b09d-7963-4733-a227-c6b9195b51fa">
-                <ns1:contextEntry>
-                  <ns1:variable id="_0dee6858-e8f2-4576-897d-7d868318fda9" name="days" typeRef="feel:number"/>
-                  <ns1:literalExpression id="_e13f5a97-ffa4-464a-a97a-a00eaad6bac3" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/" triso:unparsed="true">
-                    <ns1:text>Current Vacation Status.days - ((To -From).days)</ns1:text>
-                  </ns1:literalExpression>
-                </ns1:contextEntry>
-              </ns1:context>
-            </ns1:contextEntry>
-          </ns1:context>
-        </triso:dataInputBindings>
+        <ns25:HandlerClass xmlns:ns25="http://www.boc-group.com">VariableDecisionHandler</ns25:HandlerClass>
+        <ns25:Variables xmlns:ns25="http://www.boc-group.com">
+          <ns25:Variable>
+            <ns25:Name>variableName</ns25:Name>
+            <ns25:Value>result_variable</ns25:Value>
+          </ns25:Variable>
+          <ns25:Variable>
+            <ns25:Name>defaultTransition</ns25:Name>
+            <ns25:Value>Refused</ns25:Value>
+          </ns25:Variable>
+        </ns25:Variables>
       </semantic:extensionElements>
-      <semantic:incoming>_a5441c65-06f8-4972-8158-e6f61f904841</semantic:incoming>
-      <semantic:outgoing>_81ed1b89-5a4d-4028-a245-4fd38b866b6d</semantic:outgoing>
-      <semantic:ioSpecification>
-        <semantic:dataInput id="_751edb63-a514-44c3-a7e0-7ce5c18f09ec" triso:readOnly="false" name="Fixed input"/>
-        <semantic:dataOutput id="_8d84c387-82d2-4d75-ac08-d9f9b5e430c8" triso:readOnly="false" triso:hidden="false" name="Fixed output"/>
-        <semantic:inputSet id="_fc1c7175-8c6b-460a-bb71-c52a9874e7cb">
-          <semantic:dataInputRefs>_751edb63-a514-44c3-a7e0-7ce5c18f09ec</semantic:dataInputRefs>
-        </semantic:inputSet>
-        <semantic:outputSet id="_2b9361e2-8253-481a-b773-c78d9dc59cda">
-          <semantic:dataOutputRefs>_8d84c387-82d2-4d75-ac08-d9f9b5e430c8</semantic:dataOutputRefs>
-        </semantic:outputSet>
-      </semantic:ioSpecification>
-      <semantic:dataInputAssociation id="_95e48019-8c07-4005-a706-2c4b421bed60">
-        <semantic:sourceRef>_103fd816-b422-420d-aec9-c28b54f620db</semantic:sourceRef>
-        <semantic:targetRef>_751edb63-a514-44c3-a7e0-7ce5c18f09ec</semantic:targetRef>
-      </semantic:dataInputAssociation>
-      <semantic:dataInputAssociation id="_3c85e650-0096-4780-b6fe-f52a9654af78">
-        <semantic:sourceRef>_775c93ab-82e5-4a62-97f0-d305eda76c92</semantic:sourceRef>
-        <semantic:targetRef>_751edb63-a514-44c3-a7e0-7ce5c18f09ec</semantic:targetRef>
-      </semantic:dataInputAssociation>
-      <semantic:dataInputAssociation id="_6d535768-1e33-4054-bb8c-b141a0098316">
-        <semantic:sourceRef>_2bed4da9-f468-4fe0-a37c-ae5d4c17e323</semantic:sourceRef>
-        <semantic:targetRef>_751edb63-a514-44c3-a7e0-7ce5c18f09ec</semantic:targetRef>
-      </semantic:dataInputAssociation>
-      <semantic:dataInputAssociation id="_67897da3-a828-4759-bc67-ecdda5e1c550">
-        <semantic:sourceRef>_8b9aa28f-5974-4087-9895-0467c25635dc</semantic:sourceRef>
-        <semantic:targetRef>_751edb63-a514-44c3-a7e0-7ce5c18f09ec</semantic:targetRef>
-      </semantic:dataInputAssociation>
-    </semantic:serviceTask>
-    <semantic:sequenceFlow id="_b02b5bfa-5629-4af5-b1bc-ac2a86d88adb" triso:readOnly="false" sourceRef="_b1625a52-aaf0-4694-86cb-7af891212ac6" targetRef="_2b960d84-feb1-46a9-a1a1-c300dd996b99" isImmediate="false"/>
-    <semantic:sequenceFlow id="_ac1d82df-9bf6-404b-be70-b052e311f8b7" triso:readOnly="false" sourceRef="_1a818a94-ba6f-413b-a7e8-6f8fd2a11e32" targetRef="_42367c5f-d084-44ee-90c7-960d1ab02a3b" isImmediate="false"/>
-    <semantic:sequenceFlow id="_2a5ee73c-c495-48a0-945b-3dabab28ca91" triso:readOnly="false" name="Refused" sourceRef="_42367c5f-d084-44ee-90c7-960d1ab02a3b" targetRef="_9ed61a6a-7cc1-4ed1-86d8-03482b0983c9" isImmediate="false"/>
-    <semantic:sequenceFlow id="_130d903a-f211-4b3e-9711-9061f5978d94" triso:readOnly="false" sourceRef="_9ed61a6a-7cc1-4ed1-86d8-03482b0983c9" targetRef="_1688f604-5edf-4187-ad9e-18f74bfede53" isImmediate="false"/>
-    <semantic:sequenceFlow id="_0a1c4f20-509f-4aeb-baf9-acc762f4fdf9" triso:readOnly="false" name="Manual Validation Required" sourceRef="_42367c5f-d084-44ee-90c7-960d1ab02a3b" targetRef="_79523269-7444-4b01-90e9-e23957a9d020" isImmediate="false">
-      <semantic:conditionExpression xsi:type="semantic:tFormalExpression" triso:unparsed="false" language="https://www.omg.org/spec/DMN/20191111/FEEL/">Vacation Approval = "Manual Validation Required"</semantic:conditionExpression>
-    </semantic:sequenceFlow>
-    <semantic:sequenceFlow id="_325973e7-0bc8-4136-b6df-be1e681d8608" triso:readOnly="false" name="Approved" sourceRef="_42367c5f-d084-44ee-90c7-960d1ab02a3b" targetRef="_93ec9873-edf1-4549-b052-961994ec8234" isImmediate="false">
-      <semantic:conditionExpression xsi:type="semantic:tFormalExpression" triso:unparsed="false" language="https://www.omg.org/spec/DMN/20191111/FEEL/">Vacation Approval = "Approved"</semantic:conditionExpression>
-    </semantic:sequenceFlow>
-    <semantic:sequenceFlow id="_188d38f6-b73d-4c62-964b-affc6fe040c1" triso:readOnly="false" sourceRef="_93ec9873-edf1-4549-b052-961994ec8234" targetRef="_4b72053b-8ebb-4ae6-99c6-7c93cf1c1d1b" isImmediate="false"/>
-    <semantic:sequenceFlow id="_3c50d7bb-5ecc-4d34-82a9-a5fa41d9c018" triso:readOnly="false" sourceRef="_79523269-7444-4b01-90e9-e23957a9d020" targetRef="_64bb8b55-d348-41d6-9ea8-f333b1d8cb69" isImmediate="false"/>
-    <semantic:sequenceFlow id="_f2b0da63-d841-4457-ad85-7d86c8b5c1d2" triso:readOnly="false" name="Approved" sourceRef="_64bb8b55-d348-41d6-9ea8-f333b1d8cb69" targetRef="_a97c1a48-faba-447b-bfa6-7aa81a6fe0a0" isImmediate="false">
-      <semantic:conditionExpression xsi:type="semantic:tFormalExpression" triso:unparsed="false" language="https://www.omg.org/spec/DMN/20191111/FEEL/">Vacation Approval = "Approved"</semantic:conditionExpression>
-    </semantic:sequenceFlow>
-    <semantic:sequenceFlow id="_d3a575d8-cd41-4246-ad7a-7a068de6679f" triso:readOnly="false" name="Refused" sourceRef="_64bb8b55-d348-41d6-9ea8-f333b1d8cb69" targetRef="_02232e32-c3d2-473c-a15d-9c5dca00eadc" isImmediate="false"/>
-    <semantic:sequenceFlow id="_93ac178c-3efc-48ae-8a99-8d29a0c4aaf6" triso:readOnly="false" sourceRef="_02232e32-c3d2-473c-a15d-9c5dca00eadc" targetRef="_3ae826ca-5f38-43c4-be3a-35d1157aa27f" isImmediate="false"/>
-    <semantic:sequenceFlow id="_68ef27a7-011e-4ec0-ad45-41f52093de68" triso:readOnly="false" sourceRef="_4b72053b-8ebb-4ae6-99c6-7c93cf1c1d1b" targetRef="_6677ef80-82df-4951-919d-1f36123b681b" isImmediate="false"/>
-    <semantic:sequenceFlow id="_a5441c65-06f8-4972-8158-e6f61f904841" triso:readOnly="false" sourceRef="_a97c1a48-faba-447b-bfa6-7aa81a6fe0a0" targetRef="_5e16a4e0-0f23-482a-be47-d3edbc5741ba" isImmediate="false"/>
-    <semantic:sequenceFlow id="_81ed1b89-5a4d-4028-a245-4fd38b866b6d" triso:readOnly="false" sourceRef="_5e16a4e0-0f23-482a-be47-d3edbc5741ba" targetRef="_1cd5fe29-b3ec-4f21-a1aa-57773f0729ca" isImmediate="false"/>
-    <semantic:sequenceFlow id="_f250e125-23eb-45cd-9c61-191d172df093" triso:readOnly="false" sourceRef="_f8fcb377-3d7d-4138-9a7e-6ab58b97e29d" targetRef="_b4d636eb-b501-4462-93c8-04652db10307" isImmediate="false"/>
-    <semantic:sequenceFlow id="_d79c991e-446c-47d1-ac9d-9d0113e35b93" triso:readOnly="false" sourceRef="_2b960d84-feb1-46a9-a1a1-c300dd996b99" targetRef="_1a818a94-ba6f-413b-a7e8-6f8fd2a11e32" isImmediate="false"/>
+      <semantic:incoming>_ac1d82df-9bf6-404b-be70-b052e311f8b7</semantic:incoming>
+      <semantic:outgoing>_2a5ee73c-c495-48a0-945b-3dabab28ca91</semantic:outgoing>
+      <semantic:outgoing>_0a1c4f20-509f-4aeb-baf9-acc762f4fdf9</semantic:outgoing>
+      <semantic:outgoing>_325973e7-0bc8-4136-b6df-be1e681d8608</semantic:outgoing>
+    </semantic:exclusiveGateway>
+    <semantic:endEvent id="_1688f604-5edf-4187-ad9e-18f74bfede53" triso:readOnly="false" name="Vacation Refused Automatically">
+      <semantic:incoming>_130d903a-f211-4b3e-9711-9061f5978d94</semantic:incoming>
+    </semantic:endEvent>
     <semantic:sendTask id="_9ed61a6a-7cc1-4ed1-86d8-03482b0983c9" triso:readOnly="false" name="Notify Employee of Refusal" implementation="kp:mail" operationRef="_83f1c680-7e06-4a9a-9206-396ed8155a71">
       <semantic:extensionElements>
         <ns25:MailTo xmlns:ns25="http://www.boc-group.com">${email}</ns25:MailTo>
@@ -502,6 +490,84 @@ Your BOC Adonis Process Automation</ns25:MailBody>
         <semantic:targetRef>_3664e2fd-3dbd-41f2-a931-ff00709d9f14</semantic:targetRef>
       </semantic:dataInputAssociation>
     </semantic:sendTask>
+    <semantic:userTask id="_79523269-7444-4b01-90e9-e23957a9d020" triso:readOnly="false" kp:formKey="ApproveVacation" name="Manually Approve Vacation">
+      <semantic:extensionElements>
+        <ns25:Tasks xmlns:ns25="http://www.boc-group.com">
+          <ns25:Task>
+            <ns25:TaskName>Manually Approve Vacation</ns25:TaskName>
+            <ns25:Description>The automatic approval resulted in "Manual Validation Required". Please check the Vacation Request and approve or decline it.</ns25:Description>
+          </ns25:Task>
+        </ns25:Tasks>
+        <zeebe:formDefinition formKey="camunda-forms:bpmn:userTaskForm_1m306cp"/>
+        <triso:dataInputBindings>
+          <ns1:context>
+            <ns1:contextEntry>
+              <ns1:variable id="_80f3ba96-6a21-420e-b5bb-34d064642248" name="Employee" triso:dataInputRef="_5b7fefeb-4c68-4d6a-98ed-530da72165e6" typeRef="feel:string"/>
+              <ns1:literalExpression id="_5fa2ca94-3ea5-4d10-8f34-d827ca8253c3" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
+                <ns1:text>Current Vacation Status.name</ns1:text>
+              </ns1:literalExpression>
+            </ns1:contextEntry>
+            <ns1:contextEntry>
+              <ns1:variable id="_4173880b-a3ae-41e9-8831-df027a1e4093" name="From" triso:dataInputRef="_40d4e009-34a4-401c-a8f7-acb2c6477e46" typeRef="feel:date"/>
+              <ns1:literalExpression id="_9bed9309-d5e1-4588-b386-0f3ce2f9f1ce" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
+                <ns1:text>From</ns1:text>
+              </ns1:literalExpression>
+            </ns1:contextEntry>
+            <ns1:contextEntry>
+              <ns1:variable id="_34a84a8c-f812-4aff-8185-b88eefe88662" name="Remaining Vacation Days" triso:dataInputRef="_f27bddd0-01a1-4ce9-a36c-f25f0d3085be" typeRef="feel:number"/>
+              <ns1:literalExpression id="_5cba8054-9875-411e-b79f-5e6b8d6a45a6" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
+                <ns1:text>Current Vacation Status.days</ns1:text>
+              </ns1:literalExpression>
+            </ns1:contextEntry>
+            <ns1:contextEntry>
+              <ns1:variable id="_34ae3a88-6c59-4568-ab46-424acf554173" name="To" triso:dataInputRef="_4573edc3-bdd5-4971-af84-5b4e1a5f9fd4" typeRef="feel:date"/>
+              <ns1:literalExpression id="_e45d95b2-30b9-481d-af9e-efd1cbc66140" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
+                <ns1:text>To</ns1:text>
+              </ns1:literalExpression>
+            </ns1:contextEntry>
+          </ns1:context>
+        </triso:dataInputBindings>
+      </semantic:extensionElements>
+      <semantic:incoming>_0a1c4f20-509f-4aeb-baf9-acc762f4fdf9</semantic:incoming>
+      <semantic:outgoing>_3c50d7bb-5ecc-4d34-82a9-a5fa41d9c018</semantic:outgoing>
+      <semantic:ioSpecification>
+        <semantic:dataInput id="_5b7fefeb-4c68-4d6a-98ed-530da72165e6" triso:readOnly="false" triso:hidden="false" name="Employee" itemSubjectRef="_triso-default-bpmnItemDefinition-string_id"/>
+        <semantic:dataInput id="_40d4e009-34a4-401c-a8f7-acb2c6477e46" triso:readOnly="false" triso:hidden="false" name="From" itemSubjectRef="_7d2aae2a-a2b3-4927-8865-154dcb88e7f1"/>
+        <semantic:dataInput id="_4573edc3-bdd5-4971-af84-5b4e1a5f9fd4" triso:readOnly="false" name="To" itemSubjectRef="_7d2aae2a-a2b3-4927-8865-154dcb88e7f1"/>
+        <semantic:dataInput id="_f27bddd0-01a1-4ce9-a36c-f25f0d3085be" triso:readOnly="false" triso:hidden="false" name="Remaining Vacation Days" itemSubjectRef="_24ce0503-1c7a-41eb-bbfd-28f533e0268f"/>
+        <semantic:dataOutput id="_415c6b4c-7a19-4205-a306-01266576041b" triso:readOnly="false" triso:hidden="false" name="Vacation Approval" itemSubjectRef="_35aa1a98-77be-4b78-a590-ba5bafe10a58"/>
+        <semantic:inputSet id="_4fd72db9-08e5-4aaf-8b1a-31b4f7e038ff">
+          <semantic:dataInputRefs>_5b7fefeb-4c68-4d6a-98ed-530da72165e6</semantic:dataInputRefs>
+          <semantic:dataInputRefs>_40d4e009-34a4-401c-a8f7-acb2c6477e46</semantic:dataInputRefs>
+          <semantic:dataInputRefs>_4573edc3-bdd5-4971-af84-5b4e1a5f9fd4</semantic:dataInputRefs>
+          <semantic:dataInputRefs>_f27bddd0-01a1-4ce9-a36c-f25f0d3085be</semantic:dataInputRefs>
+        </semantic:inputSet>
+        <semantic:outputSet id="_5537a8b8-9dbe-47e1-8373-1ccff5bd2004">
+          <semantic:dataOutputRefs>_415c6b4c-7a19-4205-a306-01266576041b</semantic:dataOutputRefs>
+        </semantic:outputSet>
+      </semantic:ioSpecification>
+      <semantic:dataInputAssociation id="_06dd6266-3084-46f1-b5fd-11ae71afdc68">
+        <semantic:sourceRef>_775c93ab-82e5-4a62-97f0-d305eda76c92</semantic:sourceRef>
+        <semantic:targetRef>_5b7fefeb-4c68-4d6a-98ed-530da72165e6</semantic:targetRef>
+      </semantic:dataInputAssociation>
+      <semantic:dataInputAssociation id="_760f223b-9115-45c9-a8d3-2088688398b0">
+        <semantic:sourceRef>_2bed4da9-f468-4fe0-a37c-ae5d4c17e323</semantic:sourceRef>
+        <semantic:targetRef>_40d4e009-34a4-401c-a8f7-acb2c6477e46</semantic:targetRef>
+      </semantic:dataInputAssociation>
+      <semantic:dataInputAssociation id="_1e8d5b09-9085-4230-ba1d-06d53b91e0ca">
+        <semantic:sourceRef>_103fd816-b422-420d-aec9-c28b54f620db</semantic:sourceRef>
+        <semantic:targetRef>_4573edc3-bdd5-4971-af84-5b4e1a5f9fd4</semantic:targetRef>
+      </semantic:dataInputAssociation>
+      <semantic:dataOutputAssociation id="_166012b2-dc8c-4b7c-b383-d8720d9433df">
+        <semantic:sourceRef>_415c6b4c-7a19-4205-a306-01266576041b</semantic:sourceRef>
+        <semantic:targetRef>_c2d108b2-e6c0-47e6-a3cb-aa5321bcaeaf</semantic:targetRef>
+      </semantic:dataOutputAssociation>
+      <semantic:potentialOwner id="_b7c60f92-2ce6-4b15-8237-3558a761c2f2">
+        <semantic:resourceAssignmentExpression id="_ac0fe901-da4a-4b3b-93e4-49df342fec22">
+          <semantic:formalExpression>manager</semantic:formalExpression>
+        </semantic:resourceAssignmentExpression>
+      </semantic:potentialOwner>
+    </semantic:userTask>
     <semantic:sendTask id="_93ec9873-edf1-4549-b052-961994ec8234" triso:readOnly="false" name="Notify Employee of Approval" implementation="kp:mail" operationRef="_83f1c680-7e06-4a9a-9206-396ed8155a71">
       <semantic:extensionElements>
         <ns25:MailTo xmlns:ns25="http://www.boc-group.com">${email}</ns25:MailTo>
@@ -581,6 +647,34 @@ Your BOC Adonis Process Automation</ns25:MailBody>
         <semantic:targetRef>_1c26901a-059c-49ee-9458-6f9f0db67197</semantic:targetRef>
       </semantic:dataInputAssociation>
     </semantic:sendTask>
+    <semantic:endEvent id="_6677ef80-82df-4951-919d-1f36123b681b" triso:readOnly="false" name="Vacation Approved Automatically">
+      <semantic:incoming>_68ef27a7-011e-4ec0-ad45-41f52093de68</semantic:incoming>
+      <semantic:dataInput id="_9068cab3-c967-470e-86cd-180f3a207c19" triso:readOnly="false" triso:hidden="false" name="From" itemSubjectRef="_7d2aae2a-a2b3-4927-8865-154dcb88e7f1"/>
+      <semantic:inputSet id="_d25026f4-35f0-402f-88a5-50c11e8fc6b7">
+        <semantic:dataInputRefs>_9068cab3-c967-470e-86cd-180f3a207c19</semantic:dataInputRefs>
+      </semantic:inputSet>
+    </semantic:endEvent>
+    <semantic:endEvent id="_1cd5fe29-b3ec-4f21-a1aa-57773f0729ca" triso:readOnly="false" name="Vacation Approved by Manager">
+      <semantic:incoming>_81ed1b89-5a4d-4028-a245-4fd38b866b6d</semantic:incoming>
+    </semantic:endEvent>
+    <semantic:exclusiveGateway id="_64bb8b55-d348-41d6-9ea8-f333b1d8cb69" triso:readOnly="false" gatewayDirection="Diverging" default="_d3a575d8-cd41-4246-ad7a-7a068de6679f">
+      <semantic:extensionElements>
+        <ns25:HandlerClass xmlns:ns25="http://www.boc-group.com">VariableDecisionHandler</ns25:HandlerClass>
+        <ns25:Variables xmlns:ns25="http://www.boc-group.com">
+          <ns25:Variable>
+            <ns25:Name>variableName</ns25:Name>
+            <ns25:Value>approval</ns25:Value>
+          </ns25:Variable>
+          <ns25:Variable>
+            <ns25:Name>defaultTransition</ns25:Name>
+            <ns25:Value>Refused</ns25:Value>
+          </ns25:Variable>
+        </ns25:Variables>
+      </semantic:extensionElements>
+      <semantic:incoming>_3c50d7bb-5ecc-4d34-82a9-a5fa41d9c018</semantic:incoming>
+      <semantic:outgoing>_f2b0da63-d841-4457-ad85-7d86c8b5c1d2</semantic:outgoing>
+      <semantic:outgoing>_d3a575d8-cd41-4246-ad7a-7a068de6679f</semantic:outgoing>
+    </semantic:exclusiveGateway>
     <semantic:sendTask id="_a97c1a48-faba-447b-bfa6-7aa81a6fe0a0" triso:readOnly="false" name="Notify Employee of Approval" implementation="kp:mail" operationRef="_83f1c680-7e06-4a9a-9206-396ed8155a71">
       <semantic:extensionElements>
         <ns25:MailTo xmlns:ns25="http://www.boc-group.com">${email}</ns25:MailTo>
@@ -757,260 +851,166 @@ Your BOC Adonis Process Automation</ns25:MailBody>
         <semantic:targetRef>_f9102b34-5286-4f47-8342-196ce9540f62</semantic:targetRef>
       </semantic:dataInputAssociation>
     </semantic:sendTask>
-    <semantic:exclusiveGateway id="_42367c5f-d084-44ee-90c7-960d1ab02a3b" triso:readOnly="false" gatewayDirection="Diverging" default="_2a5ee73c-c495-48a0-945b-3dabab28ca91">
-      <semantic:extensionElements>
-        <ns25:HandlerClass xmlns:ns25="http://www.boc-group.com">VariableDecisionHandler</ns25:HandlerClass>
-        <ns25:Variables xmlns:ns25="http://www.boc-group.com">
-          <ns25:Variable>
-            <ns25:Name>variableName</ns25:Name>
-            <ns25:Value>result_variable</ns25:Value>
-          </ns25:Variable>
-          <ns25:Variable>
-            <ns25:Name>defaultTransition</ns25:Name>
-            <ns25:Value>Refused</ns25:Value>
-          </ns25:Variable>
-        </ns25:Variables>
-      </semantic:extensionElements>
-      <semantic:incoming>_ac1d82df-9bf6-404b-be70-b052e311f8b7</semantic:incoming>
-      <semantic:outgoing>_2a5ee73c-c495-48a0-945b-3dabab28ca91</semantic:outgoing>
-      <semantic:outgoing>_0a1c4f20-509f-4aeb-baf9-acc762f4fdf9</semantic:outgoing>
-      <semantic:outgoing>_325973e7-0bc8-4136-b6df-be1e681d8608</semantic:outgoing>
-    </semantic:exclusiveGateway>
-    <semantic:exclusiveGateway id="_64bb8b55-d348-41d6-9ea8-f333b1d8cb69" triso:readOnly="false" gatewayDirection="Diverging" default="_d3a575d8-cd41-4246-ad7a-7a068de6679f">
-      <semantic:extensionElements>
-        <ns25:HandlerClass xmlns:ns25="http://www.boc-group.com">VariableDecisionHandler</ns25:HandlerClass>
-        <ns25:Variables xmlns:ns25="http://www.boc-group.com">
-          <ns25:Variable>
-            <ns25:Name>variableName</ns25:Name>
-            <ns25:Value>approval</ns25:Value>
-          </ns25:Variable>
-          <ns25:Variable>
-            <ns25:Name>defaultTransition</ns25:Name>
-            <ns25:Value>Refused</ns25:Value>
-          </ns25:Variable>
-        </ns25:Variables>
-      </semantic:extensionElements>
-      <semantic:incoming>_3c50d7bb-5ecc-4d34-82a9-a5fa41d9c018</semantic:incoming>
-      <semantic:outgoing>_f2b0da63-d841-4457-ad85-7d86c8b5c1d2</semantic:outgoing>
-      <semantic:outgoing>_d3a575d8-cd41-4246-ad7a-7a068de6679f</semantic:outgoing>
-    </semantic:exclusiveGateway>
-    <semantic:endEvent id="_1688f604-5edf-4187-ad9e-18f74bfede53" triso:readOnly="false" name="Vacation Refused Automatically">
-      <semantic:incoming>_130d903a-f211-4b3e-9711-9061f5978d94</semantic:incoming>
-    </semantic:endEvent>
-    <semantic:endEvent id="_6677ef80-82df-4951-919d-1f36123b681b" triso:readOnly="false" name="Vacation Approved Automatically">
-      <semantic:incoming>_68ef27a7-011e-4ec0-ad45-41f52093de68</semantic:incoming>
-      <semantic:dataInput id="_9068cab3-c967-470e-86cd-180f3a207c19" triso:readOnly="false" triso:hidden="false" name="From" itemSubjectRef="_7d2aae2a-a2b3-4927-8865-154dcb88e7f1"/>
-      <semantic:inputSet id="_d25026f4-35f0-402f-88a5-50c11e8fc6b7">
-        <semantic:dataInputRefs>_9068cab3-c967-470e-86cd-180f3a207c19</semantic:dataInputRefs>
-      </semantic:inputSet>
-    </semantic:endEvent>
-    <semantic:endEvent id="_1cd5fe29-b3ec-4f21-a1aa-57773f0729ca" triso:readOnly="false" name="Vacation Approved by Manager">
-      <semantic:incoming>_81ed1b89-5a4d-4028-a245-4fd38b866b6d</semantic:incoming>
-    </semantic:endEvent>
+    <semantic:dataObject id="_775c93ab-82e5-4a62-97f0-d305eda76c92" triso:readOnly="false" name="Current Vacation Status" itemSubjectRef="_68f999b9-915a-40d9-b3b0-78fd2b0d6b39"/>
     <semantic:endEvent id="_3ae826ca-5f38-43c4-be3a-35d1157aa27f" triso:readOnly="false" name="Vacation Refused by Manager">
       <semantic:incoming>_93ac178c-3efc-48ae-8a99-8d29a0c4aaf6</semantic:incoming>
     </semantic:endEvent>
-    <semantic:endEvent id="_b4d636eb-b501-4462-93c8-04652db10307" triso:readOnly="false" name="Employee not found">
-      <semantic:incoming>_f250e125-23eb-45cd-9c61-191d172df093</semantic:incoming>
-    </semantic:endEvent>
-    <semantic:dataObjectReference id="_831726fb-e5ba-40aa-b484-1fc65de4980a" triso:readOnly="false" name="Current Vacation Status" dataObjectRef="_775c93ab-82e5-4a62-97f0-d305eda76c92"/>
-    <semantic:dataObject id="_775c93ab-82e5-4a62-97f0-d305eda76c92" triso:readOnly="false" name="Current Vacation Status" itemSubjectRef="_68f999b9-915a-40d9-b3b0-78fd2b0d6b39"/>
-    <semantic:dataObject id="_4234afd4-3ab0-4e09-8a7c-b475458db18a" triso:readOnly="false" name="Reason" itemSubjectRef="_triso-default-bpmnItemDefinition-string_id"/>
-    <semantic:dataObject id="vacationApproved" triso:readOnly="false" name="vacationApproved"/>
-    <semantic:dataObject id="vacationRefused" triso:readOnly="false" name="vacationRefused"/>
-    <semantic:businessRuleTask id="_1a818a94-ba6f-413b-a7e8-6f8fd2a11e32" triso:readOnly="false" triso:linkedTermsId="" name="Vacation Approval" implementation="kp:dmn">
+    <semantic:serviceTask id="_4b72053b-8ebb-4ae6-99c6-7c93cf1c1d1b" triso:readOnly="false" name="Update Remaining Vacation" implementation="kp:http" operationRef="_a0e96e19-a01f-4dde-b613-0b774e8d350b">
       <semantic:extensionElements>
-        <triso:copyOfLink graphType="http://www.trisotech.com/graph/1.0/decision/element#DecisionService" graphURI="http://trisotech.com/graph/1.0/graph#2b0268c3-2180-4975-809c-c4e520a3ed03" id="_7b6ee8ba-d848-49c0-ba70-78466893287e" itemName="Vacation Approval" mimeType="application/vnd.triso-dmn+json" modelName="Vacation Approval" modelType="http://www.trisotech.com/graph/1.0/element#DMNModel" modelURI="http://www.trisotech.com/definitions/_195db244-42dd-4beb-ac9e-cc8a9b2b8643" uri="http://www.trisotech.com/definitions/_195db244-42dd-4beb-ac9e-cc8a9b2b8643#_d394e1e3-3bf5-4adc-880e-8ed9d46c2160"/>
-        <zeebe:taskDefinition type="DMN"/>
-        <zeebe:taskHeaders>
-          <zeebe:header key="decisionRef" value="_9ba1b7b0-c84d-484f-9203-3792edc6dcbd"/>
-        </zeebe:taskHeaders>
-        <zeebe:ioMapping>
-          <zeebe:output source="= Vacation Approval Status.Approval" target="Vacation Approval"/>
-          <zeebe:output source="= Vacation Approval Status.Reason" target="Reason"/>
-        </zeebe:ioMapping>
-        <kp:field name="decisionTableReferenceKey" stringValue="decision1"/>
-        <kp:field name="decisionTaskThrowErrorOnNoHits" stringValue="false"/>
+        <zeebe:taskDefinition type="update"/>
+        <kp:field name="requestMethod" stringValue="POST"/>
+        <kp:field expression="https://crm.knowprocess.com/miwg/contacts/${employeeBadgeNumber}/customFields" name="requestUrl" stringValue="https://crm.knowprocess.com/miwg/contacts//customFields"/>
+        <kp:field name="requestHeaders" stringValue="Content-Type:application/json"/>
+        <kp:field expression="{&quot;customFields&quot;:{&quot;vacationDays&quot;:${vacationDays}}}" name="requestBody"/>
+        <kp:field name="resultVariablePrefix" stringValue="upVacation1"/>
+        <kp:field name="saveRequestVariables" stringValue="false"/>
+        <kp:field name="saveResponseParameters" stringValue="true"/>
         <triso:dataInputBindings>
           <ns1:context>
             <ns1:contextEntry>
-              <ns1:variable id="_f16c2f9e-fbd3-45fd-98b5-2e10da45df92" name="Days Remaining" triso:dataInputRef="_c86de5bd-bc4a-49e1-ad80-ae681712f235" typeRef="feel:number"/>
-              <ns1:literalExpression id="_05705b35-6dc5-4b54-b3a8-469dffc3700f" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
-                <ns1:text>Current Vacation Status.days</ns1:text>
+              <ns1:variable id="_0fa68c24-33f6-45b9-b390-8cf6146ee754" name="employeeId" triso:dataInputRef="_4b72053b-8ebb-4ae6-99c6-7c93cf1c1d1b_429a9bc0-a05a-45c7-8217-8675b8806b69_in" typeRef="feel:number"/>
+              <ns1:literalExpression id="_340d3c88-f7b8-498c-965c-87b5f647fe77" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
+                <ns1:text>Employee Badge Number</ns1:text>
               </ns1:literalExpression>
             </ns1:contextEntry>
             <ns1:contextEntry>
-              <ns1:variable id="_6273c7e0-1782-4ce2-9bad-0530fa4dd593" name="From" triso:dataInputRef="_06570edb-e883-409d-a645-4392e91f5cdd" typeRef="feel:date"/>
-              <ns1:literalExpression id="_99b9ba0e-bb33-438e-991c-8e2e5455eb6f" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
-                <ns1:text>From</ns1:text>
-              </ns1:literalExpression>
-            </ns1:contextEntry>
-            <ns1:contextEntry>
-              <ns1:variable id="_b678272b-b5c4-481a-86ab-6204c72089ac" name="To" triso:dataInputRef="_efb47006-64e5-42cd-beb2-af36354e3875" typeRef="feel:date"/>
-              <ns1:literalExpression id="_8868e304-cbc4-48ae-b8a9-85ff9ece2773" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
-                <ns1:text>To</ns1:text>
-              </ns1:literalExpression>
+              <ns1:variable id="_016f47b2-9713-4631-98ca-9c167be47c67" name="vacation" triso:dataInputRef="_4b72053b-8ebb-4ae6-99c6-7c93cf1c1d1b_523fbd6a-2708-4b6a-8d75-8196e38773f2_in" typeRef="simon.1.simon.input_vacation"/>
+              <ns1:context id="_122f4d07-2608-4904-97d3-0e171d492697">
+                <ns1:contextEntry>
+                  <ns1:variable id="_4c86f578-029a-4c00-b34e-d6cf0dc2a6d9" name="days" typeRef="feel:number"/>
+                  <ns1:literalExpression id="_fddc8686-9e10-4c11-9813-da3feaa49de0" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/" triso:unparsed="true">
+                    <ns1:text>Current Vacation Status.days - ((To -From).days)</ns1:text>
+                  </ns1:literalExpression>
+                </ns1:contextEntry>
+              </ns1:context>
             </ns1:contextEntry>
           </ns1:context>
         </triso:dataInputBindings>
       </semantic:extensionElements>
-      <semantic:incoming>_d79c991e-446c-47d1-ac9d-9d0113e35b93</semantic:incoming>
-      <semantic:outgoing>_ac1d82df-9bf6-404b-be70-b052e311f8b7</semantic:outgoing>
+      <semantic:incoming>_188d38f6-b73d-4c62-964b-affc6fe040c1</semantic:incoming>
+      <semantic:outgoing>_68ef27a7-011e-4ec0-ad45-41f52093de68</semantic:outgoing>
       <semantic:ioSpecification>
-        <semantic:dataInput id="_c86de5bd-bc4a-49e1-ad80-ae681712f235" triso:readOnly="false" triso:hidden="false" name="Days Remaining" itemSubjectRef="_24ce0503-1c7a-41eb-bbfd-28f533e0268f"/>
-        <semantic:dataInput id="_06570edb-e883-409d-a645-4392e91f5cdd" triso:readOnly="false" triso:hidden="false" name="From" itemSubjectRef="_7d2aae2a-a2b3-4927-8865-154dcb88e7f1"/>
-        <semantic:dataInput id="_efb47006-64e5-42cd-beb2-af36354e3875" triso:readOnly="false" triso:hidden="false" name="To" itemSubjectRef="_7d2aae2a-a2b3-4927-8865-154dcb88e7f1"/>
-        <semantic:dataInput id="DI_Property_1jfswd4" triso:readOnly="false" name="__targetRef_placeholder"/>
-        <semantic:dataOutput id="_60979891-0a46-4a66-9043-492cd159a227" triso:readOnly="false" triso:hidden="false" name="Vacation Approval Status" itemSubjectRef="_52182389-d104-457d-b152-d312b38991f3"/>
-        <semantic:dataOutput id="DO_Property_1jfswd4" triso:readOnly="false" triso:hidden="false" name="__targetRef_placeholder"/>
-        <semantic:inputSet id="_b7c4db9c-d212-4893-b468-e4c275f868bb">
-          <semantic:dataInputRefs>_c86de5bd-bc4a-49e1-ad80-ae681712f235</semantic:dataInputRefs>
-          <semantic:dataInputRefs>_06570edb-e883-409d-a645-4392e91f5cdd</semantic:dataInputRefs>
-          <semantic:dataInputRefs>_efb47006-64e5-42cd-beb2-af36354e3875</semantic:dataInputRefs>
-          <semantic:dataInputRefs>DI_Property_1jfswd4</semantic:dataInputRefs>
+        <semantic:dataInput id="_803ff266-47ce-45ea-b3e6-019916eddc71" triso:readOnly="false" name="Fixed input" itemSubjectRef="_24ce0503-1c7a-41eb-bbfd-28f533e0268f"/>
+        <semantic:dataOutput id="_3eb8a29c-a29f-4cf5-bab6-95b374f1b183" triso:readOnly="false" triso:hidden="false" name="Fixed output"/>
+        <semantic:inputSet id="_a129c4a1-10ff-4835-b36f-392feb105ebc">
+          <semantic:dataInputRefs>_803ff266-47ce-45ea-b3e6-019916eddc71</semantic:dataInputRefs>
         </semantic:inputSet>
-        <semantic:outputSet id="_ebc20a5a-c487-4bd7-9d14-588dbd28961a">
-          <semantic:dataOutputRefs>_60979891-0a46-4a66-9043-492cd159a227</semantic:dataOutputRefs>
-          <semantic:dataOutputRefs>DO_Property_1jfswd4</semantic:dataOutputRefs>
+        <semantic:outputSet id="_cc1b25bf-8bc3-4d4c-af06-df2d6c9f7eef">
+          <semantic:dataOutputRefs>_3eb8a29c-a29f-4cf5-bab6-95b374f1b183</semantic:dataOutputRefs>
         </semantic:outputSet>
       </semantic:ioSpecification>
-      <semantic:dataInputAssociation id="_9425c610-3ef7-4a5c-bc39-e4242bd1d1a1">
+      <semantic:dataInputAssociation id="_8184912c-03a4-4c1c-a478-13b581231aa2">
+        <semantic:sourceRef>_8b9aa28f-5974-4087-9895-0467c25635dc</semantic:sourceRef>
+        <semantic:targetRef>_803ff266-47ce-45ea-b3e6-019916eddc71</semantic:targetRef>
+      </semantic:dataInputAssociation>
+      <semantic:dataInputAssociation id="_2c85e650-0096-4780-b6fe-f52a9654af77">
         <semantic:sourceRef>_775c93ab-82e5-4a62-97f0-d305eda76c92</semantic:sourceRef>
-        <semantic:targetRef>_c86de5bd-bc4a-49e1-ad80-ae681712f235</semantic:targetRef>
+        <semantic:targetRef>_803ff266-47ce-45ea-b3e6-019916eddc71</semantic:targetRef>
       </semantic:dataInputAssociation>
-      <semantic:dataInputAssociation id="_d7aa7a34-bb93-49ae-87d7-f3ccd25add3f">
-        <semantic:sourceRef>_2bed4da9-f468-4fe0-a37c-ae5d4c17e323</semantic:sourceRef>
-        <semantic:targetRef>_06570edb-e883-409d-a645-4392e91f5cdd</semantic:targetRef>
-      </semantic:dataInputAssociation>
-      <semantic:dataInputAssociation id="_bfe6b00e-a1ce-4b12-b868-f445ebc77d1d">
+      <semantic:dataInputAssociation id="_2c7c930e-5b1c-4792-ba24-e4f80b6b1369">
         <semantic:sourceRef>_103fd816-b422-420d-aec9-c28b54f620db</semantic:sourceRef>
-        <semantic:targetRef>_efb47006-64e5-42cd-beb2-af36354e3875</semantic:targetRef>
+        <semantic:targetRef>_803ff266-47ce-45ea-b3e6-019916eddc71</semantic:targetRef>
       </semantic:dataInputAssociation>
-      <semantic:dataOutputAssociation id="_3dcf2a50-5a30-4a47-956f-7962eb907737">
-        <semantic:sourceRef>_60979891-0a46-4a66-9043-492cd159a227</semantic:sourceRef>
-        <semantic:targetRef>_c2d108b2-e6c0-47e6-a3cb-aa5321bcaeaf</semantic:targetRef>
-        <semantic:transformation language="https://www.omg.org/spec/DMN/20191111/MODEL/">
-                    &lt;ns1:literalExpression xmlns:ns1="https://www.omg.org/spec/DMN/20191111/MODEL/" id="_06eb6996-5a49-4de7-a6f5-ac4f72dc253e" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/"&gt;&lt;ns1:text&gt;Vacation Approval Status.Approval&lt;/ns1:text&gt;&lt;/ns1:literalExpression&gt;
-                </semantic:transformation>
-      </semantic:dataOutputAssociation>
-      <semantic:dataOutputAssociation id="_66f6f24d-1cad-4c93-b9b3-b93193015a18">
-        <semantic:sourceRef>_60979891-0a46-4a66-9043-492cd159a227</semantic:sourceRef>
-        <semantic:targetRef>_dac8ee76-f637-4fd9-8357-6a87fd11ef41</semantic:targetRef>
-        <semantic:transformation language="https://www.omg.org/spec/DMN/20191111/MODEL/">
-                    &lt;ns1:literalExpression xmlns:ns1="https://www.omg.org/spec/DMN/20191111/MODEL/" id="_1ccc4a25-aca7-475b-bc42-f710be757403" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/"&gt;&lt;ns1:text&gt;Vacation Approval Status.Reason&lt;/ns1:text&gt;&lt;/ns1:literalExpression&gt;
-                </semantic:transformation>
-      </semantic:dataOutputAssociation>
-    </semantic:businessRuleTask>
+      <semantic:dataInputAssociation id="_c5c828aa-9a42-4e96-8266-7b42fad69511">
+        <semantic:sourceRef>_2bed4da9-f468-4fe0-a37c-ae5d4c17e323</semantic:sourceRef>
+        <semantic:targetRef>_803ff266-47ce-45ea-b3e6-019916eddc71</semantic:targetRef>
+      </semantic:dataInputAssociation>
+    </semantic:serviceTask>
+    <semantic:serviceTask id="_5e16a4e0-0f23-482a-be47-d3edbc5741ba" triso:readOnly="false" name="Update Remaining Vacation" implementation="kp:http" operationRef="_a0e96e19-a01f-4dde-b613-0b774e8d350b">
+      <semantic:extensionElements>
+        <zeebe:taskDefinition type="update"/>
+        <kp:field name="requestMethod" stringValue="POST"/>
+        <kp:field expression="https://crm.knowprocess.com/miwg/contacts/${employeeBadgeNumber}/customFields" name="requestUrl" stringValue="https://knowprocess.com"/>
+        <kp:field name="requestHeaders" stringValue="Content-Type:application/json"/>
+        <kp:field expression="{&quot;customFields&quot;:{&quot;vacationDays&quot;:${vacationDays}}}" name="requestBody"/>
+        <kp:field name="resultVariablePrefix" stringValue="upVacation2"/>
+        <kp:field name="saveRequestVariables" stringValue="false"/>
+        <kp:field name="saveResponseParameters" stringValue="true"/>
+        <triso:dataInputBindings>
+          <ns1:context>
+            <ns1:contextEntry>
+              <ns1:variable id="_237856f2-45d0-48c8-975a-2902aeedd085" name="employeeId" triso:dataInputRef="_5e16a4e0-0f23-482a-be47-d3edbc5741ba_429a9bc0-a05a-45c7-8217-8675b8806b69_in" typeRef="feel:number"/>
+              <ns1:literalExpression id="_6ca22b42-e7b0-4aa5-ac55-a1f2bd1f1d83" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/">
+                <ns1:text>Employee Badge Number</ns1:text>
+              </ns1:literalExpression>
+            </ns1:contextEntry>
+            <ns1:contextEntry>
+              <ns1:variable id="_c1a5282b-8165-40e8-b2ec-2d6c5699698d" name="vacation" triso:dataInputRef="_5e16a4e0-0f23-482a-be47-d3edbc5741ba_523fbd6a-2708-4b6a-8d75-8196e38773f2_in" typeRef="simon.1.simon.input_vacation"/>
+              <ns1:context id="_6ca7b09d-7963-4733-a227-c6b9195b51fa">
+                <ns1:contextEntry>
+                  <ns1:variable id="_0dee6858-e8f2-4576-897d-7d868318fda9" name="days" typeRef="feel:number"/>
+                  <ns1:literalExpression id="_e13f5a97-ffa4-464a-a97a-a00eaad6bac3" expressionLanguage="https://www.omg.org/spec/DMN/20191111/FEEL/" triso:unparsed="true">
+                    <ns1:text>Current Vacation Status.days - ((To -From).days)</ns1:text>
+                  </ns1:literalExpression>
+                </ns1:contextEntry>
+              </ns1:context>
+            </ns1:contextEntry>
+          </ns1:context>
+        </triso:dataInputBindings>
+      </semantic:extensionElements>
+      <semantic:incoming>_a5441c65-06f8-4972-8158-e6f61f904841</semantic:incoming>
+      <semantic:outgoing>_81ed1b89-5a4d-4028-a245-4fd38b866b6d</semantic:outgoing>
+      <semantic:ioSpecification>
+        <semantic:dataInput id="_751edb63-a514-44c3-a7e0-7ce5c18f09ec" triso:readOnly="false" name="Fixed input"/>
+        <semantic:dataOutput id="_8d84c387-82d2-4d75-ac08-d9f9b5e430c8" triso:readOnly="false" triso:hidden="false" name="Fixed output"/>
+        <semantic:inputSet id="_fc1c7175-8c6b-460a-bb71-c52a9874e7cb">
+          <semantic:dataInputRefs>_751edb63-a514-44c3-a7e0-7ce5c18f09ec</semantic:dataInputRefs>
+        </semantic:inputSet>
+        <semantic:outputSet id="_2b9361e2-8253-481a-b773-c78d9dc59cda">
+          <semantic:dataOutputRefs>_8d84c387-82d2-4d75-ac08-d9f9b5e430c8</semantic:dataOutputRefs>
+        </semantic:outputSet>
+      </semantic:ioSpecification>
+      <semantic:dataInputAssociation id="_95e48019-8c07-4005-a706-2c4b421bed60">
+        <semantic:sourceRef>_103fd816-b422-420d-aec9-c28b54f620db</semantic:sourceRef>
+        <semantic:targetRef>_751edb63-a514-44c3-a7e0-7ce5c18f09ec</semantic:targetRef>
+      </semantic:dataInputAssociation>
+      <semantic:dataInputAssociation id="_3c85e650-0096-4780-b6fe-f52a9654af78">
+        <semantic:sourceRef>_775c93ab-82e5-4a62-97f0-d305eda76c92</semantic:sourceRef>
+        <semantic:targetRef>_751edb63-a514-44c3-a7e0-7ce5c18f09ec</semantic:targetRef>
+      </semantic:dataInputAssociation>
+      <semantic:dataInputAssociation id="_6d535768-1e33-4054-bb8c-b141a0098316">
+        <semantic:sourceRef>_2bed4da9-f468-4fe0-a37c-ae5d4c17e323</semantic:sourceRef>
+        <semantic:targetRef>_751edb63-a514-44c3-a7e0-7ce5c18f09ec</semantic:targetRef>
+      </semantic:dataInputAssociation>
+      <semantic:dataInputAssociation id="_67897da3-a828-4759-bc67-ecdda5e1c550">
+        <semantic:sourceRef>_8b9aa28f-5974-4087-9895-0467c25635dc</semantic:sourceRef>
+        <semantic:targetRef>_751edb63-a514-44c3-a7e0-7ce5c18f09ec</semantic:targetRef>
+      </semantic:dataInputAssociation>
+    </semantic:serviceTask>
+    <semantic:endEvent id="_b4d636eb-b501-4462-93c8-04652db10307" triso:readOnly="false" name="Employee not found">
+      <semantic:incoming>_f250e125-23eb-45cd-9c61-191d172df093</semantic:incoming>
+    </semantic:endEvent>
+    <semantic:dataObject id="_4234afd4-3ab0-4e09-8a7c-b475458db18a" triso:readOnly="false" name="Reason" itemSubjectRef="_triso-default-bpmnItemDefinition-string_id"/>
+    <semantic:dataObject id="vacationApproved" triso:readOnly="false" name="vacationApproved"/>
+    <semantic:dataObject id="vacationRefused" triso:readOnly="false" name="vacationRefused"/>
     <semantic:boundaryEvent id="_f8fcb377-3d7d-4138-9a7e-6ab58b97e29d" triso:readOnly="false" attachedToRef="_2b960d84-feb1-46a9-a1a1-c300dd996b99">
       <semantic:outgoing>_f250e125-23eb-45cd-9c61-191d172df093</semantic:outgoing>
       <semantic:errorEventDefinition id="_2a8bacf9-ed42-4b2c-805e-c15c1ea325af" errorRef="_bb1e92be-5879-4fbe-8efb-4f0c6ea64187"/>
     </semantic:boundaryEvent>
+    <semantic:dataObjectReference id="_831726fb-e5ba-40aa-b484-1fc65de4980a" triso:readOnly="false" name="Current Vacation Status" dataObjectRef="_775c93ab-82e5-4a62-97f0-d305eda76c92"/>
+    <semantic:sequenceFlow id="_b02b5bfa-5629-4af5-b1bc-ac2a86d88adb" triso:readOnly="false" sourceRef="_b1625a52-aaf0-4694-86cb-7af891212ac6" targetRef="_2b960d84-feb1-46a9-a1a1-c300dd996b99" isImmediate="false"/>
+    <semantic:sequenceFlow id="_ac1d82df-9bf6-404b-be70-b052e311f8b7" triso:readOnly="false" sourceRef="_1a818a94-ba6f-413b-a7e8-6f8fd2a11e32" targetRef="_42367c5f-d084-44ee-90c7-960d1ab02a3b" isImmediate="false"/>
+    <semantic:sequenceFlow id="_2a5ee73c-c495-48a0-945b-3dabab28ca91" triso:readOnly="false" name="Refused" sourceRef="_42367c5f-d084-44ee-90c7-960d1ab02a3b" targetRef="_9ed61a6a-7cc1-4ed1-86d8-03482b0983c9" isImmediate="false"/>
+    <semantic:sequenceFlow id="_130d903a-f211-4b3e-9711-9061f5978d94" triso:readOnly="false" sourceRef="_9ed61a6a-7cc1-4ed1-86d8-03482b0983c9" targetRef="_1688f604-5edf-4187-ad9e-18f74bfede53" isImmediate="false"/>
+    <semantic:sequenceFlow id="_0a1c4f20-509f-4aeb-baf9-acc762f4fdf9" triso:readOnly="false" name="Manual Validation Required" sourceRef="_42367c5f-d084-44ee-90c7-960d1ab02a3b" targetRef="_79523269-7444-4b01-90e9-e23957a9d020" isImmediate="false">
+      <semantic:conditionExpression xsi:type="semantic:tFormalExpression" triso:unparsed="false" language="https://www.omg.org/spec/DMN/20191111/FEEL/">Vacation Approval = "Manual Validation Required"</semantic:conditionExpression>
+    </semantic:sequenceFlow>
+    <semantic:sequenceFlow id="_325973e7-0bc8-4136-b6df-be1e681d8608" triso:readOnly="false" name="Approved" sourceRef="_42367c5f-d084-44ee-90c7-960d1ab02a3b" targetRef="_93ec9873-edf1-4549-b052-961994ec8234" isImmediate="false">
+      <semantic:conditionExpression xsi:type="semantic:tFormalExpression" triso:unparsed="false" language="https://www.omg.org/spec/DMN/20191111/FEEL/">Vacation Approval = "Approved"</semantic:conditionExpression>
+    </semantic:sequenceFlow>
+    <semantic:sequenceFlow id="_188d38f6-b73d-4c62-964b-affc6fe040c1" triso:readOnly="false" sourceRef="_93ec9873-edf1-4549-b052-961994ec8234" targetRef="_4b72053b-8ebb-4ae6-99c6-7c93cf1c1d1b" isImmediate="false"/>
+    <semantic:sequenceFlow id="_3c50d7bb-5ecc-4d34-82a9-a5fa41d9c018" triso:readOnly="false" sourceRef="_79523269-7444-4b01-90e9-e23957a9d020" targetRef="_64bb8b55-d348-41d6-9ea8-f333b1d8cb69" isImmediate="false"/>
+    <semantic:sequenceFlow id="_f2b0da63-d841-4457-ad85-7d86c8b5c1d2" triso:readOnly="false" name="Approved" sourceRef="_64bb8b55-d348-41d6-9ea8-f333b1d8cb69" targetRef="_a97c1a48-faba-447b-bfa6-7aa81a6fe0a0" isImmediate="false">
+      <semantic:conditionExpression xsi:type="semantic:tFormalExpression" triso:unparsed="false" language="https://www.omg.org/spec/DMN/20191111/FEEL/">Vacation Approval = "Approved"</semantic:conditionExpression>
+    </semantic:sequenceFlow>
+    <semantic:sequenceFlow id="_d3a575d8-cd41-4246-ad7a-7a068de6679f" triso:readOnly="false" name="Refused" sourceRef="_64bb8b55-d348-41d6-9ea8-f333b1d8cb69" targetRef="_02232e32-c3d2-473c-a15d-9c5dca00eadc" isImmediate="false"/>
+    <semantic:sequenceFlow id="_93ac178c-3efc-48ae-8a99-8d29a0c4aaf6" triso:readOnly="false" sourceRef="_02232e32-c3d2-473c-a15d-9c5dca00eadc" targetRef="_3ae826ca-5f38-43c4-be3a-35d1157aa27f" isImmediate="false"/>
+    <semantic:sequenceFlow id="_68ef27a7-011e-4ec0-ad45-41f52093de68" triso:readOnly="false" sourceRef="_4b72053b-8ebb-4ae6-99c6-7c93cf1c1d1b" targetRef="_6677ef80-82df-4951-919d-1f36123b681b" isImmediate="false"/>
+    <semantic:sequenceFlow id="_a5441c65-06f8-4972-8158-e6f61f904841" triso:readOnly="false" sourceRef="_a97c1a48-faba-447b-bfa6-7aa81a6fe0a0" targetRef="_5e16a4e0-0f23-482a-be47-d3edbc5741ba" isImmediate="false"/>
+    <semantic:sequenceFlow id="_81ed1b89-5a4d-4028-a245-4fd38b866b6d" triso:readOnly="false" sourceRef="_5e16a4e0-0f23-482a-be47-d3edbc5741ba" targetRef="_1cd5fe29-b3ec-4f21-a1aa-57773f0729ca" isImmediate="false"/>
+    <semantic:sequenceFlow id="_f250e125-23eb-45cd-9c61-191d172df093" triso:readOnly="false" sourceRef="_f8fcb377-3d7d-4138-9a7e-6ab58b97e29d" targetRef="_b4d636eb-b501-4462-93c8-04652db10307" isImmediate="false"/>
+    <semantic:sequenceFlow id="_d79c991e-446c-47d1-ac9d-9d0113e35b93" triso:readOnly="false" sourceRef="_2b960d84-feb1-46a9-a1a1-c300dd996b99" targetRef="_1a818a94-ba6f-413b-a7e8-6f8fd2a11e32" isImmediate="false"/>
   </semantic:process>
-  <semantic:message id="_b4e85145-0a59-4799-bd6c-18a5cc2b041a" triso:allowProvidedAuth="false" triso:allowUrlOverride="false">
-    <semantic:extensionElements>
-      <openapi:parameter name="ToEmail" itemRef="_6a883e1e-df2f-42e3-bc04-d122469b52a3" in="body" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_ae68194f-c21d-4227-82e2-3196c4a9d54e"/>
-      <openapi:parameter name="FromEmail" itemRef="_ae0f56cf-0cb4-43ec-8c77-16d0ba7b9642" in="body" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_d6361b84-796a-48f8-a056-9af3983fe14d"/>
-      <openapi:parameter name="Subject" itemRef="_356dbbe9-8dcf-436a-a5c9-26d618dd4b5a" in="body" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_7ea780be-73b4-4f90-8d24-47aeb544faa0"/>
-      <openapi:parameter name="Body" itemRef="_bb207a19-f088-40e0-8f0a-f151c8002cf5" in="body" style="application/json" required="false" explode="false" useRichTextEditor="true" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_7e40320f-8779-4f5e-a519-06a7c640535d"/>
-    </semantic:extensionElements>
-  </semantic:message>
-  <semantic:message id="_322ee005-6121-4712-ba90-909f359b9b5b" openapi:produces="application/json" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" name="vacation" itemRef="_68f999b9-915a-40d9-b3b0-78fd2b0d6b39">
-    <semantic:extensionElements/>
-  </semantic:message>
-  <semantic:message id="_712b7cfb-332e-4df5-87ac-f5a44560c009" openapi:consumes="application/json" triso:allowProvidedAuth="false" triso:allowUrlOverride="false">
-    <semantic:extensionElements>
-      <openapi:parameter name="employeeId" itemRef="_24ce0503-1c7a-41eb-bbfd-28f533e0268f" in="path" style="application/json" required="true" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_cbf17f0a-63bb-44bc-a4a7-ce1ffc1d8d8d"/>
-    </semantic:extensionElements>
-  </semantic:message>
-  <semantic:message id="_fc36570a-8e3d-4802-8a9a-09263799c850" openapi:consumes="application/json" triso:allowProvidedAuth="false" triso:allowUrlOverride="false">
-    <semantic:extensionElements>
-      <openapi:parameter name="$filter" itemRef="_triso-default-bpmnItemDefinition-string_id" in="query" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_4e2fd2cf-c77d-465d-95bc-085256a00455"/>
-      <openapi:parameter name="$orderby" itemRef="_triso-default-bpmnItemDefinition-string_id" in="query" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_c464dfd6-aab7-4e6d-b2df-d3f9137b35fc"/>
-      <openapi:parameter name="$top" itemRef="_triso-default-bpmnItemDefinition-string_id" in="query" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_23d00b9b-466b-4fd8-85da-50e4b3c76bc5"/>
-      <openapi:parameter name="$skip" itemRef="_triso-default-bpmnItemDefinition-string_id" in="query" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_375a1990-a1f6-43ed-b482-e01d155e39be"/>
-      <openapi:parameter name="$count" itemRef="_triso-default-bpmnItemDefinition-string_id" in="query" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_623f3ce4-8566-42c8-93dd-32492d0efee1"/>
-      <openapi:parameter name="$select" itemRef="_triso-default-bpmnItemDefinition-string_id" in="query" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_5c3d8f6b-88c8-475b-8222-c50772b0afac"/>
-      <openapi:parameter name="$search" itemRef="_triso-default-bpmnItemDefinition-string_id" in="query" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_7681ec71-0fcd-4368-9689-4ada7d28be95"/>
-    </semantic:extensionElements>
-  </semantic:message>
-  <semantic:message id="_70e2fb1b-c19f-4c53-810c-46aaba76b4dc" openapi:produces="application/json" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" name="vacation" itemRef="_55a74c87-4810-4c82-a5c1-83cbfaf0d016">
-    <semantic:extensionElements/>
-  </semantic:message>
-  <semantic:message id="_42a34a80-8aa4-445c-820e-974f9b759a82" openapi:produces="application/json" openapi:in="header" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" name="OData-EntityId" itemRef="_triso-default-bpmnItemDefinition-string_id">
-    <semantic:extensionElements/>
-  </semantic:message>
-  <semantic:message id="_9f3c81a6-53b8-4809-b771-badf80c3777c" openapi:consumes="application/json" triso:allowProvidedAuth="false" triso:allowUrlOverride="false">
-    <semantic:extensionElements>
-      <openapi:parameter name="vacation" itemRef="_68f999b9-915a-40d9-b3b0-78fd2b0d6b39" in="body" style="application/json" required="true" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_f409c8e1-749a-400b-81af-df693f653ffa"/>
-      <openapi:parameter name="Prefer" itemRef="_triso-default-bpmnItemDefinition-string_id" in="header" defaultValue="return=minimal" style="application/json" required="true" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_0eff7f88-ea79-42a4-a5b3-c11036e413be"/>
-    </semantic:extensionElements>
-  </semantic:message>
-  <semantic:message id="_48402d3f-cbaf-4d40-aaa7-c7a4424f26f7" openapi:consumes="application/json" triso:allowProvidedAuth="false" triso:allowUrlOverride="false">
-    <semantic:extensionElements>
-      <openapi:parameter name="employeeId" itemRef="_24ce0503-1c7a-41eb-bbfd-28f533e0268f" in="path" style="application/json" required="true" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_429a9bc0-a05a-45c7-8217-8675b8806b69"/>
-      <openapi:parameter name="vacation" itemRef="_9f8358c3-1ac6-47cf-a768-6e90d4b81e7f" in="body" style="application/json" required="false" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_523fbd6a-2708-4b6a-8d75-8196e38773f2"/>
-    </semantic:extensionElements>
-  </semantic:message>
-  <semantic:message id="_298108a4-f565-4023-b8a8-20b0d0b4345a" openapi:consumes="application/json" triso:allowProvidedAuth="false" triso:allowUrlOverride="false">
-    <semantic:extensionElements>
-      <openapi:parameter name="employeeId" itemRef="_24ce0503-1c7a-41eb-bbfd-28f533e0268f" in="path" style="application/json" required="true" explode="false" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" id="_d3fd24ba-3943-4f3f-bcf6-a407c3cc02d4"/>
-    </semantic:extensionElements>
-  </semantic:message>
-  <semantic:itemDefinition id="_triso-default-bpmnItemDefinition-string_id" triso:readOnly="false" triso:basicType="true" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="triso_string" structureRef="feel:string"/>
-  <semantic:itemDefinition id="_24ce0503-1c7a-41eb-bbfd-28f533e0268f" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition Number" structureRef="feel:number"/>
-  <semantic:itemDefinition id="_7d2aae2a-a2b3-4927-8865-154dcb88e7f1" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition Date" structureRef="feel:date"/>
-  <semantic:itemDefinition id="_e9f96a27-1ff4-4bc0-a846-9c244d08cae7" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" structureRef="feel:number"/>
-  <semantic:itemDefinition id="_bb207a19-f088-40e0-8f0a-f151c8002cf5" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" structureRef="feel:string"/>
-  <semantic:itemDefinition id="_356dbbe9-8dcf-436a-a5c9-26d618dd4b5a" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" structureRef="feel:string"/>
-  <semantic:itemDefinition id="_ae0f56cf-0cb4-43ec-8c77-16d0ba7b9642" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" structureRef="feel:string"/>
-  <semantic:itemDefinition id="_6a883e1e-df2f-42e3-bc04-d122469b52a3" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" structureRef="feel:string"/>
-  <semantic:itemDefinition id="_f6564795-5df9-4a0d-941e-72b937fcb877" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" structureRef="feel:number"/>
-  <semantic:itemDefinition id="_bbda4f78-e54c-434c-929c-81fbf14af93d" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" structureRef="feel:string"/>
-  <semantic:itemDefinition id="_68f999b9-915a-40d9-b3b0-78fd2b0d6b39" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition simon.1.simon.vacation" structureRef="simon.1.simon.vacation"/>
-  <semantic:itemDefinition id="_55a74c87-4810-4c82-a5c1-83cbfaf0d016" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition simon.1.simon.cvacation" structureRef="simon.1.simon.cvacation"/>
-  <semantic:itemDefinition id="_9f8358c3-1ac6-47cf-a768-6e90d4b81e7f" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition simon.1.simon.input_vacation" structureRef="simon.1.simon.input_vacation"/>
-  <semantic:itemDefinition id="_35aa1a98-77be-4b78-a590-ba5bafe10a58" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition ApprovalStatus" structureRef="ApprovalStatus"/>
-  <semantic:itemDefinition id="_52182389-d104-457d-b152-d312b38991f3" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition Vacation_Approval" structureRef="Vacation_Approval"/>
-  <semantic:itemDefinition id="_8a28ca0b-0650-47a2-a1d1-a1c1b72a0997" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" triso:name="Item Definition tEmployeeInformation" structureRef="tEmployeeInformation"/>
-  <semantic:interface id="_7df3e21f-23aa-455b-9851-de1fa89499c4" openapi:server="des://internal" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" name="Email System">
-    <semantic:operation id="_83f1c680-7e06-4a9a-9206-396ed8155a71" openapi:method="POST" triso:operation="true" openapi:path="/Do Nothing" name="Send Email (mock)">
-      <semantic:inMessageRef>_b4e85145-0a59-4799-bd6c-18a5cc2b041a</semantic:inMessageRef>
-      <semantic:outMessageRef>triso:unspecified</semantic:outMessageRef>
-    </semantic:operation>
-  </semantic:interface>
-  <semantic:interface id="_54b7cd6d-1e34-450f-8b7a-10567bdda33e" openapi:version="1.0" openapi:server="https://odata.triso.tech/simon/simon" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" name="HR System">
-    <semantic:extensionElements>
-      <openapi:securityScheme scheme="basic" type="http"/>
-    </semantic:extensionElements>
-    <semantic:operation id="_cedf6a3e-14a4-4a3e-9050-3bcdcaf5e5d4" openapi:method="GET" triso:operation="true" openapi:path="/vacation({employeeId})" name="Get vacation">
-      <semantic:inMessageRef>_712b7cfb-332e-4df5-87ac-f5a44560c009</semantic:inMessageRef>
-      <semantic:outMessageRef>_322ee005-6121-4712-ba90-909f359b9b5b</semantic:outMessageRef>
-    </semantic:operation>
-    <semantic:operation id="_dd434d56-40a4-4d63-8a22-58d8e5a5edc7" openapi:method="GET" triso:operation="true" openapi:path="/vacation" name="Find vacation">
-      <semantic:inMessageRef>_fc36570a-8e3d-4802-8a9a-09263799c850</semantic:inMessageRef>
-      <semantic:outMessageRef>_70e2fb1b-c19f-4c53-810c-46aaba76b4dc</semantic:outMessageRef>
-    </semantic:operation>
-    <semantic:operation id="_7a131a93-ab43-4078-98ba-49f6aa077cdd" openapi:method="POST" triso:operation="true" openapi:path="/vacation" name="Create vacation">
-      <semantic:inMessageRef>_9f3c81a6-53b8-4809-b771-badf80c3777c</semantic:inMessageRef>
-      <semantic:outMessageRef>_42a34a80-8aa4-445c-820e-974f9b759a82</semantic:outMessageRef>
-    </semantic:operation>
-    <semantic:operation id="_a0e96e19-a01f-4dde-b613-0b774e8d350b" openapi:method="PATCH" triso:operation="true" openapi:path="/vacation({employeeId})" name="Update vacation">
-      <semantic:inMessageRef>_48402d3f-cbaf-4d40-aaa7-c7a4424f26f7</semantic:inMessageRef>
-      <semantic:outMessageRef>triso:unspecified</semantic:outMessageRef>
-    </semantic:operation>
-    <semantic:operation id="_04bf649c-423c-4312-b813-cf585ce5a82f" openapi:method="DELETE" triso:operation="true" openapi:path="/vacation({employeeId})" name="Delete vacation">
-      <semantic:inMessageRef>_298108a4-f565-4023-b8a8-20b0d0b4345a</semantic:inMessageRef>
-      <semantic:outMessageRef>triso:unspecified</semantic:outMessageRef>
-    </semantic:operation>
-  </semantic:interface>
-  <semantic:error id="_bb1e92be-5879-4fbe-8efb-4f0c6ea64187" triso:allowProvidedAuth="false" triso:allowUrlOverride="false" name="Not Found" errorCode="404"/>
-  <semantic:collaboration id="Collaboration_1rz14um">
-    <semantic:participant id="Participant_04dpvds" triso:readOnly="false" name="Vacation Request" processRef="VacationRequestProcess">
-      <semantic:extensionElements>
-        <ns25:Assignee xmlns:ns25="http://www.boc-group.com">group(owner)</ns25:Assignee>
-      </semantic:extensionElements>
-    </semantic:participant>
-  </semantic:collaboration>
   <bpmndi:BPMNDiagram name="Vacation Request" id="_a9e3a63e-db87-4fa1-9091-328acae4f490">
     <bpmndi:BPMNPlane id="_a9e3a63e-db87-4fa1-9091-328acae4f490_plane" trisobpmn:diagramWidth="2335.0145631067962" trisobpmn:diagramHeight="1180.4477492201154" bpmnElement="Collaboration_1rz14um">
       <bpmndi:BPMNShape id="Participant_04dpvds_di" color:background-color="#ffffff" color:border-color="#000000" bpmnElement="Participant_04dpvds" isHorizontal="true">

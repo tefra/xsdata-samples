@@ -1,20 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bpmn:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:zeebe="http://camunda.org/schema/zeebe/1.0" xmlns:modeler="http://camunda.org/schema/modeler/1.0" xmlns:camunda="http://camunda.org/schema/1.0/bpmn" id="Definitions_1" targetNamespace="http://bpmn.io/schema/bpmn/Definitions_1" exporter="Camunda Web Modeler" exporterVersion="3cd8340" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.1.0" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd" camunda:diagramRelationId="af86f867-ab21-41fd-aa8f-3d258886a557">
+  <bpmn:message id="Message_1" name="MESSAGE_documentReceived">
+    <bpmn:extensionElements>
+      <zeebe:subscription correlationKey="= documentReferenceId"/>
+    </bpmn:extensionElements>
+  </bpmn:message>
+  <bpmn:collaboration id="Collaboration_0liisio">
+    <bpmn:participant id="Participant_02" name="Document Request" processRef="requestDocument_en"/>
+  </bpmn:collaboration>
   <bpmn:process id="requestDocument_en" camunda:isStartableInTasklist="false" name="Document Request" isExecutable="true">
-    <bpmn:userTask id="UserTask_CallCustomer" name="Call customer">
-      <bpmn:incoming>SequenceFlow_0i97ejj</bpmn:incoming>
-      <bpmn:outgoing>SequenceFlow_3</bpmn:outgoing>
-    </bpmn:userTask>
-    <bpmn:startEvent id="StartEvent_DocumentRequested" name="Document requested">
-      <bpmn:outgoing>SequenceFlow_0d7dzn0</bpmn:outgoing>
-    </bpmn:startEvent>
-    <bpmn:sequenceFlow id="SequenceFlow_6" name="" sourceRef="ReceiveTask_WaitForDocument" targetRef="EndEvent_GotDocument"/>
-    <bpmn:sequenceFlow id="SequenceFlow_0i97ejj" sourceRef="BoundaryEvent_2" targetRef="UserTask_CallCustomer"/>
-    <bpmn:sequenceFlow id="SequenceFlow_1bqpxlf" sourceRef="BoundaryEvent_1" targetRef="SendTask_SendReminderEmail"/>
-    <bpmn:sequenceFlow id="SequenceFlow_2" name="" sourceRef="SendTask_SendReminderEmail" targetRef="EndEvent_ReminderSent"/>
-    <bpmn:sequenceFlow id="SequenceFlow_3" name="" sourceRef="UserTask_CallCustomer" targetRef="EndEvent_TalkedToCustomer"/>
-    <bpmn:sequenceFlow id="SequenceFlow_18a0pzl" sourceRef="SendTask_RequestDocument" targetRef="ReceiveTask_WaitForDocument"/>
-    <bpmn:sequenceFlow id="SequenceFlow_0d7dzn0" sourceRef="StartEvent_DocumentRequested" targetRef="SendTask_RequestDocument"/>
     <bpmn:sendTask id="SendTask_RequestDocument" camunda:async="true" camunda:type="external" camunda:topic="emailService" name="Request document">
       <bpmn:extensionElements>
         <zeebe:taskDefinition type="email"/>
@@ -22,6 +16,9 @@
       <bpmn:incoming>SequenceFlow_0d7dzn0</bpmn:incoming>
       <bpmn:outgoing>SequenceFlow_18a0pzl</bpmn:outgoing>
     </bpmn:sendTask>
+    <bpmn:endEvent id="EndEvent_TalkedToCustomer" camunda:asyncAfter="true" name="Answer received">
+      <bpmn:incoming>SequenceFlow_3</bpmn:incoming>
+    </bpmn:endEvent>
     <bpmn:sendTask id="SendTask_SendReminderEmail" camunda:asyncBefore="true" camunda:type="external" camunda:topic="emailService" name="Send reminder email">
       <bpmn:extensionElements>
         <zeebe:taskDefinition type="email"/>
@@ -29,19 +26,20 @@
       <bpmn:incoming>SequenceFlow_1bqpxlf</bpmn:incoming>
       <bpmn:outgoing>SequenceFlow_2</bpmn:outgoing>
     </bpmn:sendTask>
+    <bpmn:userTask id="UserTask_CallCustomer" name="Call customer">
+      <bpmn:incoming>SequenceFlow_0i97ejj</bpmn:incoming>
+      <bpmn:outgoing>SequenceFlow_3</bpmn:outgoing>
+    </bpmn:userTask>
     <bpmn:receiveTask id="ReceiveTask_WaitForDocument" name="Wait for answer" messageRef="Message_1">
       <bpmn:incoming>SequenceFlow_18a0pzl</bpmn:incoming>
       <bpmn:outgoing>SequenceFlow_6</bpmn:outgoing>
     </bpmn:receiveTask>
-    <bpmn:endEvent id="EndEvent_TalkedToCustomer" camunda:asyncAfter="true" name="Answer received">
-      <bpmn:incoming>SequenceFlow_3</bpmn:incoming>
-    </bpmn:endEvent>
     <bpmn:endEvent id="EndEvent_GotDocument" camunda:asyncAfter="true" name="Document received">
       <bpmn:incoming>SequenceFlow_6</bpmn:incoming>
     </bpmn:endEvent>
-    <bpmn:endEvent id="EndEvent_ReminderSent" name="Email sent">
-      <bpmn:incoming>SequenceFlow_2</bpmn:incoming>
-    </bpmn:endEvent>
+    <bpmn:startEvent id="StartEvent_DocumentRequested" name="Document requested">
+      <bpmn:outgoing>SequenceFlow_0d7dzn0</bpmn:outgoing>
+    </bpmn:startEvent>
     <bpmn:boundaryEvent id="BoundaryEvent_1" name="daily" cancelActivity="false" attachedToRef="ReceiveTask_WaitForDocument">
       <bpmn:outgoing>SequenceFlow_1bqpxlf</bpmn:outgoing>
       <bpmn:timerEventDefinition id="_TimerEventDefinition_2">
@@ -54,15 +52,17 @@
         <bpmn:timeDuration xsi:type="bpmn:tFormalExpression">P7D</bpmn:timeDuration>
       </bpmn:timerEventDefinition>
     </bpmn:boundaryEvent>
+    <bpmn:sequenceFlow id="SequenceFlow_6" name="" sourceRef="ReceiveTask_WaitForDocument" targetRef="EndEvent_GotDocument"/>
+    <bpmn:sequenceFlow id="SequenceFlow_0i97ejj" sourceRef="BoundaryEvent_2" targetRef="UserTask_CallCustomer"/>
+    <bpmn:sequenceFlow id="SequenceFlow_1bqpxlf" sourceRef="BoundaryEvent_1" targetRef="SendTask_SendReminderEmail"/>
+    <bpmn:sequenceFlow id="SequenceFlow_2" name="" sourceRef="SendTask_SendReminderEmail" targetRef="EndEvent_ReminderSent"/>
+    <bpmn:sequenceFlow id="SequenceFlow_3" name="" sourceRef="UserTask_CallCustomer" targetRef="EndEvent_TalkedToCustomer"/>
+    <bpmn:sequenceFlow id="SequenceFlow_18a0pzl" sourceRef="SendTask_RequestDocument" targetRef="ReceiveTask_WaitForDocument"/>
+    <bpmn:sequenceFlow id="SequenceFlow_0d7dzn0" sourceRef="StartEvent_DocumentRequested" targetRef="SendTask_RequestDocument"/>
+    <bpmn:endEvent id="EndEvent_ReminderSent" name="Email sent">
+      <bpmn:incoming>SequenceFlow_2</bpmn:incoming>
+    </bpmn:endEvent>
   </bpmn:process>
-  <bpmn:message id="Message_1" name="MESSAGE_documentReceived">
-    <bpmn:extensionElements>
-      <zeebe:subscription correlationKey="= documentReferenceId"/>
-    </bpmn:extensionElements>
-  </bpmn:message>
-  <bpmn:collaboration id="Collaboration_0liisio">
-    <bpmn:participant id="Participant_02" name="Document Request" processRef="requestDocument_en"/>
-  </bpmn:collaboration>
   <bpmndi:BPMNDiagram id="BPMNDiagram_1">
     <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Collaboration_0liisio">
       <bpmndi:BPMNShape id="Participant_012xlj2_di" bpmnElement="Participant_02" isHorizontal="true">

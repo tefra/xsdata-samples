@@ -4,6 +4,7 @@ import pytest
 from lxml import etree
 
 from bpmn.models import Definitions
+from conftest import get_tags
 
 cwd = Path(__file__).parent.absolute()
 samples = sorted(cwd.glob("samples/*.bpmn"))
@@ -23,7 +24,9 @@ def test_samples(sample, xml_parser, xml_serializer):
         expected.parent.mkdir(exist_ok=True)
         expected.write_text(result)
 
-    validator.assertValid(etree.fromstring(result.encode()))
+    root = etree.fromstring(result.encode())
+    validator.assertValid(root)
+    assert get_tags(root) == get_tags(etree.parse(sample).getroot())
 
 
 def test_waypoint_example(xml_parser, xml_serializer):

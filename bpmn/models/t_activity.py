@@ -56,61 +56,62 @@ class TActivity(TFlowNode):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    potential_owner: list[PotentialOwner] = field(
+    choice: list[
+        PotentialOwner | HumanPerformer | Performer | ResourceRole
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "potentialOwner",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "potentialOwner",
+                    "type": PotentialOwner,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "humanPerformer",
+                    "type": HumanPerformer,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "performer",
+                    "type": Performer,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "resourceRole",
+                    "type": ResourceRole,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+            ),
         },
     )
-    human_performer: list[HumanPerformer] = field(
-        default_factory=list,
-        metadata={
-            "name": "humanPerformer",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    performer: list[Performer] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    resource_role: list[ResourceRole] = field(
-        default_factory=list,
-        metadata={
-            "name": "resourceRole",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    standard_loop_characteristics: StandardLoopCharacteristics | None = field(
-        default=None,
-        metadata={
-            "name": "standardLoopCharacteristics",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    multi_instance_loop_characteristics: (
-        MultiInstanceLoopCharacteristics | None
+    standard_loop_characteristics_or_multi_instance_loop_characteristics_or_loop_characteristics: (
+        StandardLoopCharacteristics
+        | MultiInstanceLoopCharacteristics
+        | LoopCharacteristics
+        | None
     ) = field(
         default=None,
         metadata={
-            "name": "multiInstanceLoopCharacteristics",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    loop_characteristics: LoopCharacteristics | None = field(
-        default=None,
-        metadata={
-            "name": "loopCharacteristics",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "standardLoopCharacteristics",
+                    "type": StandardLoopCharacteristics,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "multiInstanceLoopCharacteristics",
+                    "type": MultiInstanceLoopCharacteristics,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "loopCharacteristics",
+                    "type": LoopCharacteristics,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+            ),
         },
     )
     is_for_compensation: bool = field(

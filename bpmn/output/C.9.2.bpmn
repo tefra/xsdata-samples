@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bpmn2:definitions xmlns:bpmn2="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:zeebe="http://camunda.org/schema/zeebe/1.0" xmlns:modeler="http://camunda.org/schema/modeler/1.0" xmlns:camunda="http://camunda.org/schema/1.0/bpmn" id="_5SVkEIXnEeSmwfgVk-ryvQ" targetNamespace="http://camunda.org/schema/1.0/bpmn" exporter="Camunda Web Modeler" exporterVersion="3cd8340" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.1.0" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd" camunda:diagramRelationId="8dc12e9b-19d8-4ead-b538-41e8a4a9b4b2">
   <bpmn2:import namespace="http://bpmn.io/schema/bpmn/Definitions_1" location="C.9.1.bpmn" importType="http://www.omg.org/spec/BPMN/20100524/MODEL"/>
+  <bpmn2:collaboration id="Collaboration_ManualDecision">
+    <bpmn2:participant id="Participant_01" name="Manual Check" processRef="ManualCheck"/>
+  </bpmn2:collaboration>
+  <bpmn2:message id="Message_0fvpzfg" name="Message_DocumentRequested">
+    <bpmn2:extensionElements>
+      <zeebe:subscription correlationKey="= documentReferenceId"/>
+    </bpmn2:extensionElements>
+  </bpmn2:message>
   <bpmn2:process id="ManualCheck" name="Manual Check" isExecutable="true">
     <bpmn2:extensionElements>
       <zeebe:userTaskForm id="userTaskForm_2s8lq02">{
@@ -77,16 +85,28 @@
       <bpmn2:incoming>Flow_08vmski</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0vjv3ik</bpmn2:outgoing>
     </bpmn2:userTask>
+    <bpmn2:startEvent id="StartEvent_DecideManually" name="Decide Manually">
+      <bpmn2:outgoing>Flow_08vmski</bpmn2:outgoing>
+    </bpmn2:startEvent>
+    <bpmn2:sequenceFlow id="Flow_08vmski" sourceRef="StartEvent_DecideManually" targetRef="UserTask_DecideOnApplication"/>
+    <bpmn2:sequenceFlow id="Flow_0vjv3ik" sourceRef="UserTask_DecideOnApplication" targetRef="EndEvent_ManuallyDecided"/>
+    <bpmn2:boundaryEvent id="TimerEvent_Timeout" name="Timeout (7 days)" attachedToRef="UserTask_DecideOnApplication">
+      <bpmn2:outgoing>Flow_03n7pdb</bpmn2:outgoing>
+      <bpmn2:timerEventDefinition id="TimerEventDefinition_0vna3l8">
+        <bpmn2:timeDuration xsi:type="bpmn2:tFormalExpression">P7D</bpmn2:timeDuration>
+      </bpmn2:timerEventDefinition>
+    </bpmn2:boundaryEvent>
+    <bpmn2:sequenceFlow id="Flow_03n7pdb" sourceRef="TimerEvent_Timeout" targetRef="ErrorEndEvent_Timeout"/>
     <bpmn2:subProcess id="Activity_0uvp3cb" triggeredByEvent="true">
       <bpmn2:startEvent id="StartMessageEvent_DocumentRequested" name="Document requested" isInterrupting="false">
         <bpmn2:outgoing>Flow_0irfroh</bpmn2:outgoing>
         <bpmn2:messageEventDefinition id="MessageEventDefinition_0cl167n" messageRef="Message_0fvpzfg"/>
       </bpmn2:startEvent>
       <bpmn2:sequenceFlow id="Flow_0irfroh" sourceRef="StartMessageEvent_DocumentRequested" targetRef="CallActivity_RequestDocument"/>
-      <bpmn2:sequenceFlow id="Flow_1wwxns6" sourceRef="CallActivity_RequestDocument" targetRef="EndEvent_DocumentReceived"/>
       <bpmn2:endEvent id="EndEvent_DocumentReceived" name="Document Received">
         <bpmn2:incoming>Flow_1wwxns6</bpmn2:incoming>
       </bpmn2:endEvent>
+      <bpmn2:sequenceFlow id="Flow_1wwxns6" sourceRef="CallActivity_RequestDocument" targetRef="EndEvent_DocumentReceived"/>
       <bpmn2:callActivity id="CallActivity_RequestDocument" name="Document Request" calledElement="requestDocument_en">
         <bpmn2:extensionElements>
           <zeebe:calledElement processId="requestDocument_en" propagateAllChildVariables="true"/>
@@ -101,6 +121,12 @@
       </bpmn2:callActivity>
     </bpmn2:subProcess>
     <bpmn2:subProcess id="Activity_1esx1s7" triggeredByEvent="true">
+      <bpmn2:startEvent id="StartTimerEvent_AcceleratedDecision" name="Accelerated decision" isInterrupting="false">
+        <bpmn2:outgoing>Flow_0kaot38</bpmn2:outgoing>
+        <bpmn2:timerEventDefinition id="TimerEventDefinition_0kdavba">
+          <bpmn2:timeCycle xsi:type="bpmn2:tFormalExpression">R1/P5D</bpmn2:timeCycle>
+        </bpmn2:timerEventDefinition>
+      </bpmn2:startEvent>
       <bpmn2:userTask id="UserTask_AccelerateDecision" name="Accelerate decision making">
         <bpmn2:extensionElements>
           <zeebe:assignmentDefinition candidateGroups="teamleaders"/>
@@ -108,12 +134,9 @@
         <bpmn2:incoming>Flow_1octlto</bpmn2:incoming>
         <bpmn2:outgoing>Flow_1t18skh</bpmn2:outgoing>
       </bpmn2:userTask>
-      <bpmn2:startEvent id="StartTimerEvent_AcceleratedDecision" name="Accelerated decision" isInterrupting="false">
-        <bpmn2:outgoing>Flow_0kaot38</bpmn2:outgoing>
-        <bpmn2:timerEventDefinition id="TimerEventDefinition_0kdavba">
-          <bpmn2:timeCycle xsi:type="bpmn2:tFormalExpression">R1/P5D</bpmn2:timeCycle>
-        </bpmn2:timerEventDefinition>
-      </bpmn2:startEvent>
+      <bpmn2:endEvent id="EndEvent_DecisionAccelerated" name="Decision accelerated">
+        <bpmn2:incoming>Flow_1t18skh</bpmn2:incoming>
+      </bpmn2:endEvent>
       <bpmn2:sequenceFlow id="Flow_0kaot38" sourceRef="StartTimerEvent_AcceleratedDecision" targetRef="SendTask_NotifyCustomerDelay"/>
       <bpmn2:sequenceFlow id="Flow_1t18skh" sourceRef="UserTask_AccelerateDecision" targetRef="EndEvent_DecisionAccelerated"/>
       <bpmn2:sequenceFlow id="Flow_1octlto" sourceRef="SendTask_NotifyCustomerDelay" targetRef="UserTask_AccelerateDecision"/>
@@ -124,9 +147,6 @@
         <bpmn2:incoming>Flow_0kaot38</bpmn2:incoming>
         <bpmn2:outgoing>Flow_1octlto</bpmn2:outgoing>
       </bpmn2:sendTask>
-      <bpmn2:endEvent id="EndEvent_DecisionAccelerated" name="Decision accelerated">
-        <bpmn2:incoming>Flow_1t18skh</bpmn2:incoming>
-      </bpmn2:endEvent>
     </bpmn2:subProcess>
     <bpmn2:subProcess id="Activity_02a6b2h" triggeredByEvent="true">
       <bpmn2:userTask id="UserTask_CheckForFraud" name="Check for Fraud">
@@ -136,35 +156,29 @@
         <bpmn2:incoming>Flow_0nttki4</bpmn2:incoming>
         <bpmn2:outgoing>Flow_1istmr0</bpmn2:outgoing>
       </bpmn2:userTask>
+      <bpmn2:sequenceFlow id="Flow_0nttki4" sourceRef="StartMessageEvent_FraudSuspected" targetRef="UserTask_CheckForFraud"/>
       <bpmn2:startEvent id="StartMessageEvent_FraudSuspected" name="Fraud suspected" isInterrupting="false">
         <bpmn2:outgoing>Flow_0nttki4</bpmn2:outgoing>
         <bpmn2:messageEventDefinition id="MessageEventDefinition_1qmxrb4" messageRef="Message_10rm6h0"/>
       </bpmn2:startEvent>
-      <bpmn2:sequenceFlow id="Flow_0nttki4" sourceRef="StartMessageEvent_FraudSuspected" targetRef="UserTask_CheckForFraud"/>
       <bpmn2:sequenceFlow id="SequenceFlow_Yes" name="Yes" sourceRef="Gateway_FraudDetected" targetRef="ErrorEndEvent_FraudDetected">
         <bpmn2:conditionExpression xsi:type="bpmn2:tFormalExpression">=fraud</bpmn2:conditionExpression>
       </bpmn2:sequenceFlow>
-      <bpmn2:sequenceFlow id="Flow_1istmr0" sourceRef="UserTask_CheckForFraud" targetRef="Gateway_FraudDetected"/>
-      <bpmn2:sequenceFlow id="SequenceFlow_No" name="No" sourceRef="Gateway_FraudDetected" targetRef="EndEvent_FraudNoDetected"/>
+      <bpmn2:endEvent id="ErrorEndEvent_FraudDetected" name="Fraud Detected">
+        <bpmn2:incoming>SequenceFlow_Yes</bpmn2:incoming>
+        <bpmn2:errorEventDefinition id="ErrorEventDefinition_06wkgx9" errorRef="Error_0hvt466"/>
+      </bpmn2:endEvent>
       <bpmn2:exclusiveGateway id="Gateway_FraudDetected" name="Fraud detected?" default="SequenceFlow_No">
         <bpmn2:incoming>Flow_1istmr0</bpmn2:incoming>
         <bpmn2:outgoing>SequenceFlow_No</bpmn2:outgoing>
         <bpmn2:outgoing>SequenceFlow_Yes</bpmn2:outgoing>
       </bpmn2:exclusiveGateway>
-      <bpmn2:endEvent id="ErrorEndEvent_FraudDetected" name="Fraud Detected">
-        <bpmn2:incoming>SequenceFlow_Yes</bpmn2:incoming>
-        <bpmn2:errorEventDefinition id="ErrorEventDefinition_06wkgx9" errorRef="Error_0hvt466"/>
-      </bpmn2:endEvent>
+      <bpmn2:sequenceFlow id="Flow_1istmr0" sourceRef="UserTask_CheckForFraud" targetRef="Gateway_FraudDetected"/>
       <bpmn2:endEvent id="EndEvent_FraudNoDetected" name="Fraud no detected">
         <bpmn2:incoming>SequenceFlow_No</bpmn2:incoming>
       </bpmn2:endEvent>
+      <bpmn2:sequenceFlow id="SequenceFlow_No" name="No" sourceRef="Gateway_FraudDetected" targetRef="EndEvent_FraudNoDetected"/>
     </bpmn2:subProcess>
-    <bpmn2:startEvent id="StartEvent_DecideManually" name="Decide Manually">
-      <bpmn2:outgoing>Flow_08vmski</bpmn2:outgoing>
-    </bpmn2:startEvent>
-    <bpmn2:sequenceFlow id="Flow_08vmski" sourceRef="StartEvent_DecideManually" targetRef="UserTask_DecideOnApplication"/>
-    <bpmn2:sequenceFlow id="Flow_0vjv3ik" sourceRef="UserTask_DecideOnApplication" targetRef="EndEvent_ManuallyDecided"/>
-    <bpmn2:sequenceFlow id="Flow_03n7pdb" sourceRef="TimerEvent_Timeout" targetRef="ErrorEndEvent_Timeout"/>
     <bpmn2:endEvent id="ErrorEndEvent_Timeout" name="Timeout">
       <bpmn2:incoming>Flow_03n7pdb</bpmn2:incoming>
       <bpmn2:errorEventDefinition id="ErrorEventDefinition_0zy5rzo" errorRef="Error_0hvt466"/>
@@ -172,27 +186,13 @@
     <bpmn2:endEvent id="EndEvent_ManuallyDecided" name="Manually Decided">
       <bpmn2:incoming>Flow_0vjv3ik</bpmn2:incoming>
     </bpmn2:endEvent>
-    <bpmn2:boundaryEvent id="TimerEvent_Timeout" name="Timeout (7 days)" attachedToRef="UserTask_DecideOnApplication">
-      <bpmn2:outgoing>Flow_03n7pdb</bpmn2:outgoing>
-      <bpmn2:timerEventDefinition id="TimerEventDefinition_0vna3l8">
-        <bpmn2:timeDuration xsi:type="bpmn2:tFormalExpression">P7D</bpmn2:timeDuration>
-      </bpmn2:timerEventDefinition>
-    </bpmn2:boundaryEvent>
   </bpmn2:process>
-  <bpmn2:message id="Message_0fvpzfg" name="Message_DocumentRequested">
-    <bpmn2:extensionElements>
-      <zeebe:subscription correlationKey="= documentReferenceId"/>
-    </bpmn2:extensionElements>
-  </bpmn2:message>
+  <bpmn2:error id="Error_0hvt466" name="Error_FraudDetected" errorCode="02"/>
   <bpmn2:message id="Message_10rm6h0" name="Message_FraudSuspected">
     <bpmn2:extensionElements>
       <zeebe:subscription correlationKey="=fraudSuspectedId"/>
     </bpmn2:extensionElements>
   </bpmn2:message>
-  <bpmn2:error id="Error_0hvt466" name="Error_FraudDetected" errorCode="02"/>
-  <bpmn2:collaboration id="Collaboration_ManualDecision">
-    <bpmn2:participant id="Participant_01" name="Manual Check" processRef="ManualCheck"/>
-  </bpmn2:collaboration>
   <bpmndi:BPMNDiagram id="BPMNDiagram_1">
     <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Collaboration_ManualDecision">
       <bpmndi:BPMNShape id="Participant_1obg1jw_di" bpmnElement="Participant_01" isHorizontal="true">
@@ -228,6 +228,14 @@
         <dc:Bounds x="300.0" y="290.0" width="100.0" height="80.0"/>
         <bpmndi:BPMNLabel/>
       </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_0irfroh_di" bpmnElement="Flow_0irfroh">
+        <di:waypoint x="256.0" y="330.0"/>
+        <di:waypoint x="300.0" y="330.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1wwxns6_di" bpmnElement="Flow_1wwxns6">
+        <di:waypoint x="400.0" y="330.0"/>
+        <di:waypoint x="452.0" y="330.0"/>
+      </bpmndi:BPMNEdge>
       <bpmndi:BPMNShape id="Activity_1q2kuce_di" bpmnElement="Activity_1esx1s7" isExpanded="true">
         <dc:Bounds x="200.0" y="420.0" width="540.0" height="130.0"/>
       </bpmndi:BPMNShape>
@@ -251,6 +259,18 @@
         <dc:Bounds x="300.0" y="440.0" width="100.0" height="80.0"/>
         <bpmndi:BPMNLabel/>
       </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_0kaot38_di" bpmnElement="Flow_0kaot38">
+        <di:waypoint x="262.0" y="480.0"/>
+        <di:waypoint x="300.0" y="480.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1t18skh_di" bpmnElement="Flow_1t18skh">
+        <di:waypoint x="550.0" y="480.0"/>
+        <di:waypoint x="596.0" y="480.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1octlto_di" bpmnElement="Flow_1octlto">
+        <di:waypoint x="400.0" y="480.0"/>
+        <di:waypoint x="450.0" y="480.0"/>
+      </bpmndi:BPMNEdge>
       <bpmndi:BPMNShape id="BPMNShape_000cefj" bpmnElement="Activity_02a6b2h" isExpanded="true">
         <dc:Bounds x="200.0" y="570.0" width="410.0" height="190.0"/>
       </bpmndi:BPMNShape>
@@ -282,44 +302,6 @@
           <dc:Bounds x="517.0" y="655.0" width="90.0" height="14.0"/>
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Event_1excd8o_di" bpmnElement="ErrorEndEvent_Timeout">
-        <dc:Bounds x="478.0" y="202.0" width="36.0" height="36.0"/>
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="476.0" y="245.0" width="40.0" height="14.0"/>
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Event_019s1qx_di" bpmnElement="EndEvent_ManuallyDecided">
-        <dc:Bounds x="478.0" y="112.0" width="36.0" height="36.0"/>
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="453.0" y="155.0" width="88.0" height="14.0"/>
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Event_1o138f6_di" bpmnElement="TimerEvent_Timeout">
-        <dc:Bounds x="362.0" y="152.0" width="36.0" height="36.0"/>
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="389.0" y="193.0" width="82.0" height="14.0"/>
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNEdge id="Flow_0irfroh_di" bpmnElement="Flow_0irfroh">
-        <di:waypoint x="256.0" y="330.0"/>
-        <di:waypoint x="300.0" y="330.0"/>
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_1wwxns6_di" bpmnElement="Flow_1wwxns6">
-        <di:waypoint x="400.0" y="330.0"/>
-        <di:waypoint x="452.0" y="330.0"/>
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_0kaot38_di" bpmnElement="Flow_0kaot38">
-        <di:waypoint x="262.0" y="480.0"/>
-        <di:waypoint x="300.0" y="480.0"/>
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_1t18skh_di" bpmnElement="Flow_1t18skh">
-        <di:waypoint x="550.0" y="480.0"/>
-        <di:waypoint x="596.0" y="480.0"/>
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_1octlto_di" bpmnElement="Flow_1octlto">
-        <di:waypoint x="400.0" y="480.0"/>
-        <di:waypoint x="450.0" y="480.0"/>
-      </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="BPMNEdge_0km1hw9" bpmnElement="Flow_0nttki4">
         <di:waypoint x="262.0" y="630.0"/>
         <di:waypoint x="306.0" y="630.0"/>
@@ -343,6 +325,24 @@
           <dc:Bounds x="502.0" y="612.0" width="15.0" height="14.0"/>
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="Event_1excd8o_di" bpmnElement="ErrorEndEvent_Timeout">
+        <dc:Bounds x="478.0" y="202.0" width="36.0" height="36.0"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="476.0" y="245.0" width="40.0" height="14.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_019s1qx_di" bpmnElement="EndEvent_ManuallyDecided">
+        <dc:Bounds x="478.0" y="112.0" width="36.0" height="36.0"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="453.0" y="155.0" width="88.0" height="14.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_1o138f6_di" bpmnElement="TimerEvent_Timeout">
+        <dc:Bounds x="362.0" y="152.0" width="36.0" height="36.0"/>
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="389.0" y="193.0" width="82.0" height="14.0"/>
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
       <bpmndi:BPMNEdge id="Flow_08vmski_di" bpmnElement="Flow_08vmski">
         <di:waypoint x="248.0" y="130.0"/>
         <di:waypoint x="296.0" y="130.0"/>

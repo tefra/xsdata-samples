@@ -65,274 +65,223 @@ class TDefinitions:
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    signal: list[Signal] = field(
+    choice: list[
+        Signal
+        | Resource
+        | Process
+        | PartnerRole
+        | PartnerEntity
+        | Message
+        | ItemDefinition
+        | Interface
+        | GlobalUserTask
+        | GlobalTask
+        | GlobalScriptTask
+        | GlobalManualTask
+        | GlobalBusinessRuleTask
+        | TimerEventDefinition
+        | TerminateEventDefinition
+        | SignalEventDefinition
+        | MessageEventDefinition
+        | LinkEventDefinition
+        | EscalationEventDefinition
+        | ErrorEventDefinition
+        | ConditionalEventDefinition
+        | CompensateEventDefinition
+        | CancelEventDefinition
+        | EventDefinition
+        | Escalation
+        | Error
+        | EndPoint
+        | DataStore
+        | CorrelationProperty
+        | GlobalConversation
+        | GlobalChoreographyTask
+        | Choreography
+        | Collaboration
+        | Category
+        | RootElement
+    ] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    resource: list[Resource] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    process: list[Process] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    partner_role: list[PartnerRole] = field(
-        default_factory=list,
-        metadata={
-            "name": "partnerRole",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    partner_entity: list[PartnerEntity] = field(
-        default_factory=list,
-        metadata={
-            "name": "partnerEntity",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    message: list[Message] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    item_definition: list[ItemDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "itemDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    interface: list[Interface] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    global_user_task: list[GlobalUserTask] = field(
-        default_factory=list,
-        metadata={
-            "name": "globalUserTask",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    global_task: list[GlobalTask] = field(
-        default_factory=list,
-        metadata={
-            "name": "globalTask",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    global_script_task: list[GlobalScriptTask] = field(
-        default_factory=list,
-        metadata={
-            "name": "globalScriptTask",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    global_manual_task: list[GlobalManualTask] = field(
-        default_factory=list,
-        metadata={
-            "name": "globalManualTask",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    global_business_rule_task: list[GlobalBusinessRuleTask] = field(
-        default_factory=list,
-        metadata={
-            "name": "globalBusinessRuleTask",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    timer_event_definition: list[TimerEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "timerEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    terminate_event_definition: list[TerminateEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "terminateEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    signal_event_definition: list[SignalEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "signalEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    message_event_definition: list[MessageEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "messageEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    link_event_definition: list[LinkEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "linkEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    escalation_event_definition: list[EscalationEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "escalationEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    error_event_definition: list[ErrorEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "errorEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    conditional_event_definition: list[ConditionalEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "conditionalEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    compensate_event_definition: list[CompensateEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "compensateEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    cancel_event_definition: list[CancelEventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "cancelEventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    event_definition: list[EventDefinition] = field(
-        default_factory=list,
-        metadata={
-            "name": "eventDefinition",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    escalation: list[Escalation] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    error: list[Error] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    end_point: list[EndPoint] = field(
-        default_factory=list,
-        metadata={
-            "name": "endPoint",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    data_store: list[DataStore] = field(
-        default_factory=list,
-        metadata={
-            "name": "dataStore",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    correlation_property: list[CorrelationProperty] = field(
-        default_factory=list,
-        metadata={
-            "name": "correlationProperty",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    global_conversation: list[GlobalConversation] = field(
-        default_factory=list,
-        metadata={
-            "name": "globalConversation",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    global_choreography_task: list[GlobalChoreographyTask] = field(
-        default_factory=list,
-        metadata={
-            "name": "globalChoreographyTask",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    choreography: list[Choreography] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    collaboration: list[Collaboration] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    category: list[Category] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    root_element: list[RootElement] = field(
-        default_factory=list,
-        metadata={
-            "name": "rootElement",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "signal",
+                    "type": Signal,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "resource",
+                    "type": Resource,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "process",
+                    "type": Process,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "partnerRole",
+                    "type": PartnerRole,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "partnerEntity",
+                    "type": PartnerEntity,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "message",
+                    "type": Message,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "itemDefinition",
+                    "type": ItemDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "interface",
+                    "type": Interface,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "globalUserTask",
+                    "type": GlobalUserTask,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "globalTask",
+                    "type": GlobalTask,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "globalScriptTask",
+                    "type": GlobalScriptTask,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "globalManualTask",
+                    "type": GlobalManualTask,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "globalBusinessRuleTask",
+                    "type": GlobalBusinessRuleTask,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "timerEventDefinition",
+                    "type": TimerEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "terminateEventDefinition",
+                    "type": TerminateEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "signalEventDefinition",
+                    "type": SignalEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "messageEventDefinition",
+                    "type": MessageEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "linkEventDefinition",
+                    "type": LinkEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "escalationEventDefinition",
+                    "type": EscalationEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "errorEventDefinition",
+                    "type": ErrorEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "conditionalEventDefinition",
+                    "type": ConditionalEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "compensateEventDefinition",
+                    "type": CompensateEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "cancelEventDefinition",
+                    "type": CancelEventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "eventDefinition",
+                    "type": EventDefinition,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "escalation",
+                    "type": Escalation,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "error",
+                    "type": Error,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "endPoint",
+                    "type": EndPoint,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "dataStore",
+                    "type": DataStore,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "correlationProperty",
+                    "type": CorrelationProperty,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "globalConversation",
+                    "type": GlobalConversation,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "globalChoreographyTask",
+                    "type": GlobalChoreographyTask,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "choreography",
+                    "type": Choreography,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "collaboration",
+                    "type": Collaboration,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "category",
+                    "type": Category,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "rootElement",
+                    "type": RootElement,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+            ),
         },
     )
     bpmndiagram: list[Bpmndiagram] = field(

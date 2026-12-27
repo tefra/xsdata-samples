@@ -15,31 +15,30 @@ class TResourceRole(TBaseElement):
     class Meta:
         name = "tResourceRole"
 
-    resource_ref: QName | None = field(
-        default=None,
-        metadata={
-            "name": "resourceRef",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    resource_parameter_binding: list[ResourceParameterBinding] = field(
+    resource_ref_or_resource_parameter_binding_or_resource_assignment_expression: list[
+        QName | ResourceParameterBinding | ResourceAssignmentExpression
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "resourceParameterBinding",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "resourceRef",
+                    "type": QName,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "resourceParameterBinding",
+                    "type": ResourceParameterBinding,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "resourceAssignmentExpression",
+                    "type": ResourceAssignmentExpression,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+            ),
         },
-    )
-    resource_assignment_expression: ResourceAssignmentExpression | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "resourceAssignmentExpression",
-                "type": "Element",
-                "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-            },
-        )
     )
     name: str | None = field(
         default=None,

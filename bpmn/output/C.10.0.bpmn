@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <semantic:definitions xmlns:semantic="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:sdmn="https://www.omg.org/spec/SDMN/" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:dmn="https://www.omg.org/spec/DMN/20240513/MODEL/" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" xmlns:trisobpmn="http://www.trisotech.com/2014/triso/bpmn" xmlns:triso="http://www.trisotech.com/2015/triso/modeling" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:openapi="https://openapis.org/omg/extension/1.0" xmlns:boxedext="https://www.trisotech.com/spec/DMN/20191111/EXT/" xmlns:tc="http://www.omg.org/spec/DMN/20160719/testcase" xmlns:rss="http://purl.org/rss/2.0/" xmlns:bpsim="http://www.bpsim.org/schemas/1.0" xmlns:trisofeed="http://trisotech.com/feed" xmlns:ot="http://www.omninet.de/ot/bpmn/v1" xmlns:aris="http://www.softwareag.com/aris/attributes" xmlns:arisebpmn="http://www.softwareag.com/aris/ebpmn" xmlns:deco="http://www.omg.org/spec/BPMN/non-normative/extensions/envelope-decorator-bounds/1.0" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" xmlns:feel="https://www.omg.org/spec/DMN/20240513/FEEL/" xmlns:drools="http://www.jboss.org/drools" xmlns:asyncapi="https://asyncapi.org/omg/extension/1.0" xmlns="http://www.softwareag.com/aris/bpmn2" xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:scedi="https://www.omg.org/spec/SCE/DI/" xmlns:scedc="https://www.omg.org/spec/SCE/DC/" xmlns:activiti="http://activiti.org/bpmn" xmlns:camunda="http://camunda.org/schema/1.0/bpmn" xmlns:flowable="http://flowable.org/bpmn" xmlns:kp="http://knowprocess.com/bpmn" xmlns:travelPlanning="http://www.trisotech.com/definitions/_1a8e6ac5-c038-4a51-a69c-fcfa48532d33" id="Definitions__3" name="C.10.0" targetNamespace="http://www.softwareag.com/aris/bpmn2" exporter="KnowProcess Modeler" exporterVersion="4.1.0" xml:lang="en" triso:translationLanguages="" trisobpmn:logoChoice="Default" kp:extra-namespaces="{}">
   <semantic:import namespace="http://www.trisotech.com/definitions/_1a8e6ac5-c038-4a51-a69c-fcfa48532d33" location="Travel Planning.sdmn" importType="https://www.omg.org/spec/SDMN/"/>
+  <semantic:itemDefinition id="itemDefinition_qpgidbr63" structureRef="tHotelReservation"/>
+  <semantic:itemDefinition id="itemDefinition_vlo3517az" structureRef="tTravelTicket"/>
+  <semantic:itemDefinition id="_triso-default-bpmnItemDefinition-string_id" triso:basicType="true" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:name="triso_string" structureRef="feel:string"/>
+  <semantic:itemDefinition id="_triso-default-bpmnItemDefinition-Any_id" triso:basicType="true" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:name="triso_Any" structureRef="feel:Any"/>
+  <semantic:itemDefinition id="_9765ffd2-35b3-4958-bddc-ef1ba5d8ebb4" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:name="Item Definition ⦀ Text" triso:parameterType="feel:string" structureRef="feel:list"/>
+  <semantic:collaboration id="_4" arisebpmn:type="MT_ENTERPRISE_BPMN_COLLABORATION" ot:outerProcess="_9" name="04 Travel Planning - ADONIS">
+    <semantic:participant id="_5" triso:readOnly="false" name="Client"/>
+    <semantic:participant id="_7" triso:readOnly="false" name="Travel Planning" processRef="_8"/>
+    <semantic:messageFlow id="_76" triso:readOnly="false" sourceRef="_5" targetRef="_33"/>
+    <semantic:messageFlow id="_80" triso:readOnly="false" sourceRef="_5" targetRef="_38"/>
+    <semantic:messageFlow id="_77" triso:readOnly="false" sourceRef="_45" targetRef="_5"/>
+    <semantic:messageFlow id="_78" triso:readOnly="false" sourceRef="_18" targetRef="_5"/>
+    <semantic:messageFlow id="_79" triso:readOnly="false" sourceRef="_31" targetRef="_5"/>
+  </semantic:collaboration>
+  <semantic:dataStore id="_2" triso:readOnly="false" ot:displayName="HR system" ot:alias="HrSystem" triso:displayName="HR system" name="HR system"/>
+  <semantic:dataStore id="_1" triso:readOnly="false" ot:alias="dataStore1" triso:displayName="Calendar" name="Calendar"/>
   <semantic:process id="_8" triso:readOnly="false" triso:collectEnds="true" ot:displayName="Travel Planning" ot:alias="process2" name="Travel Planning" isExecutable="false">
     <semantic:extensionElements>
       <ot:startPermission/>
@@ -57,6 +73,9 @@
         <semantic:targetRef>DataInput__39</semantic:targetRef>
       </semantic:dataInputAssociation>
     </semantic:userTask>
+    <semantic:endEvent id="_41" triso:readOnly="false" ot:displayName="Trip planned" ot:alias="event7" name="Trip planned">
+      <semantic:incoming>_40</semantic:incoming>
+    </semantic:endEvent>
     <semantic:userTask id="_22" triso:readOnly="false" ot:displayName="Prepare confirmation email" ot:alias="task3" name="Prepare confirmation email">
       <semantic:extensionElements>
         <ot:userTaskDefinition displayApplyButton="false" displayOkButton="false" displayShowProcessButton="false" formType="ruleBased" reassignMode="explicit"/>
@@ -81,138 +100,6 @@
         <semantic:targetRef>DataInput__22_1</semantic:targetRef>
       </semantic:dataInputAssociation>
     </semantic:userTask>
-    <semantic:userTask id="_34" triso:readOnly="false" ot:displayName="Check client request" ot:alias="task4" name="Check client request">
-      <semantic:extensionElements>
-        <ot:userTaskDefinition displayApplyButton="false" displayOkButton="false" displayShowProcessButton="false" formType="ruleBased" reassignMode="explicit"/>
-      </semantic:extensionElements>
-      <semantic:incoming>_32</semantic:incoming>
-      <semantic:outgoing>_47</semantic:outgoing>
-      <semantic:ioSpecification>
-        <semantic:dataInput id="DataInput__34" triso:readOnly="false"/>
-        <semantic:dataOutput id="DataOutput__34" triso:readOnly="false" triso:hidden="false"/>
-        <semantic:inputSet id="_01b80f50-4698-47b8-9ce4-2e91bb270b83">
-          <semantic:dataInputRefs>DataInput__34</semantic:dataInputRefs>
-        </semantic:inputSet>
-        <semantic:outputSet id="_cea41f46-ea44-4563-8fa3-243cba4bf462">
-          <semantic:dataOutputRefs>DataOutput__34</semantic:dataOutputRefs>
-        </semantic:outputSet>
-      </semantic:ioSpecification>
-      <semantic:dataInputAssociation id="_68">
-        <semantic:sourceRef>_48</semantic:sourceRef>
-        <semantic:targetRef>DataInput__34</semantic:targetRef>
-      </semantic:dataInputAssociation>
-      <semantic:dataOutputAssociation id="_66">
-        <semantic:sourceRef>DataOutput__34</semantic:sourceRef>
-        <semantic:targetRef>Reference__12</semantic:targetRef>
-      </semantic:dataOutputAssociation>
-    </semantic:userTask>
-    <semantic:userTask id="_24" triso:readOnly="false" ot:displayName="Check employee's availability" ot:alias="task2" name="Check employee's availability">
-      <semantic:extensionElements>
-        <ot:userTaskDefinition displayApplyButton="false" displayOkButton="false" displayShowProcessButton="false" formType="ruleBased" reassignMode="explicit"/>
-      </semantic:extensionElements>
-      <semantic:incoming>_26</semantic:incoming>
-      <semantic:outgoing>_23</semantic:outgoing>
-      <semantic:ioSpecification>
-        <semantic:dataInput id="DataInput__24" triso:readOnly="false"/>
-        <semantic:dataOutput id="DataOutput__24" triso:readOnly="false" triso:hidden="false"/>
-        <semantic:inputSet id="_1642b32b-405d-4e17-be45-c8e8113c7c99">
-          <semantic:dataInputRefs>DataInput__24</semantic:dataInputRefs>
-        </semantic:inputSet>
-        <semantic:outputSet id="_90dfafb3-8f88-457f-a8b5-104e4513b807">
-          <semantic:dataOutputRefs>DataOutput__24</semantic:dataOutputRefs>
-        </semantic:outputSet>
-      </semantic:ioSpecification>
-      <semantic:dataInputAssociation id="_71">
-        <semantic:sourceRef>Reference__1</semantic:sourceRef>
-        <semantic:targetRef>DataInput__24</semantic:targetRef>
-      </semantic:dataInputAssociation>
-      <semantic:dataOutputAssociation id="_70">
-        <semantic:sourceRef>DataOutput__24</semantic:sourceRef>
-        <semantic:targetRef>Reference__10</semantic:targetRef>
-      </semantic:dataOutputAssociation>
-    </semantic:userTask>
-    <semantic:startEvent id="_33" triso:readOnly="false" ot:displayName="E-mail received" ot:alias="event2" name="E-mail received">
-      <semantic:outgoing>_32</semantic:outgoing>
-      <semantic:messageEventDefinition id="Definition__33"/>
-    </semantic:startEvent>
-    <semantic:serviceTask id="_21" triso:readOnly="false" ot:displayName="Update employee's calendar" ot:connectorGuid="{00000000-0000-0000-0000-000000000000}" ot:alias="task1" name="Update employee's calendar">
-      <semantic:incoming>_28</semantic:incoming>
-      <semantic:outgoing>_20</semantic:outgoing>
-      <semantic:ioSpecification>
-        <semantic:dataOutput id="DataOutput__21" triso:readOnly="false" triso:hidden="false"/>
-        <semantic:inputSet/>
-        <semantic:outputSet id="_2aa79919-4bfb-4f24-98a5-965484a5db91">
-          <semantic:dataOutputRefs>DataOutput__21</semantic:dataOutputRefs>
-        </semantic:outputSet>
-      </semantic:ioSpecification>
-      <semantic:dataOutputAssociation id="_74">
-        <semantic:sourceRef>DataOutput__21</semantic:sourceRef>
-        <semantic:targetRef>Reference__1</semantic:targetRef>
-      </semantic:dataOutputAssociation>
-    </semantic:serviceTask>
-    <semantic:sequenceFlow id="_17" triso:readOnly="false" ot:alias="flow17" sourceRef="_18" targetRef="_19" isImmediate="false"/>
-    <semantic:sequenceFlow id="_20" triso:readOnly="false" ot:alias="flow5" sourceRef="_21" targetRef="_22" isImmediate="false"/>
-    <semantic:sequenceFlow id="_23" triso:readOnly="false" ot:alias="flow4" sourceRef="_24" targetRef="_25" isImmediate="false"/>
-    <semantic:sequenceFlow id="_26" triso:readOnly="false" ot:displayName="Yes" ot:alias="flow3" name="Yes" sourceRef="_27" targetRef="_24" isImmediate="false"/>
-    <semantic:sequenceFlow id="_28" triso:readOnly="false" ot:alias="flow2" sourceRef="_29" targetRef="_21" isImmediate="false"/>
-    <semantic:sequenceFlow id="_30" triso:readOnly="false" ot:displayName="No" ot:alias="flow7" name="No" sourceRef="_25" targetRef="_31" isImmediate="false"/>
-    <semantic:sequenceFlow id="_32" triso:readOnly="false" ot:alias="flow8" sourceRef="_33" targetRef="_34" isImmediate="false"/>
-    <semantic:sequenceFlow id="_35" triso:readOnly="false" ot:alias="flow18" sourceRef="_31" targetRef="_36" isImmediate="false"/>
-    <semantic:sequenceFlow id="_37" triso:readOnly="false" ot:alias="flow19" sourceRef="_38" targetRef="_39" isImmediate="false"/>
-    <semantic:sequenceFlow id="_40" triso:readOnly="false" ot:alias="flow20" sourceRef="_39" targetRef="_41" isImmediate="false"/>
-    <semantic:sequenceFlow id="_42" triso:readOnly="false" ot:displayName="Yes" ot:alias="flow1" name="Yes" sourceRef="_25" targetRef="_29" isImmediate="false"/>
-    <semantic:sequenceFlow id="_43" triso:readOnly="false" ot:displayName="No" ot:alias="flow10" name="No" sourceRef="_27" targetRef="_18" isImmediate="false"/>
-    <semantic:sequenceFlow id="_44" triso:readOnly="false" ot:alias="flow6" sourceRef="_22" targetRef="_45" isImmediate="false"/>
-    <semantic:sequenceFlow id="_46" triso:readOnly="false" ot:alias="flow11" sourceRef="_45" targetRef="_38" isImmediate="false"/>
-    <semantic:sequenceFlow id="_47" triso:readOnly="false" ot:alias="flow9" sourceRef="_34" targetRef="_27" isImmediate="false"/>
-    <semantic:sendTask id="_45" triso:readOnly="false" ot:displayName="Send confirmation email" ot:alias="task5" name="Send confirmation email">
-      <semantic:incoming>_44</semantic:incoming>
-      <semantic:outgoing>_46</semantic:outgoing>
-    </semantic:sendTask>
-    <semantic:intermediateThrowEvent id="_31" triso:readOnly="false" ot:displayName="Notify client personel not available" ot:alias="event1" name="Notify client personel not available">
-      <semantic:incoming>_30</semantic:incoming>
-      <semantic:outgoing>_35</semantic:outgoing>
-      <semantic:messageEventDefinition id="Definition__31"/>
-    </semantic:intermediateThrowEvent>
-    <semantic:intermediateThrowEvent id="_18" triso:readOnly="false" ot:displayName="Answer client directly" ot:alias="event3" name="Answer client directly">
-      <semantic:incoming>_43</semantic:incoming>
-      <semantic:outgoing>_17</semantic:outgoing>
-      <semantic:messageEventDefinition id="Definition__18"/>
-    </semantic:intermediateThrowEvent>
-    <semantic:intermediateCatchEvent id="_38" triso:readOnly="false" ot:displayName="Recieve meeting details" ot:alias="event4" name="Recieve meeting details">
-      <semantic:incoming>_46</semantic:incoming>
-      <semantic:outgoing>_37</semantic:outgoing>
-      <semantic:messageEventDefinition id="Definition__38"/>
-    </semantic:intermediateCatchEvent>
-    <semantic:exclusiveGateway id="_27" triso:readOnly="false" ot:displayName="On-site Meeting?" ot:alias="gateway2" name="On-site Meeting?" gatewayDirection="Diverging">
-      <semantic:incoming>_47</semantic:incoming>
-      <semantic:outgoing>_26</semantic:outgoing>
-      <semantic:outgoing>_43</semantic:outgoing>
-    </semantic:exclusiveGateway>
-    <semantic:exclusiveGateway id="_25" triso:readOnly="false" ot:displayName="Employee &#10;available?" ot:alias="gateway1" name="Employee &#10;available?" gatewayDirection="Diverging">
-      <semantic:incoming>_23</semantic:incoming>
-      <semantic:outgoing>_30</semantic:outgoing>
-      <semantic:outgoing>_42</semantic:outgoing>
-    </semantic:exclusiveGateway>
-    <semantic:endEvent id="_41" triso:readOnly="false" ot:displayName="Trip planned" ot:alias="event7" name="Trip planned">
-      <semantic:incoming>_40</semantic:incoming>
-    </semantic:endEvent>
-    <semantic:endEvent id="_19" triso:readOnly="false" ot:displayName="Client answered" ot:alias="event5" name="Client answered">
-      <semantic:incoming>_17</semantic:incoming>
-    </semantic:endEvent>
-    <semantic:endEvent id="_36" triso:readOnly="false" ot:displayName="No personnel available" ot:alias="event6" name="No personnel available">
-      <semantic:incoming>_35</semantic:incoming>
-    </semantic:endEvent>
-    <semantic:dataStoreReference id="Reference__2" triso:readOnly="false" ot:displayName="HR system" ot:alias="HrSystem" name="HR system" dataStoreRef="_2"/>
-    <semantic:dataStoreReference id="Reference__1" triso:readOnly="false" ot:alias="dataStore1" name="Calendar" dataStoreRef="_1"/>
-    <semantic:dataObjectReference id="Reference__11" triso:readOnly="false" ot:alias="dataObj3" name="Hotel reservation" dataObjectRef="_11"/>
-    <semantic:dataObjectReference id="Reference__13" triso:readOnly="false" ot:alias="dataObj4" name="Tickets" dataObjectRef="_13"/>
-    <semantic:dataObjectReference id="Reference__12" triso:readOnly="false" ot:alias="dataObj1" name="On-site meeting" dataObjectRef="_12"/>
-    <semantic:dataObjectReference id="Reference__10" triso:readOnly="false" ot:alias="dataObj2" name="Identified&#10;employee" dataObjectRef="_10"/>
-    <semantic:dataObject id="_10" triso:readOnly="false" ot:alias="dataObj2" triso:displayName="Identified&#10;employee" name="Identified&#10;employee"/>
-    <semantic:dataObject id="_13" triso:readOnly="false" ot:alias="dataObj4" triso:displayName="Tickets" name="Tickets" itemSubjectRef="itemDefinition_vlo3517az" isCollection="true"/>
-    <semantic:dataObject id="_12" triso:readOnly="false" ot:alias="dataObj1" triso:displayName="On-site meeting" name="On-site meeting"/>
-    <semantic:dataObject id="_11" triso:readOnly="false" ot:alias="dataObj3" triso:displayName="Hotel reservation" name="Hotel reservation" itemSubjectRef="itemDefinition_qpgidbr63"/>
     <semantic:callActivity id="_29" triso:readOnly="false" ot:displayName="Plan trip" ot:alias="activity1" name="Plan trip" calledElement="Process_ID-73a31a41-43d5-11f1-744d-b02628b36240">
       <semantic:incoming>_42</semantic:incoming>
       <semantic:outgoing>_28</semantic:outgoing>
@@ -241,6 +128,135 @@
         <semantic:targetRef>_59</semantic:targetRef>
       </semantic:dataOutputAssociation>
     </semantic:callActivity>
+    <semantic:serviceTask id="_21" triso:readOnly="false" ot:displayName="Update employee's calendar" ot:connectorGuid="{00000000-0000-0000-0000-000000000000}" ot:alias="task1" name="Update employee's calendar">
+      <semantic:incoming>_28</semantic:incoming>
+      <semantic:outgoing>_20</semantic:outgoing>
+      <semantic:ioSpecification>
+        <semantic:dataOutput id="DataOutput__21" triso:readOnly="false" triso:hidden="false"/>
+        <semantic:inputSet/>
+        <semantic:outputSet id="_2aa79919-4bfb-4f24-98a5-965484a5db91">
+          <semantic:dataOutputRefs>DataOutput__21</semantic:dataOutputRefs>
+        </semantic:outputSet>
+      </semantic:ioSpecification>
+      <semantic:dataOutputAssociation id="_74">
+        <semantic:sourceRef>DataOutput__21</semantic:sourceRef>
+        <semantic:targetRef>Reference__1</semantic:targetRef>
+      </semantic:dataOutputAssociation>
+    </semantic:serviceTask>
+    <semantic:intermediateCatchEvent id="_38" triso:readOnly="false" ot:displayName="Recieve meeting details" ot:alias="event4" name="Recieve meeting details">
+      <semantic:incoming>_46</semantic:incoming>
+      <semantic:outgoing>_37</semantic:outgoing>
+      <semantic:messageEventDefinition id="Definition__38"/>
+    </semantic:intermediateCatchEvent>
+    <semantic:sendTask id="_45" triso:readOnly="false" ot:displayName="Send confirmation email" ot:alias="task5" name="Send confirmation email">
+      <semantic:incoming>_44</semantic:incoming>
+      <semantic:outgoing>_46</semantic:outgoing>
+    </semantic:sendTask>
+    <semantic:dataStoreReference id="Reference__2" triso:readOnly="false" ot:displayName="HR system" ot:alias="HrSystem" name="HR system" dataStoreRef="_2"/>
+    <semantic:dataObjectReference id="Reference__11" triso:readOnly="false" ot:alias="dataObj3" name="Hotel reservation" dataObjectRef="_11"/>
+    <semantic:dataObjectReference id="Reference__13" triso:readOnly="false" ot:alias="dataObj4" name="Tickets" dataObjectRef="_13"/>
+    <semantic:endEvent id="_19" triso:readOnly="false" ot:displayName="Client answered" ot:alias="event5" name="Client answered">
+      <semantic:incoming>_17</semantic:incoming>
+    </semantic:endEvent>
+    <semantic:endEvent id="_36" triso:readOnly="false" ot:displayName="No personnel available" ot:alias="event6" name="No personnel available">
+      <semantic:incoming>_35</semantic:incoming>
+    </semantic:endEvent>
+    <semantic:intermediateThrowEvent id="_31" triso:readOnly="false" ot:displayName="Notify client personel not available" ot:alias="event1" name="Notify client personel not available">
+      <semantic:incoming>_30</semantic:incoming>
+      <semantic:outgoing>_35</semantic:outgoing>
+      <semantic:messageEventDefinition id="Definition__31"/>
+    </semantic:intermediateThrowEvent>
+    <semantic:intermediateThrowEvent id="_18" triso:readOnly="false" ot:displayName="Answer client directly" ot:alias="event3" name="Answer client directly">
+      <semantic:incoming>_43</semantic:incoming>
+      <semantic:outgoing>_17</semantic:outgoing>
+      <semantic:messageEventDefinition id="Definition__18"/>
+    </semantic:intermediateThrowEvent>
+    <semantic:userTask id="_34" triso:readOnly="false" ot:displayName="Check client request" ot:alias="task4" name="Check client request">
+      <semantic:extensionElements>
+        <ot:userTaskDefinition displayApplyButton="false" displayOkButton="false" displayShowProcessButton="false" formType="ruleBased" reassignMode="explicit"/>
+      </semantic:extensionElements>
+      <semantic:incoming>_32</semantic:incoming>
+      <semantic:outgoing>_47</semantic:outgoing>
+      <semantic:ioSpecification>
+        <semantic:dataInput id="DataInput__34" triso:readOnly="false"/>
+        <semantic:dataOutput id="DataOutput__34" triso:readOnly="false" triso:hidden="false"/>
+        <semantic:inputSet id="_01b80f50-4698-47b8-9ce4-2e91bb270b83">
+          <semantic:dataInputRefs>DataInput__34</semantic:dataInputRefs>
+        </semantic:inputSet>
+        <semantic:outputSet id="_cea41f46-ea44-4563-8fa3-243cba4bf462">
+          <semantic:dataOutputRefs>DataOutput__34</semantic:dataOutputRefs>
+        </semantic:outputSet>
+      </semantic:ioSpecification>
+      <semantic:dataInputAssociation id="_68">
+        <semantic:sourceRef>_48</semantic:sourceRef>
+        <semantic:targetRef>DataInput__34</semantic:targetRef>
+      </semantic:dataInputAssociation>
+      <semantic:dataOutputAssociation id="_66">
+        <semantic:sourceRef>DataOutput__34</semantic:sourceRef>
+        <semantic:targetRef>Reference__12</semantic:targetRef>
+      </semantic:dataOutputAssociation>
+    </semantic:userTask>
+    <semantic:startEvent id="_33" triso:readOnly="false" ot:displayName="E-mail received" ot:alias="event2" name="E-mail received">
+      <semantic:outgoing>_32</semantic:outgoing>
+      <semantic:messageEventDefinition id="Definition__33"/>
+    </semantic:startEvent>
+    <semantic:userTask id="_24" triso:readOnly="false" ot:displayName="Check employee's availability" ot:alias="task2" name="Check employee's availability">
+      <semantic:extensionElements>
+        <ot:userTaskDefinition displayApplyButton="false" displayOkButton="false" displayShowProcessButton="false" formType="ruleBased" reassignMode="explicit"/>
+      </semantic:extensionElements>
+      <semantic:incoming>_26</semantic:incoming>
+      <semantic:outgoing>_23</semantic:outgoing>
+      <semantic:ioSpecification>
+        <semantic:dataInput id="DataInput__24" triso:readOnly="false"/>
+        <semantic:dataOutput id="DataOutput__24" triso:readOnly="false" triso:hidden="false"/>
+        <semantic:inputSet id="_1642b32b-405d-4e17-be45-c8e8113c7c99">
+          <semantic:dataInputRefs>DataInput__24</semantic:dataInputRefs>
+        </semantic:inputSet>
+        <semantic:outputSet id="_90dfafb3-8f88-457f-a8b5-104e4513b807">
+          <semantic:dataOutputRefs>DataOutput__24</semantic:dataOutputRefs>
+        </semantic:outputSet>
+      </semantic:ioSpecification>
+      <semantic:dataInputAssociation id="_71">
+        <semantic:sourceRef>Reference__1</semantic:sourceRef>
+        <semantic:targetRef>DataInput__24</semantic:targetRef>
+      </semantic:dataInputAssociation>
+      <semantic:dataOutputAssociation id="_70">
+        <semantic:sourceRef>DataOutput__24</semantic:sourceRef>
+        <semantic:targetRef>Reference__10</semantic:targetRef>
+      </semantic:dataOutputAssociation>
+    </semantic:userTask>
+    <semantic:exclusiveGateway id="_27" triso:readOnly="false" ot:displayName="On-site Meeting?" ot:alias="gateway2" name="On-site Meeting?" gatewayDirection="Diverging">
+      <semantic:incoming>_47</semantic:incoming>
+      <semantic:outgoing>_26</semantic:outgoing>
+      <semantic:outgoing>_43</semantic:outgoing>
+    </semantic:exclusiveGateway>
+    <semantic:exclusiveGateway id="_25" triso:readOnly="false" ot:displayName="Employee &#10;available?" ot:alias="gateway1" name="Employee &#10;available?" gatewayDirection="Diverging">
+      <semantic:incoming>_23</semantic:incoming>
+      <semantic:outgoing>_30</semantic:outgoing>
+      <semantic:outgoing>_42</semantic:outgoing>
+    </semantic:exclusiveGateway>
+    <semantic:dataStoreReference id="Reference__1" triso:readOnly="false" ot:alias="dataStore1" name="Calendar" dataStoreRef="_1"/>
+    <semantic:dataObjectReference id="Reference__12" triso:readOnly="false" ot:alias="dataObj1" name="On-site meeting" dataObjectRef="_12"/>
+    <semantic:dataObjectReference id="Reference__10" triso:readOnly="false" ot:alias="dataObj2" name="Identified&#10;employee" dataObjectRef="_10"/>
+    <semantic:dataObject id="_10" triso:readOnly="false" ot:alias="dataObj2" triso:displayName="Identified&#10;employee" name="Identified&#10;employee"/>
+    <semantic:dataObject id="_13" triso:readOnly="false" ot:alias="dataObj4" triso:displayName="Tickets" name="Tickets" itemSubjectRef="itemDefinition_vlo3517az" isCollection="true"/>
+    <semantic:dataObject id="_12" triso:readOnly="false" ot:alias="dataObj1" triso:displayName="On-site meeting" name="On-site meeting"/>
+    <semantic:dataObject id="_11" triso:readOnly="false" ot:alias="dataObj3" triso:displayName="Hotel reservation" name="Hotel reservation" itemSubjectRef="itemDefinition_qpgidbr63"/>
+    <semantic:sequenceFlow id="_17" triso:readOnly="false" ot:alias="flow17" sourceRef="_18" targetRef="_19" isImmediate="false"/>
+    <semantic:sequenceFlow id="_20" triso:readOnly="false" ot:alias="flow5" sourceRef="_21" targetRef="_22" isImmediate="false"/>
+    <semantic:sequenceFlow id="_23" triso:readOnly="false" ot:alias="flow4" sourceRef="_24" targetRef="_25" isImmediate="false"/>
+    <semantic:sequenceFlow id="_26" triso:readOnly="false" ot:displayName="Yes" ot:alias="flow3" name="Yes" sourceRef="_27" targetRef="_24" isImmediate="false"/>
+    <semantic:sequenceFlow id="_28" triso:readOnly="false" ot:alias="flow2" sourceRef="_29" targetRef="_21" isImmediate="false"/>
+    <semantic:sequenceFlow id="_30" triso:readOnly="false" ot:displayName="No" ot:alias="flow7" name="No" sourceRef="_25" targetRef="_31" isImmediate="false"/>
+    <semantic:sequenceFlow id="_32" triso:readOnly="false" ot:alias="flow8" sourceRef="_33" targetRef="_34" isImmediate="false"/>
+    <semantic:sequenceFlow id="_35" triso:readOnly="false" ot:alias="flow18" sourceRef="_31" targetRef="_36" isImmediate="false"/>
+    <semantic:sequenceFlow id="_37" triso:readOnly="false" ot:alias="flow19" sourceRef="_38" targetRef="_39" isImmediate="false"/>
+    <semantic:sequenceFlow id="_40" triso:readOnly="false" ot:alias="flow20" sourceRef="_39" targetRef="_41" isImmediate="false"/>
+    <semantic:sequenceFlow id="_42" triso:readOnly="false" ot:displayName="Yes" ot:alias="flow1" name="Yes" sourceRef="_25" targetRef="_29" isImmediate="false"/>
+    <semantic:sequenceFlow id="_43" triso:readOnly="false" ot:displayName="No" ot:alias="flow10" name="No" sourceRef="_27" targetRef="_18" isImmediate="false"/>
+    <semantic:sequenceFlow id="_44" triso:readOnly="false" ot:alias="flow6" sourceRef="_22" targetRef="_45" isImmediate="false"/>
+    <semantic:sequenceFlow id="_46" triso:readOnly="false" ot:alias="flow11" sourceRef="_45" targetRef="_38" isImmediate="false"/>
+    <semantic:sequenceFlow id="_47" triso:readOnly="false" ot:alias="flow9" sourceRef="_34" targetRef="_27" isImmediate="false"/>
   </semantic:process>
   <semantic:process id="Process_ID-73a31a41-43d5-11f1-744d-b02628b36240" triso:readOnly="false" triso:collectEnds="true" name="Plan Trip" isExecutable="false">
     <semantic:ioSpecification>
@@ -255,6 +271,10 @@
         <semantic:dataOutputRefs>_8a969b23-b4b1-453c-8925-1cec72ddbaef</semantic:dataOutputRefs>
       </semantic:outputSet>
     </semantic:ioSpecification>
+    <semantic:dataObject id="ID-ee745c8c-43de-11f1-744d-b02628b36240" triso:readOnly="false" triso:displayName="Preferred hotel and travel means" name="Preferred hotel and travel means"/>
+    <semantic:startEvent id="ID-ee745c80-43de-11f1-744d-b02628b36240" triso:readOnly="false">
+      <semantic:outgoing>ID-ee745c84-43de-11f1-744d-b02628b36240</semantic:outgoing>
+    </semantic:startEvent>
     <semantic:userTask id="ID-ee745c82-43de-11f1-744d-b02628b36240" triso:readOnly="false" name="Request employee preferences">
       <semantic:incoming>ID-ee745c84-43de-11f1-744d-b02628b36240</semantic:incoming>
       <semantic:outgoing>_1b18998a-581e-4a9f-a591-b4f360261866</semantic:outgoing>
@@ -306,34 +326,14 @@
         <semantic:targetRef>_8a969b23-b4b1-453c-8925-1cec72ddbaef</semantic:targetRef>
       </semantic:dataOutputAssociation>
     </semantic:userTask>
-    <semantic:startEvent id="ID-ee745c80-43de-11f1-744d-b02628b36240" triso:readOnly="false">
-      <semantic:outgoing>ID-ee745c84-43de-11f1-744d-b02628b36240</semantic:outgoing>
-    </semantic:startEvent>
-    <semantic:sequenceFlow id="ID-ee745c84-43de-11f1-744d-b02628b36240" triso:readOnly="false" sourceRef="ID-ee745c80-43de-11f1-744d-b02628b36240" targetRef="ID-ee745c82-43de-11f1-744d-b02628b36240" isImmediate="false"/>
-    <semantic:sequenceFlow id="_1b18998a-581e-4a9f-a591-b4f360261866" triso:readOnly="false" sourceRef="ID-ee745c82-43de-11f1-744d-b02628b36240" targetRef="_5e0cd331-db4a-4561-9f7f-141eecba6967"/>
-    <semantic:sequenceFlow id="_c0e8a59b-136b-4e14-8ef4-a9b1ff8f13fa" triso:readOnly="false" sourceRef="_5e0cd331-db4a-4561-9f7f-141eecba6967" targetRef="_2a76b8fa-b11b-4f0a-9835-2a144fada546"/>
     <semantic:endEvent id="_2a76b8fa-b11b-4f0a-9835-2a144fada546" triso:readOnly="false">
       <semantic:incoming>_c0e8a59b-136b-4e14-8ef4-a9b1ff8f13fa</semantic:incoming>
     </semantic:endEvent>
     <semantic:dataObjectReference id="Reference_ID-ee745c8c-43de-11f1-744d-b02628b36240" triso:readOnly="false" name="Preferred hotel and travel means" dataObjectRef="ID-ee745c8c-43de-11f1-744d-b02628b36240"/>
-    <semantic:dataObject id="ID-ee745c8c-43de-11f1-744d-b02628b36240" triso:readOnly="false" triso:displayName="Preferred hotel and travel means" name="Preferred hotel and travel means"/>
+    <semantic:sequenceFlow id="ID-ee745c84-43de-11f1-744d-b02628b36240" triso:readOnly="false" sourceRef="ID-ee745c80-43de-11f1-744d-b02628b36240" targetRef="ID-ee745c82-43de-11f1-744d-b02628b36240" isImmediate="false"/>
+    <semantic:sequenceFlow id="_1b18998a-581e-4a9f-a591-b4f360261866" triso:readOnly="false" sourceRef="ID-ee745c82-43de-11f1-744d-b02628b36240" targetRef="_5e0cd331-db4a-4561-9f7f-141eecba6967"/>
+    <semantic:sequenceFlow id="_c0e8a59b-136b-4e14-8ef4-a9b1ff8f13fa" triso:readOnly="false" sourceRef="_5e0cd331-db4a-4561-9f7f-141eecba6967" targetRef="_2a76b8fa-b11b-4f0a-9835-2a144fada546"/>
   </semantic:process>
-  <semantic:itemDefinition id="itemDefinition_qpgidbr63" structureRef="tHotelReservation"/>
-  <semantic:itemDefinition id="itemDefinition_vlo3517az" structureRef="tTravelTicket"/>
-  <semantic:itemDefinition id="_triso-default-bpmnItemDefinition-string_id" triso:basicType="true" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:name="triso_string" structureRef="feel:string"/>
-  <semantic:itemDefinition id="_triso-default-bpmnItemDefinition-Any_id" triso:basicType="true" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:name="triso_Any" structureRef="feel:Any"/>
-  <semantic:itemDefinition id="_9765ffd2-35b3-4958-bddc-ef1ba5d8ebb4" triso:readOnly="false" triso:basicType="false" triso:definitionType="http://www.trisotech.com/2015/triso/modeling/ItemDefinitionType" triso:name="Item Definition ⦀ Text" triso:parameterType="feel:string" structureRef="feel:list"/>
-  <semantic:dataStore id="_2" triso:readOnly="false" ot:displayName="HR system" ot:alias="HrSystem" triso:displayName="HR system" name="HR system"/>
-  <semantic:dataStore id="_1" triso:readOnly="false" ot:alias="dataStore1" triso:displayName="Calendar" name="Calendar"/>
-  <semantic:collaboration id="_4" arisebpmn:type="MT_ENTERPRISE_BPMN_COLLABORATION" ot:outerProcess="_9" name="04 Travel Planning - ADONIS">
-    <semantic:participant id="_5" triso:readOnly="false" name="Client"/>
-    <semantic:participant id="_7" triso:readOnly="false" name="Travel Planning" processRef="_8"/>
-    <semantic:messageFlow id="_76" triso:readOnly="false" sourceRef="_5" targetRef="_33"/>
-    <semantic:messageFlow id="_80" triso:readOnly="false" sourceRef="_5" targetRef="_38"/>
-    <semantic:messageFlow id="_77" triso:readOnly="false" sourceRef="_45" targetRef="_5"/>
-    <semantic:messageFlow id="_78" triso:readOnly="false" sourceRef="_18" targetRef="_5"/>
-    <semantic:messageFlow id="_79" triso:readOnly="false" sourceRef="_31" targetRef="_5"/>
-  </semantic:collaboration>
   <bpmndi:BPMNDiagram name="C.10.0.2" id="ID-73a31a41-43d5-11f1-744d-b02628b36240">
     <bpmndi:BPMNPlane id="Plane_ID-73a31a41-43d5-11f1-744d-b02628b36240" trisobpmn:diagramWidth="1485" trisobpmn:diagramHeight="1050" bpmnElement="Process_ID-73a31a41-43d5-11f1-744d-b02628b36240">
       <bpmndi:BPMNShape id="Shape_ID-ee745c80-43de-11f1-744d-b02628b36240" color:background-color="#ffffff" color:border-color="#72ab16" bpmnElement="ID-ee745c80-43de-11f1-744d-b02628b36240">
@@ -366,6 +366,12 @@
           <dc:Bounds x="393.62" y="247.12" width="90.0" height="16.0"/>
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="dataAssoc_Reference_ID-ee745c8c-43de-11f1-744d-b02628b36240_to__5e0cd331-db4a-4561-9f7f-141eecba6967_di" bpmnElement="dataAssoc_Reference_ID-ee745c8c-43de-11f1-744d-b02628b36240_to__5e0cd331-db4a-4561-9f7f-141eecba6967">
+        <di:waypoint x="364.53999999999996" y="155.9"/>
+        <di:waypoint x="414.62" y="155.9"/>
+        <di:waypoint x="414.62" y="217.12"/>
+        <bpmndi:BPMNLabel/>
+      </bpmndi:BPMNEdge>
       <bpmndi:BPMNShape id="_0667afb8-f6b2-4b25-aebe-e61131dd9e68" color:background-color="#ffffff" color:border-color="#000000" bpmnElement="_2a76b8fa-b11b-4f0a-9835-2a144fada546">
         <dc:Bounds x="541.62" y="237.12" width="36.0" height="36.0"/>
         <bpmndi:BPMNLabel color:color="#000000" triso:defaultBounds="true" labelStyle="LSID-73a31a41-43d5-11f1-744d-b02628b36240_0">
@@ -384,12 +390,6 @@
           <dc:Bounds x="444.5" y="192.93" width="110.0" height="16.0"/>
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNEdge id="dataAssoc_Reference_ID-ee745c8c-43de-11f1-744d-b02628b36240_to__5e0cd331-db4a-4561-9f7f-141eecba6967_di" bpmnElement="dataAssoc_Reference_ID-ee745c8c-43de-11f1-744d-b02628b36240_to__5e0cd331-db4a-4561-9f7f-141eecba6967">
-        <di:waypoint x="364.53999999999996" y="155.9"/>
-        <di:waypoint x="414.62" y="155.9"/>
-        <di:waypoint x="414.62" y="217.12"/>
-        <bpmndi:BPMNLabel/>
-      </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Edge_ID-ee745c84-43de-11f1-744d-b02628b36240" color:border-color="#666666" bpmnElement="ID-ee745c84-43de-11f1-744d-b02628b36240">
         <di:waypoint x="159.02" y="255.12"/>
         <di:waypoint x="231.31" y="255.12"/>
