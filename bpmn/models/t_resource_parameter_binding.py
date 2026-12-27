@@ -15,20 +15,22 @@ class TResourceParameterBinding(TBaseElement):
     class Meta:
         name = "tResourceParameterBinding"
 
-    formal_expression: FormalExpression | None = field(
-        default=None,
+    formal_expression_or_expression: FormalExpression | Expression = field(
         metadata={
-            "name": "formalExpression",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    expression: Expression | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "formalExpression",
+                    "type": FormalExpression,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "expression",
+                    "type": Expression,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+            ),
+        }
     )
     parameter_ref: QName = field(
         metadata={

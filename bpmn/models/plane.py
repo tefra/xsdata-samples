@@ -15,26 +15,27 @@ class Plane(Node):
     class Meta:
         namespace = "http://www.omg.org/spec/DD/20100524/DI"
 
-    bpmnshape: list[Bpmnshape] = field(
+    bpmnshape_or_bpmnedge_or_diagram_element: list[
+        Bpmnshape | Bpmnedge | DiagramElement
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "BPMNShape",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/DI",
-        },
-    )
-    bpmnedge: list[Bpmnedge] = field(
-        default_factory=list,
-        metadata={
-            "name": "BPMNEdge",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/DI",
-        },
-    )
-    diagram_element: list[DiagramElement] = field(
-        default_factory=list,
-        metadata={
-            "name": "DiagramElement",
-            "type": "Element",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "BPMNShape",
+                    "type": Bpmnshape,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/DI",
+                },
+                {
+                    "name": "BPMNEdge",
+                    "type": Bpmnedge,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/DI",
+                },
+                {
+                    "name": "DiagramElement",
+                    "type": DiagramElement,
+                },
+            ),
         },
     )

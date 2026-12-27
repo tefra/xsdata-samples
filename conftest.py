@@ -4,6 +4,7 @@ from pathlib import Path
 from typing import Any
 
 import pytest
+from lxml import etree
 from xsdata.formats.dataclass.context import XmlContext
 from xsdata.formats.dataclass.parsers import JsonParser, XmlParser
 from xsdata.formats.dataclass.serializers import (
@@ -14,6 +15,11 @@ from xsdata.formats.dataclass.serializers import (
 )
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
 from xsdata.utils.debug import convert
+
+
+def get_tags(root: etree._Element) -> list[str]:
+    return [element.tag for element in root.iter("*")]
+
 
 _session_context_data: dict[str, Any] = {}
 

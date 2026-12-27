@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bpmn2:definitions xmlns:bpmn2="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:zeebe="http://camunda.org/schema/zeebe/1.0" xmlns:modeler="http://camunda.org/schema/modeler/1.0" xmlns:camunda="http://camunda.org/schema/1.0/bpmn" id="_5SVkEIXnEeSmwfgVk-ryvQ" targetNamespace="http://camunda.org/schema/1.0/bpmn" exporter="Camunda Web Modeler" exporterVersion="3cd8340" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.1.0" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd" camunda:diagramRelationId="8dc12e9b-19d8-4ead-b538-41e8a4a9b4b2">
   <bpmn2:import namespace="http://bpmn.io/schema/bpmn/Definitions_1" location="C.9.1.bpmn" importType="http://www.omg.org/spec/BPMN/20100524/MODEL"/>
+  <bpmn2:collaboration id="Collaboration_CustomerOnboarding">
+    <bpmn2:participant id="Participant_00" name="Customer Onboarding" processRef="customer_onboarding_en"/>
+  </bpmn2:collaboration>
   <bpmn2:process id="customer_onboarding_en" name="Customer Onboarding" isExecutable="true">
     <bpmn2:extensionElements>
       <zeebe:userTaskForm id="userTaskForm_0khiqpl">{
@@ -71,68 +74,6 @@
   }
 }</zeebe:userTaskForm>
     </bpmn2:extensionElements>
-    <bpmn2:subProcess id="Activity_1ke2ixr" triggeredByEvent="true">
-      <bpmn2:userTask id="UserTask_HandleTimeout" name="Handle Timeout">
-        <bpmn2:documentation>Manually handles the timeout</bpmn2:documentation>
-        <bpmn2:incoming>Flow_151qlxc</bpmn2:incoming>
-        <bpmn2:outgoing>Flow_0dppbeu</bpmn2:outgoing>
-      </bpmn2:userTask>
-      <bpmn2:startEvent id="StartErrorEvent_Timeout" name="Timeout">
-        <bpmn2:documentation>Catches timeout error event and starts the subprocess</bpmn2:documentation>
-        <bpmn2:outgoing>Flow_151qlxc</bpmn2:outgoing>
-        <bpmn2:errorEventDefinition id="ErrorEventDefinition_0ra1xn3" errorRef="Error_1u68flh"/>
-      </bpmn2:startEvent>
-      <bpmn2:sequenceFlow id="Flow_151qlxc" sourceRef="StartErrorEvent_Timeout" targetRef="UserTask_HandleTimeout"/>
-      <bpmn2:sequenceFlow id="Flow_0dppbeu" sourceRef="UserTask_HandleTimeout" targetRef="EndMessageEvent_Timeout"/>
-      <bpmn2:endEvent id="EndMessageEvent_Timeout" name="Timeout handled">
-        <bpmn2:documentation>Ends the subprocess and send message timeout handled</bpmn2:documentation>
-        <bpmn2:extensionElements>
-          <zeebe:taskDefinition type="timeoutHandled"/>
-        </bpmn2:extensionElements>
-        <bpmn2:incoming>Flow_0dppbeu</bpmn2:incoming>
-        <bpmn2:messageEventDefinition id="MessageEventDefinition_0tax7tp"/>
-      </bpmn2:endEvent>
-    </bpmn2:subProcess>
-    <bpmn2:subProcess id="Activity_0vp33kx" triggeredByEvent="true">
-      <bpmn2:startEvent id="StartMessageEvent_CancellationRequested" name="Cancelation requested">
-        <bpmn2:documentation>Customer onboarding cancellation message received</bpmn2:documentation>
-        <bpmn2:outgoing>Flow_12nmks0</bpmn2:outgoing>
-        <bpmn2:messageEventDefinition id="MessageEventDefinition_0tj9nv6" messageRef="Message_0dm6uaq"/>
-      </bpmn2:startEvent>
-      <bpmn2:serviceTask id="ServiceTask_CancelApplication" name="Cancel application">
-        <bpmn2:documentation>Cancel application</bpmn2:documentation>
-        <bpmn2:extensionElements>
-          <zeebe:taskDefinition type="cancelApplication"/>
-        </bpmn2:extensionElements>
-        <bpmn2:incoming>Flow_12nmks0</bpmn2:incoming>
-        <bpmn2:outgoing>Flow_19iipc6</bpmn2:outgoing>
-      </bpmn2:serviceTask>
-      <bpmn2:sequenceFlow id="Flow_12nmks0" sourceRef="StartMessageEvent_CancellationRequested" targetRef="ServiceTask_CancelApplication"/>
-      <bpmn2:sequenceFlow id="Flow_19iipc6" sourceRef="ServiceTask_CancelApplication" targetRef="ParallelGateway_CancelApplication"/>
-      <bpmn2:sequenceFlow id="Flow_0qrakss" sourceRef="ParallelGateway_CancelApplication" targetRef="EndMessageEvent_InformCustomer"/>
-      <bpmn2:sequenceFlow id="Flow_1jml1az" sourceRef="ParallelGateway_CancelApplication" targetRef="EndMessageEvent_InformOperations"/>
-      <bpmn2:parallelGateway id="ParallelGateway_CancelApplication">
-        <bpmn2:incoming>Flow_19iipc6</bpmn2:incoming>
-        <bpmn2:outgoing>Flow_0qrakss</bpmn2:outgoing>
-        <bpmn2:outgoing>Flow_1jml1az</bpmn2:outgoing>
-      </bpmn2:parallelGateway>
-      <bpmn2:endEvent id="EndMessageEvent_InformCustomer" name="Customer notified about successful cancelation">
-        <bpmn2:documentation>Inform customer of a successful cancelation</bpmn2:documentation>
-        <bpmn2:extensionElements>
-          <zeebe:taskDefinition type="informCustomerSuccessfulCancelation"/>
-        </bpmn2:extensionElements>
-        <bpmn2:incoming>Flow_0qrakss</bpmn2:incoming>
-        <bpmn2:messageEventDefinition id="MessageEventDefinition_0j82oqj"/>
-      </bpmn2:endEvent>
-      <bpmn2:endEvent id="EndMessageEvent_InformOperations" name="Operations Team notified about successful cancelation">
-        <bpmn2:documentation>Inform operations team of a successful cancelation</bpmn2:documentation>
-        <bpmn2:extensionElements>
-          <zeebe:taskDefinition type="informOperationsSuccessfulCancelation"/>
-        </bpmn2:extensionElements>
-        <bpmn2:incoming>Flow_1jml1az</bpmn2:incoming>
-        <bpmn2:messageEventDefinition id="MessageEventDefinition_1qmp27r"/>
-      </bpmn2:endEvent>
-    </bpmn2:subProcess>
     <bpmn2:startEvent id="StartEvent_ApplicationReceived" name="Application received">
       <bpmn2:extensionElements>
         <zeebe:ioMapping>
@@ -141,64 +82,6 @@
       </bpmn2:extensionElements>
       <bpmn2:outgoing>SequenceFlow_6</bpmn2:outgoing>
     </bpmn2:startEvent>
-    <bpmn2:serviceTask id="SendTask_SendPolicy" zeebe:modelerTemplate="io.camunda.connectors.SendGrid.v1.template" zeebe:modelerTemplateIcon="data:image/svg+xml;utf8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cpath%20d%3D%22M0.285706%205.40847H5.43837V10.5611H0.285706V5.40847Z%22%20fill%3D%22white%22%2F%3E%0A%3Cpath%20d%3D%22M0.285706%205.40847H5.43837V10.5611H0.285706V5.40847Z%22%20fill%3D%22%2399E1F4%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%2010.5611L10.5611%2010.5616V15.6844H5.43837V10.5611Z%22%20fill%3D%22white%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%2010.5611L10.5611%2010.5616V15.6844H5.43837V10.5611Z%22%20fill%3D%22%2399E1F4%22%2F%3E%0A%3Cpath%20d%3D%22M0.285706%2015.6846L5.43837%2015.6844V15.7143H0.285706V15.6846ZM0.285706%2010.5619H5.43837V15.6844L0.285706%2015.6846V10.5619Z%22%20fill%3D%22%231A82E2%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%200.285706H10.5611V5.40847H5.43837V0.285706ZM10.5616%205.43837H15.7143V10.5611H10.5616V5.43837Z%22%20fill%3D%22%2300B3E3%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%2010.5611L10.5611%2010.5616V5.40847H5.43837V10.5611Z%22%20fill%3D%22%23009DD9%22%2F%3E%0A%3Cpath%20d%3D%22M10.5611%200.285706H15.7143V5.40847H10.5611V0.285706Z%22%20fill%3D%22%231A82E2%22%2F%3E%0A%3Cpath%20d%3D%22M10.5611%205.40847H15.7143V5.43837H10.5616L10.5611%205.40847Z%22%20fill%3D%22%231A82E2%22%2F%3E%0A%3C%2Fsvg%3E" name="Send confirmation">
-      <bpmn2:extensionElements>
-        <zeebe:taskDefinition type="io.camunda:sendgrid:1"/>
-        <zeebe:ioMapping>
-          <zeebe:input source="demo@camunda.com" target="from.email"/>
-          <zeebe:input source="d-0d0120b0c7f148ef8a1c262f2cf07092" target="template.id"/>
-          <zeebe:input source="secrets.SENDGRID_DEMO" target="apiKey"/>
-          <zeebe:input source="= corporation" target="from.name"/>
-          <zeebe:input source="= applicant.name" target="to.name"/>
-          <zeebe:input source="= applicant.email" target="to.email"/>
-          <zeebe:input source="= {&#10;    &quot;name&quot;: applicant.name,&#10;    &quot;applicationNumber&quot;: applicationNumber,&#10;    &quot;product&quot;: product&#10;}" target="template.data"/>
-        </zeebe:ioMapping>
-      </bpmn2:extensionElements>
-      <bpmn2:incoming>SequenceFlow_10</bpmn2:incoming>
-      <bpmn2:outgoing>SequenceFlow_11</bpmn2:outgoing>
-    </bpmn2:serviceTask>
-    <bpmn2:serviceTask id="ServiceTask_DeliverPolicy" name="Deliver confirmation">
-      <bpmn2:documentation>Deliver policy</bpmn2:documentation>
-      <bpmn2:extensionElements>
-        <zeebe:taskDefinition type="issuePolicy"/>
-      </bpmn2:extensionElements>
-      <bpmn2:incoming>SequenceFlow_ApplicationAccepted</bpmn2:incoming>
-      <bpmn2:incoming>SequenceFlow_Green</bpmn2:incoming>
-      <bpmn2:outgoing>SequenceFlow_10</bpmn2:outgoing>
-    </bpmn2:serviceTask>
-    <bpmn2:serviceTask id="ServiceTask_RejectPolicy" name="Reject application">
-      <bpmn2:documentation>Reject policy</bpmn2:documentation>
-      <bpmn2:extensionElements>
-        <zeebe:taskDefinition type="rejectPolicy"/>
-      </bpmn2:extensionElements>
-      <bpmn2:incoming>SequenceFlow_ApplicationDeclined</bpmn2:incoming>
-      <bpmn2:incoming>SequenceFlow_Red</bpmn2:incoming>
-      <bpmn2:outgoing>SequenceFlow_01vh1zw</bpmn2:outgoing>
-    </bpmn2:serviceTask>
-    <bpmn2:serviceTask id="SendTask_SendRejection" zeebe:modelerTemplate="io.camunda.connectors.SendGrid.v1.template" zeebe:modelerTemplateIcon="data:image/svg+xml;utf8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cpath%20d%3D%22M0.285706%205.40847H5.43837V10.5611H0.285706V5.40847Z%22%20fill%3D%22white%22%2F%3E%0A%3Cpath%20d%3D%22M0.285706%205.40847H5.43837V10.5611H0.285706V5.40847Z%22%20fill%3D%22%2399E1F4%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%2010.5611L10.5611%2010.5616V15.6844H5.43837V10.5611Z%22%20fill%3D%22white%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%2010.5611L10.5611%2010.5616V15.6844H5.43837V10.5611Z%22%20fill%3D%22%2399E1F4%22%2F%3E%0A%3Cpath%20d%3D%22M0.285706%2015.6846L5.43837%2015.6844V15.7143H0.285706V15.6846ZM0.285706%2010.5619H5.43837V15.6844L0.285706%2015.6846V10.5619Z%22%20fill%3D%22%231A82E2%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%200.285706H10.5611V5.40847H5.43837V0.285706ZM10.5616%205.43837H15.7143V10.5611H10.5616V5.43837Z%22%20fill%3D%22%2300B3E3%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%2010.5611L10.5611%2010.5616V5.40847H5.43837V10.5611Z%22%20fill%3D%22%23009DD9%22%2F%3E%0A%3Cpath%20d%3D%22M10.5611%200.285706H15.7143V5.40847H10.5611V0.285706Z%22%20fill%3D%22%231A82E2%22%2F%3E%0A%3Cpath%20d%3D%22M10.5611%205.40847H15.7143V5.43837H10.5616L10.5611%205.40847Z%22%20fill%3D%22%231A82E2%22%2F%3E%0A%3C%2Fsvg%3E" name="Send rejection">
-      <bpmn2:extensionElements>
-        <zeebe:ioMapping>
-          <zeebe:input source="secrets.SENDGRID_DEMO" target="apiKey"/>
-          <zeebe:input source="demo@camunda.com" target="from.email"/>
-          <zeebe:input source="d-aa6a58aaded54a83884518433ac2dd56" target="template.id"/>
-          <zeebe:input source="= {&#10;    &quot;name&quot;: applicant.name&#10;}" target="template.data"/>
-          <zeebe:input source="= applicant.email" target="to.email"/>
-          <zeebe:input source="= applicant.name" target="to.name"/>
-          <zeebe:input source="= corporation" target="from.name"/>
-        </zeebe:ioMapping>
-        <zeebe:taskDefinition type="io.camunda:sendgrid:1"/>
-      </bpmn2:extensionElements>
-      <bpmn2:incoming>SequenceFlow_01vh1zw</bpmn2:incoming>
-      <bpmn2:outgoing>SequenceFlow_13</bpmn2:outgoing>
-    </bpmn2:serviceTask>
-    <bpmn2:serviceTask id="ServiceTask_GetCreditScore" name="Get credit score">
-      <bpmn2:documentation>Gets credit score for prospect client</bpmn2:documentation>
-      <bpmn2:extensionElements>
-        <zeebe:taskDefinition type="calculateScore"/>
-      </bpmn2:extensionElements>
-      <bpmn2:incoming>SequenceFlow_6</bpmn2:incoming>
-      <bpmn2:outgoing>SequenceFlow_1gd6p37</bpmn2:outgoing>
-    </bpmn2:serviceTask>
     <bpmn2:sequenceFlow id="SequenceFlow_1gd6p37" sourceRef="ServiceTask_GetCreditScore" targetRef="BusinessRuleTask_CheckApplicationAutomatically"/>
     <bpmn2:sequenceFlow id="SequenceFlow_01vh1zw" sourceRef="ServiceTask_RejectPolicy" targetRef="SendTask_SendRejection"/>
     <bpmn2:sequenceFlow id="SequenceFlow_13" name="" sourceRef="SendTask_SendRejection" targetRef="EndEvent_ApplicationRejected"/>
@@ -226,38 +109,68 @@
     <bpmn2:sequenceFlow id="Flow_0ik8h65" sourceRef="Activity_ManualCheck" targetRef="ExclusiveGateway_Decision"/>
     <bpmn2:sequenceFlow id="Flow_177paze" sourceRef="ErrorBoundaryEvent_FraudDetected" targetRef="SendTask_ReportFraud"/>
     <bpmn2:sequenceFlow id="Flow_0cvhizd" sourceRef="SendTask_ReportFraud" targetRef="TerminateEvent_ApplicationCanceledFraud"/>
-    <bpmn2:sendTask id="SendTask_ReportFraud" name="Report fraud">
-      <bpmn2:extensionElements>
-        <zeebe:taskDefinition type="reportFraud"/>
-      </bpmn2:extensionElements>
-      <bpmn2:incoming>Flow_177paze</bpmn2:incoming>
-      <bpmn2:outgoing>Flow_0cvhizd</bpmn2:outgoing>
-    </bpmn2:sendTask>
-    <bpmn2:exclusiveGateway id="ExclusiveGateway_Decision" name="Decision?">
-      <bpmn2:incoming>Flow_0ik8h65</bpmn2:incoming>
-      <bpmn2:outgoing>SequenceFlow_ApplicationAccepted</bpmn2:outgoing>
-      <bpmn2:outgoing>SequenceFlow_ApplicationDeclined</bpmn2:outgoing>
-    </bpmn2:exclusiveGateway>
-    <bpmn2:exclusiveGateway id="ExclusiveGateway_Risk" name="Risk?" default="SequenceFlow_Green">
-      <bpmn2:documentation>Route process based on risk, "green" automatic onboarding, "yellow" manual check, "red" automatic rejection</bpmn2:documentation>
-      <bpmn2:incoming>SequenceFlow_2</bpmn2:incoming>
-      <bpmn2:outgoing>SequenceFlow_Green</bpmn2:outgoing>
-      <bpmn2:outgoing>SequenceFlow_Red</bpmn2:outgoing>
-      <bpmn2:outgoing>SequenceFlow_Yellow</bpmn2:outgoing>
-    </bpmn2:exclusiveGateway>
-    <bpmn2:endEvent id="EndEvent_ApplicationIssued" name="Application&#10; issued">
-      <bpmn2:documentation>Customer onboarding process end application issued</bpmn2:documentation>
-      <bpmn2:incoming>SequenceFlow_11</bpmn2:incoming>
-    </bpmn2:endEvent>
-    <bpmn2:endEvent id="EndEvent_ApplicationRejected" name="Application &#10;rejected">
-      <bpmn2:documentation>Customer onboarding process end application rejected</bpmn2:documentation>
-      <bpmn2:incoming>SequenceFlow_13</bpmn2:incoming>
-    </bpmn2:endEvent>
-    <bpmn2:endEvent id="TerminateEvent_ApplicationCanceledFraud" name="Application canceled due to fraud">
-      <bpmn2:documentation>Customer onboarding process terminated due to fraud</bpmn2:documentation>
-      <bpmn2:incoming>Flow_0cvhizd</bpmn2:incoming>
-      <bpmn2:terminateEventDefinition id="TerminateEventDefinition_1am7et0"/>
-    </bpmn2:endEvent>
+    <bpmn2:subProcess id="Activity_1ke2ixr" triggeredByEvent="true">
+      <bpmn2:endEvent id="EndMessageEvent_Timeout" name="Timeout handled">
+        <bpmn2:documentation>Ends the subprocess and send message timeout handled</bpmn2:documentation>
+        <bpmn2:extensionElements>
+          <zeebe:taskDefinition type="timeoutHandled"/>
+        </bpmn2:extensionElements>
+        <bpmn2:incoming>Flow_0dppbeu</bpmn2:incoming>
+        <bpmn2:messageEventDefinition id="MessageEventDefinition_0tax7tp"/>
+      </bpmn2:endEvent>
+      <bpmn2:sequenceFlow id="Flow_151qlxc" sourceRef="StartErrorEvent_Timeout" targetRef="UserTask_HandleTimeout"/>
+      <bpmn2:sequenceFlow id="Flow_0dppbeu" sourceRef="UserTask_HandleTimeout" targetRef="EndMessageEvent_Timeout"/>
+      <bpmn2:startEvent id="StartErrorEvent_Timeout" name="Timeout">
+        <bpmn2:documentation>Catches timeout error event and starts the subprocess</bpmn2:documentation>
+        <bpmn2:outgoing>Flow_151qlxc</bpmn2:outgoing>
+        <bpmn2:errorEventDefinition id="ErrorEventDefinition_0ra1xn3" errorRef="Error_1u68flh"/>
+      </bpmn2:startEvent>
+      <bpmn2:userTask id="UserTask_HandleTimeout" name="Handle Timeout">
+        <bpmn2:documentation>Manually handles the timeout</bpmn2:documentation>
+        <bpmn2:incoming>Flow_151qlxc</bpmn2:incoming>
+        <bpmn2:outgoing>Flow_0dppbeu</bpmn2:outgoing>
+      </bpmn2:userTask>
+    </bpmn2:subProcess>
+    <bpmn2:subProcess id="Activity_0vp33kx" triggeredByEvent="true">
+      <bpmn2:startEvent id="StartMessageEvent_CancellationRequested" name="Cancelation requested">
+        <bpmn2:documentation>Customer onboarding cancellation message received</bpmn2:documentation>
+        <bpmn2:outgoing>Flow_12nmks0</bpmn2:outgoing>
+        <bpmn2:messageEventDefinition id="MessageEventDefinition_0tj9nv6" messageRef="Message_0dm6uaq"/>
+      </bpmn2:startEvent>
+      <bpmn2:sequenceFlow id="Flow_12nmks0" sourceRef="StartMessageEvent_CancellationRequested" targetRef="ServiceTask_CancelApplication"/>
+      <bpmn2:serviceTask id="ServiceTask_CancelApplication" name="Cancel application">
+        <bpmn2:documentation>Cancel application</bpmn2:documentation>
+        <bpmn2:extensionElements>
+          <zeebe:taskDefinition type="cancelApplication"/>
+        </bpmn2:extensionElements>
+        <bpmn2:incoming>Flow_12nmks0</bpmn2:incoming>
+        <bpmn2:outgoing>Flow_19iipc6</bpmn2:outgoing>
+      </bpmn2:serviceTask>
+      <bpmn2:sequenceFlow id="Flow_19iipc6" sourceRef="ServiceTask_CancelApplication" targetRef="ParallelGateway_CancelApplication"/>
+      <bpmn2:endEvent id="EndMessageEvent_InformCustomer" name="Customer notified about successful cancelation">
+        <bpmn2:documentation>Inform customer of a successful cancelation</bpmn2:documentation>
+        <bpmn2:extensionElements>
+          <zeebe:taskDefinition type="informCustomerSuccessfulCancelation"/>
+        </bpmn2:extensionElements>
+        <bpmn2:incoming>Flow_0qrakss</bpmn2:incoming>
+        <bpmn2:messageEventDefinition id="MessageEventDefinition_0j82oqj"/>
+      </bpmn2:endEvent>
+      <bpmn2:sequenceFlow id="Flow_0qrakss" sourceRef="ParallelGateway_CancelApplication" targetRef="EndMessageEvent_InformCustomer"/>
+      <bpmn2:parallelGateway id="ParallelGateway_CancelApplication">
+        <bpmn2:incoming>Flow_19iipc6</bpmn2:incoming>
+        <bpmn2:outgoing>Flow_0qrakss</bpmn2:outgoing>
+        <bpmn2:outgoing>Flow_1jml1az</bpmn2:outgoing>
+      </bpmn2:parallelGateway>
+      <bpmn2:sequenceFlow id="Flow_1jml1az" sourceRef="ParallelGateway_CancelApplication" targetRef="EndMessageEvent_InformOperations"/>
+      <bpmn2:endEvent id="EndMessageEvent_InformOperations" name="Operations Team notified about successful cancelation">
+        <bpmn2:documentation>Inform operations team of a successful cancelation</bpmn2:documentation>
+        <bpmn2:extensionElements>
+          <zeebe:taskDefinition type="informOperationsSuccessfulCancelation"/>
+        </bpmn2:extensionElements>
+        <bpmn2:incoming>Flow_1jml1az</bpmn2:incoming>
+        <bpmn2:messageEventDefinition id="MessageEventDefinition_1qmp27r"/>
+      </bpmn2:endEvent>
+    </bpmn2:subProcess>
     <bpmn2:callActivity id="Activity_ManualCheck" name="Manual Check" calledElement="ManualCheck">
       <bpmn2:extensionElements>
         <zeebe:calledElement processId="ManualCheck" propagateAllChildVariables="false"/>
@@ -265,6 +178,93 @@
       <bpmn2:incoming>SequenceFlow_Yellow</bpmn2:incoming>
       <bpmn2:outgoing>Flow_0ik8h65</bpmn2:outgoing>
     </bpmn2:callActivity>
+    <bpmn2:endEvent id="EndEvent_ApplicationIssued" name="Application&#10; issued">
+      <bpmn2:documentation>Customer onboarding process end application issued</bpmn2:documentation>
+      <bpmn2:incoming>SequenceFlow_11</bpmn2:incoming>
+    </bpmn2:endEvent>
+    <bpmn2:serviceTask id="SendTask_SendPolicy" zeebe:modelerTemplate="io.camunda.connectors.SendGrid.v1.template" zeebe:modelerTemplateIcon="data:image/svg+xml;utf8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cpath%20d%3D%22M0.285706%205.40847H5.43837V10.5611H0.285706V5.40847Z%22%20fill%3D%22white%22%2F%3E%0A%3Cpath%20d%3D%22M0.285706%205.40847H5.43837V10.5611H0.285706V5.40847Z%22%20fill%3D%22%2399E1F4%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%2010.5611L10.5611%2010.5616V15.6844H5.43837V10.5611Z%22%20fill%3D%22white%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%2010.5611L10.5611%2010.5616V15.6844H5.43837V10.5611Z%22%20fill%3D%22%2399E1F4%22%2F%3E%0A%3Cpath%20d%3D%22M0.285706%2015.6846L5.43837%2015.6844V15.7143H0.285706V15.6846ZM0.285706%2010.5619H5.43837V15.6844L0.285706%2015.6846V10.5619Z%22%20fill%3D%22%231A82E2%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%200.285706H10.5611V5.40847H5.43837V0.285706ZM10.5616%205.43837H15.7143V10.5611H10.5616V5.43837Z%22%20fill%3D%22%2300B3E3%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%2010.5611L10.5611%2010.5616V5.40847H5.43837V10.5611Z%22%20fill%3D%22%23009DD9%22%2F%3E%0A%3Cpath%20d%3D%22M10.5611%200.285706H15.7143V5.40847H10.5611V0.285706Z%22%20fill%3D%22%231A82E2%22%2F%3E%0A%3Cpath%20d%3D%22M10.5611%205.40847H15.7143V5.43837H10.5616L10.5611%205.40847Z%22%20fill%3D%22%231A82E2%22%2F%3E%0A%3C%2Fsvg%3E" name="Send confirmation">
+      <bpmn2:extensionElements>
+        <zeebe:taskDefinition type="io.camunda:sendgrid:1"/>
+        <zeebe:ioMapping>
+          <zeebe:input source="demo@camunda.com" target="from.email"/>
+          <zeebe:input source="d-0d0120b0c7f148ef8a1c262f2cf07092" target="template.id"/>
+          <zeebe:input source="secrets.SENDGRID_DEMO" target="apiKey"/>
+          <zeebe:input source="= corporation" target="from.name"/>
+          <zeebe:input source="= applicant.name" target="to.name"/>
+          <zeebe:input source="= applicant.email" target="to.email"/>
+          <zeebe:input source="= {&#10;    &quot;name&quot;: applicant.name,&#10;    &quot;applicationNumber&quot;: applicationNumber,&#10;    &quot;product&quot;: product&#10;}" target="template.data"/>
+        </zeebe:ioMapping>
+      </bpmn2:extensionElements>
+      <bpmn2:incoming>SequenceFlow_10</bpmn2:incoming>
+      <bpmn2:outgoing>SequenceFlow_11</bpmn2:outgoing>
+    </bpmn2:serviceTask>
+    <bpmn2:serviceTask id="ServiceTask_DeliverPolicy" name="Deliver confirmation">
+      <bpmn2:documentation>Deliver policy</bpmn2:documentation>
+      <bpmn2:extensionElements>
+        <zeebe:taskDefinition type="issuePolicy"/>
+      </bpmn2:extensionElements>
+      <bpmn2:incoming>SequenceFlow_ApplicationAccepted</bpmn2:incoming>
+      <bpmn2:incoming>SequenceFlow_Green</bpmn2:incoming>
+      <bpmn2:outgoing>SequenceFlow_10</bpmn2:outgoing>
+    </bpmn2:serviceTask>
+    <bpmn2:exclusiveGateway id="ExclusiveGateway_Decision" name="Decision?">
+      <bpmn2:incoming>Flow_0ik8h65</bpmn2:incoming>
+      <bpmn2:outgoing>SequenceFlow_ApplicationAccepted</bpmn2:outgoing>
+      <bpmn2:outgoing>SequenceFlow_ApplicationDeclined</bpmn2:outgoing>
+    </bpmn2:exclusiveGateway>
+    <bpmn2:endEvent id="EndEvent_ApplicationRejected" name="Application &#10;rejected">
+      <bpmn2:documentation>Customer onboarding process end application rejected</bpmn2:documentation>
+      <bpmn2:incoming>SequenceFlow_13</bpmn2:incoming>
+    </bpmn2:endEvent>
+    <bpmn2:serviceTask id="ServiceTask_RejectPolicy" name="Reject application">
+      <bpmn2:documentation>Reject policy</bpmn2:documentation>
+      <bpmn2:extensionElements>
+        <zeebe:taskDefinition type="rejectPolicy"/>
+      </bpmn2:extensionElements>
+      <bpmn2:incoming>SequenceFlow_ApplicationDeclined</bpmn2:incoming>
+      <bpmn2:incoming>SequenceFlow_Red</bpmn2:incoming>
+      <bpmn2:outgoing>SequenceFlow_01vh1zw</bpmn2:outgoing>
+    </bpmn2:serviceTask>
+    <bpmn2:serviceTask id="SendTask_SendRejection" zeebe:modelerTemplate="io.camunda.connectors.SendGrid.v1.template" zeebe:modelerTemplateIcon="data:image/svg+xml;utf8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cpath%20d%3D%22M0.285706%205.40847H5.43837V10.5611H0.285706V5.40847Z%22%20fill%3D%22white%22%2F%3E%0A%3Cpath%20d%3D%22M0.285706%205.40847H5.43837V10.5611H0.285706V5.40847Z%22%20fill%3D%22%2399E1F4%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%2010.5611L10.5611%2010.5616V15.6844H5.43837V10.5611Z%22%20fill%3D%22white%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%2010.5611L10.5611%2010.5616V15.6844H5.43837V10.5611Z%22%20fill%3D%22%2399E1F4%22%2F%3E%0A%3Cpath%20d%3D%22M0.285706%2015.6846L5.43837%2015.6844V15.7143H0.285706V15.6846ZM0.285706%2010.5619H5.43837V15.6844L0.285706%2015.6846V10.5619Z%22%20fill%3D%22%231A82E2%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%200.285706H10.5611V5.40847H5.43837V0.285706ZM10.5616%205.43837H15.7143V10.5611H10.5616V5.43837Z%22%20fill%3D%22%2300B3E3%22%2F%3E%0A%3Cpath%20d%3D%22M5.43837%2010.5611L10.5611%2010.5616V5.40847H5.43837V10.5611Z%22%20fill%3D%22%23009DD9%22%2F%3E%0A%3Cpath%20d%3D%22M10.5611%200.285706H15.7143V5.40847H10.5611V0.285706Z%22%20fill%3D%22%231A82E2%22%2F%3E%0A%3Cpath%20d%3D%22M10.5611%205.40847H15.7143V5.43837H10.5616L10.5611%205.40847Z%22%20fill%3D%22%231A82E2%22%2F%3E%0A%3C%2Fsvg%3E" name="Send rejection">
+      <bpmn2:extensionElements>
+        <zeebe:ioMapping>
+          <zeebe:input source="secrets.SENDGRID_DEMO" target="apiKey"/>
+          <zeebe:input source="demo@camunda.com" target="from.email"/>
+          <zeebe:input source="d-aa6a58aaded54a83884518433ac2dd56" target="template.id"/>
+          <zeebe:input source="= {&#10;    &quot;name&quot;: applicant.name&#10;}" target="template.data"/>
+          <zeebe:input source="= applicant.email" target="to.email"/>
+          <zeebe:input source="= applicant.name" target="to.name"/>
+          <zeebe:input source="= corporation" target="from.name"/>
+        </zeebe:ioMapping>
+        <zeebe:taskDefinition type="io.camunda:sendgrid:1"/>
+      </bpmn2:extensionElements>
+      <bpmn2:incoming>SequenceFlow_01vh1zw</bpmn2:incoming>
+      <bpmn2:outgoing>SequenceFlow_13</bpmn2:outgoing>
+    </bpmn2:serviceTask>
+    <bpmn2:boundaryEvent id="ErrorBoundaryEvent_FraudDetected" name="Fraud detected" attachedToRef="Activity_ManualCheck">
+      <bpmn2:documentation>Captures error if fraud is detected</bpmn2:documentation>
+      <bpmn2:outgoing>Flow_177paze</bpmn2:outgoing>
+      <bpmn2:errorEventDefinition id="ErrorEventDefinition_1ylbfzv" errorRef="Error_01bezxs"/>
+    </bpmn2:boundaryEvent>
+    <bpmn2:sendTask id="SendTask_ReportFraud" name="Report fraud">
+      <bpmn2:extensionElements>
+        <zeebe:taskDefinition type="reportFraud"/>
+      </bpmn2:extensionElements>
+      <bpmn2:incoming>Flow_177paze</bpmn2:incoming>
+      <bpmn2:outgoing>Flow_0cvhizd</bpmn2:outgoing>
+    </bpmn2:sendTask>
+    <bpmn2:endEvent id="TerminateEvent_ApplicationCanceledFraud" name="Application canceled due to fraud">
+      <bpmn2:documentation>Customer onboarding process terminated due to fraud</bpmn2:documentation>
+      <bpmn2:incoming>Flow_0cvhizd</bpmn2:incoming>
+      <bpmn2:terminateEventDefinition id="TerminateEventDefinition_1am7et0"/>
+    </bpmn2:endEvent>
+    <bpmn2:exclusiveGateway id="ExclusiveGateway_Risk" name="Risk?" default="SequenceFlow_Green">
+      <bpmn2:documentation>Route process based on risk, "green" automatic onboarding, "yellow" manual check, "red" automatic rejection</bpmn2:documentation>
+      <bpmn2:incoming>SequenceFlow_2</bpmn2:incoming>
+      <bpmn2:outgoing>SequenceFlow_Green</bpmn2:outgoing>
+      <bpmn2:outgoing>SequenceFlow_Red</bpmn2:outgoing>
+      <bpmn2:outgoing>SequenceFlow_Yellow</bpmn2:outgoing>
+    </bpmn2:exclusiveGateway>
     <bpmn2:businessRuleTask id="BusinessRuleTask_CheckApplicationAutomatically" name="Check application automatically">
       <bpmn2:documentation>Identify risk for prospect client</bpmn2:documentation>
       <bpmn2:extensionElements>
@@ -277,27 +277,27 @@
       <bpmn2:incoming>SequenceFlow_1gd6p37</bpmn2:incoming>
       <bpmn2:outgoing>SequenceFlow_2</bpmn2:outgoing>
     </bpmn2:businessRuleTask>
-    <bpmn2:boundaryEvent id="ErrorBoundaryEvent_FraudDetected" name="Fraud detected" attachedToRef="Activity_ManualCheck">
-      <bpmn2:documentation>Captures error if fraud is detected</bpmn2:documentation>
-      <bpmn2:outgoing>Flow_177paze</bpmn2:outgoing>
-      <bpmn2:errorEventDefinition id="ErrorEventDefinition_1ylbfzv" errorRef="Error_01bezxs"/>
-    </bpmn2:boundaryEvent>
+    <bpmn2:serviceTask id="ServiceTask_GetCreditScore" name="Get credit score">
+      <bpmn2:documentation>Gets credit score for prospect client</bpmn2:documentation>
+      <bpmn2:extensionElements>
+        <zeebe:taskDefinition type="calculateScore"/>
+      </bpmn2:extensionElements>
+      <bpmn2:incoming>SequenceFlow_6</bpmn2:incoming>
+      <bpmn2:outgoing>SequenceFlow_1gd6p37</bpmn2:outgoing>
+    </bpmn2:serviceTask>
   </bpmn2:process>
   <bpmn2:message id="Message_0fvpzfg" name="Message_DocumentRequested">
     <bpmn2:extensionElements>
       <zeebe:subscription correlationKey="= documentReferenceId"/>
     </bpmn2:extensionElements>
   </bpmn2:message>
+  <bpmn2:error id="Error_01bezxs" name="Error_FraudDetected" errorCode="02"/>
+  <bpmn2:error id="Error_1u68flh" name="Error_Timeout" errorCode="00"/>
   <bpmn2:message id="Message_0dm6uaq" name="Message_CancellationRequested">
     <bpmn2:extensionElements>
       <zeebe:subscription correlationKey="=01"/>
     </bpmn2:extensionElements>
   </bpmn2:message>
-  <bpmn2:error id="Error_01bezxs" name="Error_FraudDetected" errorCode="02"/>
-  <bpmn2:error id="Error_1u68flh" name="Error_Timeout" errorCode="00"/>
-  <bpmn2:collaboration id="Collaboration_CustomerOnboarding">
-    <bpmn2:participant id="Participant_00" name="Customer Onboarding" processRef="customer_onboarding_en"/>
-  </bpmn2:collaboration>
   <bpmndi:BPMNDiagram id="BPMNDiagram_1">
     <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Collaboration_CustomerOnboarding">
       <bpmndi:BPMNShape id="Participant_0477s11_di" bpmnElement="Participant_00" isHorizontal="true">
@@ -329,6 +329,14 @@
         <dc:Bounds x="310.0" y="262.0" width="100.0" height="80.0"/>
         <bpmndi:BPMNLabel/>
       </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_03tyru5" bpmnElement="Flow_151qlxc">
+        <di:waypoint x="256.0" y="302.0"/>
+        <di:waypoint x="310.0" y="302.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_0vhug0y" bpmnElement="Flow_0dppbeu">
+        <di:waypoint x="410.0" y="302.0"/>
+        <di:waypoint x="472.0" y="302.0"/>
+      </bpmndi:BPMNEdge>
       <bpmndi:BPMNShape id="Activity_0q5qosr_di" bpmnElement="Activity_0vp33kx" isExpanded="true">
         <dc:Bounds x="200.0" y="400.0" width="440.0" height="250.0"/>
       </bpmndi:BPMNShape>
@@ -357,6 +365,23 @@
           <dc:Bounds x="528.0" y="595.0" width="84.0" height="53.0"/>
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Flow_12nmks0_di" bpmnElement="Flow_12nmks0">
+        <di:waypoint x="256.0" y="462.0"/>
+        <di:waypoint x="310.0" y="462.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_19iipc6_di" bpmnElement="Flow_19iipc6">
+        <di:waypoint x="410.0" y="462.0"/>
+        <di:waypoint x="465.0" y="462.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_0qrakss_di" bpmnElement="Flow_0qrakss">
+        <di:waypoint x="515.0" y="462.0"/>
+        <di:waypoint x="552.0" y="462.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1jml1az_di" bpmnElement="Flow_1jml1az">
+        <di:waypoint x="490.0" y="487.0"/>
+        <di:waypoint x="490.0" y="570.0"/>
+        <di:waypoint x="552.0" y="570.0"/>
+      </bpmndi:BPMNEdge>
       <bpmndi:BPMNShape id="Activity_0avcol9_di" bpmnElement="Activity_ManualCheck">
         <dc:Bounds x="770.0" y="217.0" width="100.0" height="80.0"/>
         <bpmndi:BPMNLabel/>
@@ -419,31 +444,6 @@
           <dc:Bounds x="893.0" y="301.0" width="74.0" height="14.0"/>
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNEdge id="BPMNEdge_03tyru5" bpmnElement="Flow_151qlxc">
-        <di:waypoint x="256.0" y="302.0"/>
-        <di:waypoint x="310.0" y="302.0"/>
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="BPMNEdge_0vhug0y" bpmnElement="Flow_0dppbeu">
-        <di:waypoint x="410.0" y="302.0"/>
-        <di:waypoint x="472.0" y="302.0"/>
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_12nmks0_di" bpmnElement="Flow_12nmks0">
-        <di:waypoint x="256.0" y="462.0"/>
-        <di:waypoint x="310.0" y="462.0"/>
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_19iipc6_di" bpmnElement="Flow_19iipc6">
-        <di:waypoint x="410.0" y="462.0"/>
-        <di:waypoint x="465.0" y="462.0"/>
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_0qrakss_di" bpmnElement="Flow_0qrakss">
-        <di:waypoint x="515.0" y="462.0"/>
-        <di:waypoint x="552.0" y="462.0"/>
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_1jml1az_di" bpmnElement="Flow_1jml1az">
-        <di:waypoint x="490.0" y="487.0"/>
-        <di:waypoint x="490.0" y="570.0"/>
-        <di:waypoint x="552.0" y="570.0"/>
-      </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="SequenceFlow_1gd6p37_di" bpmnElement="SequenceFlow_1gd6p37">
         <di:waypoint x="400.0" y="131.0"/>
         <di:waypoint x="460.0" y="131.0"/>

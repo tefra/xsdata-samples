@@ -46,256 +46,204 @@ class TChoreography(TCollaboration):
     class Meta:
         name = "tChoreography"
 
-    user_task: list[UserTask] = field(
+    choice_2: list[
+        UserTask
+        | Transaction
+        | Task
+        | SubProcess
+        | SubChoreography
+        | StartEvent
+        | ServiceTask
+        | SequenceFlow
+        | SendTask
+        | ScriptTask
+        | ReceiveTask
+        | ParallelGateway
+        | ManualTask
+        | IntermediateThrowEvent
+        | IntermediateCatchEvent
+        | InclusiveGateway
+        | ImplicitThrowEvent
+        | ExclusiveGateway
+        | EventBasedGateway
+        | Event
+        | EndEvent
+        | DataStoreReference
+        | DataObjectReference
+        | DataObject
+        | ComplexGateway
+        | ChoreographyTask
+        | CallChoreography
+        | CallActivity
+        | BusinessRuleTask
+        | BoundaryEvent
+        | AdHocSubProcess
+        | FlowElement
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "userTask",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    transaction: list[Transaction] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    task: list[Task] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    sub_process: list[SubProcess] = field(
-        default_factory=list,
-        metadata={
-            "name": "subProcess",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    sub_choreography: list[SubChoreography] = field(
-        default_factory=list,
-        metadata={
-            "name": "subChoreography",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    start_event: list[StartEvent] = field(
-        default_factory=list,
-        metadata={
-            "name": "startEvent",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    service_task: list[ServiceTask] = field(
-        default_factory=list,
-        metadata={
-            "name": "serviceTask",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    sequence_flow: list[SequenceFlow] = field(
-        default_factory=list,
-        metadata={
-            "name": "sequenceFlow",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    send_task: list[SendTask] = field(
-        default_factory=list,
-        metadata={
-            "name": "sendTask",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    script_task: list[ScriptTask] = field(
-        default_factory=list,
-        metadata={
-            "name": "scriptTask",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    receive_task: list[ReceiveTask] = field(
-        default_factory=list,
-        metadata={
-            "name": "receiveTask",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    parallel_gateway: list[ParallelGateway] = field(
-        default_factory=list,
-        metadata={
-            "name": "parallelGateway",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    manual_task: list[ManualTask] = field(
-        default_factory=list,
-        metadata={
-            "name": "manualTask",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    intermediate_throw_event: list[IntermediateThrowEvent] = field(
-        default_factory=list,
-        metadata={
-            "name": "intermediateThrowEvent",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    intermediate_catch_event: list[IntermediateCatchEvent] = field(
-        default_factory=list,
-        metadata={
-            "name": "intermediateCatchEvent",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    inclusive_gateway: list[InclusiveGateway] = field(
-        default_factory=list,
-        metadata={
-            "name": "inclusiveGateway",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    implicit_throw_event: list[ImplicitThrowEvent] = field(
-        default_factory=list,
-        metadata={
-            "name": "implicitThrowEvent",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    exclusive_gateway: list[ExclusiveGateway] = field(
-        default_factory=list,
-        metadata={
-            "name": "exclusiveGateway",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    event_based_gateway: list[EventBasedGateway] = field(
-        default_factory=list,
-        metadata={
-            "name": "eventBasedGateway",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    event: list[Event] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    end_event: list[EndEvent] = field(
-        default_factory=list,
-        metadata={
-            "name": "endEvent",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    data_store_reference: list[DataStoreReference] = field(
-        default_factory=list,
-        metadata={
-            "name": "dataStoreReference",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    data_object_reference: list[DataObjectReference] = field(
-        default_factory=list,
-        metadata={
-            "name": "dataObjectReference",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    data_object: list[DataObject] = field(
-        default_factory=list,
-        metadata={
-            "name": "dataObject",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    complex_gateway: list[ComplexGateway] = field(
-        default_factory=list,
-        metadata={
-            "name": "complexGateway",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    choreography_task: list[ChoreographyTask] = field(
-        default_factory=list,
-        metadata={
-            "name": "choreographyTask",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    call_choreography: list[CallChoreography] = field(
-        default_factory=list,
-        metadata={
-            "name": "callChoreography",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    call_activity: list[CallActivity] = field(
-        default_factory=list,
-        metadata={
-            "name": "callActivity",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    business_rule_task: list[BusinessRuleTask] = field(
-        default_factory=list,
-        metadata={
-            "name": "businessRuleTask",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    boundary_event: list[BoundaryEvent] = field(
-        default_factory=list,
-        metadata={
-            "name": "boundaryEvent",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    ad_hoc_sub_process: list[AdHocSubProcess] = field(
-        default_factory=list,
-        metadata={
-            "name": "adHocSubProcess",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
-        },
-    )
-    flow_element: list[FlowElement] = field(
-        default_factory=list,
-        metadata={
-            "name": "flowElement",
-            "type": "Element",
-            "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "userTask",
+                    "type": UserTask,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "transaction",
+                    "type": Transaction,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "task",
+                    "type": Task,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "subProcess",
+                    "type": SubProcess,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "subChoreography",
+                    "type": SubChoreography,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "startEvent",
+                    "type": StartEvent,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "serviceTask",
+                    "type": ServiceTask,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "sequenceFlow",
+                    "type": SequenceFlow,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "sendTask",
+                    "type": SendTask,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "scriptTask",
+                    "type": ScriptTask,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "receiveTask",
+                    "type": ReceiveTask,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "parallelGateway",
+                    "type": ParallelGateway,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "manualTask",
+                    "type": ManualTask,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "intermediateThrowEvent",
+                    "type": IntermediateThrowEvent,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "intermediateCatchEvent",
+                    "type": IntermediateCatchEvent,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "inclusiveGateway",
+                    "type": InclusiveGateway,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "implicitThrowEvent",
+                    "type": ImplicitThrowEvent,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "exclusiveGateway",
+                    "type": ExclusiveGateway,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "eventBasedGateway",
+                    "type": EventBasedGateway,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "event",
+                    "type": Event,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "endEvent",
+                    "type": EndEvent,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "dataStoreReference",
+                    "type": DataStoreReference,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "dataObjectReference",
+                    "type": DataObjectReference,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "dataObject",
+                    "type": DataObject,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "complexGateway",
+                    "type": ComplexGateway,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "choreographyTask",
+                    "type": ChoreographyTask,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "callChoreography",
+                    "type": CallChoreography,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "callActivity",
+                    "type": CallActivity,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "businessRuleTask",
+                    "type": BusinessRuleTask,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "boundaryEvent",
+                    "type": BoundaryEvent,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "adHocSubProcess",
+                    "type": AdHocSubProcess,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+                {
+                    "name": "flowElement",
+                    "type": FlowElement,
+                    "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+                },
+            ),
         },
     )
