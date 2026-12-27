@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .state_management_error_compare_rule import (
     StateManagementErrorCompareRule,
@@ -65,33 +66,30 @@ class StateManagementCompareFormula:
 
     @dataclass(kw_only=True)
     class Parts:
-        state_management_compare_formula: list[
+        state_management_compare_formula_or_state_management_error_compare_rule_or_state_management_trigger_compare_rule: list[
             StateManagementCompareFormula
+            | StateManagementErrorCompareRule
+            | StateManagementTriggerCompareRule
         ] = field(
             default_factory=list,
             metadata={
-                "name": "STATE-MANAGEMENT-COMPARE-FORMULA",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        state_management_error_compare_rule: list[
-            StateManagementErrorCompareRule
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "STATE-MANAGEMENT-ERROR-COMPARE-RULE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        state_management_trigger_compare_rule: list[
-            StateManagementTriggerCompareRule
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "STATE-MANAGEMENT-TRIGGER-COMPARE-RULE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "STATE-MANAGEMENT-COMPARE-FORMULA",
+                        "type": ForwardRef("StateManagementCompareFormula"),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "STATE-MANAGEMENT-ERROR-COMPARE-RULE",
+                        "type": StateManagementErrorCompareRule,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "STATE-MANAGEMENT-TRIGGER-COMPARE-RULE",
+                        "type": StateManagementTriggerCompareRule,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

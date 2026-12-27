@@ -52,11 +52,10 @@ class TimingClockSyncAccuracy:
         design notes.
     :ivar accuracy: Synchronization accuracy, treated as zero if not
         given.
-    :ivar lower_ref: Reference a lower level [ARMetaClass{TimingClock}],
-        which is derived from a higher level [ARMetaClass{TimingClock}].
-    :ivar upper_ref: Reference to a higher level
-        [ARMetaClass{TimingClock}], from which a lower level
-        [ARMetaClass{TimingClock}] is derived.
+    :ivar lower_ref: Reference a lower level TimingClock, which is
+        derived from a higher level TimingClock.
+    :ivar upper_ref: Reference to a higher level TimingClock, from which
+        a lower level TimingClock is derived.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         TimingExtension.timingClockSyncAccuracy

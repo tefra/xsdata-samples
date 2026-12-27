@@ -23,6 +23,7 @@ from .positive_integer import PositiveInteger
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
 from .time_value import TimeValue
+from .tls_certificate_availability_enum import TlsCertificateAvailabilityEnum
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
@@ -89,6 +90,9 @@ class DoIpNetworkConfigurationDesign:
         inactivity of a connected TCP socket connection directly after
         socket connection. Represents parameter T_TCP_Initial_Inactivity
         of ISO 13400-2:2019.
+    :ivar tls_certificate_availability_behavior: Defines the DoIP
+        behavior in case DoIP is configured to require always a TLS
+        connection but no valid TLS certificate is present (available).
     :ivar tp_connection_refs: Reference to a TpConnection that
         identifies the receiver(s) of a particular communication
     :ivar vehicle_announcement_count: Number of vehicle announcement
@@ -267,6 +271,16 @@ class DoIpNetworkConfigurationDesign:
         default=None,
         metadata={
             "name": "TCP-INITIAL-INACTIVITY-TIME",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    tls_certificate_availability_behavior: (
+        TlsCertificateAvailabilityEnum | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "TLS-CERTIFICATE-AVAILABILITY-BEHAVIOR",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

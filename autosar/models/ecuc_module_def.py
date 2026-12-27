@@ -109,6 +109,9 @@ class EcucModuleDef:
         VSMD can be defined the apiServicePrefix defines the API
         namespace of the derived instances, e.g. Cdd, Xfrm (ComXf,
         SomeIpXf, E2EXf).
+    :ivar post_build_loadable_support: Indicates if the module supports
+        changing the configuration by loading a new configuration binary
+        at postBuild time. TRUE means yes, FALSE means no.
     :ivar post_build_variant_support: Indicates if a module supports
         different post-build variants (previously known as post-build
         selectable configuration sets). TRUE means yes, FALSE means no.
@@ -309,6 +312,14 @@ class EcucModuleDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    post_build_loadable_support: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "POST-BUILD-LOADABLE-SUPPORT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     post_build_variant_support: Boolean | None = field(
         default=None,
         metadata={
@@ -390,30 +401,31 @@ class EcucModuleDef:
 
     @dataclass(kw_only=True)
     class BlueprintPolicys:
-        blueprint_policy_list: list[BlueprintPolicyList] = field(
+        blueprint_policy_list_or_blueprint_policy_not_modifiable_or_blueprint_policy_single: list[
+            BlueprintPolicyList
+            | BlueprintPolicyNotModifiable
+            | BlueprintPolicySingle
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "BLUEPRINT-POLICY-LIST",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        blueprint_policy_not_modifiable: list[BlueprintPolicyNotModifiable] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        blueprint_policy_single: list[BlueprintPolicySingle] = field(
-            default_factory=list,
-            metadata={
-                "name": "BLUEPRINT-POLICY-SINGLE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BLUEPRINT-POLICY-LIST",
+                        "type": BlueprintPolicyList,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
+                        "type": BlueprintPolicyNotModifiable,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-SINGLE",
+                        "type": BlueprintPolicySingle,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -459,19 +471,23 @@ class EcucModuleDef:
 
     @dataclass(kw_only=True)
     class Containers:
-        ecuc_choice_container_def: list[EcucChoiceContainerDef] = field(
+        ecuc_choice_container_def_or_ecuc_param_conf_container_def: list[
+            EcucChoiceContainerDef | EcucParamConfContainerDef
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "ECUC-CHOICE-CONTAINER-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_param_conf_container_def: list[EcucParamConfContainerDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-PARAM-CONF-CONTAINER-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ECUC-CHOICE-CONTAINER-DEF",
+                        "type": EcucChoiceContainerDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-PARAM-CONF-CONTAINER-DEF",
+                        "type": EcucParamConfContainerDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

@@ -31,8 +31,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class NvProvideComSpec:
     """
-    Communication attributes of [ARMetaClass{PPortPrototype}]s with respect
-    to Nv data communication on the provided side.
+    Communication attributes of PPortPrototypes with respect to Nv data
+    communication on the provided side.
 
     :ivar ram_block_init_value: This represents the initial value of the
         RAM Block that corresponds to the referenced variable. This
@@ -103,231 +103,171 @@ class NvProvideComSpec:
 
     @dataclass(kw_only=True)
     class RamBlockInitValue:
-        application_assoc_map_value_specification: (
-            ApplicationAssocMapValueSpecification | None
+        choice: (
+            ApplicationAssocMapValueSpecification
+            | ApplicationRuleBasedValueSpecification
+            | ApplicationValueSpecification
+            | ArrayValueSpecification
+            | CompositeRuleBasedValueSpecification
+            | ConstantReference
+            | NotAvailableValueSpecification
+            | NumericalRuleBasedValueSpecification
+            | NumericalValueSpecification
+            | RecordValueSpecification
+            | ReferenceValueSpecification
+            | TextValueSpecification
+            | None
         ) = field(
             default=None,
             metadata={
-                "name": "APPLICATION-ASSOC-MAP-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        application_rule_based_value_specification: (
-            ApplicationRuleBasedValueSpecification | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "APPLICATION-RULE-BASED-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        application_value_specification: (
-            ApplicationValueSpecification | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "APPLICATION-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        array_value_specification: ArrayValueSpecification | None = field(
-            default=None,
-            metadata={
-                "name": "ARRAY-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        composite_rule_based_value_specification: (
-            CompositeRuleBasedValueSpecification | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "COMPOSITE-RULE-BASED-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        constant_reference: ConstantReference | None = field(
-            default=None,
-            metadata={
-                "name": "CONSTANT-REFERENCE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        not_available_value_specification: (
-            NotAvailableValueSpecification | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "NOT-AVAILABLE-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        numerical_rule_based_value_specification: (
-            NumericalRuleBasedValueSpecification | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "NUMERICAL-RULE-BASED-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        numerical_value_specification: NumericalValueSpecification | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "NUMERICAL-VALUE-SPECIFICATION",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        record_value_specification: RecordValueSpecification | None = field(
-            default=None,
-            metadata={
-                "name": "RECORD-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        reference_value_specification: ReferenceValueSpecification | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "REFERENCE-VALUE-SPECIFICATION",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        text_value_specification: TextValueSpecification | None = field(
-            default=None,
-            metadata={
-                "name": "TEXT-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "APPLICATION-ASSOC-MAP-VALUE-SPECIFICATION",
+                        "type": ApplicationAssocMapValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APPLICATION-RULE-BASED-VALUE-SPECIFICATION",
+                        "type": ApplicationRuleBasedValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APPLICATION-VALUE-SPECIFICATION",
+                        "type": ApplicationValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ARRAY-VALUE-SPECIFICATION",
+                        "type": ArrayValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "COMPOSITE-RULE-BASED-VALUE-SPECIFICATION",
+                        "type": CompositeRuleBasedValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CONSTANT-REFERENCE",
+                        "type": ConstantReference,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "NOT-AVAILABLE-VALUE-SPECIFICATION",
+                        "type": NotAvailableValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "NUMERICAL-RULE-BASED-VALUE-SPECIFICATION",
+                        "type": NumericalRuleBasedValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "NUMERICAL-VALUE-SPECIFICATION",
+                        "type": NumericalValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "RECORD-VALUE-SPECIFICATION",
+                        "type": RecordValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "REFERENCE-VALUE-SPECIFICATION",
+                        "type": ReferenceValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TEXT-VALUE-SPECIFICATION",
+                        "type": TextValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class RomBlockInitValue:
-        application_assoc_map_value_specification: (
-            ApplicationAssocMapValueSpecification | None
+        choice: (
+            ApplicationAssocMapValueSpecification
+            | ApplicationRuleBasedValueSpecification
+            | ApplicationValueSpecification
+            | ArrayValueSpecification
+            | CompositeRuleBasedValueSpecification
+            | ConstantReference
+            | NotAvailableValueSpecification
+            | NumericalRuleBasedValueSpecification
+            | NumericalValueSpecification
+            | RecordValueSpecification
+            | ReferenceValueSpecification
+            | TextValueSpecification
+            | None
         ) = field(
             default=None,
             metadata={
-                "name": "APPLICATION-ASSOC-MAP-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        application_rule_based_value_specification: (
-            ApplicationRuleBasedValueSpecification | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "APPLICATION-RULE-BASED-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        application_value_specification: (
-            ApplicationValueSpecification | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "APPLICATION-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        array_value_specification: ArrayValueSpecification | None = field(
-            default=None,
-            metadata={
-                "name": "ARRAY-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        composite_rule_based_value_specification: (
-            CompositeRuleBasedValueSpecification | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "COMPOSITE-RULE-BASED-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        constant_reference: ConstantReference | None = field(
-            default=None,
-            metadata={
-                "name": "CONSTANT-REFERENCE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        not_available_value_specification: (
-            NotAvailableValueSpecification | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "NOT-AVAILABLE-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        numerical_rule_based_value_specification: (
-            NumericalRuleBasedValueSpecification | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "NUMERICAL-RULE-BASED-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        numerical_value_specification: NumericalValueSpecification | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "NUMERICAL-VALUE-SPECIFICATION",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        record_value_specification: RecordValueSpecification | None = field(
-            default=None,
-            metadata={
-                "name": "RECORD-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        reference_value_specification: ReferenceValueSpecification | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "REFERENCE-VALUE-SPECIFICATION",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        text_value_specification: TextValueSpecification | None = field(
-            default=None,
-            metadata={
-                "name": "TEXT-VALUE-SPECIFICATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "APPLICATION-ASSOC-MAP-VALUE-SPECIFICATION",
+                        "type": ApplicationAssocMapValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APPLICATION-RULE-BASED-VALUE-SPECIFICATION",
+                        "type": ApplicationRuleBasedValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APPLICATION-VALUE-SPECIFICATION",
+                        "type": ApplicationValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ARRAY-VALUE-SPECIFICATION",
+                        "type": ArrayValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "COMPOSITE-RULE-BASED-VALUE-SPECIFICATION",
+                        "type": CompositeRuleBasedValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CONSTANT-REFERENCE",
+                        "type": ConstantReference,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "NOT-AVAILABLE-VALUE-SPECIFICATION",
+                        "type": NotAvailableValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "NUMERICAL-RULE-BASED-VALUE-SPECIFICATION",
+                        "type": NumericalRuleBasedValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "NUMERICAL-VALUE-SPECIFICATION",
+                        "type": NumericalValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "RECORD-VALUE-SPECIFICATION",
+                        "type": RecordValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "REFERENCE-VALUE-SPECIFICATION",
+                        "type": ReferenceValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TEXT-VALUE-SPECIFICATION",
+                        "type": TextValueSpecification,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

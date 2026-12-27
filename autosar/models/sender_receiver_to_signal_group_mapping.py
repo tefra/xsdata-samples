@@ -243,23 +243,23 @@ class SenderReceiverToSignalGroupMapping:
 
     @dataclass(kw_only=True)
     class TypeMapping:
-        sender_rec_array_type_mapping: SenderRecArrayTypeMapping | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "SENDER-REC-ARRAY-TYPE-MAPPING",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        sender_rec_record_type_mapping: SenderRecRecordTypeMapping | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "SENDER-REC-RECORD-TYPE-MAPPING",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
+        sender_rec_array_type_mapping_or_sender_rec_record_type_mapping: (
+            SenderRecArrayTypeMapping | SenderRecRecordTypeMapping | None
+        ) = field(
+            default=None,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "SENDER-REC-ARRAY-TYPE-MAPPING",
+                        "type": SenderRecArrayTypeMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SENDER-REC-RECORD-TYPE-MAPPING",
+                        "type": SenderRecRecordTypeMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
+            },
         )

@@ -28,7 +28,7 @@ class CanControllerXlConfigurationRequirements:
     :ivar max_number_of_time_quanta_per_bit: Maximum number of time
         quanta in the bit time.
     :ivar max_pwm_l: Specifies the maximum PWM long phase length.
-    :ivar max_pwm_o: Specifies the minimum PWM time offset.
+    :ivar max_pwm_o: Specifies the maximum PWM time offset.
     :ivar max_pwm_s: Specifies the maximum PWM short phase length.
     :ivar max_sample_point: The max. value of the sample point as a
         percentage of the total bit time.
@@ -43,7 +43,7 @@ class CanControllerXlConfigurationRequirements:
     :ivar min_number_of_time_quanta_per_bit: Minimum number of time
         quanta in the bit time.
     :ivar min_pwm_l: Specifies the minimum PWM long phase length.
-    :ivar min_pwm_o: Specifies the maximum PWM time offset.
+    :ivar min_pwm_o: Specifies the minimum PWM time offset.
     :ivar min_pwm_s: Specifies the minimum PWM short phase length.
     :ivar min_sample_point: The min. value of the sample point as a
         percentage of the total bit time.

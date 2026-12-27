@@ -62,7 +62,7 @@ class SwRecordLayoutV:
     :ivar sw_record_layout_v_prop: This attribute describes the kind of
         values to be stored. More details see below. The standardized
         values foreseen for this attribute are defined in
-        [TPS_SWCT_01489].
+        TPS_SWCT_01489.
     :ivar sw_record_layout_v_index: The symbolic value for iteration, or
         the symbolic values separated by whitespaces, refer to the
         symbolic values given in swRecordLayoutGroupIndex . The

@@ -4,6 +4,7 @@ from dataclasses import dataclass, field
 
 from .admin_data import VariationPoint
 from .atp_feature_subtypes_enum import AtpFeatureSubtypesEnum
+from .atp_prototype_subtypes_enum import AtpPrototypeSubtypesEnum
 from .ref import Ref
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -93,7 +94,7 @@ class AnyInstanceRef:
 
     @dataclass(kw_only=True)
     class ContextElementRef(Ref):
-        dest: AtpFeatureSubtypesEnum = field(
+        dest: AtpPrototypeSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

@@ -9,6 +9,9 @@ from .autosar_variable_instance import AutosarVariableInstance
 from .td_event_occurrence_expression_formula import (
     TdEventOccurrenceExpressionFormula,
 )
+from .td_event_occurrence_expression_function_enum import (
+    TdEventOccurrenceExpressionFunctionEnum,
+)
 from .timing_mode_instance import TimingModeInstance
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -18,17 +21,15 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class TdEventOccurrenceExpression:
     """
     This is used to specify a filter on the occurrences of
-    [ARMetaClass{TimingDescriptionEvent}]s by means of a
+    TimingDescriptionEvents by means of a
     TDEventOccurrenceExpressionFormula.
 
-    Filter criteria can be
-    [ARMetaClassRole{variable}{TDEventOccurrenceExpression}] and
-    [ARMetaClassRole{argument}{TDEventOccurrenceExpression}] values, i.e.
-    the timing event only occurs for specific values, as well as the
-    temporal characteristics of the occurrences of arbitrary timing events.
+    Filter criteria can be variable and argument values, i.e. the timing
+    event only occurs for specific values, as well as the temporal
+    characteristics of the occurrences of arbitrary timing events.
 
     :ivar arguments: An occurrence expression can reference an arbitrary
-        number of OperationArgumentPrototypes in its expression. This
+        number of ArgumentDataPrototypes in its expression. This
         association aggregates instance references to
         OperationArgumentPrototypes which can be referenced in the
         expression. This aggregation contains a variation point although
@@ -36,6 +37,7 @@ class TdEventOccurrenceExpression:
         exist in models. See constr_2638.
     :ivar formula: This is the expression formula which is used to
         describe the occurrence expression.
+    :ivar function: As per TDEventOccurrenceExpressionFunctionEnum
     :ivar modes: An occurrence expression can reference an arbitrary
         number of TimingModeInstances in its expression. This
         association aggregates instance references to ModeDeclaration
@@ -77,6 +79,14 @@ class TdEventOccurrenceExpression:
         default=None,
         metadata={
             "name": "FORMULA",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    function: TdEventOccurrenceExpressionFunctionEnum | None = field(
+        default=None,
+        metadata={
+            "name": "FUNCTION",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

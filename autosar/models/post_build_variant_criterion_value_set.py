@@ -54,7 +54,7 @@ class PostBuildVariantCriterionValueSet:
         Applicable for:
         DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
         Not Applicable for: FlexrayArTpChannel.pduPool
-    :ivar post_build_variant_criterion_values: This is is one particular
+    :ivar post_build_variant_criterion_values: This is one particular
         postbuild variant criterion/value pair being part of the
         PostBuildVariantSet.
     :ivar s: Checksum calculated by the user's tool environment for an

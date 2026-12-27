@@ -86,10 +86,10 @@ class CanNmCluster:
         cluster which it belongs to. The network is expected to call
         Nm_SynchronizationPoint() at regular intervals.
     :ivar pnc_cluster_vector_length: Optionally defines the length of
-        the PNC Vector per CommunicationCluster (and VLAN in case of
-        UdpNm). If not defined then System.pncVectorLength applies.
-        Should only make the PNC Vector shorter (or same length as
-        defined in System.pncVectorLength).
+        the PNC Request Bit Vector per CommunicationCluster (and VLAN in
+        case of UdpNm). If not defined then System.pncVectorLength
+        applies. Should only make the PNC Request Bit Vector shorter (or
+        same length as defined in System.pncVectorLength).
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for: NmConfig.nmCluster
     :ivar nm_busload_reduction_active: It determines if bus load
@@ -549,35 +549,33 @@ class CanNmCluster:
 
     @dataclass(kw_only=True)
     class NmNodes:
-        can_nm_node: list[CanNmNode] = field(
-            default_factory=list,
-            metadata={
-                "name": "CAN-NM-NODE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        flexray_nm_node: list[FlexrayNmNode] = field(
-            default_factory=list,
-            metadata={
-                "name": "FLEXRAY-NM-NODE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        j_1939_nm_node: list[J1939NmNode] = field(
-            default_factory=list,
-            metadata={
-                "name": "J-1939-NM-NODE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        udp_nm_node: list[UdpNmNode] = field(
-            default_factory=list,
-            metadata={
-                "name": "UDP-NM-NODE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
+        choice: list[CanNmNode | FlexrayNmNode | J1939NmNode | UdpNmNode] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "type": "Elements",
+                    "choices": (
+                        {
+                            "name": "CAN-NM-NODE",
+                            "type": CanNmNode,
+                            "namespace": "http://autosar.org/schema/r4.0",
+                        },
+                        {
+                            "name": "FLEXRAY-NM-NODE",
+                            "type": FlexrayNmNode,
+                            "namespace": "http://autosar.org/schema/r4.0",
+                        },
+                        {
+                            "name": "J-1939-NM-NODE",
+                            "type": J1939NmNode,
+                            "namespace": "http://autosar.org/schema/r4.0",
+                        },
+                        {
+                            "name": "UDP-NM-NODE",
+                            "type": UdpNmNode,
+                            "namespace": "http://autosar.org/schema/r4.0",
+                        },
+                    ),
+                },
+            )
         )

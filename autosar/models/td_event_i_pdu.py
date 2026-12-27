@@ -27,9 +27,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class TdEventIPdu:
     """
-    Describe timing events related to the exchange of [ARMetaClass{IPdu}]s
-    between the bus specific (FlexRay / CAN / LIN) Interface BSW module and
-    COM.
+    Describe timing events related to the exchange of IPdus between the bus
+    specific (FlexRay / CAN / LIN) Interface BSW module and COM.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -62,7 +61,7 @@ class TdEventIPdu:
     :ivar clock_reference_ref: Optional reference to a clock that holds
         the time base for an TD event.
     :ivar occurrence_expression: The occurrence expression for this
-        event.
+        TimingDescriptionEvent
     :ivar ecu_instance_ref: The ECU context for a particular timing
         event. The link is optional, because the EcuInstance can not be
         defined for events of type TDEventCycleStart.

@@ -26,13 +26,13 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class InitEvent:
     """
-    This [ARMetaClass{RTEEvent}] is supposed to be used for initialization
-    purposes, i.e. for starting and restarting a partition.
+    This RTEEvent is supposed to be used for initialization purposes, i.e.
+    for starting and restarting a partition.
 
-    It is not guaranteed that all [ARMetaClass{RunnableEntity}]s referenced
-    by this [ARTechTerm{InitEvent}] are executed before the 'regular'
-    [ARMetaClass{RunnableEntity}]s are executed for the first time. The
-    execution order depends on the task mapping.
+    It is not guaranteed that all RunnableEntitys referenced by this
+    InitEvent are executed before the 'regular' RunnableEntitys are
+    executed for the first time. The execution order depends on the task
+    mapping.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -67,9 +67,8 @@ class InitEvent:
         ExecutableEntityActivationReason.
     :ivar disabled_mode_irefs: Reference to the Modes that disable the
         Event.
-    :ivar start_on_event_ref: The referenced
-        [ARMetaClass{RunnableEntity}] starts when the corresponding
-        [ARMetaClass{RTEEvent}] is raised.
+    :ivar start_on_event_ref: The referenced RunnableEntity starts when
+        the corresponding RTEEvent is raised.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         SwcInternalBehavior.event

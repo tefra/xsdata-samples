@@ -276,84 +276,61 @@ class StateManagementActionList:
 
     @dataclass(kw_only=True)
     class ActionItems:
-        state_management_enter_suspend_to_ram_action_item: list[
+        choice: list[
             StateManagementEnterSuspendToRamActionItem
+            | StateManagementEnterSuspendToRamOsActionItem
+            | StateManagementLeaveSuspendToRamActionItem
+            | StateManagementNmActionItem
+            | StateManagementSetFunctionGroupStateActionItem
+            | StateManagementSleepActionItem
+            | StateManagementStateMachineActionItem
+            | StateManagementSyncActionItem
         ] = field(
             default_factory=list,
             metadata={
-                "name": "STATE-MANAGEMENT-ENTER-SUSPEND-TO-RAM-ACTION-ITEM",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        state_management_enter_suspend_to_ram_os_action_item: list[
-            StateManagementEnterSuspendToRamOsActionItem
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "STATE-MANAGEMENT-ENTER-SUSPEND-TO-RAM-OS-ACTION-ITEM",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        state_management_leave_suspend_to_ram_action_item: list[
-            StateManagementLeaveSuspendToRamActionItem
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "STATE-MANAGEMENT-LEAVE-SUSPEND-TO-RAM-ACTION-ITEM",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        state_management_nm_action_item: list[StateManagementNmActionItem] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "STATE-MANAGEMENT-NM-ACTION-ITEM",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        state_management_set_function_group_state_action_item: list[
-            StateManagementSetFunctionGroupStateActionItem
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "STATE-MANAGEMENT-SET-FUNCTION-GROUP-STATE-ACTION-ITEM",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        state_management_sleep_action_item: list[
-            StateManagementSleepActionItem
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "STATE-MANAGEMENT-SLEEP-ACTION-ITEM",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        state_management_state_machine_action_item: list[
-            StateManagementStateMachineActionItem
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "STATE-MANAGEMENT-STATE-MACHINE-ACTION-ITEM",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        state_management_sync_action_item: list[
-            StateManagementSyncActionItem
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "STATE-MANAGEMENT-SYNC-ACTION-ITEM",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "STATE-MANAGEMENT-ENTER-SUSPEND-TO-RAM-ACTION-ITEM",
+                        "type": StateManagementEnterSuspendToRamActionItem,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "STATE-MANAGEMENT-ENTER-SUSPEND-TO-RAM-OS-ACTION-ITEM",
+                        "type": StateManagementEnterSuspendToRamOsActionItem,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "STATE-MANAGEMENT-LEAVE-SUSPEND-TO-RAM-ACTION-ITEM",
+                        "type": StateManagementLeaveSuspendToRamActionItem,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "STATE-MANAGEMENT-NM-ACTION-ITEM",
+                        "type": StateManagementNmActionItem,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "STATE-MANAGEMENT-SET-FUNCTION-GROUP-STATE-ACTION-ITEM",
+                        "type": StateManagementSetFunctionGroupStateActionItem,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "STATE-MANAGEMENT-SLEEP-ACTION-ITEM",
+                        "type": StateManagementSleepActionItem,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "STATE-MANAGEMENT-STATE-MACHINE-ACTION-ITEM",
+                        "type": StateManagementStateMachineActionItem,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "STATE-MANAGEMENT-SYNC-ACTION-ITEM",
+                        "type": StateManagementSyncActionItem,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

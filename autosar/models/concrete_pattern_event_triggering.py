@@ -71,7 +71,7 @@ class ConcretePatternEventTriggering:
     :ivar pattern_jitter: The maximum deviation of the time interval's
         starting point from the beginning of the given period. This
         parameter is only applicable in conjunction with the parameter
-        [ARMetaClassRole{patternPeriod}{ConcretePatternEventTriggering}].
+        patternPeriod.
     :ivar pattern_period: The time distance between the beginnings of
         subsequent repetitions of the given concrete pattern.
     :ivar offsets: The offset for each occurrence of the event in the

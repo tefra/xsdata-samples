@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .application_composite_element_data_prototype_subtypes_enum import (
     ApplicationCompositeElementDataPrototypeSubtypesEnum,
@@ -128,100 +129,85 @@ class DataPrototypeInPortInterfaceRef:
 
     @dataclass(kw_only=True)
     class DataPrototypeIref:
-        root_data_prototype_in_cs_ref: (
+        choice: list[
             DataPrototypeInPortInterfaceRef.DataPrototypeIref.RootDataPrototypeInCsRef
-            | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "ROOT-DATA-PROTOTYPE-IN-CS-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        context_data_prototype_in_cs_ref: list[
-            DataPrototypeInPortInterfaceRef.DataPrototypeIref.ContextDataPrototypeInCsRef
+            | DataPrototypeInPortInterfaceRef.DataPrototypeIref.ContextDataPrototypeInCsRef
+            | DataPrototypeInPortInterfaceRef.DataPrototypeIref.TargetDataPrototypeInCsRef
+            | DataPrototypeInPortInterfaceRef.DataPrototypeIref.RootDataPrototypeInSrRef
+            | DataPrototypeInPortInterfaceRef.DataPrototypeIref.ContextDataPrototypeInSrRef
+            | DataPrototypeInPortInterfaceRef.DataPrototypeIref.TargetDataPrototypeInSrRef
+            | DataPrototypeInPortInterfaceRef.DataPrototypeIref.RootDataPrototypeRef
+            | DataPrototypeInPortInterfaceRef.DataPrototypeIref.ContextDataPrototypeRef
+            | DataPrototypeInPortInterfaceRef.DataPrototypeIref.TargetDataPrototypeRef
         ] = field(
             default_factory=list,
             metadata={
-                "name": "CONTEXT-DATA-PROTOTYPE-IN-CS-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        target_data_prototype_in_cs_ref: (
-            DataPrototypeInPortInterfaceRef.DataPrototypeIref.TargetDataPrototypeInCsRef
-            | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "TARGET-DATA-PROTOTYPE-IN-CS-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        root_data_prototype_in_sr_ref: (
-            DataPrototypeInPortInterfaceRef.DataPrototypeIref.RootDataPrototypeInSrRef
-            | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "ROOT-DATA-PROTOTYPE-IN-SR-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        context_data_prototype_in_sr_ref: list[
-            DataPrototypeInPortInterfaceRef.DataPrototypeIref.ContextDataPrototypeInSrRef
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "CONTEXT-DATA-PROTOTYPE-IN-SR-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        target_data_prototype_in_sr_ref: (
-            DataPrototypeInPortInterfaceRef.DataPrototypeIref.TargetDataPrototypeInSrRef
-            | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "TARGET-DATA-PROTOTYPE-IN-SR-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        root_data_prototype_ref: (
-            DataPrototypeInPortInterfaceRef.DataPrototypeIref.RootDataPrototypeRef
-            | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "ROOT-DATA-PROTOTYPE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        context_data_prototype_ref: list[
-            DataPrototypeInPortInterfaceRef.DataPrototypeIref.ContextDataPrototypeRef
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "CONTEXT-DATA-PROTOTYPE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        target_data_prototype_ref: (
-            DataPrototypeInPortInterfaceRef.DataPrototypeIref.TargetDataPrototypeRef
-            | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "TARGET-DATA-PROTOTYPE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ROOT-DATA-PROTOTYPE-IN-CS-REF",
+                        "type": ForwardRef(
+                            "DataPrototypeInPortInterfaceRef.DataPrototypeIref.RootDataPrototypeInCsRef"
+                        ),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CONTEXT-DATA-PROTOTYPE-IN-CS-REF",
+                        "type": ForwardRef(
+                            "DataPrototypeInPortInterfaceRef.DataPrototypeIref.ContextDataPrototypeInCsRef"
+                        ),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TARGET-DATA-PROTOTYPE-IN-CS-REF",
+                        "type": ForwardRef(
+                            "DataPrototypeInPortInterfaceRef.DataPrototypeIref.TargetDataPrototypeInCsRef"
+                        ),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ROOT-DATA-PROTOTYPE-IN-SR-REF",
+                        "type": ForwardRef(
+                            "DataPrototypeInPortInterfaceRef.DataPrototypeIref.RootDataPrototypeInSrRef"
+                        ),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CONTEXT-DATA-PROTOTYPE-IN-SR-REF",
+                        "type": ForwardRef(
+                            "DataPrototypeInPortInterfaceRef.DataPrototypeIref.ContextDataPrototypeInSrRef"
+                        ),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TARGET-DATA-PROTOTYPE-IN-SR-REF",
+                        "type": ForwardRef(
+                            "DataPrototypeInPortInterfaceRef.DataPrototypeIref.TargetDataPrototypeInSrRef"
+                        ),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ROOT-DATA-PROTOTYPE-REF",
+                        "type": ForwardRef(
+                            "DataPrototypeInPortInterfaceRef.DataPrototypeIref.RootDataPrototypeRef"
+                        ),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CONTEXT-DATA-PROTOTYPE-REF",
+                        "type": ForwardRef(
+                            "DataPrototypeInPortInterfaceRef.DataPrototypeIref.ContextDataPrototypeRef"
+                        ),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TARGET-DATA-PROTOTYPE-REF",
+                        "type": ForwardRef(
+                            "DataPrototypeInPortInterfaceRef.DataPrototypeIref.TargetDataPrototypeRef"
+                        ),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

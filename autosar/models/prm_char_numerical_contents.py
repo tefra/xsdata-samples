@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .numerical_value import NumericalValue
 from .single_language_unit_names import SingleLanguageUnitNames
@@ -13,12 +14,7 @@ class PrmCharNumericalContents:
     """
     This metaclass represents the fact that it is a numerical parameter.
 
-    :ivar abs: This represnts the absolute value of the parameter.
-    :ivar tol: This represnts the tolerance of the parameter in the same
-        units as the paramter: E.g. Tmperature= 50 +- 0.5 grad.
-    :ivar min: This represnts the minimum value of the parameter.
-    :ivar typ: This represnts the typical value of the parameter.
-    :ivar max: This represnts the maximum value of the parameter.
+    :ivar choice:
     :ivar prm_unit: This is the measurement unit. Note that due to the
         fact that Prm is also available outside of MSRSW / AUTOSAR, this
         is not a formal reference  to a unit.
@@ -37,44 +33,44 @@ class PrmCharNumericalContents:
     class Meta:
         name = "PRM-CHAR-NUMERICAL-CONTENTS"
 
-    abs: NumericalValue | None = field(
-        default=None,
+    choice: list[
+        PrmCharNumericalContents.Abs
+        | PrmCharNumericalContents.Tol
+        | PrmCharNumericalContents.Min
+        | PrmCharNumericalContents.Typ
+        | PrmCharNumericalContents.Max
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "ABS",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    tol: NumericalValue | None = field(
-        default=None,
-        metadata={
-            "name": "TOL",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    min: NumericalValue | None = field(
-        default=None,
-        metadata={
-            "name": "MIN",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    typ: NumericalValue | None = field(
-        default=None,
-        metadata={
-            "name": "TYP",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    max: NumericalValue | None = field(
-        default=None,
-        metadata={
-            "name": "MAX",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ABS",
+                    "type": ForwardRef("PrmCharNumericalContents.Abs"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "TOL",
+                    "type": ForwardRef("PrmCharNumericalContents.Tol"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "MIN",
+                    "type": ForwardRef("PrmCharNumericalContents.Min"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "TYP",
+                    "type": ForwardRef("PrmCharNumericalContents.Typ"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "MAX",
+                    "type": ForwardRef("PrmCharNumericalContents.Max"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
+            "max_occurs": 3,
         },
     )
     prm_unit: SingleLanguageUnitNames | None = field(
@@ -100,3 +96,23 @@ class PrmCharNumericalContents:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
+
+    @dataclass(kw_only=True)
+    class Abs(NumericalValue):
+        pass
+
+    @dataclass(kw_only=True)
+    class Tol(NumericalValue):
+        pass
+
+    @dataclass(kw_only=True)
+    class Min(NumericalValue):
+        pass
+
+    @dataclass(kw_only=True)
+    class Typ(NumericalValue):
+        pass
+
+    @dataclass(kw_only=True)
+    class Max(NumericalValue):
+        pass

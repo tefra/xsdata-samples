@@ -25,6 +25,9 @@ class EthernetClusterConditional:
     This element was generated/modified due to an atpVariation stereotype.
 
     :ivar baudrate: Channels speed in bits/s.
+    :ivar com_m_light_timeout: Defines the timeout (in seconds) after
+        COMM_FULL_COMMUNICATION sub-state COMM_FULL_COM_READY_SLEEP is
+        left in the ComM channel state machine.
     :ivar physical_channels: This relationship defines which channel
         element belongs to which cluster. A channel shall be assigned to
         exactly one cluster, whereas a cluster may have one or more
@@ -66,6 +69,14 @@ class EthernetClusterConditional:
         default=None,
         metadata={
             "name": "BAUDRATE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    com_m_light_timeout: TimeValue | None = field(
+        default=None,
+        metadata={
+            "name": "COM-M-LIGHT-TIMEOUT",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -166,55 +177,50 @@ class EthernetClusterConditional:
 
     @dataclass(kw_only=True)
     class PhysicalChannels:
-        can_physical_channel: list[CanPhysicalChannel] = field(
+        choice: list[
+            CanPhysicalChannel
+            | EthernetPhysicalChannel
+            | FlexrayPhysicalChannel
+            | LinPhysicalChannel
+            | TtcanPhysicalChannel
+            | UserDefinedPhysicalChannel
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "CAN-PHYSICAL-CHANNEL",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CAN-PHYSICAL-CHANNEL",
+                        "type": CanPhysicalChannel,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ETHERNET-PHYSICAL-CHANNEL",
+                        "type": EthernetPhysicalChannel,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FLEXRAY-PHYSICAL-CHANNEL",
+                        "type": FlexrayPhysicalChannel,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "LIN-PHYSICAL-CHANNEL",
+                        "type": LinPhysicalChannel,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TTCAN-PHYSICAL-CHANNEL",
+                        "type": TtcanPhysicalChannel,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "USER-DEFINED-PHYSICAL-CHANNEL",
+                        "type": UserDefinedPhysicalChannel,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
-        )
-        ethernet_physical_channel: list[EthernetPhysicalChannel] = field(
-            default_factory=list,
-            metadata={
-                "name": "ETHERNET-PHYSICAL-CHANNEL",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        flexray_physical_channel: list[FlexrayPhysicalChannel] = field(
-            default_factory=list,
-            metadata={
-                "name": "FLEXRAY-PHYSICAL-CHANNEL",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        lin_physical_channel: list[LinPhysicalChannel] = field(
-            default_factory=list,
-            metadata={
-                "name": "LIN-PHYSICAL-CHANNEL",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ttcan_physical_channel: list[TtcanPhysicalChannel] = field(
-            default_factory=list,
-            metadata={
-                "name": "TTCAN-PHYSICAL-CHANNEL",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        user_defined_physical_channel: list[UserDefinedPhysicalChannel] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "USER-DEFINED-PHYSICAL-CHANNEL",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
         )
 
     @dataclass(kw_only=True)

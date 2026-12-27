@@ -56,16 +56,13 @@ class TdletZoneClock:
         atpVariation stereotype. Applicable for:
         TimingExtension.timingClock
     :ivar accuracy_ext: Constrains an upper-bounds for any
-        [ARMetaClass{TimingClockSyncAccuracy}].[ARMetaClassRole{accuracy}{TimingClockSyncAccuracy}]
-        plus the [ARMetaClassRole{accuracyExt}{TDLETZoneClock}] of the
-        [ARMetaClass{TDLETZoneClock}], that is referenced by the
-        [ARMetaClass{TimingClockSyncAccuracy}].
+        TimingClockSyncAccuracy.accuracy plus the accuracyExt of the
+        TDLETZoneClock, that is referenced by the
+        TimingClockSyncAccuracy.
     :ivar accuracy_int: Constrains an upper-bounds for any combination
-        of two [ARMetaClassRole{accuracy}{TimingClockSyncAccuracy}]s of
-        referenced [ARMetaClass{TimingClockSyncAccuracy}]s plus the
-        [ARMetaClassRole{accuracyExt}{TDLETZoneClock}]s of the
-        [ARMetaClass{TDLETZoneClock}]s, that are referenced by those
-        [ARMetaClass{TimingClockSyncAccuracy}]s.
+        of two accuracys of referenced TimingClockSyncAccuracys plus the
+        accuracyExts of the TDLETZoneClocks, that are referenced by
+        those TimingClockSyncAccuracys.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

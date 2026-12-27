@@ -69,10 +69,10 @@ class TimingDescriptionEventChain:
         "permitted pipelining property" If TRUE, then the scheduled
         entities must implement pipelining. If FALSE or undefined, no
         pipelining applies.
-    :ivar stimulus_ref: The stimulus event representing the point in
-        time where the event chain is activated.
-    :ivar response_ref: The response event representing the point in
-        time where the event chain is terminated.
+    :ivar stimulus_ref: The stimulus event representing the starting
+        point (initial TimingDescriptionEvent) of a timing event chain.
+    :ivar response_ref: The response event representing the end point
+        time (final TimingDescriptionEvent) of a timing event chain.
     :ivar segment_refs: A composed event chain consists of an arbitrary
         number of sub-chains.
     :ivar s: Checksum calculated by the user's tool environment for an

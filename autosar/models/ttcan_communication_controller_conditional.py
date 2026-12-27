@@ -173,23 +173,25 @@ class TtcanCommunicationControllerConditional:
 
     @dataclass(kw_only=True)
     class CanControllerAttributes:
-        can_controller_configuration: CanControllerConfiguration | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "CAN-CONTROLLER-CONFIGURATION",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        can_controller_configuration_requirements: (
-            CanControllerConfigurationRequirements | None
+        can_controller_configuration_or_can_controller_configuration_requirements: (
+            CanControllerConfiguration
+            | CanControllerConfigurationRequirements
+            | None
         ) = field(
             default=None,
             metadata={
-                "name": "CAN-CONTROLLER-CONFIGURATION-REQUIREMENTS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CAN-CONTROLLER-CONFIGURATION",
+                        "type": CanControllerConfiguration,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CAN-CONTROLLER-CONFIGURATION-REQUIREMENTS",
+                        "type": CanControllerConfigurationRequirements,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

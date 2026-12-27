@@ -28,10 +28,8 @@ class TraceableTable:
     establish requirements tracing.
 
     It supports specific kinds of tracing such as requirements /
-    constraints. The following approach applies: *
-    [ARMetaClassRole{shortName}{Referrable}]: represents the tag for
-    tracing * [ARMetaClassRole{longName}{MultilanguageReferrable}]:
-    represents the headline * [ARMetaClassRole{category}{Identifiable}]:
+    constraints. The following approach applies: * shortName: represents
+    the tag for tracing * longName: represents the headline * category:
     represents the kind of the tagged table.
 
     :ivar short_name: This specifies an identifying shortName for the

@@ -24,8 +24,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class QueuedSenderComSpec:
     """
     Communication attributes specific to distribution of events
-    ([ARMetaClass{PPortPrototype}], [ARMetaClass{SenderReceiverInterface}]
-    and [ARMetaClassRole{dataElement}{SenderReceiverInterface}] carries an
+    (PPortPrototype, SenderReceiverInterface and dataElement carries an
     "event").
 
     :ivar composite_network_representations: This represents a

@@ -220,39 +220,36 @@ class ServiceInstanceCollectionSet:
 
     @dataclass(kw_only=True)
     class ServiceInstances:
-        consumed_service_instance: list[ConsumedServiceInstance] = field(
-            default_factory=list,
-            metadata={
-                "name": "CONSUMED-SERVICE-INSTANCE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        dds_cp_consumed_service_instance: list[
-            DdsCpConsumedServiceInstance
+        choice: list[
+            ConsumedServiceInstance
+            | DdsCpConsumedServiceInstance
+            | DdsCpProvidedServiceInstance
+            | ProvidedServiceInstance
         ] = field(
             default_factory=list,
             metadata={
-                "name": "DDS-CP-CONSUMED-SERVICE-INSTANCE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        dds_cp_provided_service_instance: list[
-            DdsCpProvidedServiceInstance
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DDS-CP-PROVIDED-SERVICE-INSTANCE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        provided_service_instance: list[ProvidedServiceInstance] = field(
-            default_factory=list,
-            metadata={
-                "name": "PROVIDED-SERVICE-INSTANCE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CONSUMED-SERVICE-INSTANCE",
+                        "type": ConsumedServiceInstance,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DDS-CP-CONSUMED-SERVICE-INSTANCE",
+                        "type": DdsCpConsumedServiceInstance,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DDS-CP-PROVIDED-SERVICE-INSTANCE",
+                        "type": DdsCpProvidedServiceInstance,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PROVIDED-SERVICE-INSTANCE",
+                        "type": ProvidedServiceInstance,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

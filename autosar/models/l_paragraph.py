@@ -64,11 +64,12 @@ class LParagraph:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    l: LEnumSimple = field(
+    l: LEnumSimple | None = field(
+        default=None,
         metadata={
             "name": "L",
             "type": "Attribute",
-        }
+        },
     )
     content: list[object] = field(
         default_factory=list,

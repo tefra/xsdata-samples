@@ -25,17 +25,14 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class AsynchronousServerCallResultPoint:
     """
-    If a [ARMetaClass{RunnableEntity}] owns an
-    [ARTechTerm{AsynchronousServerCallResultPoint}] it is entitled to get
-    the result of the referenced
-    [ARMetaClass{AsynchronousServerCallPoint}].
+    If a RunnableEntity owns an AsynchronousServerCallResultPoint it is
+    entitled to get the result of the referenced
+    AsynchronousServerCallPoint.
 
-    If it is associated with an
-    [ARMetaClass{AsynchronousServerCallReturnsEvent}], this
-    [ARMetaClass{RTEEvent}] notifies the completion of the required
-    [ARMetaClass{ClientServerOperation}] or a timeout. The occurrence of
-    this event can either unblock a [ARMetaClass{WaitPoint}] or can lead to
-    the invocation of a [ARMetaClass{RunnableEntity}].
+    If it is associated with an AsynchronousServerCallReturnsEvent, this
+    RTEEvent notifies the completion of the required ClientServerOperation
+    or a timeout. The occurrence of this event can either unblock a
+    WaitPoint or can lead to the invocation of a RunnableEntity.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended

@@ -98,11 +98,7 @@ class BswImplementation:
         has been released.
     :ivar mc_support: The measurement &amp; calibration support data
         belonging to this implementation. The measurement &amp;
-        calibration support data belonging to this implementation. The
-        aggregation is &lt;&lt;atpSplitable&gt;&gt; because in case of
-        an already existing BSW Implementation model, this description
-        will be added later in the process, namely at code generation
-        time.
+        calibration support data belonging to this implementation.
     :ivar programming_language: Programming language the implementation
         was created in.
     :ivar required_artifacts: Specifies that this Implementation depends

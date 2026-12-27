@@ -212,23 +212,23 @@ class DoIpLogicAddress:
 
     @dataclass(kw_only=True)
     class DoIpLogicAddressProps:
-        do_ip_logic_target_address_props: (
-            DoIpLogicTargetAddressProps | None
+        do_ip_logic_target_address_props_or_do_ip_logic_tester_address_props: (
+            DoIpLogicTargetAddressProps | DoIpLogicTesterAddressProps | None
         ) = field(
             default=None,
             metadata={
-                "name": "DO-IP-LOGIC-TARGET-ADDRESS-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        do_ip_logic_tester_address_props: (
-            DoIpLogicTesterAddressProps | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "DO-IP-LOGIC-TESTER-ADDRESS-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DO-IP-LOGIC-TARGET-ADDRESS-PROPS",
+                        "type": DoIpLogicTargetAddressProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DO-IP-LOGIC-TESTER-ADDRESS-PROPS",
+                        "type": DoIpLogicTesterAddressProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

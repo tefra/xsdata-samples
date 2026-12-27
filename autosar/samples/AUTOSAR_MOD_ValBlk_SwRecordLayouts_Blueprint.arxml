@@ -1,37 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00054.xsd">
-  <!-- AUTOSAR General Blueprints -->
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00055.xsd">
   <!-- Document information
 
-    Document Owner:                 AUTOSAR
-    Document Responsibility:        AUTOSAR
-    Document Identification Number: 621
-    Document Status:                published
-    Part of AUTOSAR Standard:       Foundation
-    Part of Standard Release:       R25-11
-    Date:                           2025-11-27
--->
-  <!--Disclaimer
+    Document Title:           Collection of blueprints for AUTOSAR M1 models
+    Document Category:        Model (MOD)
+    Document UID:             621
+    Document Status:          published
+    Part of AUTOSAR Standard: Foundation
+    Part of Standard Release: R26-11
+    Date:                     2026-11-26
+  -->
+  <!-- Disclaimer
 
-This work (specification and/or software implementation) and the material
-contained in it, as released by AUTOSAR, is for the purpose of information
-only. AUTOSAR and the companies that have contributed to it shall not be liable
-for any use of the work.
+    This work (specification and/or software implementation) and the material
+    contained in it, as released by AUTOSAR, is for the purpose of information
+    only. AUTOSAR and the companies that have contributed to it shall not be liable
+    for any use of the work.
 
-The material contained in this work is protected by copyright and other types
-of intellectual property rights. The commercial exploitation of the material
-contained in this work requires a license to such intellectual property rights.
+    The material contained in this work is protected by copyright and other types
+    of intellectual property rights. The commercial exploitation of the material
+    contained in this work requires a license to such intellectual property rights.
 
-This work may be utilized or reproduced without any modification, in any form
-or by any means, for informational purposes only. For any other purpose, no
-part of the work may be utilized or reproduced, in any form or by any means,
-without permission in writing from the publisher.
+    This work may be utilized or reproduced without any modification, in any form
+    or by any means, for informational purposes only. For any other purpose, no
+    part of the work may be utilized or reproduced, in any form or by any means,
+    without permission in writing from the publisher.
 
-The work has been developed for automotive applications only. It has neither
-been developed, nor tested for non-automotive applications.
+    The work has been developed for automotive applications only. It has neither
+    been developed, nor tested for non-automotive applications.
 
-The word AUTOSAR and the AUTOSAR logo are registered trademarks.
--->
+    The word AUTOSAR and the AUTOSAR logo are registered trademarks.
+  -->
   <ADMIN-DATA>
     <LANGUAGE>EN</LANGUAGE>
     <USED-LANGUAGES>
@@ -85,6 +84,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     </SW-RECORD-LAYOUT-V>
                   </SW-RECORD-LAYOUT-GROUP>
                 </SW-RECORD-LAYOUT>
+                <!-- 89 -->
                 <!-- SW-RECORD-LAYOUT: Val_s16 -->
                 <SW-RECORD-LAYOUT>
                   <SHORT-NAME NAME-PATTERN="{blueprintName}">Val_s16</SHORT-NAME>

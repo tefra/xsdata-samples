@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .application_record_element_subtypes_enum import (
     ApplicationRecordElementSubtypesEnum,
@@ -102,25 +103,25 @@ class SenderRecArrayElementMapping:
 
     @dataclass(kw_only=True)
     class ComplexTypeMapping:
-        sender_rec_array_type_mapping: SenderRecArrayTypeMapping | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "SENDER-REC-ARRAY-TYPE-MAPPING",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        sender_rec_record_type_mapping: SenderRecRecordTypeMapping | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "SENDER-REC-RECORD-TYPE-MAPPING",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
+        sender_rec_array_type_mapping_or_sender_rec_record_type_mapping: (
+            SenderRecArrayTypeMapping | SenderRecRecordTypeMapping | None
+        ) = field(
+            default=None,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "SENDER-REC-ARRAY-TYPE-MAPPING",
+                        "type": ForwardRef("SenderRecArrayTypeMapping"),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SENDER-REC-RECORD-TYPE-MAPPING",
+                        "type": ForwardRef("SenderRecRecordTypeMapping"),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
+            },
         )
 
     @dataclass(kw_only=True)
@@ -352,25 +353,25 @@ class SenderRecRecordElementMapping:
 
     @dataclass(kw_only=True)
     class ComplexTypeMapping:
-        sender_rec_array_type_mapping: SenderRecArrayTypeMapping | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "SENDER-REC-ARRAY-TYPE-MAPPING",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        sender_rec_record_type_mapping: SenderRecRecordTypeMapping | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "SENDER-REC-RECORD-TYPE-MAPPING",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
+        sender_rec_array_type_mapping_or_sender_rec_record_type_mapping: (
+            SenderRecArrayTypeMapping | SenderRecRecordTypeMapping | None
+        ) = field(
+            default=None,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "SENDER-REC-ARRAY-TYPE-MAPPING",
+                        "type": SenderRecArrayTypeMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SENDER-REC-RECORD-TYPE-MAPPING",
+                        "type": ForwardRef("SenderRecRecordTypeMapping"),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
+            },
         )
 
     @dataclass(kw_only=True)

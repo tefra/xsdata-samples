@@ -288,43 +288,36 @@ class TransformationTechnology:
 
     @dataclass(kw_only=True)
     class TransformationDescriptions:
-        dds_transformation_description: list[DdsTransformationDescription] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "DDS-TRANSFORMATION-DESCRIPTION",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        end_to_end_transformation_description: list[
-            EndToEndTransformationDescription
+        choice: list[
+            DdsTransformationDescription
+            | EndToEndTransformationDescription
+            | SomeipTransformationDescription
+            | UserDefinedTransformationDescription
         ] = field(
             default_factory=list,
             metadata={
-                "name": "END-TO-END-TRANSFORMATION-DESCRIPTION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        someip_transformation_description: list[
-            SomeipTransformationDescription
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SOMEIP-TRANSFORMATION-DESCRIPTION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        user_defined_transformation_description: list[
-            UserDefinedTransformationDescription
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "USER-DEFINED-TRANSFORMATION-DESCRIPTION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DDS-TRANSFORMATION-DESCRIPTION",
+                        "type": DdsTransformationDescription,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "END-TO-END-TRANSFORMATION-DESCRIPTION",
+                        "type": EndToEndTransformationDescription,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SOMEIP-TRANSFORMATION-DESCRIPTION",
+                        "type": SomeipTransformationDescription,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "USER-DEFINED-TRANSFORMATION-DESCRIPTION",
+                        "type": UserDefinedTransformationDescription,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

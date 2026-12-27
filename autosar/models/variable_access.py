@@ -23,9 +23,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class VariableAccess:
     """
-    The presence of a [ARTechTerm{VariableAccess}] implies that a
-    [ARMetaClass{RunnableEntity}] needs access to a
-    [ARMetaClass{VariableDataPrototype}].
+    The presence of a VariableAccess implies that a RunnableEntity needs
+    access to a VariableDataPrototype.
 
     The kind of access is specified by the role in which the class is used.
 

@@ -28,14 +28,11 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class PeriodicEventTriggering:
     """
     Describes the behavior of an event with a strict periodic occurrence
-    pattern, given by [ARMetaClassRole{period}{PeriodicEventTriggering}].
+    pattern, given by period.
 
     Additionally, it is possible to soften the strictness of the periodic
-    occurrence behavior by specifying a
-    [ARMetaClassRole{jitter}{PeriodicEventTriggering}], so that there can
-    be a deviation from the
-    [ARMetaClassRole{period}{PeriodicEventTriggering}] up to the size of
-    the [ARMetaClassRole{jitter}{PeriodicEventTriggering}].
+    occurrence behavior by specifying a jitter, so that there can be a
+    deviation from the period up to the size of the jitter.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -77,13 +74,9 @@ class PeriodicEventTriggering:
     :ivar event_ref: The referenced timing event
     :ivar minimum_inter_arrival_time: The minimum time distance between
         subsequent consecutive occurrences of the associated event. If
-        the
-        [ARMetaClassRole{minimumInterArrivalTime}{PeriodicEventTriggering}]
-        is less than the
-        [ARMetaClassRole{period}{PeriodicEventTriggering}] minus the
-        [ARMetaClassRole{jitter}{PeriodicEventTriggering}], then the
-        [ARMetaClassRole{minimumInterArrivalTime}{PeriodicEventTriggering}]
-        has no effect on the properties of the constraint.
+        the minimumInterArrivalTime is less than the period minus the
+        jitter, then the minimumInterArrivalTime has no effect on the
+        properties of the constraint.
     :ivar jitter: The maximum deviation of the periodic event
         occurrence.
     :ivar period: The periodic distance between subsequent occurrences

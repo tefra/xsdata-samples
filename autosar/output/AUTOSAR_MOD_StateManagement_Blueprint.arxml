@@ -2,7 +2,7 @@
 <ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
   <ns0:ADMIN-DATA>
     <ns0:USED-LANGUAGES>
-      <ns0:L-10 L="EN" xml:space="preserve">English</ns0:L-10>
+      <ns0:L-10 L="EN">English</ns0:L-10>
     </ns0:USED-LANGUAGES>
   </ns0:ADMIN-DATA>
   <ns0:AR-PACKAGES>
@@ -10,12 +10,12 @@
       <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
       <ns0:AR-PACKAGES>
         <ns0:AR-PACKAGE>
-          <ns0:SHORT-NAME>StateManagement</ns0:SHORT-NAME>
+          <ns0:SHORT-NAME>ap_sm</ns0:SHORT-NAME>
           <ns0:REFERENCE-BASES>
             <ns0:REFERENCE-BASE>
               <ns0:SHORT-LABEL>ArTrace</ns0:SHORT-LABEL>
               <ns0:GLOBAL-IN-PACKAGE-REFS>
-                <ns0:GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/StateManagement</ns0:GLOBAL-IN-PACKAGE-REF>
+                <ns0:GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/ap_sm</ns0:GLOBAL-IN-PACKAGE-REF>
               </ns0:GLOBAL-IN-PACKAGE-REFS>
               <ns0:GLOBAL-ELEMENTS>
                 <ns0:GLOBAL-ELEMENT>CHAPTER</ns0:GLOBAL-ELEMENT>
@@ -27,7 +27,7 @@
           </ns0:REFERENCE-BASES>
           <ns0:AR-PACKAGES>
             <ns0:AR-PACKAGE>
-              <ns0:SHORT-NAME>CompositionSwComponentTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:SHORT-NAME>SwComponentTypes_Blueprint</ns0:SHORT-NAME>
               <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
               <ns0:ELEMENTS>
                 <ns0:COMPOSITION-SW-COMPONENT-TYPE>
@@ -35,7 +35,7 @@
                   <ns0:COMPONENTS>
                     <ns0:SW-COMPONENT-PROTOTYPE>
                       <ns0:SHORT-NAME>SM</ns0:SHORT-NAME>
-                      <ns0:TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/AUTOSAR/StateManagement/AdaptiveApplicationSwComponentTypes_Blueprint/SM</ns0:TYPE-TREF>
+                      <ns0:TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/AUTOSAR/ap_sm/AdaptiveApplicationSwComponentTypes_Blueprint/SM</ns0:TYPE-TREF>
                     </ns0:SW-COMPONENT-PROTOTYPE>
                   </ns0:COMPONENTS>
                 </ns0:COMPOSITION-SW-COMPONENT-TYPE>
@@ -63,7 +63,7 @@
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/StateManagement/ServiceInterfaces_Blueprint/UpdateRequest</ns0:PROVIDED-INTERFACE-TREF>
+                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/ap_sm/ServiceInterfaces_Blueprint/UpdateRequest</ns0:PROVIDED-INTERFACE-TREF>
                     </ns0:P-PORT-PROTOTYPE>
                     <ns0:P-PORT-PROTOTYPE>
                       <ns0:SHORT-NAME>StateMachineService</ns0:SHORT-NAME>
@@ -80,16 +80,16 @@
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/StateManagement/ServiceInterfaces_Blueprint/StateMachineService</ns0:PROVIDED-INTERFACE-TREF>
+                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/ap_sm/ServiceInterfaces_Blueprint/StateMachineService</ns0:PROVIDED-INTERFACE-TREF>
                     </ns0:P-PORT-PROTOTYPE>
-                    <ns0:P-PORT-PROTOTYPE>
-                      <ns0:SHORT-NAME>UpdateAllowedService</ns0:SHORT-NAME>
+                    <ns0:R-PORT-PROTOTYPE>
+                      <ns0:SHORT-NAME>UpdateAllowed</ns0:SHORT-NAME>
                       <ns0:DESC>
-                        <ns0:L-2 L="EN">To be used by SMControlApplications to allow or deny update session.</ns0:L-2>
+                        <ns0:L-2 L="EN">To be used by State Management to check if an update session is allowed or denied.</ns0:L-2>
                       </ns0:DESC>
                       <ns0:INTRODUCTION>
                         <ns0:TRACE>
-                          <ns0:SHORT-NAME>SWS_SM_91024</ns0:SHORT-NAME>
+                          <ns0:SHORT-NAME>SWS_SM_91112</ns0:SHORT-NAME>
                           <ns0:TRACE-REFS>
                             <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
                             <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
@@ -97,8 +97,8 @@
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/StateManagement/ServiceInterfaces_Blueprint/UpdateAllowedService</ns0:PROVIDED-INTERFACE-TREF>
-                    </ns0:P-PORT-PROTOTYPE>
+                      <ns0:REQUIRED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/ap_sm/ServiceInterfaces_Blueprint/UpdateAllowed</ns0:REQUIRED-INTERFACE-TREF>
+                    </ns0:R-PORT-PROTOTYPE>
                   </ns0:PORTS>
                 </ns0:ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
               </ns0:ELEMENTS>
@@ -152,7 +152,7 @@
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/UpdateStatusType</ns0:TYPE-TREF>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/UpdateStatusType</ns0:TYPE-TREF>
                       <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
                       <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
                       <ns0:HAS-SETTER>false</ns0:HAS-SETTER>
@@ -176,7 +176,7 @@
                       <ns0:ARGUMENTS/>
                       <ns0:FIRE-AND-FORGET>true</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -196,7 +196,7 @@
                       <ns0:ARGUMENTS/>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -216,8 +216,8 @@
                       <ns0:ARGUMENTS/>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kNotAllowedMultipleUpdateSessions</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kNotAllowedMultipleUpdateSessions</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -240,14 +240,14 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">The list of FunctionGroups within the SoftwareCluster to be prepared to be updated.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/FunctionGroupListType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/FunctionGroupListType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationFailed</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -270,14 +270,14 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">The list of FunctionGroups within the SoftwareCluster to be verified.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/FunctionGroupListType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/FunctionGroupListType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationFailed</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -300,14 +300,14 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">The list of FunctionGroups within the SoftwareCluster to be prepared to roll back.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/FunctionGroupListType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/FunctionGroupListType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationRejected</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationFailed</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                   </ns0:METHODS>
@@ -357,7 +357,7 @@
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/StateMachineStateNameType</ns0:TYPE-TREF>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/StateMachineStateNameType</ns0:TYPE-TREF>
                       <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
                       <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
                       <ns0:HAS-SETTER>false</ns0:HAS-SETTER>
@@ -409,24 +409,24 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Represents the value to be used as TransitionRequest value in the TransitionRequestTable.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/TransitionRequestType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/TransitionRequestType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kInvalidValue</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kTransitionNotAllowed</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kRecoveryTransitionOngoing</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kTransitionFailed</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationCanceled</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kUpdateInProgress</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kInvalidValue</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kTransitionNotAllowed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kRecoveryTransitionOngoing</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kTransitionFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationCanceled</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kUpdateInProgress</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                   </ns0:METHODS>
                 </ns0:SERVICE-INTERFACE>
                 <ns0:SERVICE-INTERFACE>
-                  <ns0:SHORT-NAME BLUEPRINT-VALUE="UpdateAllowedService">UpdateAllowedService</ns0:SHORT-NAME>
+                  <ns0:SHORT-NAME BLUEPRINT-VALUE="UpdateAllowed">UpdateAllowed</ns0:SHORT-NAME>
                   <ns0:INTRODUCTION>
                     <ns0:TRACE>
                       <ns0:SHORT-NAME>SWS_SM_91025</ns0:SHORT-NAME>
@@ -449,55 +449,59 @@
                   </ns0:NAMESPACES>
                   <ns0:MAJOR-VERSION>1</ns0:MAJOR-VERSION>
                   <ns0:MINOR-VERSION>0</ns0:MINOR-VERSION>
-                  <ns0:FIELDS>
-                    <ns0:FIELD>
-                      <ns0:SHORT-NAME>UpdateAllowed</ns0:SHORT-NAME>
+                  <ns0:METHODS>
+                    <ns0:CLIENT-SERVER-OPERATION>
+                      <ns0:SHORT-NAME>IsUpdateAllowed</ns0:SHORT-NAME>
                       <ns0:DESC>
-                        <ns0:L-2 L="EN">to be set by SMControlApplication to signal if update is allowed or not</ns0:L-2>
+                        <ns0:L-2 L="EN">Has to be called by StateManagement to check if an update session is allowed.</ns0:L-2>
                       </ns0:DESC>
                       <ns0:INTRODUCTION>
                         <ns0:TRACE>
-                          <ns0:SHORT-NAME>SWS_SM_91108</ns0:SHORT-NAME>
+                          <ns0:SHORT-NAME>SWS_SM_91110</ns0:SHORT-NAME>
                           <ns0:TRACE-REFS>
                             <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
                             <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/UpdateAllowedType</ns0:TYPE-TREF>
-                      <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
-                      <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
-                      <ns0:HAS-SETTER>true</ns0:HAS-SETTER>
-                    </ns0:FIELD>
-                  </ns0:FIELDS>
+                      <ns0:ARGUMENTS>
+                        <ns0:ARGUMENT-DATA-PROTOTYPE>
+                          <ns0:SHORT-NAME>IsUpdateAllowedReturn</ns0:SHORT-NAME>
+                          <ns0:DESC>
+                            <ns0:L-2 L="EN">True if update session request can be granted, otherwise false.</ns0:L-2>
+                          </ns0:DESC>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/IsUpdateAllowedReturnType</ns0:TYPE-TREF>
+                          <ns0:DIRECTION>OUT</ns0:DIRECTION>
+                        </ns0:ARGUMENT-DATA-PROTOTYPE>
+                      </ns0:ARGUMENTS>
+                      <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
+                      <ns0:POSSIBLE-AP-ERROR-REFS>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                      </ns0:POSSIBLE-AP-ERROR-REFS>
+                    </ns0:CLIENT-SERVER-OPERATION>
+                  </ns0:METHODS>
                 </ns0:SERVICE-INTERFACE>
               </ns0:ELEMENTS>
             </ns0:AR-PACKAGE>
             <ns0:AR-PACKAGE>
-              <ns0:SHORT-NAME>ImplementationDataTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:SHORT-NAME>CppImplementationDataTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
               <ns0:ELEMENTS>
                 <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
-                  <ns0:SHORT-NAME>UpdateAllowedType</ns0:SHORT-NAME>
+                  <ns0:SHORT-NAME>IsUpdateAllowedReturnType</ns0:SHORT-NAME>
                   <ns0:DESC>
-                    <ns0:L-2 L="EN">UpdateAllowedType</ns0:L-2>
+                    <ns0:L-2 L="EN">IsUpdateAllowedReturnType</ns0:L-2>
                   </ns0:DESC>
                   <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
                   <ns0:INTRODUCTION>
                     <ns0:TRACE>
-                      <ns0:SHORT-NAME>SWS_SM_91026</ns0:SHORT-NAME>
+                      <ns0:SHORT-NAME>SWS_SM_91111</ns0:SHORT-NAME>
                       <ns0:TRACE-REFS>
                         <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</ns0:TRACE-REF>
                         <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</ns0:TRACE-REF>
                       </ns0:TRACE-REFS>
                     </ns0:TRACE>
                   </ns0:INTRODUCTION>
-                  <ns0:SW-DATA-DEF-PROPS>
-                    <ns0:SW-DATA-DEF-PROPS-VARIANTS>
-                      <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/StateManagement/CompuMethods_Blueprint/UpdateAllowedType</ns0:COMPU-METHOD-REF>
-                      </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                    </ns0:SW-DATA-DEF-PROPS-VARIANTS>
-                  </ns0:SW-DATA-DEF-PROPS>
                   <ns0:NAMESPACES>
                     <ns0:SYMBOL-PROPS>
                       <ns0:SHORT-NAME>ara</ns0:SHORT-NAME>
@@ -508,7 +512,7 @@
                       <ns0:SYMBOL>sm</ns0:SYMBOL>
                     </ns0:SYMBOL-PROPS>
                   </ns0:NAMESPACES>
-                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</ns0:TYPE-REFERENCE-REF>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/bool</ns0:TYPE-REFERENCE-REF>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                 <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>UpdateStatusType</ns0:SHORT-NAME>
@@ -528,7 +532,7 @@
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/StateManagement/CompuMethods_Blueprint/UpdateStatusType</ns0:COMPU-METHOD-REF>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/ap_sm/CompuMethods_Blueprint/UpdateStatusType</ns0:COMPU-METHOD-REF>
                       </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
                     </ns0:SW-DATA-DEF-PROPS-VARIANTS>
                   </ns0:SW-DATA-DEF-PROPS>
@@ -542,7 +546,7 @@
                       <ns0:SYMBOL>sm</ns0:SYMBOL>
                     </ns0:SYMBOL-PROPS>
                   </ns0:NAMESPACES>
-                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</ns0:TYPE-REFERENCE-REF>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint32_t</ns0:TYPE-REFERENCE-REF>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                 <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>TransitionRequestType</ns0:SHORT-NAME>
@@ -570,7 +574,7 @@
                       <ns0:SYMBOL>sm</ns0:SYMBOL>
                     </ns0:SYMBOL-PROPS>
                   </ns0:NAMESPACES>
-                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</ns0:TYPE-REFERENCE-REF>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint32_t</ns0:TYPE-REFERENCE-REF>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                 <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>FunctionGroupListType</ns0:SHORT-NAME>
@@ -600,7 +604,7 @@
                   </ns0:NAMESPACES>
                   <ns0:TEMPLATE-ARGUMENTS>
                     <ns0:CPP-TEMPLATE-ARGUMENT>
-                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/FunctionGroupNameType</ns0:TEMPLATE-TYPE-REF>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/FunctionGroupNameType</ns0:TEMPLATE-TYPE-REF>
                     </ns0:CPP-TEMPLATE-ARGUMENT>
                   </ns0:TEMPLATE-ARGUMENTS>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -668,83 +672,11 @@
               </ns0:ELEMENTS>
             </ns0:AR-PACKAGE>
             <ns0:AR-PACKAGE>
-              <ns0:SHORT-NAME>ApApplicationErrors_Blueprint</ns0:SHORT-NAME>
+              <ns0:SHORT-NAME>ApplicationErrors_Blueprint</ns0:SHORT-NAME>
               <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
               <ns0:ELEMENTS>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kInvalidValue</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">The provided value is not mapped to any transition.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>10</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kTransitionNotAllowed</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Requested transition is not possible from current StateMachine state.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>11</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kRecoveryTransitionOngoing</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Request will not be carried out, because currently recovery is ongoing.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>12</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kTransitionFailed</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">During transition to the requested state an error occurred.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>13</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kOperationCanceled</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">The request was replaced by a newer one and therefore it was cancelled</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>14</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kUpdateInProgress</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Requested operation is not allowed as update session is in progress.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>15</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kOperationRejected</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Requested operation was rejected due to State Managements/machines internal state.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>5</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kOperationFailed</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Requested operation failed.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>6</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kNotAllowedMultipleUpdateSessions</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Request for new session was rejected as only single active (update) session is allowed.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>9</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
                 <ns0:AP-APPLICATION-ERROR-DOMAIN>
-                  <ns0:SHORT-NAME>SMErrorDomain</ns0:SHORT-NAME>
+                  <ns0:SHORT-NAME>SmService</ns0:SHORT-NAME>
                   <ns0:INTRODUCTION>
                     <ns0:TRACE>
                       <ns0:SHORT-NAME>SWS_SM_91010</ns0:SHORT-NAME>
@@ -758,8 +690,80 @@
                       </ns0:TRACE-REFS>
                     </ns0:TRACE>
                   </ns0:INTRODUCTION>
-                  <ns0:VALUE>0x80000000000000301</ns0:VALUE>
+                  <ns0:VALUE>0x80000000000000302</ns0:VALUE>
                 </ns0:AP-APPLICATION-ERROR-DOMAIN>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kInvalidValue</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The provided value is not mapped to any transition.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>10</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kTransitionNotAllowed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Requested transition is not possible from current StateMachine state.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>11</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kRecoveryTransitionOngoing</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Request will not be carried out, because currently recovery is ongoing.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>12</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kTransitionFailed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">During transition to the requested state an error occurred.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>13</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kOperationCanceled</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The request was replaced by a newer one and therefore it was cancelled</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>14</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kUpdateInProgress</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Requested operation is not allowed as update session is in progress.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>15</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kOperationRejected</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Requested operation was rejected due to State Managements/machines internal state.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>5</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kOperationFailed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Requested operation failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>6</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kNotAllowedMultipleUpdateSessions</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Request for new session was rejected as only single active (update) session is allowed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>9</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
               </ns0:ELEMENTS>
             </ns0:AR-PACKAGE>
             <ns0:AR-PACKAGE>

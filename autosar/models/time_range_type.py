@@ -67,19 +67,23 @@ class TimeRangeType:
 
     @dataclass(kw_only=True)
     class Tolerance:
-        absolute_tolerance: AbsoluteTolerance | None = field(
+        absolute_tolerance_or_relative_tolerance: (
+            AbsoluteTolerance | RelativeTolerance | None
+        ) = field(
             default=None,
             metadata={
-                "name": "ABSOLUTE-TOLERANCE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        relative_tolerance: RelativeTolerance | None = field(
-            default=None,
-            metadata={
-                "name": "RELATIVE-TOLERANCE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ABSOLUTE-TOLERANCE",
+                        "type": AbsoluteTolerance,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "RELATIVE-TOLERANCE",
+                        "type": RelativeTolerance,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

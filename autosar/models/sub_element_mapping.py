@@ -86,47 +86,49 @@ class SubElementMapping:
 
     @dataclass(kw_only=True)
     class FirstElements:
-        application_composite_data_type_sub_element_ref: list[
+        application_composite_data_type_sub_element_ref_or_implementation_data_type_sub_element_ref: list[
             ApplicationCompositeDataTypeSubElementRef
+            | ImplementationDataTypeSubElementRef
         ] = field(
             default_factory=list,
             metadata={
-                "name": "APPLICATION-COMPOSITE-DATA-TYPE-SUB-ELEMENT-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        implementation_data_type_sub_element_ref: list[
-            ImplementationDataTypeSubElementRef
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "IMPLEMENTATION-DATA-TYPE-SUB-ELEMENT-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "APPLICATION-COMPOSITE-DATA-TYPE-SUB-ELEMENT-REF",
+                        "type": ApplicationCompositeDataTypeSubElementRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IMPLEMENTATION-DATA-TYPE-SUB-ELEMENT-REF",
+                        "type": ImplementationDataTypeSubElementRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class SecondElements:
-        application_composite_data_type_sub_element_ref: list[
+        application_composite_data_type_sub_element_ref_or_implementation_data_type_sub_element_ref: list[
             ApplicationCompositeDataTypeSubElementRef
+            | ImplementationDataTypeSubElementRef
         ] = field(
             default_factory=list,
             metadata={
-                "name": "APPLICATION-COMPOSITE-DATA-TYPE-SUB-ELEMENT-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        implementation_data_type_sub_element_ref: list[
-            ImplementationDataTypeSubElementRef
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "IMPLEMENTATION-DATA-TYPE-SUB-ELEMENT-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "APPLICATION-COMPOSITE-DATA-TYPE-SUB-ELEMENT-REF",
+                        "type": ApplicationCompositeDataTypeSubElementRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IMPLEMENTATION-DATA-TYPE-SUB-ELEMENT-REF",
+                        "type": ImplementationDataTypeSubElementRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -138,6 +140,5 @@ class SubElementMapping:
                 "name": "TEXT-TABLE-MAPPING",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
-                "max_occurs": 2,
             },
         )

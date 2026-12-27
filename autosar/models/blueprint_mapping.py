@@ -3,7 +3,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from .atp_blueprint_subtypes_enum import AtpBlueprintSubtypesEnum
-from .atp_blueprintable_subtypes_enum import AtpBlueprintableSubtypesEnum
+from .identifiable_subtypes_enum import IdentifiableSubtypesEnum
 from .ref import Ref
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -76,7 +76,7 @@ class BlueprintMapping:
 
     @dataclass(kw_only=True)
     class DerivedObjectRef(Ref):
-        dest: AtpBlueprintableSubtypesEnum = field(
+        dest: IdentifiableSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

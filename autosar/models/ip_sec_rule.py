@@ -19,6 +19,7 @@ from .i_psec_mode_enum import IPsecModeEnum
 from .i_psec_policy_enum import IPsecPolicyEnum
 from .identifier import Identifier
 from .ike_authentication_method_enum import IkeAuthenticationMethodEnum
+from .local_pq_preshared_key_support import LocalPqPresharedKeySupport
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .network_endpoint_subtypes_enum import NetworkEndpointSubtypesEnum
@@ -75,18 +76,23 @@ class IpSecRule:
         applicable certificate used for a local authentication.
     :ivar local_id: This attribute defines how the local participant
         should be identified for authentication.
+    :ivar local_ike_pq_preshared_key_support: Post-quantum pre-shared
+        key configuration to support IETF RFC 8784 to ensure resistance
+        against post-quantum attacks by combining a post-quantum pre-
+        shared key (PPK) with the exchanged information (via e.g.,
+        DH/ECDH) during key derivation.
     :ivar local_port_range_end: This attribute restricts the traffic
         monitoring and defines an end value for the local port range. If
         this attribute is not set then this rule shall be effective for
         all local ports. Please note that port ranges are currently not
-        supported in the AUTOSAR AP's operating system backend. If AP
+        supported in the AUTOSAR AP’s operating system backend. If AP
         systems are involved, each IPsec rule may only contain a single
         port.
     :ivar local_port_range_start: This attribute restricts the traffic
         monitoring and defines a start value for the local port range.
         If this attribute is not set then this rule shall be effective
         for all local ports. Please note that port ranges are currently
-        not supported in the AUTOSAR AP's operating system backend. If
+        not supported in the AUTOSAR AP’s operating system backend. If
         AP systems are involved, each IPsec rule may only contain a
         single port.
     :ivar mode: This attribute defines the type of the connection.
@@ -110,14 +116,14 @@ class IpSecRule:
         monitoring and defines an end value for the remote port range.
         If this attribute is not set then this rule shall be effective
         for all local ports. Please note that port ranges are currently
-        not supported in the AUTOSAR AP's operating system backend. If
+        not supported in the AUTOSAR AP’s operating system backend. If
         AP systems are involved, each IPsec rule may only contain a
         single port.
     :ivar remote_port_range_start: This attribute restricts the traffic
         monitoring and defines a start value for the remote port range.
         If this attribute is not set then this rule shall be effective
         for all local ports. Please note that port ranges are currently
-        not supported in the AUTOSAR AP's operating system backend. If
+        not supported in the AUTOSAR AP’s operating system backend. If
         AP systems are involved, each IPsec rule may only contain a
         single port.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -262,6 +268,16 @@ class IpSecRule:
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
+    )
+    local_ike_pq_preshared_key_support: LocalPqPresharedKeySupport | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "LOCAL-IKE-PQ-PRESHARED-KEY-SUPPORT",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
     )
     local_port_range_end: PositiveInteger | None = field(
         default=None,

@@ -312,30 +312,31 @@ class ApmcFunctionalClusterDef:
 
     @dataclass(kw_only=True)
     class BlueprintPolicys:
-        blueprint_policy_list: list[BlueprintPolicyList] = field(
+        blueprint_policy_list_or_blueprint_policy_not_modifiable_or_blueprint_policy_single: list[
+            BlueprintPolicyList
+            | BlueprintPolicyNotModifiable
+            | BlueprintPolicySingle
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "BLUEPRINT-POLICY-LIST",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        blueprint_policy_not_modifiable: list[BlueprintPolicyNotModifiable] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        blueprint_policy_single: list[BlueprintPolicySingle] = field(
-            default_factory=list,
-            metadata={
-                "name": "BLUEPRINT-POLICY-SINGLE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BLUEPRINT-POLICY-LIST",
+                        "type": BlueprintPolicyList,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
+                        "type": BlueprintPolicyNotModifiable,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-SINGLE",
+                        "type": BlueprintPolicySingle,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -350,19 +351,23 @@ class ApmcFunctionalClusterDef:
 
     @dataclass(kw_only=True)
     class Containers:
-        apmc_choice_container_def: list[ApmcChoiceContainerDef] = field(
+        apmc_choice_container_def_or_apmc_param_conf_container_def: list[
+            ApmcChoiceContainerDef | ApmcParamConfContainerDef
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "APMC-CHOICE-CONTAINER-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_param_conf_container_def: list[ApmcParamConfContainerDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-PARAM-CONF-CONTAINER-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "APMC-CHOICE-CONTAINER-DEF",
+                        "type": ApmcChoiceContainerDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-PARAM-CONF-CONTAINER-DEF",
+                        "type": ApmcParamConfContainerDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

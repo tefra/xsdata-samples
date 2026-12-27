@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .admin_data import (
     ReferrableRefConditional,
@@ -23,17 +24,7 @@ class SdgContents:
     It can be an arbitrary mix of references, of primitive special data and
     nested special data groups.
 
-    :ivar sdx_ref: Reference to any identifiable element. This allows to
-        use Sdg even to establish arbitrary relationships.
-    :ivar sdxf: Additional reference with variant support. This property
-        was modified due to atpVariation (DirectedAssociationPattern).
-    :ivar sd: This is one particular special data element.
-    :ivar sdg: This aggregation allows to express nested special data
-        groups. By this, any structure can be represented in
-        SpeicalData. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was 1.
-    :ivar sdf: This is one particular special data element.
+    :ivar choice:
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -49,44 +40,39 @@ class SdgContents:
     class Meta:
         name = "SDG-CONTENTS"
 
-    sdx_ref: list[SdgContents.SdxRef] = field(
+    choice: list[
+        SdgContents.SdxRef | ReferrableRefConditional | Sd | Sdg | Sdf
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "SDX-REF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    sdxf: list[ReferrableRefConditional] = field(
-        default_factory=list,
-        metadata={
-            "name": "SDXF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    sd: list[Sd] = field(
-        default_factory=list,
-        metadata={
-            "name": "SD",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    sdg: list[Sdg] = field(
-        default_factory=list,
-        metadata={
-            "name": "SDG",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    sdf: list[Sdf] = field(
-        default_factory=list,
-        metadata={
-            "name": "SDF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "SDX-REF",
+                    "type": ForwardRef("SdgContents.SdxRef"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "SDXF",
+                    "type": ReferrableRefConditional,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "SD",
+                    "type": Sd,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "SDG",
+                    "type": Sdg,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "SDF",
+                    "type": Sdf,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     s: str | None = field(

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .ref import Ref
 from .sw_record_layout_group import SwRecordLayoutGroup
@@ -19,20 +20,8 @@ class SwRecordLayoutGroupContent:
     Note that since this is atpMixed, multiple properties can be inserted
     for each iteration.
 
-    :ivar sw_record_layout_ref: This association allows to support
-        reusable "sub"-record layouts. In particular, the contents of
-        the referenced record layout shall be used as if the record
-        layout group in the referenced record layout was aggregated in
-        the current record layout group. So, semantically it would be
-        equivalent to replace the particular association with an
-        aggregation of the  swRecordLayoutGroup of the referenced
-        SwRecordLayout.
-    :ivar sw_record_layout_v: Particular Value specification for this
-        record layout group.
-    :ivar sw_record_layout_group: This aggregation provides support for
-        nested iterations. For example, if a map is to be handled, then
-        we might have two nested SwRecordLayoutGroups, one for the
-        x-axis and one for the y-axis. The inner iteration runs faster.
+    :ivar
+        sw_record_layout_ref_or_sw_record_layout_v_or_sw_record_layout_group:
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -48,30 +37,33 @@ class SwRecordLayoutGroupContent:
     class Meta:
         name = "SW-RECORD-LAYOUT-GROUP-CONTENT"
 
-    sw_record_layout_ref: list[
+    sw_record_layout_ref_or_sw_record_layout_v_or_sw_record_layout_group: list[
         SwRecordLayoutGroupContent.SwRecordLayoutRef
+        | SwRecordLayoutV
+        | SwRecordLayoutGroup
     ] = field(
         default_factory=list,
         metadata={
-            "name": "SW-RECORD-LAYOUT-REF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    sw_record_layout_v: list[SwRecordLayoutV] = field(
-        default_factory=list,
-        metadata={
-            "name": "SW-RECORD-LAYOUT-V",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    sw_record_layout_group: list[SwRecordLayoutGroup] = field(
-        default_factory=list,
-        metadata={
-            "name": "SW-RECORD-LAYOUT-GROUP",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "SW-RECORD-LAYOUT-REF",
+                    "type": ForwardRef(
+                        "SwRecordLayoutGroupContent.SwRecordLayoutRef"
+                    ),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "SW-RECORD-LAYOUT-V",
+                    "type": SwRecordLayoutV,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "SW-RECORD-LAYOUT-GROUP",
+                    "type": SwRecordLayoutGroup,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     s: str | None = field(

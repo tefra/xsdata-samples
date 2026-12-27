@@ -1,36 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00054.xsd">
-  <!--     AUTOSAR General Blueprints     -->
-  <!--    
-    Document Owner:                 AUTOSAR
-    Document Responsibility:        AUTOSAR
-    Document Identification Number: 931
-    Document Status:                published
-    Part of AUTOSAR Standard:       Adaptive Platform
-    Part of Standard Release:       R25-11
-    Date:                           2025-11-27
-    -->
-  <!--Disclaimer
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00055.xsd">
+  <!-- Document information
 
-This work (specification and/or software implementation) and the material
-contained in it, as released by AUTOSAR, is for the purpose of information
-only. AUTOSAR and the companies that have contributed to it shall not be liable
-for any use of the work.
+    Document Title:           Collection of blueprints for AUTOSAR Adaptive Platform M1 models
+    Document Category:        Model (MOD)
+    Document UID:             931
+    Document Status:          published
+    Part of AUTOSAR Standard: Adaptive Platform
+    Part of Standard Release: R26-11
+    Date:                     2026-11-26
+  -->
+  <!-- Disclaimer
 
-The material contained in this work is protected by copyright and other types
-of intellectual property rights. The commercial exploitation of the material
-contained in this work requires a license to such intellectual property rights.
+    This work (specification and/or software implementation) and the material
+    contained in it, as released by AUTOSAR, is for the purpose of information
+    only. AUTOSAR and the companies that have contributed to it shall not be liable
+    for any use of the work.
 
-This work may be utilized or reproduced without any modification, in any form
-or by any means, for informational purposes only. For any other purpose, no
-part of the work may be utilized or reproduced, in any form or by any means,
-without permission in writing from the publisher.
+    The material contained in this work is protected by copyright and other types
+    of intellectual property rights. The commercial exploitation of the material
+    contained in this work requires a license to such intellectual property rights.
 
-The work has been developed for automotive applications only. It has neither
-been developed, nor tested for non-automotive applications.
+    This work may be utilized or reproduced without any modification, in any form
+    or by any means, for informational purposes only. For any other purpose, no
+    part of the work may be utilized or reproduced, in any form or by any means,
+    without permission in writing from the publisher.
 
-The word AUTOSAR and the AUTOSAR logo are registered trademarks.
--->
+    The work has been developed for automotive applications only. It has neither
+    been developed, nor tested for non-automotive applications.
+
+    The word AUTOSAR and the AUTOSAR logo are registered trademarks.
+  -->
   <ADMIN-DATA>
     <USED-LANGUAGES>
       <L-10 L="EN" xml:space="preserve">English</L-10>
@@ -41,12 +41,12 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
       <SHORT-NAME>AUTOSAR</SHORT-NAME>
       <AR-PACKAGES>
         <AR-PACKAGE>
-          <SHORT-NAME>StateManagement</SHORT-NAME>
+          <SHORT-NAME>ap_sm</SHORT-NAME>
           <REFERENCE-BASES>
             <REFERENCE-BASE>
               <SHORT-LABEL>ArTrace</SHORT-LABEL>
               <GLOBAL-IN-PACKAGE-REFS>
-                <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/StateManagement</GLOBAL-IN-PACKAGE-REF>
+                <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/ap_sm</GLOBAL-IN-PACKAGE-REF>
               </GLOBAL-IN-PACKAGE-REFS>
               <GLOBAL-ELEMENTS>
                 <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
@@ -58,7 +58,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
           </REFERENCE-BASES>
           <AR-PACKAGES>
             <AR-PACKAGE>
-              <SHORT-NAME>CompositionSwComponentTypes_Blueprint</SHORT-NAME>
+              <SHORT-NAME>SwComponentTypes_Blueprint</SHORT-NAME>
               <CATEGORY>BLUEPRINT</CATEGORY>
               <ELEMENTS>
                 <COMPOSITION-SW-COMPONENT-TYPE>
@@ -66,7 +66,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   <COMPONENTS>
                     <SW-COMPONENT-PROTOTYPE>
                       <SHORT-NAME>SM</SHORT-NAME>
-                      <TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/AUTOSAR/StateManagement/AdaptiveApplicationSwComponentTypes_Blueprint/SM</TYPE-TREF>
+                      <TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/AUTOSAR/ap_sm/AdaptiveApplicationSwComponentTypes_Blueprint/SM</TYPE-TREF>
                     </SW-COMPONENT-PROTOTYPE>
                   </COMPONENTS>
                 </COMPOSITION-SW-COMPONENT-TYPE>
@@ -94,7 +94,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/StateManagement/ServiceInterfaces_Blueprint/UpdateRequest</PROVIDED-INTERFACE-TREF>
+                      <PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/ap_sm/ServiceInterfaces_Blueprint/UpdateRequest</PROVIDED-INTERFACE-TREF>
                     </P-PORT-PROTOTYPE>
                     <P-PORT-PROTOTYPE>
                       <SHORT-NAME>StateMachineService</SHORT-NAME>
@@ -111,16 +111,16 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/StateManagement/ServiceInterfaces_Blueprint/StateMachineService</PROVIDED-INTERFACE-TREF>
+                      <PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/ap_sm/ServiceInterfaces_Blueprint/StateMachineService</PROVIDED-INTERFACE-TREF>
                     </P-PORT-PROTOTYPE>
-                    <P-PORT-PROTOTYPE>
-                      <SHORT-NAME>UpdateAllowedService</SHORT-NAME>
+                    <R-PORT-PROTOTYPE>
+                      <SHORT-NAME>UpdateAllowed</SHORT-NAME>
                       <DESC>
-                        <L-2 L="EN">To be used by SMControlApplications to allow or deny update session.</L-2>
+                        <L-2 L="EN">To be used by State Management to check if an update session is allowed or denied.</L-2>
                       </DESC>
                       <INTRODUCTION>
                         <TRACE>
-                          <SHORT-NAME>SWS_SM_91024</SHORT-NAME>
+                          <SHORT-NAME>SWS_SM_91112</SHORT-NAME>
                           <TRACE-REFS>
                             <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</TRACE-REF>
                             <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</TRACE-REF>
@@ -128,8 +128,8 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/StateManagement/ServiceInterfaces_Blueprint/UpdateAllowedService</PROVIDED-INTERFACE-TREF>
-                    </P-PORT-PROTOTYPE>
+                      <REQUIRED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/ap_sm/ServiceInterfaces_Blueprint/UpdateAllowed</REQUIRED-INTERFACE-TREF>
+                    </R-PORT-PROTOTYPE>
                   </PORTS>
                 </ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
               </ELEMENTS>
@@ -183,7 +183,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/UpdateStatusType</TYPE-TREF>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/UpdateStatusType</TYPE-TREF>
                       <HAS-GETTER>true</HAS-GETTER>
                       <HAS-NOTIFIER>true</HAS-NOTIFIER>
                       <HAS-SETTER>false</HAS-SETTER>
@@ -207,7 +207,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <ARGUMENTS></ARGUMENTS>
                       <FIRE-AND-FORGET>true</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationRejected</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -227,7 +227,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <ARGUMENTS></ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationRejected</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -247,8 +247,8 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <ARGUMENTS></ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kNotAllowedMultipleUpdateSessions</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationRejected</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kNotAllowedMultipleUpdateSessions</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -271,14 +271,14 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">The list of FunctionGroups within the SoftwareCluster to be prepared to be updated.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/FunctionGroupListType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/FunctionGroupListType</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationFailed</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationRejected</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationFailed</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -301,14 +301,14 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">The list of FunctionGroups within the SoftwareCluster to be verified.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/FunctionGroupListType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/FunctionGroupListType</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationFailed</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationRejected</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationFailed</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -331,14 +331,14 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">The list of FunctionGroups within the SoftwareCluster to be prepared to roll back.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/FunctionGroupListType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/FunctionGroupListType</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationRejected</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationFailed</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationRejected</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationFailed</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                   </METHODS>
@@ -388,7 +388,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/StateMachineStateNameType</TYPE-TREF>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/StateMachineStateNameType</TYPE-TREF>
                       <HAS-GETTER>true</HAS-GETTER>
                       <HAS-NOTIFIER>true</HAS-NOTIFIER>
                       <HAS-SETTER>false</HAS-SETTER>
@@ -440,24 +440,24 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Represents the value to be used as TransitionRequest value in the TransitionRequestTable.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/TransitionRequestType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/TransitionRequestType</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kInvalidValue</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kTransitionNotAllowed</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kRecoveryTransitionOngoing</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kTransitionFailed</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kOperationCanceled</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/kUpdateInProgress</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kInvalidValue</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kTransitionNotAllowed</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kRecoveryTransitionOngoing</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kTransitionFailed</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationCanceled</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kUpdateInProgress</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                   </METHODS>
                 </SERVICE-INTERFACE>
                 <SERVICE-INTERFACE>
-                  <SHORT-NAME BLUEPRINT-VALUE="UpdateAllowedService">UpdateAllowedService</SHORT-NAME>
+                  <SHORT-NAME BLUEPRINT-VALUE="UpdateAllowed">UpdateAllowed</SHORT-NAME>
                   <INTRODUCTION>
                     <TRACE>
                       <SHORT-NAME>SWS_SM_91025</SHORT-NAME>
@@ -480,55 +480,59 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   </NAMESPACES>
                   <MAJOR-VERSION>1</MAJOR-VERSION>
                   <MINOR-VERSION>0</MINOR-VERSION>
-                  <FIELDS>
-                    <FIELD>
-                      <SHORT-NAME>UpdateAllowed</SHORT-NAME>
+                  <METHODS>
+                    <CLIENT-SERVER-OPERATION>
+                      <SHORT-NAME>IsUpdateAllowed</SHORT-NAME>
                       <DESC>
-                        <L-2 L="EN">to be set by SMControlApplication to signal if update is allowed or not</L-2>
+                        <L-2 L="EN">Has to be called by StateManagement to check if an update session is allowed.</L-2>
                       </DESC>
                       <INTRODUCTION>
                         <TRACE>
-                          <SHORT-NAME>SWS_SM_91108</SHORT-NAME>
+                          <SHORT-NAME>SWS_SM_91110</SHORT-NAME>
                           <TRACE-REFS>
                             <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</TRACE-REF>
                             <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</TRACE-REF>
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/UpdateAllowedType</TYPE-TREF>
-                      <HAS-GETTER>true</HAS-GETTER>
-                      <HAS-NOTIFIER>true</HAS-NOTIFIER>
-                      <HAS-SETTER>true</HAS-SETTER>
-                    </FIELD>
-                  </FIELDS>
+                      <ARGUMENTS>
+                        <ARGUMENT-DATA-PROTOTYPE>
+                          <SHORT-NAME>IsUpdateAllowedReturn</SHORT-NAME>
+                          <DESC>
+                            <L-2 L="EN">True if update session request can be granted, otherwise false.</L-2>
+                          </DESC>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/IsUpdateAllowedReturnType</TYPE-TREF>
+                          <DIRECTION>OUT</DIRECTION>
+                        </ARGUMENT-DATA-PROTOTYPE>
+                      </ARGUMENTS>
+                      <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
+                      <POSSIBLE-AP-ERROR-REFS>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/kOperationFailed</POSSIBLE-AP-ERROR-REF>
+                      </POSSIBLE-AP-ERROR-REFS>
+                    </CLIENT-SERVER-OPERATION>
+                  </METHODS>
                 </SERVICE-INTERFACE>
               </ELEMENTS>
             </AR-PACKAGE>
             <AR-PACKAGE>
-              <SHORT-NAME>ImplementationDataTypes_Blueprint</SHORT-NAME>
+              <SHORT-NAME>CppImplementationDataTypes_Blueprint</SHORT-NAME>
+              <CATEGORY>BLUEPRINT</CATEGORY>
               <ELEMENTS>
                 <STD-CPP-IMPLEMENTATION-DATA-TYPE>
-                  <SHORT-NAME>UpdateAllowedType</SHORT-NAME>
+                  <SHORT-NAME>IsUpdateAllowedReturnType</SHORT-NAME>
                   <DESC>
-                    <L-2 L="EN">UpdateAllowedType</L-2>
+                    <L-2 L="EN">IsUpdateAllowedReturnType</L-2>
                   </DESC>
                   <CATEGORY>TYPE_REFERENCE</CATEGORY>
                   <INTRODUCTION>
                     <TRACE>
-                      <SHORT-NAME>SWS_SM_91026</SHORT-NAME>
+                      <SHORT-NAME>SWS_SM_91111</SHORT-NAME>
                       <TRACE-REFS>
                         <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00001</TRACE-REF>
                         <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SM_00004</TRACE-REF>
                       </TRACE-REFS>
                     </TRACE>
                   </INTRODUCTION>
-                  <SW-DATA-DEF-PROPS>
-                    <SW-DATA-DEF-PROPS-VARIANTS>
-                      <SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/StateManagement/CompuMethods_Blueprint/UpdateAllowedType</COMPU-METHOD-REF>
-                      </SW-DATA-DEF-PROPS-CONDITIONAL>
-                    </SW-DATA-DEF-PROPS-VARIANTS>
-                  </SW-DATA-DEF-PROPS>
                   <NAMESPACES>
                     <SYMBOL-PROPS>
                       <SHORT-NAME>ara</SHORT-NAME>
@@ -539,7 +543,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <SYMBOL>sm</SYMBOL>
                     </SYMBOL-PROPS>
                   </NAMESPACES>
-                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</TYPE-REFERENCE-REF>
+                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/bool</TYPE-REFERENCE-REF>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
                 <STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <SHORT-NAME>UpdateStatusType</SHORT-NAME>
@@ -559,7 +563,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   <SW-DATA-DEF-PROPS>
                     <SW-DATA-DEF-PROPS-VARIANTS>
                       <SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/StateManagement/CompuMethods_Blueprint/UpdateStatusType</COMPU-METHOD-REF>
+                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/ap_sm/CompuMethods_Blueprint/UpdateStatusType</COMPU-METHOD-REF>
                       </SW-DATA-DEF-PROPS-CONDITIONAL>
                     </SW-DATA-DEF-PROPS-VARIANTS>
                   </SW-DATA-DEF-PROPS>
@@ -573,7 +577,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <SYMBOL>sm</SYMBOL>
                     </SYMBOL-PROPS>
                   </NAMESPACES>
-                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</TYPE-REFERENCE-REF>
+                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint32_t</TYPE-REFERENCE-REF>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
                 <STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <SHORT-NAME>TransitionRequestType</SHORT-NAME>
@@ -601,7 +605,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <SYMBOL>sm</SYMBOL>
                     </SYMBOL-PROPS>
                   </NAMESPACES>
-                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</TYPE-REFERENCE-REF>
+                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint32_t</TYPE-REFERENCE-REF>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
                 <STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <SHORT-NAME>FunctionGroupListType</SHORT-NAME>
@@ -631,7 +635,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   </NAMESPACES>
                   <TEMPLATE-ARGUMENTS>
                     <CPP-TEMPLATE-ARGUMENT>
-                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StateManagement/ImplementationDataTypes_Blueprint/FunctionGroupNameType</TEMPLATE-TYPE-REF>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_sm/CppImplementationDataTypes_Blueprint/FunctionGroupNameType</TEMPLATE-TYPE-REF>
                     </CPP-TEMPLATE-ARGUMENT>
                   </TEMPLATE-ARGUMENTS>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -699,11 +703,11 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
               </ELEMENTS>
             </AR-PACKAGE>
             <AR-PACKAGE>
-              <SHORT-NAME>ApApplicationErrors_Blueprint</SHORT-NAME>
+              <SHORT-NAME>ApplicationErrors_Blueprint</SHORT-NAME>
               <CATEGORY>BLUEPRINT</CATEGORY>
               <ELEMENTS>
                 <AP-APPLICATION-ERROR-DOMAIN>
-                  <SHORT-NAME>SMErrorDomain</SHORT-NAME>
+                  <SHORT-NAME>SmService</SHORT-NAME>
                   <INTRODUCTION>
                     <TRACE>
                       <SHORT-NAME>SWS_SM_91010</SHORT-NAME>
@@ -717,7 +721,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </TRACE-REFS>
                     </TRACE>
                   </INTRODUCTION>
-                  <VALUE>0x80000000000000301</VALUE>
+                  <VALUE>0x80000000000000302</VALUE>
                 </AP-APPLICATION-ERROR-DOMAIN>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kInvalidValue</SHORT-NAME>
@@ -725,7 +729,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">The provided value is not mapped to any transition.</L-2>
                   </DESC>
                   <ERROR-CODE>10</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kTransitionNotAllowed</SHORT-NAME>
@@ -733,7 +737,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Requested transition is not possible from current StateMachine state.</L-2>
                   </DESC>
                   <ERROR-CODE>11</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kRecoveryTransitionOngoing</SHORT-NAME>
@@ -741,7 +745,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Request will not be carried out, because currently recovery is ongoing.</L-2>
                   </DESC>
                   <ERROR-CODE>12</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kTransitionFailed</SHORT-NAME>
@@ -749,7 +753,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">During transition to the requested state an error occurred.</L-2>
                   </DESC>
                   <ERROR-CODE>13</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kOperationCanceled</SHORT-NAME>
@@ -757,7 +761,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">The request was replaced by a newer one and therefore it was cancelled</L-2>
                   </DESC>
                   <ERROR-CODE>14</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kUpdateInProgress</SHORT-NAME>
@@ -765,7 +769,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Requested operation is not allowed as update session is in progress.</L-2>
                   </DESC>
                   <ERROR-CODE>15</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kOperationRejected</SHORT-NAME>
@@ -773,7 +777,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Requested operation was rejected due to State Managements/machines internal state.</L-2>
                   </DESC>
                   <ERROR-CODE>5</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kOperationFailed</SHORT-NAME>
@@ -781,7 +785,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Requested operation failed.</L-2>
                   </DESC>
                   <ERROR-CODE>6</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kNotAllowedMultipleUpdateSessions</SHORT-NAME>
@@ -789,7 +793,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Request for new session was rejected as only single active (update) session is allowed.</L-2>
                   </DESC>
                   <ERROR-CODE>9</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/StateManagement/ApApplicationErrors_Blueprint/SMErrorDomain</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_sm/ApplicationErrors_Blueprint/SmService</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
               </ELEMENTS>
             </AR-PACKAGE>

@@ -69,10 +69,6 @@ from .adaptive_platform_service_instance_subtypes_enum import (
     AdaptivePlatformServiceInstanceSubtypesEnum,
 )
 from .adaptive_swc_internal_behavior import AdaptiveSwcInternalBehavior
-from .additional_binding_time_enum import AdditionalBindingTimeEnum
-from .additional_binding_time_enum_simple import (
-    AdditionalBindingTimeEnumSimple,
-)
 from .address import Address
 from .admin_data import (
     AdminData,
@@ -326,9 +322,9 @@ from .asynchronous_server_call_returns_event import (
     AsynchronousServerCallReturnsEvent,
 )
 from .atp_blueprint_subtypes_enum import AtpBlueprintSubtypesEnum
-from .atp_blueprintable_subtypes_enum import AtpBlueprintableSubtypesEnum
 from .atp_definition_subtypes_enum import AtpDefinitionSubtypesEnum
 from .atp_feature_subtypes_enum import AtpFeatureSubtypesEnum
+from .atp_prototype_subtypes_enum import AtpPrototypeSubtypesEnum
 from .auto_collect_enum import AutoCollectEnum
 from .auto_collect_enum_simple import AutoCollectEnumSimple
 from .autosar import Autosar
@@ -522,7 +518,6 @@ from .bus_mirror_lin_pid_to_can_id_mapping import BusMirrorLinPidToCanIdMapping
 from .byte_order_enum import ByteOrderEnum
 from .byte_order_enum_simple import ByteOrderEnumSimple
 from .c_identifier import CIdentifier
-from .c_identifier_with_index import CIdentifierWithIndex
 from .calibration_parameter_value import CalibrationParameterValue
 from .calibration_parameter_value_set import CalibrationParameterValueSet
 from .calibration_parameter_value_set_subtypes_enum import (
@@ -536,6 +531,12 @@ from .can_cluster import CanCluster
 from .can_cluster_bus_off_recovery import CanClusterBusOffRecovery
 from .can_cluster_conditional import CanClusterConditional
 from .can_communication_connector import CanCommunicationConnector
+from .can_communication_connector_ref_conditional import (
+    CanCommunicationConnectorRefConditional,
+)
+from .can_communication_connector_subtypes_enum import (
+    CanCommunicationConnectorSubtypesEnum,
+)
 from .can_communication_controller import CanCommunicationController
 from .can_communication_controller_conditional import (
     CanCommunicationControllerConditional,
@@ -556,6 +557,9 @@ from .can_frame import CanFrame
 from .can_frame_rx_behavior_enum import CanFrameRxBehaviorEnum
 from .can_frame_rx_behavior_enum_simple import CanFrameRxBehaviorEnumSimple
 from .can_frame_triggering import CanFrameTriggering
+from .can_frame_triggering_ref_conditional import (
+    CanFrameTriggeringRefConditional,
+)
 from .can_frame_triggering_subtypes_enum import CanFrameTriggeringSubtypesEnum
 from .can_frame_tx_behavior_enum import CanFrameTxBehaviorEnum
 from .can_frame_tx_behavior_enum_simple import CanFrameTxBehaviorEnumSimple
@@ -567,6 +571,14 @@ from .can_nm_ecu import CanNmEcu
 from .can_nm_node import CanNmNode
 from .can_nm_range_config import CanNmRangeConfig
 from .can_physical_channel import CanPhysicalChannel
+from .can_sec_connectivity_association import CanSecConnectivityAssociation
+from .can_sec_secure_channel import CanSecSecureChannel
+from .can_sec_secure_channel_ref_conditional import (
+    CanSecSecureChannelRefConditional,
+)
+from .can_sec_secure_channel_subtypes_enum import (
+    CanSecSecureChannelSubtypesEnum,
+)
 from .can_tp_address import CanTpAddress
 from .can_tp_address_subtypes_enum import CanTpAddressSubtypesEnum
 from .can_tp_addressing_format_type import CanTpAddressingFormatType
@@ -1471,6 +1483,18 @@ from .diagnostic_do_ip_activation_line_interface import (
 from .diagnostic_do_ip_activation_line_port_mapping import (
     DiagnosticDoIpActivationLinePortMapping,
 )
+from .diagnostic_do_ip_custom_payload_rx_interface import (
+    DiagnosticDoIpCustomPayloadRxInterface,
+)
+from .diagnostic_do_ip_custom_payload_rx_port_mapping import (
+    DiagnosticDoIpCustomPayloadRxPortMapping,
+)
+from .diagnostic_do_ip_custom_payload_tx_interface import (
+    DiagnosticDoIpCustomPayloadTxInterface,
+)
+from .diagnostic_do_ip_custom_payload_tx_port_mapping import (
+    DiagnosticDoIpCustomPayloadTxPortMapping,
+)
 from .diagnostic_do_ip_entity_identification_interface import (
     DiagnosticDoIpEntityIdentificationInterface,
 )
@@ -1728,6 +1752,15 @@ from .diagnostic_initial_event_status_enum import (
 )
 from .diagnostic_initial_event_status_enum_simple import (
     DiagnosticInitialEventStatusEnumSimple,
+)
+from .diagnostic_input_output_control_generic_interface import (
+    DiagnosticInputOutputControlGenericInterface,
+)
+from .diagnostic_input_output_control_interface import (
+    DiagnosticInputOutputControlInterface,
+)
+from .diagnostic_input_output_control_port_mapping import (
+    DiagnosticInputOutputControlPortMapping,
 )
 from .diagnostic_io_control import DiagnosticIoControl
 from .diagnostic_io_control_class import DiagnosticIoControlClass
@@ -2730,6 +2763,9 @@ from .ethernet_frame_triggering import EthernetFrameTriggering
 from .ethernet_mac_layer_type_enum import EthernetMacLayerTypeEnum
 from .ethernet_mac_layer_type_enum_simple import EthernetMacLayerTypeEnumSimple
 from .ethernet_physical_channel import EthernetPhysicalChannel
+from .ethernet_physical_channel_ref_conditional import (
+    EthernetPhysicalChannelRefConditional,
+)
 from .ethernet_physical_channel_subtypes_enum import (
     EthernetPhysicalChannelSubtypesEnum,
 )
@@ -2815,7 +2851,6 @@ from .executable_logging_implementation_props import (
     ExecutableLoggingImplementationProps,
 )
 from .executable_subtypes_enum import ExecutableSubtypesEnum
-from .executable_timing import ExecutableTiming
 from .execution_dependency import ExecutionDependency
 from .execution_order_constraint import ExecutionOrderConstraint
 from .execution_order_constraint_type_enum import (
@@ -2833,7 +2868,6 @@ from .execution_state_reporting_behavior_enum_simple import (
 from .execution_time_constraint import ExecutionTimeConstraint
 from .execution_time_type_enum import ExecutionTimeTypeEnum
 from .execution_time_type_enum_simple import ExecutionTimeTypeEnumSimple
-from .ext_id_class_enum import ExtIdClassEnum
 from .external_trigger_occurred_event import ExternalTriggerOccurredEvent
 from .external_triggering_point import ExternalTriggeringPoint
 from .external_triggering_point_ident import ExternalTriggeringPointIdent
@@ -2855,6 +2889,9 @@ from .firewall_action_enum_simple import FirewallActionEnumSimple
 from .firewall_rule import FirewallRule
 from .firewall_rule_props import FirewallRuleProps
 from .firewall_rule_subtypes_enum import FirewallRuleSubtypesEnum
+from .firewall_state_in_firewall_state_switch_interface_instance_ref import (
+    FirewallStateInFirewallStateSwitchInterfaceInstanceRef,
+)
 from .firewall_state_in_firwall_state_switch_interface_instance_ref import (
     FirewallStateInFirwallStateSwitchInterfaceInstanceRef,
 )
@@ -3158,6 +3195,10 @@ from .identifier import Identifier
 from .ids_common_element_ref_conditional import IdsCommonElementRefConditional
 from .ids_common_element_subtypes_enum import IdsCommonElementSubtypesEnum
 from .ids_design import IdsDesign
+from .ids_functional_cluster_design import IdsFunctionalClusterDesign
+from .ids_functional_cluster_design_subtypes_enum import (
+    IdsFunctionalClusterDesignSubtypesEnum,
+)
 from .ids_mgr_custom_timestamp_needs import IdsMgrCustomTimestampNeeds
 from .ids_mgr_needs import IdsMgrNeeds
 from .ids_platform_instantiation_subtypes_enum import (
@@ -3171,6 +3212,9 @@ from .idsm_instance_subtypes_enum import IdsmInstanceSubtypesEnum
 from .idsm_module_instantiation import IdsmModuleInstantiation
 from .idsm_module_instantiation_subtypes_enum import (
     IdsmModuleInstantiationSubtypesEnum,
+)
+from .idsm_module_instantiation_to_crypto_key_slot_mapping import (
+    IdsmModuleInstantiationToCryptoKeySlotMapping,
 )
 from .idsm_properties import IdsmProperties
 from .idsm_qualified_event_receiver_interface import (
@@ -3283,6 +3327,7 @@ from .ike_authentication_method_enum import IkeAuthenticationMethodEnum
 from .ike_authentication_method_enum_simple import (
     IkeAuthenticationMethodEnumSimple,
 )
+from .ike_pq_preshared_key import IkePqPresharedKey
 from .implementation_data_type import ImplementationDataType
 from .implementation_data_type_element import ImplementationDataTypeElement
 from .implementation_data_type_element_in_port_interface_ref import (
@@ -3506,6 +3551,7 @@ from .lin_unconditional_frame_subtypes_enum import (
 from .linker import Linker
 from .list_enum import ListEnum
 from .list_enum_simple import ListEnumSimple
+from .local_pq_preshared_key_support import LocalPqPresharedKeySupport
 from .log_and_trace_instantiation import LogAndTraceInstantiation
 from .log_and_trace_interface import LogAndTraceInterface
 from .log_and_trace_message_collection_set import (
@@ -3529,6 +3575,7 @@ from .mac_address_vlan_membership import MacAddressVlanMembership
 from .mac_multicast_configuration import MacMulticastConfiguration
 from .mac_multicast_group import MacMulticastGroup
 from .mac_multicast_group_subtypes_enum import MacMulticastGroupSubtypesEnum
+from .mac_sec_bypassed_communication import MacSecBypassedCommunication
 from .mac_sec_capability_enum import MacSecCapabilityEnum
 from .mac_sec_capability_enum_simple import MacSecCapabilityEnumSimple
 from .mac_sec_cipher_suite_config import MacSecCipherSuiteConfig
@@ -3538,6 +3585,7 @@ from .mac_sec_confidentiality_offset_enum import (
 from .mac_sec_confidentiality_offset_enum_simple import (
     MacSecConfidentialityOffsetEnumSimple,
 )
+from .mac_sec_connectivity_association import MacSecConnectivityAssociation
 from .mac_sec_crypto_algo_config import MacSecCryptoAlgoConfig
 from .mac_sec_fail_permissive_mode_enum import MacSecFailPermissiveModeEnum
 from .mac_sec_fail_permissive_mode_enum_simple import (
@@ -3560,7 +3608,6 @@ from .machine import Machine
 from .machine_design import MachineDesign
 from .machine_design_subtypes_enum import MachineDesignSubtypesEnum
 from .machine_subtypes_enum import MachineSubtypesEnum
-from .machine_timing import MachineTiming
 from .map import Map
 from .mapping_direction_enum import MappingDirectionEnum
 from .mapping_direction_enum_simple import MappingDirectionEnumSimple
@@ -3602,6 +3649,12 @@ from .memory_section_subtypes_enum import MemorySectionSubtypesEnum
 from .memory_section_type import MemorySectionType
 from .memory_section_type_simple import MemorySectionTypeSimple
 from .memory_usage import MemoryUsage
+from .message_to_bypass_can_sec_communication_mapping import (
+    MessageToBypassCanSecCommunicationMapping,
+)
+from .message_to_can_sec_secure_channel_mapping import (
+    MessageToCanSecSecureChannelMapping,
+)
 from .meta_class_name import MetaClassName
 from .meta_data_item import MetaDataItem
 from .meta_data_item_set import MetaDataItemSet
@@ -3670,8 +3723,6 @@ from .mode_switched_ack_event import ModeSwitchedAckEvent
 from .mode_switched_ack_request import ModeSwitchedAckRequest
 from .mode_transition import ModeTransition
 from .modification import Modification
-from .modification_type_enum import ModificationTypeEnum
-from .modification_type_enum_simple import ModificationTypeEnumSimple
 from .monotony_enum import MonotonyEnum
 from .monotony_enum_simple import MonotonyEnumSimple
 from .msr_query_arg import MsrQueryArg
@@ -3715,6 +3766,7 @@ from .nm_handle_to_function_group_state_mapping import (
 from .nm_instantiation import NmInstantiation
 from .nm_interacts_with_sm_mapping import NmInteractsWithSmMapping
 from .nm_network_handle import NmNetworkHandle
+from .nm_network_handle_error_mapping import NmNetworkHandleErrorMapping
 from .nm_network_handle_subtypes_enum import NmNetworkHandleSubtypesEnum
 from .nm_node_subtypes_enum import NmNodeSubtypesEnum
 from .nm_pdu import NmPdu
@@ -3733,7 +3785,6 @@ from .non_os_module_instantiation_subtypes_enum import (
 )
 from .nonqueued_receiver_com_spec import NonqueuedReceiverComSpec
 from .nonqueued_sender_com_spec import NonqueuedSenderComSpec
-from .normalized_instruction import NormalizedInstruction
 from .not_available_value_specification import NotAvailableValueSpecification
 from .note_type_enum import NoteTypeEnum
 from .note_type_enum_simple import NoteTypeEnumSimple
@@ -3866,6 +3917,10 @@ from .persistency_data_element_subtypes_enum import (
     PersistencyDataElementSubtypesEnum,
 )
 from .persistency_data_required_com_spec import PersistencyDataRequiredComSpec
+from .persistency_delete_strategy_enum import PersistencyDeleteStrategyEnum
+from .persistency_delete_strategy_enum_simple import (
+    PersistencyDeleteStrategyEnumSimple,
+)
 from .persistency_deployment_element_subtypes_enum import (
     PersistencyDeploymentElementSubtypesEnum,
 )
@@ -4014,6 +4069,10 @@ from .positive_integer_value_variation_point import (
     PositiveIntegerValueVariationPoint,
 )
 from .positive_unlimited_integer import PositiveUnlimitedInteger
+from .posix_group import PosixGroup
+from .posix_group_subtypes_enum import PosixGroupSubtypesEnum
+from .posix_user import PosixUser
+from .posix_user_subtypes_enum import PosixUserSubtypesEnum
 from .possible_error_reaction import PossibleErrorReaction
 from .post_build_variant_condition import PostBuildVariantCondition
 from .post_build_variant_criterion import PostBuildVariantCriterion
@@ -4498,9 +4557,6 @@ from .service_instance_collection_set import ServiceInstanceCollectionSet
 from .service_instance_to_port_prototype_mapping import (
     ServiceInstanceToPortPrototypeMapping,
 )
-from .service_instance_to_port_prototype_mapping_subtypes_enum import (
-    ServiceInstanceToPortPrototypeMappingSubtypesEnum,
-)
 from .service_instance_to_signal_mapping import ServiceInstanceToSignalMapping
 from .service_interface import ServiceInterface
 from .service_interface_deployment_subtypes_enum import (
@@ -4530,7 +4586,6 @@ from .service_provider_enum import ServiceProviderEnum
 from .service_provider_enum_simple import ServiceProviderEnumSimple
 from .service_proxy_sw_component_type import ServiceProxySwComponentType
 from .service_sw_component_type import ServiceSwComponentType
-from .service_timing import ServiceTiming
 from .service_version_acceptance_kind_enum import (
     ServiceVersionAcceptanceKindEnum,
 )
@@ -4790,11 +4845,29 @@ from .someip_transformer_session_handling_enum import (
 from .someip_transformer_session_handling_enum_simple import (
     SomeipTransformerSessionHandlingEnumSimple,
 )
+from .sovd_abstract_contributing_entity_subtypes_enum import (
+    SovdAbstractContributingEntitySubtypesEnum,
+)
+from .sovd_app_design import SovdAppDesign
+from .sovd_app_design_subtypes_enum import SovdAppDesignSubtypesEnum
+from .sovd_component_design import SovdComponentDesign
+from .sovd_component_design_subtypes_enum import (
+    SovdComponentDesignSubtypesEnum,
+)
+from .sovd_gateway_design import SovdGatewayDesign
+from .sovd_gateway_design_subtypes_enum import SovdGatewayDesignSubtypesEnum
 from .sovd_gateway_instantiation import SovdGatewayInstantiation
 from .sovd_gateway_local_endpoint_tcp_config import (
     SovdGatewayLocalEndpointTcpConfig,
 )
+from .sovd_server_design import SovdServerDesign
+from .sovd_server_design_subtypes_enum import SovdServerDesignSubtypesEnum
 from .sovd_server_instantiation import SovdServerInstantiation
+from .sovd_sub_component_design import SovdSubComponentDesign
+from .sovd_sub_component_design_subtypes_enum import (
+    SovdSubComponentDesignSubtypesEnum,
+)
+from .sovd_system_design import SovdSystemDesign
 from .space_value import SpaceValue
 from .specification_document_scope import SpecificationDocumentScope
 from .specification_scope import SpecificationScope
@@ -4835,12 +4908,6 @@ from .state_management_function_group_switch_notification_interface import (
 )
 from .state_management_leave_suspend_to_ram_action_item import (
     StateManagementLeaveSuspendToRamActionItem,
-)
-from .state_management_logical_operator_enum import (
-    StateManagementLogicalOperatorEnum,
-)
-from .state_management_logical_operator_enum_simple import (
-    StateManagementLogicalOperatorEnumSimple,
 )
 from .state_management_module_instantiation import (
     StateManagementModuleInstantiation,
@@ -4976,8 +5043,6 @@ from .sw_record_layout_v import SwRecordLayoutV
 from .sw_service_arg import SwServiceArg
 from .sw_service_impl_policy_enum import SwServiceImplPolicyEnum
 from .sw_service_impl_policy_enum_simple import SwServiceImplPolicyEnumSimple
-from .sw_service_reentrance_enum import SwServiceReentranceEnum
-from .sw_service_reentrance_enum_simple import SwServiceReentranceEnumSimple
 from .sw_systemconst import SwSystemconst
 from .sw_systemconst_subtypes_enum import SwSystemconstSubtypesEnum
 from .sw_systemconst_value import SwSystemconstValue
@@ -4988,10 +5053,6 @@ from .sw_systemconstant_value_set_subtypes_enum import (
 from .sw_text_props import SwTextProps
 from .sw_value_cont import SwValueCont
 from .sw_values import SwValues
-from .sw_variable_access_impl_policy_enum import SwVariableAccessImplPolicyEnum
-from .sw_variable_access_impl_policy_enum_simple import (
-    SwVariableAccessImplPolicyEnumSimple,
-)
 from .sw_variable_ref_proxy import SwVariableRefProxy
 from .swc_bsw_mapping import SwcBswMapping
 from .swc_bsw_mapping_subtypes_enum import SwcBswMappingSubtypesEnum
@@ -5181,39 +5242,15 @@ from .td_event_occurrence_expression import TdEventOccurrenceExpression
 from .td_event_occurrence_expression_formula import (
     TdEventOccurrenceExpressionFormula,
 )
+from .td_event_occurrence_expression_function_enum import (
+    TdEventOccurrenceExpressionFunctionEnum,
+)
+from .td_event_occurrence_expression_function_enum_simple import (
+    TdEventOccurrenceExpressionFunctionEnumSimple,
+)
 from .td_event_operation import TdEventOperation
 from .td_event_operation_type_enum import TdEventOperationTypeEnum
 from .td_event_operation_type_enum_simple import TdEventOperationTypeEnumSimple
-from .td_event_service_instance_discovery import (
-    TdEventServiceInstanceDiscovery,
-)
-from .td_event_service_instance_discovery_type_enum import (
-    TdEventServiceInstanceDiscoveryTypeEnum,
-)
-from .td_event_service_instance_discovery_type_enum_simple import (
-    TdEventServiceInstanceDiscoveryTypeEnumSimple,
-)
-from .td_event_service_instance_event import TdEventServiceInstanceEvent
-from .td_event_service_instance_event_type_enum import (
-    TdEventServiceInstanceEventTypeEnum,
-)
-from .td_event_service_instance_event_type_enum_simple import (
-    TdEventServiceInstanceEventTypeEnumSimple,
-)
-from .td_event_service_instance_field import TdEventServiceInstanceField
-from .td_event_service_instance_field_type_enum import (
-    TdEventServiceInstanceFieldTypeEnum,
-)
-from .td_event_service_instance_field_type_enum_simple import (
-    TdEventServiceInstanceFieldTypeEnumSimple,
-)
-from .td_event_service_instance_method import TdEventServiceInstanceMethod
-from .td_event_service_instance_method_type_enum import (
-    TdEventServiceInstanceMethodTypeEnum,
-)
-from .td_event_service_instance_method_type_enum_simple import (
-    TdEventServiceInstanceMethodTypeEnumSimple,
-)
 from .td_event_swc_internal_behavior import TdEventSwcInternalBehavior
 from .td_event_swc_internal_behavior_reference import (
     TdEventSwcInternalBehaviorReference,
@@ -5292,6 +5329,10 @@ from .timing_event_subtypes_enum import TimingEventSubtypesEnum
 from .timing_extension_resource import TimingExtensionResource
 from .timing_mode_instance import TimingModeInstance
 from .timing_mode_instance_subtypes_enum import TimingModeInstanceSubtypesEnum
+from .tls_certificate_availability_enum import TlsCertificateAvailabilityEnum
+from .tls_certificate_availability_enum_simple import (
+    TlsCertificateAvailabilityEnumSimple,
+)
 from .tls_connection_group import TlsConnectionGroup
 from .tls_crypto_cipher_suite import TlsCryptoCipherSuite
 from .tls_crypto_cipher_suite_props import TlsCryptoCipherSuiteProps
@@ -5596,8 +5637,6 @@ __all__ = [
     "AdaptiveModuleInstantiationSubtypesEnum",
     "AdaptivePlatformServiceInstanceSubtypesEnum",
     "AdaptiveSwcInternalBehavior",
-    "AdditionalBindingTimeEnum",
-    "AdditionalBindingTimeEnumSimple",
     "Address",
     "AdminData",
     "AgeConstraint",
@@ -5752,9 +5791,9 @@ __all__ = [
     "AsynchronousServerCallResultPointSubtypesEnum",
     "AsynchronousServerCallReturnsEvent",
     "AtpBlueprintSubtypesEnum",
-    "AtpBlueprintableSubtypesEnum",
     "AtpDefinitionSubtypesEnum",
     "AtpFeatureSubtypesEnum",
+    "AtpPrototypeSubtypesEnum",
     "AutoCollectEnum",
     "AutoCollectEnumSimple",
     "Autosar",
@@ -5896,7 +5935,6 @@ __all__ = [
     "ByteOrderEnum",
     "ByteOrderEnumSimple",
     "CIdentifier",
-    "CIdentifierWithIndex",
     "CalibrationParameterValue",
     "CalibrationParameterValueSet",
     "CalibrationParameterValueSetSubtypesEnum",
@@ -5908,6 +5946,8 @@ __all__ = [
     "CanClusterBusOffRecovery",
     "CanClusterConditional",
     "CanCommunicationConnector",
+    "CanCommunicationConnectorRefConditional",
+    "CanCommunicationConnectorSubtypesEnum",
     "CanCommunicationController",
     "CanCommunicationControllerConditional",
     "CanControllerConfiguration",
@@ -5920,6 +5960,7 @@ __all__ = [
     "CanFrameRxBehaviorEnum",
     "CanFrameRxBehaviorEnumSimple",
     "CanFrameTriggering",
+    "CanFrameTriggeringRefConditional",
     "CanFrameTriggeringSubtypesEnum",
     "CanFrameTxBehaviorEnum",
     "CanFrameTxBehaviorEnumSimple",
@@ -5931,6 +5972,10 @@ __all__ = [
     "CanNmNode",
     "CanNmRangeConfig",
     "CanPhysicalChannel",
+    "CanSecConnectivityAssociation",
+    "CanSecSecureChannel",
+    "CanSecSecureChannelRefConditional",
+    "CanSecSecureChannelSubtypesEnum",
     "CanTpAddress",
     "CanTpAddressSubtypesEnum",
     "CanTpAddressingFormatType",
@@ -6458,6 +6503,10 @@ __all__ = [
     "DiagnosticDenominatorConditionEnumSimple",
     "DiagnosticDoIpActivationLineInterface",
     "DiagnosticDoIpActivationLinePortMapping",
+    "DiagnosticDoIpCustomPayloadRxInterface",
+    "DiagnosticDoIpCustomPayloadRxPortMapping",
+    "DiagnosticDoIpCustomPayloadTxInterface",
+    "DiagnosticDoIpCustomPayloadTxPortMapping",
     "DiagnosticDoIpEntityIdentificationInterface",
     "DiagnosticDoIpEntityIdentificationPortMapping",
     "DiagnosticDoIpGroupIdentificationInterface",
@@ -6578,6 +6627,9 @@ __all__ = [
     "DiagnosticInhibitionMaskEnumSimple",
     "DiagnosticInitialEventStatusEnum",
     "DiagnosticInitialEventStatusEnumSimple",
+    "DiagnosticInputOutputControlGenericInterface",
+    "DiagnosticInputOutputControlInterface",
+    "DiagnosticInputOutputControlPortMapping",
     "DiagnosticIoControl",
     "DiagnosticIoControlClass",
     "DiagnosticIoControlClassSubtypesEnum",
@@ -7112,6 +7164,7 @@ __all__ = [
     "EthernetMacLayerTypeEnum",
     "EthernetMacLayerTypeEnumSimple",
     "EthernetPhysicalChannel",
+    "EthernetPhysicalChannelRefConditional",
     "EthernetPhysicalChannelSubtypesEnum",
     "EthernetPhysicalLayerTypeEnum",
     "EthernetPhysicalLayerTypeEnumSimple",
@@ -7155,7 +7208,6 @@ __all__ = [
     "ExecutableEntitySubtypesEnum",
     "ExecutableLoggingImplementationProps",
     "ExecutableSubtypesEnum",
-    "ExecutableTiming",
     "ExecutionDependency",
     "ExecutionOrderConstraint",
     "ExecutionOrderConstraintTypeEnum",
@@ -7165,7 +7217,6 @@ __all__ = [
     "ExecutionTimeConstraint",
     "ExecutionTimeTypeEnum",
     "ExecutionTimeTypeEnumSimple",
-    "ExtIdClassEnum",
     "ExternalTriggerOccurredEvent",
     "ExternalTriggeringPoint",
     "ExternalTriggeringPointIdent",
@@ -7187,6 +7238,7 @@ __all__ = [
     "FirewallRule",
     "FirewallRuleProps",
     "FirewallRuleSubtypesEnum",
+    "FirewallStateInFirewallStateSwitchInterfaceInstanceRef",
     "FirewallStateInFirwallStateSwitchInterfaceInstanceRef",
     "FirewallStateSwitchInterface",
     "FlatInstanceDescriptor",
@@ -7420,6 +7472,8 @@ __all__ = [
     "IdsCommonElementRefConditional",
     "IdsCommonElementSubtypesEnum",
     "IdsDesign",
+    "IdsFunctionalClusterDesign",
+    "IdsFunctionalClusterDesignSubtypesEnum",
     "IdsMgrCustomTimestampNeeds",
     "IdsMgrNeeds",
     "IdsPlatformInstantiationSubtypesEnum",
@@ -7430,6 +7484,7 @@ __all__ = [
     "IdsmInstanceSubtypesEnum",
     "IdsmModuleInstantiation",
     "IdsmModuleInstantiationSubtypesEnum",
+    "IdsmModuleInstantiationToCryptoKeySlotMapping",
     "IdsmProperties",
     "IdsmQualifiedEventReceiverInterface",
     "IdsmQualifiedEventReceiverMapping",
@@ -7489,6 +7544,7 @@ __all__ = [
     "Ieee1722TpRvfPixelFormatEnumSimple",
     "IkeAuthenticationMethodEnum",
     "IkeAuthenticationMethodEnumSimple",
+    "IkePqPresharedKey",
     "ImplementationDataType",
     "ImplementationDataTypeElement",
     "ImplementationDataTypeElementInPortInterfaceRef",
@@ -7662,6 +7718,7 @@ __all__ = [
     "List",
     "ListEnum",
     "ListEnumSimple",
+    "LocalPqPresharedKeySupport",
     "LogAndTraceInstantiation",
     "LogAndTraceInterface",
     "LogAndTraceMessageCollectionSet",
@@ -7677,11 +7734,13 @@ __all__ = [
     "MacMulticastConfiguration",
     "MacMulticastGroup",
     "MacMulticastGroupSubtypesEnum",
+    "MacSecBypassedCommunication",
     "MacSecCapabilityEnum",
     "MacSecCapabilityEnumSimple",
     "MacSecCipherSuiteConfig",
     "MacSecConfidentialityOffsetEnum",
     "MacSecConfidentialityOffsetEnumSimple",
+    "MacSecConnectivityAssociation",
     "MacSecCryptoAlgoConfig",
     "MacSecFailPermissiveModeEnum",
     "MacSecFailPermissiveModeEnumSimple",
@@ -7698,7 +7757,6 @@ __all__ = [
     "MachineDesign",
     "MachineDesignSubtypesEnum",
     "MachineSubtypesEnum",
-    "MachineTiming",
     "Map",
     "MappingDirectionEnum",
     "MappingDirectionEnumSimple",
@@ -7734,6 +7792,8 @@ __all__ = [
     "MemorySectionType",
     "MemorySectionTypeSimple",
     "MemoryUsage",
+    "MessageToBypassCanSecCommunicationMapping",
+    "MessageToCanSecSecureChannelMapping",
     "MetaClassName",
     "MetaDataItem",
     "MetaDataItemSet",
@@ -7782,8 +7842,6 @@ __all__ = [
     "ModeSwitchedAckRequest",
     "ModeTransition",
     "Modification",
-    "ModificationTypeEnum",
-    "ModificationTypeEnumSimple",
     "MonotonyEnum",
     "MonotonyEnumSimple",
     "MsrQueryArg",
@@ -7826,6 +7884,7 @@ __all__ = [
     "NmInstantiation",
     "NmInteractsWithSmMapping",
     "NmNetworkHandle",
+    "NmNetworkHandleErrorMapping",
     "NmNetworkHandleSubtypesEnum",
     "NmNodeSubtypesEnum",
     "NmPdu",
@@ -7842,7 +7901,6 @@ __all__ = [
     "NonOsModuleInstantiationSubtypesEnum",
     "NonqueuedReceiverComSpec",
     "NonqueuedSenderComSpec",
-    "NormalizedInstruction",
     "NotAvailableValueSpecification",
     "Note",
     "NoteTypeEnum",
@@ -7936,6 +7994,8 @@ __all__ = [
     "PersistencyDataElement",
     "PersistencyDataElementSubtypesEnum",
     "PersistencyDataRequiredComSpec",
+    "PersistencyDeleteStrategyEnum",
+    "PersistencyDeleteStrategyEnumSimple",
     "PersistencyDeploymentElementSubtypesEnum",
     "PersistencyDeploymentElementToCryptoKeySlotMapping",
     "PersistencyDeploymentSubtypesEnum",
@@ -8020,6 +8080,10 @@ __all__ = [
     "PositiveInteger",
     "PositiveIntegerValueVariationPoint",
     "PositiveUnlimitedInteger",
+    "PosixGroup",
+    "PosixGroupSubtypesEnum",
+    "PosixUser",
+    "PosixUserSubtypesEnum",
     "PossibleErrorReaction",
     "PostBuildVariantCondition",
     "PostBuildVariantCriterion",
@@ -8328,7 +8392,6 @@ __all__ = [
     "ServiceFieldDeploymentSubtypesEnum",
     "ServiceInstanceCollectionSet",
     "ServiceInstanceToPortPrototypeMapping",
-    "ServiceInstanceToPortPrototypeMappingSubtypesEnum",
     "ServiceInstanceToSignalMapping",
     "ServiceInterface",
     "ServiceInterfaceDeploymentSubtypesEnum",
@@ -8348,7 +8411,6 @@ __all__ = [
     "ServiceProviderEnumSimple",
     "ServiceProxySwComponentType",
     "ServiceSwComponentType",
-    "ServiceTiming",
     "ServiceVersionAcceptanceKindEnum",
     "ServiceVersionAcceptanceKindEnumSimple",
     "SeverityEnum",
@@ -8488,9 +8550,21 @@ __all__ = [
     "SomeipTransformationProps",
     "SomeipTransformerSessionHandlingEnum",
     "SomeipTransformerSessionHandlingEnumSimple",
+    "SovdAbstractContributingEntitySubtypesEnum",
+    "SovdAppDesign",
+    "SovdAppDesignSubtypesEnum",
+    "SovdComponentDesign",
+    "SovdComponentDesignSubtypesEnum",
+    "SovdGatewayDesign",
+    "SovdGatewayDesignSubtypesEnum",
     "SovdGatewayInstantiation",
     "SovdGatewayLocalEndpointTcpConfig",
+    "SovdServerDesign",
+    "SovdServerDesignSubtypesEnum",
     "SovdServerInstantiation",
+    "SovdSubComponentDesign",
+    "SovdSubComponentDesignSubtypesEnum",
+    "SovdSystemDesign",
     "SpaceValue",
     "SpecificationDocumentScope",
     "SpecificationScope",
@@ -8514,8 +8588,6 @@ __all__ = [
     "StateManagementErrorCompareRule",
     "StateManagementFunctionGroupSwitchNotificationInterface",
     "StateManagementLeaveSuspendToRamActionItem",
-    "StateManagementLogicalOperatorEnum",
-    "StateManagementLogicalOperatorEnumSimple",
     "StateManagementModuleInstantiation",
     "StateManagementNmActionItem",
     "StateManagementNmActionItemSubtypesEnum",
@@ -8609,8 +8681,6 @@ __all__ = [
     "SwServiceArg",
     "SwServiceImplPolicyEnum",
     "SwServiceImplPolicyEnumSimple",
-    "SwServiceReentranceEnum",
-    "SwServiceReentranceEnumSimple",
     "SwSystemconst",
     "SwSystemconstSubtypesEnum",
     "SwSystemconstValue",
@@ -8619,8 +8689,6 @@ __all__ = [
     "SwTextProps",
     "SwValueCont",
     "SwValues",
-    "SwVariableAccessImplPolicyEnum",
-    "SwVariableAccessImplPolicyEnumSimple",
     "SwVariableRefProxy",
     "SwcBswMapping",
     "SwcBswMappingSubtypesEnum",
@@ -8740,21 +8808,11 @@ __all__ = [
     "TdEventModeDeclarationTypeEnumSimple",
     "TdEventOccurrenceExpression",
     "TdEventOccurrenceExpressionFormula",
+    "TdEventOccurrenceExpressionFunctionEnum",
+    "TdEventOccurrenceExpressionFunctionEnumSimple",
     "TdEventOperation",
     "TdEventOperationTypeEnum",
     "TdEventOperationTypeEnumSimple",
-    "TdEventServiceInstanceDiscovery",
-    "TdEventServiceInstanceDiscoveryTypeEnum",
-    "TdEventServiceInstanceDiscoveryTypeEnumSimple",
-    "TdEventServiceInstanceEvent",
-    "TdEventServiceInstanceEventTypeEnum",
-    "TdEventServiceInstanceEventTypeEnumSimple",
-    "TdEventServiceInstanceField",
-    "TdEventServiceInstanceFieldTypeEnum",
-    "TdEventServiceInstanceFieldTypeEnumSimple",
-    "TdEventServiceInstanceMethod",
-    "TdEventServiceInstanceMethodTypeEnum",
-    "TdEventServiceInstanceMethodTypeEnumSimple",
     "TdEventSwcInternalBehavior",
     "TdEventSwcInternalBehaviorReference",
     "TdEventSwcInternalBehaviorTypeEnum",
@@ -8811,6 +8869,8 @@ __all__ = [
     "TimingExtensionResource",
     "TimingModeInstance",
     "TimingModeInstanceSubtypesEnum",
+    "TlsCertificateAvailabilityEnum",
+    "TlsCertificateAvailabilityEnumSimple",
     "TlsConnectionGroup",
     "TlsCryptoCipherSuite",
     "TlsCryptoCipherSuiteProps",

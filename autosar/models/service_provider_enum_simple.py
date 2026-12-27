@@ -10,16 +10,16 @@ class ServiceProviderEnumSimple(StrEnum):
     :cvar ANY_STANDARDIZED: This value means that the specific nature is
         either unknown or it is not important for the given purpose.
         This is also the default value for any attribute of type
-        [ARTechTerm{ServiceProviderEnum}].
+        ServiceProviderEnum.
     :cvar BASIC_SOFTWARE_MODE_MANAGER: The service relates to the Basic
-        Software Mode Manager (BswM)
+        Software Mode Manager (BswM).
     :cvar COM_MANAGER: The service relates to the COM Manager (ComM).
     :cvar CRYPTO_KEY_MANAGEMENT: The service relates to the Key Manager
         (KeyM).
     :cvar CRYPTO_SERVICE_MANAGER: The service relates to the Crypto
         Service Manager (CsM).
     :cvar DEFAULT_ERROR_TRACER: The service relates to the Default Error
-        Tracer (DET)
+        Tracer (DET).
     :cvar DEVELOPMENT_ERROR_TRACER: The service relates to the
         Development Error Tracer (DET).
     :cvar DIAGNOSTIC_COMMUNICATION_MANAGER: The service relates to the
@@ -46,6 +46,8 @@ class ServiceProviderEnumSimple(StrEnum):
         SecOc module.
     :cvar SYNC_BASE_TIME_MANAGER: The service relates to the Sync Time
         Base Manager (StbM).
+    :cvar TIME_SERVICE: The service relates to the provision of general-
+        purpose timers.
     :cvar V_2_X_FACILITIES: This service relates to the Vehicle to X
         facilities.
     :cvar V_2_X_MANAGEMENT: This service relates to the Vehicle to X
@@ -78,6 +80,7 @@ class ServiceProviderEnumSimple(StrEnum):
     OPERATING_SYSTEM = "OPERATING-SYSTEM"
     SECURE_ON_BOARD_COMMUNICATION = "SECURE-ON-BOARD-COMMUNICATION"
     SYNC_BASE_TIME_MANAGER = "SYNC-BASE-TIME-MANAGER"
+    TIME_SERVICE = "TIME-SERVICE"
     V_2_X_FACILITIES = "V-2-X-FACILITIES"
     V_2_X_MANAGEMENT = "V-2-X-MANAGEMENT"
     VENDOR_SPECIFIC = "VENDOR-SPECIFIC"

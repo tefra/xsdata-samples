@@ -218,31 +218,30 @@ class BlueprintMappingSet:
 
     @dataclass(kw_only=True)
     class BlueprintMaps:
-        blueprint_mapping: list[BlueprintMapping] = field(
-            default_factory=list,
-            metadata={
-                "name": "BLUEPRINT-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        port_interface_blueprint_mapping: list[
-            PortInterfaceBlueprintMapping
+        blueprint_mapping_or_port_interface_blueprint_mapping_or_port_prototype_blueprint_mapping: list[
+            BlueprintMapping
+            | PortInterfaceBlueprintMapping
+            | PortPrototypeBlueprintMapping
         ] = field(
             default_factory=list,
             metadata={
-                "name": "PORT-INTERFACE-BLUEPRINT-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        port_prototype_blueprint_mapping: list[
-            PortPrototypeBlueprintMapping
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "PORT-PROTOTYPE-BLUEPRINT-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BLUEPRINT-MAPPING",
+                        "type": BlueprintMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PORT-INTERFACE-BLUEPRINT-MAPPING",
+                        "type": PortInterfaceBlueprintMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PORT-PROTOTYPE-BLUEPRINT-MAPPING",
+                        "type": PortPrototypeBlueprintMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

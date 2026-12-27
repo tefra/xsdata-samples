@@ -9,11 +9,16 @@ from .admin_data import (
 )
 from .category_string import CategoryString
 from .identifier import Identifier
+from .ids_functional_cluster_design_subtypes_enum import (
+    IdsFunctionalClusterDesignSubtypesEnum,
+)
+from .idsm_instance_subtypes_enum import IdsmInstanceSubtypesEnum
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .platform_module_ethernet_endpoint_configuration_subtypes_enum import (
     PlatformModuleEthernetEndpointConfigurationSubtypesEnum,
 )
+from .positive_integer import PositiveInteger
 from .ref import Ref
 from .security_event_mapping_subtypes_enum import (
     SecurityEventMappingSubtypesEnum,
@@ -56,6 +61,8 @@ class IdsmModuleInstantiation:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
+    :ivar ids_design_ref: Reference to the Ids Design that this
+        IdsPlatformInstantiation implements.
     :ivar ids_time_base_refs: This reference identifies the applicable
         time base resource.
     :ivar network_interface_refs: This association contains the network
@@ -64,6 +71,11 @@ class IdsmModuleInstantiation:
     :ivar time_bases: This reference identifies the applicable time base
         resource. This property was modified due to atpVariation
         (DirectedAssociationPattern).
+    :ivar idsm_instance_ref: This reference identifies the IdsmInstance
+        that is associated with the enclosing IdsmModuleInstantiation.
+    :ivar queue_size: Length of the queue in which IDS events can be
+        stored before processing, if immediate processing is not
+        possible.
     :ivar reportable_security_event_refs: Collection of reportable
         instances of security events.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -163,6 +175,14 @@ class IdsmModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    ids_design_ref: IdsmModuleInstantiation.IdsDesignRef | None = field(
+        default=None,
+        metadata={
+            "name": "IDS-DESIGN-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     ids_time_base_refs: IdsmModuleInstantiation.IdsTimeBaseRefs | None = field(
         default=None,
         metadata={
@@ -185,6 +205,22 @@ class IdsmModuleInstantiation:
         default=None,
         metadata={
             "name": "TIME-BASES",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    idsm_instance_ref: IdsmModuleInstantiation.IdsmInstanceRef | None = field(
+        default=None,
+        metadata={
+            "name": "IDSM-INSTANCE-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    queue_size: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "QUEUE-SIZE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -245,6 +281,15 @@ class IdsmModuleInstantiation:
         )
 
     @dataclass(kw_only=True)
+    class IdsDesignRef(Ref):
+        dest: IdsFunctionalClusterDesignSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
     class IdsTimeBaseRefs:
         ids_time_base_ref: list[
             IdsmModuleInstantiation.IdsTimeBaseRefs.IdsTimeBaseRef
@@ -301,6 +346,15 @@ class IdsmModuleInstantiation:
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
             },
+        )
+
+    @dataclass(kw_only=True)
+    class IdsmInstanceRef(Ref):
+        dest: IdsmInstanceSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
         )
 
     @dataclass(kw_only=True)

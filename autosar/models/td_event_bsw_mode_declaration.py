@@ -67,7 +67,7 @@ class TdEventBswModeDeclaration:
     :ivar clock_reference_ref: Optional reference to a clock that holds
         the time base for an TD event.
     :ivar occurrence_expression: The occurrence expression for this
-        event.
+        TimingDescriptionEvent
     :ivar bsw_module_description_ref: The scope of this timing event.
     :ivar entry_mode_declaration_ref: Optional parameter which refines
         the scope of the TDEventBswModeDeclaration. If the parameter is

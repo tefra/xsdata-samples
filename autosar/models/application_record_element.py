@@ -61,14 +61,12 @@ class ApplicationRecordElement:
         models. See constr_2638.
     :ivar type_tref: This represents the corresponding data type.
     :ivar is_optional: This attribute represents the ability to declare
-        the enclosing [ARTechTerm{ApplicationRecordElement}] as
-        optional. This means the that, at runtime, the
-        [ARTechTerm{ApplicationRecordElement}] may or may not have a
-        valid value and shall therefore be ignored. The underlying
-        runtime software provides means to set the
-        [ARTechTerm{ApplicationRecordElement}] as not valid at the
-        sending end of a communication and determine its validity at the
-        receiving end.
+        the enclosing ApplicationRecordElement as optional. This means
+        the that, at runtime, the ApplicationRecordElement may or may
+        not have a valid value and shall therefore be ignored. The
+        underlying runtime software provides means to set the
+        ApplicationRecordElement as not valid at the sending end of a
+        communication and determine its validity at the receiving end.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         ApplicationRecordDataType.element

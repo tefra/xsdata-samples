@@ -29,8 +29,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class InternalTriggerOccurredEvent:
     """
-    This event is raised when the referenced
-    [ARMetaClass{InternalTriggeringPoint}] has occurred.
+    This event is raised when the referenced InternalTriggeringPoint has
+    occurred.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -65,15 +65,13 @@ class InternalTriggerOccurredEvent:
         ExecutableEntityActivationReason.
     :ivar disabled_mode_irefs: Reference to the Modes that disable the
         Event.
-    :ivar start_on_event_ref: The referenced
-        [ARMetaClass{RunnableEntity}] starts when the corresponding
-        [ARMetaClass{RTEEvent}] is raised.
+    :ivar start_on_event_ref: The referenced RunnableEntity starts when
+        the corresponding RTEEvent is raised.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         SwcInternalBehavior.event
-    :ivar event_source_ref: The referenced
-        [ARMetaClass{InternalTriggeringPoint}] raises this
-        [ARTechTerm{InternalTriggerOccurredEvent}].
+    :ivar event_source_ref: The referenced InternalTriggeringPoint
+        raises this InternalTriggerOccurredEvent.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

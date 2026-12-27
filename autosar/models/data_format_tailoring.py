@@ -71,20 +71,24 @@ class DataFormatTailoring:
 
     @dataclass(kw_only=True)
     class ClassTailorings:
-        abstract_class_tailoring: list[AbstractClassTailoring] = field(
+        abstract_class_tailoring_or_concrete_class_tailoring: list[
+            AbstractClassTailoring | ConcreteClassTailoring
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "ABSTRACT-CLASS-TAILORING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        concrete_class_tailoring: list[ConcreteClassTailoring] = field(
-            default_factory=list,
-            metadata={
-                "name": "CONCRETE-CLASS-TAILORING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ABSTRACT-CLASS-TAILORING",
+                        "type": AbstractClassTailoring,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CONCRETE-CLASS-TAILORING",
+                        "type": ConcreteClassTailoring,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

@@ -17,6 +17,7 @@ from .multilanguage_long_name import MultilanguageLongName
 from .ref import Ref
 from .secure_com_props_subtypes_enum import SecureComPropsSubtypesEnum
 from .short_name_fragment import ShortNameFragment
+from .sovd_gateway_design_subtypes_enum import SovdGatewayDesignSubtypesEnum
 from .sovd_gateway_local_endpoint_tcp_config import (
     SovdGatewayLocalEndpointTcpConfig,
 )
@@ -70,6 +71,8 @@ class SovdGatewayInstantiation:
     :ivar secure_props_for_external_comm_ref: This reference is used to
         identify the applicable secure com properties for the external
         communication of the enclosing SOVD gateway.
+    :ivar sovd_gateway_design_ref: Reference to the SovdGatewayDesign
+        that this SovdGatewayInstantiation implements.
     :ivar unicast_credentials: This aggregation is used to describe the
         unicast credentials for external (i.e. with a tester)
         communication of the enclosing SOVD gateway.
@@ -218,6 +221,16 @@ class SovdGatewayInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    sovd_gateway_design_ref: (
+        SovdGatewayInstantiation.SovdGatewayDesignRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SOVD-GATEWAY-DESIGN-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     unicast_credentials: SovdGatewayLocalEndpointTcpConfig | None = field(
         default=None,
         metadata={
@@ -314,6 +327,15 @@ class SovdGatewayInstantiation:
     @dataclass(kw_only=True)
     class SecurePropsForExternalCommRef(Ref):
         dest: SecureComPropsSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class SovdGatewayDesignRef(Ref):
+        dest: SovdGatewayDesignSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

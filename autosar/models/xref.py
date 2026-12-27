@@ -43,10 +43,9 @@ class Xref:
         meaning for an AUTOSAR model and there is no requirement for
         AUTOSAR tools to manage the timestamp.
     :ivar resolution_policy: Indicates if the content of the xref
-        element follow a dedicated resolution policy. The default is
-        "NO-SLOPPY".
+        element follow a dedicated resolution policy.
     :ivar show_content: Indicates if the content of the xref element
-        shall be rendered. The default is "NO-SHOW-CONTENT".
+        shall be rendered.
     :ivar show_resource_alias_name: This indicates if the alias names of
         the referenced objects shall be rendered. This means this is
         some kind of backward searching: look whether there is an  alias
@@ -56,24 +55,21 @@ class Xref:
         NoShowShortName, then the shortName of the reference target
         shall be displayed. By this showResourceAliasName is similar to
         showResourceShortName but shows the aliasName instead of the
-        shortName. Default is NO-SHOW-ALIAS-NAME.
+        shortName.
     :ivar show_resource_category: Indicates if the category of the
-        referenced resource shall be rendered. Default is "NO-SHOW-
-        CATEGORY".
+        referenced resource shall be rendered.
     :ivar show_resource_long_name: Indicates if the longName of the
-        referenced resource shall be rendered. Default is "SHOW-LONG-
-        NAME".
+        referenced resource shall be rendered.
     :ivar show_resource_number: Indicates if the Number of the
-        referenced resource shall be shown. Default is "SHOW--NUMBER"
+        referenced resource shall be shown.
     :ivar show_resource_page: Indicates if the page number of the
-        referenced resource shall be shown. Default is "SHOW-PAGE"
+        referenced resource shall be shown.
     :ivar show_resource_short_name: Indicates if the shortJName of the
-        referenced resource shall be shown. Default is "SHOW-SHORT-NAME"
+        referenced resource shall be shown.
     :ivar show_resource_type: Indicates if the type of the referenced
-        Resource shall be shown. Default is "SHOW-TYPE"
+        Resource shall be shown.
     :ivar show_see: Indicates if the word "see " shall be shown before
-        the reference. Default is "NO-SHOW-SEE". Note that this is there
-        for compatibility reasons only.
+        the reference.
     """
 
     class Meta:

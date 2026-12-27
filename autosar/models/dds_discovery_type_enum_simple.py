@@ -9,11 +9,11 @@ class DdsDiscoveryTypeEnumSimple(StrEnum):
     """
     :cvar DOMAIN_PARTICIPANT_USER_DATA_QOS: The USER_DATA QoS policy is
         used to advertise and discover available Service Instances
-        hosted by each Domain Participant [cite{FO-PRS-
-        DDSServiceDiscoveryProtocol}].
+        hosted by each Domain Participant
+        FO_PRS_DDSServiceDiscoveryProtocol.
     :cvar TOPIC: A purpose-specific Topic is used to convey availability
-        of Service Instances and how to bind against them [cite{FO-PRS-
-        DDSServiceDiscoveryProtocol}].
+        of Service Instances and how to bind against them
+        FO_PRS_DDSServiceDiscoveryProtocol.
     """
 
     DOMAIN_PARTICIPANT_USER_DATA_QOS = "DOMAIN-PARTICIPANT-USER-DATA-QOS"

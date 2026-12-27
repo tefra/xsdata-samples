@@ -81,6 +81,10 @@ class SecureCommunicationProps:
     :ivar secured_area_offset: This attribute defines the start position
         (offset in byte) of the area within the payload Pdu which will
         be secured.
+    :ivar use_authenticated_encryption: A Boolean value that indicates
+        if the Authentic I-PDU shall be handled as Confidential I-PDU.
+        If it set to TRUE, Authenticated Encryption with Associated Data
+        (AEAD) shall be applied.
     :ivar use_freshness_timestamp: This attribute specifies whether the
         Freshness Value is generated through individual Freshness
         Counters or by a Timestamps. The value is set to TRUE when
@@ -232,6 +236,14 @@ class SecureCommunicationProps:
         default=None,
         metadata={
             "name": "SECURED-AREA-OFFSET",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    use_authenticated_encryption: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "USE-AUTHENTICATED-ENCRYPTION",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

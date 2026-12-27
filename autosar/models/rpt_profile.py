@@ -61,7 +61,7 @@ class RptProfile:
         implementing the pre service point. This symbol is used for
         post-build hooking purposes.
     :ivar stim_enabler: Defines if the service points support the
-        stimulation enabler. If RptProfile.stimEnabler is "none" then no
+        stimulation enabler. If RptProfile.stimEnabler is “none” then no
         stimulation enabler is passed to the service function. Otherwise
         the stimulation enabler will be passed as a parameter.
     :ivar s: Checksum calculated by the user's tool environment for an

@@ -260,47 +260,51 @@ class BinaryManifestItem:
 
     @dataclass(kw_only=True)
     class Value:
-        binary_manifest_item_numerical_value: (
-            BinaryManifestItemNumericalValue | None
+        binary_manifest_item_numerical_value_or_binary_manifest_item_pointer_value: (
+            BinaryManifestItemNumericalValue
+            | BinaryManifestItemPointerValue
+            | None
         ) = field(
             default=None,
             metadata={
-                "name": "BINARY-MANIFEST-ITEM-NUMERICAL-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        binary_manifest_item_pointer_value: (
-            BinaryManifestItemPointerValue | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "BINARY-MANIFEST-ITEM-POINTER-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BINARY-MANIFEST-ITEM-NUMERICAL-VALUE",
+                        "type": BinaryManifestItemNumericalValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BINARY-MANIFEST-ITEM-POINTER-VALUE",
+                        "type": BinaryManifestItemPointerValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class DefaultValue:
-        binary_manifest_item_numerical_value: (
-            BinaryManifestItemNumericalValue | None
+        binary_manifest_item_numerical_value_or_binary_manifest_item_pointer_value: (
+            BinaryManifestItemNumericalValue
+            | BinaryManifestItemPointerValue
+            | None
         ) = field(
             default=None,
             metadata={
-                "name": "BINARY-MANIFEST-ITEM-NUMERICAL-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        binary_manifest_item_pointer_value: (
-            BinaryManifestItemPointerValue | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "BINARY-MANIFEST-ITEM-POINTER-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BINARY-MANIFEST-ITEM-NUMERICAL-VALUE",
+                        "type": BinaryManifestItemNumericalValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BINARY-MANIFEST-ITEM-POINTER-VALUE",
+                        "type": BinaryManifestItemPointerValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

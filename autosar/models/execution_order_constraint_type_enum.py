@@ -12,9 +12,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ExecutionOrderConstraintTypeEnum:
     """
-    Specifies the type of the
-    [ARMetaClassRole{executionOrderConstraintType}{ExecutionOrderConstraint}]
-    for a [ARMetaClass{ExecutionOrderConstraint}].
+    Specifies the type of the executionOrderConstraintType for a
+    ExecutionOrderConstraint.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

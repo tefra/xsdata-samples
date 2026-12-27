@@ -34,7 +34,7 @@ class LifeCycleInfo:
         given the specified life cycle * the semantics of useInstead
     :ivar use_instead_refs: Element(s) that should be used instead of
         the one denoted in  referrable. Only relevant in case of life
-        cycle states lcState unlike "valid". In case there are multiple
+        cycle states lcState unlike “valid”. In case there are multiple
         references the exact semantics shall be individually described
         in the remark.
     :ivar s: Checksum calculated by the user's tool environment for an

@@ -82,19 +82,23 @@ class FlexrayAbsolutelyScheduledTiming:
 
     @dataclass(kw_only=True)
     class CommunicationCycle:
-        cycle_counter: CycleCounter | None = field(
+        cycle_counter_or_cycle_repetition: (
+            CycleCounter | CycleRepetition | None
+        ) = field(
             default=None,
             metadata={
-                "name": "CYCLE-COUNTER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        cycle_repetition: CycleRepetition | None = field(
-            default=None,
-            metadata={
-                "name": "CYCLE-REPETITION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CYCLE-COUNTER",
+                        "type": CycleCounter,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CYCLE-REPETITION",
+                        "type": CycleRepetition,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

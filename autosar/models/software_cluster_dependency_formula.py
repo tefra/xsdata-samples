@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .category_string import CategoryString
 from .software_cluster_dependency_compare_condition import (
@@ -82,23 +83,24 @@ class SoftwareClusterDependencyFormula:
 
     @dataclass(kw_only=True)
     class Parts:
-        software_cluster_dependency_compare_condition: list[
+        software_cluster_dependency_compare_condition_or_software_cluster_dependency_formula: list[
             SoftwareClusterDependencyCompareCondition
+            | SoftwareClusterDependencyFormula
         ] = field(
             default_factory=list,
             metadata={
-                "name": "SOFTWARE-CLUSTER-DEPENDENCY-COMPARE-CONDITION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        software_cluster_dependency_formula: list[
-            SoftwareClusterDependencyFormula
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SOFTWARE-CLUSTER-DEPENDENCY-FORMULA",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "SOFTWARE-CLUSTER-DEPENDENCY-COMPARE-CONDITION",
+                        "type": SoftwareClusterDependencyCompareCondition,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SOFTWARE-CLUSTER-DEPENDENCY-FORMULA",
+                        "type": ForwardRef("SoftwareClusterDependencyFormula"),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

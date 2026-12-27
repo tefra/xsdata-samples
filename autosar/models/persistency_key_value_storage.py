@@ -78,11 +78,9 @@ class PersistencyKeyValueStorage:
         update strategy of the respective PersistencyDeployment as a
         whole.
     :ivar version: The attribute represents the version of the
-        [ARMetaClass{PersistencyFileStorage}] or
-        [ARMetaClass{PersistencyKeyValueStorage}].
+        PersistencyFileStorage or PersistencyKeyValueStorage.
     :ivar key_value_pairs: This aggregation represents the key-value-
-        pairs owned by the enclosing
-        [ARMetaClass{PersistencyKeyValueStorage}].
+        pairs owned by the enclosing PersistencyKeyValueStorage.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -306,30 +304,31 @@ class PersistencyKeyValueStorage:
 
     @dataclass(kw_only=True)
     class RedundancyHandlings:
-        persistency_redundancy_crc: list[PersistencyRedundancyCrc] = field(
-            default_factory=list,
-            metadata={
-                "name": "PERSISTENCY-REDUNDANCY-CRC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        persistency_redundancy_hash: list[PersistencyRedundancyHash] = field(
-            default_factory=list,
-            metadata={
-                "name": "PERSISTENCY-REDUNDANCY-HASH",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        persistency_redundancy_m_out_of_n: list[
-            PersistencyRedundancyMOutOfN
+        persistency_redundancy_crc_or_persistency_redundancy_hash_or_persistency_redundancy_m_out_of_n: list[
+            PersistencyRedundancyCrc
+            | PersistencyRedundancyHash
+            | PersistencyRedundancyMOutOfN
         ] = field(
             default_factory=list,
             metadata={
-                "name": "PERSISTENCY-REDUNDANCY-M-OUT-OF-N",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "PERSISTENCY-REDUNDANCY-CRC",
+                        "type": PersistencyRedundancyCrc,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PERSISTENCY-REDUNDANCY-HASH",
+                        "type": PersistencyRedundancyHash,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PERSISTENCY-REDUNDANCY-M-OUT-OF-N",
+                        "type": PersistencyRedundancyMOutOfN,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

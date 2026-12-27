@@ -22,14 +22,10 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class ServerComSpec:
     """
     '''begin restrict to CP''' Communication attributes for a server port
-    ([ARMetaClass{PPortPrototype}] and
-    [ARMetaClass{ClientServerInterface}]). '''end restrict to CP'''
+    (PPortPrototype and ClientServerInterface). '''end restrict to CP'''
     '''begin restrict to AP''' Server-specific communication attributes
-    ([ARMetaClass{PPortPrototype}] typed by
-    [ARMetaClass{ServiceInterface}]) that are relevant for
-    [ARMetaClassRole{method}{ServiceInterface}]s and
-    [ARMetaClassRole{field}{ServiceInterface}] getters and setters. '''end
-    restrict to AP'''.
+    (PPortPrototype typed by ServiceInterface) that are relevant for
+    methods and field getters and setters. '''end restrict to AP'''.
 
     :ivar getter_ref: The existence of this reference indicates that the
         ServerComSpec refers to the getter of a Field.
@@ -149,23 +145,24 @@ class ServerComSpec:
 
     @dataclass(kw_only=True)
     class TransformationComSpecPropss:
-        end_to_end_transformation_com_spec_props: list[
+        end_to_end_transformation_com_spec_props_or_user_defined_transformation_com_spec_props: list[
             EndToEndTransformationComSpecProps
+            | UserDefinedTransformationComSpecProps
         ] = field(
             default_factory=list,
             metadata={
-                "name": "END-TO-END-TRANSFORMATION-COM-SPEC-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        user_defined_transformation_com_spec_props: list[
-            UserDefinedTransformationComSpecProps
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "USER-DEFINED-TRANSFORMATION-COM-SPEC-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "END-TO-END-TRANSFORMATION-COM-SPEC-PROPS",
+                        "type": EndToEndTransformationComSpecProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "USER-DEFINED-TRANSFORMATION-COM-SPEC-PROPS",
+                        "type": UserDefinedTransformationComSpecProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

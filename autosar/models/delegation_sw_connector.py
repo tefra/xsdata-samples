@@ -27,10 +27,10 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DelegationSwConnector:
     """
-    A delegation connector delegates one inner [ARMetaClass{PortPrototype}]
-    (a port of a component that is used inside the composition) to a outer
-    [ARMetaClass{PortPrototype}] of compatible type that belongs directly
-    to the composition (a port that is owned by the composition).
+    A delegation connector delegates one inner PortPrototype (a port of a
+    component that is used inside the composition) to a outer PortPrototype
+    of compatible type that belongs directly to the composition (a port
+    that is owned by the composition).
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -57,12 +57,10 @@ class DelegationSwConnector:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar mapping_ref: Reference to a
-        [ARMetaClass{PortInterfaceMapping}] specifying the mapping of
-        unequal named [ARMetaClass{PortInterface}] elements of the two
-        different [ARMetaClass{PortInterface}]s typing the two
-        [ARMetaClass{PortPrototype}]s which are referenced by the
-        [ARTechTerm{SwConnector}].
+    :ivar mapping_ref: Reference to a PortInterfaceMapping specifying
+        the mapping of unequal named PortInterface elements of the two
+        different PortInterfaces typing the two PortPrototypes which are
+        referenced by the SwConnector.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         CompositionSwComponentType.connector
@@ -255,24 +253,26 @@ class DelegationSwConnector:
 
     @dataclass(kw_only=True)
     class InnerPortIref:
-        p_port_in_composition_instance_ref: (
-            PPortInCompositionInstanceRef | None
+        p_port_in_composition_instance_ref_or_r_port_in_composition_instance_ref: (
+            PPortInCompositionInstanceRef
+            | RPortInCompositionInstanceRef
+            | None
         ) = field(
             default=None,
             metadata={
-                "name": "P-PORT-IN-COMPOSITION-INSTANCE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        r_port_in_composition_instance_ref: (
-            RPortInCompositionInstanceRef | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "R-PORT-IN-COMPOSITION-INSTANCE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "P-PORT-IN-COMPOSITION-INSTANCE-REF",
+                        "type": PPortInCompositionInstanceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "R-PORT-IN-COMPOSITION-INSTANCE-REF",
+                        "type": RPortInCompositionInstanceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

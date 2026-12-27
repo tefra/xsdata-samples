@@ -95,6 +95,10 @@ class EcucInstanceReferenceDef:
         STANDARDIZED_MODULE_DEFINITION. If the category attribute of the
         EcucModuleDef is set to VENDOR_SPECIFIC_MODULE_DEFINITION then
         this aggregation is mandatory.
+    :ivar link_time_support: Indicates whether the parameter or
+        reference can be changed at LinkTime. Please note that Link-Time
+        is only supported in the Vendor Specific Module Definition
+        (VSMD).
     :ivar multiplicity_config_classes: Specifies in which
         MultiplicityConfigurationClass this parameter or reference is
         available in a particular ConfigurationVariant. This aggregation
@@ -105,6 +109,13 @@ class EcucInstanceReferenceDef:
     :ivar origin: String specifying if this configuration parameter is
         an AUTOSAR standardized configuration parameter or if the
         parameter is hardware- or vendor-specific.
+    :ivar post_build_loadable_multiplicity: Indicates whether the
+        multiplicity of the parameter or reference can be changed at
+        post-build loadable time by updating the configuration binary.
+        TRUE means yes, FALSE means no.
+    :ivar post_build_loadable_value: Indicates whether the parameter or
+        reference value may be loaded to the memory at post-build time .
+        TRUE means yes, FALSE means no.
     :ivar post_build_variant_multiplicity: Indicates if a parameter or a
         reference may have different number of instances in different
         post-build variants (previously known as post-build selectable
@@ -314,6 +325,14 @@ class EcucInstanceReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    link_time_support: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "LINK-TIME-SUPPORT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     multiplicity_config_classes: (
         EcucInstanceReferenceDef.MultiplicityConfigClasses | None
     ) = field(
@@ -328,6 +347,22 @@ class EcucInstanceReferenceDef:
         default=None,
         metadata={
             "name": "ORIGIN",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    post_build_loadable_multiplicity: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "POST-BUILD-LOADABLE-MULTIPLICITY",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    post_build_loadable_value: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "POST-BUILD-LOADABLE-VALUE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

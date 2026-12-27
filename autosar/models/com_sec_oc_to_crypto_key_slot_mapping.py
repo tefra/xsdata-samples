@@ -25,8 +25,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ComSecOcToCryptoKeySlotMapping:
     """
-    This meta-class maps the ServiceElementSecureComConfig defined in the
-    COM deployment to the CryptoKeySlot defined in the Crypto Stack.
+    This meta-class maps one or several
+    ServiceInterfaceElementSecureComConfig elements defined in the COM
+    deployment to a CryptoKeySlot defined in the Crypto Stack.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -63,6 +64,9 @@ class ComSecOcToCryptoKeySlotMapping:
     :ivar service_element_secure_com_config_ref: Reference to the
         ServiceInterfaceElementSecureComConfig element in the COM
         config.
+    :ivar service_interface_element_secure_com_config_refs: Reference to
+        one or several elements of a ServiceInterface defined in the
+        deployment in the context of an AdaptivePlatformServiceInstance.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -188,6 +192,17 @@ class ComSecOcToCryptoKeySlotMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    service_interface_element_secure_com_config_refs: (
+        ComSecOcToCryptoKeySlotMapping.ServiceInterfaceElementSecureComConfigRefs
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SERVICE-INTERFACE-ELEMENT-SECURE-COM-CONFIG-REFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     s: str | None = field(
         default=None,
         metadata={
@@ -250,3 +265,25 @@ class ComSecOcToCryptoKeySlotMapping:
                 "type": "Attribute",
             }
         )
+
+    @dataclass(kw_only=True)
+    class ServiceInterfaceElementSecureComConfigRefs:
+        service_interface_element_secure_com_config_ref: list[
+            ComSecOcToCryptoKeySlotMapping.ServiceInterfaceElementSecureComConfigRefs.ServiceInterfaceElementSecureComConfigRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SERVICE-INTERFACE-ELEMENT-SECURE-COM-CONFIG-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class ServiceInterfaceElementSecureComConfigRef(Ref):
+            dest: ServiceInterfaceElementSecureComConfigSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )

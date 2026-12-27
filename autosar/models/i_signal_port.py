@@ -100,7 +100,7 @@ class ISignalPort:
         value in the SenderComSpec overrides this optional timeout
         specification during the creation of the Base Ecu Configuration
         of the COM module. This attribute can be used in the following
-        cases: * legacy signal where the System Description doesn't use
+        cases: * legacy signal where the System Description doesn’t use
         a complete Software Component Description (VFB View) and where
         the DataMapping is missing. * bus monitoring use cases in which
         the DataMapping is ignored.

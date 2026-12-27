@@ -28,23 +28,15 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class OffsetTimingConstraint:
     """
     Bounds the time offset between the occurrence of two timing events,
-    without requiring a direct functional dependency between the
-    [ARMetaClassRole{source}{OffsetTimingConstraint}] and the
-    [ARMetaClassRole{target}{OffsetTimingConstraint}].
+    without requiring a direct functional dependency between the source and
+    the target.
 
-    If the [ARMetaClassRole{target}{OffsetTimingConstraint}] event occurs,
-    it is expected to occur earliest with the
-    [ARMetaClassRole{minimum}{OffsetTimingConstraint}], and latest with the
-    [ARMetaClassRole{maximum}{OffsetTimingConstraint}] offset relatively
-    after the occurrence of the
-    [ARMetaClassRole{source}{OffsetTimingConstraint}] event. Note: not
-    every [ARMetaClassRole{source}{OffsetTimingConstraint}] event
-    occurrence shall be followed by a
-    [ARMetaClassRole{target}{OffsetTimingConstraint}] event occurrence. In
-    contrast to [ARMetaClass{LatencyTimingConstraint}], there shall not
-    necessarily be a causal dependency between the
-    [ARMetaClassRole{source}{OffsetTimingConstraint}] and
-    [ARMetaClassRole{target}{OffsetTimingConstraint}] event.
+    If the target event occurs, it is expected to occur earliest with the
+    minimum, and latest with the maximum offset relatively after the
+    occurrence of the source event. Note: not every source event occurrence
+    shall be followed by a target event occurrence. In contrast to
+    LatencyTimingConstraint, there shall not necessarily be a causal
+    dependency between the source and target event.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended

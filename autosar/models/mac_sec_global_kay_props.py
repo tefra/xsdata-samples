@@ -10,6 +10,7 @@ from .admin_data import (
 )
 from .category_string import CategoryString
 from .identifier import Identifier
+from .mac_address_string import MacAddressString
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .positive_integer import PositiveInteger
@@ -54,6 +55,11 @@ class MacSecGlobalKayProps:
         Applicable for:
         DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
         Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar bypass_destination_mac_addresss: The attribute is used to
+        define MAC destination addresses that are bypassed by MACsec.
+        The provided MAC addresses will not be MACsec protected. Please
+        note, IEEE 802.1X-2020 chapter 11.1.1 (Table 11-1) define
+        specific MAC destination addresses to be bypassed.
     :ivar bypass_ether_types: This attribute is used to define
         EtherTypes that are bypassed by MACsec. The providedEtherType
         will not be MACsec protected.
@@ -166,6 +172,16 @@ class MacSecGlobalKayProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    bypass_destination_mac_addresss: (
+        MacSecGlobalKayProps.BypassDestinationMacAddresss | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "BYPASS-DESTINATION-MAC-ADDRESSS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     bypass_ether_types: MacSecGlobalKayProps.BypassEtherTypes | None = field(
         default=None,
         metadata={
@@ -224,6 +240,18 @@ class MacSecGlobalKayProps:
                 "name": "ANNOTATION",
                 "type": "Element",
                 "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
+    class BypassDestinationMacAddresss:
+        bypass_destination_mac_address: list[MacAddressString] = field(
+            default_factory=list,
+            metadata={
+                "name": "BYPASS-DESTINATION-MAC-ADDRESS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+                "max_occurs": 255,
             },
         )
 

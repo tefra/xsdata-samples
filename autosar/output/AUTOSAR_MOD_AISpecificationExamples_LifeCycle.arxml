@@ -276,6 +276,14 @@
                         <ns0:AR-RELEASE-VERSION>4.3.1</ns0:AR-RELEASE-VERSION>
                       </ns0:PERIOD-BEGIN>
                     </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="COMPU-METHOD">/AUTOSAR/AISpecification/CompuMethods_Example/MoveSt1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="COMPU-METHOD">/AUTOSAR/AISpecification/CompuMethods_Example/MoveSts1</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
                   </ns0:LIFE-CYCLE-INFOS>
                 </ns0:LIFE-CYCLE-INFO-SET>
               </ns0:ELEMENTS>

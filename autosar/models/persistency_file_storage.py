@@ -15,6 +15,7 @@ from .multilanguage_long_name import MultilanguageLongName
 from .persistency_collection_level_update_strategy_enum import (
     PersistencyCollectionLevelUpdateStrategyEnum,
 )
+from .persistency_delete_strategy_enum import PersistencyDeleteStrategyEnum
 from .persistency_deployment_uri import PersistencyDeploymentUri
 from .persistency_file import PersistencyFile
 from .persistency_redundancy_crc import PersistencyRedundancyCrc
@@ -33,8 +34,7 @@ class PersistencyFileStorage:
     """
     This meta-class comes with the ability to define a collection of single
     files (directory) that creates the deployment-side counterpart to a
-    [ARMetaClass{PortPrototype}] typed by a
-    [ARMetaClass{PersistencyFileStorageInterface}].
+    PortPrototype typed by a PersistencyFileStorageInterface.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -80,10 +80,13 @@ class PersistencyFileStorage:
         update strategy of the respective PersistencyDeployment as a
         whole.
     :ivar version: The attribute represents the version of the
-        [ARMetaClass{PersistencyFileStorage}] or
-        [ARMetaClass{PersistencyKeyValueStorage}].
+        PersistencyFileStorage or PersistencyKeyValueStorage.
+    :ivar delete_strategy: This attribute can be used to configure the
+        reaction to the existence of too many files in the file storage
     :ivar files: This aggregation represents the collection of files
         aggregated by the PersistencyFileStorage.
+    :ivar max_number_of_files: Upper bound for the number of files in
+        this PersistencyFileStorage.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -241,10 +244,26 @@ class PersistencyFileStorage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    delete_strategy: PersistencyDeleteStrategyEnum | None = field(
+        default=None,
+        metadata={
+            "name": "DELETE-STRATEGY",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     files: PersistencyFileStorage.Files | None = field(
         default=None,
         metadata={
             "name": "FILES",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    max_number_of_files: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "MAX-NUMBER-OF-FILES",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -307,30 +326,31 @@ class PersistencyFileStorage:
 
     @dataclass(kw_only=True)
     class RedundancyHandlings:
-        persistency_redundancy_crc: list[PersistencyRedundancyCrc] = field(
-            default_factory=list,
-            metadata={
-                "name": "PERSISTENCY-REDUNDANCY-CRC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        persistency_redundancy_hash: list[PersistencyRedundancyHash] = field(
-            default_factory=list,
-            metadata={
-                "name": "PERSISTENCY-REDUNDANCY-HASH",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        persistency_redundancy_m_out_of_n: list[
-            PersistencyRedundancyMOutOfN
+        persistency_redundancy_crc_or_persistency_redundancy_hash_or_persistency_redundancy_m_out_of_n: list[
+            PersistencyRedundancyCrc
+            | PersistencyRedundancyHash
+            | PersistencyRedundancyMOutOfN
         ] = field(
             default_factory=list,
             metadata={
-                "name": "PERSISTENCY-REDUNDANCY-M-OUT-OF-N",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "PERSISTENCY-REDUNDANCY-CRC",
+                        "type": PersistencyRedundancyCrc,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PERSISTENCY-REDUNDANCY-HASH",
+                        "type": PersistencyRedundancyHash,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PERSISTENCY-REDUNDANCY-M-OUT-OF-N",
+                        "type": PersistencyRedundancyMOutOfN,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

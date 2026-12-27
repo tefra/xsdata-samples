@@ -16,6 +16,8 @@ from .mode_declaration_group_prototype import ModeDeclarationGroupPrototype
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .positive_integer import PositiveInteger
+from .posix_group_subtypes_enum import PosixGroupSubtypesEnum
+from .posix_user_subtypes_enum import PosixUserSubtypesEnum
 from .process_design_subtypes_enum import ProcessDesignSubtypesEnum
 from .ref import Ref
 from .security_event_definition_subtypes_enum import (
@@ -32,7 +34,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class Process:
     """
     This meta-class provides information required to execute the referenced
-    [ARMetaClass{Executable}].
+    Executable.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -73,17 +75,21 @@ class Process:
         functional cluster the Process is affiliated with.
     :ivar number_of_restart_attempts: This attribute defines how often a
         process shall be restarted if the start fails.
-        numberOfRestartAttempts = "0" OR Attribute not existing, start
-        once numberOfRestartAttempts = "1",  start a second time
+        numberOfRestartAttempts = “0” OR Attribute not existing, start
+        once numberOfRestartAttempts = “1”,  start a second time
+    :ivar posix_user_ref: This reference identifies the POSIX user ID
+        under which the Process shall be launched.
     :ivar pre_mapping: This attribute describes whether the executable
         is preloaded into the memory.
+    :ivar primary_group_ref: This reference identifies the collection of
+        primary group IDs under which the Process shall be launched.
     :ivar process_state_machine: Set of Process States that are defined
         for the process. This attribute is used to support the modeling
         of execution dependencies that utilize the condition of process
         state. Please note that the process states may not be modeled
         arbitrarily at any stage of the AUTOSAR workflow because the
         supported states are standardized in the context of the SWS
-        Execution Management [cite{AP-SWS-ExecutionManagement}]. This
+        Execution Management AP_SWS_ExecutionManagement. This
         aggregation contains a variation point although it is not
         variant. Therefore, this variation point shall not exist in
         models. See constr_2638.
@@ -91,6 +97,9 @@ class Process:
         of SecurityEvents that can be reported by the Process.
     :ivar state_dependent_startup_configs: Applicable startup
         configurations.
+    :ivar supplementary_group_refs: This reference identifies the
+        collection of supplementary group IDs under which the Process
+        shall be launched.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -226,10 +235,26 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    posix_user_ref: Process.PosixUserRef | None = field(
+        default=None,
+        metadata={
+            "name": "POSIX-USER-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     pre_mapping: Boolean | None = field(
         default=None,
         metadata={
             "name": "PRE-MAPPING",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    primary_group_ref: Process.PrimaryGroupRef | None = field(
+        default=None,
+        metadata={
+            "name": "PRIMARY-GROUP-REF",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -256,6 +281,14 @@ class Process:
         default=None,
         metadata={
             "name": "STATE-DEPENDENT-STARTUP-CONFIGS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    supplementary_group_refs: Process.SupplementaryGroupRefs | None = field(
+        default=None,
+        metadata={
+            "name": "SUPPLEMENTARY-GROUP-REFS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
@@ -335,6 +368,24 @@ class Process:
             )
 
     @dataclass(kw_only=True)
+    class PosixUserRef(Ref):
+        dest: PosixUserSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class PrimaryGroupRef(Ref):
+        dest: PosixGroupSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
     class SecurityEventRefs:
         security_event_ref: list[
             Process.SecurityEventRefs.SecurityEventRef
@@ -368,3 +419,25 @@ class Process:
                 },
             )
         )
+
+    @dataclass(kw_only=True)
+    class SupplementaryGroupRefs:
+        supplementary_group_ref: list[
+            Process.SupplementaryGroupRefs.SupplementaryGroupRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "SUPPLEMENTARY-GROUP-REF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+        @dataclass(kw_only=True)
+        class SupplementaryGroupRef(Ref):
+            dest: PosixGroupSubtypesEnum = field(
+                metadata={
+                    "name": "DEST",
+                    "type": "Attribute",
+                }
+            )

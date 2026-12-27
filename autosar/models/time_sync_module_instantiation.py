@@ -203,23 +203,23 @@ class TimeSyncModuleInstantiation:
 
     @dataclass(kw_only=True)
     class TimeBases:
-        synchronized_time_base_consumer: list[SynchronizedTimeBaseConsumer] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "SYNCHRONIZED-TIME-BASE-CONSUMER",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        synchronized_time_base_provider: list[SynchronizedTimeBaseProvider] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "SYNCHRONIZED-TIME-BASE-PROVIDER",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
+        synchronized_time_base_consumer_or_synchronized_time_base_provider: list[
+            SynchronizedTimeBaseConsumer | SynchronizedTimeBaseProvider
+        ] = field(
+            default_factory=list,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "SYNCHRONIZED-TIME-BASE-CONSUMER",
+                        "type": SynchronizedTimeBaseConsumer,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SYNCHRONIZED-TIME-BASE-PROVIDER",
+                        "type": SynchronizedTimeBaseProvider,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
+            },
         )

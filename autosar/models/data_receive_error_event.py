@@ -30,8 +30,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class DataReceiveErrorEvent:
     """
     This event is raised when the Com layer detects and notifies an error
-    concerning the reception of the referenced
-    [ARMetaClass{VariableDataPrototype}].
+    concerning the reception of the referenced VariableDataPrototype.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -66,9 +65,8 @@ class DataReceiveErrorEvent:
         ExecutableEntityActivationReason.
     :ivar disabled_mode_irefs: Reference to the Modes that disable the
         Event.
-    :ivar start_on_event_ref: The referenced
-        [ARMetaClass{RunnableEntity}] starts when the corresponding
-        [ARMetaClass{RTEEvent}] is raised.
+    :ivar start_on_event_ref: The referenced RunnableEntity starts when
+        the corresponding RTEEvent is raised.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         SwcInternalBehavior.event

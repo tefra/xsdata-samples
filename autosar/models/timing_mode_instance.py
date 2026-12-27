@@ -218,19 +218,23 @@ class TimingModeInstance:
 
     @dataclass(kw_only=True)
     class ModeInstance:
-        mode_in_bsw_instance_ref: ModeInBswInstanceRef | None = field(
+        mode_in_bsw_instance_ref_or_mode_in_swc_instance_ref: (
+            ModeInBswInstanceRef | ModeInSwcInstanceRef | None
+        ) = field(
             default=None,
             metadata={
-                "name": "MODE-IN-BSW-INSTANCE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        mode_in_swc_instance_ref: ModeInSwcInstanceRef | None = field(
-            default=None,
-            metadata={
-                "name": "MODE-IN-SWC-INSTANCE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "MODE-IN-BSW-INSTANCE-REF",
+                        "type": ModeInBswInstanceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "MODE-IN-SWC-INSTANCE-REF",
+                        "type": ModeInSwcInstanceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

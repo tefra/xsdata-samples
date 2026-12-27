@@ -138,72 +138,76 @@ class DataPrototypeTransformationProps:
 
     @dataclass(kw_only=True)
     class DataProtototypeInPortInterfaceRef:
-        data_prototype_in_port_interface_ref: (
+        data_prototype_in_port_interface_ref_or_implementation_data_type_element_in_port_interface_ref: (
             DataPrototypeInPortInterfaceRefDataPrototypeInPortInterfaceRef
+            | ImplementationDataTypeElementInPortInterfaceRef
             | None
         ) = field(
             default=None,
             metadata={
-                "name": "DATA-PROTOTYPE-IN-PORT-INTERFACE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        implementation_data_type_element_in_port_interface_ref: (
-            ImplementationDataTypeElementInPortInterfaceRef | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "IMPLEMENTATION-DATA-TYPE-ELEMENT-IN-PORT-INTERFACE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DATA-PROTOTYPE-IN-PORT-INTERFACE-REF",
+                        "type": DataPrototypeInPortInterfaceRefDataPrototypeInPortInterfaceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IMPLEMENTATION-DATA-TYPE-ELEMENT-IN-PORT-INTERFACE-REF",
+                        "type": ImplementationDataTypeElementInPortInterfaceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class DataPrototypeInPortInterfaceRef:
-        data_prototype_in_port_interface_ref: (
+        data_prototype_in_port_interface_ref_or_implementation_data_type_element_in_port_interface_ref: (
             DataPrototypeInPortInterfaceRefDataPrototypeInPortInterfaceRef
+            | ImplementationDataTypeElementInPortInterfaceRef
             | None
         ) = field(
             default=None,
             metadata={
-                "name": "DATA-PROTOTYPE-IN-PORT-INTERFACE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        implementation_data_type_element_in_port_interface_ref: (
-            ImplementationDataTypeElementInPortInterfaceRef | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "IMPLEMENTATION-DATA-TYPE-ELEMENT-IN-PORT-INTERFACE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DATA-PROTOTYPE-IN-PORT-INTERFACE-REF",
+                        "type": DataPrototypeInPortInterfaceRefDataPrototypeInPortInterfaceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IMPLEMENTATION-DATA-TYPE-ELEMENT-IN-PORT-INTERFACE-REF",
+                        "type": ImplementationDataTypeElementInPortInterfaceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class DataPrototypeRef:
-        data_prototype_with_application_data_type_in_system_ref: (
-            DataPrototypeWithApplicationDataTypeInSystemRef | None
+        data_prototype_with_application_data_type_in_system_ref_or_implementation_data_type_element_in_system_ref: (
+            DataPrototypeWithApplicationDataTypeInSystemRef
+            | ImplementationDataTypeElementInSystemRef
+            | None
         ) = field(
             default=None,
             metadata={
-                "name": "DATA-PROTOTYPE-WITH-APPLICATION-DATA-TYPE-IN-SYSTEM-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        implementation_data_type_element_in_system_ref: (
-            ImplementationDataTypeElementInSystemRef | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "IMPLEMENTATION-DATA-TYPE-ELEMENT-IN-SYSTEM-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DATA-PROTOTYPE-WITH-APPLICATION-DATA-TYPE-IN-SYSTEM-REF",
+                        "type": DataPrototypeWithApplicationDataTypeInSystemRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IMPLEMENTATION-DATA-TYPE-ELEMENT-IN-SYSTEM-REF",
+                        "type": ImplementationDataTypeElementInSystemRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

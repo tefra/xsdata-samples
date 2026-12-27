@@ -38,12 +38,6 @@ from .td_event_i_pdu import TdEventIPdu
 from .td_event_i_signal import TdEventISignal
 from .td_event_mode_declaration import TdEventModeDeclaration
 from .td_event_operation import TdEventOperation
-from .td_event_service_instance_discovery import (
-    TdEventServiceInstanceDiscovery,
-)
-from .td_event_service_instance_event import TdEventServiceInstanceEvent
-from .td_event_service_instance_field import TdEventServiceInstanceField
-from .td_event_service_instance_method import TdEventServiceInstanceMethod
 from .td_event_swc_internal_behavior import TdEventSwcInternalBehavior
 from .td_event_swc_internal_behavior_reference import (
     TdEventSwcInternalBehaviorReference,
@@ -388,422 +382,295 @@ class BswCompositionTiming:
 
     @dataclass(kw_only=True)
     class TimingDescriptions:
-        td_event_bsw_internal_behavior: list[TdEventBswInternalBehavior] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "TD-EVENT-BSW-INTERNAL-BEHAVIOR",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        td_event_bsw_mode_declaration: list[TdEventBswModeDeclaration] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-BSW-MODE-DECLARATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        td_event_bsw_module: list[TdEventBswModule] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-BSW-MODULE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        td_event_complex: list[TdEventComplex] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-COMPLEX",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        td_event_fr_cluster_cycle_start: list[TdEventFrClusterCycleStart] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "TD-EVENT-FR-CLUSTER-CYCLE-START",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        td_event_frame: list[TdEventFrame] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-FRAME",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        td_event_frame_ethernet: list[TdEventFrameEthernet] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-FRAME-ETHERNET",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        td_event_i_pdu: list[TdEventIPdu] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-I-PDU",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        td_event_i_signal: list[TdEventISignal] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-I-SIGNAL",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        td_event_mode_declaration: list[TdEventModeDeclaration] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-MODE-DECLARATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        td_event_operation: list[TdEventOperation] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-OPERATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        td_event_service_instance_discovery: list[
-            TdEventServiceInstanceDiscovery
+        choice: list[
+            TdEventBswInternalBehavior
+            | TdEventBswModeDeclaration
+            | TdEventBswModule
+            | TdEventComplex
+            | TdEventFrClusterCycleStart
+            | TdEventFrame
+            | TdEventFrameEthernet
+            | TdEventIPdu
+            | TdEventISignal
+            | TdEventModeDeclaration
+            | TdEventOperation
+            | TdEventSwcInternalBehavior
+            | TdEventSwcInternalBehaviorReference
+            | TdEventTrigger
+            | TdEventTtCanCycleStart
+            | TdEventVariableDataPrototype
+            | TdEventVfbPortGroup
+            | TdEventVfbReference
+            | TimingDescriptionEventChain
         ] = field(
             default_factory=list,
             metadata={
-                "name": "TD-EVENT-SERVICE-INSTANCE-DISCOVERY",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "TD-EVENT-BSW-INTERNAL-BEHAVIOR",
+                        "type": TdEventBswInternalBehavior,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-BSW-MODE-DECLARATION",
+                        "type": TdEventBswModeDeclaration,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-BSW-MODULE",
+                        "type": TdEventBswModule,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-COMPLEX",
+                        "type": TdEventComplex,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-FR-CLUSTER-CYCLE-START",
+                        "type": TdEventFrClusterCycleStart,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-FRAME",
+                        "type": TdEventFrame,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-FRAME-ETHERNET",
+                        "type": TdEventFrameEthernet,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-I-PDU",
+                        "type": TdEventIPdu,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-I-SIGNAL",
+                        "type": TdEventISignal,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-MODE-DECLARATION",
+                        "type": TdEventModeDeclaration,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-OPERATION",
+                        "type": TdEventOperation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-SWC-INTERNAL-BEHAVIOR",
+                        "type": TdEventSwcInternalBehavior,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-SWC-INTERNAL-BEHAVIOR-REFERENCE",
+                        "type": TdEventSwcInternalBehaviorReference,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-TRIGGER",
+                        "type": TdEventTrigger,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-TT-CAN-CYCLE-START",
+                        "type": TdEventTtCanCycleStart,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-VARIABLE-DATA-PROTOTYPE",
+                        "type": TdEventVariableDataPrototype,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-VFB-PORT-GROUP",
+                        "type": TdEventVfbPortGroup,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TD-EVENT-VFB-REFERENCE",
+                        "type": TdEventVfbReference,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TIMING-DESCRIPTION-EVENT-CHAIN",
+                        "type": TimingDescriptionEventChain,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
-        )
-        td_event_service_instance_event: list[TdEventServiceInstanceEvent] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "TD-EVENT-SERVICE-INSTANCE-EVENT",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        td_event_service_instance_field: list[TdEventServiceInstanceField] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "TD-EVENT-SERVICE-INSTANCE-FIELD",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        td_event_service_instance_method: list[
-            TdEventServiceInstanceMethod
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-SERVICE-INSTANCE-METHOD",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        td_event_swc_internal_behavior: list[TdEventSwcInternalBehavior] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "TD-EVENT-SWC-INTERNAL-BEHAVIOR",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        td_event_swc_internal_behavior_reference: list[
-            TdEventSwcInternalBehaviorReference
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-SWC-INTERNAL-BEHAVIOR-REFERENCE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        td_event_trigger: list[TdEventTrigger] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-TRIGGER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        td_event_tt_can_cycle_start: list[TdEventTtCanCycleStart] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-TT-CAN-CYCLE-START",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        td_event_variable_data_prototype: list[
-            TdEventVariableDataPrototype
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-VARIABLE-DATA-PROTOTYPE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        td_event_vfb_port_group: list[TdEventVfbPortGroup] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-VFB-PORT-GROUP",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        td_event_vfb_reference: list[TdEventVfbReference] = field(
-            default_factory=list,
-            metadata={
-                "name": "TD-EVENT-VFB-REFERENCE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        timing_description_event_chain: list[TimingDescriptionEventChain] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "TIMING-DESCRIPTION-EVENT-CHAIN",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
         )
 
     @dataclass(kw_only=True)
     class TimingGuarantees:
-        age_constraint: list[AgeConstraint] = field(
-            default_factory=list,
-            metadata={
-                "name": "AGE-CONSTRAINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        arbitrary_event_triggering: list[ArbitraryEventTriggering] = field(
-            default_factory=list,
-            metadata={
-                "name": "ARBITRARY-EVENT-TRIGGERING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        burst_pattern_event_triggering: list[BurstPatternEventTriggering] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "BURST-PATTERN-EVENT-TRIGGERING",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        concrete_pattern_event_triggering: list[
-            ConcretePatternEventTriggering
+        choice: list[
+            AgeConstraint
+            | ArbitraryEventTriggering
+            | BurstPatternEventTriggering
+            | ConcretePatternEventTriggering
+            | ExecutionOrderConstraint
+            | ExecutionTimeConstraint
+            | LatencyTimingConstraint
+            | OffsetTimingConstraint
+            | PeriodicEventTriggering
+            | SporadicEventTriggering
+            | SynchronizationPointConstraint
+            | SynchronizationTimingConstraint
         ] = field(
             default_factory=list,
             metadata={
-                "name": "CONCRETE-PATTERN-EVENT-TRIGGERING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        execution_order_constraint: list[ExecutionOrderConstraint] = field(
-            default_factory=list,
-            metadata={
-                "name": "EXECUTION-ORDER-CONSTRAINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        execution_time_constraint: list[ExecutionTimeConstraint] = field(
-            default_factory=list,
-            metadata={
-                "name": "EXECUTION-TIME-CONSTRAINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        latency_timing_constraint: list[LatencyTimingConstraint] = field(
-            default_factory=list,
-            metadata={
-                "name": "LATENCY-TIMING-CONSTRAINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        offset_timing_constraint: list[OffsetTimingConstraint] = field(
-            default_factory=list,
-            metadata={
-                "name": "OFFSET-TIMING-CONSTRAINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        periodic_event_triggering: list[PeriodicEventTriggering] = field(
-            default_factory=list,
-            metadata={
-                "name": "PERIODIC-EVENT-TRIGGERING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        sporadic_event_triggering: list[SporadicEventTriggering] = field(
-            default_factory=list,
-            metadata={
-                "name": "SPORADIC-EVENT-TRIGGERING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        synchronization_point_constraint: list[
-            SynchronizationPointConstraint
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SYNCHRONIZATION-POINT-CONSTRAINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        synchronization_timing_constraint: list[
-            SynchronizationTimingConstraint
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SYNCHRONIZATION-TIMING-CONSTRAINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "AGE-CONSTRAINT",
+                        "type": AgeConstraint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ARBITRARY-EVENT-TRIGGERING",
+                        "type": ArbitraryEventTriggering,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BURST-PATTERN-EVENT-TRIGGERING",
+                        "type": BurstPatternEventTriggering,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CONCRETE-PATTERN-EVENT-TRIGGERING",
+                        "type": ConcretePatternEventTriggering,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "EXECUTION-ORDER-CONSTRAINT",
+                        "type": ExecutionOrderConstraint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "EXECUTION-TIME-CONSTRAINT",
+                        "type": ExecutionTimeConstraint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "LATENCY-TIMING-CONSTRAINT",
+                        "type": LatencyTimingConstraint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "OFFSET-TIMING-CONSTRAINT",
+                        "type": OffsetTimingConstraint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PERIODIC-EVENT-TRIGGERING",
+                        "type": PeriodicEventTriggering,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SPORADIC-EVENT-TRIGGERING",
+                        "type": SporadicEventTriggering,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SYNCHRONIZATION-POINT-CONSTRAINT",
+                        "type": SynchronizationPointConstraint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SYNCHRONIZATION-TIMING-CONSTRAINT",
+                        "type": SynchronizationTimingConstraint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class TimingRequirements:
-        age_constraint: list[AgeConstraint] = field(
-            default_factory=list,
-            metadata={
-                "name": "AGE-CONSTRAINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        arbitrary_event_triggering: list[ArbitraryEventTriggering] = field(
-            default_factory=list,
-            metadata={
-                "name": "ARBITRARY-EVENT-TRIGGERING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        burst_pattern_event_triggering: list[BurstPatternEventTriggering] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "BURST-PATTERN-EVENT-TRIGGERING",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        concrete_pattern_event_triggering: list[
-            ConcretePatternEventTriggering
+        choice: list[
+            AgeConstraint
+            | ArbitraryEventTriggering
+            | BurstPatternEventTriggering
+            | ConcretePatternEventTriggering
+            | ExecutionOrderConstraint
+            | ExecutionTimeConstraint
+            | LatencyTimingConstraint
+            | OffsetTimingConstraint
+            | PeriodicEventTriggering
+            | SporadicEventTriggering
+            | SynchronizationPointConstraint
+            | SynchronizationTimingConstraint
         ] = field(
             default_factory=list,
             metadata={
-                "name": "CONCRETE-PATTERN-EVENT-TRIGGERING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        execution_order_constraint: list[ExecutionOrderConstraint] = field(
-            default_factory=list,
-            metadata={
-                "name": "EXECUTION-ORDER-CONSTRAINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        execution_time_constraint: list[ExecutionTimeConstraint] = field(
-            default_factory=list,
-            metadata={
-                "name": "EXECUTION-TIME-CONSTRAINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        latency_timing_constraint: list[LatencyTimingConstraint] = field(
-            default_factory=list,
-            metadata={
-                "name": "LATENCY-TIMING-CONSTRAINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        offset_timing_constraint: list[OffsetTimingConstraint] = field(
-            default_factory=list,
-            metadata={
-                "name": "OFFSET-TIMING-CONSTRAINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        periodic_event_triggering: list[PeriodicEventTriggering] = field(
-            default_factory=list,
-            metadata={
-                "name": "PERIODIC-EVENT-TRIGGERING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        sporadic_event_triggering: list[SporadicEventTriggering] = field(
-            default_factory=list,
-            metadata={
-                "name": "SPORADIC-EVENT-TRIGGERING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        synchronization_point_constraint: list[
-            SynchronizationPointConstraint
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SYNCHRONIZATION-POINT-CONSTRAINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        synchronization_timing_constraint: list[
-            SynchronizationTimingConstraint
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SYNCHRONIZATION-TIMING-CONSTRAINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "AGE-CONSTRAINT",
+                        "type": AgeConstraint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ARBITRARY-EVENT-TRIGGERING",
+                        "type": ArbitraryEventTriggering,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BURST-PATTERN-EVENT-TRIGGERING",
+                        "type": BurstPatternEventTriggering,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CONCRETE-PATTERN-EVENT-TRIGGERING",
+                        "type": ConcretePatternEventTriggering,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "EXECUTION-ORDER-CONSTRAINT",
+                        "type": ExecutionOrderConstraint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "EXECUTION-TIME-CONSTRAINT",
+                        "type": ExecutionTimeConstraint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "LATENCY-TIMING-CONSTRAINT",
+                        "type": LatencyTimingConstraint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "OFFSET-TIMING-CONSTRAINT",
+                        "type": OffsetTimingConstraint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PERIODIC-EVENT-TRIGGERING",
+                        "type": PeriodicEventTriggering,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SPORADIC-EVENT-TRIGGERING",
+                        "type": SporadicEventTriggering,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SYNCHRONIZATION-POINT-CONSTRAINT",
+                        "type": SynchronizationPointConstraint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SYNCHRONIZATION-TIMING-CONSTRAINT",
+                        "type": SynchronizationTimingConstraint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

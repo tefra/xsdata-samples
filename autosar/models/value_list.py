@@ -13,8 +13,7 @@ class ValueList:
     """
     This is a generic list of numerical values.
 
-    :ivar vf: This is one entry in the list of numerical values
-    :ivar v: This is a particular numerical value without variation.
+    :ivar vf_or_v:
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -30,20 +29,22 @@ class ValueList:
     class Meta:
         name = "VALUE-LIST"
 
-    vf: list[NumericalValueVariationPoint] = field(
+    vf_or_v: list[NumericalValueVariationPoint | NumericalValue] = field(
         default_factory=list,
         metadata={
-            "name": "VF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    v: list[NumericalValue] = field(
-        default_factory=list,
-        metadata={
-            "name": "V",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "VF",
+                    "type": NumericalValueVariationPoint,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "V",
+                    "type": NumericalValue,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     s: str | None = field(

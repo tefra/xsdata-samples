@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .application_primitive_data_type_subtypes_enum import (
     ApplicationPrimitiveDataTypeSubtypesEnum,
@@ -195,36 +196,27 @@ class SwAxisIndividual:
 
     @dataclass(kw_only=True)
     class SwVariableRefs:
-        """
-        :ivar autosar_variable: This represents the reference to a
-            Variable in an Autosar system. Note that the target of the
-            reference within AutosarVariableRef shall be typed by a
-            primitive data type
-        :ivar mc_data_instance_var_ref: This reference is used in the
-            McSupport file to express the final instance of input values
-            etc. It is not allowed to use this outside of an
-            McDataInstance. The referenced mcDataInstance shall be
-            originated from a VariableDataPrototype.
-        """
-
-        autosar_variable: list[AutosarVariableRef] = field(
-            default_factory=list,
-            metadata={
-                "name": "AUTOSAR-VARIABLE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-                "sequence": 1,
-            },
-        )
-        mc_data_instance_var_ref: list[
-            SwAxisIndividual.SwVariableRefs.McDataInstanceVarRef
+        autosar_variable_or_mc_data_instance_var_ref: list[
+            AutosarVariableRef
+            | SwAxisIndividual.SwVariableRefs.McDataInstanceVarRef
         ] = field(
             default_factory=list,
             metadata={
-                "name": "MC-DATA-INSTANCE-VAR-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-                "sequence": 1,
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "AUTOSAR-VARIABLE",
+                        "type": AutosarVariableRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "MC-DATA-INSTANCE-VAR-REF",
+                        "type": ForwardRef(
+                            "SwAxisIndividual.SwVariableRefs.McDataInstanceVarRef"
+                        ),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

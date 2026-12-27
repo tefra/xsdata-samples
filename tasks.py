@@ -23,7 +23,7 @@ RESET = "\033[0m"
 # The CI of xsdata and its plugins parses this, keep it a plain literal
 SUITES = {
     "aixm": "aixm/schemas/www.aixm.aero/schema/5.1.1/message/AIXM_BasicMessage.xsd",
-    "autosar": "autosar/schemas/AUTOSAR_00054_COMPACT.xsd",
+    "autosar": "autosar/schemas/AUTOSAR_00055_COMPACT.xsd",
     "bpmn": "bpmn/schemas/BPMN20.xsd",
     "cda": "cda/CDA-core-2.0/schema/extensions/SDTC/infrastructure/cda/CDA_SDTC.xsd",
     "crossref": "crossref/schema/schemas/crossref5.5.0.xsd",

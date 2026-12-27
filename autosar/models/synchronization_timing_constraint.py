@@ -36,30 +36,26 @@ class SynchronizationTimingConstraint:
     but correlated events or event chains, with regard to synchronization.
 
     Two scenarios are supported: * If
-    ([ARMetaClassRole{synchronizationConstraintType}{SynchronizationTimingConstraint}]==[ARMetaClassRole{responseSynchronization}{SynchronizationTypeEnum}])
-    ** [ARMetaClass{TimingDescriptionEvent}]s: An arbitrary number of
-    correlated events which play the role of responses shall occur
-    synchronously with respect to a predefined tolerance. **
-    [ARMetaClass{TimingDescriptionEventChain}]s: An arbitrary number of
-    correlated event chains with a common stimulus, but different
+    (synchronizationConstraintType==responseSynchronization) **
+    TimingDescriptionEvents: An arbitrary number of correlated events which
+    play the role of responses shall occur synchronously with respect to a
+    predefined tolerance. ** TimingDescriptionEventChains: An arbitrary
+    number of correlated event chains with a common stimulus, but different
     responses, where the responses shall occur synchronously with respect
     to a predefined tolerance. * If
-    ([ARMetaClassRole{synchronizationConstraintType}{SynchronizationTimingConstraint}]==[ARMetaClassRole{stimulusSynchronization}{SynchronizationTypeEnum}])
-    ** [ARMetaClass{TimingDescriptionEvent}]s:An arbitrary number of
-    correlated events which play the role of stimuli shall occur
-    synchronously with respect to a predefined tolerance. **
-    [ARMetaClass{TimingDescriptionEventChain}]s: An arbitrary number of
-    correlated event chains with a common response, but different stimuli,
-    where the stimuli shall occur synchronously with respect to a
+    (synchronizationConstraintType==stimulusSynchronization) **
+    TimingDescriptionEvents:An arbitrary number of correlated events which
+    play the role of stimuli shall occur synchronously with respect to a
+    predefined tolerance. ** TimingDescriptionEventChains: An arbitrary
+    number of correlated event chains with a common response, but different
+    stimuli, where the stimuli shall occur synchronously with respect to a
     predefined tolerance. In case the constraint is imposed on events the
     following two scenarios are supported: * If
-    ([ARMetaClassRole{eventOccurrenceKind}{SynchronizationTimingConstraint}]==[AREnumLiteral{singleOccurrence}{EventOccurrenceKindEnum}]):
-    any of the events shall occur only once in the given time interval. *
-    If
-    ([ARMetaClassRole{eventOccurrenceKind}{SynchronizationTimingConstraint}]==[AREnumLiteral{multipleOccurrences}{EventOccurrenceKindEnum}]):
-    any of the events may occur more than once in the given time interval.
-    In other words multiple occurrences of an event within the given time
-    interval are permitted.
+    (eventOccurrenceKind==singleOccurrence): any of the events shall occur
+    only once in the given time interval. * If
+    (eventOccurrenceKind==multipleOccurrences): any of the events may occur
+    more than once in the given time interval. In other words multiple
+    occurrences of an event within the given time interval are permitted.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -102,13 +98,10 @@ class SynchronizationTimingConstraint:
         shall occur only once (single occurrence) or multiple times
         (multiple occurrences) in the given time interval.
     :ivar scope_event_refs: The events that are in the scope of the
-        constraint.  Mutually exclusive to
-        [ARMetaClassRole{scope}{SynchronizationTimingConstraint}], see
-        ([constr_4522])
+        constraint.  Mutually exclusive to scope, see (constr_4522)
     :ivar scope_refs: The event chains that are in the scope of the
-        constraint.  Mutually exclusive to
-        [ARMetaClassRole{scopeEvent}{SynchronizationTimingConstraint}],
-        see ([constr_4522]).
+        constraint.  Mutually exclusive to scopeEvent, see
+        (constr_4522).
     :ivar synchronization_constraint_type: Indicates whether the
         associated events of the SynchronizationTimingConstraint have a
         common stimulus or response.

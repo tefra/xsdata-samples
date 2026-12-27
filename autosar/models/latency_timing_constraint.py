@@ -28,17 +28,11 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class LatencyTimingConstraint:
     """
-    Constrains the time duration between the occurrence of the
-    [ARMetaClassRole{stimulus}{TimingDescriptionEventChain}] and the
-    occurrence of the corresponding
-    [ARMetaClassRole{response}{TimingDescriptionEventChain}] of that
-    [ARMetaClassRole{scope}{LatencyTimingConstraint}].
+    Constrains the time duration between the occurrence of the stimulus and
+    the occurrence of the corresponding response of that scope.
 
-    In contrast to [ARMetaClassRole{scope}{OffsetTimingConstraint}], a
-    causal dependency between the
-    [ARMetaClassRole{stimulus}{TimingDescriptionEventChain}] and the
-    corresponding [ARMetaClassRole{response}{TimingDescriptionEventChain}]
-    of the [ARMetaClassRole{scope}{LatencyTimingConstraint}] is required.
+    A causal dependency between the stimulus and the corresponding response
+    of the scope is required.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -83,10 +77,12 @@ class LatencyTimingConstraint:
         constraint.
     :ivar minimum: The minimum latency between the occurrence of the
         stimulus and the occurrence of the corresponding response of the
-        associated event chain.
+        associated event chain, i.e. scope should not precede this lower
+        bound
     :ivar maximum: The maximum latency between the occurrence of the
         stimulus and the occurrence of the corresponding response of the
-        associated event chain.
+        associated event chain, i.e. scope should not exceed this upper
+        bound
     :ivar nominal: The nominal latency between the occurrence of the
         stimulus and the occurrence of the corresponding response of the
         associated event chain.

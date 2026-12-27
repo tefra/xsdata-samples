@@ -233,23 +233,23 @@ class DiagnosticEnvironmentalCondition:
 
     @dataclass(kw_only=True)
     class ModeElements:
-        diagnostic_env_bsw_mode_element: list[DiagnosticEnvBswModeElement] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "DIAGNOSTIC-ENV-BSW-MODE-ELEMENT",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        diagnostic_env_swc_mode_element: list[DiagnosticEnvSwcModeElement] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "DIAGNOSTIC-ENV-SWC-MODE-ELEMENT",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
+        diagnostic_env_bsw_mode_element_or_diagnostic_env_swc_mode_element: list[
+            DiagnosticEnvBswModeElement | DiagnosticEnvSwcModeElement
+        ] = field(
+            default_factory=list,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DIAGNOSTIC-ENV-BSW-MODE-ELEMENT",
+                        "type": DiagnosticEnvBswModeElement,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-ENV-SWC-MODE-ELEMENT",
+                        "type": DiagnosticEnvSwcModeElement,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
+            },
         )

@@ -11,8 +11,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class MultidimensionalTime:
     """
-    Specifies a time value based on [cite{ASAM-MCD-2MC-ASAP2}] see
-    [TPS_GST_00354].
+    Specifies a time value based on ASAM-MCD-2MC-ASAP2 see TPS_GST_00354.
 
     :ivar cse_code: Specifies the time base by means of CSE codes.
     :ivar cse_code_factor: The scaling factor for the time value based

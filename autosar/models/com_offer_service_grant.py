@@ -2,6 +2,9 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from .abstract_iam_remote_subject_subtypes_enum import (
+    AbstractIamRemoteSubjectSubtypesEnum,
+)
 from .adaptive_platform_service_instance_subtypes_enum import (
     AdaptivePlatformServiceInstanceSubtypesEnum,
 )
@@ -63,6 +66,9 @@ class ComOfferServiceGrant:
     :ivar design_ref: This reference identifies the
         ComOfferServiceGrantDesign that the enclosing
         ComOfferServiceGrant was created from.
+    :ivar remote_subject_ref: This optional reference defines the
+        remoteSubject that is allowed to access the defined Object via
+        the Grant.
     :ivar service_instance_ref: This reference identifies the
         AdaptivePlatformServiceInstances for which the grant applies.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -178,6 +184,14 @@ class ComOfferServiceGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    remote_subject_ref: ComOfferServiceGrant.RemoteSubjectRef | None = field(
+        default=None,
+        metadata={
+            "name": "REMOTE-SUBJECT-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     service_instance_ref: ComOfferServiceGrant.ServiceInstanceRef | None = (
         field(
             default=None,
@@ -236,6 +250,15 @@ class ComOfferServiceGrant:
     @dataclass(kw_only=True)
     class DesignRef(Ref):
         dest: ComOfferServiceGrantDesignSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class RemoteSubjectRef(Ref):
+        dest: AbstractIamRemoteSubjectSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

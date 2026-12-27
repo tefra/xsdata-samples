@@ -267,81 +267,85 @@ class UserDefinedServiceInterfaceDeployment:
 
     @dataclass(kw_only=True)
     class EventDeployments:
-        dds_event_deployment: list[DdsEventDeployment] = field(
+        dds_event_deployment_or_someip_event_deployment_or_user_defined_event_deployment: list[
+            DdsEventDeployment
+            | SomeipEventDeployment
+            | UserDefinedEventDeployment
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "DDS-EVENT-DEPLOYMENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DDS-EVENT-DEPLOYMENT",
+                        "type": DdsEventDeployment,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SOMEIP-EVENT-DEPLOYMENT",
+                        "type": SomeipEventDeployment,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "USER-DEFINED-EVENT-DEPLOYMENT",
+                        "type": UserDefinedEventDeployment,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
-        )
-        someip_event_deployment: list[SomeipEventDeployment] = field(
-            default_factory=list,
-            metadata={
-                "name": "SOMEIP-EVENT-DEPLOYMENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        user_defined_event_deployment: list[UserDefinedEventDeployment] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "USER-DEFINED-EVENT-DEPLOYMENT",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
         )
 
     @dataclass(kw_only=True)
     class FieldDeployments:
-        dds_field_deployment: list[DdsFieldDeployment] = field(
+        dds_field_deployment_or_someip_field_deployment_or_user_defined_field_deployment: list[
+            DdsFieldDeployment
+            | SomeipFieldDeployment
+            | UserDefinedFieldDeployment
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "DDS-FIELD-DEPLOYMENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DDS-FIELD-DEPLOYMENT",
+                        "type": DdsFieldDeployment,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SOMEIP-FIELD-DEPLOYMENT",
+                        "type": SomeipFieldDeployment,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "USER-DEFINED-FIELD-DEPLOYMENT",
+                        "type": UserDefinedFieldDeployment,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
-        )
-        someip_field_deployment: list[SomeipFieldDeployment] = field(
-            default_factory=list,
-            metadata={
-                "name": "SOMEIP-FIELD-DEPLOYMENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        user_defined_field_deployment: list[UserDefinedFieldDeployment] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "USER-DEFINED-FIELD-DEPLOYMENT",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
         )
 
     @dataclass(kw_only=True)
     class MethodDeployments:
-        someip_method_deployment: list[SomeipMethodDeployment] = field(
+        someip_method_deployment_or_user_defined_method_deployment: list[
+            SomeipMethodDeployment | UserDefinedMethodDeployment
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "SOMEIP-METHOD-DEPLOYMENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "SOMEIP-METHOD-DEPLOYMENT",
+                        "type": SomeipMethodDeployment,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "USER-DEFINED-METHOD-DEPLOYMENT",
+                        "type": UserDefinedMethodDeployment,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
-        )
-        user_defined_method_deployment: list[UserDefinedMethodDeployment] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "USER-DEFINED-METHOD-DEPLOYMENT",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
         )
 
     @dataclass(kw_only=True)

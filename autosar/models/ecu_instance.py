@@ -683,127 +683,103 @@ class EcuInstance:
 
     @dataclass(kw_only=True)
     class CommControllers:
-        can_communication_controller: list[CanCommunicationController] = field(
-            default_factory=list,
-            metadata={
-                "name": "CAN-COMMUNICATION-CONTROLLER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ethernet_communication_controller: list[
-            EthernetCommunicationController
+        choice: list[
+            CanCommunicationController
+            | EthernetCommunicationController
+            | FlexrayCommunicationController
+            | LinMaster
+            | LinSlave
+            | TtcanCommunicationController
+            | UserDefinedCommunicationController
         ] = field(
             default_factory=list,
             metadata={
-                "name": "ETHERNET-COMMUNICATION-CONTROLLER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        flexray_communication_controller: list[
-            FlexrayCommunicationController
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "FLEXRAY-COMMUNICATION-CONTROLLER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        lin_master: list[LinMaster] = field(
-            default_factory=list,
-            metadata={
-                "name": "LIN-MASTER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        lin_slave: list[LinSlave] = field(
-            default_factory=list,
-            metadata={
-                "name": "LIN-SLAVE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ttcan_communication_controller: list[TtcanCommunicationController] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "TTCAN-COMMUNICATION-CONTROLLER",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        user_defined_communication_controller: list[
-            UserDefinedCommunicationController
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "USER-DEFINED-COMMUNICATION-CONTROLLER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CAN-COMMUNICATION-CONTROLLER",
+                        "type": CanCommunicationController,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ETHERNET-COMMUNICATION-CONTROLLER",
+                        "type": EthernetCommunicationController,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FLEXRAY-COMMUNICATION-CONTROLLER",
+                        "type": FlexrayCommunicationController,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "LIN-MASTER",
+                        "type": LinMaster,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "LIN-SLAVE",
+                        "type": LinSlave,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TTCAN-COMMUNICATION-CONTROLLER",
+                        "type": TtcanCommunicationController,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "USER-DEFINED-COMMUNICATION-CONTROLLER",
+                        "type": UserDefinedCommunicationController,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class Connectors:
-        can_communication_connector: list[CanCommunicationConnector] = field(
-            default_factory=list,
-            metadata={
-                "name": "CAN-COMMUNICATION-CONNECTOR",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ethernet_communication_connector: list[
-            EthernetCommunicationConnector
+        choice: list[
+            CanCommunicationConnector
+            | EthernetCommunicationConnector
+            | FlexrayCommunicationConnector
+            | LinCommunicationConnector
+            | TtcanCommunicationConnector
+            | UserDefinedCommunicationConnector
         ] = field(
             default_factory=list,
             metadata={
-                "name": "ETHERNET-COMMUNICATION-CONNECTOR",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        flexray_communication_connector: list[
-            FlexrayCommunicationConnector
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "FLEXRAY-COMMUNICATION-CONNECTOR",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        lin_communication_connector: list[LinCommunicationConnector] = field(
-            default_factory=list,
-            metadata={
-                "name": "LIN-COMMUNICATION-CONNECTOR",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ttcan_communication_connector: list[TtcanCommunicationConnector] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "TTCAN-COMMUNICATION-CONNECTOR",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        user_defined_communication_connector: list[
-            UserDefinedCommunicationConnector
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "USER-DEFINED-COMMUNICATION-CONNECTOR",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CAN-COMMUNICATION-CONNECTOR",
+                        "type": CanCommunicationConnector,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ETHERNET-COMMUNICATION-CONNECTOR",
+                        "type": EthernetCommunicationConnector,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FLEXRAY-COMMUNICATION-CONNECTOR",
+                        "type": FlexrayCommunicationConnector,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "LIN-COMMUNICATION-CONNECTOR",
+                        "type": LinCommunicationConnector,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TTCAN-COMMUNICATION-CONNECTOR",
+                        "type": TtcanCommunicationConnector,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "USER-DEFINED-COMMUNICATION-CONNECTOR",
+                        "type": UserDefinedCommunicationConnector,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

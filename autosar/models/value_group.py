@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .multilanguage_long_name import MultilanguageLongName
 from .numerical_or_text import NumericalOrText
@@ -21,26 +22,7 @@ class ValueGroup:
 
     :ivar label: This label allows to give the valueGroup a particular
         name. It can be used if the Values are rendered as a table.
-    :ivar vtf: This aggregation represents the ability to provide a
-        value that is either numerical or text which existence is
-        subject to variability. The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was 1.
-    :ivar vf: This allows to specify the value as VariationPoint. It is
-        distinguished to non variant for sake of compatibility to ASAM
-        CDF 2.0.
-    :ivar vt: This represents the values of textual data elements
-        (Strings). Note that vt uses the | to separate the values for
-        the different bitfield masks in case that the semantics of the
-        related DataPrototype is described by means of a
-        BITFIELD_TEXTTABLE in the associated CompuMethod.
-    :ivar v: This is a non variant Value. It is provided for sake of
-        Compatibility to ASAM CDF.
-    :ivar vg: This allows to have intersections in the values in order
-        to support specific rendering (eg. using stylesheets). For tools
-        it is important that the v values are always processed in the
-        same (flattened) order and the tool is able to interpret it
-        without respecting vg.
+    :ivar choice:
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -64,44 +46,43 @@ class ValueGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vtf: list[NumericalOrText] = field(
+    choice: list[
+        NumericalOrText
+        | NumericalValueVariationPoint
+        | VerbatimString
+        | NumericalValue
+        | ValueGroup
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "VTF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    vf: list[NumericalValueVariationPoint] = field(
-        default_factory=list,
-        metadata={
-            "name": "VF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    vt: list[VerbatimString] = field(
-        default_factory=list,
-        metadata={
-            "name": "VT",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    v: list[NumericalValue] = field(
-        default_factory=list,
-        metadata={
-            "name": "V",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    vg: list[ValueGroup] = field(
-        default_factory=list,
-        metadata={
-            "name": "VG",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "VTF",
+                    "type": NumericalOrText,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "VF",
+                    "type": NumericalValueVariationPoint,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "VT",
+                    "type": VerbatimString,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "V",
+                    "type": NumericalValue,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "VG",
+                    "type": ForwardRef("ValueGroup"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     s: str | None = field(

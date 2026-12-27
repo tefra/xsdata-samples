@@ -341,162 +341,121 @@ class Machine:
 
     @dataclass(kw_only=True)
     class ModuleInstantiations:
-        adaptive_firewall_module_instantiation: list[
+        choice: list[
             AdaptiveFirewallModuleInstantiation
+            | CmModuleInstantiation
+            | CryptoModuleInstantiation
+            | DoIpInstantiation
+            | GenericDiagnosticTransportInstantiation
+            | GenericModuleInstantiation
+            | IamModuleInstantiation
+            | IdsmModuleInstantiation
+            | LogAndTraceInstantiation
+            | NmInstantiation
+            | OsModuleInstantiation
+            | SovdGatewayInstantiation
+            | SovdServerInstantiation
+            | StateManagementModuleInstantiation
+            | SuspendToRamModuleInstantiation
+            | TimeSyncModuleInstantiation
+            | UcmMasterModuleInstantiation
+            | UcmSubordinateModuleInstantiation
         ] = field(
             default_factory=list,
             metadata={
-                "name": "ADAPTIVE-FIREWALL-MODULE-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        cm_module_instantiation: list[CmModuleInstantiation] = field(
-            default_factory=list,
-            metadata={
-                "name": "CM-MODULE-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        crypto_module_instantiation: list[CryptoModuleInstantiation] = field(
-            default_factory=list,
-            metadata={
-                "name": "CRYPTO-MODULE-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        do_ip_instantiation: list[DoIpInstantiation] = field(
-            default_factory=list,
-            metadata={
-                "name": "DO-IP-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        generic_diagnostic_transport_instantiation: list[
-            GenericDiagnosticTransportInstantiation
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "GENERIC-DIAGNOSTIC-TRANSPORT-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        generic_module_instantiation: list[GenericModuleInstantiation] = field(
-            default_factory=list,
-            metadata={
-                "name": "GENERIC-MODULE-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        iam_module_instantiation: list[IamModuleInstantiation] = field(
-            default_factory=list,
-            metadata={
-                "name": "IAM-MODULE-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        idsm_module_instantiation: list[IdsmModuleInstantiation] = field(
-            default_factory=list,
-            metadata={
-                "name": "IDSM-MODULE-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        log_and_trace_instantiation: list[LogAndTraceInstantiation] = field(
-            default_factory=list,
-            metadata={
-                "name": "LOG-AND-TRACE-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        nm_instantiation: list[NmInstantiation] = field(
-            default_factory=list,
-            metadata={
-                "name": "NM-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        os_module_instantiation: list[OsModuleInstantiation] = field(
-            default_factory=list,
-            metadata={
-                "name": "OS-MODULE-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        sovd_gateway_instantiation: list[SovdGatewayInstantiation] = field(
-            default_factory=list,
-            metadata={
-                "name": "SOVD-GATEWAY-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        sovd_server_instantiation: list[SovdServerInstantiation] = field(
-            default_factory=list,
-            metadata={
-                "name": "SOVD-SERVER-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        state_management_module_instantiation: list[
-            StateManagementModuleInstantiation
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "STATE-MANAGEMENT-MODULE-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        suspend_to_ram_module_instantiation: list[
-            SuspendToRamModuleInstantiation
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SUSPEND-TO-RAM-MODULE-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        time_sync_module_instantiation: list[TimeSyncModuleInstantiation] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "TIME-SYNC-MODULE-INSTANTIATION",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        ucm_master_module_instantiation: list[UcmMasterModuleInstantiation] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "UCM-MASTER-MODULE-INSTANTIATION",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        ucm_subordinate_module_instantiation: list[
-            UcmSubordinateModuleInstantiation
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "UCM-SUBORDINATE-MODULE-INSTANTIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ADAPTIVE-FIREWALL-MODULE-INSTANTIATION",
+                        "type": AdaptiveFirewallModuleInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CM-MODULE-INSTANTIATION",
+                        "type": CmModuleInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CRYPTO-MODULE-INSTANTIATION",
+                        "type": CryptoModuleInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DO-IP-INSTANTIATION",
+                        "type": DoIpInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "GENERIC-DIAGNOSTIC-TRANSPORT-INSTANTIATION",
+                        "type": GenericDiagnosticTransportInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "GENERIC-MODULE-INSTANTIATION",
+                        "type": GenericModuleInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IAM-MODULE-INSTANTIATION",
+                        "type": IamModuleInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IDSM-MODULE-INSTANTIATION",
+                        "type": IdsmModuleInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "LOG-AND-TRACE-INSTANTIATION",
+                        "type": LogAndTraceInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "NM-INSTANTIATION",
+                        "type": NmInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "OS-MODULE-INSTANTIATION",
+                        "type": OsModuleInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SOVD-GATEWAY-INSTANTIATION",
+                        "type": SovdGatewayInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SOVD-SERVER-INSTANTIATION",
+                        "type": SovdServerInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "STATE-MANAGEMENT-MODULE-INSTANTIATION",
+                        "type": StateManagementModuleInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SUSPEND-TO-RAM-MODULE-INSTANTIATION",
+                        "type": SuspendToRamModuleInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TIME-SYNC-MODULE-INSTANTIATION",
+                        "type": TimeSyncModuleInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "UCM-MASTER-MODULE-INSTANTIATION",
+                        "type": UcmMasterModuleInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "UCM-SUBORDINATE-MODULE-INSTANTIATION",
+                        "type": UcmSubordinateModuleInstantiation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -513,19 +472,23 @@ class Machine:
 
     @dataclass(kw_only=True)
     class SecureCommunicationDeployments:
-        sec_oc_deployment: list[SecOcDeployment] = field(
+        sec_oc_deployment_or_tls_deployment: list[
+            SecOcDeployment | TlsDeployment
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "SEC-OC-DEPLOYMENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        tls_deployment: list[TlsDeployment] = field(
-            default_factory=list,
-            metadata={
-                "name": "TLS-DEPLOYMENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "SEC-OC-DEPLOYMENT",
+                        "type": SecOcDeployment,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TLS-DEPLOYMENT",
+                        "type": TlsDeployment,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

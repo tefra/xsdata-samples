@@ -14,14 +14,7 @@ class TopicOrMsrQuery:
     This class provides the alternative of a Topic with an MsrQuery which
     delivers a topic.
 
-    :ivar topic_1: This is used to create particular topics within a
-        chapter. A topic is similar to a subchapter, but cannot be
-        nested and will not appear in the table of contents of the
-        document. The upper multiplicity of this role has been increased
-        to * due to resolving an atpVariation stereotype. The previous
-        value was 1.
-    :ivar msr_query_topic_1: This represents automatically contributed
-        topics provided by an msrquery.
+    :ivar topic_1_or_msr_query_topic_1:
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -37,20 +30,22 @@ class TopicOrMsrQuery:
     class Meta:
         name = "TOPIC-OR-MSR-QUERY"
 
-    topic_1: list[Topic1] = field(
+    topic_1_or_msr_query_topic_1: list[Topic1 | MsrQueryTopic1] = field(
         default_factory=list,
         metadata={
-            "name": "TOPIC-1",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    msr_query_topic_1: list[MsrQueryTopic1] = field(
-        default_factory=list,
-        metadata={
-            "name": "MSR-QUERY-TOPIC-1",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "TOPIC-1",
+                    "type": Topic1,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "MSR-QUERY-TOPIC-1",
+                    "type": MsrQueryTopic1,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     s: str | None = field(

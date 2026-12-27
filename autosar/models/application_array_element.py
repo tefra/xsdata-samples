@@ -71,10 +71,10 @@ class ApplicationArrayElement:
     :ivar array_size_semantics: This attribute controls how the
         information about the array size shall be interpreted.
     :ivar index_data_type_ref: This reference can be taken to assign a
-        [ARMetaClass{CompuMethod}] of category[ARTechTermRef{
-        TEXTTABLE}]  to the array. The texttable entries associate a
-        textual value to an index number such that the element with that
-        index number is represented by a symbolic name.
+        CompuMethod of category TEXTTABLE  to the array. The texttable
+        entries associate a textual value to an index number such that
+        the element with that index number is represented by a symbolic
+        name.
     :ivar max_number_of_elements: The maximum number of elements that
         the array can contain.
     :ivar s: Checksum calculated by the user's tool environment for an

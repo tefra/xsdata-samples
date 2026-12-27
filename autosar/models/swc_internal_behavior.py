@@ -62,11 +62,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class SwcInternalBehavior:
     """
-    The [ARTechTerm{SwcInternalBehavior}] of an
-    [ARMetaClass{AtomicSwComponentType}] describes the relevant aspects of
-    the software-component with respect to the RTE, i.e. the
-    [ARMetaClass{RunnableEntity}]s and the [ARMetaClass{RTEEvent}]s they
-    respond to.
+    The SwcInternalBehavior of an AtomicSwComponentType describes the
+    relevant aspects of the software-component with respect to the RTE,
+    i.e. the RunnableEntitys and the RTEEvents they respond to.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -131,23 +129,20 @@ class SwcInternalBehavior:
     :ivar ar_typed_per_instance_memorys: Defines an AUTOSAR typed
         memory-block that needs to be available for each instance of the
         SW-component. This is typically only useful if
-        [ARMetaClassRole{supportsMultipleInstantiation}{SwcInternalBehavior}]
-        is set to "true" or if the component defines NVRAM access via
-        permanent blocks. The aggregation of
-        [ARMetaClassRole{arTypedPerInstanceMemory}{SwcInternalBehavior}]
-        is subject to variability with the purpose to support
-        variability in the software component's implementations.
-        Typically different algorithms in the implementation are
-        requiring different number of memory objects.
-    :ivar events: This is a [ARMetaClass{RTEEvent}] specified for the
-        particular [ARTechTerm{SwcInternalBehavior}]. The aggregation of
-        [ARMetaClass{RTEEvent}] is subject to variability with the
-        purpose to support the conditional existence of
-        [ARMetaClass{RTEEvent}]s. Note: the number of
-        [ARMetaClass{RTEEvent}]s might vary due to the conditional
-        existence of [ARMetaClass{PortPrototype}]s using
-        [ARMetaClass{DataReceivedEvent}]s or due to different scheduling
-        needs of algorithms.
+        supportsMultipleInstantiation is set to "true" or if the
+        component defines NVRAM access via permanent blocks. The
+        aggregation of arTypedPerInstanceMemory is subject to
+        variability with the purpose to support variability in the
+        software component's implementations. Typically different
+        algorithms in the implementation are requiring different number
+        of memory objects.
+    :ivar events: This is a RTEEvent specified for the particular
+        SwcInternalBehavior. The aggregation of RTEEvent is subject to
+        variability with the purpose to support the conditional
+        existence of RTEEvents. Note: the number of RTEEvents might vary
+        due to the conditional existence of PortPrototypes using
+        DataReceivedEvents or due to different scheduling needs of
+        algorithms.
     :ivar exclusive_area_policys: Options how to generate the
         ExclusiveArea related APIs. When no SwcExclusiveAreaPolicy is
         specified for an ExclusiveArea the default values apply.
@@ -160,9 +155,9 @@ class SwcInternalBehavior:
         requiring different number of memory objects.
     :ivar handle_termination_and_restart: This attribute controls the
         behavior with respect to stopping and restarting. The
-        corresponding [ARMetaClass{AtomicSwComponentType}] may either
-        not support stop and restart, or support only stop, or support
-        both stop and restart.
+        corresponding AtomicSwComponentType may either not support stop
+        and restart, or support only stop, or support both stop and
+        restart.
     :ivar implicit_inter_runnable_variables: Implement state message
         semantics for establishing communication among runnables of the
         same component. The aggregation of implicitInterRunnableVariable
@@ -170,8 +165,8 @@ class SwcInternalBehavior:
         variability in the software components implementations.
         Typically different algorithms in the implementation are
         requiring different number of memory objects.
-    :ivar included_data_type_sets: The [ARTechTerm{includedDataTypeSet}]
-        is used by a software component for its implementation.
+    :ivar included_data_type_sets: The includedDataTypeSet is used by a
+        software component for its implementation.
     :ivar included_mode_declaration_group_sets: This aggregation
         represents the included ModeDeclarationGroups
     :ivar instantiation_data_def_propss: The purpose of this is that
@@ -200,15 +195,13 @@ class SwcInternalBehavior:
         port-related calls from a runnable to the RTE and vice versa.
         The aggregation of PortPrototypes is subject to variability with
         the purpose to support the conditional existence of ports.
-    :ivar runnables: This is a [ARMetaClass{RunnableEntity}] specified
-        for the particular [ARTechTerm{SwcInternalBehavior}]. The
-        aggregation of [ARMetaClass{RunnableEntity}] is subject to
-        variability with the purpose to support the conditional
-        existence of [ARMetaClass{RunnableEntity}]s. Note: the number of
-        [ARMetaClass{RunnableEntity}]s might vary due to the conditional
-        existence of [ARMetaClass{PortPrototype}]s using
-        [ARMetaClass{DataReceivedEvent}]s or due to different scheduling
-        needs of algorithms.
+    :ivar runnables: This is a RunnableEntity specified for the
+        particular SwcInternalBehavior. The aggregation of
+        RunnableEntity is subject to variability with the purpose to
+        support the conditional existence of RunnableEntitys. Note: the
+        number of RunnableEntitys might vary due to the conditional
+        existence of PortPrototypes using DataReceivedEvents or due to
+        different scheduling needs of algorithms.
     :ivar service_dependencys: Defines the requirements on AUTOSAR
         Services for a particular item. The aggregation of
         SwcServiceDependency is subject to variability with the purpose
@@ -700,138 +693,109 @@ class SwcInternalBehavior:
 
     @dataclass(kw_only=True)
     class Events:
-        asynchronous_server_call_returns_event: list[
+        choice: list[
             AsynchronousServerCallReturnsEvent
+            | BackgroundEvent
+            | DataReceiveErrorEvent
+            | DataReceivedEvent
+            | DataSendCompletedEvent
+            | DataWriteCompletedEvent
+            | ExternalTriggerOccurredEvent
+            | InitEvent
+            | InternalTriggerOccurredEvent
+            | ModeSwitchedAckEvent
+            | OperationInvokedEvent
+            | OsTaskExecutionEvent
+            | SwcModeManagerErrorEvent
+            | SwcModeSwitchEvent
+            | TimingEvent
+            | TransformerHardErrorEvent
         ] = field(
             default_factory=list,
             metadata={
-                "name": "ASYNCHRONOUS-SERVER-CALL-RETURNS-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        background_event: list[BackgroundEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "BACKGROUND-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        data_receive_error_event: list[DataReceiveErrorEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "DATA-RECEIVE-ERROR-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        data_received_event: list[DataReceivedEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "DATA-RECEIVED-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        data_send_completed_event: list[DataSendCompletedEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "DATA-SEND-COMPLETED-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        data_write_completed_event: list[DataWriteCompletedEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "DATA-WRITE-COMPLETED-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        external_trigger_occurred_event: list[ExternalTriggerOccurredEvent] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "EXTERNAL-TRIGGER-OCCURRED-EVENT",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        init_event: list[InitEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "INIT-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        internal_trigger_occurred_event: list[InternalTriggerOccurredEvent] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "INTERNAL-TRIGGER-OCCURRED-EVENT",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        mode_switched_ack_event: list[ModeSwitchedAckEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "MODE-SWITCHED-ACK-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        operation_invoked_event: list[OperationInvokedEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "OPERATION-INVOKED-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        os_task_execution_event: list[OsTaskExecutionEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "OS-TASK-EXECUTION-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        swc_mode_manager_error_event: list[SwcModeManagerErrorEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "SWC-MODE-MANAGER-ERROR-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        swc_mode_switch_event: list[SwcModeSwitchEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "SWC-MODE-SWITCH-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        timing_event: list[TimingEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "TIMING-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        transformer_hard_error_event: list[TransformerHardErrorEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "TRANSFORMER-HARD-ERROR-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ASYNCHRONOUS-SERVER-CALL-RETURNS-EVENT",
+                        "type": AsynchronousServerCallReturnsEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BACKGROUND-EVENT",
+                        "type": BackgroundEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DATA-RECEIVE-ERROR-EVENT",
+                        "type": DataReceiveErrorEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DATA-RECEIVED-EVENT",
+                        "type": DataReceivedEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DATA-SEND-COMPLETED-EVENT",
+                        "type": DataSendCompletedEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DATA-WRITE-COMPLETED-EVENT",
+                        "type": DataWriteCompletedEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "EXTERNAL-TRIGGER-OCCURRED-EVENT",
+                        "type": ExternalTriggerOccurredEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "INIT-EVENT",
+                        "type": InitEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "INTERNAL-TRIGGER-OCCURRED-EVENT",
+                        "type": InternalTriggerOccurredEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "MODE-SWITCHED-ACK-EVENT",
+                        "type": ModeSwitchedAckEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "OPERATION-INVOKED-EVENT",
+                        "type": OperationInvokedEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "OS-TASK-EXECUTION-EVENT",
+                        "type": OsTaskExecutionEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SWC-MODE-MANAGER-ERROR-EVENT",
+                        "type": SwcModeManagerErrorEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SWC-MODE-SWITCH-EVENT",
+                        "type": SwcModeSwitchEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TIMING-EVENT",
+                        "type": TimingEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TRANSFORMER-HARD-ERROR-EVENT",
+                        "type": TransformerHardErrorEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

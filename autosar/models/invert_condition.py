@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .aggregation_condition import AggregationCondition
 from .primitive_attribute_condition import PrimitiveAttributeCondition
@@ -57,45 +58,43 @@ class InvertCondition:
 
     @dataclass(kw_only=True)
     class Condition:
-        aggregation_condition: AggregationCondition | None = field(
+        choice: (
+            AggregationCondition
+            | InvertCondition
+            | PrimitiveAttributeCondition
+            | ReferenceCondition
+            | TextualCondition
+            | None
+        ) = field(
             default=None,
             metadata={
-                "name": "AGGREGATION-CONDITION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        invert_condition: InvertCondition | None = field(
-            default=None,
-            metadata={
-                "name": "INVERT-CONDITION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        primitive_attribute_condition: PrimitiveAttributeCondition | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "PRIMITIVE-ATTRIBUTE-CONDITION",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        reference_condition: ReferenceCondition | None = field(
-            default=None,
-            metadata={
-                "name": "REFERENCE-CONDITION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        textual_condition: TextualCondition | None = field(
-            default=None,
-            metadata={
-                "name": "TEXTUAL-CONDITION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "AGGREGATION-CONDITION",
+                        "type": AggregationCondition,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "INVERT-CONDITION",
+                        "type": ForwardRef("InvertCondition"),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PRIMITIVE-ATTRIBUTE-CONDITION",
+                        "type": PrimitiveAttributeCondition,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "REFERENCE-CONDITION",
+                        "type": ReferenceCondition,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TEXTUAL-CONDITION",
+                        "type": TextualCondition,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

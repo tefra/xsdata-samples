@@ -250,33 +250,31 @@ class DiagnosticDebounceAlgorithmProps:
 
     @dataclass(kw_only=True)
     class DebounceAlgorithm:
-        diag_event_debounce_counter_based: (
-            DiagEventDebounceCounterBased | None
+        diag_event_debounce_counter_based_or_diag_event_debounce_monitor_internal_or_diag_event_debounce_time_based: (
+            DiagEventDebounceCounterBased
+            | DiagEventDebounceMonitorInternal
+            | DiagEventDebounceTimeBased
+            | None
         ) = field(
             default=None,
             metadata={
-                "name": "DIAG-EVENT-DEBOUNCE-COUNTER-BASED",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DIAG-EVENT-DEBOUNCE-COUNTER-BASED",
+                        "type": DiagEventDebounceCounterBased,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAG-EVENT-DEBOUNCE-MONITOR-INTERNAL",
+                        "type": DiagEventDebounceMonitorInternal,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAG-EVENT-DEBOUNCE-TIME-BASED",
+                        "type": DiagEventDebounceTimeBased,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
-        )
-        diag_event_debounce_monitor_internal: (
-            DiagEventDebounceMonitorInternal | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "DIAG-EVENT-DEBOUNCE-MONITOR-INTERNAL",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diag_event_debounce_time_based: DiagEventDebounceTimeBased | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "DIAG-EVENT-DEBOUNCE-TIME-BASED",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
         )

@@ -11,6 +11,9 @@ from .admin_data import (
 from .category_string import CategoryString
 from .firewall_action_enum import FirewallActionEnum
 from .firewall_rule_props import FirewallRuleProps
+from .firewall_state_in_firewall_state_switch_interface_instance_ref import (
+    FirewallStateInFirewallStateSwitchInterfaceInstanceRef,
+)
 from .firewall_state_in_firwall_state_switch_interface_instance_ref import (
     FirewallStateInFirwallStateSwitchInterfaceInstanceRef,
 )
@@ -63,14 +66,15 @@ class StateDependentFirewall:
         that the VehicleMode is not yet set.
     :ivar firewall_rule_propss: Collection of firewall rules that apply
         in the vehicle mode
-    :ivar firewall_state_irefs: Reference to firewall states in which
-        the Firewall is active. If one of the referenced
-        ModeDeclarations is the current firewall state then the firewall
-        rule shall be considered as active.
+    :ivar firewall_state_irefs:
     :ivar firewall_state_mode_declaration_refs: Reference to firewall
         states in which the Firewall is active. If one of the referenced
         ModeDeclarations is the current firewall state then the firewall
         rule shall be considered as active.
+    :ivar state_irefs: Reference to firewall states in which the
+        Firewall is active. If one of the referenced ModeDeclarations is
+        the current firewall state then the firewall rule shall be
+        considered as active.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -214,6 +218,14 @@ class StateDependentFirewall:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    state_irefs: StateDependentFirewall.StateIrefs | None = field(
+        default=None,
+        metadata={
+            "name": "STATE-IREFS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     s: str | None = field(
         default=None,
         metadata={
@@ -304,3 +316,16 @@ class StateDependentFirewall:
                     "type": "Attribute",
                 }
             )
+
+    @dataclass(kw_only=True)
+    class StateIrefs:
+        state_iref: list[
+            FirewallStateInFirewallStateSwitchInterfaceInstanceRef
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "STATE-IREF",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )

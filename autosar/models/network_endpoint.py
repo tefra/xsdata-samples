@@ -248,27 +248,28 @@ class NetworkEndpoint:
 
     @dataclass(kw_only=True)
     class NetworkEndpointAddresses:
-        ipv_4_configuration: list[Ipv4Configuration] = field(
+        ipv_4_configuration_or_ipv_6_configuration_or_mac_multicast_configuration: list[
+            Ipv4Configuration | Ipv6Configuration | MacMulticastConfiguration
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "IPV-4-CONFIGURATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ipv_6_configuration: list[Ipv6Configuration] = field(
-            default_factory=list,
-            metadata={
-                "name": "IPV-6-CONFIGURATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        mac_multicast_configuration: list[MacMulticastConfiguration] = field(
-            default_factory=list,
-            metadata={
-                "name": "MAC-MULTICAST-CONFIGURATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "IPV-4-CONFIGURATION",
+                        "type": Ipv4Configuration,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IPV-6-CONFIGURATION",
+                        "type": Ipv6Configuration,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "MAC-MULTICAST-CONFIGURATION",
+                        "type": MacMulticastConfiguration,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

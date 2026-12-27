@@ -4,6 +4,7 @@ import pytest
 from lxml import etree
 
 from autosar.models import Autosar
+from conftest import get_tags
 
 cwd = Path(__file__).parent.absolute()
 samples = sorted(cwd.glob("samples/*.arxml"))
@@ -12,7 +13,7 @@ samples = sorted(cwd.glob("samples/*.arxml"))
 @pytest.fixture(scope="module")
 def validator():
     return etree.XMLSchema(
-        etree.parse(cwd.joinpath("schemas/AUTOSAR_00054_COMPACT.xsd"))
+        etree.parse(cwd.joinpath("schemas/AUTOSAR_00055_COMPACT.xsd"))
     )
 
 
@@ -28,7 +29,9 @@ def test_samples(sample, validator, xml_parser, xml_serializer):
         expected.parent.mkdir(exist_ok=True)
         expected.write_text(result)
 
-    validator.assertValid(etree.fromstring(result.encode()))
+    root = etree.fromstring(result.encode())
+    validator.assertValid(root)
+    assert get_tags(root) == get_tags(etree.parse(sample).getroot())
 
 
 def test_ecu_example(xml_parser, xml_serializer):

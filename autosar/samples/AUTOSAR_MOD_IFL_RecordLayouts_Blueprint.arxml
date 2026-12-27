@@ -1,37 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00054.xsd">
-  <!-- AUTOSAR General Blueprints -->
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00055.xsd">
   <!-- Document information
 
-    Document Owner:                 AUTOSAR
-    Document Responsibility:        AUTOSAR
-    Document Identification Number: 621
-    Document Status:                published
-    Part of AUTOSAR Standard:       Foundation
-    Part of Standard Release:       R25-11
-    Date:                           2025-11-27
--->
-  <!--Disclaimer
+    Document Title:           Collection of blueprints for AUTOSAR M1 models
+    Document Category:        Model (MOD)
+    Document UID:             621
+    Document Status:          published
+    Part of AUTOSAR Standard: Foundation
+    Part of Standard Release: R26-11
+    Date:                     2026-11-26
+  -->
+  <!-- Disclaimer
 
-This work (specification and/or software implementation) and the material
-contained in it, as released by AUTOSAR, is for the purpose of information
-only. AUTOSAR and the companies that have contributed to it shall not be liable
-for any use of the work.
+    This work (specification and/or software implementation) and the material
+    contained in it, as released by AUTOSAR, is for the purpose of information
+    only. AUTOSAR and the companies that have contributed to it shall not be liable
+    for any use of the work.
 
-The material contained in this work is protected by copyright and other types
-of intellectual property rights. The commercial exploitation of the material
-contained in this work requires a license to such intellectual property rights.
+    The material contained in this work is protected by copyright and other types
+    of intellectual property rights. The commercial exploitation of the material
+    contained in this work requires a license to such intellectual property rights.
 
-This work may be utilized or reproduced without any modification, in any form
-or by any means, for informational purposes only. For any other purpose, no
-part of the work may be utilized or reproduced, in any form or by any means,
-without permission in writing from the publisher.
+    This work may be utilized or reproduced without any modification, in any form
+    or by any means, for informational purposes only. For any other purpose, no
+    part of the work may be utilized or reproduced, in any form or by any means,
+    without permission in writing from the publisher.
 
-The work has been developed for automotive applications only. It has neither
-been developed, nor tested for non-automotive applications.
+    The work has been developed for automotive applications only. It has neither
+    been developed, nor tested for non-automotive applications.
 
-The word AUTOSAR and the AUTOSAR logo are registered trademarks.
--->
+    The word AUTOSAR and the AUTOSAR logo are registered trademarks.
+  -->
   <ADMIN-DATA>
     <LANGUAGE>EN</LANGUAGE>
     <USED-LANGUAGES>
@@ -103,6 +102,42 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </INTERPOLATION-ROUTINES>
                       <SW-RECORD-LAYOUT-REF DEST="SW-RECORD-LAYOUT" BASE="iflBase">SwRecordLayouts_Blueprint/Map_f32</SW-RECORD-LAYOUT-REF>
                     </INTERPOLATION-ROUTINE-MAPPING>
+                    <INTERPOLATION-ROUTINE-MAPPING>
+                      <INTERPOLATION-ROUTINES>
+                        <INTERPOLATION-ROUTINE>
+                          <SHORT-LABEL NAME-PATTERN="{blueprintName}">IpoCub_f32</SHORT-LABEL>
+                          <INTERPOLATION-ROUTINE-REF DEST="BSW-MODULE-ENTRY" BASE="iflBase">BswModuleEntrys_Blueprint/Ifl_IpoCub_f32</INTERPOLATION-ROUTINE-REF>
+                        </INTERPOLATION-ROUTINE>
+                      </INTERPOLATION-ROUTINES>
+                      <SW-RECORD-LAYOUT-REF DEST="SW-RECORD-LAYOUT" BASE="iflBase">SwRecordLayouts_Blueprint/Cub_f32</SW-RECORD-LAYOUT-REF>
+                    </INTERPOLATION-ROUTINE-MAPPING>
+                    <INTERPOLATION-ROUTINE-MAPPING>
+                      <INTERPOLATION-ROUTINES>
+                        <INTERPOLATION-ROUTINE>
+                          <SHORT-LABEL NAME-PATTERN="Ifl_IpoCur_{InTypeMn}_f32">Ifl_IpoCur_InTypeMn_f32</SHORT-LABEL>
+                          <INTERPOLATION-ROUTINE-REF DEST="BSW-MODULE-ENTRY" BASE="iflBase">BswModuleEntrys_Blueprint/Ifl_IpoCur_InTypeMn_f32</INTERPOLATION-ROUTINE-REF>
+                        </INTERPOLATION-ROUTINE>
+                      </INTERPOLATION-ROUTINES>
+                      <SW-RECORD-LAYOUT-REF DEST="SW-RECORD-LAYOUT" BASE="iflBase">SwRecordLayouts_Blueprint/Curve_f32</SW-RECORD-LAYOUT-REF>
+                    </INTERPOLATION-ROUTINE-MAPPING>
+                    <INTERPOLATION-ROUTINE-MAPPING>
+                      <INTERPOLATION-ROUTINES>
+                        <INTERPOLATION-ROUTINE>
+                          <SHORT-LABEL NAME-PATTERN="Ifl_IpoMap_{InTypeMn}_f32">Ifl_IpoMap_InTypeMn_f32</SHORT-LABEL>
+                          <INTERPOLATION-ROUTINE-REF DEST="BSW-MODULE-ENTRY" BASE="iflBase">BswModuleEntrys_Blueprint/Ifl_IpoMap_InTypeMn_f32</INTERPOLATION-ROUTINE-REF>
+                        </INTERPOLATION-ROUTINE>
+                      </INTERPOLATION-ROUTINES>
+                      <SW-RECORD-LAYOUT-REF DEST="SW-RECORD-LAYOUT" BASE="iflBase">SwRecordLayouts_Blueprint/Map_f32</SW-RECORD-LAYOUT-REF>
+                    </INTERPOLATION-ROUTINE-MAPPING>
+                    <INTERPOLATION-ROUTINE-MAPPING>
+                      <INTERPOLATION-ROUTINES>
+                        <INTERPOLATION-ROUTINE>
+                          <SHORT-LABEL NAME-PATTERN="Ifl_IpoCub_{InTypeMn}_f32">Ifl_IpoCub_InTypeMn_f32</SHORT-LABEL>
+                          <INTERPOLATION-ROUTINE-REF DEST="BSW-MODULE-ENTRY" BASE="iflBase">BswModuleEntrys_Blueprint/Ifl_IpoCub_InTypeMn_f32</INTERPOLATION-ROUTINE-REF>
+                        </INTERPOLATION-ROUTINE>
+                      </INTERPOLATION-ROUTINES>
+                      <SW-RECORD-LAYOUT-REF DEST="SW-RECORD-LAYOUT" BASE="iflBase">SwRecordLayouts_Blueprint/Cub_f32</SW-RECORD-LAYOUT-REF>
+                    </INTERPOLATION-ROUTINE-MAPPING>
                   </INTERPOLATION-ROUTINE-MAPPINGS>
                 </INTERPOLATION-ROUTINE-MAPPING-SET>
               </ELEMENTS>
@@ -114,10 +149,10 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                 <!-- SW-RECORD-LAYOUT: Distr_f32 -->
                 <SW-RECORD-LAYOUT>
                   <SHORT-NAME NAME-PATTERN="{blueprintName}">Distr_f32</SHORT-NAME>
+                  <CATEGORY>COM_AXIS</CATEGORY>
                   <SW-RECORD-LAYOUT-GROUP>
                     <SW-RECORD-LAYOUT-V>
                       <SHORT-LABEL NAME-PATTERN="{blueprintName}">N</SHORT-LABEL>
-                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint32</BASE-TYPE-REF>
                       <SW-RECORD-LAYOUT-V-AXIS>1</SW-RECORD-LAYOUT-V-AXIS>
                       <SW-RECORD-LAYOUT-V-PROP>COUNT</SW-RECORD-LAYOUT-V-PROP>
                     </SW-RECORD-LAYOUT-V>
@@ -128,7 +163,6 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <SW-RECORD-LAYOUT-GROUP-FROM>1</SW-RECORD-LAYOUT-GROUP-FROM>
                       <SW-RECORD-LAYOUT-GROUP-TO>-1</SW-RECORD-LAYOUT-GROUP-TO>
                       <SW-RECORD-LAYOUT-V>
-                        <BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</BASE-TYPE-REF>
                         <SW-RECORD-LAYOUT-V-AXIS>1</SW-RECORD-LAYOUT-V-AXIS>
                         <SW-RECORD-LAYOUT-V-PROP>VALUE</SW-RECORD-LAYOUT-V-PROP>
                       </SW-RECORD-LAYOUT-V>
@@ -141,7 +175,6 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   <SW-RECORD-LAYOUT-GROUP>
                     <SW-RECORD-LAYOUT-V>
                       <SHORT-LABEL NAME-PATTERN="{blueprintName}">N</SHORT-LABEL>
-                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint32</BASE-TYPE-REF>
                       <SW-RECORD-LAYOUT-V-AXIS>1</SW-RECORD-LAYOUT-V-AXIS>
                       <SW-RECORD-LAYOUT-V-PROP>COUNT</SW-RECORD-LAYOUT-V-PROP>
                     </SW-RECORD-LAYOUT-V>
@@ -153,7 +186,6 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <SW-RECORD-LAYOUT-GROUP-FROM>1</SW-RECORD-LAYOUT-GROUP-FROM>
                       <SW-RECORD-LAYOUT-GROUP-TO>-1</SW-RECORD-LAYOUT-GROUP-TO>
                       <SW-RECORD-LAYOUT-V>
-                        <BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</BASE-TYPE-REF>
                         <SW-RECORD-LAYOUT-V-AXIS>1</SW-RECORD-LAYOUT-V-AXIS>
                         <SW-RECORD-LAYOUT-V-PROP>VALUE</SW-RECORD-LAYOUT-V-PROP>
                       </SW-RECORD-LAYOUT-V>
@@ -165,7 +197,6 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <SW-RECORD-LAYOUT-GROUP-FROM>1</SW-RECORD-LAYOUT-GROUP-FROM>
                       <SW-RECORD-LAYOUT-GROUP-TO>-1</SW-RECORD-LAYOUT-GROUP-TO>
                       <SW-RECORD-LAYOUT-V>
-                        <BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</BASE-TYPE-REF>
                         <SW-RECORD-LAYOUT-V-AXIS>0</SW-RECORD-LAYOUT-V-AXIS>
                         <SW-RECORD-LAYOUT-V-PROP>VALUE</SW-RECORD-LAYOUT-V-PROP>
                         <SW-RECORD-LAYOUT-V-INDEX>X</SW-RECORD-LAYOUT-V-INDEX>
@@ -179,13 +210,11 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   <SW-RECORD-LAYOUT-GROUP>
                     <SW-RECORD-LAYOUT-V>
                       <SHORT-LABEL NAME-PATTERN="{blueprintName}">Nx</SHORT-LABEL>
-                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint32</BASE-TYPE-REF>
                       <SW-RECORD-LAYOUT-V-AXIS>1</SW-RECORD-LAYOUT-V-AXIS>
                       <SW-RECORD-LAYOUT-V-PROP>COUNT</SW-RECORD-LAYOUT-V-PROP>
                     </SW-RECORD-LAYOUT-V>
                     <SW-RECORD-LAYOUT-V>
                       <SHORT-LABEL NAME-PATTERN="{blueprintName}">Ny</SHORT-LABEL>
-                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint32</BASE-TYPE-REF>
                       <SW-RECORD-LAYOUT-V-AXIS>2</SW-RECORD-LAYOUT-V-AXIS>
                       <SW-RECORD-LAYOUT-V-PROP>COUNT</SW-RECORD-LAYOUT-V-PROP>
                     </SW-RECORD-LAYOUT-V>
@@ -197,7 +226,6 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <SW-RECORD-LAYOUT-GROUP-FROM>1</SW-RECORD-LAYOUT-GROUP-FROM>
                       <SW-RECORD-LAYOUT-GROUP-TO>-1</SW-RECORD-LAYOUT-GROUP-TO>
                       <SW-RECORD-LAYOUT-V>
-                        <BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</BASE-TYPE-REF>
                         <SW-RECORD-LAYOUT-V-AXIS>1</SW-RECORD-LAYOUT-V-AXIS>
                         <SW-RECORD-LAYOUT-V-PROP>VALUE</SW-RECORD-LAYOUT-V-PROP>
                       </SW-RECORD-LAYOUT-V>
@@ -210,7 +238,6 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <SW-RECORD-LAYOUT-GROUP-FROM>1</SW-RECORD-LAYOUT-GROUP-FROM>
                       <SW-RECORD-LAYOUT-GROUP-TO>-1</SW-RECORD-LAYOUT-GROUP-TO>
                       <SW-RECORD-LAYOUT-V>
-                        <BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</BASE-TYPE-REF>
                         <SW-RECORD-LAYOUT-V-AXIS>2</SW-RECORD-LAYOUT-V-AXIS>
                         <SW-RECORD-LAYOUT-V-PROP>VALUE</SW-RECORD-LAYOUT-V-PROP>
                       </SW-RECORD-LAYOUT-V>
@@ -228,7 +255,6 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                         <SW-RECORD-LAYOUT-GROUP-FROM>1</SW-RECORD-LAYOUT-GROUP-FROM>
                         <SW-RECORD-LAYOUT-GROUP-TO>-1</SW-RECORD-LAYOUT-GROUP-TO>
                         <SW-RECORD-LAYOUT-V>
-                          <BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</BASE-TYPE-REF>
                           <SW-RECORD-LAYOUT-V-AXIS>0</SW-RECORD-LAYOUT-V-AXIS>
                           <SW-RECORD-LAYOUT-V-PROP>VALUE</SW-RECORD-LAYOUT-V-PROP>
                           <SW-RECORD-LAYOUT-V-INDEX>X Y</SW-RECORD-LAYOUT-V-INDEX>
@@ -240,6 +266,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                 <!-- SW-RECORD-LAYOUT: Curve_f32 -->
                 <SW-RECORD-LAYOUT>
                   <SHORT-NAME NAME-PATTERN="{blueprintName}">Curve_f32</SHORT-NAME>
+                  <CATEGORY>CURVE</CATEGORY>
                   <SW-RECORD-LAYOUT-GROUP>
                     <SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</SHORT-LABEL>
                     <CATEGORY>COLUMN_DIR</CATEGORY>
@@ -248,7 +275,6 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <SW-RECORD-LAYOUT-GROUP-FROM>1</SW-RECORD-LAYOUT-GROUP-FROM>
                     <SW-RECORD-LAYOUT-GROUP-TO>-1</SW-RECORD-LAYOUT-GROUP-TO>
                     <SW-RECORD-LAYOUT-V>
-                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</BASE-TYPE-REF>
                       <SW-RECORD-LAYOUT-V-AXIS>0</SW-RECORD-LAYOUT-V-AXIS>
                       <SW-RECORD-LAYOUT-V-PROP>VALUE</SW-RECORD-LAYOUT-V-PROP>
                       <SW-RECORD-LAYOUT-V-INDEX>X</SW-RECORD-LAYOUT-V-INDEX>
@@ -258,6 +284,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                 <!-- SW-RECORD-LAYOUT: Map_f32 -->
                 <SW-RECORD-LAYOUT>
                   <SHORT-NAME NAME-PATTERN="{blueprintName}">Map_f32</SHORT-NAME>
+                  <CATEGORY>MAP</CATEGORY>
                   <SW-RECORD-LAYOUT-GROUP>
                     <SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</SHORT-LABEL>
                     <CATEGORY>COLUMN_DIR</CATEGORY>
@@ -271,11 +298,40 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <SW-RECORD-LAYOUT-GROUP-FROM>1</SW-RECORD-LAYOUT-GROUP-FROM>
                       <SW-RECORD-LAYOUT-GROUP-TO>-1</SW-RECORD-LAYOUT-GROUP-TO>
                       <SW-RECORD-LAYOUT-V>
-                        <BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</BASE-TYPE-REF>
                         <SW-RECORD-LAYOUT-V-AXIS>0</SW-RECORD-LAYOUT-V-AXIS>
                         <SW-RECORD-LAYOUT-V-PROP>VALUE</SW-RECORD-LAYOUT-V-PROP>
                         <SW-RECORD-LAYOUT-V-INDEX>X Y</SW-RECORD-LAYOUT-V-INDEX>
                       </SW-RECORD-LAYOUT-V>
+                    </SW-RECORD-LAYOUT-GROUP>
+                  </SW-RECORD-LAYOUT-GROUP>
+                </SW-RECORD-LAYOUT>
+                <!-- SW-RECORD-LAYOUT: Cub_f32 -->
+                <SW-RECORD-LAYOUT>
+                  <SHORT-NAME NAME-PATTERN="{blueprintName}">Cub_f32</SHORT-NAME>
+                  <CATEGORY>CUBOID</CATEGORY>
+                  <SW-RECORD-LAYOUT-GROUP>
+                    <SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</SHORT-LABEL>
+                    <CATEGORY>COLUMN_DIR</CATEGORY>
+                    <SW-RECORD-LAYOUT-GROUP-AXIS>3</SW-RECORD-LAYOUT-GROUP-AXIS>
+                    <SW-RECORD-LAYOUT-GROUP-INDEX>Z</SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <SW-RECORD-LAYOUT-GROUP-FROM>1</SW-RECORD-LAYOUT-GROUP-FROM>
+                    <SW-RECORD-LAYOUT-GROUP-TO>-1</SW-RECORD-LAYOUT-GROUP-TO>
+                    <SW-RECORD-LAYOUT-GROUP>
+                      <SW-RECORD-LAYOUT-GROUP-AXIS>1</SW-RECORD-LAYOUT-GROUP-AXIS>
+                      <SW-RECORD-LAYOUT-GROUP-INDEX>X</SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <SW-RECORD-LAYOUT-GROUP-FROM>1</SW-RECORD-LAYOUT-GROUP-FROM>
+                      <SW-RECORD-LAYOUT-GROUP-TO>-1</SW-RECORD-LAYOUT-GROUP-TO>
+                      <SW-RECORD-LAYOUT-GROUP>
+                        <SW-RECORD-LAYOUT-GROUP-AXIS>2</SW-RECORD-LAYOUT-GROUP-AXIS>
+                        <SW-RECORD-LAYOUT-GROUP-INDEX>Y</SW-RECORD-LAYOUT-GROUP-INDEX>
+                        <SW-RECORD-LAYOUT-GROUP-FROM>1</SW-RECORD-LAYOUT-GROUP-FROM>
+                        <SW-RECORD-LAYOUT-GROUP-TO>-1</SW-RECORD-LAYOUT-GROUP-TO>
+                        <SW-RECORD-LAYOUT-V>
+                          <SW-RECORD-LAYOUT-V-AXIS>0</SW-RECORD-LAYOUT-V-AXIS>
+                          <SW-RECORD-LAYOUT-V-PROP>VALUE</SW-RECORD-LAYOUT-V-PROP>
+                          <SW-RECORD-LAYOUT-V-INDEX>Z X Y</SW-RECORD-LAYOUT-V-INDEX>
+                        </SW-RECORD-LAYOUT-V>
+                      </SW-RECORD-LAYOUT-GROUP>
                     </SW-RECORD-LAYOUT-GROUP>
                   </SW-RECORD-LAYOUT-GROUP>
                 </SW-RECORD-LAYOUT>

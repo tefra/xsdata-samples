@@ -28,7 +28,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ArbitraryEventTriggering:
     """
-    Describes that an event occurs occasionally, singly, irregularly or
+    Describes that an event occurs occasionally, singularly, irregularly or
     randomly.
 
     The primary purpose of this event triggering is to abstract event

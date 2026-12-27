@@ -11,7 +11,7 @@
       <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
       <ns0:AR-PACKAGES>
         <ns0:AR-PACKAGE>
-          <ns0:SHORT-NAME>VehicleUpdateAndConfigurationManagement</ns0:SHORT-NAME>
+          <ns0:SHORT-NAME>ap_vucm</ns0:SHORT-NAME>
           <ns0:AR-PACKAGES>
             <ns0:AR-PACKAGE>
               <ns0:SHORT-NAME>AdaptiveApplicationSwComponentTypes_Blueprint</ns0:SHORT-NAME>
@@ -79,272 +79,16 @@
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:REQUIRED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/UpdateAndConfigurationManagement/ServiceInterfaces_Blueprint/PackageManagement</ns0:REQUIRED-INTERFACE-TREF>
+                      <ns0:REQUIRED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/ap_ucm/ServiceInterfaces_Blueprint/PackageManagement</ns0:REQUIRED-INTERFACE-TREF>
                     </ns0:R-PORT-PROTOTYPE>
                   </ns0:PORTS>
                 </ns0:ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
               </ns0:ELEMENTS>
             </ns0:AR-PACKAGE>
             <ns0:AR-PACKAGE>
-              <ns0:SHORT-NAME>ApApplicationErrors_Blueprint</ns0:SHORT-NAME>
+              <ns0:SHORT-NAME>ApplicationErrors_Blueprint</ns0:SHORT-NAME>
               <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
               <ns0:ELEMENTS>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kAuthenticationFailed</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Package authentication failed.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>8</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kBlockInconsistent</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Consistency check for transferred block failed.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>25</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kBusyWithCampaign</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Campaign has already started.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>34</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kCancelFailed</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Cancel failed.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>16</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kDeltaIncompatible</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Delta package dependency check failed.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>29</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kPackageVersionIncompatible</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">The version of the Software or Vehicle Package to be processed is not compatible with the current version of UCM or V-UCM.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>24</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kBlockIncorrect</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">The same block number is received twice.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>2</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kBlockSizeIncorrect</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">The size of the block exceeds the provided block size from TransferStart or TransferVehiclePackage.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>30</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kSizeIncorrect</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">The size of the Software or Vehicle Package exceeds the provided size in TransferStart.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>3</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kDataInsufficient</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">TransferExit has been called but total transferred data size does not match expected data size provided with TransferStart call.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>6</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kMemoryInsufficient</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Insufficient memory to perform operation.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>1</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kChecksumDescriptionInvalid</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Checksum attribute not recognised.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>35</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kPackageManifestInvalid</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Package manifest could not be read.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>13</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kTransferIdInvalid</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">The Transfer ID is invalid.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>4</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kDependencyMissing</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Activation is not allowed because dependencies are missing.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>21</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kNewCampaignDisabled</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">New campaigns are disabled, calling AllowCampaign will enable new campaigns.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>31</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kNotAbleToRevertPackages</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">RevertProcessedSwPackages failed.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>15</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kOldVersion</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Software Package version is too old.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>9</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kOperationNotPermitted</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">The operation is not supported in the current context.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>5</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kPackageInconsistent</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Package integrity check failed.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>7</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kPrepareUpdateFailed</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Error during update preparation step.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>19</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kProcessedSoftwarePackageInconsistent</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">The processed Software Package integrity check has failed.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>23</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kProcessSwPackageCanceled</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">The processing operation has been interrupted by a Cancel() call.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>22</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kServiceBusy</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Another processing is already ongoing and therefore the current processing request has to be rejected.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>12</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kSoftwareClusterMissing</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">The Software Cluster is not present in the Machine.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>37</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kSwclRemovalDenied</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Attempt to remove PLATFORM_CORE Software Cluster.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>39</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kTransferFailed</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">UCM cannot persist transferred block.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>38</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kPackageUnexpected</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">The Software Package name does not correspond to the RequestedPackage field value.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>32</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kPackageFormatUnsupported</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">The Vehicle Package or Software Package archiving format is not supported.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>40</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kUpdateSessionRejected</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Start of an update session was rejected by State Management</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>33</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kVerificationFailed</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">State Management returned verification failure</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>36</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
-                <ns0:AP-APPLICATION-ERROR>
-                  <ns0:SHORT-NAME>kUCMNotAvailableOnTheNetwork</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">UCM subordinate not available on the network</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:ERROR-CODE>42</ns0:ERROR-CODE>
-                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
-                </ns0:AP-APPLICATION-ERROR>
                 <ns0:AP-APPLICATION-ERROR-DOMAIN>
                   <ns0:SHORT-NAME>VUcm</ns0:SHORT-NAME>
                   <ns0:INTRODUCTION>
@@ -358,10 +102,266 @@
                   </ns0:INTRODUCTION>
                   <ns0:VALUE>0x8000000000000701</ns0:VALUE>
                 </ns0:AP-APPLICATION-ERROR-DOMAIN>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kAuthenticationFailed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Package authentication failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>8</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kBlockInconsistent</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Consistency check for transferred block failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>25</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kBusyWithCampaign</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Campaign has already started.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>34</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kCancelFailed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Cancel failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>16</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kDeltaIncompatible</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Delta package dependency check failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>29</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kPackageVersionIncompatible</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The version of the Software or Vehicle Package to be processed is not compatible with the current version of UCM or V-UCM.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>24</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kBlockIncorrect</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The same block number is received twice.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>2</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kBlockSizeIncorrect</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The size of the block exceeds the provided block size from TransferStart or TransferVehiclePackage.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>30</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kSizeIncorrect</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The size of the Software or Vehicle Package exceeds the provided size in TransferStart.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>3</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kDataInsufficient</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">TransferExit has been called but total transferred data size does not match expected data size provided with TransferStart call.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>6</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kMemoryInsufficient</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Insufficient memory to perform operation.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>1</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kChecksumDescriptionInvalid</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Checksum attribute not recognised.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>35</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kPackageManifestInvalid</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Package manifest could not be read.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>13</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kTransferIdInvalid</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The Transfer ID is invalid.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>4</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kDependencyMissing</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Activation is not allowed because dependencies are missing.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>21</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kNewCampaignDisabled</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">New campaigns are disabled, calling AllowCampaign will enable new campaigns.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>31</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kNotAbleToRevertPackages</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">RevertProcessedSwPackages failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>15</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kOldVersion</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Software Package version is too old.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>9</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kOperationNotPermitted</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The operation is not supported in the current context.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>5</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kPackageInconsistent</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Package integrity check failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>7</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kPrepareUpdateFailed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Error during update preparation step.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>19</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kProcessedSoftwarePackageInconsistent</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The processed Software Package integrity check has failed.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>23</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kProcessSwPackageCanceled</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The processing operation has been interrupted by a Cancel() call.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>22</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kServiceBusy</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Another processing is already ongoing and therefore the current processing request has to be rejected.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>12</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kSoftwareClusterMissing</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The Software Cluster is not present in the Machine.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>37</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kSwclRemovalDenied</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Attempt to remove PLATFORM_CORE Software Cluster.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>39</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kTransferFailed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">UCM cannot persist transferred block.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>38</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kPackageUnexpected</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The Software Package name does not correspond to the RequestedPackage field value.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>32</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kPackageFormatUnsupported</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">The Vehicle Package or Software Package archiving format is not supported.</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>40</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kUpdateSessionRejected</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Start of an update session was rejected by State Management</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>33</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kVerificationFailed</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">State Management returned verification failure</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>36</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
+                <ns0:AP-APPLICATION-ERROR>
+                  <ns0:SHORT-NAME>kUCMNotAvailableOnTheNetwork</ns0:SHORT-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">UCM subordinate not available on the network</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:ERROR-CODE>42</ns0:ERROR-CODE>
+                  <ns0:ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ns0:ERROR-DOMAIN-REF>
+                </ns0:AP-APPLICATION-ERROR>
               </ns0:ELEMENTS>
             </ns0:AR-PACKAGE>
             <ns0:AR-PACKAGE>
-              <ns0:SHORT-NAME>CompositionSwComponentTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:SHORT-NAME>SwComponentTypes_Blueprint</ns0:SHORT-NAME>
               <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
               <ns0:ELEMENTS>
                 <ns0:COMPOSITION-SW-COMPONENT-TYPE>
@@ -369,7 +369,7 @@
                   <ns0:COMPONENTS>
                     <ns0:SW-COMPONENT-PROTOTYPE>
                       <ns0:SHORT-NAME>VPKGMGR</ns0:SHORT-NAME>
-                      <ns0:TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/AdaptiveApplicationSwComponentTypes_Blueprint/VPKGMGR</ns0:TYPE-TREF>
+                      <ns0:TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/AUTOSAR/ap_vucm/AdaptiveApplicationSwComponentTypes_Blueprint/VPKGMGR</ns0:TYPE-TREF>
                     </ns0:SW-COMPONENT-PROTOTYPE>
                   </ns0:COMPONENTS>
                 </ns0:COMPOSITION-SW-COMPONENT-TYPE>
@@ -937,7 +937,8 @@
               </ns0:ELEMENTS>
             </ns0:AR-PACKAGE>
             <ns0:AR-PACKAGE>
-              <ns0:SHORT-NAME>ImplementationDataTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:SHORT-NAME>CppImplementationDataTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
               <ns0:ELEMENTS>
                 <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>CampaignStateType</ns0:SHORT-NAME>
@@ -957,8 +958,8 @@
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/VehicleUpdateAndConfigurationManagement/CompuMethods_Blueprint/CampaignStateType</ns0:COMPU-METHOD-REF>
-                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/DataConstrs_Blueprint/CampaignStateType</ns0:DATA-CONSTR-REF>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/ap_vucm/CompuMethods_Blueprint/CampaignStateType</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/ap_vucm/DataConstrs_Blueprint/CampaignStateType</ns0:DATA-CONSTR-REF>
                       </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
                     </ns0:SW-DATA-DEF-PROPS-VARIANTS>
                   </ns0:SW-DATA-DEF-PROPS>
@@ -972,7 +973,7 @@
                       <ns0:SYMBOL>vucm</ns0:SYMBOL>
                     </ns0:SYMBOL-PROPS>
                   </ns0:NAMESPACES>
-                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                 <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>CampaignStateProgressInfoType</ns0:SHORT-NAME>
@@ -1007,7 +1008,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignStateType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignStateType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1017,7 +1018,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1027,7 +1028,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint32_t</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </ns0:SUB-ELEMENTS>
@@ -1050,8 +1051,8 @@
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/VehicleUpdateAndConfigurationManagement/CompuMethods_Blueprint/TransferStateType</ns0:COMPU-METHOD-REF>
-                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/DataConstrs_Blueprint/TransferStateType</ns0:DATA-CONSTR-REF>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/ap_vucm/CompuMethods_Blueprint/TransferStateType</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/ap_vucm/DataConstrs_Blueprint/TransferStateType</ns0:DATA-CONSTR-REF>
                       </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
                     </ns0:SW-DATA-DEF-PROPS-VARIANTS>
                   </ns0:SW-DATA-DEF-PROPS>
@@ -1065,7 +1066,7 @@
                       <ns0:SYMBOL>vucm</ns0:SYMBOL>
                     </ns0:SYMBOL-PROPS>
                   </ns0:NAMESPACES>
-                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                 <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>SafetyConditionType</ns0:SHORT-NAME>
@@ -1118,7 +1119,7 @@
                   </ns0:NAMESPACES>
                   <ns0:TEMPLATE-ARGUMENTS>
                     <ns0:CPP-TEMPLATE-ARGUMENT>
-                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionType</ns0:TEMPLATE-TYPE-REF>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehicleConditionType</ns0:TEMPLATE-TYPE-REF>
                     </ns0:CPP-TEMPLATE-ARGUMENT>
                   </ns0:TEMPLATE-ARGUMENTS>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1154,7 +1155,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SafetyConditionType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SafetyConditionType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1164,7 +1165,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SafetyStateType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SafetyStateType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </ns0:SUB-ELEMENTS>
@@ -1186,8 +1187,8 @@
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/VehicleUpdateAndConfigurationManagement/CompuMethods_Blueprint/SafetyStateType</ns0:COMPU-METHOD-REF>
-                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/DataConstrs_Blueprint/SafetyStateType</ns0:DATA-CONSTR-REF>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/ap_vucm/CompuMethods_Blueprint/SafetyStateType</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/ap_vucm/DataConstrs_Blueprint/SafetyStateType</ns0:DATA-CONSTR-REF>
                       </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
                     </ns0:SW-DATA-DEF-PROPS-VARIANTS>
                   </ns0:SW-DATA-DEF-PROPS>
@@ -1201,7 +1202,7 @@
                       <ns0:SYMBOL>vucm</ns0:SYMBOL>
                     </ns0:SYMBOL-PROPS>
                   </ns0:NAMESPACES>
-                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                 <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>SwNameVersionVectorType</ns0:SHORT-NAME>
@@ -1229,7 +1230,7 @@
                   </ns0:NAMESPACES>
                   <ns0:TEMPLATE-ARGUMENTS>
                     <ns0:CPP-TEMPLATE-ARGUMENT>
-                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionType</ns0:TEMPLATE-TYPE-REF>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/SwNameVersionType</ns0:TEMPLATE-TYPE-REF>
                     </ns0:CPP-TEMPLATE-ARGUMENT>
                   </ns0:TEMPLATE-ARGUMENTS>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1265,7 +1266,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/SwNameVersionType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1275,7 +1276,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/ActionType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/ActionType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1285,7 +1286,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint32_t</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1295,7 +1296,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/StringType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1305,7 +1306,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/StringType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1315,7 +1316,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/StringType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1325,7 +1326,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </ns0:SUB-ELEMENTS>
@@ -1356,7 +1357,7 @@
                   </ns0:NAMESPACES>
                   <ns0:TEMPLATE-ARGUMENTS>
                     <ns0:CPP-TEMPLATE-ARGUMENT>
-                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageDescType</ns0:TEMPLATE-TYPE-REF>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SwPackageDescType</ns0:TEMPLATE-TYPE-REF>
                     </ns0:CPP-TEMPLATE-ARGUMENT>
                   </ns0:TEMPLATE-ARGUMENTS>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1392,7 +1393,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1402,7 +1403,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/StringType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1412,7 +1413,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageDescVectorType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SwPackageDescVectorType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </ns0:SUB-ELEMENTS>
@@ -1449,7 +1450,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StrongRevisionLabelString</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/StrongRevisionLabelString</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1459,7 +1460,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMIdentifiersAndVersionsType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/UCMIdentifiersAndVersionsType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </ns0:SUB-ELEMENTS>
@@ -1490,7 +1491,7 @@
                   </ns0:NAMESPACES>
                   <ns0:TEMPLATE-ARGUMENTS>
                     <ns0:CPP-TEMPLATE-ARGUMENT>
-                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMIdentifierAndVersionType</ns0:TEMPLATE-TYPE-REF>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/UCMIdentifierAndVersionType</ns0:TEMPLATE-TYPE-REF>
                     </ns0:CPP-TEMPLATE-ARGUMENT>
                   </ns0:TEMPLATE-ARGUMENTS>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1526,7 +1527,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignResultType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignResultType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1536,7 +1537,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMHistoryVectorType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/UCMHistoryVectorType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1546,7 +1547,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UriString</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/UriString</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </ns0:SUB-ELEMENTS>
@@ -1577,7 +1578,7 @@
                   </ns0:NAMESPACES>
                   <ns0:TEMPLATE-ARGUMENTS>
                     <ns0:CPP-TEMPLATE-ARGUMENT>
-                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignHistoryType</ns0:TEMPLATE-TYPE-REF>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignHistoryType</ns0:TEMPLATE-TYPE-REF>
                     </ns0:CPP-TEMPLATE-ARGUMENT>
                   </ns0:TEMPLATE-ARGUMENTS>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1607,7 +1608,7 @@
                   </ns0:NAMESPACES>
                   <ns0:TEMPLATE-ARGUMENTS>
                     <ns0:CPP-TEMPLATE-ARGUMENT>
-                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMHistoryType</ns0:TEMPLATE-TYPE-REF>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/UCMHistoryType</ns0:TEMPLATE-TYPE-REF>
                     </ns0:CPP-TEMPLATE-ARGUMENT>
                   </ns0:TEMPLATE-ARGUMENTS>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1643,7 +1644,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMIdentifierType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/UCMIdentifierType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1653,7 +1654,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/HistoryVectorType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/HistoryVectorType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </ns0:SUB-ELEMENTS>
@@ -1684,7 +1685,7 @@
                   </ns0:NAMESPACES>
                   <ns0:TEMPLATE-ARGUMENTS>
                     <ns0:CPP-TEMPLATE-ARGUMENT>
-                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMStepErrorType</ns0:TEMPLATE-TYPE-REF>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/UCMStepErrorType</ns0:TEMPLATE-TYPE-REF>
                     </ns0:CPP-TEMPLATE-ARGUMENT>
                   </ns0:TEMPLATE-ARGUMENTS>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1720,7 +1721,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMIdentifierType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/UCMIdentifierType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1730,7 +1731,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SoftwarePackageStepType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SoftwarePackageStepType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1740,7 +1741,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </ns0:SUB-ELEMENTS>
@@ -1777,7 +1778,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VUCMResolutionVectorType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VUCMResolutionVectorType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1787,7 +1788,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMStepErrorVectorType</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/UCMStepErrorVectorType</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1797,7 +1798,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1807,7 +1808,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1817,7 +1818,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/bool</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </ns0:SUB-ELEMENTS>
@@ -1839,8 +1840,8 @@
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/VehicleUpdateAndConfigurationManagement/CompuMethods_Blueprint/SoftwarePackageStepType</ns0:COMPU-METHOD-REF>
-                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/DataConstrs_Blueprint/SoftwarePackageStepType</ns0:DATA-CONSTR-REF>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/ap_vucm/CompuMethods_Blueprint/SoftwarePackageStepType</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/ap_vucm/DataConstrs_Blueprint/SoftwarePackageStepType</ns0:DATA-CONSTR-REF>
                       </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
                     </ns0:SW-DATA-DEF-PROPS-VARIANTS>
                   </ns0:SW-DATA-DEF-PROPS>
@@ -1854,7 +1855,7 @@
                       <ns0:SYMBOL>vucm</ns0:SYMBOL>
                     </ns0:SYMBOL-PROPS>
                   </ns0:NAMESPACES>
-                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                 <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>VUCMResolutionVectorType</ns0:SHORT-NAME>
@@ -1882,7 +1883,7 @@
                   </ns0:NAMESPACES>
                   <ns0:TEMPLATE-ARGUMENTS>
                     <ns0:CPP-TEMPLATE-ARGUMENT>
-                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VUCMResolutionType</ns0:TEMPLATE-TYPE-REF>
+                      <ns0:TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VUCMResolutionType</ns0:TEMPLATE-TYPE-REF>
                     </ns0:CPP-TEMPLATE-ARGUMENT>
                   </ns0:TEMPLATE-ARGUMENTS>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1903,8 +1904,8 @@
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/VehicleUpdateAndConfigurationManagement/CompuMethods_Blueprint/VUCMResolutionType</ns0:COMPU-METHOD-REF>
-                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/DataConstrs_Blueprint/VUCMResolutionType</ns0:DATA-CONSTR-REF>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/ap_vucm/CompuMethods_Blueprint/VUCMResolutionType</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/ap_vucm/DataConstrs_Blueprint/VUCMResolutionType</ns0:DATA-CONSTR-REF>
                       </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
                     </ns0:SW-DATA-DEF-PROPS-VARIANTS>
                   </ns0:SW-DATA-DEF-PROPS>
@@ -1918,7 +1919,7 @@
                       <ns0:SYMBOL>vucm</ns0:SYMBOL>
                     </ns0:SYMBOL-PROPS>
                   </ns0:NAMESPACES>
-                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
               </ns0:ELEMENTS>
             </ns0:AR-PACKAGE>
@@ -1977,7 +1978,7 @@
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</ns0:TYPE-TREF>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/bool</ns0:TYPE-TREF>
                       <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
                       <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
                       <ns0:HAS-SETTER>false</ns0:HAS-SETTER>
@@ -1998,7 +1999,7 @@
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignStateProgressInfoType</ns0:TYPE-TREF>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignStateProgressInfoType</ns0:TYPE-TREF>
                       <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
                       <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
                       <ns0:HAS-SETTER>false</ns0:HAS-SETTER>
@@ -2017,7 +2018,7 @@
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionCollectionType</ns0:TYPE-TREF>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehicleConditionCollectionType</ns0:TYPE-TREF>
                       <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
                       <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
                       <ns0:HAS-SETTER>false</ns0:HAS-SETTER>
@@ -2045,14 +2046,14 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">To forbid new campaign</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/bool</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kCancelFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kCancelFailed</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -2108,7 +2109,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">The list of all unsupported safety conditions</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionCollectionType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehicleConditionCollectionType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
@@ -2133,7 +2134,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Earliest timestamp (inclusive)</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                         <ns0:ARGUMENT-DATA-PROTOTYPE>
@@ -2141,7 +2142,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Latest timestamp (exclusive)</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                         <ns0:ARGUMENT-DATA-PROTOTYPE>
@@ -2149,13 +2150,13 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">The history of all actions that have been performed by V-UCM.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignHistoryVectorType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignHistoryVectorType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>OUT</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -2177,13 +2178,13 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">List of installed SoftwareClusters that are in state kPresent.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterInfoVectorType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/SwClusterInfoVectorType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>OUT</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -2205,7 +2206,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">List of Software Packages.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageDescVectorType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SwPackageDescVectorType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>OUT</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
@@ -2230,7 +2231,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Vehicle Package metadata.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehiclePackageDescriptionType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehiclePackageDescriptionType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>OUT</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
@@ -2283,7 +2284,7 @@
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferStateType</ns0:TYPE-TREF>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/TransferStateType</ns0:TYPE-TREF>
                       <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
                       <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
                       <ns0:HAS-SETTER>false</ns0:HAS-SETTER>
@@ -2304,7 +2305,7 @@
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignStateProgressInfoType</ns0:TYPE-TREF>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignStateProgressInfoType</ns0:TYPE-TREF>
                       <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
                       <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
                       <ns0:HAS-SETTER>false</ns0:HAS-SETTER>
@@ -2322,7 +2323,7 @@
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionType</ns0:TYPE-TREF>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/SwNameVersionType</ns0:TYPE-TREF>
                       <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
                       <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
                       <ns0:HAS-SETTER>false</ns0:HAS-SETTER>
@@ -2341,7 +2342,7 @@
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionCollectionType</ns0:TYPE-TREF>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehicleConditionCollectionType</ns0:TYPE-TREF>
                       <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
                       <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
                       <ns0:HAS-SETTER>false</ns0:HAS-SETTER>
@@ -2369,14 +2370,14 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">To forbid new campaign</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/bool</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kCancelFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kCancelFailed</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -2415,14 +2416,14 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Transfer ID of the currently running request.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferIdInvalid</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kTransferIdInvalid</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -2444,7 +2445,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Earliest timestamp (inclusive)</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                         <ns0:ARGUMENT-DATA-PROTOTYPE>
@@ -2452,7 +2453,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Latest timestamp (exclusive)</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                         <ns0:ARGUMENT-DATA-PROTOTYPE>
@@ -2460,13 +2461,13 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">The history of all actions that have been performed by V-UCM.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignHistoryVectorType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignHistoryVectorType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>OUT</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -2488,13 +2489,13 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">List of installed SoftwareClusters that are in state kPresent.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterInfoVectorType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/SwClusterInfoVectorType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>OUT</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -2517,13 +2518,13 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">List of Software Packages.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageInfoVectorType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/SwPackageInfoVectorType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>OUT</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -2545,7 +2546,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">version of available Vehicle UCM and UCM subordinates.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleUCMInfo</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehicleUCMInfo</ns0:TYPE-TREF>
                           <ns0:DIRECTION>OUT</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
@@ -2570,7 +2571,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">List of available Software Packages in Backend corresponding to VIN.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionVectorType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SwNameVersionVectorType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                         <ns0:ARGUMENT-DATA-PROTOTYPE>
@@ -2578,13 +2579,13 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">List of Software Packages to be sent to V-UCM.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionVectorType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SwNameVersionVectorType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>OUT</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -2606,7 +2607,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Transfer ID.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                         <ns0:ARGUMENT-DATA-PROTOTYPE>
@@ -2614,7 +2615,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Data block of the Software or Vehicle Package.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/ByteVectorType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/ByteVectorType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                         <ns0:ARGUMENT-DATA-PROTOTYPE>
@@ -2622,26 +2623,26 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Block counter value of the current block.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferIdInvalid</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kBlockIncorrect</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kBlockSizeIncorrect</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kSizeIncorrect</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kMemoryInsufficient</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferFailed</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kBlockInconsistent</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageFormatUnsupported</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kAuthenticationFailed</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageManifestInvalid</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageVersionIncompatible</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageInconsistent</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOldVersion</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kTransferIdInvalid</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kBlockIncorrect</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kBlockSizeIncorrect</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kSizeIncorrect</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kMemoryInsufficient</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kTransferFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kBlockInconsistent</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageFormatUnsupported</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kAuthenticationFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageManifestInvalid</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageVersionIncompatible</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageInconsistent</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kOldVersion</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -2663,22 +2664,22 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Transfer ID of the currently running request.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferIdInvalid</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kDataInsufficient</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kAuthenticationFailed</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageFormatUnsupported</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageInconsistent</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageVersionIncompatible</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageManifestInvalid</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kDependencyMissing</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOldVersion</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kOperationNotPermitted</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kTransferIdInvalid</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kDataInsufficient</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kAuthenticationFailed</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageFormatUnsupported</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageInconsistent</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageVersionIncompatible</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageManifestInvalid</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kDependencyMissing</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kOldVersion</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -2700,7 +2701,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Software Package Short Name of the Software Package to be transferred.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageNameType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/SwPackageNameType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                         <ns0:ARGUMENT-DATA-PROTOTYPE>
@@ -2708,7 +2709,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Return TransferId.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>OUT</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                         <ns0:ARGUMENT-DATA-PROTOTYPE>
@@ -2716,14 +2717,14 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Size of the blocks to be received with TransferData method.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint32_t</ns0:TYPE-TREF>
                           <ns0:DIRECTION>OUT</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageUnexpected</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kMemoryInsufficient</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageUnexpected</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kMemoryInsufficient</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                     <ns0:CLIENT-SERVER-OPERATION>
@@ -2745,7 +2746,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Size (in bytes) of the Vehicle Package to be transferred.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                         <ns0:ARGUMENT-DATA-PROTOTYPE>
@@ -2753,7 +2754,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Return TransferId.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/TransferIdType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>OUT</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                         <ns0:ARGUMENT-DATA-PROTOTYPE>
@@ -2761,15 +2762,15 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Size of the blocks to be received with TransferData method.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint32_t</ns0:TYPE-TREF>
                           <ns0:DIRECTION>OUT</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
                       <ns0:FIRE-AND-FORGET>false</ns0:FIRE-AND-FORGET>
                       <ns0:POSSIBLE-AP-ERROR-REFS>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kBusyWithCampaign</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kNewCampaignDisabled</ns0:POSSIBLE-AP-ERROR-REF>
-                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kMemoryInsufficient</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kBusyWithCampaign</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kNewCampaignDisabled</ns0:POSSIBLE-AP-ERROR-REF>
+                        <ns0:POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kMemoryInsufficient</ns0:POSSIBLE-AP-ERROR-REF>
                       </ns0:POSSIBLE-AP-ERROR-REFS>
                     </ns0:CLIENT-SERVER-OPERATION>
                   </ns0:METHODS>
@@ -2815,7 +2816,7 @@
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignStateType</ns0:TYPE-TREF>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignStateType</ns0:TYPE-TREF>
                       <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
                       <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
                       <ns0:HAS-SETTER>false</ns0:HAS-SETTER>
@@ -2834,7 +2835,7 @@
                           </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionCollectionType</ns0:TYPE-TREF>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehicleConditionCollectionType</ns0:TYPE-TREF>
                       <ns0:HAS-GETTER>true</ns0:HAS-GETTER>
                       <ns0:HAS-NOTIFIER>true</ns0:HAS-NOTIFIER>
                       <ns0:HAS-SETTER>false</ns0:HAS-SETTER>
@@ -2861,7 +2862,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Safety conditions computed by the Vehicle State Manager Adaptive Application.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionCollectionType</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehicleConditionCollectionType</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
@@ -2886,7 +2887,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Vehicle check resolution. True if check succeeded.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/bool</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>

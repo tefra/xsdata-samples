@@ -18,6 +18,7 @@ from .multilanguage_long_name import MultilanguageLongName
 from .port_prototype_in_executable_instance_ref import (
     PortPrototypeInExecutableInstanceRef,
 )
+from .positive_integer import PositiveInteger
 from .process_design_subtypes_enum import ProcessDesignSubtypesEnum
 from .process_subtypes_enum import ProcessSubtypesEnum
 from .ref import Ref
@@ -65,6 +66,9 @@ class ServiceInstanceToPortPrototypeMapping:
         Applicable for:
         DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
         Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar client_id: This attribute defines the client identifier for a
+        user of a Service Interface (i.e. RPortPrototype or
+        RequriredApServiceInstance)
     :ivar port_prototype_iref: Reference to a specific PortPrototype
         that represents the ServiceInstance.
     :ivar process_design_ref: Reference to the ProcessDesign in which
@@ -178,6 +182,14 @@ class ServiceInstanceToPortPrototypeMapping:
         default=None,
         metadata={
             "name": "VARIATION-POINT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    client_id: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "CLIENT-ID",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

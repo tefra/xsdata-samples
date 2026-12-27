@@ -31,15 +31,12 @@ class ImplementationDataTypeElement:
     Declares a data object which is locally aggregated.
 
     Such an element can only be used within the scope where it is
-    aggregated. This element either consists of further
-    [ARMetaClassRole{subElement}{ImplementationDataType}]s or it is further
-    defined via its
-    [ARMetaClassRole{swDataDefProps}{ImplementationDataTypeElement}]. There
-    are several use cases within the system of
-    [ARMetaClass{ImplementationDataType}]s for such a local declaration: *
-    It can represent the elements of an array, defining the element type
-    and array size * It can represent an element of a struct, defining its
-    type * It can be the local declaration of a debug element.
+    aggregated. This element either consists of further subElements or it
+    is further defined via its swDataDefProps. There are several use cases
+    within the system of ImplementationDataTypes for such a local
+    declaration: * It can represent the elements of an array, defining the
+    element type and array size * It can represent an element of a struct,
+    defining its type * It can be the local declaration of a debug element.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -68,31 +65,29 @@ class ImplementationDataTypeElement:
         design notes.
     :ivar array_impl_policy: This attribute controls the implementation
         of the payload of an array. It shall only be used if the
-        enclosing [ARMetaClass{ImplementationDataType}] constitutes an
-        array.
+        enclosing ImplementationDataType constitutes an array.
     :ivar array_size: The existence of this attributes (if bigger than
         0) defines the size of an array and declares that this
-        [ARTechTerm{ImplementationDataTypeElement}] represents the type
-        of each single array element.
+        ImplementationDataTypeElement represents the type of each single
+        array element.
     :ivar array_size_handling: The way how the size of the array is
         handled in case of a variable size array.
     :ivar array_size_semantics: This attribute controls the meaning of
         the value of the array size.
     :ivar is_optional: This attribute represents the ability to declare
-        the enclosing [ARTechTerm{ImplementationDataTypeElement}] as
-        optional. This means that, at runtime, the
-        [ARTechTerm{ImplementationDataTypeElement}] may or may not have
-        a valid value and shall therefore be ignored. The underlying
-        runtime software provides means to set the
-        [ARTechTerm{CppImplementationDataTypeElement}] as not valid at
-        the sending end of a communication and determine its validity at
-        the receiving end.
+        the enclosing ImplementationDataTypeElement as optional. This
+        means that, at runtime, the ImplementationDataTypeElement may or
+        may not have a valid value and shall therefore be ignored. The
+        underlying runtime software provides means to set the
+        CppImplementationDataTypeElement as not valid at the sending end
+        of a communication and determine its validity at the receiving
+        end.
     :ivar sub_elements: Element of an array, struct, or union in case of
         a nested declaration (i.e. without using "typedefs"). The
-        aggregation of [ARTechTerm{ImplementationDataTypeElement}] is
-        subject to variability with the purpose to support the
-        conditional existence of elements inside a
-        [ARTechTerm{ImplementationDataType}] representing a structure.
+        aggregation of ImplementationDataTypeElement is subject to
+        variability with the purpose to support the conditional
+        existence of elements inside a ImplementationDataType
+        representing a structure.
     :ivar sw_data_def_props: The properties of this
         ImplementationDataTypeElement. This aggregation contains a
         variation point although it is not variant. Therefore, this

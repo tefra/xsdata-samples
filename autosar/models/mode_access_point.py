@@ -91,23 +91,25 @@ class ModeAccessPoint:
 
     @dataclass(kw_only=True)
     class ModeGroupIref:
-        p_mode_group_in_atomic_swc_instance_ref: (
-            PModeGroupInAtomicSwcInstanceRef | None
+        p_mode_group_in_atomic_swc_instance_ref_or_r_mode_group_in_atomic_swc_instance_ref: (
+            PModeGroupInAtomicSwcInstanceRef
+            | RModeGroupInAtomicSwcInstanceRef
+            | None
         ) = field(
             default=None,
             metadata={
-                "name": "P-MODE-GROUP-IN-ATOMIC-SWC-INSTANCE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        r_mode_group_in_atomic_swc_instance_ref: (
-            RModeGroupInAtomicSwcInstanceRef | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "R-MODE-GROUP-IN-ATOMIC-SWC-INSTANCE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "P-MODE-GROUP-IN-ATOMIC-SWC-INSTANCE-REF",
+                        "type": PModeGroupInAtomicSwcInstanceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "R-MODE-GROUP-IN-ATOMIC-SWC-INSTANCE-REF",
+                        "type": RModeGroupInAtomicSwcInstanceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

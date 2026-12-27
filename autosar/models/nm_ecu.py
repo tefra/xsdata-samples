@@ -373,71 +373,63 @@ class NmEcu:
 
     @dataclass(kw_only=True)
     class BusDependentNmEcus:
-        can_nm_ecu: list[CanNmEcu] = field(
+        choice: list[CanNmEcu | FlexrayNmEcu | J1939NmEcu | UdpNmEcu] = field(
             default_factory=list,
             metadata={
-                "name": "CAN-NM-ECU",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        flexray_nm_ecu: list[FlexrayNmEcu] = field(
-            default_factory=list,
-            metadata={
-                "name": "FLEXRAY-NM-ECU",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        j_1939_nm_ecu: list[J1939NmEcu] = field(
-            default_factory=list,
-            metadata={
-                "name": "J-1939-NM-ECU",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        udp_nm_ecu: list[UdpNmEcu] = field(
-            default_factory=list,
-            metadata={
-                "name": "UDP-NM-ECU",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CAN-NM-ECU",
+                        "type": CanNmEcu,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FLEXRAY-NM-ECU",
+                        "type": FlexrayNmEcu,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "J-1939-NM-ECU",
+                        "type": J1939NmEcu,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "UDP-NM-ECU",
+                        "type": UdpNmEcu,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class BusSpecificNmEcu:
-        can_nm_ecu: CanNmEcu | None = field(
+        choice: CanNmEcu | FlexrayNmEcu | J1939NmEcu | UdpNmEcu | None = field(
             default=None,
             metadata={
-                "name": "CAN-NM-ECU",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        flexray_nm_ecu: FlexrayNmEcu | None = field(
-            default=None,
-            metadata={
-                "name": "FLEXRAY-NM-ECU",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        j_1939_nm_ecu: J1939NmEcu | None = field(
-            default=None,
-            metadata={
-                "name": "J-1939-NM-ECU",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        udp_nm_ecu: UdpNmEcu | None = field(
-            default=None,
-            metadata={
-                "name": "UDP-NM-ECU",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CAN-NM-ECU",
+                        "type": CanNmEcu,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FLEXRAY-NM-ECU",
+                        "type": FlexrayNmEcu,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "J-1939-NM-ECU",
+                        "type": J1939NmEcu,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "UDP-NM-ECU",
+                        "type": UdpNmEcu,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

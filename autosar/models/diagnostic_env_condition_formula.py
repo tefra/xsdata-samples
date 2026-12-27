@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .diagnostic_env_data_condition import DiagnosticEnvDataCondition
 from .diagnostic_env_data_element_condition import (
@@ -93,53 +94,42 @@ class DiagnosticEnvConditionFormula:
 
     @dataclass(kw_only=True)
     class Parts:
-        diagnostic_env_condition_formula: list[
+        choice: list[
             DiagnosticEnvConditionFormula
+            | DiagnosticEnvDataCondition
+            | DiagnosticEnvDataElementCondition
+            | DiagnosticEnvModeCondition
+            | DiagnosticEnvSovdDataCondition
         ] = field(
             default_factory=list,
             metadata={
-                "name": "DIAGNOSTIC-ENV-CONDITION-FORMULA",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_env_data_condition: list[DiagnosticEnvDataCondition] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "DIAGNOSTIC-ENV-DATA-CONDITION",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        diagnostic_env_data_element_condition: list[
-            DiagnosticEnvDataElementCondition
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-ENV-DATA-ELEMENT-CONDITION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_env_mode_condition: list[DiagnosticEnvModeCondition] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "DIAGNOSTIC-ENV-MODE-CONDITION",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        diagnostic_env_sovd_data_condition: list[
-            DiagnosticEnvSovdDataCondition
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-ENV-SOVD-DATA-CONDITION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DIAGNOSTIC-ENV-CONDITION-FORMULA",
+                        "type": ForwardRef("DiagnosticEnvConditionFormula"),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-ENV-DATA-CONDITION",
+                        "type": DiagnosticEnvDataCondition,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-ENV-DATA-ELEMENT-CONDITION",
+                        "type": DiagnosticEnvDataElementCondition,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-ENV-MODE-CONDITION",
+                        "type": DiagnosticEnvModeCondition,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-ENV-SOVD-DATA-CONDITION",
+                        "type": DiagnosticEnvSovdDataCondition,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

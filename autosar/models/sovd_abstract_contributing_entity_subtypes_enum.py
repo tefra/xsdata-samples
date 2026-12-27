@@ -1,0 +1,13 @@
+from __future__ import annotations
+
+from enum import StrEnum
+
+__NAMESPACE__ = "http://autosar.org/schema/r4.0"
+
+
+class SovdAbstractContributingEntitySubtypesEnum(StrEnum):
+    SOVD_ABSTRACT_COMPONENT_DESIGN = "SOVD-ABSTRACT-COMPONENT-DESIGN"
+    SOVD_ABSTRACT_CONTRIBUTING_ENTITY = "SOVD-ABSTRACT-CONTRIBUTING-ENTITY"
+    SOVD_APP_DESIGN = "SOVD-APP-DESIGN"
+    SOVD_COMPONENT_DESIGN = "SOVD-COMPONENT-DESIGN"
+    SOVD_SUB_COMPONENT_DESIGN = "SOVD-SUB-COMPONENT-DESIGN"

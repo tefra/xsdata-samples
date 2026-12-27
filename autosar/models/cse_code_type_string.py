@@ -11,7 +11,7 @@ class CseCodeTypeString:
     This primitive represents an ASAM CSE (Codes for Scaling Units) based
     on the definition in the ASAM-MCD-2MC-ASAP2 specification.
 
-    The particular semantics is specified in [TPS_GST_00354].
+    The particular semantics is specified in TPS_GST_00354.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

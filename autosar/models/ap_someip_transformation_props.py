@@ -59,6 +59,10 @@ class ApSomeipTransformationProps:
         shall be specified in Bits.
     :ivar byte_order: Specifies the byte order of data in the serialized
         data stream.
+    :ivar fixed_string_size: Specifies the length of a fixed size string
+        in bytes in the serialized data stream. The length includes the
+        BOM, optional length field, payload and null-termination
+        characters.
     :ivar implements_legacy_string_serialization: This attribute
         indicates that Strings in the SOME/IP message shall NOT be
         serialized according to the SOME/IP specification for Strings.
@@ -209,6 +213,14 @@ class ApSomeipTransformationProps:
         default=None,
         metadata={
             "name": "BYTE-ORDER",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    fixed_string_size: PositiveInteger | None = field(
+        default=None,
+        metadata={
+            "name": "FIXED-STRING-SIZE",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

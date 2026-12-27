@@ -27,8 +27,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class TdEventVfbPortGroup:
     """
-    A [ARMetaClass{TimingDescriptionEvent}] occuring on a heterogeneous
-    group of [ARMetaClass{TDEventVfbPort}].
+    A TimingDescriptionEvent occuring on a heterogeneous group of
+    TDEventVfbPort.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -61,11 +61,11 @@ class TdEventVfbPortGroup:
     :ivar clock_reference_ref: Optional reference to a clock that holds
         the time base for an TD event.
     :ivar occurrence_expression: The occurrence expression for this
-        event.
+        TimingDescriptionEvent
     :ivar component_iref: The context for the scope of this timing
         event.
-    :ivar td_event_vfb_port_refs: Group of [ARMetaClass{PortPrototype}]s
-        on which the timing events shall apply
+    :ivar td_event_vfb_port_refs: Group of PortPrototypes on which the
+        timing events shall apply
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

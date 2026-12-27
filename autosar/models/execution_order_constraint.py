@@ -34,27 +34,27 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class ExecutionOrderConstraint:
     """
     This constraint is used to restrict the order of execution for a set of
-    [ARMetaClass{ExecutableEntity}]s.
+    ExecutableEntitys.
 
-    The ExecutionOrderConstraint can be used in any timing view. The
+    The ExecutionOrderConstraint can be used in ANY timing view. The
     various scopes for ExecutionOrderConstraint are described below.
     Generally, each ExecutionOrderConstraint has a scope of software
-    components and can reference all [ARMetaClass{ExecutableEntity}]s
-    available in the corresponding internal behavior (RunnableEntity and
-    BswModuleEntity) either directly or by the events activating
-    respectively starting them (RteEvent and BswEvent). On VFB level an
-    ExecutionOrderConstraint can be specified for RunnableEntities part of
-    the composition hierarchy referenced by the VfbTiming. On SW-C level an
-    ExecutionOrderConstraint can be specified for RunnableEntities part of
-    the InternalBehavior referenced by the SwcTiming. On System level an
-    ExecutionOrderConstraint can be specified for RunnableEntities part of
+    components and can reference all ExecutableEntitys available in the
+    corresponding internal behavior (RunnableEntity and BswModuleEntity)
+    either directly or by the events activating respectively starting them:
+    RTEEvent and BswEvent. * On VFB level an ExecutionOrderConstraint can
+    be specified for RunnableEntitys - part of the composition hierarchy
+    referenced by the VfbTiming. * On SW-C level an
+    ExecutionOrderConstraint can be specified for RunnableEntitys - part of
+    the InternalBehavior referenced by the SwcTiming. * On System level an
+    ExecutionOrderConstraint can be specified for RunnableEntitys - part of
     the composition hierarchy of the system referenced by the SystemTiming.
-    On BSW Module level, an ExectionOrderConstraint can be specified for
-    BswModuleEntities part of an BswInternalBehavior referenced by the
-    BswModuleTiming. On ECU level an ExecutionOrderConstraint can be
-    specified for all [ARMetaClass{ExecutableEntity}]s and Events available
-    via the EcucValueCollection, covering ECU Extract and BSW Module
-    Configuration, referenced by the EcuTiming.
+    * On BSW module level, an ExecutionOrderConstraint can be specified for
+    BswModuleEntitys part of an BswInternalBehavior referenced by the
+    BswModuleTiming. * On ECU level an ExecutionOrderConstraint can be
+    specified for all ExecutableEntitys and Events available via the
+    EcucValueCollection, covering ECU Extract and BSW Module Configuration,
+    referenced by the EcuTiming.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -372,29 +372,28 @@ class ExecutionOrderConstraint:
 
     @dataclass(kw_only=True)
     class OrderedElements:
-        eoc_event_ref: list[EocEventRef] = field(
+        eoc_event_ref_or_eoc_executable_entity_ref_or_eoc_executable_entity_ref_group: list[
+            EocEventRef | EocExecutableEntityRef | EocExecutableEntityRefGroup
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "EOC-EVENT-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "EOC-EVENT-REF",
+                        "type": EocEventRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "EOC-EXECUTABLE-ENTITY-REF",
+                        "type": EocExecutableEntityRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "EOC-EXECUTABLE-ENTITY-REF-GROUP",
+                        "type": EocExecutableEntityRefGroup,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
-        )
-        eoc_executable_entity_ref: list[EocExecutableEntityRef] = field(
-            default_factory=list,
-            metadata={
-                "name": "EOC-EXECUTABLE-ENTITY-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        eoc_executable_entity_ref_group: list[EocExecutableEntityRefGroup] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "EOC-EXECUTABLE-ENTITY-REF-GROUP",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
         )

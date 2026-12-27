@@ -38,8 +38,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class TdEventModeDeclaration:
     """
-    A [ARMetaClass{TimingDescriptionEvent}] triggered by a mode switch in a
-    [ARMetaClass{ModeSwitchInterface}] on VFB level.
+    A TimingDescriptionEvent triggered by the initiation/propagation of a
+    mode switch in a ModeSwitchInterface on VFB level.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -72,7 +72,7 @@ class TdEventModeDeclaration:
     :ivar clock_reference_ref: Optional reference to a clock that holds
         the time base for an TD event.
     :ivar occurrence_expression: The occurrence expression for this
-        event.
+        TimingDescriptionEvent
     :ivar component_iref: The context for the scope of this timing
         event.
     :ivar is_external: This attribute is used to refer to external
@@ -80,8 +80,8 @@ class TdEventModeDeclaration:
         and actuators, at Virtual Functional Bus (VFB) level.
     :ivar port_prototype_blueprint_ref: port on which the TimingEvent
         shall apply (in the context of an AUTOSAR blueprint)
-    :ivar port_prototype_iref: [ARMetaClass{PortPrototype}] on which the
-        TimingEvent occurs
+    :ivar port_prototype_iref: PortPrototype on which the TimingEvent
+        occurs
     :ivar port_ref: port on which the TimingEvent shall apply
     :ivar entry_mode_declaration_ref: Optional parameter which refines
         the scope of the TDEventModeDeclaration. If the parameter is
@@ -94,8 +94,7 @@ class TdEventModeDeclaration:
         prototype instance shall exit from the referenced
         ModeDeclaration.
     :ivar mode_declaration_ref: The referenced
-        [ARMetaClass{ModeDeclarationGroupPrototype}] from
-        a{ModeSwitchInterface}].
+        ModeDeclarationGroupPrototype from a{ModeSwitchInterface}].
     :ivar td_event_mode_declaration_type: The specific type of this
         timing event.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -370,24 +369,26 @@ class TdEventModeDeclaration:
 
     @dataclass(kw_only=True)
     class PortPrototypeIref:
-        p_port_in_composition_instance_ref: (
-            PPortInCompositionInstanceRef | None
+        p_port_in_composition_instance_ref_or_r_port_in_composition_instance_ref: (
+            PPortInCompositionInstanceRef
+            | RPortInCompositionInstanceRef
+            | None
         ) = field(
             default=None,
             metadata={
-                "name": "P-PORT-IN-COMPOSITION-INSTANCE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        r_port_in_composition_instance_ref: (
-            RPortInCompositionInstanceRef | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "R-PORT-IN-COMPOSITION-INSTANCE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "P-PORT-IN-COMPOSITION-INSTANCE-REF",
+                        "type": PPortInCompositionInstanceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "R-PORT-IN-COMPOSITION-INSTANCE-REF",
+                        "type": RPortInCompositionInstanceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

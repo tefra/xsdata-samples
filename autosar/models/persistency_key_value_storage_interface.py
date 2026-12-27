@@ -44,9 +44,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class PersistencyKeyValueStorageInterface:
     """
-    This meta-class provides the ability to implement a
-    [ARMetaClass{PortInterface}] for supporting persistency use cases for
-    data.
+    This meta-class provides the ability to implement a PortInterface for
+    supporting persistency use cases for data.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -89,16 +88,14 @@ class PersistencyKeyValueStorageInterface:
         is marked as obsolete. Use the xml attribute namePattern instead
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
-    :ivar is_service: This flag is set if the
-        [ARTechTerm{PortInterface}] is to be used for communication
-        between an * [ARMetaClass{ApplicationSwComponentType}] or *
-        [ARMetaClass{ServiceProxySwComponentType}] or *
-        [ARMetaClass{SensorActuatorSwComponentType}] or *
-        [ARMetaClass{ComplexDeviceDriverSwComponentType}] *
-        [ARMetaClass{ServiceSwComponentType}] *
-        [ARMetaClass{EcuAbstractionSwComponentType}] and a
-        [ARMetaClass{ServiceSwComponentType}] (namely an AUTOSAR
-        Service) located on the same ECU. Otherwise the flag is not set.
+    :ivar is_service: This flag is set if the PortInterface is to be
+        used for communication between an * ApplicationSwComponentType
+        or * ServiceProxySwComponentType or *
+        SensorActuatorSwComponentType or *
+        ComplexDeviceDriverSwComponentType * ServiceSwComponentType *
+        EcuAbstractionSwComponentType and a ServiceSwComponentType
+        (namely an AUTOSAR Service) located on the same ECU. Otherwise
+        the flag is not set.
     :ivar namespaces: This represents the SymbolProps used for the
         definition of a hierarchical namespace applicable for the
         generation of code artifacts out of the definition of a
@@ -398,30 +395,31 @@ class PersistencyKeyValueStorageInterface:
 
     @dataclass(kw_only=True)
     class BlueprintPolicys:
-        blueprint_policy_list: list[BlueprintPolicyList] = field(
+        blueprint_policy_list_or_blueprint_policy_not_modifiable_or_blueprint_policy_single: list[
+            BlueprintPolicyList
+            | BlueprintPolicyNotModifiable
+            | BlueprintPolicySingle
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "BLUEPRINT-POLICY-LIST",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        blueprint_policy_not_modifiable: list[BlueprintPolicyNotModifiable] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        blueprint_policy_single: list[BlueprintPolicySingle] = field(
-            default_factory=list,
-            metadata={
-                "name": "BLUEPRINT-POLICY-SINGLE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BLUEPRINT-POLICY-LIST",
+                        "type": BlueprintPolicyList,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
+                        "type": BlueprintPolicyNotModifiable,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-SINGLE",
+                        "type": BlueprintPolicySingle,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -438,30 +436,31 @@ class PersistencyKeyValueStorageInterface:
 
     @dataclass(kw_only=True)
     class RedundancyHandlings:
-        persistency_redundancy_crc: list[PersistencyRedundancyCrc] = field(
-            default_factory=list,
-            metadata={
-                "name": "PERSISTENCY-REDUNDANCY-CRC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        persistency_redundancy_hash: list[PersistencyRedundancyHash] = field(
-            default_factory=list,
-            metadata={
-                "name": "PERSISTENCY-REDUNDANCY-HASH",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        persistency_redundancy_m_out_of_n: list[
-            PersistencyRedundancyMOutOfN
+        persistency_redundancy_crc_or_persistency_redundancy_hash_or_persistency_redundancy_m_out_of_n: list[
+            PersistencyRedundancyCrc
+            | PersistencyRedundancyHash
+            | PersistencyRedundancyMOutOfN
         ] = field(
             default_factory=list,
             metadata={
-                "name": "PERSISTENCY-REDUNDANCY-M-OUT-OF-N",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "PERSISTENCY-REDUNDANCY-CRC",
+                        "type": PersistencyRedundancyCrc,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PERSISTENCY-REDUNDANCY-HASH",
+                        "type": PersistencyRedundancyHash,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PERSISTENCY-REDUNDANCY-M-OUT-OF-N",
+                        "type": PersistencyRedundancyMOutOfN,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

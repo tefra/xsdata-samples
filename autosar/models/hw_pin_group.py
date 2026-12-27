@@ -296,14 +296,7 @@ class HwPinGroupContent:
     """
     This meta-class specifies a mixture of hwPins and hwPinGroups.
 
-    :ivar hw_pin: This aggregation represents a hardware pin in a
-        hardware pin group. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was 1.
-    :ivar hw_pin_group: This aggregation represents a nested hardware
-        pin group. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was 1.
+    :ivar hw_pin_or_hw_pin_group:
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -319,20 +312,22 @@ class HwPinGroupContent:
     class Meta:
         name = "HW-PIN-GROUP-CONTENT"
 
-    hw_pin: list[HwPin] = field(
+    hw_pin_or_hw_pin_group: list[HwPin | HwPinGroup] = field(
         default_factory=list,
         metadata={
-            "name": "HW-PIN",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    hw_pin_group: list[HwPinGroup] = field(
-        default_factory=list,
-        metadata={
-            "name": "HW-PIN-GROUP",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "HW-PIN",
+                    "type": HwPin,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "HW-PIN-GROUP",
+                    "type": HwPinGroup,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     s: str | None = field(

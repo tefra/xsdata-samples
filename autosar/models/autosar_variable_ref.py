@@ -26,15 +26,13 @@ class AutosarVariableRef:
     InterRunnableVariable, inputValue for curve) autosarVariable: * a
     variable provided via Port which is used as whole (e.g.
     dataAccessPoints) * an element inside of a composite local variable
-    typed by [ARMetaClass{ApplicationDataType}] (e.g. inputValue for a
-    curve) * an element inside of a composite variable provided via
-    [ARMetaClass{PortPrototype}] and typed by
-    [ARMetaClass{ApplicationDataType}] (e.g. inputValue for a curve)
+    typed by ApplicationDataType (e.g. inputValue for a curve) * an element
+    inside of a composite variable provided via PortPrototype and typed by
+    ApplicationDataType (e.g. inputValue for a curve)
     autosarVariableInImplDatatype: * an element inside of a composite local
-    variable typed by [ARMetaClass{ImplementationDataType}] (e.g. nvramData
-    mapping) * an element inside of a composite variable provided via Port
-    and typed by [ARMetaClass{ImplementationDataType}] (e.g. inputValue for
-    a curve).
+    variable typed by ImplementationDataType (e.g. nvramData mapping) * an
+    element inside of a composite variable provided via Port and typed by
+    ImplementationDataType (e.g. inputValue for a curve).
 
     :ivar autosar_variable_in_impl_datatype: This is used if the target
         variable is inside of variableDataPrototype typed by an

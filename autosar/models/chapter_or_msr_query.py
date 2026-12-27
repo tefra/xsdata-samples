@@ -16,11 +16,7 @@ class ChapterOrMsrQuery:
     This meta-class represents the ability to denote a particular chapter
     or a query returning a chapter.
 
-    :ivar chapter: This establishes a subschapter. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar msr_query_chapter: This represents automatically contributed
-        chapters provided by an msrquery.
+    :ivar chapter_or_msr_query_chapter:
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -36,20 +32,22 @@ class ChapterOrMsrQuery:
     class Meta:
         name = "CHAPTER-OR-MSR-QUERY"
 
-    chapter: list[Chapter] = field(
+    chapter_or_msr_query_chapter: list[Chapter | MsrQueryChapter] = field(
         default_factory=list,
         metadata={
-            "name": "CHAPTER",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    msr_query_chapter: list[MsrQueryChapter] = field(
-        default_factory=list,
-        metadata={
-            "name": "MSR-QUERY-CHAPTER",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "CHAPTER",
+                    "type": Chapter,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "MSR-QUERY-CHAPTER",
+                    "type": MsrQueryChapter,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     s: str | None = field(

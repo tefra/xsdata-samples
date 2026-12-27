@@ -225,33 +225,30 @@ class DiagnosticSovdContent:
 
     @dataclass(kw_only=True)
     class Elements:
-        diagnostic_sovd_array_content_element: list[
+        diagnostic_sovd_array_content_element_or_diagnostic_sovd_primitive_content_element_or_diagnostic_sovd_record_content_element: list[
             DiagnosticSovdArrayContentElement
+            | DiagnosticSovdPrimitiveContentElement
+            | DiagnosticSovdRecordContentElement
         ] = field(
             default_factory=list,
             metadata={
-                "name": "DIAGNOSTIC-SOVD-ARRAY-CONTENT-ELEMENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_sovd_primitive_content_element: list[
-            DiagnosticSovdPrimitiveContentElement
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-SOVD-PRIMITIVE-CONTENT-ELEMENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_sovd_record_content_element: list[
-            DiagnosticSovdRecordContentElement
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-SOVD-RECORD-CONTENT-ELEMENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DIAGNOSTIC-SOVD-ARRAY-CONTENT-ELEMENT",
+                        "type": DiagnosticSovdArrayContentElement,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-SOVD-PRIMITIVE-CONTENT-ELEMENT",
+                        "type": DiagnosticSovdPrimitiveContentElement,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-SOVD-RECORD-CONTENT-ELEMENT",
+                        "type": DiagnosticSovdRecordContentElement,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

@@ -38,66 +38,9 @@ class ChapterModel:
     chapters. A chapter has content on three levels: 1. chapter content 2.
     topics 3. subchapters.
 
-    :ivar msr_query_p_1: This represents automatically contributed
-        contents provided by an msrquery.
-    :ivar msr_query_p_2: This represents automatically contributed
-        contents provided by an msrquery in the context of
-        DocumentationBlock.
-    :ivar p: This is one particular paragraph. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was 1.
-    :ivar verbatim: This represents one particular verbatim text. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar list_value: This represents numbered or unnumbered list. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar def_list: This represents a definition list in the
-        documentation block. The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was 1.
-    :ivar labeled_list: This represents a labeled list. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar formula: This is a formula in the definition block. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar figure: This represents a figure in the documentation block.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        1.
-    :ivar note: This represents a note in the text flow. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar trace: This represents traceable text in the documentation
-        block. This allows to specify requirements/constraints in any
-        documentation block. The kind of the trace is specified in the
-        category. The upper multiplicity of this role has been increased
-        to * due to resolving an atpVariation stereotype. The previous
-        value was 1.
-    :ivar structured_req: This aggregation supports structured
-        requirements embedded in a documentation block. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar table: This represents a table within a topic. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar traceable_table: This represents a traceable table within a
-        topic.
-    :ivar prms: This is a parameter table within a chapter.
-    :ivar topic_1: This is used to create particular topics within a
-        chapter. A topic is similar to a subchapter, but cannot be
-        nested and will not appear in the table of contents of the
-        document. The upper multiplicity of this role has been increased
-        to * due to resolving an atpVariation stereotype. The previous
-        value was 1.
-    :ivar msr_query_topic_1: This represents automatically contributed
-        topics provided by an msrquery.
-    :ivar chapter: This establishes a subschapter. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar msr_query_chapter: This represents automatically contributed
-        chapters provided by an msrquery.
+    :ivar choice:
+    :ivar topic_1_or_msr_query_topic_1:
+    :ivar chapter_or_msr_query_chapter:
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -113,156 +56,139 @@ class ChapterModel:
     class Meta:
         name = "CHAPTER-MODEL"
 
-    msr_query_p_1: list[MsrQueryP1] = field(
+    choice: list[
+        MsrQueryP1
+        | MsrQueryP2
+        | MultiLanguageParagraph
+        | MultiLanguageVerbatim
+        | List
+        | DefList
+        | LabeledList
+        | MlFormula
+        | MlFigure
+        | Note
+        | TraceableText
+        | StructuredReq
+        | Table
+        | TraceableTable
+        | Prms
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "MSR-QUERY-P-1",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "MSR-QUERY-P-1",
+                    "type": MsrQueryP1,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "MSR-QUERY-P-2",
+                    "type": MsrQueryP2,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "P",
+                    "type": MultiLanguageParagraph,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "VERBATIM",
+                    "type": MultiLanguageVerbatim,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "LIST",
+                    "type": List,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "DEF-LIST",
+                    "type": DefList,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "LABELED-LIST",
+                    "type": LabeledList,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "FORMULA",
+                    "type": MlFormula,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "FIGURE",
+                    "type": MlFigure,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "NOTE",
+                    "type": Note,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "TRACE",
+                    "type": TraceableText,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "STRUCTURED-REQ",
+                    "type": StructuredReq,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "TABLE",
+                    "type": Table,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "TRACEABLE-TABLE",
+                    "type": TraceableTable,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "PRMS",
+                    "type": Prms,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
-    msr_query_p_2: list[MsrQueryP2] = field(
+    topic_1_or_msr_query_topic_1: list[Topic1 | MsrQueryTopic1] = field(
         default_factory=list,
         metadata={
-            "name": "MSR-QUERY-P-2",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "TOPIC-1",
+                    "type": Topic1,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "MSR-QUERY-TOPIC-1",
+                    "type": MsrQueryTopic1,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
-    p: list[MultiLanguageParagraph] = field(
+    chapter_or_msr_query_chapter: list[Chapter | MsrQueryChapter] = field(
         default_factory=list,
         metadata={
-            "name": "P",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    verbatim: list[MultiLanguageVerbatim] = field(
-        default_factory=list,
-        metadata={
-            "name": "VERBATIM",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    list_value: list[List] = field(
-        default_factory=list,
-        metadata={
-            "name": "LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    def_list: list[DefList] = field(
-        default_factory=list,
-        metadata={
-            "name": "DEF-LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    labeled_list: list[LabeledList] = field(
-        default_factory=list,
-        metadata={
-            "name": "LABELED-LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    formula: list[MlFormula] = field(
-        default_factory=list,
-        metadata={
-            "name": "FORMULA",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    figure: list[MlFigure] = field(
-        default_factory=list,
-        metadata={
-            "name": "FIGURE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    note: list[Note] = field(
-        default_factory=list,
-        metadata={
-            "name": "NOTE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    trace: list[TraceableText] = field(
-        default_factory=list,
-        metadata={
-            "name": "TRACE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    structured_req: list[StructuredReq] = field(
-        default_factory=list,
-        metadata={
-            "name": "STRUCTURED-REQ",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    table: list[Table] = field(
-        default_factory=list,
-        metadata={
-            "name": "TABLE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    traceable_table: list[TraceableTable] = field(
-        default_factory=list,
-        metadata={
-            "name": "TRACEABLE-TABLE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    prms: list[Prms] = field(
-        default_factory=list,
-        metadata={
-            "name": "PRMS",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    topic_1: list[Topic1] = field(
-        default_factory=list,
-        metadata={
-            "name": "TOPIC-1",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    msr_query_topic_1: list[MsrQueryTopic1] = field(
-        default_factory=list,
-        metadata={
-            "name": "MSR-QUERY-TOPIC-1",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    chapter: list[Chapter] = field(
-        default_factory=list,
-        metadata={
-            "name": "CHAPTER",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    msr_query_chapter: list[MsrQueryChapter] = field(
-        default_factory=list,
-        metadata={
-            "name": "MSR-QUERY-CHAPTER",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "CHAPTER",
+                    "type": Chapter,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "MSR-QUERY-CHAPTER",
+                    "type": MsrQueryChapter,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     s: str | None = field(

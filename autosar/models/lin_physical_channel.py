@@ -308,36 +308,37 @@ class LinPhysicalChannel:
 
     @dataclass(kw_only=True)
     class FrameTriggerings:
-        can_frame_triggering: list[CanFrameTriggering] = field(
+        choice: list[
+            CanFrameTriggering
+            | EthernetFrameTriggering
+            | FlexrayFrameTriggering
+            | LinFrameTriggering
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "CAN-FRAME-TRIGGERING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ethernet_frame_triggering: list[EthernetFrameTriggering] = field(
-            default_factory=list,
-            metadata={
-                "name": "ETHERNET-FRAME-TRIGGERING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        flexray_frame_triggering: list[FlexrayFrameTriggering] = field(
-            default_factory=list,
-            metadata={
-                "name": "FLEXRAY-FRAME-TRIGGERING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        lin_frame_triggering: list[LinFrameTriggering] = field(
-            default_factory=list,
-            metadata={
-                "name": "LIN-FRAME-TRIGGERING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CAN-FRAME-TRIGGERING",
+                        "type": CanFrameTriggering,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ETHERNET-FRAME-TRIGGERING",
+                        "type": EthernetFrameTriggering,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FLEXRAY-FRAME-TRIGGERING",
+                        "type": FlexrayFrameTriggering,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "LIN-FRAME-TRIGGERING",
+                        "type": LinFrameTriggering,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

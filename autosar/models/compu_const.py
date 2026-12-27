@@ -15,14 +15,7 @@ class CompuConst:
     This meta-class represents the fact that the value of a computation
     method scale is constant.
 
-    :ivar vf: Value calculated via a system constant. This element is
-        included in every case where parameters should be generated from
-        numerical values during compile time (not runtime!). Thus for
-        example, the influence of the cylinder number on conversion
-        formulae can be introduced in a repeatable manner.
-    :ivar v: This represents the numerical value.
-    :ivar vt: This represents a textual constant in the computation
-        method.
+    :ivar vf_or_v_or_vt:
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -38,28 +31,29 @@ class CompuConst:
     class Meta:
         name = "COMPU-CONST"
 
-    vf: NumericalValueVariationPoint | None = field(
+    vf_or_v_or_vt: (
+        NumericalValueVariationPoint | NumericalValue | VerbatimString | None
+    ) = field(
         default=None,
         metadata={
-            "name": "VF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    v: NumericalValue | None = field(
-        default=None,
-        metadata={
-            "name": "V",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    vt: VerbatimString | None = field(
-        default=None,
-        metadata={
-            "name": "VT",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "VF",
+                    "type": NumericalValueVariationPoint,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "V",
+                    "type": NumericalValue,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "VT",
+                    "type": VerbatimString,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     s: str | None = field(

@@ -90,10 +90,10 @@ class UdpNmCluster:
         cluster which it belongs to. The network is expected to call
         Nm_SynchronizationPoint() at regular intervals.
     :ivar pnc_cluster_vector_length: Optionally defines the length of
-        the PNC Vector per CommunicationCluster (and VLAN in case of
-        UdpNm). If not defined then System.pncVectorLength applies.
-        Should only make the PNC Vector shorter (or same length as
-        defined in System.pncVectorLength).
+        the PNC Request Bit Vector per CommunicationCluster (and VLAN in
+        case of UdpNm). If not defined then System.pncVectorLength
+        applies. Should only make the PNC Request Bit Vector shorter (or
+        same length as defined in System.pncVectorLength).
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for: NmConfig.nmCluster
     :ivar network_configuration: Configuration of a UDP port and UDP
@@ -139,11 +139,11 @@ class UdpNmCluster:
         seconds. Defines the time how long the NM shall stay in the
         Repeat Message State.
     :ivar nm_user_data_length: Defines the length in bytes of the user
-        data contained in the Nm message. User data excludes the PNC bit
-        vector.
+        data contained in the Nm message. User data excludes the PNC
+        Request Bit Vector.
     :ivar nm_user_data_offset: Specifies the offset (in bytes) of the
         user data information in the NM message. User data excludes the
-        PNC bit vector.
+        PNC Request Bit Vector.
     :ivar nm_wait_bus_sleep_time: Timeout for bus calm down phase in
         seconds. It denotes the time how long the CanNm shall stay in
         the Prepare Bus-Sleep Mode before transition into Bus-Sleep Mode
@@ -527,37 +527,35 @@ class UdpNmCluster:
 
     @dataclass(kw_only=True)
     class NmNodes:
-        can_nm_node: list[CanNmNode] = field(
-            default_factory=list,
-            metadata={
-                "name": "CAN-NM-NODE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        flexray_nm_node: list[FlexrayNmNode] = field(
-            default_factory=list,
-            metadata={
-                "name": "FLEXRAY-NM-NODE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        j_1939_nm_node: list[J1939NmNode] = field(
-            default_factory=list,
-            metadata={
-                "name": "J-1939-NM-NODE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        udp_nm_node: list[UdpNmNode] = field(
-            default_factory=list,
-            metadata={
-                "name": "UDP-NM-NODE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
+        choice: list[CanNmNode | FlexrayNmNode | J1939NmNode | UdpNmNode] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "type": "Elements",
+                    "choices": (
+                        {
+                            "name": "CAN-NM-NODE",
+                            "type": CanNmNode,
+                            "namespace": "http://autosar.org/schema/r4.0",
+                        },
+                        {
+                            "name": "FLEXRAY-NM-NODE",
+                            "type": FlexrayNmNode,
+                            "namespace": "http://autosar.org/schema/r4.0",
+                        },
+                        {
+                            "name": "J-1939-NM-NODE",
+                            "type": J1939NmNode,
+                            "namespace": "http://autosar.org/schema/r4.0",
+                        },
+                        {
+                            "name": "UDP-NM-NODE",
+                            "type": UdpNmNode,
+                            "namespace": "http://autosar.org/schema/r4.0",
+                        },
+                    ),
+                },
+            )
         )
 
     @dataclass(kw_only=True)

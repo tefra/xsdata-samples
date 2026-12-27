@@ -16,14 +16,13 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DataTypeMap:
     """
-    This class represents the relationship between
-    [ARMetaClass{ApplicationDataType}] and its implementing
-    [ARMetaClass{AbstractImplementationDataType}].
+    This class represents the relationship between ApplicationDataType and
+    its implementing AbstractImplementationDataType.
 
     :ivar application_data_type_ref: This is the corresponding
-        [ARMetaClass{ApplicationDataType}]
+        ApplicationDataType
     :ivar implementation_data_type_ref: This is the corresponding
-        [ARMetaClass{AbstractImplementationDataType}].
+        AbstractImplementationDataType.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

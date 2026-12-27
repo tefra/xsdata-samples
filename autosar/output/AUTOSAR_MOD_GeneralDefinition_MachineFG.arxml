@@ -11,10 +11,10 @@
       <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
       <ns0:AR-PACKAGES>
         <ns0:AR-PACKAGE>
-          <ns0:SHORT-NAME>GenDef</ns0:SHORT-NAME>
+          <ns0:SHORT-NAME>MachineFunctionGroupStates</ns0:SHORT-NAME>
           <ns0:AR-PACKAGES>
             <ns0:AR-PACKAGE>
-              <ns0:SHORT-NAME>MachineFunctionGroupStates</ns0:SHORT-NAME>
+              <ns0:SHORT-NAME>ModeDeclarationGroups</ns0:SHORT-NAME>
               <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
               <ns0:ELEMENTS>
                 <ns0:MODE-DECLARATION-GROUP>

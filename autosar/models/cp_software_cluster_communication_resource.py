@@ -276,21 +276,23 @@ class CpSoftwareClusterCommunicationResource:
 
     @dataclass(kw_only=True)
     class CommunicationResourceProps:
-        client_server_operation_com_props: (
-            ClientServerOperationComProps | None
+        client_server_operation_com_props_or_data_com_props: (
+            ClientServerOperationComProps | DataComProps | None
         ) = field(
             default=None,
             metadata={
-                "name": "CLIENT-SERVER-OPERATION-COM-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        data_com_props: DataComProps | None = field(
-            default=None,
-            metadata={
-                "name": "DATA-COM-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CLIENT-SERVER-OPERATION-COM-PROPS",
+                        "type": ClientServerOperationComProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DATA-COM-PROPS",
+                        "type": DataComProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

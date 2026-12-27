@@ -80,13 +80,12 @@ class BswInterruptEntity:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar activation_reasons: If the [ARMetaClass{ExecutableEntity}]
-        provides at least one [ARTechTerm{activationReason}] element the
-        RTE resp. BSW Scheduler shall provide means to read the
-        activation vector of this executable entity execution. If no
-        [ARTechTerm{activationReason}] element is provided the feature
-        of being able to determine the activating RTEEvent is disabled
-        for this [ARMetaClass{ExecutableEntity}].
+    :ivar activation_reasons: If the ExecutableEntity provides at least
+        one activationReason element the RTE resp. BSW Scheduler shall
+        provide means to read the activation vector of this executable
+        entity execution. If no activationReason element is provided the
+        feature of being able to determine the activating RTEEvent is
+        disabled for this ExecutableEntity.
     :ivar can_enters: This means that the executable entity can
         enter/leave the referenced exclusive area through explicit API
         calls. This property was modified due to atpVariation
@@ -628,42 +627,37 @@ class BswInterruptEntity:
 
     @dataclass(kw_only=True)
     class CallPoints:
-        bsw_asynchronous_server_call_point: list[
+        choice: list[
             BswAsynchronousServerCallPoint
+            | BswAsynchronousServerCallResultPoint
+            | BswDirectCallPoint
+            | BswSynchronousServerCallPoint
         ] = field(
             default_factory=list,
             metadata={
-                "name": "BSW-ASYNCHRONOUS-SERVER-CALL-POINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_asynchronous_server_call_result_point: list[
-            BswAsynchronousServerCallResultPoint
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-ASYNCHRONOUS-SERVER-CALL-RESULT-POINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_direct_call_point: list[BswDirectCallPoint] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-DIRECT-CALL-POINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_synchronous_server_call_point: list[
-            BswSynchronousServerCallPoint
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-SYNCHRONOUS-SERVER-CALL-POINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BSW-ASYNCHRONOUS-SERVER-CALL-POINT",
+                        "type": BswAsynchronousServerCallPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-ASYNCHRONOUS-SERVER-CALL-RESULT-POINT",
+                        "type": BswAsynchronousServerCallResultPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-DIRECT-CALL-POINT",
+                        "type": BswDirectCallPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-SYNCHRONOUS-SERVER-CALL-POINT",
+                        "type": BswSynchronousServerCallPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

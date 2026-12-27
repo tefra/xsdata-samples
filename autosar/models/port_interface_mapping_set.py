@@ -31,7 +31,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class PortInterfaceMappingSet:
     """
-    Specifies a set of (one or more) [ARMetaClass{PortInterfaceMapping}]s.
+    Specifies a set of (one or more) PortInterfaceMappings.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -74,12 +74,10 @@ class PortInterfaceMappingSet:
         is marked as obsolete. Use the xml attribute namePattern instead
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
-    :ivar port_interface_mappings: Specifies one
-        [ARTechTerm{PortInterfaceMapping}] to support the connection of
-        [ARMetaClass{PortPrototype}]s typed by two different
-        [ARMetaClass{PortInterface}]s with [ARMetaClass{PortInterface}]
-        elements having unequal names and/or unequal semantic
-        (resolution or range).
+    :ivar port_interface_mappings: Specifies one PortInterfaceMapping to
+        support the connection of PortPrototypes typed by two different
+        PortInterfaces with PortInterface elements having unequal names
+        and/or unequal semantic (resolution or range).
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -258,76 +256,72 @@ class PortInterfaceMappingSet:
 
     @dataclass(kw_only=True)
     class BlueprintPolicys:
-        blueprint_policy_list: list[BlueprintPolicyList] = field(
+        blueprint_policy_list_or_blueprint_policy_not_modifiable_or_blueprint_policy_single: list[
+            BlueprintPolicyList
+            | BlueprintPolicyNotModifiable
+            | BlueprintPolicySingle
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "BLUEPRINT-POLICY-LIST",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        blueprint_policy_not_modifiable: list[BlueprintPolicyNotModifiable] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        blueprint_policy_single: list[BlueprintPolicySingle] = field(
-            default_factory=list,
-            metadata={
-                "name": "BLUEPRINT-POLICY-SINGLE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BLUEPRINT-POLICY-LIST",
+                        "type": BlueprintPolicyList,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
+                        "type": BlueprintPolicyNotModifiable,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-SINGLE",
+                        "type": BlueprintPolicySingle,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class PortInterfaceMappings:
-        client_server_interface_mapping: list[ClientServerInterfaceMapping] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "CLIENT-SERVER-INTERFACE-MAPPING",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        mode_interface_mapping: list[ModeInterfaceMapping] = field(
-            default_factory=list,
-            metadata={
-                "name": "MODE-INTERFACE-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        service_interface_mapping: list[ServiceInterfaceMapping] = field(
-            default_factory=list,
-            metadata={
-                "name": "SERVICE-INTERFACE-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        trigger_interface_mapping: list[TriggerInterfaceMapping] = field(
-            default_factory=list,
-            metadata={
-                "name": "TRIGGER-INTERFACE-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        variable_and_parameter_interface_mapping: list[
-            VariableAndParameterInterfaceMapping
+        choice: list[
+            ClientServerInterfaceMapping
+            | ModeInterfaceMapping
+            | ServiceInterfaceMapping
+            | TriggerInterfaceMapping
+            | VariableAndParameterInterfaceMapping
         ] = field(
             default_factory=list,
             metadata={
-                "name": "VARIABLE-AND-PARAMETER-INTERFACE-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CLIENT-SERVER-INTERFACE-MAPPING",
+                        "type": ClientServerInterfaceMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "MODE-INTERFACE-MAPPING",
+                        "type": ModeInterfaceMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SERVICE-INTERFACE-MAPPING",
+                        "type": ServiceInterfaceMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TRIGGER-INTERFACE-MAPPING",
+                        "type": TriggerInterfaceMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "VARIABLE-AND-PARAMETER-INTERFACE-MAPPING",
+                        "type": VariableAndParameterInterfaceMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

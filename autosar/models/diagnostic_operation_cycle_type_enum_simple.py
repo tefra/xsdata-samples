@@ -11,6 +11,8 @@ class DiagnosticOperationCycleTypeEnumSimple(StrEnum):
     :cvar OBD_DRIVING_CYCLE: OBD Driving cycle
     :cvar OTHER: further operation cycle
     :cvar POWER: Power ON / OFF cycle
+    :cvar PROPULSION_SYSTEM_ACTIVE: Zero Emission Vehicle Propulsion
+        System Active operation cycle
     :cvar TIME: Time based operation cycle
     :cvar WARMUP: OBD Warm up cycle
     """
@@ -19,5 +21,6 @@ class DiagnosticOperationCycleTypeEnumSimple(StrEnum):
     OBD_DRIVING_CYCLE = "OBD-DRIVING-CYCLE"
     OTHER = "OTHER"
     POWER = "POWER"
+    PROPULSION_SYSTEM_ACTIVE = "PROPULSION-SYSTEM-ACTIVE"
     TIME = "TIME"
     WARMUP = "WARMUP"

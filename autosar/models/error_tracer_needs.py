@@ -200,27 +200,28 @@ class ErrorTracerNeeds:
 
     @dataclass(kw_only=True)
     class TracedFailures:
-        development_error: list[DevelopmentError] = field(
+        development_error_or_runtime_error_or_transient_fault: list[
+            DevelopmentError | RuntimeError | TransientFault
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "DEVELOPMENT-ERROR",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        runtime_error: list[RuntimeError] = field(
-            default_factory=list,
-            metadata={
-                "name": "RUNTIME-ERROR",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        transient_fault: list[TransientFault] = field(
-            default_factory=list,
-            metadata={
-                "name": "TRANSIENT-FAULT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DEVELOPMENT-ERROR",
+                        "type": DevelopmentError,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "RUNTIME-ERROR",
+                        "type": RuntimeError,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TRANSIENT-FAULT",
+                        "type": TransientFault,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

@@ -14,8 +14,7 @@ class MetaDataItem:
     This meta-class represents a single meta-data item.
 
     :ivar length: This attribute determines the length of the
-        [ARTechTerm{MetaDataItem}] at run-time. The length is given in
-        bytes.
+        MetaDataItem at run-time. The length is given in bytes.
     :ivar meta_data_item_type: This aggregation contributes the
         specification of the concrete meta-data item type. This
         aggregation contains a variation point although it is not

@@ -12,8 +12,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class LetDataExchangeParadigmEnum:
     """
-    Specifies the data exchange paradigm between
-    [ARMetaClass{ExecutableEntity}]s within a LET interval.
+    Specifies the data exchange paradigm between ExecutableEntitys within a
+    LET interval.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

@@ -216,19 +216,21 @@ class ApApplicationEndpoint:
 
     @dataclass(kw_only=True)
     class TpConfiguration:
-        tcp_tp: TcpTp | None = field(
+        tcp_tp_or_udp_tp: TcpTp | UdpTp | None = field(
             default=None,
             metadata={
-                "name": "TCP-TP",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        udp_tp: UdpTp | None = field(
-            default=None,
-            metadata={
-                "name": "UDP-TP",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "TCP-TP",
+                        "type": TcpTp,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "UDP-TP",
+                        "type": UdpTp,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

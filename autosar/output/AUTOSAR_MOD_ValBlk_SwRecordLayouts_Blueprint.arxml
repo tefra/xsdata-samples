@@ -3,7 +3,7 @@
   <ns0:ADMIN-DATA>
     <ns0:LANGUAGE>EN</ns0:LANGUAGE>
     <ns0:USED-LANGUAGES>
-      <ns0:L-10 L="EN" xml:space="preserve">EN</ns0:L-10>
+      <ns0:L-10 L="EN">EN</ns0:L-10>
     </ns0:USED-LANGUAGES>
   </ns0:ADMIN-DATA>
   <ns0:AR-PACKAGES>

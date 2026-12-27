@@ -14,9 +14,10 @@ class CryptoKeySlotDesignDescription:
     on design level.
 
     :ivar crypto_algorithm_id: This attribute describes the identity of
-        the crypto algorithm.
+        the crypto algorithm associated with the key stored in this key
+        slot.
     :ivar crypto_object_type: This attribute describes the type of the
-        crypto algorithm.
+        cryptographic object to be stored in this key slot.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

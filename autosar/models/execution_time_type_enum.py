@@ -10,9 +10,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ExecutionTimeTypeEnum:
     """
-    Specifies the type of the
-    [ARMetaClassRole{executionTimeType}{ExecutionTimeConstraint}] for a
-    [ARMetaClass{ExecutionTimeConstraint}].
+    Specifies the type of the executionTimeType for a
+    ExecutionTimeConstraint.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

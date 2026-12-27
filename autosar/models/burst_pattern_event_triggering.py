@@ -74,21 +74,17 @@ class BurstPatternEventTriggering:
     :ivar max_number_of_occurrences: The maximum number of event
         occurrences within the given time interval. The event may never
         occur, or may occur N times between 1 and
-        [ARMetaClassRole{maxNumberOfOccurrences}{BurstPatternEventTriggering}].
-        If the parameter
-        [ARMetaClassRole{minNumberOfOccurrences}{BurstPatternEventTriggering}]
+        maxNumberOfOccurrences. If the parameter minNumberOfOccurrences
         is specified then the event occurs at least the number of times
-        specified by
-        [ARMetaClassRole{minNumberOfOccurrences}{BurstPatternEventTriggering}]
-        and at maximum by
-        [ARMetaClassRole{maxNumberOfOccurrences}{BurstPatternEventTriggering}].
+        specified by minNumberOfOccurrences and at maximum by
+        maxNumberOfOccurrences.
     :ivar minimum_inter_arrival_time: Specifies the minimum distance
         between subsequent occurrences of the event within the given
         time interval.
     :ivar pattern_jitter: The maximum deviation of the time interval's
         starting point from the beginning of the given period. This
         parameter is only applicable in conjunction with the parameter
-        [ARMetaClassRole{patternPeriod}{BurstPatternEventTriggering}]
+        patternPeriod
     :ivar pattern_length: The duration of the time interval within which
         the event repeatedly occurs. The event occurs at arbitrary
         points in time within the given time interval.

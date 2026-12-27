@@ -746,17 +746,7 @@ class Sdg:
         assigned to the Sdg.
     :ivar sdg_caption_ref: This association allows to reuse an already
         existing caption.
-    :ivar sdx_ref: Reference to any identifiable element. This allows to
-        use Sdg even to establish arbitrary relationships.
-    :ivar sdxf: Additional reference with variant support. This property
-        was modified due to atpVariation (DirectedAssociationPattern).
-    :ivar sd: This is one particular special data element.
-    :ivar sdg: This aggregation allows to express nested special data
-        groups. By this, any structure can be represented in
-        SpeicalData. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was 1.
-    :ivar sdf: This is one particular special data element.
+    :ivar choice:
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for: SdgContents.sdg Not
         Applicable for: AdminData.sdg Not Applicable for:
@@ -800,45 +790,40 @@ class Sdg:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sdx_ref: list[Sdg.SdxRef] = field(
-        default_factory=list,
-        metadata={
-            "name": "SDX-REF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    sdxf: list[ReferrableRefConditional] = field(
-        default_factory=list,
-        metadata={
-            "name": "SDXF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    sd: list[Sd] = field(
-        default_factory=list,
-        metadata={
-            "name": "SD",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    sdg: list[Sdg] = field(
-        default_factory=list,
-        metadata={
-            "name": "SDG",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    sdf: list[Sdf] = field(
-        default_factory=list,
-        metadata={
-            "name": "SDF",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
+    choice: list[Sdg.SdxRef | ReferrableRefConditional | Sd | Sdg | Sdf] = (
+        field(
+            default_factory=list,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "SDX-REF",
+                        "type": ForwardRef("Sdg.SdxRef"),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SDXF",
+                        "type": ReferrableRefConditional,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SD",
+                        "type": Sd,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SDG",
+                        "type": ForwardRef("Sdg"),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SDF",
+                        "type": Sdf,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
+            },
+        )
     )
     variation_point: VariationPoint | None = field(
         default=None,
@@ -898,45 +883,7 @@ class DocumentationBlock:
     It is made of basic text structure elements which can be displayed in a
     table cell.
 
-    :ivar msr_query_p_2: This represents automatically contributed
-        contents provided by an msrquery in the context of
-        DocumentationBlock.
-    :ivar p: This is one particular paragraph. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was 1.
-    :ivar verbatim: This represents one particular verbatim text. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar list_value: This represents numbered or unnumbered list. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar def_list: This represents a definition list in the
-        documentation block. The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was 1.
-    :ivar labeled_list: This represents a labeled list. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar formula: This is a formula in the definition block. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar figure: This represents a figure in the documentation block.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        1.
-    :ivar note: This represents a note in the text flow. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar trace: This represents traceable text in the documentation
-        block. This allows to specify requirements/constraints in any
-        documentation block. The kind of the trace is specified in the
-        category. The upper multiplicity of this role has been increased
-        to * due to resolving an atpVariation stereotype. The previous
-        value was 1.
-    :ivar structured_req: This aggregation supports structured
-        requirements embedded in a documentation block. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
+    :ivar choice:
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -952,92 +899,79 @@ class DocumentationBlock:
     class Meta:
         name = "DOCUMENTATION-BLOCK"
 
-    msr_query_p_2: list[MsrQueryP2] = field(
+    choice: list[
+        MsrQueryP2
+        | MultiLanguageParagraph
+        | MultiLanguageVerbatim
+        | List
+        | DefList
+        | LabeledList
+        | MlFormula
+        | MlFigure
+        | Note
+        | TraceableText
+        | StructuredReq
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "MSR-QUERY-P-2",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    p: list[MultiLanguageParagraph] = field(
-        default_factory=list,
-        metadata={
-            "name": "P",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    verbatim: list[MultiLanguageVerbatim] = field(
-        default_factory=list,
-        metadata={
-            "name": "VERBATIM",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    list_value: list[List] = field(
-        default_factory=list,
-        metadata={
-            "name": "LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    def_list: list[DefList] = field(
-        default_factory=list,
-        metadata={
-            "name": "DEF-LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    labeled_list: list[LabeledList] = field(
-        default_factory=list,
-        metadata={
-            "name": "LABELED-LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    formula: list[MlFormula] = field(
-        default_factory=list,
-        metadata={
-            "name": "FORMULA",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    figure: list[MlFigure] = field(
-        default_factory=list,
-        metadata={
-            "name": "FIGURE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    note: list[Note] = field(
-        default_factory=list,
-        metadata={
-            "name": "NOTE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    trace: list[TraceableText] = field(
-        default_factory=list,
-        metadata={
-            "name": "TRACE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    structured_req: list[StructuredReq] = field(
-        default_factory=list,
-        metadata={
-            "name": "STRUCTURED-REQ",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "MSR-QUERY-P-2",
+                    "type": ForwardRef("MsrQueryP2"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "P",
+                    "type": ForwardRef("MultiLanguageParagraph"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "VERBATIM",
+                    "type": ForwardRef("MultiLanguageVerbatim"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "LIST",
+                    "type": ForwardRef("List"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "DEF-LIST",
+                    "type": DefList,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "LABELED-LIST",
+                    "type": ForwardRef("LabeledList"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "FORMULA",
+                    "type": ForwardRef("MlFormula"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "FIGURE",
+                    "type": ForwardRef("MlFigure"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "NOTE",
+                    "type": ForwardRef("Note"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "TRACE",
+                    "type": ForwardRef("TraceableText"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "STRUCTURED-REQ",
+                    "type": ForwardRef("StructuredReq"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     s: str | None = field(
@@ -2263,45 +2197,7 @@ class Item:
     """
     This meta-class represents one particular item in a list.
 
-    :ivar msr_query_p_2: This represents automatically contributed
-        contents provided by an msrquery in the context of
-        DocumentationBlock.
-    :ivar p: This is one particular paragraph. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was 1.
-    :ivar verbatim: This represents one particular verbatim text. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar list_value: This represents numbered or unnumbered list. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar def_list: This represents a definition list in the
-        documentation block. The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was 1.
-    :ivar labeled_list: This represents a labeled list. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar formula: This is a formula in the definition block. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar figure: This represents a figure in the documentation block.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        1.
-    :ivar note: This represents a note in the text flow. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar trace: This represents traceable text in the documentation
-        block. This allows to specify requirements/constraints in any
-        documentation block. The kind of the trace is specified in the
-        category. The upper multiplicity of this role has been increased
-        to * due to resolving an atpVariation stereotype. The previous
-        value was 1.
-    :ivar structured_req: This aggregation supports structured
-        requirements embedded in a documentation block. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
+    :ivar choice:
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for: List.item
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -2331,92 +2227,79 @@ class Item:
     class Meta:
         name = "ITEM"
 
-    msr_query_p_2: list[MsrQueryP2] = field(
+    choice: list[
+        MsrQueryP2
+        | MultiLanguageParagraph
+        | MultiLanguageVerbatim
+        | List
+        | DefList
+        | LabeledList
+        | MlFormula
+        | MlFigure
+        | Note
+        | TraceableText
+        | StructuredReq
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "MSR-QUERY-P-2",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    p: list[MultiLanguageParagraph] = field(
-        default_factory=list,
-        metadata={
-            "name": "P",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    verbatim: list[MultiLanguageVerbatim] = field(
-        default_factory=list,
-        metadata={
-            "name": "VERBATIM",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    list_value: list[List] = field(
-        default_factory=list,
-        metadata={
-            "name": "LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    def_list: list[DefList] = field(
-        default_factory=list,
-        metadata={
-            "name": "DEF-LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    labeled_list: list[LabeledList] = field(
-        default_factory=list,
-        metadata={
-            "name": "LABELED-LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    formula: list[MlFormula] = field(
-        default_factory=list,
-        metadata={
-            "name": "FORMULA",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    figure: list[MlFigure] = field(
-        default_factory=list,
-        metadata={
-            "name": "FIGURE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    note: list[Note] = field(
-        default_factory=list,
-        metadata={
-            "name": "NOTE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    trace: list[TraceableText] = field(
-        default_factory=list,
-        metadata={
-            "name": "TRACE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    structured_req: list[StructuredReq] = field(
-        default_factory=list,
-        metadata={
-            "name": "STRUCTURED-REQ",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "MSR-QUERY-P-2",
+                    "type": MsrQueryP2,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "P",
+                    "type": MultiLanguageParagraph,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "VERBATIM",
+                    "type": MultiLanguageVerbatim,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "LIST",
+                    "type": ForwardRef("List"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "DEF-LIST",
+                    "type": DefList,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "LABELED-LIST",
+                    "type": ForwardRef("LabeledList"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "FORMULA",
+                    "type": MlFormula,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "FIGURE",
+                    "type": MlFigure,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "NOTE",
+                    "type": ForwardRef("Note"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "TRACE",
+                    "type": ForwardRef("TraceableText"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "STRUCTURED-REQ",
+                    "type": StructuredReq,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     variation_point: VariationPoint | None = field(
@@ -2591,45 +2474,7 @@ class LabeledItem:
     this represents an item of a labeled list.
 
     :ivar item_label: This is the label of the item.
-    :ivar msr_query_p_2: This represents automatically contributed
-        contents provided by an msrquery in the context of
-        DocumentationBlock.
-    :ivar p: This is one particular paragraph. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was 1.
-    :ivar verbatim: This represents one particular verbatim text. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar list_value: This represents numbered or unnumbered list. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar def_list: This represents a definition list in the
-        documentation block. The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was 1.
-    :ivar labeled_list: This represents a labeled list. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar formula: This is a formula in the definition block. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar figure: This represents a figure in the documentation block.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        1.
-    :ivar note: This represents a note in the text flow. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar trace: This represents traceable text in the documentation
-        block. This allows to specify requirements/constraints in any
-        documentation block. The kind of the trace is specified in the
-        category. The upper multiplicity of this role has been increased
-        to * due to resolving an atpVariation stereotype. The previous
-        value was 1.
-    :ivar structured_req: This aggregation supports structured
-        requirements embedded in a documentation block. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
+    :ivar choice:
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for: LabeledList.labeledItem
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -2671,92 +2516,79 @@ class LabeledItem:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    msr_query_p_2: list[MsrQueryP2] = field(
+    choice: list[
+        MsrQueryP2
+        | MultiLanguageParagraph
+        | MultiLanguageVerbatim
+        | List
+        | DefList
+        | LabeledList
+        | MlFormula
+        | MlFigure
+        | Note
+        | TraceableText
+        | StructuredReq
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "MSR-QUERY-P-2",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    p: list[MultiLanguageParagraph] = field(
-        default_factory=list,
-        metadata={
-            "name": "P",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    verbatim: list[MultiLanguageVerbatim] = field(
-        default_factory=list,
-        metadata={
-            "name": "VERBATIM",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    list_value: list[List] = field(
-        default_factory=list,
-        metadata={
-            "name": "LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    def_list: list[DefList] = field(
-        default_factory=list,
-        metadata={
-            "name": "DEF-LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    labeled_list: list[LabeledList] = field(
-        default_factory=list,
-        metadata={
-            "name": "LABELED-LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    formula: list[MlFormula] = field(
-        default_factory=list,
-        metadata={
-            "name": "FORMULA",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    figure: list[MlFigure] = field(
-        default_factory=list,
-        metadata={
-            "name": "FIGURE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    note: list[Note] = field(
-        default_factory=list,
-        metadata={
-            "name": "NOTE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    trace: list[TraceableText] = field(
-        default_factory=list,
-        metadata={
-            "name": "TRACE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    structured_req: list[StructuredReq] = field(
-        default_factory=list,
-        metadata={
-            "name": "STRUCTURED-REQ",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "MSR-QUERY-P-2",
+                    "type": MsrQueryP2,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "P",
+                    "type": MultiLanguageParagraph,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "VERBATIM",
+                    "type": MultiLanguageVerbatim,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "LIST",
+                    "type": List,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "DEF-LIST",
+                    "type": DefList,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "LABELED-LIST",
+                    "type": ForwardRef("LabeledList"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "FORMULA",
+                    "type": MlFormula,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "FIGURE",
+                    "type": MlFigure,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "NOTE",
+                    "type": ForwardRef("Note"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "TRACE",
+                    "type": ForwardRef("TraceableText"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "STRUCTURED-REQ",
+                    "type": StructuredReq,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     variation_point: VariationPoint | None = field(
@@ -2949,45 +2781,7 @@ class Note:
     :ivar label: This label can be used to superseed the default label
         specified by the noteType attribute. It is in particular useful
         for noteType="other".
-    :ivar msr_query_p_2: This represents automatically contributed
-        contents provided by an msrquery in the context of
-        DocumentationBlock.
-    :ivar p: This is one particular paragraph. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was 1.
-    :ivar verbatim: This represents one particular verbatim text. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar list_value: This represents numbered or unnumbered list. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar def_list: This represents a definition list in the
-        documentation block. The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was 1.
-    :ivar labeled_list: This represents a labeled list. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar formula: This is a formula in the definition block. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar figure: This represents a figure in the documentation block.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        1.
-    :ivar note: This represents a note in the text flow. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar trace: This represents traceable text in the documentation
-        block. This allows to specify requirements/constraints in any
-        documentation block. The kind of the trace is specified in the
-        category. The upper multiplicity of this role has been increased
-        to * due to resolving an atpVariation stereotype. The previous
-        value was 1.
-    :ivar structured_req: This aggregation supports structured
-        requirements embedded in a documentation block. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
+    :ivar choice:
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for: DocumentationBlock.note
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -3026,92 +2820,79 @@ class Note:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    msr_query_p_2: list[MsrQueryP2] = field(
+    choice: list[
+        MsrQueryP2
+        | MultiLanguageParagraph
+        | MultiLanguageVerbatim
+        | List
+        | DefList
+        | LabeledList
+        | MlFormula
+        | MlFigure
+        | Note
+        | TraceableText
+        | StructuredReq
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "MSR-QUERY-P-2",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    p: list[MultiLanguageParagraph] = field(
-        default_factory=list,
-        metadata={
-            "name": "P",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    verbatim: list[MultiLanguageVerbatim] = field(
-        default_factory=list,
-        metadata={
-            "name": "VERBATIM",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    list_value: list[List] = field(
-        default_factory=list,
-        metadata={
-            "name": "LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    def_list: list[DefList] = field(
-        default_factory=list,
-        metadata={
-            "name": "DEF-LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    labeled_list: list[LabeledList] = field(
-        default_factory=list,
-        metadata={
-            "name": "LABELED-LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    formula: list[MlFormula] = field(
-        default_factory=list,
-        metadata={
-            "name": "FORMULA",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    figure: list[MlFigure] = field(
-        default_factory=list,
-        metadata={
-            "name": "FIGURE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    note: list[Note] = field(
-        default_factory=list,
-        metadata={
-            "name": "NOTE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    trace: list[TraceableText] = field(
-        default_factory=list,
-        metadata={
-            "name": "TRACE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    structured_req: list[StructuredReq] = field(
-        default_factory=list,
-        metadata={
-            "name": "STRUCTURED-REQ",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "MSR-QUERY-P-2",
+                    "type": MsrQueryP2,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "P",
+                    "type": MultiLanguageParagraph,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "VERBATIM",
+                    "type": MultiLanguageVerbatim,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "LIST",
+                    "type": List,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "DEF-LIST",
+                    "type": DefList,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "LABELED-LIST",
+                    "type": LabeledList,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "FORMULA",
+                    "type": MlFormula,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "FIGURE",
+                    "type": MlFigure,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "NOTE",
+                    "type": ForwardRef("Note"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "TRACE",
+                    "type": ForwardRef("TraceableText"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "STRUCTURED-REQ",
+                    "type": StructuredReq,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     variation_point: VariationPoint | None = field(
@@ -3183,10 +2964,8 @@ class TraceableText:
     establish tracing.
 
     It supports specific tracing of document items as specified in
-    [TPS_STDT_00098]. The following approach applies: *
-    [ARMetaClassRole{shortName}{Referrable}]: represents the tag for
-    tracing * [ARMetaClassRole{longName}{MultilanguageReferrable}]:
-    represents the headline * [ARMetaClassRole{category}{Identifiable}]:
+    TPS_STDT_00098. The following approach applies: * shortName: represents
+    the tag for tracing * longName: represents the headline * category:
     represents the kind of the tagged text.
 
     :ivar short_name: This specifies an identifying shortName for the
@@ -3219,45 +2998,7 @@ class TraceableText:
         example  the bottom up tracing ProjectObjectives &lt;-
         MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
         BSW/AI
-    :ivar msr_query_p_2: This represents automatically contributed
-        contents provided by an msrquery in the context of
-        DocumentationBlock.
-    :ivar p: This is one particular paragraph. The upper multiplicity of
-        this role has been increased to * due to resolving an
-        atpVariation stereotype. The previous value was 1.
-    :ivar verbatim: This represents one particular verbatim text. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar list_value: This represents numbered or unnumbered list. The
-        upper multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar def_list: This represents a definition list in the
-        documentation block. The upper multiplicity of this role has
-        been increased to * due to resolving an atpVariation stereotype.
-        The previous value was 1.
-    :ivar labeled_list: This represents a labeled list. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar formula: This is a formula in the definition block. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar figure: This represents a figure in the documentation block.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        1.
-    :ivar note: This represents a note in the text flow. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
-    :ivar trace: This represents traceable text in the documentation
-        block. This allows to specify requirements/constraints in any
-        documentation block. The kind of the trace is specified in the
-        category. The upper multiplicity of this role has been increased
-        to * due to resolving an atpVariation stereotype. The previous
-        value was 1.
-    :ivar structured_req: This aggregation supports structured
-        requirements embedded in a documentation block. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
+    :ivar choice:
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         DocumentationBlock.trace
@@ -3376,92 +3117,79 @@ class TraceableText:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    msr_query_p_2: list[MsrQueryP2] = field(
+    choice: list[
+        MsrQueryP2
+        | MultiLanguageParagraph
+        | MultiLanguageVerbatim
+        | List
+        | DefList
+        | LabeledList
+        | MlFormula
+        | MlFigure
+        | Note
+        | TraceableText
+        | StructuredReq
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "MSR-QUERY-P-2",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    p: list[MultiLanguageParagraph] = field(
-        default_factory=list,
-        metadata={
-            "name": "P",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    verbatim: list[MultiLanguageVerbatim] = field(
-        default_factory=list,
-        metadata={
-            "name": "VERBATIM",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    list_value: list[List] = field(
-        default_factory=list,
-        metadata={
-            "name": "LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    def_list: list[DefList] = field(
-        default_factory=list,
-        metadata={
-            "name": "DEF-LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    labeled_list: list[LabeledList] = field(
-        default_factory=list,
-        metadata={
-            "name": "LABELED-LIST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    formula: list[MlFormula] = field(
-        default_factory=list,
-        metadata={
-            "name": "FORMULA",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    figure: list[MlFigure] = field(
-        default_factory=list,
-        metadata={
-            "name": "FIGURE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    note: list[Note] = field(
-        default_factory=list,
-        metadata={
-            "name": "NOTE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    trace: list[TraceableText] = field(
-        default_factory=list,
-        metadata={
-            "name": "TRACE",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    structured_req: list[StructuredReq] = field(
-        default_factory=list,
-        metadata={
-            "name": "STRUCTURED-REQ",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "MSR-QUERY-P-2",
+                    "type": MsrQueryP2,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "P",
+                    "type": MultiLanguageParagraph,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "VERBATIM",
+                    "type": MultiLanguageVerbatim,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "LIST",
+                    "type": List,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "DEF-LIST",
+                    "type": DefList,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "LABELED-LIST",
+                    "type": LabeledList,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "FORMULA",
+                    "type": MlFormula,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "FIGURE",
+                    "type": MlFigure,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "NOTE",
+                    "type": Note,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "TRACE",
+                    "type": ForwardRef("TraceableText"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "STRUCTURED-REQ",
+                    "type": StructuredReq,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     variation_point: VariationPoint | None = field(

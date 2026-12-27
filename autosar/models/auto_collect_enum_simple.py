@@ -11,7 +11,7 @@ class AutoCollectEnumSimple(StrEnum):
         objects mentioned directly in the collection are also considered
         as part of the collection.
     :cvar REF_NON_STANDARD: This indicates that non standard objects
-        ([TPS_GST_00088]) referenced (recursively) by the objects
+        (TPS_GST_00088) referenced (recursively) by the objects
         mentioned directly in the collection are also considered to be
         part of the collection.
     :cvar REF_NONE: This indicates that only those objects mentioned
