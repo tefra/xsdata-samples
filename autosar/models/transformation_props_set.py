@@ -219,31 +219,30 @@ class TransformationPropsSet:
 
     @dataclass(kw_only=True)
     class TransformationPropss:
-        ap_someip_transformation_props: list[ApSomeipTransformationProps] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "AP-SOMEIP-TRANSFORMATION-PROPS",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        someip_transformation_props: list[SomeipTransformationProps] = field(
-            default_factory=list,
-            metadata={
-                "name": "SOMEIP-TRANSFORMATION-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        user_defined_transformation_props: list[
-            UserDefinedTransformationProps
+        ap_someip_transformation_props_or_someip_transformation_props_or_user_defined_transformation_props: list[
+            ApSomeipTransformationProps
+            | SomeipTransformationProps
+            | UserDefinedTransformationProps
         ] = field(
             default_factory=list,
             metadata={
-                "name": "USER-DEFINED-TRANSFORMATION-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "AP-SOMEIP-TRANSFORMATION-PROPS",
+                        "type": ApSomeipTransformationProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SOMEIP-TRANSFORMATION-PROPS",
+                        "type": SomeipTransformationProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "USER-DEFINED-TRANSFORMATION-PROPS",
+                        "type": UserDefinedTransformationProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

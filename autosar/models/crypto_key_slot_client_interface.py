@@ -81,16 +81,14 @@ class CryptoKeySlotClientInterface:
         is marked as obsolete. Use the xml attribute namePattern instead
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
-    :ivar is_service: This flag is set if the
-        [ARTechTerm{PortInterface}] is to be used for communication
-        between an * [ARMetaClass{ApplicationSwComponentType}] or *
-        [ARMetaClass{ServiceProxySwComponentType}] or *
-        [ARMetaClass{SensorActuatorSwComponentType}] or *
-        [ARMetaClass{ComplexDeviceDriverSwComponentType}] *
-        [ARMetaClass{ServiceSwComponentType}] *
-        [ARMetaClass{EcuAbstractionSwComponentType}] and a
-        [ARMetaClass{ServiceSwComponentType}] (namely an AUTOSAR
-        Service) located on the same ECU. Otherwise the flag is not set.
+    :ivar is_service: This flag is set if the PortInterface is to be
+        used for communication between an * ApplicationSwComponentType
+        or * ServiceProxySwComponentType or *
+        SensorActuatorSwComponentType or *
+        ComplexDeviceDriverSwComponentType * ServiceSwComponentType *
+        EcuAbstractionSwComponentType and a ServiceSwComponentType
+        (namely an AUTOSAR Service) located on the same ECU. Otherwise
+        the flag is not set.
     :ivar namespaces: This represents the SymbolProps used for the
         definition of a hierarchical namespace applicable for the
         generation of code artifacts out of the definition of a
@@ -105,15 +103,14 @@ class CryptoKeySlotClientInterface:
         can be specified partially: family &amp; length, mode, padding.
         Future Crypto Providers can support some crypto algorithms that
         are not well known/ standardized today, therefore AUTOSAR
-        doesn't provide a concrete list of crypto algorithms'
-        identifiers and doesn't suppose usage of numerical identifiers.
+        doesn’t provide a concrete list of crypto algorithms’
+        identifiers and doesn’t suppose usage of numerical identifiers.
         Instead of this a provider supplier should provide string names
         of supported algorithms in accompanying documentation. The name
         of a crypto algorithm shall follow the rules defined in the
         specification of cryptography for Adaptive Platform.
     :ivar crypto_object_type: Object type that can be stored in the
-        slot. If this field contains "Undefined" then mSlotCapacity must
-        be provided and larger then 0
+        slot.
     :ivar key_slot_allowed_modification: Restricts how this keySlot may
         be used
     :ivar key_slot_content_allowed_usages: Restriction of allowed usage
@@ -380,30 +377,31 @@ class CryptoKeySlotClientInterface:
 
     @dataclass(kw_only=True)
     class BlueprintPolicys:
-        blueprint_policy_list: list[BlueprintPolicyList] = field(
+        blueprint_policy_list_or_blueprint_policy_not_modifiable_or_blueprint_policy_single: list[
+            BlueprintPolicyList
+            | BlueprintPolicyNotModifiable
+            | BlueprintPolicySingle
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "BLUEPRINT-POLICY-LIST",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        blueprint_policy_not_modifiable: list[BlueprintPolicyNotModifiable] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        blueprint_policy_single: list[BlueprintPolicySingle] = field(
-            default_factory=list,
-            metadata={
-                "name": "BLUEPRINT-POLICY-SINGLE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BLUEPRINT-POLICY-LIST",
+                        "type": BlueprintPolicyList,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
+                        "type": BlueprintPolicyNotModifiable,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-SINGLE",
+                        "type": BlueprintPolicySingle,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

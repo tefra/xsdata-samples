@@ -61,14 +61,11 @@ class CryptoKeySlotToPortPrototypeMapping:
         Applicable for:
         DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
         Not Applicable for: FlexrayArTpChannel.pduPool
-    :ivar allow_plain_text_export: This attribute describes whether the
-        key slot content is allowed to be exported in plaintext format
-        or not by the application referenced in the role process.
-        Plaintext export is only possible if supported by the
-        cryptographic module and by the CryptoProvider implementation
-        and if the key has been generated/imported with the
-        keySlot.keySlotContentAllowedUsage.allowedKeyslotUsage set to
-        exportable.
+    :ivar allow_plain_text_export: There are two conditions for a key to
+        become exportable in plain text: # this attribute needs to be
+        set to true. # the API call for using the key provides an
+        argument that explicitly supports the usage of the API for plain
+        text export.
     :ivar allow_plain_text_import: This attribute describes whether the
         key slot content is allowed to be imported in plaintext format
         or not by the application referenced in the role process.

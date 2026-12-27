@@ -2,7 +2,7 @@
 <ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
   <ns0:ADMIN-DATA>
     <ns0:USED-LANGUAGES>
-      <ns0:L-10 L="EN" xml:space="preserve">English</ns0:L-10>
+      <ns0:L-10 L="EN">English</ns0:L-10>
     </ns0:USED-LANGUAGES>
   </ns0:ADMIN-DATA>
   <ns0:AR-PACKAGES>
@@ -10,12 +10,12 @@
       <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
       <ns0:AR-PACKAGES>
         <ns0:AR-PACKAGE>
-          <ns0:SHORT-NAME>CommunicationManagement</ns0:SHORT-NAME>
+          <ns0:SHORT-NAME>ap_com</ns0:SHORT-NAME>
           <ns0:REFERENCE-BASES>
             <ns0:REFERENCE-BASE>
               <ns0:SHORT-LABEL>ArTrace</ns0:SHORT-LABEL>
               <ns0:GLOBAL-IN-PACKAGE-REFS>
-                <ns0:GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/CommunicationManagement</ns0:GLOBAL-IN-PACKAGE-REF>
+                <ns0:GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/ap_com</ns0:GLOBAL-IN-PACKAGE-REF>
               </ns0:GLOBAL-IN-PACKAGE-REFS>
               <ns0:GLOBAL-ELEMENTS>
                 <ns0:GLOBAL-ELEMENT>CHAPTER</ns0:GLOBAL-ELEMENT>
@@ -27,7 +27,7 @@
           </ns0:REFERENCE-BASES>
           <ns0:AR-PACKAGES>
             <ns0:AR-PACKAGE>
-              <ns0:SHORT-NAME>CompositionSwComponentTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:SHORT-NAME>SwComponentTypes_Blueprint</ns0:SHORT-NAME>
               <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
               <ns0:ELEMENTS>
                 <ns0:COMPOSITION-SW-COMPONENT-TYPE>
@@ -35,7 +35,7 @@
                   <ns0:COMPONENTS>
                     <ns0:SW-COMPONENT-PROTOTYPE>
                       <ns0:SHORT-NAME>CM</ns0:SHORT-NAME>
-                      <ns0:TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/AUTOSAR/CommunicationManagement/AdaptiveApplicationSwComponentTypes_Blueprint/CM</ns0:TYPE-TREF>
+                      <ns0:TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/AUTOSAR/ap_com/AdaptiveApplicationSwComponentTypes_Blueprint/CM</ns0:TYPE-TREF>
                     </ns0:SW-COMPONENT-PROTOTYPE>
                   </ns0:COMPONENTS>
                 </ns0:COMPOSITION-SW-COMPONENT-TYPE>
@@ -59,7 +59,7 @@
                           <ns0:TRACE-REFS/>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatus</ns0:PROVIDED-INTERFACE-TREF>
+                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/ap_com/ServiceInterfaces_Blueprint/VerificationStatus</ns0:PROVIDED-INTERFACE-TREF>
                     </ns0:P-PORT-PROTOTYPE>
                     <ns0:P-PORT-PROTOTYPE>
                       <ns0:SHORT-NAME BLUEPRINT-VALUE="VerificationStatusConfigurationByFreshnessId">VerificationStatusConfigurationByFreshnessId</ns0:SHORT-NAME>
@@ -72,7 +72,7 @@
                           <ns0:TRACE-REFS/>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByFreshnessId</ns0:PROVIDED-INTERFACE-TREF>
+                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/ap_com/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByFreshnessId</ns0:PROVIDED-INTERFACE-TREF>
                     </ns0:P-PORT-PROTOTYPE>
                     <ns0:P-PORT-PROTOTYPE>
                       <ns0:SHORT-NAME BLUEPRINT-VALUE="VerificationStatusConfigurationByDataId">VerificationStatusConfigurationByDataId</ns0:SHORT-NAME>
@@ -85,7 +85,7 @@
                           <ns0:TRACE-REFS/>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/CommunicationManagement/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByDataId</ns0:PROVIDED-INTERFACE-TREF>
+                      <ns0:PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/ap_com/ServiceInterfaces_Blueprint/VerificationStatusConfigurationByDataId</ns0:PROVIDED-INTERFACE-TREF>
                     </ns0:P-PORT-PROTOTYPE>
                   </ns0:PORTS>
                 </ns0:ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
@@ -100,12 +100,6 @@
                   <ns0:INTRODUCTION>
                     <ns0:TRACE>
                       <ns0:SHORT-NAME>SWS_CM_11280</ns0:SHORT-NAME>
-                      <ns0:TRACE-REFS>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
-                      </ns0:TRACE-REFS>
                     </ns0:TRACE>
                   </ns0:INTRODUCTION>
                   <ns0:IS-SERVICE>true</ns0:IS-SERVICE>
@@ -131,15 +125,9 @@
                       <ns0:INTRODUCTION>
                         <ns0:TRACE>
                           <ns0:SHORT-NAME>SWS_CM_10048</ns0:SHORT-NAME>
-                          <ns0:TRACE-REFS>
-                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
-                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
-                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
-                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
-                          </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
-                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/CommunicationManagement/ImplementationDataTypes_Blueprint/VerificationStatusContainer</ns0:TYPE-TREF>
+                      <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_com/CppImplementationDataTypes_Blueprint/VerificationStatusContainer</ns0:TYPE-TREF>
                     </ns0:VARIABLE-DATA-PROTOTYPE>
                   </ns0:EVENTS>
                 </ns0:SERVICE-INTERFACE>
@@ -148,12 +136,6 @@
                   <ns0:INTRODUCTION>
                     <ns0:TRACE>
                       <ns0:SHORT-NAME>SWS_CM_11281</ns0:SHORT-NAME>
-                      <ns0:TRACE-REFS>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
-                      </ns0:TRACE-REFS>
                     </ns0:TRACE>
                   </ns0:INTRODUCTION>
                   <ns0:IS-SERVICE>true</ns0:IS-SERVICE>
@@ -182,12 +164,6 @@
                       <ns0:INTRODUCTION>
                         <ns0:TRACE>
                           <ns0:SHORT-NAME>SWS_CM_10049</ns0:SHORT-NAME>
-                          <ns0:TRACE-REFS>
-                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
-                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
-                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
-                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
-                          </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
                       <ns0:ARGUMENTS>
@@ -196,7 +172,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Freshness value ID for which the override operation shall happen</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint16_t</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint16_t</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                         <ns0:ARGUMENT-DATA-PROTOTYPE>
@@ -204,7 +180,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">The override status enum that defines whether verification is executed and whether the message is passed on, and for how long the override is active</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/CommunicationManagement/ImplementationDataTypes_Blueprint/OverrideStatus</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_com/CppImplementationDataTypes_Blueprint/OverrideStatus</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                         <ns0:ARGUMENT-DATA-PROTOTYPE>
@@ -212,7 +188,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Number of sequential VerifyStatus to override when using a specific counter for authentication verification. This is only considered when OverrideStatus is equal to kSecOcOverrideDropUntilLimit, kSecOcOverrideSkipUntilLimit or kSecOcOverridePassUntilLimit.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
@@ -225,12 +201,6 @@
                   <ns0:INTRODUCTION>
                     <ns0:TRACE>
                       <ns0:SHORT-NAME>SWS_CM_11282</ns0:SHORT-NAME>
-                      <ns0:TRACE-REFS>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
-                      </ns0:TRACE-REFS>
                     </ns0:TRACE>
                   </ns0:INTRODUCTION>
                   <ns0:IS-SERVICE>true</ns0:IS-SERVICE>
@@ -259,12 +229,6 @@
                       <ns0:INTRODUCTION>
                         <ns0:TRACE>
                           <ns0:SHORT-NAME>SWS_CM_10050</ns0:SHORT-NAME>
-                          <ns0:TRACE-REFS>
-                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
-                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
-                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
-                            <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
-                          </ns0:TRACE-REFS>
                         </ns0:TRACE>
                       </ns0:INTRODUCTION>
                       <ns0:ARGUMENTS>
@@ -273,7 +237,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Data ID for which the override operation shall happen</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint16_t</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint16_t</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                         <ns0:ARGUMENT-DATA-PROTOTYPE>
@@ -281,7 +245,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">The override status enum that defines whether verification is executed and whether the message is passed on, and for how long the override is active</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/CommunicationManagement/ImplementationDataTypes_Blueprint/OverrideStatus</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_com/CppImplementationDataTypes_Blueprint/OverrideStatus</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                         <ns0:ARGUMENT-DATA-PROTOTYPE>
@@ -289,7 +253,7 @@
                           <ns0:DESC>
                             <ns0:L-2 L="EN">Number of sequential VerifyStatus to override when using a specific counter for authentication verification. This is only considered when OverrideStatus is equal to kSecOcOverrideDropUntilLimit, kSecOcOverrideSkipUntilLimit or kSecOcOverridePassUntilLimit.</ns0:L-2>
                           </ns0:DESC>
-                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-TREF>
+                          <ns0:TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</ns0:TYPE-TREF>
                           <ns0:DIRECTION>IN</ns0:DIRECTION>
                         </ns0:ARGUMENT-DATA-PROTOTYPE>
                       </ns0:ARGUMENTS>
@@ -300,7 +264,8 @@
               </ns0:ELEMENTS>
             </ns0:AR-PACKAGE>
             <ns0:AR-PACKAGE>
-              <ns0:SHORT-NAME>ImplementationDataTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:SHORT-NAME>CppImplementationDataTypes_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
               <ns0:ELEMENTS>
                 <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>VerificationStatusContainer</ns0:SHORT-NAME>
@@ -311,12 +276,6 @@
                   <ns0:INTRODUCTION>
                     <ns0:TRACE>
                       <ns0:SHORT-NAME>SWS_CM_11283</ns0:SHORT-NAME>
-                      <ns0:TRACE-REFS>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
-                      </ns0:TRACE-REFS>
                     </ns0:TRACE>
                   </ns0:INTRODUCTION>
                   <ns0:NAMESPACES>
@@ -341,7 +300,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint16_t</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint16_t</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -351,7 +310,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/CommunicationManagement/ImplementationDataTypes_Blueprint/VerificationStatusResult</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_com/CppImplementationDataTypes_Blueprint/VerificationStatusResult</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -361,7 +320,7 @@
                       </ns0:DESC>
                       <ns0:TYPE-REFERENCE>
                         <ns0:INPLACE>false</ns0:INPLACE>
-                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint16_t</ns0:TYPE-REFERENCE-REF>
+                        <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint16_t</ns0:TYPE-REFERENCE-REF>
                       </ns0:TYPE-REFERENCE>
                     </ns0:CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </ns0:SUB-ELEMENTS>
@@ -375,19 +334,13 @@
                   <ns0:INTRODUCTION>
                     <ns0:TRACE>
                       <ns0:SHORT-NAME>SWS_CM_11284</ns0:SHORT-NAME>
-                      <ns0:TRACE-REFS>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
-                      </ns0:TRACE-REFS>
                     </ns0:TRACE>
                   </ns0:INTRODUCTION>
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/CommunicationManagement/CompuMethods_Blueprint/VerificationStatusResult</ns0:COMPU-METHOD-REF>
-                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/CommunicationManagement/DataConstrs_Blueprint/VerificationStatusResult</ns0:DATA-CONSTR-REF>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/ap_com/CompuMethods_Blueprint/VerificationStatusResult</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/ap_com/DataConstrs_Blueprint/VerificationStatusResult</ns0:DATA-CONSTR-REF>
                       </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
                     </ns0:SW-DATA-DEF-PROPS-VARIANTS>
                   </ns0:SW-DATA-DEF-PROPS>
@@ -405,7 +358,7 @@
                       <ns0:SYMBOL>secoc</ns0:SYMBOL>
                     </ns0:SYMBOL-PROPS>
                   </ns0:NAMESPACES>
-                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                 <ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>OverrideStatus</ns0:SHORT-NAME>
@@ -416,19 +369,13 @@
                   <ns0:INTRODUCTION>
                     <ns0:TRACE>
                       <ns0:SHORT-NAME>SWS_CM_11285</ns0:SHORT-NAME>
-                      <ns0:TRACE-REFS>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00801</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00802</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00803</ns0:TRACE-REF>
-                        <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_CM_00804</ns0:TRACE-REF>
-                      </ns0:TRACE-REFS>
                     </ns0:TRACE>
                   </ns0:INTRODUCTION>
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/CommunicationManagement/CompuMethods_Blueprint/OverrideStatus</ns0:COMPU-METHOD-REF>
-                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/CommunicationManagement/DataConstrs_Blueprint/OverrideStatus</ns0:DATA-CONSTR-REF>
+                        <ns0:COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/ap_com/CompuMethods_Blueprint/OverrideStatus</ns0:COMPU-METHOD-REF>
+                        <ns0:DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/ap_com/DataConstrs_Blueprint/OverrideStatus</ns0:DATA-CONSTR-REF>
                       </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
                     </ns0:SW-DATA-DEF-PROPS-VARIANTS>
                   </ns0:SW-DATA-DEF-PROPS>
@@ -446,7 +393,7 @@
                       <ns0:SYMBOL>secoc</ns0:SYMBOL>
                     </ns0:SYMBOL-PROPS>
                   </ns0:NAMESPACES>
-                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
+                  <ns0:TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</ns0:TYPE-REFERENCE-REF>
                 </ns0:STD-CPP-IMPLEMENTATION-DATA-TYPE>
               </ns0:ELEMENTS>
             </ns0:AR-PACKAGE>

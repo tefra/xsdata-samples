@@ -21,12 +21,12 @@ class ReceptionComSpecProps:
         used for the configuration of the E2E protection, but may also
         indicate a general data reception period.
     :ivar invalid_value_bitfield_errors_enabled: This attribute defines
-        whether the  the invalid value error bitfield shall be used
-        which contains the information of invalid value errors of the
-        direct child elements of the enclosing structure and not of
-        elements of sub-structures.
+        whether the invalid value error bitfield shall be used which
+        contains the information of invalid value errors of the direct
+        child elements of the enclosing structure and not of elements of
+        sub-structures.
     :ivar out_of_range_bitfield_errors_enabled: This attribute defines
-        whether the  the out-of-range error bitfield shall be used which
+        whether the out-of-range error bitfield shall be used which
         contains the information of out-of-range errors of the direct
         child elements of the enclosing structure and not of elements of
         sub-structures.

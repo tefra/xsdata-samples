@@ -241,71 +241,73 @@ class NmConfig:
 
     @dataclass(kw_only=True)
     class NmClusters:
-        can_nm_cluster: list[CanNmCluster] = field(
+        choice: list[
+            CanNmCluster
+            | FlexrayNmCluster
+            | J1939NmCluster
+            | LinNmCluster
+            | UdpNmCluster
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "CAN-NM-CLUSTER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        flexray_nm_cluster: list[FlexrayNmCluster] = field(
-            default_factory=list,
-            metadata={
-                "name": "FLEXRAY-NM-CLUSTER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        j_1939_nm_cluster: list[J1939NmCluster] = field(
-            default_factory=list,
-            metadata={
-                "name": "J-1939-NM-CLUSTER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        lin_nm_cluster: list[LinNmCluster] = field(
-            default_factory=list,
-            metadata={
-                "name": "LIN-NM-CLUSTER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        udp_nm_cluster: list[UdpNmCluster] = field(
-            default_factory=list,
-            metadata={
-                "name": "UDP-NM-CLUSTER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CAN-NM-CLUSTER",
+                        "type": CanNmCluster,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FLEXRAY-NM-CLUSTER",
+                        "type": FlexrayNmCluster,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "J-1939-NM-CLUSTER",
+                        "type": J1939NmCluster,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "LIN-NM-CLUSTER",
+                        "type": LinNmCluster,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "UDP-NM-CLUSTER",
+                        "type": UdpNmCluster,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class NmClusterCouplings:
-        can_nm_cluster_coupling: list[CanNmClusterCoupling] = field(
+        can_nm_cluster_coupling_or_flexray_nm_cluster_coupling_or_udp_nm_cluster_coupling: list[
+            CanNmClusterCoupling
+            | FlexrayNmClusterCoupling
+            | UdpNmClusterCoupling
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "CAN-NM-CLUSTER-COUPLING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        flexray_nm_cluster_coupling: list[FlexrayNmClusterCoupling] = field(
-            default_factory=list,
-            metadata={
-                "name": "FLEXRAY-NM-CLUSTER-COUPLING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        udp_nm_cluster_coupling: list[UdpNmClusterCoupling] = field(
-            default_factory=list,
-            metadata={
-                "name": "UDP-NM-CLUSTER-COUPLING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CAN-NM-CLUSTER-COUPLING",
+                        "type": CanNmClusterCoupling,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FLEXRAY-NM-CLUSTER-COUPLING",
+                        "type": FlexrayNmClusterCoupling,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "UDP-NM-CLUSTER-COUPLING",
+                        "type": UdpNmClusterCoupling,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

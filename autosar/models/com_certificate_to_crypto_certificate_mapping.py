@@ -26,8 +26,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class ComCertificateToCryptoCertificateMapping:
     """
     This meta-class maps the CryptoServiceCertificate defined in
-    AdaptiveModuleInstantiation (see [ARTraceRefExt{TPS_MANI_01458}]) to
-    the Crypto Certificate defined in the Crypto Stack.
+    AdaptiveModuleInstantiation (see TPS_MANI_01458) to the Crypto
+    Certificate defined in the Crypto Stack.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -63,7 +63,7 @@ class ComCertificateToCryptoCertificateMapping:
         the Crypto Stack.
     :ivar crypto_service_certificate_ref: Reference to the
         CryptoServiceCertificate in eligible AdaptiveModuleInstantiation
-        (see [ARTraceRefExt{TPS_MANI_01458}]).
+        (see TPS_MANI_01458).
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

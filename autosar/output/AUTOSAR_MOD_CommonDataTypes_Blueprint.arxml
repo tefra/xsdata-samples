@@ -378,8 +378,8 @@
                   <ns0:DATA-CONSTR-RULES>
                     <ns0:DATA-CONSTR-RULE>
                       <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>false</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>true</ns0:UPPER-LIMIT>
+                        <ns0:LOWER-LIMIT>0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>1</ns0:UPPER-LIMIT>
                       </ns0:INTERNAL-CONSTRS>
                     </ns0:DATA-CONSTR-RULE>
                   </ns0:DATA-CONSTR-RULES>
@@ -577,15 +577,15 @@
                   <ns0:COMPU-INTERNAL-TO-PHYS>
                     <ns0:COMPU-SCALES>
                       <ns0:COMPU-SCALE>
-                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">false</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">false</ns0:UPPER-LIMIT>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">0</ns0:UPPER-LIMIT>
                         <ns0:COMPU-CONST>
                           <ns0:VT>FALSE</ns0:VT>
                         </ns0:COMPU-CONST>
                       </ns0:COMPU-SCALE>
                       <ns0:COMPU-SCALE>
-                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">true</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">true</ns0:UPPER-LIMIT>
+                        <ns0:LOWER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</ns0:UPPER-LIMIT>
                         <ns0:COMPU-CONST>
                           <ns0:VT>TRUE</ns0:VT>
                         </ns0:COMPU-CONST>
@@ -718,7 +718,7 @@
                   <ns0:LONG-NAME>
                     <ns0:L-4 L="EN">sint16_least</ns0:L-4>
                   </ns0:LONG-NAME>
-                  <ns0:CATEGORY>VALUE</ns0:CATEGORY>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
@@ -749,7 +749,7 @@
                   <ns0:LONG-NAME>
                     <ns0:L-4 L="EN">sint32_least</ns0:L-4>
                   </ns0:LONG-NAME>
-                  <ns0:CATEGORY>VALUE</ns0:CATEGORY>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
@@ -796,7 +796,7 @@
                   <ns0:LONG-NAME>
                     <ns0:L-4 L="EN">sint8_least</ns0:L-4>
                   </ns0:LONG-NAME>
-                  <ns0:CATEGORY>VALUE</ns0:CATEGORY>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
@@ -827,7 +827,7 @@
                   <ns0:LONG-NAME>
                     <ns0:L-4 L="EN">uint16_least</ns0:L-4>
                   </ns0:LONG-NAME>
-                  <ns0:CATEGORY>VALUE</ns0:CATEGORY>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
@@ -858,7 +858,7 @@
                   <ns0:LONG-NAME>
                     <ns0:L-4 L="EN">uint32_least</ns0:L-4>
                   </ns0:LONG-NAME>
-                  <ns0:CATEGORY>VALUE</ns0:CATEGORY>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
@@ -905,7 +905,7 @@
                   <ns0:LONG-NAME>
                     <ns0:L-4 L="EN">uint8_least</ns0:L-4>
                   </ns0:LONG-NAME>
-                  <ns0:CATEGORY>VALUE</ns0:CATEGORY>
+                  <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
@@ -1270,10 +1270,12 @@
               <ns0:ELEMENTS>
                 <ns0:IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>NULL_PTR</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">The implementation shall provide the NULL_PTR define with a void pointer to zero definition. ((void *)0)</ns0:L-2>
-                  </ns0:DESC>
                   <ns0:CATEGORY>DATA_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">The implementation shall provide the NULL_PTR define with a void pointer to zero definition. ((void *)0)</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
@@ -1294,10 +1296,12 @@
                 </ns0:IMPLEMENTATION-DATA-TYPE>
                 <ns0:IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>Std_ExtractProtocolHeaderFieldsType</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Type for the function pointer to extract the relevant protocol header fields of the message and the type of the message result of a transformer. - At the time being, this is limited to the types used for C/S communication (i.e., REQUEST and RESPONSE and OK and ERROR).</ns0:L-2>
-                  </ns0:DESC>
                   <ns0:CATEGORY>FUNCTION_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">Type for the function pointer to extract the relevant protocol header fields of the message and the type of the message result of a transformer. - At the time being, this is limited to the types used for C/S communication (i.e., REQUEST and RESPONSE and OK and ERROR).</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
@@ -1312,10 +1316,12 @@
                 </ns0:IMPLEMENTATION-DATA-TYPE>
                 <ns0:IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>Std_MessageResultType</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">This type is used to encode different types of results for response messages. - Currently this encoding is limited to the distinction between OK and ERROR responses.</ns0:L-2>
-                  </ns0:DESC>
                   <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">This type is used to encode different types of results for response messages. -<ns0:BR/>Currently this encoding is limited to the distinction between OK and ERROR<ns0:BR/>responses.</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
@@ -1329,10 +1335,12 @@
                 </ns0:IMPLEMENTATION-DATA-TYPE>
                 <ns0:IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>Std_MessageTypeType</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">This type is used to encode the different type of messages. - Currently this encoding is limited to the distinction between requests and responses in C/S communication.</ns0:L-2>
-                  </ns0:DESC>
                   <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">This type is used to encode the different type of messages. - Currently this encoding is limited to the distinction between requests and responses in C/S communication.</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
@@ -1346,10 +1354,12 @@
                 </ns0:IMPLEMENTATION-DATA-TYPE>
                 <ns0:IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>Std_ReturnType</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">This type can be used as standard API return type which is shared between the RTE and the BSW modules. It shall be defined as follows: typedef uint8 Std_ReturnType;</ns0:L-2>
-                  </ns0:DESC>
                   <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">This type can be used as standard API return type which is shared between the RTE and the BSW modules. It shall be defined as follows: typedef uint8 Std_ReturnType;</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
@@ -1363,10 +1373,12 @@
                 </ns0:IMPLEMENTATION-DATA-TYPE>
                 <ns0:IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>Std_TransformerClass</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Std_TransformerClass is an enumeration where each element represents a transformer class.</ns0:L-2>
-                  </ns0:DESC>
                   <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">Std_TransformerClass is an enumeration where each element represents a transformer class.</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
@@ -1380,10 +1392,12 @@
                 </ns0:IMPLEMENTATION-DATA-TYPE>
                 <ns0:IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>Std_TransformerError</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Std_TransformerError represents a transformer error in the context of a certain transformer chain.</ns0:L-2>
-                  </ns0:DESC>
                   <ns0:CATEGORY>STRUCTURE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">Std_TransformerError represents a transformer error in the context of a certain transformer chain.</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
                   <ns0:SUB-ELEMENTS>
                     <ns0:IMPLEMENTATION-DATA-TYPE-ELEMENT>
                       <ns0:SHORT-NAME>errorCode</ns0:SHORT-NAME>
@@ -1412,10 +1426,12 @@
                 </ns0:IMPLEMENTATION-DATA-TYPE>
                 <ns0:IMPLEMENTATION-DATA-TYPE>
                   <ns0:SHORT-NAME>Std_TransformerErrorCode</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">The type of the Std_TransformerError.</ns0:L-2>
-                  </ns0:DESC>
                   <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">The type of the Std_TransformerError.</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
                   <ns0:SW-DATA-DEF-PROPS>
                     <ns0:SW-DATA-DEF-PROPS-VARIANTS>
                       <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
@@ -1438,71 +1454,6 @@
                       </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
                     </ns0:SW-DATA-DEF-PROPS-VARIANTS>
                   </ns0:SW-DATA-DEF-PROPS>
-                  <ns0:TYPE-EMITTER>Std_Types.h</ns0:TYPE-EMITTER>
-                </ns0:IMPLEMENTATION-DATA-TYPE>
-                <ns0:IMPLEMENTATION-DATA-TYPE>
-                  <ns0:SHORT-NAME>Std_VersionInfoType</ns0:SHORT-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">This type shall be used to request the version of a BSW module using the &lt;Module name&gt;_GetVersionInfo() function.</ns0:L-2>
-                  </ns0:DESC>
-                  <ns0:CATEGORY>STRUCTURE</ns0:CATEGORY>
-                  <ns0:SUB-ELEMENTS>
-                    <ns0:IMPLEMENTATION-DATA-TYPE-ELEMENT>
-                      <ns0:SHORT-NAME>vendorID</ns0:SHORT-NAME>
-                      <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
-                      <ns0:SW-DATA-DEF-PROPS>
-                        <ns0:SW-DATA-DEF-PROPS-VARIANTS>
-                          <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                            <ns0:IMPLEMENTATION-DATA-TYPE-REF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/Platform/ImplementationDataTypes_Blueprint/uint16</ns0:IMPLEMENTATION-DATA-TYPE-REF>
-                          </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                        </ns0:SW-DATA-DEF-PROPS-VARIANTS>
-                      </ns0:SW-DATA-DEF-PROPS>
-                    </ns0:IMPLEMENTATION-DATA-TYPE-ELEMENT>
-                    <ns0:IMPLEMENTATION-DATA-TYPE-ELEMENT>
-                      <ns0:SHORT-NAME>moduleID</ns0:SHORT-NAME>
-                      <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
-                      <ns0:SW-DATA-DEF-PROPS>
-                        <ns0:SW-DATA-DEF-PROPS-VARIANTS>
-                          <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                            <ns0:IMPLEMENTATION-DATA-TYPE-REF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/Platform/ImplementationDataTypes_Blueprint/uint16</ns0:IMPLEMENTATION-DATA-TYPE-REF>
-                          </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                        </ns0:SW-DATA-DEF-PROPS-VARIANTS>
-                      </ns0:SW-DATA-DEF-PROPS>
-                    </ns0:IMPLEMENTATION-DATA-TYPE-ELEMENT>
-                    <ns0:IMPLEMENTATION-DATA-TYPE-ELEMENT>
-                      <ns0:SHORT-NAME>sw_major_version</ns0:SHORT-NAME>
-                      <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
-                      <ns0:SW-DATA-DEF-PROPS>
-                        <ns0:SW-DATA-DEF-PROPS-VARIANTS>
-                          <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                            <ns0:IMPLEMENTATION-DATA-TYPE-REF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/Platform/ImplementationDataTypes_Blueprint/uint8</ns0:IMPLEMENTATION-DATA-TYPE-REF>
-                          </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                        </ns0:SW-DATA-DEF-PROPS-VARIANTS>
-                      </ns0:SW-DATA-DEF-PROPS>
-                    </ns0:IMPLEMENTATION-DATA-TYPE-ELEMENT>
-                    <ns0:IMPLEMENTATION-DATA-TYPE-ELEMENT>
-                      <ns0:SHORT-NAME>sw_minor_version</ns0:SHORT-NAME>
-                      <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
-                      <ns0:SW-DATA-DEF-PROPS>
-                        <ns0:SW-DATA-DEF-PROPS-VARIANTS>
-                          <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                            <ns0:IMPLEMENTATION-DATA-TYPE-REF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/Platform/ImplementationDataTypes_Blueprint/uint8</ns0:IMPLEMENTATION-DATA-TYPE-REF>
-                          </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                        </ns0:SW-DATA-DEF-PROPS-VARIANTS>
-                      </ns0:SW-DATA-DEF-PROPS>
-                    </ns0:IMPLEMENTATION-DATA-TYPE-ELEMENT>
-                    <ns0:IMPLEMENTATION-DATA-TYPE-ELEMENT>
-                      <ns0:SHORT-NAME>sw_patch_version</ns0:SHORT-NAME>
-                      <ns0:CATEGORY>TYPE_REFERENCE</ns0:CATEGORY>
-                      <ns0:SW-DATA-DEF-PROPS>
-                        <ns0:SW-DATA-DEF-PROPS-VARIANTS>
-                          <ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                            <ns0:IMPLEMENTATION-DATA-TYPE-REF DEST="IMPLEMENTATION-DATA-TYPE">/AUTOSAR/Platform/ImplementationDataTypes_Blueprint/uint8</ns0:IMPLEMENTATION-DATA-TYPE-REF>
-                          </ns0:SW-DATA-DEF-PROPS-CONDITIONAL>
-                        </ns0:SW-DATA-DEF-PROPS-VARIANTS>
-                      </ns0:SW-DATA-DEF-PROPS>
-                    </ns0:IMPLEMENTATION-DATA-TYPE-ELEMENT>
-                  </ns0:SUB-ELEMENTS>
                   <ns0:TYPE-EMITTER>Std_Types.h</ns0:TYPE-EMITTER>
                 </ns0:IMPLEMENTATION-DATA-TYPE>
               </ns0:ELEMENTS>

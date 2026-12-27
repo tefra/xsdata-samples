@@ -255,33 +255,31 @@ class CouplingPortFifo:
 
     @dataclass(kw_only=True)
     class Shaper:
-        coupling_port_asynchronous_traffic_shaper: (
-            CouplingPortAsynchronousTrafficShaper | None
+        coupling_port_asynchronous_traffic_shaper_or_coupling_port_credit_based_shaper_or_coupling_port_enhanced_traffic_shaper: (
+            CouplingPortAsynchronousTrafficShaper
+            | CouplingPortCreditBasedShaper
+            | CouplingPortEnhancedTrafficShaper
+            | None
         ) = field(
             default=None,
             metadata={
-                "name": "COUPLING-PORT-ASYNCHRONOUS-TRAFFIC-SHAPER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        coupling_port_credit_based_shaper: (
-            CouplingPortCreditBasedShaper | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "COUPLING-PORT-CREDIT-BASED-SHAPER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        coupling_port_enhanced_traffic_shaper: (
-            CouplingPortEnhancedTrafficShaper | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "COUPLING-PORT-ENHANCED-TRAFFIC-SHAPER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "COUPLING-PORT-ASYNCHRONOUS-TRAFFIC-SHAPER",
+                        "type": CouplingPortAsynchronousTrafficShaper,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "COUPLING-PORT-CREDIT-BASED-SHAPER",
+                        "type": CouplingPortCreditBasedShaper,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "COUPLING-PORT-ENHANCED-TRAFFIC-SHAPER",
+                        "type": CouplingPortEnhancedTrafficShaper,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

@@ -96,23 +96,24 @@ class TransmissionComSpecProps:
 
     @dataclass(kw_only=True)
     class OnChangeDataPrototypes:
-        data_prototype_in_port_interface_ref: list[
+        data_prototype_in_port_interface_ref_or_implementation_data_type_element_in_port_interface_ref: list[
             DataPrototypeInPortInterfaceRef
+            | ImplementationDataTypeElementInPortInterfaceRef
         ] = field(
             default_factory=list,
             metadata={
-                "name": "DATA-PROTOTYPE-IN-PORT-INTERFACE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        implementation_data_type_element_in_port_interface_ref: list[
-            ImplementationDataTypeElementInPortInterfaceRef
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "IMPLEMENTATION-DATA-TYPE-ELEMENT-IN-PORT-INTERFACE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DATA-PROTOTYPE-IN-PORT-INTERFACE-REF",
+                        "type": DataPrototypeInPortInterfaceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IMPLEMENTATION-DATA-TYPE-ELEMENT-IN-PORT-INTERFACE-REF",
+                        "type": ImplementationDataTypeElementInPortInterfaceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

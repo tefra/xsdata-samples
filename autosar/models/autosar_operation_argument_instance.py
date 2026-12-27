@@ -28,8 +28,8 @@ class AutosarOperationArgumentInstance:
     This way it is possible to reference an argument instance in the
     occurrence expression formula. The argument instance can target to one
     of the following arguments: * a whole argument used in an operation of
-    a PortPrototype with ClientServerInterface * an element inside of a
-    composite argument used in an operation of a PortPrototype with
+    a PortPrototype typed by a ClientServerInterface * an element inside of
+    a composite argument used in an operation of a PortPrototype typed by a
     ClientServerInterface.
 
     :ivar short_name: This specifies an identifying shortName for the

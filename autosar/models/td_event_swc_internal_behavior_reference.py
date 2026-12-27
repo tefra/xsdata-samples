@@ -62,7 +62,7 @@ class TdEventSwcInternalBehaviorReference:
     :ivar clock_reference_ref: Optional reference to a clock that holds
         the time base for an TD event.
     :ivar occurrence_expression: The occurrence expression for this
-        event.
+        TimingDescriptionEvent
     :ivar component_iref: The context for the scope of this timing
         event.
     :ivar referenced_td_event_swc_ref: The referenced timing description

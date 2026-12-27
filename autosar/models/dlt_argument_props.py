@@ -54,6 +54,10 @@ class DltArgumentProps:
         subElements of DltArgumentProps that defines a Structure.
     :ivar length: Describes the DltArgument length in case of Arrays and
         Strings in number of BaseTypes.
+    :ivar network_rep: Definition of the networkRepresentation of the
+        DltArgument. This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar network_representations: Definition of the
         networkRepresentation of the DltArgument. The upper multiplicity
         of this role has been increased to * due to resolving an
@@ -167,6 +171,14 @@ class DltArgumentProps:
         default=None,
         metadata={
             "name": "LENGTH",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    network_rep: SwDataDefProps | None = field(
+        default=None,
+        metadata={
+            "name": "NETWORK-REP",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

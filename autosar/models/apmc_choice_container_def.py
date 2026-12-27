@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .admin_data import (
     AdminData,
@@ -633,186 +634,149 @@ class ApmcParamConfContainerDef:
 
     @dataclass(kw_only=True)
     class Containers:
-        apmc_choice_container_def: list[ApmcChoiceContainerDef] = field(
+        apmc_choice_container_def_or_apmc_param_conf_container_def: list[
+            ApmcChoiceContainerDef | ApmcParamConfContainerDef
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "APMC-CHOICE-CONTAINER-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_param_conf_container_def: list[ApmcParamConfContainerDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-PARAM-CONF-CONTAINER-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "APMC-CHOICE-CONTAINER-DEF",
+                        "type": ApmcChoiceContainerDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-PARAM-CONF-CONTAINER-DEF",
+                        "type": ForwardRef("ApmcParamConfContainerDef"),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class Elements:
-        apmc_boolean_param_def: list[ApmcBooleanParamDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-BOOLEAN-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_choice_container_reference_def: list[
-            ApmcChoiceContainerReferenceDef
+        choice: list[
+            ApmcBooleanParamDef
+            | ApmcChoiceContainerReferenceDef
+            | ApmcContainerReferenceDef
+            | ApmcEnumerationParamDef
+            | ApmcFloatParamDef
+            | ApmcForeignReferenceDef
+            | ApmcInstanceReferenceDef
+            | ApmcIntegerParamDef
+            | ApmcIpV4AddressParamDef
+            | ApmcIpV6AddressParamDef
+            | ApmcMacAddressParamDef
+            | ApmcRevisionLabelParamDef
+            | ApmcStringParamDef
+            | ApmcStrongRevisionLabelParamDef
+            | ApmcUpstreamDocForeignReferenceDef
+            | ApmcUpstreamDocInstanceReferenceDef
+            | ApmcUriForeignReferenceDef
+            | ApmcUriInstanceReferenceDef
+            | ApmcUriParamDef
         ] = field(
             default_factory=list,
             metadata={
-                "name": "APMC-CHOICE-CONTAINER-REFERENCE-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_container_reference_def: list[ApmcContainerReferenceDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-CONTAINER-REFERENCE-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_enumeration_param_def: list[ApmcEnumerationParamDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-ENUMERATION-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_float_param_def: list[ApmcFloatParamDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-FLOAT-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_foreign_reference_def: list[ApmcForeignReferenceDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-FOREIGN-REFERENCE-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_instance_reference_def: list[ApmcInstanceReferenceDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-INSTANCE-REFERENCE-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_integer_param_def: list[ApmcIntegerParamDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-INTEGER-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_ip_v4_address_param_def: list[ApmcIpV4AddressParamDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-IP-V4-ADDRESS-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_ip_v6_address_param_def: list[ApmcIpV6AddressParamDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-IP-V6-ADDRESS-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_mac_address_param_def: list[ApmcMacAddressParamDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-MAC-ADDRESS-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_revision_label_param_def: list[ApmcRevisionLabelParamDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-REVISION-LABEL-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_string_param_def: list[ApmcStringParamDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-STRING-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_strong_revision_label_param_def: list[
-            ApmcStrongRevisionLabelParamDef
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-STRONG-REVISION-LABEL-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_upstream_doc_foreign_reference_def: list[
-            ApmcUpstreamDocForeignReferenceDef
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-UPSTREAM-DOC-FOREIGN-REFERENCE-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_upstream_doc_instance_reference_def: list[
-            ApmcUpstreamDocInstanceReferenceDef
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-UPSTREAM-DOC-INSTANCE-REFERENCE-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_uri_foreign_reference_def: list[ApmcUriForeignReferenceDef] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "APMC-URI-FOREIGN-REFERENCE-DEF",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        apmc_uri_instance_reference_def: list[ApmcUriInstanceReferenceDef] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "APMC-URI-INSTANCE-REFERENCE-DEF",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        apmc_uri_param_def: list[ApmcUriParamDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-URI-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "APMC-BOOLEAN-PARAM-DEF",
+                        "type": ApmcBooleanParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-CHOICE-CONTAINER-REFERENCE-DEF",
+                        "type": ApmcChoiceContainerReferenceDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-CONTAINER-REFERENCE-DEF",
+                        "type": ApmcContainerReferenceDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-ENUMERATION-PARAM-DEF",
+                        "type": ApmcEnumerationParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-FLOAT-PARAM-DEF",
+                        "type": ApmcFloatParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-FOREIGN-REFERENCE-DEF",
+                        "type": ApmcForeignReferenceDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-INSTANCE-REFERENCE-DEF",
+                        "type": ApmcInstanceReferenceDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-INTEGER-PARAM-DEF",
+                        "type": ApmcIntegerParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-IP-V4-ADDRESS-PARAM-DEF",
+                        "type": ApmcIpV4AddressParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-IP-V6-ADDRESS-PARAM-DEF",
+                        "type": ApmcIpV6AddressParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-MAC-ADDRESS-PARAM-DEF",
+                        "type": ApmcMacAddressParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-REVISION-LABEL-PARAM-DEF",
+                        "type": ApmcRevisionLabelParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-STRING-PARAM-DEF",
+                        "type": ApmcStringParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-STRONG-REVISION-LABEL-PARAM-DEF",
+                        "type": ApmcStrongRevisionLabelParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-UPSTREAM-DOC-FOREIGN-REFERENCE-DEF",
+                        "type": ApmcUpstreamDocForeignReferenceDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-UPSTREAM-DOC-INSTANCE-REFERENCE-DEF",
+                        "type": ApmcUpstreamDocInstanceReferenceDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-URI-FOREIGN-REFERENCE-DEF",
+                        "type": ApmcUriForeignReferenceDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-URI-INSTANCE-REFERENCE-DEF",
+                        "type": ApmcUriInstanceReferenceDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-URI-PARAM-DEF",
+                        "type": ApmcUriParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

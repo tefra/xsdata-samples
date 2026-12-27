@@ -3,7 +3,7 @@
   <ns0:ADMIN-DATA>
     <ns0:LANGUAGE>EN</ns0:LANGUAGE>
     <ns0:USED-LANGUAGES>
-      <ns0:L-10 L="EN" xml:space="preserve">EN</ns0:L-10>
+      <ns0:L-10 L="EN">EN</ns0:L-10>
     </ns0:USED-LANGUAGES>
   </ns0:ADMIN-DATA>
   <ns0:AR-PACKAGES>
@@ -71,6 +71,42 @@
                       </ns0:INTERPOLATION-ROUTINES>
                       <ns0:SW-RECORD-LAYOUT-REF BASE="iflBase" DEST="SW-RECORD-LAYOUT">SwRecordLayouts_Blueprint/Map_f32</ns0:SW-RECORD-LAYOUT-REF>
                     </ns0:INTERPOLATION-ROUTINE-MAPPING>
+                    <ns0:INTERPOLATION-ROUTINE-MAPPING>
+                      <ns0:INTERPOLATION-ROUTINES>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">IpoCub_f32</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="iflBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifl_IpoCub_f32</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                      </ns0:INTERPOLATION-ROUTINES>
+                      <ns0:SW-RECORD-LAYOUT-REF BASE="iflBase" DEST="SW-RECORD-LAYOUT">SwRecordLayouts_Blueprint/Cub_f32</ns0:SW-RECORD-LAYOUT-REF>
+                    </ns0:INTERPOLATION-ROUTINE-MAPPING>
+                    <ns0:INTERPOLATION-ROUTINE-MAPPING>
+                      <ns0:INTERPOLATION-ROUTINES>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="Ifl_IpoCur_{InTypeMn}_f32">Ifl_IpoCur_InTypeMn_f32</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="iflBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifl_IpoCur_InTypeMn_f32</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                      </ns0:INTERPOLATION-ROUTINES>
+                      <ns0:SW-RECORD-LAYOUT-REF BASE="iflBase" DEST="SW-RECORD-LAYOUT">SwRecordLayouts_Blueprint/Curve_f32</ns0:SW-RECORD-LAYOUT-REF>
+                    </ns0:INTERPOLATION-ROUTINE-MAPPING>
+                    <ns0:INTERPOLATION-ROUTINE-MAPPING>
+                      <ns0:INTERPOLATION-ROUTINES>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="Ifl_IpoMap_{InTypeMn}_f32">Ifl_IpoMap_InTypeMn_f32</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="iflBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifl_IpoMap_InTypeMn_f32</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                      </ns0:INTERPOLATION-ROUTINES>
+                      <ns0:SW-RECORD-LAYOUT-REF BASE="iflBase" DEST="SW-RECORD-LAYOUT">SwRecordLayouts_Blueprint/Map_f32</ns0:SW-RECORD-LAYOUT-REF>
+                    </ns0:INTERPOLATION-ROUTINE-MAPPING>
+                    <ns0:INTERPOLATION-ROUTINE-MAPPING>
+                      <ns0:INTERPOLATION-ROUTINES>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="Ifl_IpoCub_{InTypeMn}_f32">Ifl_IpoCub_InTypeMn_f32</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="iflBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifl_IpoCub_InTypeMn_f32</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                      </ns0:INTERPOLATION-ROUTINES>
+                      <ns0:SW-RECORD-LAYOUT-REF BASE="iflBase" DEST="SW-RECORD-LAYOUT">SwRecordLayouts_Blueprint/Cub_f32</ns0:SW-RECORD-LAYOUT-REF>
+                    </ns0:INTERPOLATION-ROUTINE-MAPPING>
                   </ns0:INTERPOLATION-ROUTINE-MAPPINGS>
                 </ns0:INTERPOLATION-ROUTINE-MAPPING-SET>
               </ns0:ELEMENTS>
@@ -81,10 +117,10 @@
               <ns0:ELEMENTS>
                 <ns0:SW-RECORD-LAYOUT>
                   <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Distr_f32</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>COM_AXIS</ns0:CATEGORY>
                   <ns0:SW-RECORD-LAYOUT-GROUP>
                     <ns0:SW-RECORD-LAYOUT-V>
                       <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">N</ns0:SHORT-LABEL>
-                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint32</ns0:BASE-TYPE-REF>
                       <ns0:SW-RECORD-LAYOUT-V-AXIS>1</ns0:SW-RECORD-LAYOUT-V-AXIS>
                       <ns0:SW-RECORD-LAYOUT-V-PROP>COUNT</ns0:SW-RECORD-LAYOUT-V-PROP>
                     </ns0:SW-RECORD-LAYOUT-V>
@@ -95,7 +131,6 @@
                       <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
                       <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
                       <ns0:SW-RECORD-LAYOUT-V>
-                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</ns0:BASE-TYPE-REF>
                         <ns0:SW-RECORD-LAYOUT-V-AXIS>1</ns0:SW-RECORD-LAYOUT-V-AXIS>
                         <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
                       </ns0:SW-RECORD-LAYOUT-V>
@@ -107,7 +142,6 @@
                   <ns0:SW-RECORD-LAYOUT-GROUP>
                     <ns0:SW-RECORD-LAYOUT-V>
                       <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">N</ns0:SHORT-LABEL>
-                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint32</ns0:BASE-TYPE-REF>
                       <ns0:SW-RECORD-LAYOUT-V-AXIS>1</ns0:SW-RECORD-LAYOUT-V-AXIS>
                       <ns0:SW-RECORD-LAYOUT-V-PROP>COUNT</ns0:SW-RECORD-LAYOUT-V-PROP>
                     </ns0:SW-RECORD-LAYOUT-V>
@@ -119,7 +153,6 @@
                       <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
                       <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
                       <ns0:SW-RECORD-LAYOUT-V>
-                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</ns0:BASE-TYPE-REF>
                         <ns0:SW-RECORD-LAYOUT-V-AXIS>1</ns0:SW-RECORD-LAYOUT-V-AXIS>
                         <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
                       </ns0:SW-RECORD-LAYOUT-V>
@@ -131,7 +164,6 @@
                       <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
                       <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
                       <ns0:SW-RECORD-LAYOUT-V>
-                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</ns0:BASE-TYPE-REF>
                         <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
                         <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
                         <ns0:SW-RECORD-LAYOUT-V-INDEX>X</ns0:SW-RECORD-LAYOUT-V-INDEX>
@@ -144,13 +176,11 @@
                   <ns0:SW-RECORD-LAYOUT-GROUP>
                     <ns0:SW-RECORD-LAYOUT-V>
                       <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Nx</ns0:SHORT-LABEL>
-                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint32</ns0:BASE-TYPE-REF>
                       <ns0:SW-RECORD-LAYOUT-V-AXIS>1</ns0:SW-RECORD-LAYOUT-V-AXIS>
                       <ns0:SW-RECORD-LAYOUT-V-PROP>COUNT</ns0:SW-RECORD-LAYOUT-V-PROP>
                     </ns0:SW-RECORD-LAYOUT-V>
                     <ns0:SW-RECORD-LAYOUT-V>
                       <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Ny</ns0:SHORT-LABEL>
-                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/uint32</ns0:BASE-TYPE-REF>
                       <ns0:SW-RECORD-LAYOUT-V-AXIS>2</ns0:SW-RECORD-LAYOUT-V-AXIS>
                       <ns0:SW-RECORD-LAYOUT-V-PROP>COUNT</ns0:SW-RECORD-LAYOUT-V-PROP>
                     </ns0:SW-RECORD-LAYOUT-V>
@@ -162,7 +192,6 @@
                       <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
                       <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
                       <ns0:SW-RECORD-LAYOUT-V>
-                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</ns0:BASE-TYPE-REF>
                         <ns0:SW-RECORD-LAYOUT-V-AXIS>1</ns0:SW-RECORD-LAYOUT-V-AXIS>
                         <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
                       </ns0:SW-RECORD-LAYOUT-V>
@@ -175,7 +204,6 @@
                       <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
                       <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
                       <ns0:SW-RECORD-LAYOUT-V>
-                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</ns0:BASE-TYPE-REF>
                         <ns0:SW-RECORD-LAYOUT-V-AXIS>2</ns0:SW-RECORD-LAYOUT-V-AXIS>
                         <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
                       </ns0:SW-RECORD-LAYOUT-V>
@@ -193,7 +221,6 @@
                         <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
                         <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
                         <ns0:SW-RECORD-LAYOUT-V>
-                          <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</ns0:BASE-TYPE-REF>
                           <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
                           <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
                           <ns0:SW-RECORD-LAYOUT-V-INDEX>X Y</ns0:SW-RECORD-LAYOUT-V-INDEX>
@@ -204,6 +231,7 @@
                 </ns0:SW-RECORD-LAYOUT>
                 <ns0:SW-RECORD-LAYOUT>
                   <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Curve_f32</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>CURVE</ns0:CATEGORY>
                   <ns0:SW-RECORD-LAYOUT-GROUP>
                     <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
                     <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
@@ -212,7 +240,6 @@
                     <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
                     <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
                     <ns0:SW-RECORD-LAYOUT-V>
-                      <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</ns0:BASE-TYPE-REF>
                       <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
                       <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
                       <ns0:SW-RECORD-LAYOUT-V-INDEX>X</ns0:SW-RECORD-LAYOUT-V-INDEX>
@@ -221,6 +248,7 @@
                 </ns0:SW-RECORD-LAYOUT>
                 <ns0:SW-RECORD-LAYOUT>
                   <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Map_f32</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>MAP</ns0:CATEGORY>
                   <ns0:SW-RECORD-LAYOUT-GROUP>
                     <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
                     <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
@@ -234,11 +262,39 @@
                       <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
                       <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
                       <ns0:SW-RECORD-LAYOUT-V>
-                        <ns0:BASE-TYPE-REF DEST="SW-BASE-TYPE">/AUTOSAR/Platform/BaseTypes_Blueprint/float32</ns0:BASE-TYPE-REF>
                         <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
                         <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
                         <ns0:SW-RECORD-LAYOUT-V-INDEX>X Y</ns0:SW-RECORD-LAYOUT-V-INDEX>
                       </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Cub_f32</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>CUBOID</ns0:CATEGORY>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>3</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>Z</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>1</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>X</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-GROUP>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>2</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>Y</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                        <ns0:SW-RECORD-LAYOUT-V>
+                          <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                          <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                          <ns0:SW-RECORD-LAYOUT-V-INDEX>Z X Y</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                        </ns0:SW-RECORD-LAYOUT-V>
+                      </ns0:SW-RECORD-LAYOUT-GROUP>
                     </ns0:SW-RECORD-LAYOUT-GROUP>
                   </ns0:SW-RECORD-LAYOUT-GROUP>
                 </ns0:SW-RECORD-LAYOUT>

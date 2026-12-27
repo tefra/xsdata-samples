@@ -28,8 +28,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ClientServerInterfaceMapping:
     """
-    Defines the mapping of [ARMetaClass{ClientServerOperation}]s in context
-    of two different [ARMetaClass{ClientServerInterface}]s.
+    Defines the mapping of ClientServerOperations in context of two
+    different ClientServerInterfaces.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -262,30 +262,31 @@ class ClientServerInterfaceMapping:
 
     @dataclass(kw_only=True)
     class BlueprintPolicys:
-        blueprint_policy_list: list[BlueprintPolicyList] = field(
+        blueprint_policy_list_or_blueprint_policy_not_modifiable_or_blueprint_policy_single: list[
+            BlueprintPolicyList
+            | BlueprintPolicyNotModifiable
+            | BlueprintPolicySingle
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "BLUEPRINT-POLICY-LIST",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        blueprint_policy_not_modifiable: list[BlueprintPolicyNotModifiable] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        blueprint_policy_single: list[BlueprintPolicySingle] = field(
-            default_factory=list,
-            metadata={
-                "name": "BLUEPRINT-POLICY-SINGLE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BLUEPRINT-POLICY-LIST",
+                        "type": BlueprintPolicyList,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
+                        "type": BlueprintPolicyNotModifiable,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-SINGLE",
+                        "type": BlueprintPolicySingle,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

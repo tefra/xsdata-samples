@@ -63,11 +63,10 @@ class ArgumentDataPrototype:
     :ivar direction: This attribute specifies the direction of the
         argument.
     :ivar server_argument_impl_policy: This defines how the argument
-        type of the servers [ARMetaClass{RunnableEntity}] is
-        implemented. If the attribute is not defined this has the same
-        semantics as if the attribute is set to the value
-        [ARMetaClassRole{useArgumentType}{ServerArgumentImplPolicyEnum}]
-        for primitive arguments and structures.
+        type of the servers RunnableEntity is implemented. If the
+        attribute is not defined this has the same semantics as if the
+        attribute is set to the value useArgumentType for primitive
+        arguments and structures.
     :ivar type_blueprints: This allows to denote the intended type
         within blueprints. It shall be replaced by a proper type when
         deriving Interfaces from the Blueprint. Use instead

@@ -32,10 +32,10 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class EocExecutableEntityRefGroup:
     """
-    This is used to specify a group (composite) consisting of Execution
-    Order Constraint Executable Entity References (leaves) and/or further
-    Execution Order Constraint Executable Entity Reference Groups
-    (composite).
+    Specifies a group (composite view) of ExecutableEntitys.
+
+    A EOCExecutableEntityRefGroup may reference further
+    EOCExecutableEntityRefGroups.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -65,12 +65,11 @@ class EocExecutableEntityRefGroup:
     :ivar direct_successor_refs: The direct successor of an executable
         entity or a group of executable entities.
     :ivar let_data_exchange_paradigm: Specifies the data exchange
-        paradigm between [ARMetaClass{ExecutableEntity}]s within a LET
-        interval.
+        paradigm between ExecutableEntitys within a LET interval.
     :ivar let_interval_refs: This association references the
         TimingDescriptionEventChain that plays the role of a LET
         interval the executable entities in the group are assigned to.
-        [ARTraceRefExt{constr_4554}] applies.
+        constr_4554 applies.
     :ivar max_cycle_repetitions: '''Repetitive Execution Order
         Constraint only:''' The number of repetitions (cycles) of the
         event in the Repetitive Execution Order Constraint.
@@ -81,9 +80,9 @@ class EocExecutableEntityRefGroup:
         this attribute specifies the number of slots every cycle of the
         Execution Order Constraint is consisting of.
     :ivar max_slots_per_cycle: '''Repetitive Execution Order Constraint
-        only:''' The number of [ARMetaClass{ExecutableEntity}]s (slots)
-        that are executed in a given order within a cycle, for the
-        Repetitive Execution Order Constraint.
+        only:''' The number of ExecutableEntitys (slots) that are
+        executed in a given order within a cycle, for the Repetitive
+        Execution Order Constraint.
     :ivar nested_element_refs: This association is used to establish
         hierarchies of EOCEER Groups and References.
     :ivar successor_refs: The logical successor of an executable entity

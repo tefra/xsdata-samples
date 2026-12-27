@@ -1,36 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00054.xsd">
-  <!--    AUTOSAR General Blueprints    -->
-  <!--   
-    Document Owner:                 AUTOSAR
-    Document Responsibility:        AUTOSAR
-    Document Identification Number: 931
-    Document Status:                published
-    Part of AUTOSAR Standard:       Adaptive Platform
-    Part of Standard Release:       R25-11
-    Date:                           2025-11-27
-   -->
-  <!--Disclaimer
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00055.xsd">
+  <!-- Document information
 
-This work (specification and/or software implementation) and the material
-contained in it, as released by AUTOSAR, is for the purpose of information
-only. AUTOSAR and the companies that have contributed to it shall not be liable
-for any use of the work.
+    Document Title:           Collection of blueprints for AUTOSAR Adaptive Platform M1 models
+    Document Category:        Model (MOD)
+    Document UID:             931
+    Document Status:          published
+    Part of AUTOSAR Standard: Adaptive Platform
+    Part of Standard Release: R26-11
+    Date:                     2026-11-26
+  -->
+  <!-- Disclaimer
 
-The material contained in this work is protected by copyright and other types
-of intellectual property rights. The commercial exploitation of the material
-contained in this work requires a license to such intellectual property rights.
+    This work (specification and/or software implementation) and the material
+    contained in it, as released by AUTOSAR, is for the purpose of information
+    only. AUTOSAR and the companies that have contributed to it shall not be liable
+    for any use of the work.
 
-This work may be utilized or reproduced without any modification, in any form
-or by any means, for informational purposes only. For any other purpose, no
-part of the work may be utilized or reproduced, in any form or by any means,
-without permission in writing from the publisher.
+    The material contained in this work is protected by copyright and other types
+    of intellectual property rights. The commercial exploitation of the material
+    contained in this work requires a license to such intellectual property rights.
 
-The work has been developed for automotive applications only. It has neither
-been developed, nor tested for non-automotive applications.
+    This work may be utilized or reproduced without any modification, in any form
+    or by any means, for informational purposes only. For any other purpose, no
+    part of the work may be utilized or reproduced, in any form or by any means,
+    without permission in writing from the publisher.
 
-The word AUTOSAR and the AUTOSAR logo are registered trademarks.
--->
+    The work has been developed for automotive applications only. It has neither
+    been developed, nor tested for non-automotive applications.
+
+    The word AUTOSAR and the AUTOSAR logo are registered trademarks.
+  -->
   <ADMIN-DATA>
     <LANGUAGE>EN</LANGUAGE>
     <USED-LANGUAGES>
@@ -42,7 +42,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
       <SHORT-NAME>AUTOSAR</SHORT-NAME>
       <AR-PACKAGES>
         <AR-PACKAGE>
-          <SHORT-NAME>VehicleUpdateAndConfigurationManagement</SHORT-NAME>
+          <SHORT-NAME>ap_vucm</SHORT-NAME>
           <AR-PACKAGES>
             <AR-PACKAGE>
               <SHORT-NAME>AdaptiveApplicationSwComponentTypes_Blueprint</SHORT-NAME>
@@ -110,14 +110,14 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <REQUIRED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/UpdateAndConfigurationManagement/ServiceInterfaces_Blueprint/PackageManagement</REQUIRED-INTERFACE-TREF>
+                      <REQUIRED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/AUTOSAR/ap_ucm/ServiceInterfaces_Blueprint/PackageManagement</REQUIRED-INTERFACE-TREF>
                     </R-PORT-PROTOTYPE>
                   </PORTS>
                 </ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
               </ELEMENTS>
             </AR-PACKAGE>
             <AR-PACKAGE>
-              <SHORT-NAME>ApApplicationErrors_Blueprint</SHORT-NAME>
+              <SHORT-NAME>ApplicationErrors_Blueprint</SHORT-NAME>
               <CATEGORY>BLUEPRINT</CATEGORY>
               <ELEMENTS>
                 <AP-APPLICATION-ERROR-DOMAIN>
@@ -139,7 +139,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Package authentication failed.</L-2>
                   </DESC>
                   <ERROR-CODE>8</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kBlockInconsistent</SHORT-NAME>
@@ -147,7 +147,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Consistency check for transferred block failed.</L-2>
                   </DESC>
                   <ERROR-CODE>25</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kBusyWithCampaign</SHORT-NAME>
@@ -155,7 +155,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Campaign has already started.</L-2>
                   </DESC>
                   <ERROR-CODE>34</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kCancelFailed</SHORT-NAME>
@@ -163,7 +163,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Cancel failed.</L-2>
                   </DESC>
                   <ERROR-CODE>16</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kDeltaIncompatible</SHORT-NAME>
@@ -171,7 +171,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Delta package dependency check failed.</L-2>
                   </DESC>
                   <ERROR-CODE>29</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kPackageVersionIncompatible</SHORT-NAME>
@@ -179,7 +179,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">The version of the Software or Vehicle Package to be processed is not compatible with the current version of UCM or V-UCM.</L-2>
                   </DESC>
                   <ERROR-CODE>24</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kBlockIncorrect</SHORT-NAME>
@@ -187,7 +187,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">The same block number is received twice.</L-2>
                   </DESC>
                   <ERROR-CODE>2</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kBlockSizeIncorrect</SHORT-NAME>
@@ -195,7 +195,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">The size of the block exceeds the provided block size from TransferStart or TransferVehiclePackage.</L-2>
                   </DESC>
                   <ERROR-CODE>30</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kSizeIncorrect</SHORT-NAME>
@@ -203,7 +203,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">The size of the Software or Vehicle Package exceeds the provided size in TransferStart.</L-2>
                   </DESC>
                   <ERROR-CODE>3</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kDataInsufficient</SHORT-NAME>
@@ -211,7 +211,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">TransferExit has been called but total transferred data size does not match expected data size provided with TransferStart call.</L-2>
                   </DESC>
                   <ERROR-CODE>6</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kMemoryInsufficient</SHORT-NAME>
@@ -219,7 +219,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Insufficient memory to perform operation.</L-2>
                   </DESC>
                   <ERROR-CODE>1</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kChecksumDescriptionInvalid</SHORT-NAME>
@@ -227,7 +227,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Checksum attribute not recognised.</L-2>
                   </DESC>
                   <ERROR-CODE>35</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kPackageManifestInvalid</SHORT-NAME>
@@ -235,7 +235,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Package manifest could not be read.</L-2>
                   </DESC>
                   <ERROR-CODE>13</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kTransferIdInvalid</SHORT-NAME>
@@ -243,7 +243,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">The Transfer ID is invalid.</L-2>
                   </DESC>
                   <ERROR-CODE>4</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kDependencyMissing</SHORT-NAME>
@@ -251,7 +251,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Activation is not allowed because dependencies are missing.</L-2>
                   </DESC>
                   <ERROR-CODE>21</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kNewCampaignDisabled</SHORT-NAME>
@@ -259,7 +259,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">New campaigns are disabled, calling AllowCampaign will enable new campaigns.</L-2>
                   </DESC>
                   <ERROR-CODE>31</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kNotAbleToRevertPackages</SHORT-NAME>
@@ -267,7 +267,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">RevertProcessedSwPackages failed.</L-2>
                   </DESC>
                   <ERROR-CODE>15</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kOldVersion</SHORT-NAME>
@@ -275,7 +275,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Software Package version is too old.</L-2>
                   </DESC>
                   <ERROR-CODE>9</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kOperationNotPermitted</SHORT-NAME>
@@ -283,7 +283,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">The operation is not supported in the current context.</L-2>
                   </DESC>
                   <ERROR-CODE>5</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kPackageInconsistent</SHORT-NAME>
@@ -291,7 +291,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Package integrity check failed.</L-2>
                   </DESC>
                   <ERROR-CODE>7</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kPrepareUpdateFailed</SHORT-NAME>
@@ -299,7 +299,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Error during update preparation step.</L-2>
                   </DESC>
                   <ERROR-CODE>19</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kProcessedSoftwarePackageInconsistent</SHORT-NAME>
@@ -307,7 +307,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">The processed Software Package integrity check has failed.</L-2>
                   </DESC>
                   <ERROR-CODE>23</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kProcessSwPackageCanceled</SHORT-NAME>
@@ -315,7 +315,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">The processing operation has been interrupted by a Cancel() call.</L-2>
                   </DESC>
                   <ERROR-CODE>22</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kServiceBusy</SHORT-NAME>
@@ -323,7 +323,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Another processing is already ongoing and therefore the current processing request has to be rejected.</L-2>
                   </DESC>
                   <ERROR-CODE>12</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kSoftwareClusterMissing</SHORT-NAME>
@@ -331,7 +331,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">The Software Cluster is not present in the Machine.</L-2>
                   </DESC>
                   <ERROR-CODE>37</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kSwclRemovalDenied</SHORT-NAME>
@@ -339,7 +339,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Attempt to remove PLATFORM_CORE Software Cluster.</L-2>
                   </DESC>
                   <ERROR-CODE>39</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kTransferFailed</SHORT-NAME>
@@ -347,7 +347,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">UCM cannot persist transferred block.</L-2>
                   </DESC>
                   <ERROR-CODE>38</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kPackageUnexpected</SHORT-NAME>
@@ -355,7 +355,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">The Software Package name does not correspond to the RequestedPackage field value.</L-2>
                   </DESC>
                   <ERROR-CODE>32</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kPackageFormatUnsupported</SHORT-NAME>
@@ -363,7 +363,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">The Vehicle Package or Software Package archiving format is not supported.</L-2>
                   </DESC>
                   <ERROR-CODE>40</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kUpdateSessionRejected</SHORT-NAME>
@@ -371,7 +371,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">Start of an update session was rejected by State Management</L-2>
                   </DESC>
                   <ERROR-CODE>33</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kVerificationFailed</SHORT-NAME>
@@ -379,7 +379,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">State Management returned verification failure</L-2>
                   </DESC>
                   <ERROR-CODE>36</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
                 <AP-APPLICATION-ERROR>
                   <SHORT-NAME>kUCMNotAvailableOnTheNetwork</SHORT-NAME>
@@ -387,12 +387,12 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                     <L-2 L="EN">UCM subordinate not available on the network</L-2>
                   </DESC>
                   <ERROR-CODE>42</ERROR-CODE>
-                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
+                  <ERROR-DOMAIN-REF DEST="AP-APPLICATION-ERROR-DOMAIN">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/VUcm</ERROR-DOMAIN-REF>
                 </AP-APPLICATION-ERROR>
               </ELEMENTS>
             </AR-PACKAGE>
             <AR-PACKAGE>
-              <SHORT-NAME>CompositionSwComponentTypes_Blueprint</SHORT-NAME>
+              <SHORT-NAME>SwComponentTypes_Blueprint</SHORT-NAME>
               <CATEGORY>BLUEPRINT</CATEGORY>
               <ELEMENTS>
                 <COMPOSITION-SW-COMPONENT-TYPE>
@@ -400,7 +400,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   <COMPONENTS>
                     <SW-COMPONENT-PROTOTYPE>
                       <SHORT-NAME>VPKGMGR</SHORT-NAME>
-                      <TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/AdaptiveApplicationSwComponentTypes_Blueprint/VPKGMGR</TYPE-TREF>
+                      <TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/AUTOSAR/ap_vucm/AdaptiveApplicationSwComponentTypes_Blueprint/VPKGMGR</TYPE-TREF>
                     </SW-COMPONENT-PROTOTYPE>
                   </COMPONENTS>
                 </COMPOSITION-SW-COMPONENT-TYPE>
@@ -968,7 +968,8 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
               </ELEMENTS>
             </AR-PACKAGE>
             <AR-PACKAGE>
-              <SHORT-NAME>ImplementationDataTypes_Blueprint</SHORT-NAME>
+              <SHORT-NAME>CppImplementationDataTypes_Blueprint</SHORT-NAME>
+              <CATEGORY>BLUEPRINT</CATEGORY>
               <ELEMENTS>
                 <STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <SHORT-NAME>CampaignStateType</SHORT-NAME>
@@ -988,8 +989,8 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   <SW-DATA-DEF-PROPS>
                     <SW-DATA-DEF-PROPS-VARIANTS>
                       <SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/VehicleUpdateAndConfigurationManagement/CompuMethods_Blueprint/CampaignStateType</COMPU-METHOD-REF>
-                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/DataConstrs_Blueprint/CampaignStateType</DATA-CONSTR-REF>
+                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/ap_vucm/CompuMethods_Blueprint/CampaignStateType</COMPU-METHOD-REF>
+                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/ap_vucm/DataConstrs_Blueprint/CampaignStateType</DATA-CONSTR-REF>
                       </SW-DATA-DEF-PROPS-CONDITIONAL>
                     </SW-DATA-DEF-PROPS-VARIANTS>
                   </SW-DATA-DEF-PROPS>
@@ -1003,7 +1004,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <SYMBOL>vucm</SYMBOL>
                     </SYMBOL-PROPS>
                   </NAMESPACES>
-                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</TYPE-REFERENCE-REF>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
                 <STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <SHORT-NAME>CampaignStateProgressInfoType</SHORT-NAME>
@@ -1038,7 +1039,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignStateType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignStateType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1048,7 +1049,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1058,7 +1059,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint32_t</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </SUB-ELEMENTS>
@@ -1081,8 +1082,8 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   <SW-DATA-DEF-PROPS>
                     <SW-DATA-DEF-PROPS-VARIANTS>
                       <SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/VehicleUpdateAndConfigurationManagement/CompuMethods_Blueprint/TransferStateType</COMPU-METHOD-REF>
-                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/DataConstrs_Blueprint/TransferStateType</DATA-CONSTR-REF>
+                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/ap_vucm/CompuMethods_Blueprint/TransferStateType</COMPU-METHOD-REF>
+                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/ap_vucm/DataConstrs_Blueprint/TransferStateType</DATA-CONSTR-REF>
                       </SW-DATA-DEF-PROPS-CONDITIONAL>
                     </SW-DATA-DEF-PROPS-VARIANTS>
                   </SW-DATA-DEF-PROPS>
@@ -1096,7 +1097,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <SYMBOL>vucm</SYMBOL>
                     </SYMBOL-PROPS>
                   </NAMESPACES>
-                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</TYPE-REFERENCE-REF>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
                 <STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <SHORT-NAME>SafetyConditionType</SHORT-NAME>
@@ -1149,7 +1150,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   </NAMESPACES>
                   <TEMPLATE-ARGUMENTS>
                     <CPP-TEMPLATE-ARGUMENT>
-                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionType</TEMPLATE-TYPE-REF>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehicleConditionType</TEMPLATE-TYPE-REF>
                     </CPP-TEMPLATE-ARGUMENT>
                   </TEMPLATE-ARGUMENTS>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1185,7 +1186,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SafetyConditionType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SafetyConditionType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1195,7 +1196,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SafetyStateType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SafetyStateType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </SUB-ELEMENTS>
@@ -1217,8 +1218,8 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   <SW-DATA-DEF-PROPS>
                     <SW-DATA-DEF-PROPS-VARIANTS>
                       <SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/VehicleUpdateAndConfigurationManagement/CompuMethods_Blueprint/SafetyStateType</COMPU-METHOD-REF>
-                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/DataConstrs_Blueprint/SafetyStateType</DATA-CONSTR-REF>
+                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/ap_vucm/CompuMethods_Blueprint/SafetyStateType</COMPU-METHOD-REF>
+                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/ap_vucm/DataConstrs_Blueprint/SafetyStateType</DATA-CONSTR-REF>
                       </SW-DATA-DEF-PROPS-CONDITIONAL>
                     </SW-DATA-DEF-PROPS-VARIANTS>
                   </SW-DATA-DEF-PROPS>
@@ -1232,7 +1233,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <SYMBOL>vucm</SYMBOL>
                     </SYMBOL-PROPS>
                   </NAMESPACES>
-                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</TYPE-REFERENCE-REF>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
                 <STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <SHORT-NAME>SwNameVersionVectorType</SHORT-NAME>
@@ -1260,7 +1261,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   </NAMESPACES>
                   <TEMPLATE-ARGUMENTS>
                     <CPP-TEMPLATE-ARGUMENT>
-                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionType</TEMPLATE-TYPE-REF>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/SwNameVersionType</TEMPLATE-TYPE-REF>
                     </CPP-TEMPLATE-ARGUMENT>
                   </TEMPLATE-ARGUMENTS>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1296,7 +1297,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/SwNameVersionType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1306,7 +1307,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/ActionType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/ActionType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1316,7 +1317,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint32_t</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1326,7 +1327,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/StringType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1336,7 +1337,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/StringType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1346,7 +1347,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/StringType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1356,7 +1357,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </SUB-ELEMENTS>
@@ -1387,7 +1388,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   </NAMESPACES>
                   <TEMPLATE-ARGUMENTS>
                     <CPP-TEMPLATE-ARGUMENT>
-                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageDescType</TEMPLATE-TYPE-REF>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SwPackageDescType</TEMPLATE-TYPE-REF>
                     </CPP-TEMPLATE-ARGUMENT>
                   </TEMPLATE-ARGUMENTS>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1423,7 +1424,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1433,7 +1434,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StringType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/StringType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1443,7 +1444,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageDescVectorType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SwPackageDescVectorType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </SUB-ELEMENTS>
@@ -1480,7 +1481,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/StrongRevisionLabelString</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/StrongRevisionLabelString</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1490,7 +1491,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMIdentifiersAndVersionsType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/UCMIdentifiersAndVersionsType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </SUB-ELEMENTS>
@@ -1521,7 +1522,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   </NAMESPACES>
                   <TEMPLATE-ARGUMENTS>
                     <CPP-TEMPLATE-ARGUMENT>
-                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMIdentifierAndVersionType</TEMPLATE-TYPE-REF>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/UCMIdentifierAndVersionType</TEMPLATE-TYPE-REF>
                     </CPP-TEMPLATE-ARGUMENT>
                   </TEMPLATE-ARGUMENTS>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1557,7 +1558,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignResultType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignResultType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1567,7 +1568,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMHistoryVectorType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/UCMHistoryVectorType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1577,7 +1578,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UriString</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/UriString</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </SUB-ELEMENTS>
@@ -1608,7 +1609,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   </NAMESPACES>
                   <TEMPLATE-ARGUMENTS>
                     <CPP-TEMPLATE-ARGUMENT>
-                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignHistoryType</TEMPLATE-TYPE-REF>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignHistoryType</TEMPLATE-TYPE-REF>
                     </CPP-TEMPLATE-ARGUMENT>
                   </TEMPLATE-ARGUMENTS>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1638,7 +1639,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   </NAMESPACES>
                   <TEMPLATE-ARGUMENTS>
                     <CPP-TEMPLATE-ARGUMENT>
-                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMHistoryType</TEMPLATE-TYPE-REF>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/UCMHistoryType</TEMPLATE-TYPE-REF>
                     </CPP-TEMPLATE-ARGUMENT>
                   </TEMPLATE-ARGUMENTS>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1674,7 +1675,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMIdentifierType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/UCMIdentifierType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1684,7 +1685,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/HistoryVectorType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/HistoryVectorType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </SUB-ELEMENTS>
@@ -1715,7 +1716,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   </NAMESPACES>
                   <TEMPLATE-ARGUMENTS>
                     <CPP-TEMPLATE-ARGUMENT>
-                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMStepErrorType</TEMPLATE-TYPE-REF>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/UCMStepErrorType</TEMPLATE-TYPE-REF>
                     </CPP-TEMPLATE-ARGUMENT>
                   </TEMPLATE-ARGUMENTS>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1751,7 +1752,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMIdentifierType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/UCMIdentifierType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1761,7 +1762,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SoftwarePackageStepType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SoftwarePackageStepType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1771,7 +1772,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </SUB-ELEMENTS>
@@ -1808,7 +1809,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VUCMResolutionVectorType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VUCMResolutionVectorType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1818,7 +1819,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/UCMStepErrorVectorType</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/UCMStepErrorVectorType</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1828,7 +1829,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1838,7 +1839,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                     <CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
@@ -1848,7 +1849,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       </DESC>
                       <TYPE-REFERENCE>
                         <INPLACE>false</INPLACE>
-                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</TYPE-REFERENCE-REF>
+                        <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/bool</TYPE-REFERENCE-REF>
                       </TYPE-REFERENCE>
                     </CPP-IMPLEMENTATION-DATA-TYPE-ELEMENT>
                   </SUB-ELEMENTS>
@@ -1870,8 +1871,8 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   <SW-DATA-DEF-PROPS>
                     <SW-DATA-DEF-PROPS-VARIANTS>
                       <SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/VehicleUpdateAndConfigurationManagement/CompuMethods_Blueprint/SoftwarePackageStepType</COMPU-METHOD-REF>
-                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/DataConstrs_Blueprint/SoftwarePackageStepType</DATA-CONSTR-REF>
+                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/ap_vucm/CompuMethods_Blueprint/SoftwarePackageStepType</COMPU-METHOD-REF>
+                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/ap_vucm/DataConstrs_Blueprint/SoftwarePackageStepType</DATA-CONSTR-REF>
                       </SW-DATA-DEF-PROPS-CONDITIONAL>
                     </SW-DATA-DEF-PROPS-VARIANTS>
                   </SW-DATA-DEF-PROPS>
@@ -1885,7 +1886,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <SYMBOL>vucm</SYMBOL>
                     </SYMBOL-PROPS>
                   </NAMESPACES>
-                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</TYPE-REFERENCE-REF>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
                 <STD-CPP-IMPLEMENTATION-DATA-TYPE>
                   <SHORT-NAME>VUCMResolutionVectorType</SHORT-NAME>
@@ -1913,7 +1914,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   </NAMESPACES>
                   <TEMPLATE-ARGUMENTS>
                     <CPP-TEMPLATE-ARGUMENT>
-                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VUCMResolutionType</TEMPLATE-TYPE-REF>
+                      <TEMPLATE-TYPE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VUCMResolutionType</TEMPLATE-TYPE-REF>
                     </CPP-TEMPLATE-ARGUMENT>
                   </TEMPLATE-ARGUMENTS>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
@@ -1934,8 +1935,8 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                   <SW-DATA-DEF-PROPS>
                     <SW-DATA-DEF-PROPS-VARIANTS>
                       <SW-DATA-DEF-PROPS-CONDITIONAL>
-                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/VehicleUpdateAndConfigurationManagement/CompuMethods_Blueprint/VUCMResolutionType</COMPU-METHOD-REF>
-                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/DataConstrs_Blueprint/VUCMResolutionType</DATA-CONSTR-REF>
+                        <COMPU-METHOD-REF DEST="COMPU-METHOD">/AUTOSAR/ap_vucm/CompuMethods_Blueprint/VUCMResolutionType</COMPU-METHOD-REF>
+                        <DATA-CONSTR-REF DEST="DATA-CONSTR">/AUTOSAR/ap_vucm/DataConstrs_Blueprint/VUCMResolutionType</DATA-CONSTR-REF>
                       </SW-DATA-DEF-PROPS-CONDITIONAL>
                     </SW-DATA-DEF-PROPS-VARIANTS>
                   </SW-DATA-DEF-PROPS>
@@ -1949,7 +1950,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                       <SYMBOL>vucm</SYMBOL>
                     </SYMBOL-PROPS>
                   </NAMESPACES>
-                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint8_t</TYPE-REFERENCE-REF>
+                  <TYPE-REFERENCE-REF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint8_t</TYPE-REFERENCE-REF>
                 </STD-CPP-IMPLEMENTATION-DATA-TYPE>
               </ELEMENTS>
             </AR-PACKAGE>
@@ -2008,7 +2009,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</TYPE-TREF>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/bool</TYPE-TREF>
                       <HAS-GETTER>true</HAS-GETTER>
                       <HAS-NOTIFIER>true</HAS-NOTIFIER>
                       <HAS-SETTER>false</HAS-SETTER>
@@ -2029,7 +2030,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignStateProgressInfoType</TYPE-TREF>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignStateProgressInfoType</TYPE-TREF>
                       <HAS-GETTER>true</HAS-GETTER>
                       <HAS-NOTIFIER>true</HAS-NOTIFIER>
                       <HAS-SETTER>false</HAS-SETTER>
@@ -2048,7 +2049,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionCollectionType</TYPE-TREF>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehicleConditionCollectionType</TYPE-TREF>
                       <HAS-GETTER>true</HAS-GETTER>
                       <HAS-NOTIFIER>true</HAS-NOTIFIER>
                       <HAS-SETTER>false</HAS-SETTER>
@@ -2076,14 +2077,14 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">To forbid new campaign</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/bool</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kCancelFailed</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kOperationNotPermitted</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kCancelFailed</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -2139,7 +2140,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">The list of all unsupported safety conditions</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionCollectionType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehicleConditionCollectionType</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
@@ -2164,7 +2165,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Earliest timestamp (inclusive)</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                         <ARGUMENT-DATA-PROTOTYPE>
@@ -2172,7 +2173,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Latest timestamp (exclusive)</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                         <ARGUMENT-DATA-PROTOTYPE>
@@ -2180,13 +2181,13 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">The history of all actions that have been performed by V-UCM.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignHistoryVectorType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignHistoryVectorType</TYPE-TREF>
                           <DIRECTION>OUT</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -2208,13 +2209,13 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">List of installed SoftwareClusters that are in state kPresent.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterInfoVectorType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/SwClusterInfoVectorType</TYPE-TREF>
                           <DIRECTION>OUT</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -2236,7 +2237,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">List of Software Packages.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageDescVectorType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SwPackageDescVectorType</TYPE-TREF>
                           <DIRECTION>OUT</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
@@ -2261,7 +2262,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Vehicle Package metadata.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehiclePackageDescriptionType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehiclePackageDescriptionType</TYPE-TREF>
                           <DIRECTION>OUT</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
@@ -2314,7 +2315,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferStateType</TYPE-TREF>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/TransferStateType</TYPE-TREF>
                       <HAS-GETTER>true</HAS-GETTER>
                       <HAS-NOTIFIER>true</HAS-NOTIFIER>
                       <HAS-SETTER>false</HAS-SETTER>
@@ -2335,7 +2336,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignStateProgressInfoType</TYPE-TREF>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignStateProgressInfoType</TYPE-TREF>
                       <HAS-GETTER>true</HAS-GETTER>
                       <HAS-NOTIFIER>true</HAS-NOTIFIER>
                       <HAS-SETTER>false</HAS-SETTER>
@@ -2353,7 +2354,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionType</TYPE-TREF>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/SwNameVersionType</TYPE-TREF>
                       <HAS-GETTER>true</HAS-GETTER>
                       <HAS-NOTIFIER>true</HAS-NOTIFIER>
                       <HAS-SETTER>false</HAS-SETTER>
@@ -2372,7 +2373,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionCollectionType</TYPE-TREF>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehicleConditionCollectionType</TYPE-TREF>
                       <HAS-GETTER>true</HAS-GETTER>
                       <HAS-NOTIFIER>true</HAS-NOTIFIER>
                       <HAS-SETTER>false</HAS-SETTER>
@@ -2400,14 +2401,14 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">To forbid new campaign</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/bool</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kCancelFailed</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kOperationNotPermitted</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kCancelFailed</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -2446,14 +2447,14 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Transfer ID of the currently running request.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/TransferIdType</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferIdInvalid</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kTransferIdInvalid</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kOperationNotPermitted</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -2475,7 +2476,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Earliest timestamp (inclusive)</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                         <ARGUMENT-DATA-PROTOTYPE>
@@ -2483,7 +2484,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Latest timestamp (exclusive)</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                         <ARGUMENT-DATA-PROTOTYPE>
@@ -2491,13 +2492,13 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">The history of all actions that have been performed by V-UCM.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignHistoryVectorType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignHistoryVectorType</TYPE-TREF>
                           <DIRECTION>OUT</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -2519,13 +2520,13 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">List of installed SoftwareClusters that are in state kPresent.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwClusterInfoVectorType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/SwClusterInfoVectorType</TYPE-TREF>
                           <DIRECTION>OUT</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -2548,13 +2549,13 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">List of Software Packages.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageInfoVectorType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/SwPackageInfoVectorType</TYPE-TREF>
                           <DIRECTION>OUT</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -2576,7 +2577,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">version of available Vehicle UCM and UCM subordinates.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleUCMInfo</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehicleUCMInfo</TYPE-TREF>
                           <DIRECTION>OUT</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
@@ -2601,7 +2602,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">List of available Software Packages in Backend corresponding to VIN.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionVectorType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SwNameVersionVectorType</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                         <ARGUMENT-DATA-PROTOTYPE>
@@ -2609,13 +2610,13 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">List of Software Packages to be sent to V-UCM.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwNameVersionVectorType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/SwNameVersionVectorType</TYPE-TREF>
                           <DIRECTION>OUT</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kUCMNotAvailableOnTheNetwork</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -2637,7 +2638,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Transfer ID.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/TransferIdType</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                         <ARGUMENT-DATA-PROTOTYPE>
@@ -2645,7 +2646,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Data block of the Software or Vehicle Package.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/ByteVectorType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/ByteVectorType</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                         <ARGUMENT-DATA-PROTOTYPE>
@@ -2653,26 +2654,26 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Block counter value of the current block.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferIdInvalid</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kBlockIncorrect</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kBlockSizeIncorrect</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kSizeIncorrect</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kMemoryInsufficient</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferFailed</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kBlockInconsistent</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageFormatUnsupported</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kAuthenticationFailed</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageManifestInvalid</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageVersionIncompatible</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageInconsistent</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOldVersion</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kOperationNotPermitted</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kTransferIdInvalid</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kBlockIncorrect</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kBlockSizeIncorrect</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kSizeIncorrect</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kMemoryInsufficient</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kTransferFailed</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kBlockInconsistent</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageFormatUnsupported</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kAuthenticationFailed</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageManifestInvalid</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageVersionIncompatible</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageInconsistent</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kOldVersion</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -2694,22 +2695,22 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Transfer ID of the currently running request.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/TransferIdType</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOperationNotPermitted</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kTransferIdInvalid</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kDataInsufficient</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kAuthenticationFailed</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageFormatUnsupported</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageInconsistent</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageVersionIncompatible</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageManifestInvalid</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kDependencyMissing</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kOldVersion</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kOperationNotPermitted</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kTransferIdInvalid</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kDataInsufficient</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kAuthenticationFailed</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageFormatUnsupported</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageInconsistent</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageVersionIncompatible</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageManifestInvalid</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kDependencyMissing</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kOldVersion</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -2731,7 +2732,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Software Package Short Name of the Software Package to be transferred.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/SwPackageNameType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/SwPackageNameType</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                         <ARGUMENT-DATA-PROTOTYPE>
@@ -2739,7 +2740,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Return TransferId.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/TransferIdType</TYPE-TREF>
                           <DIRECTION>OUT</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                         <ARGUMENT-DATA-PROTOTYPE>
@@ -2747,14 +2748,14 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Size of the blocks to be received with TransferData method.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint32_t</TYPE-TREF>
                           <DIRECTION>OUT</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kPackageUnexpected</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kMemoryInsufficient</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kPackageUnexpected</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kMemoryInsufficient</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                     <CLIENT-SERVER-OPERATION>
@@ -2776,7 +2777,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Size (in bytes) of the Vehicle Package to be transferred.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint64_t</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint64_t</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                         <ARGUMENT-DATA-PROTOTYPE>
@@ -2784,7 +2785,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Return TransferId.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/UpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/TransferIdType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_ucm/CppImplementationDataTypes_Blueprint/TransferIdType</TYPE-TREF>
                           <DIRECTION>OUT</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                         <ARGUMENT-DATA-PROTOTYPE>
@@ -2792,15 +2793,15 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Size of the blocks to be received with TransferData method.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/uint32_t</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/uint32_t</TYPE-TREF>
                           <DIRECTION>OUT</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
                       <FIRE-AND-FORGET>false</FIRE-AND-FORGET>
                       <POSSIBLE-AP-ERROR-REFS>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kBusyWithCampaign</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kNewCampaignDisabled</POSSIBLE-AP-ERROR-REF>
-                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ApApplicationErrors_Blueprint/kMemoryInsufficient</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kBusyWithCampaign</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kNewCampaignDisabled</POSSIBLE-AP-ERROR-REF>
+                        <POSSIBLE-AP-ERROR-REF DEST="AP-APPLICATION-ERROR">/AUTOSAR/ap_vucm/ApplicationErrors_Blueprint/kMemoryInsufficient</POSSIBLE-AP-ERROR-REF>
                       </POSSIBLE-AP-ERROR-REFS>
                     </CLIENT-SERVER-OPERATION>
                   </METHODS>
@@ -2846,7 +2847,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/CampaignStateType</TYPE-TREF>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/CampaignStateType</TYPE-TREF>
                       <HAS-GETTER>true</HAS-GETTER>
                       <HAS-NOTIFIER>true</HAS-NOTIFIER>
                       <HAS-SETTER>false</HAS-SETTER>
@@ -2865,7 +2866,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           </TRACE-REFS>
                         </TRACE>
                       </INTRODUCTION>
-                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionCollectionType</TYPE-TREF>
+                      <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehicleConditionCollectionType</TYPE-TREF>
                       <HAS-GETTER>true</HAS-GETTER>
                       <HAS-NOTIFIER>true</HAS-NOTIFIER>
                       <HAS-SETTER>false</HAS-SETTER>
@@ -2892,7 +2893,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Safety conditions computed by the Vehicle State Manager Adaptive Application.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/VehicleUpdateAndConfigurationManagement/ImplementationDataTypes_Blueprint/VehicleConditionCollectionType</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/ap_vucm/CppImplementationDataTypes_Blueprint/VehicleConditionCollectionType</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>
@@ -2917,7 +2918,7 @@ The word AUTOSAR and the AUTOSAR logo are registered trademarks.
                           <DESC>
                             <L-2 L="EN">Vehicle check resolution. True if check succeeded.</L-2>
                           </DESC>
-                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/bool</TYPE-TREF>
+                          <TYPE-TREF DEST="STD-CPP-IMPLEMENTATION-DATA-TYPE">/AUTOSAR/StdTypes/CppImplementationDataTypes/bool</TYPE-TREF>
                           <DIRECTION>IN</DIRECTION>
                         </ARGUMENT-DATA-PROTOTYPE>
                       </ARGUMENTS>

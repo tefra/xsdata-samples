@@ -16,6 +16,9 @@ from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
 from .process_subtypes_enum import ProcessSubtypesEnum
+from .r_port_prototype_in_executable_instance_ref import (
+    RPortPrototypeInExecutableInstanceRef,
+)
 from .r_port_prototype_subtypes_enum import RPortPrototypeSubtypesEnum
 from .ref import Ref
 from .short_name_fragment import ShortNameFragment
@@ -65,6 +68,8 @@ class AdaptiveFirewallToPortPrototypeMapping:
         referenced by the enclosing mapping class. If this reference
         does not exist, any Process using the respective API can switch
         the firewall state.
+    :ivar r_port_iref: Reference to RPortPrototype typed by a
+        FirewallModeSwitchInterface
     :ivar r_port_prototype_ref: Reference to RPortPrototype typed by a
         FirewallModeSwitchInterface
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -193,6 +198,14 @@ class AdaptiveFirewallToPortPrototypeMapping:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
+    )
+    r_port_iref: RPortPrototypeInExecutableInstanceRef | None = field(
+        default=None,
+        metadata={
+            "name": "R-PORT-IREF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
     )
     r_port_prototype_ref: (
         AdaptiveFirewallToPortPrototypeMapping.RPortPrototypeRef | None

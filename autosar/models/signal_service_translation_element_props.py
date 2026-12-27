@@ -231,23 +231,25 @@ class SignalServiceTranslationElementProps:
 
     @dataclass(kw_only=True)
     class Element:
-        data_prototype_in_port_interface_ref: (
-            DataPrototypeInPortInterfaceRef | None
+        data_prototype_in_port_interface_ref_or_implementation_data_type_element_in_port_interface_ref: (
+            DataPrototypeInPortInterfaceRef
+            | ImplementationDataTypeElementInPortInterfaceRef
+            | None
         ) = field(
             default=None,
             metadata={
-                "name": "DATA-PROTOTYPE-IN-PORT-INTERFACE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        implementation_data_type_element_in_port_interface_ref: (
-            ImplementationDataTypeElementInPortInterfaceRef | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "IMPLEMENTATION-DATA-TYPE-ELEMENT-IN-PORT-INTERFACE-REF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DATA-PROTOTYPE-IN-PORT-INTERFACE-REF",
+                        "type": DataPrototypeInPortInterfaceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IMPLEMENTATION-DATA-TYPE-ELEMENT-IN-PORT-INTERFACE-REF",
+                        "type": ImplementationDataTypeElementInPortInterfaceRef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

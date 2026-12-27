@@ -315,20 +315,22 @@ class FirewallRule:
 
     @dataclass(kw_only=True)
     class NetworkLayerRule:
-        ipv_4_rule: Ipv4Rule | None = field(
+        ipv_4_rule_or_ipv_6_rule: Ipv4Rule | Ipv6Rule | None = field(
             default=None,
             metadata={
-                "name": "IPV-4-RULE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ipv_6_rule: Ipv6Rule | None = field(
-            default=None,
-            metadata={
-                "name": "IPV-6-RULE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "IPV-4-RULE",
+                        "type": Ipv4Rule,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IPV-6-RULE",
+                        "type": Ipv6Rule,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -345,19 +347,21 @@ class FirewallRule:
 
     @dataclass(kw_only=True)
     class TransportLayerRule:
-        tcp_rule: TcpRule | None = field(
+        tcp_rule_or_udp_rule: TcpRule | UdpRule | None = field(
             default=None,
             metadata={
-                "name": "TCP-RULE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        udp_rule: UdpRule | None = field(
-            default=None,
-            metadata={
-                "name": "UDP-RULE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "TCP-RULE",
+                        "type": TcpRule,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "UDP-RULE",
+                        "type": UdpRule,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

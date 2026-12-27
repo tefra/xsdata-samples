@@ -277,143 +277,102 @@ class ApmcContainerValue:
 
     @dataclass(kw_only=True)
     class Elements:
-        apmc_container_reference_value: list[ApmcContainerReferenceValue] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "APMC-CONTAINER-REFERENCE-VALUE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        apmc_foreign_reference_value: list[ApmcForeignReferenceValue] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-FOREIGN-REFERENCE-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_instance_reference_value: list[ApmcInstanceReferenceValue] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "APMC-INSTANCE-REFERENCE-VALUE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        apmc_ip_v4_address_param_value: list[ApmcIpV4AddressParamValue] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "APMC-IP-V4-ADDRESS-PARAM-VALUE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        apmc_ip_v6_address_param_value: list[ApmcIpV6AddressParamValue] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "APMC-IP-V6-ADDRESS-PARAM-VALUE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        apmc_mac_address_param_value: list[ApmcMacAddressParamValue] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-MAC-ADDRESS-PARAM-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_numerical_param_value: list[ApmcNumericalParamValue] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-NUMERICAL-PARAM-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_revision_label_param_value: list[ApmcRevisionLabelParamValue] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "APMC-REVISION-LABEL-PARAM-VALUE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        apmc_strong_revision_label_param_value: list[
-            ApmcStrongRevisionLabelParamValue
+        choice: list[
+            ApmcContainerReferenceValue
+            | ApmcForeignReferenceValue
+            | ApmcInstanceReferenceValue
+            | ApmcIpV4AddressParamValue
+            | ApmcIpV6AddressParamValue
+            | ApmcMacAddressParamValue
+            | ApmcNumericalParamValue
+            | ApmcRevisionLabelParamValue
+            | ApmcStrongRevisionLabelParamValue
+            | ApmcTextualParamValue
+            | ApmcUpstreamDocForeignReferenceValue
+            | ApmcUpstreamDocInstanceReferenceValue
+            | ApmcUriForeignReferenceValue
+            | ApmcUriInstanceReferenceValue
+            | ApmcUriParamValue
         ] = field(
             default_factory=list,
             metadata={
-                "name": "APMC-STRONG-REVISION-LABEL-PARAM-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_textual_param_value: list[ApmcTextualParamValue] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-TEXTUAL-PARAM-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_upstream_doc_foreign_reference_value: list[
-            ApmcUpstreamDocForeignReferenceValue
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-UPSTREAM-DOC-FOREIGN-REFERENCE-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_upstream_doc_instance_reference_value: list[
-            ApmcUpstreamDocInstanceReferenceValue
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-UPSTREAM-DOC-INSTANCE-REFERENCE-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_uri_foreign_reference_value: list[
-            ApmcUriForeignReferenceValue
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-URI-FOREIGN-REFERENCE-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_uri_instance_reference_value: list[
-            ApmcUriInstanceReferenceValue
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-URI-INSTANCE-REFERENCE-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        apmc_uri_param_value: list[ApmcUriParamValue] = field(
-            default_factory=list,
-            metadata={
-                "name": "APMC-URI-PARAM-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "APMC-CONTAINER-REFERENCE-VALUE",
+                        "type": ApmcContainerReferenceValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-FOREIGN-REFERENCE-VALUE",
+                        "type": ApmcForeignReferenceValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-INSTANCE-REFERENCE-VALUE",
+                        "type": ApmcInstanceReferenceValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-IP-V4-ADDRESS-PARAM-VALUE",
+                        "type": ApmcIpV4AddressParamValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-IP-V6-ADDRESS-PARAM-VALUE",
+                        "type": ApmcIpV6AddressParamValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-MAC-ADDRESS-PARAM-VALUE",
+                        "type": ApmcMacAddressParamValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-NUMERICAL-PARAM-VALUE",
+                        "type": ApmcNumericalParamValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-REVISION-LABEL-PARAM-VALUE",
+                        "type": ApmcRevisionLabelParamValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-STRONG-REVISION-LABEL-PARAM-VALUE",
+                        "type": ApmcStrongRevisionLabelParamValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-TEXTUAL-PARAM-VALUE",
+                        "type": ApmcTextualParamValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-UPSTREAM-DOC-FOREIGN-REFERENCE-VALUE",
+                        "type": ApmcUpstreamDocForeignReferenceValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-UPSTREAM-DOC-INSTANCE-REFERENCE-VALUE",
+                        "type": ApmcUpstreamDocInstanceReferenceValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-URI-FOREIGN-REFERENCE-VALUE",
+                        "type": ApmcUriForeignReferenceValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-URI-INSTANCE-REFERENCE-VALUE",
+                        "type": ApmcUriInstanceReferenceValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "APMC-URI-PARAM-VALUE",
+                        "type": ApmcUriParamValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

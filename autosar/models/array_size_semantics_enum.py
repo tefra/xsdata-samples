@@ -10,8 +10,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ArraySizeSemanticsEnum:
     """
-    This type controls how the information about the number of elements in
-    an ApplicationArrayDataType is to be interpreted.
+    This enumeration provides options for how the number of elements in an
+    array object shall be interpreted.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

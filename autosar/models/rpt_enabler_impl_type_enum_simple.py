@@ -7,11 +7,11 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
 class RptEnablerImplTypeEnumSimple(StrEnum):
     """
-    :cvar NONE: No "RP enabler" is implemented.
-    :cvar RPT_ENABLER_RAM: "RP enabler" is implemented as a RAM variable
+    :cvar NONE: No "RP enabler“ is implemented.
+    :cvar RPT_ENABLER_RAM: "RP enabler“ is implemented as a RAM variable
     :cvar RPT_ENABLER_RAM_AND_ROM: The RTE generator implements both the
-        RAM and ROM "RP enabler".
-    :cvar RPT_ENABLER_ROM: "RP enabler" is implemented as a
+        RAM and ROM "RP enabler“.
+    :cvar RPT_ENABLER_ROM: "RP enabler“ is implemented as a
         calibrateable ROM variable.
     """
 

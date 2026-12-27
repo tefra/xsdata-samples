@@ -255,23 +255,24 @@ class CpSoftwareClusterResourcePool:
 
     @dataclass(kw_only=True)
     class Resources:
-        cp_software_cluster_communication_resource: list[
+        cp_software_cluster_communication_resource_or_cp_software_cluster_service_resource: list[
             CpSoftwareClusterCommunicationResource
+            | CpSoftwareClusterServiceResource
         ] = field(
             default_factory=list,
             metadata={
-                "name": "CP-SOFTWARE-CLUSTER-COMMUNICATION-RESOURCE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        cp_software_cluster_service_resource: list[
-            CpSoftwareClusterServiceResource
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "CP-SOFTWARE-CLUSTER-SERVICE-RESOURCE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CP-SOFTWARE-CLUSTER-COMMUNICATION-RESOURCE",
+                        "type": CpSoftwareClusterCommunicationResource,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CP-SOFTWARE-CLUSTER-SERVICE-RESOURCE",
+                        "type": CpSoftwareClusterServiceResource,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

@@ -5,7 +5,7 @@
       <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
       <ns0:AR-PACKAGES>
         <ns0:AR-PACKAGE>
-          <ns0:SHORT-NAME>ExecutionManagement</ns0:SHORT-NAME>
+          <ns0:SHORT-NAME>ap_exec</ns0:SHORT-NAME>
           <ns0:AR-PACKAGES>
             <ns0:AR-PACKAGE>
               <ns0:SHORT-NAME>ModeDeclarationGroups</ns0:SHORT-NAME>
@@ -17,7 +17,7 @@
                       <ns0:L-1 L="EN">Mode declaration group for process states.</ns0:L-1>
                     </ns0:P>
                   </ns0:INTRODUCTION>
-                  <ns0:INITIAL-MODE-REF DEST="MODE-DECLARATION">/AUTOSAR/ExecutionManagement/ModeDeclarationGroups/ProcessStates/Idle</ns0:INITIAL-MODE-REF>
+                  <ns0:INITIAL-MODE-REF DEST="MODE-DECLARATION">/AUTOSAR/ap_exec/ModeDeclarationGroups/ProcessStates/Idle</ns0:INITIAL-MODE-REF>
                   <ns0:MODE-DECLARATIONS>
                     <ns0:MODE-DECLARATION>
                       <ns0:SHORT-NAME>Idle</ns0:SHORT-NAME>
@@ -61,23 +61,23 @@
                   <ns0:DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:DEFAULT-LC-STATE-REF>
                   <ns0:LIFE-CYCLE-INFOS>
                     <ns0:LIFE-CYCLE-INFO>
-                      <ns0:LC-OBJECT-REF DEST="MODE-DECLARATION">/AUTOSAR/ExecutionManagement/ModeDeclarationGroups/ProcessStates/Idle</ns0:LC-OBJECT-REF>
+                      <ns0:LC-OBJECT-REF DEST="MODE-DECLARATION">/AUTOSAR/ap_exec/ModeDeclarationGroups/ProcessStates/Idle</ns0:LC-OBJECT-REF>
                       <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
                     </ns0:LIFE-CYCLE-INFO>
                     <ns0:LIFE-CYCLE-INFO>
-                      <ns0:LC-OBJECT-REF DEST="MODE-DECLARATION">/AUTOSAR/ExecutionManagement/ModeDeclarationGroups/ProcessStates/Starting</ns0:LC-OBJECT-REF>
+                      <ns0:LC-OBJECT-REF DEST="MODE-DECLARATION">/AUTOSAR/ap_exec/ModeDeclarationGroups/ProcessStates/Starting</ns0:LC-OBJECT-REF>
                       <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
                     </ns0:LIFE-CYCLE-INFO>
                     <ns0:LIFE-CYCLE-INFO>
-                      <ns0:LC-OBJECT-REF DEST="MODE-DECLARATION">/AUTOSAR/ExecutionManagement/ModeDeclarationGroups/ProcessStates/Running</ns0:LC-OBJECT-REF>
+                      <ns0:LC-OBJECT-REF DEST="MODE-DECLARATION">/AUTOSAR/ap_exec/ModeDeclarationGroups/ProcessStates/Running</ns0:LC-OBJECT-REF>
                       <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
                     </ns0:LIFE-CYCLE-INFO>
                     <ns0:LIFE-CYCLE-INFO>
-                      <ns0:LC-OBJECT-REF DEST="MODE-DECLARATION">/AUTOSAR/ExecutionManagement/ModeDeclarationGroups/ProcessStates/Terminating</ns0:LC-OBJECT-REF>
+                      <ns0:LC-OBJECT-REF DEST="MODE-DECLARATION">/AUTOSAR/ap_exec/ModeDeclarationGroups/ProcessStates/Terminating</ns0:LC-OBJECT-REF>
                       <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
                     </ns0:LIFE-CYCLE-INFO>
                     <ns0:LIFE-CYCLE-INFO>
-                      <ns0:LC-OBJECT-REF DEST="MODE-DECLARATION">/AUTOSAR/ExecutionManagement/ModeDeclarationGroups/ProcessStates/Terminated</ns0:LC-OBJECT-REF>
+                      <ns0:LC-OBJECT-REF DEST="MODE-DECLARATION">/AUTOSAR/ap_exec/ModeDeclarationGroups/ProcessStates/Terminated</ns0:LC-OBJECT-REF>
                       <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
                     </ns0:LIFE-CYCLE-INFO>
                   </ns0:LIFE-CYCLE-INFOS>

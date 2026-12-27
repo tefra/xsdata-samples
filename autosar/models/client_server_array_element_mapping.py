@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .application_record_element_subtypes_enum import (
     ApplicationRecordElementSubtypesEnum,
@@ -104,24 +105,24 @@ class ClientServerArrayElementMapping:
 
     @dataclass(kw_only=True)
     class ComplexTypeMapping:
-        client_server_array_type_mapping: (
-            ClientServerArrayTypeMapping | None
+        client_server_array_type_mapping_or_client_server_record_type_mapping: (
+            ClientServerArrayTypeMapping | ClientServerRecordTypeMapping | None
         ) = field(
             default=None,
             metadata={
-                "name": "CLIENT-SERVER-ARRAY-TYPE-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        client_server_record_type_mapping: (
-            ClientServerRecordTypeMapping | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "CLIENT-SERVER-RECORD-TYPE-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CLIENT-SERVER-ARRAY-TYPE-MAPPING",
+                        "type": ForwardRef("ClientServerArrayTypeMapping"),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CLIENT-SERVER-RECORD-TYPE-MAPPING",
+                        "type": ForwardRef("ClientServerRecordTypeMapping"),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -334,24 +335,24 @@ class ClientServerRecordElementMapping:
 
     @dataclass(kw_only=True)
     class ComplexTypeMapping:
-        client_server_array_type_mapping: (
-            ClientServerArrayTypeMapping | None
+        client_server_array_type_mapping_or_client_server_record_type_mapping: (
+            ClientServerArrayTypeMapping | ClientServerRecordTypeMapping | None
         ) = field(
             default=None,
             metadata={
-                "name": "CLIENT-SERVER-ARRAY-TYPE-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        client_server_record_type_mapping: (
-            ClientServerRecordTypeMapping | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "CLIENT-SERVER-RECORD-TYPE-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CLIENT-SERVER-ARRAY-TYPE-MAPPING",
+                        "type": ClientServerArrayTypeMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CLIENT-SERVER-RECORD-TYPE-MAPPING",
+                        "type": ForwardRef("ClientServerRecordTypeMapping"),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

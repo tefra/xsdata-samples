@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .admin_data import (
     AdminData,
@@ -491,20 +492,24 @@ class AggregationTailoring:
 
     @dataclass(kw_only=True)
     class TypeTailorings:
-        abstract_class_tailoring: list[AbstractClassTailoring] = field(
+        abstract_class_tailoring_or_concrete_class_tailoring: list[
+            AbstractClassTailoring | ConcreteClassTailoring
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "ABSTRACT-CLASS-TAILORING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        concrete_class_tailoring: list[ConcreteClassTailoring] = field(
-            default_factory=list,
-            metadata={
-                "name": "CONCRETE-CLASS-TAILORING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ABSTRACT-CLASS-TAILORING",
+                        "type": AbstractClassTailoring,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CONCRETE-CLASS-TAILORING",
+                        "type": ForwardRef("ConcreteClassTailoring"),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -730,75 +735,74 @@ class ClassContentConditional:
 
     @dataclass(kw_only=True)
     class Condition:
-        aggregation_condition: AggregationCondition | None = field(
+        choice: (
+            AggregationCondition
+            | InvertCondition
+            | PrimitiveAttributeCondition
+            | ReferenceCondition
+            | TextualCondition
+            | None
+        ) = field(
             default=None,
             metadata={
-                "name": "AGGREGATION-CONDITION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        invert_condition: InvertCondition | None = field(
-            default=None,
-            metadata={
-                "name": "INVERT-CONDITION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        primitive_attribute_condition: PrimitiveAttributeCondition | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "PRIMITIVE-ATTRIBUTE-CONDITION",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        reference_condition: ReferenceCondition | None = field(
-            default=None,
-            metadata={
-                "name": "REFERENCE-CONDITION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        textual_condition: TextualCondition | None = field(
-            default=None,
-            metadata={
-                "name": "TEXTUAL-CONDITION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "AGGREGATION-CONDITION",
+                        "type": AggregationCondition,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "INVERT-CONDITION",
+                        "type": InvertCondition,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PRIMITIVE-ATTRIBUTE-CONDITION",
+                        "type": PrimitiveAttributeCondition,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "REFERENCE-CONDITION",
+                        "type": ReferenceCondition,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TEXTUAL-CONDITION",
+                        "type": TextualCondition,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class AttributeTailorings:
-        aggregation_tailoring: list[AggregationTailoring] = field(
+        aggregation_tailoring_or_primitive_attribute_tailoring_or_reference_tailoring: list[
+            AggregationTailoring
+            | PrimitiveAttributeTailoring
+            | ReferenceTailoring
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "AGGREGATION-TAILORING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        primitive_attribute_tailoring: list[PrimitiveAttributeTailoring] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "PRIMITIVE-ATTRIBUTE-TAILORING",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        reference_tailoring: list[ReferenceTailoring] = field(
-            default_factory=list,
-            metadata={
-                "name": "REFERENCE-TAILORING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "AGGREGATION-TAILORING",
+                        "type": AggregationTailoring,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PRIMITIVE-ATTRIBUTE-TAILORING",
+                        "type": PrimitiveAttributeTailoring,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "REFERENCE-TAILORING",
+                        "type": ForwardRef("ReferenceTailoring"),
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -1315,19 +1319,23 @@ class ReferenceTailoring:
 
     @dataclass(kw_only=True)
     class TypeTailorings:
-        abstract_class_tailoring: list[AbstractClassTailoring] = field(
+        abstract_class_tailoring_or_concrete_class_tailoring: list[
+            AbstractClassTailoring | ConcreteClassTailoring
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "ABSTRACT-CLASS-TAILORING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        concrete_class_tailoring: list[ConcreteClassTailoring] = field(
-            default_factory=list,
-            metadata={
-                "name": "CONCRETE-CLASS-TAILORING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ABSTRACT-CLASS-TAILORING",
+                        "type": AbstractClassTailoring,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CONCRETE-CLASS-TAILORING",
+                        "type": ConcreteClassTailoring,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

@@ -12,9 +12,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class LatencyConstraintTypeEnum:
     """
-    Specifies the
-    [ARMetaClassRole{latencyConstraintType}{LatencyTimingConstraint}] for a
-    [ARMetaClass{LatencyTimingConstraint}].
+    Specifies the latencyConstraintType for a LatencyTimingConstraint.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

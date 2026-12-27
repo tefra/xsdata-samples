@@ -300,25 +300,25 @@ class DiagnosticResponseOnEvent:
 
     @dataclass(kw_only=True)
     class Events:
-        diagnostic_data_change_trigger: list[DiagnosticDataChangeTrigger] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "DIAGNOSTIC-DATA-CHANGE-TRIGGER",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        diagnostic_dtc_change_trigger: list[DiagnosticDtcChangeTrigger] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "DIAGNOSTIC-DTC-CHANGE-TRIGGER",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
+        diagnostic_data_change_trigger_or_diagnostic_dtc_change_trigger: list[
+            DiagnosticDataChangeTrigger | DiagnosticDtcChangeTrigger
+        ] = field(
+            default_factory=list,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DIAGNOSTIC-DATA-CHANGE-TRIGGER",
+                        "type": DiagnosticDataChangeTrigger,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-DTC-CHANGE-TRIGGER",
+                        "type": DiagnosticDtcChangeTrigger,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
+            },
         )
 
     @dataclass(kw_only=True)

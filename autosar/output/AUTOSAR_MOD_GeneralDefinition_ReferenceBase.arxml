@@ -26,7 +26,7 @@
         </ns0:REFERENCE-BASE>
         <ns0:REFERENCE-BASE>
           <ns0:SHORT-LABEL>EnumMappingTables</ns0:SHORT-LABEL>
-          <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/DefaultEnumMappingTables</ns0:PACKAGE-REF>
+          <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/GenDef/EnumerationMappingTables</ns0:PACKAGE-REF>
         </ns0:REFERENCE-BASE>
       </ns0:REFERENCE-BASES>
     </ns0:AR-PACKAGE>

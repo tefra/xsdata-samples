@@ -12,6 +12,7 @@ from .function_group_error_mapping import FunctionGroupErrorMapping
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .nm_network_handle_error_mapping import NmNetworkHandleErrorMapping
 from .short_name_fragment import ShortNameFragment
 from .state_management_action_list import StateManagementActionList
 from .state_management_request_error import StateManagementRequestError
@@ -67,6 +68,9 @@ class StateManagementModuleInstantiation:
         this attribute will be superseded by the definition of attribute
         maxActionListDuration in the context of a specific
         StateManagementActionList
+    :ivar nm_network_handle_error_mappings: This aggregation contains
+        the collection of NmNetworkHandleErrorMappings in the context of
+        the enclosing StateManagementModuleInstantiation.
     :ivar notifications: This aggregation represents the state switch
         notifications handled by the state manager.
     :ivar requests: This aggregation represents the state requests
@@ -196,6 +200,16 @@ class StateManagementModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    nm_network_handle_error_mappings: (
+        StateManagementModuleInstantiation.NmNetworkHandleErrorMappings | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "NM-NETWORK-HANDLE-ERROR-MAPPINGS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     notifications: StateManagementModuleInstantiation.Notifications | None = (
         field(
             default=None,
@@ -282,6 +296,19 @@ class StateManagementModuleInstantiation:
         )
 
     @dataclass(kw_only=True)
+    class NmNetworkHandleErrorMappings:
+        nm_network_handle_error_mapping: list[NmNetworkHandleErrorMapping] = (
+            field(
+                default_factory=list,
+                metadata={
+                    "name": "NM-NETWORK-HANDLE-ERROR-MAPPING",
+                    "type": "Element",
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            )
+        )
+
+    @dataclass(kw_only=True)
     class Notifications:
         state_management_state_notification: list[
             StateManagementStateNotification
@@ -296,23 +323,23 @@ class StateManagementModuleInstantiation:
 
     @dataclass(kw_only=True)
     class Requests:
-        state_management_request_error: list[StateManagementRequestError] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "STATE-MANAGEMENT-REQUEST-ERROR",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        state_management_request_trigger: list[
-            StateManagementRequestTrigger
+        state_management_request_error_or_state_management_request_trigger: list[
+            StateManagementRequestError | StateManagementRequestTrigger
         ] = field(
             default_factory=list,
             metadata={
-                "name": "STATE-MANAGEMENT-REQUEST-TRIGGER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "STATE-MANAGEMENT-REQUEST-ERROR",
+                        "type": StateManagementRequestError,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "STATE-MANAGEMENT-REQUEST-TRIGGER",
+                        "type": StateManagementRequestTrigger,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

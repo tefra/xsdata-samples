@@ -23,8 +23,7 @@ class CompuScale:
 
     :ivar a_2_l_display_text: The value of this attribute shall be taken
         for generating one display text (specifically the OutVal) within
-        the equivalent of the enclosing [ARMetaClass{CompuMethod}] in
-        A2L.
+        the equivalent of the enclosing CompuMethod in A2L.
     :ivar short_label: This element specifies a short name for the
         particular scale. The name can for example be used to derive a
         programming language identifier.
@@ -47,12 +46,7 @@ class CompuScale:
     :ivar compu_inverse_value: This is the inverse value of the
         constraint. This supports the case that the scale is not
         reversible per se.
-    :ivar compu_const: This represents the fact that the scale is a
-        constant. The use case is mainly a non interpolated scale. It is
-        a simplification of the fact that a constant scale can also be
-        expressed as rational function of order 0.
-    :ivar compu_rational_coeffs: This specifies the coefficients of the
-        rational formula.
+    :ivar compu_const_or_compu_rational_coeffs:
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for: CompuScales.compuScale
         Not Applicable for: BufferProperties.bufferComputation
@@ -135,20 +129,24 @@ class CompuScale:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    compu_const: CompuConst | None = field(
+    compu_const_or_compu_rational_coeffs: (
+        CompuConst | CompuRationalCoeffs | None
+    ) = field(
         default=None,
         metadata={
-            "name": "COMPU-CONST",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    compu_rational_coeffs: CompuRationalCoeffs | None = field(
-        default=None,
-        metadata={
-            "name": "COMPU-RATIONAL-COEFFS",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "COMPU-CONST",
+                    "type": CompuConst,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "COMPU-RATIONAL-COEFFS",
+                    "type": CompuRationalCoeffs,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     variation_point: VariationPoint | None = field(

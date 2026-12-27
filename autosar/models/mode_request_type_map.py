@@ -16,17 +16,17 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ModeRequestTypeMap:
     """
-    Specifies a mapping between a [ARMetaClass{ModeDeclarationGroup}] and
-    an [ARMetaClass{ImplementationDataType}].
+    Specifies a mapping between a ModeDeclarationGroup and an
+    ImplementationDataType.
 
-    This [ARMetaClass{ImplementationDataType}] shall be used to implement
-    the [ARMetaClass{ModeDeclarationGroup}].
+    This ImplementationDataType shall be used to implement the
+    ModeDeclarationGroup.
 
     :ivar implementation_data_type_ref: This is the corresponding
-        [ARMetaClass{AbstractImplementationDataType}]. It shall be
-        modeled along the idea of an "unsigned integer-like" data type.
+        AbstractImplementationDataType. It shall be modeled along the
+        idea of an "unsigned integer-like" data type.
     :ivar mode_group_ref: This is the corresponding
-        [ARMetaClass{ModeDeclarationGroup}].
+        ModeDeclarationGroup.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

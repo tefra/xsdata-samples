@@ -21,8 +21,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ModeDeclarationMapping:
     """
-    This meta-class implements a concrete mapping of two
-    [ARMetaClass{ModeDeclaration}]s.
+    This meta-class implements a concrete mapping of two ModeDeclarations.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended

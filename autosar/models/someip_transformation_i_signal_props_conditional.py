@@ -79,9 +79,9 @@ class SomeipTransformationISignalPropsConditional:
         occurrences of fixed-size arrays or dynamic size arrays in the
         SOME/IP message.
     :ivar size_of_string_length_fields: The size of all length fields
-        (in Bytes) of dynamic length strings in the SOME/IP message.
-        This attribute is valid for all available occurrences of strings
-        in the SOME/IP message.
+        (in Bytes) of dynamic or fixed length strings in the SOME/IP
+        message. This attribute is valid for all available occurrences
+        of strings in the SOME/IP message.
     :ivar size_of_struct_length_fields: The size of all length fields
         (in Bytes) of structs in the SOME/IP message. This attribute is
         valid for all available occurrences of structures in the SOME/IP

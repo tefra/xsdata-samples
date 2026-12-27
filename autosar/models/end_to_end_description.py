@@ -76,7 +76,7 @@ class EndToEndDescription:
         the detection of an unexpected behavior of a received counter.
     :ivar data_id_nibble_offset: Bit offset of the low nibble of the
         high byte of Data ID. The applicability of this attribute is
-        controlled by [constr_1261].
+        controlled by constr_1261.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

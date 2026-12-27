@@ -316,43 +316,36 @@ class ISignalGroup:
 
     @dataclass(kw_only=True)
     class TransformationISignalPropss:
-        dds_transformation_i_signal_props: list[
+        choice: list[
             DdsTransformationISignalProps
+            | EndToEndTransformationISignalProps
+            | SomeipTransformationISignalProps
+            | UserDefinedTransformationISignalProps
         ] = field(
             default_factory=list,
             metadata={
-                "name": "DDS-TRANSFORMATION-I-SIGNAL-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        end_to_end_transformation_i_signal_props: list[
-            EndToEndTransformationISignalProps
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "END-TO-END-TRANSFORMATION-I-SIGNAL-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        someip_transformation_i_signal_props: list[
-            SomeipTransformationISignalProps
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SOMEIP-TRANSFORMATION-I-SIGNAL-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        user_defined_transformation_i_signal_props: list[
-            UserDefinedTransformationISignalProps
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "USER-DEFINED-TRANSFORMATION-I-SIGNAL-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "DDS-TRANSFORMATION-I-SIGNAL-PROPS",
+                        "type": DdsTransformationISignalProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "END-TO-END-TRANSFORMATION-I-SIGNAL-PROPS",
+                        "type": EndToEndTransformationISignalProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SOMEIP-TRANSFORMATION-I-SIGNAL-PROPS",
+                        "type": SomeipTransformationISignalProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "USER-DEFINED-TRANSFORMATION-I-SIGNAL-PROPS",
+                        "type": UserDefinedTransformationISignalProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

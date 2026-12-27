@@ -17,6 +17,7 @@ from .multilanguage_long_name import MultilanguageLongName
 from .ref import Ref
 from .secure_com_props_subtypes_enum import SecureComPropsSubtypesEnum
 from .short_name_fragment import ShortNameFragment
+from .sovd_server_design_subtypes_enum import SovdServerDesignSubtypesEnum
 from .string import String
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -66,6 +67,8 @@ class SovdServerInstantiation:
         communication of the enclosing SOVD server.
     :ivar component_qualifier: This attributes described the component
         qualifier used to compose an SOVD query.
+    :ivar sovd_server_design_ref: Reference to the SovdServerDesign that
+        this SovdServerInstantiation implements.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -209,6 +212,16 @@ class SovdServerInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    sovd_server_design_ref: (
+        SovdServerInstantiation.SovdServerDesignRef | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "SOVD-SERVER-DESIGN-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     s: str | None = field(
         default=None,
         metadata={
@@ -288,6 +301,15 @@ class SovdServerInstantiation:
     @dataclass(kw_only=True)
     class SecurePropsForUdpRef(Ref):
         dest: SecureComPropsSubtypesEnum = field(
+            metadata={
+                "name": "DEST",
+                "type": "Attribute",
+            }
+        )
+
+    @dataclass(kw_only=True)
+    class SovdServerDesignRef(Ref):
+        dest: SovdServerDesignSubtypesEnum = field(
             metadata={
                 "name": "DEST",
                 "type": "Attribute",

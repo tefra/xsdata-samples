@@ -251,19 +251,23 @@ class Ieee1722TpAcfLin:
 
     @dataclass(kw_only=True)
     class AcfParts:
-        ieee_1722_tp_acf_can_part: list[Ieee1722TpAcfCanPart] = field(
+        ieee_1722_tp_acf_can_part_or_ieee_1722_tp_acf_lin_part: list[
+            Ieee1722TpAcfCanPart | Ieee1722TpAcfLinPart
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "IEEE-1722-TP-ACF-CAN-PART",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ieee_1722_tp_acf_lin_part: list[Ieee1722TpAcfLinPart] = field(
-            default_factory=list,
-            metadata={
-                "name": "IEEE-1722-TP-ACF-LIN-PART",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "IEEE-1722-TP-ACF-CAN-PART",
+                        "type": Ieee1722TpAcfCanPart,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IEEE-1722-TP-ACF-LIN-PART",
+                        "type": Ieee1722TpAcfLinPart,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

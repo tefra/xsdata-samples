@@ -27,148 +27,12 @@
                   </ns0:DESC>
                   <ns0:IMPOSITION-TIMES>
                     <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_RteGen</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">RTE is generated</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow where the model is considered complete such that the generation of the RTE can be executed. <ns0:E TYPE="ITALIC">At the time when the RTE is generated</ns0:E>, all constraints that need to be imposed <ns0:E TYPE="ITALIC">at the time when the contract phase generation is executed</ns0:E>
-                          <ns0:E TYPE="BOLD">and</ns0:E> those that are imposed <ns0:E TYPE="ITALIC">at any time in the workflow</ns0:E> also need to be observed. In other words, a constraint that is imposed <ns0:E TYPE="ITALIC">at the time when the contract phase generation is executed</ns0:E> shall also be imposed <ns0:E TYPE="ITALIC">at the time when the RTE is generated</ns0:E>.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_CpgExe</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">Contract Phase generation is executed</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time is aimed at the time when a software-component is ready for generating the contract phase header files such that the implementation of the software-component can be started.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_CompSwcT</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">Creation of the CompositionSwComponentType is finished</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time applies to the creation of compositions of software-components. This imposition time is considered optional. In other words, there may be use cases to deliver <ns0:TT TYPE="ARMetaClass">CompositionSwComponentType</ns0:TT>s that violate constraints with this imposition time to another party. But it may also make sense in some cases to make sure, that a <ns0:TT TYPE="ARMetaClass">CompositionSwComponentType</ns0:TT> that is going to be delivered to another party fulfills the constraints associated with this binding time.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
                       <ns0:SHORT-NAME>IT_Apsd</ns0:SHORT-NAME>
                       <ns0:LONG-NAME>
                         <ns0:L-4 L="EN">Creation of the Abstract Platform System Description is finished</ns0:L-4>
                       </ns0:LONG-NAME>
                       <ns0:DESC>
                         <ns0:L-2 L="EN">This imposition time indicates when the Abstract Platform System Description is complete.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_SysDesc</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">SYSTEM_DESCRIPTION is completed</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time is aimed at the time when a system description (e.g. SYSTEM_DESCRIPTION or SYSTEM_EXTRACT or ECU_SYSTEM_DESCRIPTION) is complete for exchange between parties and is ready as input for Ecu Extract and Com Stack generators.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_SwCluSysDesc</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">SW_CLUSTER_SYSTEM_DESCRIPTION is completed</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow where the SW_CLUSTER_SYSTEM_DESCRIPTION model is considered complete such that the development and integration of the Software Cluster can start.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_EcuExt</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">ECU_EXTRACT is completed</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow where the ECU_EXTRACT model is considered complete such that it can be used as input for the generation of the RTE.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_ResPool</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">Definition of the resource pool is finished</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow where the pool of resources which can be provided or required by Software Clusters is considered complete such that such that the development and integration of the Software Cluster can start.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_VfbTd</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">VFB Timing Description is completed</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time is aimed at the time when a VFB Timing is complete.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_SwcTd</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">Swc Timing Description is completed</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time is aimed at the time when a Swc Timing is complete.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_SysTd</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">System Timing Description is completed</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time is aimed at the time when a System Timing is complete.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_BswTd</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">Bsw Timing Description is completed</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time is aimed at the time when a Bsw Timing is complete. This applies for both the Bsw Module Timing and the Bsw Composition Timing.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_EcuTd</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">Ecu Timing Description is completed</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time is aimed at the time when a Ecu-wide Timing is complete.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_SubClasTdEvAss</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">Imposition time associated with the concrete subclass of TimingDescriptionEvent is applied.</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This means that the imposition time of the constraint cannot be unambiguously defined on the level of the abstract meta-class <ns0:TT TYPE="ARMetaClass">TimingDescriptionEvent</ns0:TT>. Sub-classes of <ns0:TT TYPE="ARMetaClass">TimingDescriptionEvent</ns0:TT> have imposition times associated with them (by means of constraints that refer to the subclasses) and the constraints that apply in the context of the definition of <ns0:TT TYPE="ARMetaClass">TimingDescriptionEvent</ns0:TT> shall therefore not contain a concrete imposition time but take over the imposition time from the applicable subclass. Example: subclass <ns0:TT TYPE="ARMetaClass">TDEventVfb</ns0:TT> is associated with the imposition time at the time when the VFB Timing Description is complete.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_SubClasTeAss</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">Imposition time associated with the concrete subclass of TimingExtension.</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This means that the imposition time is relative to the concrete subclass of TimingExtension (Timing View) in use, namely:<ns0:BR/>- at the time when the VFB Timing Description is complete,<ns0:BR/>- at the time when the Swc Timing Description is complete,<ns0:BR/>- at the time when the System Timing Description is complete,<ns0:BR/>- at the time when the Bsw Timing Description is complete,<ns0:BR/>- at the time when the Ecu Timing Description is complete</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_SubClasTdEv</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">Imposition time associated with the concrete subclass of TimingDescriptionEvent by condition.</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">The imposition time is associated with the concrete subclass of <ns0:TT TYPE="ARMetaClass">TimingDescriptionEvent</ns0:TT> if the constraint is applied to a <ns0:TT TYPE="ARMetaClass">TimingDescriptionEvent</ns0:TT> or at the imposition time associated with the concrete subclass of TimingExtension if the constraint is applied to a <ns0:TT TYPE="ARMetaClass">TimingDescriptionEventChain</ns0:TT>.</ns0:L-2>
                       </ns0:DESC>
                     </ns0:IMPOSITION-TIME>
                     <ns0:IMPOSITION-TIME>
@@ -181,6 +45,69 @@
                       </ns0:DESC>
                     </ns0:IMPOSITION-TIME>
                     <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_BinObjMetaData</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">The definition of binary object meta-data is finished</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow where the description of <ns0:TT TYPE="ARMetaClass">CpSoftwareClusterBinaryManifestDescriptor</ns0:TT> is considered complete so that that the Software Cluster Binary Manifest can be defined during the integration.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_BlueprintCreation</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Blueprint is created</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow when a Blueprint is created.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_BswMD</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Configuration of the BSW module is finished</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time is applicable at the time when the BSW module description is complete.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_CfgFcd</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Creation of APMC parameter definition model is complete</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow where the APMC parameter definition of a functional cluster is considered complete. This means that the project development on a given target platform can be started. This imposition time is special in the sense that this happens during AUTOSAR Standard development or Stack Vendor Product development.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_CfgFcVal</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Creation of APMC configuration values of a Functional Cluster is complete.</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow, where the configuration of a functional cluster is considered complete such that the installation on a target platform can be started.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_CompSwcT</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Creation of the CompositionSwComponentType is finished</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time applies to the creation of compositions of software-components. This imposition time is considered optional. In other words, there may be use cases to deliver <ns0:TT TYPE="ARMetaClass">CompositionSwComponentType</ns0:TT>s that violate constraints with this imposition time to another party. But it may also make sense in some cases to make sure, that a <ns0:TT TYPE="ARMetaClass">CompositionSwComponentType</ns0:TT> that is going to be delivered to another party fulfills the constraints associated with this binding time.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_CpgExe</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Contract Phase generation is executed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time is aimed at the time when a software-component is ready for generating the contract phase header files such that the implementation of the software-component can be started.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
                       <ns0:SHORT-NAME>IT_DesExe</ns0:SHORT-NAME>
                       <ns0:LONG-NAME>
                         <ns0:L-4 L="EN">Design of the Executable is completed</ns0:L-4>
@@ -190,12 +117,48 @@
                       </ns0:DESC>
                     </ns0:IMPOSITION-TIME>
                     <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_ProDes</ns0:SHORT-NAME>
+                      <ns0:SHORT-NAME>IT_DiagDes</ns0:SHORT-NAME>
                       <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">ProcessDesign is completed</ns0:L-4>
+                        <ns0:L-4 L="EN">Diagnostic design is completed</ns0:L-4>
                       </ns0:LONG-NAME>
                       <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time is aimed at the time when a <ns0:TT TYPE="ARMetaClass">ProcessDesign</ns0:TT> is finished, i.e. it shall be used in constraints that target the consistency of the modeling of <ns0:TT TYPE="ARMetaClass">ProcessDesign</ns0:TT>.</ns0:L-2>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow, where the diagnostic design is about to be finished independent of the standard where it is applied. This includes the finalization, e.g., of the DEXT.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_EcucDef</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">ECU Configuration Parameter Definition is complete</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow where the ECU Configuration Parameter Definition (either a STANDARDIZED_MODULE_DEFINITION or a VENDOR_SPECIFIC_MODULE_DEFINITION) of a Basic Software Module is considered complete. This imposition time is special in the sense that this happens during AUTOSAR Standard development or Stack Vendor Product development.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_EcucVal</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">ECU Configuration Values is complete</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow where the ECU Configuration Values of a Basic Software Module are considered complete such that they can be used to generate code.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_EcuExt</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">ECU_EXTRACT is completed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow where the ECU_EXTRACT model is considered complete such that it can be used as input for the generation of the RTE.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_FeatMod</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Feature Model is completed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow, where the feature model is about to be finished.</ns0:L-2>
                       </ns0:DESC>
                     </ns0:IMPOSITION-TIME>
                     <ns0:IMPOSITION-TIME>
@@ -208,30 +171,21 @@
                       </ns0:DESC>
                     </ns0:IMPOSITION-TIME>
                     <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_SysDes</ns0:SHORT-NAME>
+                      <ns0:SHORT-NAME>IT_InstRef</ns0:SHORT-NAME>
                       <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">System design is completed</ns0:L-4>
+                        <ns0:L-4 L="EN">Creation of InstanceRef is completed</ns0:L-4>
                       </ns0:LONG-NAME>
                       <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow, where the system design is about to be finished.</ns0:L-2>
+                        <ns0:L-2 L="EN">This imposition time indicates when the configuration of instance ref is complete.</ns0:L-2>
                       </ns0:DESC>
                     </ns0:IMPOSITION-TIME>
                     <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_SubSysDes</ns0:SHORT-NAME>
+                      <ns0:SHORT-NAME>IT_LogTrace</ns0:SHORT-NAME>
                       <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">Sub-system design is completed</ns0:L-4>
+                        <ns0:L-4 L="EN">Log and Trace Extract is complete</ns0:L-4>
                       </ns0:LONG-NAME>
                       <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow, where the sub-system design is about to be finished.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_DiagDes</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">Diagnostic design is completed</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow, where the diagnostic design is about to be finished independent of the standard where it is applied. This includes the finalization, e.g., of the DEXT.</ns0:L-2>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow, where the Log and Trace Extract is about to be finished.</ns0:L-2>
                       </ns0:DESC>
                     </ns0:IMPOSITION-TIME>
                     <ns0:IMPOSITION-TIME>
@@ -253,21 +207,121 @@
                       </ns0:DESC>
                     </ns0:IMPOSITION-TIME>
                     <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_FeatMod</ns0:SHORT-NAME>
+                      <ns0:SHORT-NAME>IT_Name</ns0:SHORT-NAME>
                       <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">Feature Model is completed</ns0:L-4>
+                        <ns0:L-4 L="EN">Naming of model elements is completed</ns0:L-4>
                       </ns0:LONG-NAME>
                       <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow, where the feature model is about to be finished.</ns0:L-2>
+                        <ns0:L-2 L="EN">This imposition time indicates when the naming of model elements is complete.</ns0:L-2>
                       </ns0:DESC>
                     </ns0:IMPOSITION-TIME>
                     <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_LogTrace</ns0:SHORT-NAME>
+                      <ns0:SHORT-NAME>IT_ProDes</ns0:SHORT-NAME>
                       <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">Log and Trace Extract is complete</ns0:L-4>
+                        <ns0:L-4 L="EN">ProcessDesign is completed</ns0:L-4>
                       </ns0:LONG-NAME>
                       <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow, where the Log and Trace Extract is about to be finished.</ns0:L-2>
+                        <ns0:L-2 L="EN">This imposition time is aimed at the time when a <ns0:TT TYPE="ARMetaClass">ProcessDesign</ns0:TT> is finished, i.e. it shall be used in constraints that target the consistency of the modeling of <ns0:TT TYPE="ARMetaClass">ProcessDesign</ns0:TT>.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_RefBase</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Configuration of reference bases is completed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time indicates when the configuration of reference bases is complete.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_ResPool</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Definition of the resource pool is finished</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow where the pool of resources which can be provided or required by Software Clusters is considered complete such that such that the development and integration of the Software Cluster can start.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_RteGen</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">RTE is generated</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow where the model is considered complete such that the generation of the RTE can be executed. This means that <ns0:E TYPE="ITALIC">at the time when the RTE is generated</ns0:E>, all constraints that need to be imposed <ns0:E TYPE="ITALIC">at the time when the contract phase generation is executed</ns0:E>
+                          <ns0:E TYPE="BOLD">and</ns0:E> those that are imposed <ns0:E TYPE="ITALIC">at any time in the workflow</ns0:E> also need to be observed. In other words, a constraint that is imposed <ns0:E TYPE="ITALIC">at the time when the contract phase generation is executed</ns0:E> shall also be imposed <ns0:E TYPE="ITALIC">at the time when the RTE is generated</ns0:E>.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_SecEx</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Security Extract is completed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time indicates when the Security Extract is complete.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_SovdSysDes</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">SOVD System Design is complete</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow, where the SOVD system design is about to be finished.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_SubSysDes</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">Sub-system design is completed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow, where the sub-system design is about to be finished.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_SwCluSysDesc</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">SW_CLUSTER_SYSTEM_DESCRIPTION is completed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow where the SW_CLUSTER_SYSTEM_DESCRIPTION model is considered complete such that the development and integration of the Software Cluster can start.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_SysDes</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">System design is completed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow, where the system design is about to be finished.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_SysDesc</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">SYSTEM_DESCRIPTION is completed</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This imposition time is aimed at the time when a system description (e.g. SYSTEM_DESCRIPTION or SYSTEM_EXTRACT or ECU_SYSTEM_DESCRIPTION) is complete for exchange between parties and is ready as input for Ecu Extract and Com Stack generators.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_TimingDescriptionReady</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">The constraint shall be imposed when the TimingDescription is ready for validation</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">This can be either on the TimingDescriptionEventChain or the sub-class of TimingDescriptionEvent depending on the condition of the constraint.</ns0:L-2>
+                      </ns0:DESC>
+                    </ns0:IMPOSITION-TIME>
+                    <ns0:IMPOSITION-TIME>
+                      <ns0:SHORT-NAME>IT_TimingViewReady</ns0:SHORT-NAME>
+                      <ns0:LONG-NAME>
+                        <ns0:L-4 L="EN">The constraint shall be imposed when the TimingExtension (Timing View) is ready for validation</ns0:L-4>
+                      </ns0:LONG-NAME>
+                      <ns0:DESC>
+                        <ns0:L-2 L="EN">-</ns0:L-2>
                       </ns0:DESC>
                     </ns0:IMPOSITION-TIME>
                     <ns0:IMPOSITION-TIME>
@@ -280,30 +334,12 @@
                       </ns0:DESC>
                     </ns0:IMPOSITION-TIME>
                     <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_BinObjMetaData</ns0:SHORT-NAME>
+                      <ns0:SHORT-NAME>IT_Variant</ns0:SHORT-NAME>
                       <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">The definition of binary object meta-data is finished</ns0:L-4>
+                        <ns0:L-4 L="EN">Variant configuration is completed</ns0:L-4>
                       </ns0:LONG-NAME>
                       <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow where the description of <ns0:TT TYPE="ARMetaClass">CpSoftwareClusterBinaryManifestDescriptor</ns0:TT> is considered complete so that that the Software Cluster Binary Manifest can be defined during the integration.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_BswMD</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">Configuration of the BSW module is finished</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time is applicable at the time when the BSW module description is complete.</ns0:L-2>
-                      </ns0:DESC>
-                    </ns0:IMPOSITION-TIME>
-                    <ns0:IMPOSITION-TIME>
-                      <ns0:SHORT-NAME>IT_CfgFc</ns0:SHORT-NAME>
-                      <ns0:LONG-NAME>
-                        <ns0:L-4 L="EN">Configuration of Functional Cluster is finished</ns0:L-4>
-                      </ns0:LONG-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">This imposition time denotes the step in the workflow, where the configuration of a functional cluster is considered complete such that the installation on a target platform can be started.</ns0:L-2>
+                        <ns0:L-2 L="EN">This imposition time indicates when the configuration of variant model elements is complete.</ns0:L-2>
                       </ns0:DESC>
                     </ns0:IMPOSITION-TIME>
                   </ns0:IMPOSITION-TIMES>

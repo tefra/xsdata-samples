@@ -11,39 +11,11 @@
       <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
       <ns0:AR-PACKAGES>
         <ns0:AR-PACKAGE>
-          <ns0:SHORT-NAME>GenDef</ns0:SHORT-NAME>
+          <ns0:SHORT-NAME>ap_aag</ns0:SHORT-NAME>
           <ns0:AR-PACKAGES>
             <ns0:AR-PACKAGE>
-              <ns0:SHORT-NAME>AraFunctionalClusterNamespaces</ns0:SHORT-NAME>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
               <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
-              <ns0:INTRODUCTION>
-                <ns0:LABELED-LIST>
-                  <ns0:LABELED-ITEM>
-                    <ns0:ITEM-LABEL>
-                      <ns0:L-2 L="EN">Name</ns0:L-2>
-                    </ns0:ITEM-LABEL>
-                  </ns0:LABELED-ITEM>
-                  <ns0:LABELED-ITEM>
-                    <ns0:ITEM-LABEL>
-                      <ns0:L-2 L="EN">Description</ns0:L-2>
-                    </ns0:ITEM-LABEL>
-                  </ns0:LABELED-ITEM>
-                  <ns0:LABELED-ITEM>
-                    <ns0:ITEM-LABEL>
-                      <ns0:L-2 L="EN">C++ namespace</ns0:L-2>
-                    </ns0:ITEM-LABEL>
-                  </ns0:LABELED-ITEM>
-                </ns0:LABELED-LIST>
-                <ns0:TRACE>
-                  <ns0:SHORT-NAME>SWS_CORE_90025</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">AUTOSAR-standardized Functional Cluster names</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:TRACE-REFS>
-                    <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00115</ns0:TRACE-REF>
-                  </ns0:TRACE-REFS>
-                </ns0:TRACE>
-              </ns0:INTRODUCTION>
               <ns0:ELEMENTS>
                 <ns0:DOCUMENTATION>
                   <ns0:SHORT-NAME>aag</ns0:SHORT-NAME>
@@ -54,6 +26,48 @@
                     <ns0:L-2 L="EN">Automotive API Gateway</ns0:L-2>
                   </ns0:DESC>
                 </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>aag</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::aag</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Automotive API Gateway</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#AAG</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>aag</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8001'1000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8001'1fff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_adi</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
                 <ns0:DOCUMENTATION>
                   <ns0:SHORT-NAME>adi</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
@@ -63,6 +77,68 @@
                     <ns0:L-2 L="EN">Sensor Interfaces</ns0:L-2>
                   </ns0:DESC>
                 </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_apbsw</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>apbsw</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">n/a</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Adaptive Platform Base Software</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>apbsw</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">n/a</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Adaptive Platform Base Software</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#BSW</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>apbsw</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8000'e000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8000'efff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_com</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
                 <ns0:DOCUMENTATION>
                   <ns0:SHORT-NAME>com</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
@@ -72,6 +148,108 @@
                     <ns0:L-2 L="EN">Communication Management</ns0:L-2>
                   </ns0:DESC>
                 </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:CONSTANT-SPECIFICATION>
+                  <ns0:SHORT-NAME>ComErrorDomain</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::com</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">Com</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:VALUE-SPEC>
+                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
+                      <ns0:VALUE>0x8000'0000'0000'1267</ns0:VALUE>
+                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
+                  </ns0:VALUE-SPEC>
+                </ns0:CONSTANT-SPECIFICATION>
+                <ns0:CONSTANT-SPECIFICATION>
+                  <ns0:SHORT-NAME>ComE2eErrorDomain</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::com</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">ara::com::e2e</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">ComE2e</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:VALUE-SPEC>
+                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
+                      <ns0:VALUE>0x8000'0000'0000'1268</ns0:VALUE>
+                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
+                  </ns0:VALUE-SPEC>
+                </ns0:CONSTANT-SPECIFICATION>
+                <ns0:CONSTANT-SPECIFICATION>
+                  <ns0:SHORT-NAME>ComSecOcFvmErrorDomain</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::com</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">apext::com::secoc</ns0:L-2>
+                  </ns0:DESC>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">ComSecOcFvm</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:VALUE-SPEC>
+                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
+                      <ns0:VALUE>0x8000'0000'0000'1271</ns0:VALUE>
+                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
+                  </ns0:VALUE-SPEC>
+                </ns0:CONSTANT-SPECIFICATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>com</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::com</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Communication Management</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#COM</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>com</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8000'0000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8000'0fff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_core</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
                 <ns0:DOCUMENTATION>
                   <ns0:SHORT-NAME>core</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
@@ -81,197 +259,11 @@
                     <ns0:L-2 L="EN">Core</ns0:L-2>
                   </ns0:DESC>
                 </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>crypto</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::crypto</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Cryptography</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>diag</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::diag</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Diagnostics</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>exec</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::exec</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Execution Management</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>fw</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::fw</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Firewall</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>idsm</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::idsm</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Intrusion Detection System Manager</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>log</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::log</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Log and Trace</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>nm</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::nm</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Network Management</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>osi</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">n/a</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Operating System Interface</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>per</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::per</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Persistency</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>phm</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::phm</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Platform Health Management</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>rds</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::rds</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Raw Data Stream</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>rper</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::rper</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Remote Persistency</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>shwa</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::shwa</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Safe Hardware Acceleration</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::sm</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">State Management</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>tsync</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::tsync</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Time Synchronization</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::ucm</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Update and Configuration Management</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
-                <ns0:DOCUMENTATION>
-                  <ns0:SHORT-NAME>vucm</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::vucm</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:DESC>
-                    <ns0:L-2 L="EN">Vehicle Update and Configuration Management</ns0:L-2>
-                  </ns0:DESC>
-                </ns0:DOCUMENTATION>
               </ns0:ELEMENTS>
             </ns0:AR-PACKAGE>
             <ns0:AR-PACKAGE>
-              <ns0:SHORT-NAME>AraErrorDomainIds</ns0:SHORT-NAME>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
               <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
-              <ns0:INTRODUCTION>
-                <ns0:LABELED-LIST>
-                  <ns0:LABELED-ITEM>
-                    <ns0:ITEM-LABEL>
-                      <ns0:L-2 L="EN">Name</ns0:L-2>
-                    </ns0:ITEM-LABEL>
-                  </ns0:LABELED-ITEM>
-                  <ns0:LABELED-ITEM>
-                    <ns0:ITEM-LABEL>
-                      <ns0:L-2 L="EN">C++ Type</ns0:L-2>
-                    </ns0:ITEM-LABEL>
-                  </ns0:LABELED-ITEM>
-                  <ns0:LABELED-ITEM>
-                    <ns0:ITEM-LABEL>
-                      <ns0:L-2 L="EN">Error Domain Identifier</ns0:L-2>
-                    </ns0:ITEM-LABEL>
-                  </ns0:LABELED-ITEM>
-                  <ns0:LABELED-ITEM>
-                    <ns0:ITEM-LABEL>
-                      <ns0:L-2 L="EN">Error Domain Name</ns0:L-2>
-                    </ns0:ITEM-LABEL>
-                  </ns0:LABELED-ITEM>
-                </ns0:LABELED-LIST>
-                <ns0:TRACE>
-                  <ns0:SHORT-NAME>SWS_CORE_90023</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">AUTOSAR-standardized Functional Cluster Error Domain Identifiers</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:TRACE-REFS>
-                    <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00130</ns0:TRACE-REF>
-                  </ns0:TRACE-REFS>
-                </ns0:TRACE>
-              </ns0:INTRODUCTION>
               <ns0:ELEMENTS>
                 <ns0:CONSTANT-SPECIFICATION>
                   <ns0:SHORT-NAME>FutureErrorDomain</ns0:SHORT-NAME>
@@ -305,70 +297,136 @@
                     </ns0:NUMERICAL-VALUE-SPECIFICATION>
                   </ns0:VALUE-SPEC>
                 </ns0:CONSTANT-SPECIFICATION>
-                <ns0:CONSTANT-SPECIFICATION>
-                  <ns0:SHORT-NAME>PerErrorDomain</ns0:SHORT-NAME>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>core</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::per</ns0:L-4>
+                    <ns0:L-4 L="EN">ara::core</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Core</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#COR</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>core</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8000'1000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8000'1fff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_crypto</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>crypto</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::crypto</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Cryptography</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:CONSTANT-SPECIFICATION>
+                  <ns0:SHORT-NAME>CryptoErrorDomain</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::crypto</ns0:L-4>
                   </ns0:LONG-NAME>
                   <ns0:INTRODUCTION>
                     <ns0:P>
-                      <ns0:L-1 L="EN">Per</ns0:L-1>
+                      <ns0:L-1 L="EN">Crypto</ns0:L-1>
                     </ns0:P>
                   </ns0:INTRODUCTION>
                   <ns0:VALUE-SPEC>
                     <ns0:NUMERICAL-VALUE-SPECIFICATION>
-                      <ns0:VALUE>0x8000'0000'0000'0101</ns0:VALUE>
+                      <ns0:VALUE>0x8000'0000'0000'0801</ns0:VALUE>
                     </ns0:NUMERICAL-VALUE-SPECIFICATION>
                   </ns0:VALUE-SPEC>
                 </ns0:CONSTANT-SPECIFICATION>
-                <ns0:CONSTANT-SPECIFICATION>
-                  <ns0:SHORT-NAME>RemotePerErrorDomain</ns0:SHORT-NAME>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>crypto</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::rper</ns0:L-4>
+                    <ns0:L-4 L="EN">ara::crypto</ns0:L-4>
                   </ns0:LONG-NAME>
-                  <ns0:INTRODUCTION>
-                    <ns0:P>
-                      <ns0:L-1 L="EN">RemotePer</ns0:L-1>
-                    </ns0:P>
-                  </ns0:INTRODUCTION>
-                  <ns0:VALUE-SPEC>
-                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
-                      <ns0:VALUE>0x8000'0000'0000'0102</ns0:VALUE>
-                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
-                  </ns0:VALUE-SPEC>
-                </ns0:CONSTANT-SPECIFICATION>
-                <ns0:CONSTANT-SPECIFICATION>
-                  <ns0:SHORT-NAME>ExecErrorDomain</ns0:SHORT-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Cryptography</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#CRY</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>crypto</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8000'2000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8000'2fff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_diag</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>diag</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::exec</ns0:L-4>
+                    <ns0:L-4 L="EN">ara::diag</ns0:L-4>
                   </ns0:LONG-NAME>
-                  <ns0:INTRODUCTION>
-                    <ns0:P>
-                      <ns0:L-1 L="EN">Exec</ns0:L-1>
-                    </ns0:P>
-                  </ns0:INTRODUCTION>
-                  <ns0:VALUE-SPEC>
-                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
-                      <ns0:VALUE>0x8000'0000'0000'0202</ns0:VALUE>
-                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
-                  </ns0:VALUE-SPEC>
-                </ns0:CONSTANT-SPECIFICATION>
-                <ns0:CONSTANT-SPECIFICATION>
-                  <ns0:SHORT-NAME>SmErrorDomain</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::sm</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:INTRODUCTION>
-                    <ns0:P>
-                      <ns0:L-1 L="EN">Sm</ns0:L-1>
-                    </ns0:P>
-                  </ns0:INTRODUCTION>
-                  <ns0:VALUE-SPEC>
-                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
-                      <ns0:VALUE>0x8000'0000'0000'0301</ns0:VALUE>
-                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
-                  </ns0:VALUE-SPEC>
-                </ns0:CONSTANT-SPECIFICATION>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Diagnostics</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
                 <ns0:CONSTANT-SPECIFICATION>
                   <ns0:SHORT-NAME>DiagErrorDomain</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
@@ -449,6 +507,136 @@
                     </ns0:NUMERICAL-VALUE-SPECIFICATION>
                   </ns0:VALUE-SPEC>
                 </ns0:CONSTANT-SPECIFICATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>diag</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::diag</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Diagnostics</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#DIA</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>diag</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8000'3000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8000'3fff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_exec</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>exec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::exec</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Execution Management</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:CONSTANT-SPECIFICATION>
+                  <ns0:SHORT-NAME>ExecErrorDomain</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::exec</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">Exec</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:VALUE-SPEC>
+                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
+                      <ns0:VALUE>0x8000'0000'0000'0202</ns0:VALUE>
+                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
+                  </ns0:VALUE-SPEC>
+                </ns0:CONSTANT-SPECIFICATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>exec</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::exec</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Execution Management</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#EXE</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>exec</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8000'4000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8000'4fff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_fw</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>fw</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::fw</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Firewall</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
                 <ns0:CONSTANT-SPECIFICATION>
                   <ns0:SHORT-NAME>FwErrorDomain</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
@@ -465,6 +653,384 @@
                     </ns0:NUMERICAL-VALUE-SPECIFICATION>
                   </ns0:VALUE-SPEC>
                 </ns0:CONSTANT-SPECIFICATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>fw</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::fw</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Firewall</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#FWX</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>fw</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8001'0000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8001'0fff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_idsm</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>idsm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::idsm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Intrusion Detection System Manager</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:CONSTANT-SPECIFICATION>
+                  <ns0:SHORT-NAME>IdsmErrorDomain</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::idsm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">Idsm</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:VALUE-SPEC>
+                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
+                      <ns0:VALUE>0x8000'0000'0000'1101</ns0:VALUE>
+                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
+                  </ns0:VALUE-SPEC>
+                </ns0:CONSTANT-SPECIFICATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>idsm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::idsm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Intrusion Detection System Manager</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#IDS</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>idsm</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8000'5000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8000'5fff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_log</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>log</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::log</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Log and Trace</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>log</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::log</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Log and Trace</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#LOG</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>log</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8000'6000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8000'6fff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_nm</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>nm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::nm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Network Management</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:CONSTANT-SPECIFICATION>
+                  <ns0:SHORT-NAME>NmErrorDomain</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::nm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">Nm</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:VALUE-SPEC>
+                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
+                      <ns0:VALUE>0x8000'0000'0000'1001</ns0:VALUE>
+                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
+                  </ns0:VALUE-SPEC>
+                </ns0:CONSTANT-SPECIFICATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>nm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::nm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Network Management</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#NMX</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>nm</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8000'7000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8000'7fff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_osi</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>osi</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::osi</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Operating System Interface</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>osi</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::osi</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Operating System Interface</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#OSI</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>osi</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8001'4000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8001'4fff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_per</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>per</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::per</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Persistency</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:CONSTANT-SPECIFICATION>
+                  <ns0:SHORT-NAME>PerErrorDomain</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::per</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">Per</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:VALUE-SPEC>
+                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
+                      <ns0:VALUE>0x8000'0000'0000'0101</ns0:VALUE>
+                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
+                  </ns0:VALUE-SPEC>
+                </ns0:CONSTANT-SPECIFICATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>per</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::per</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Persistency</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#PER</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>per</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8000'8000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8000'8fff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_phm</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>phm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::phm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Platform Health Management</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
                 <ns0:CONSTANT-SPECIFICATION>
                   <ns0:SHORT-NAME>PhmErrorDomain</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
@@ -481,38 +1047,355 @@
                     </ns0:NUMERICAL-VALUE-SPECIFICATION>
                   </ns0:VALUE-SPEC>
                 </ns0:CONSTANT-SPECIFICATION>
-                <ns0:CONSTANT-SPECIFICATION>
-                  <ns0:SHORT-NAME>UcmErrorDomain</ns0:SHORT-NAME>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>phm</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::ucm</ns0:L-4>
+                    <ns0:L-4 L="EN">ara::phm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Platform Health Management</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#PHM</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>phm</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8000'9000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8000'9fff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_rds</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>rds</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::rds</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Raw Data Stream</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:CONSTANT-SPECIFICATION>
+                  <ns0:SHORT-NAME>RdsErrorDomain</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::rds</ns0:L-4>
                   </ns0:LONG-NAME>
                   <ns0:INTRODUCTION>
                     <ns0:P>
-                      <ns0:L-1 L="EN">Ucm</ns0:L-1>
+                      <ns0:L-1 L="EN">Rds</ns0:L-1>
                     </ns0:P>
                   </ns0:INTRODUCTION>
                   <ns0:VALUE-SPEC>
                     <ns0:NUMERICAL-VALUE-SPECIFICATION>
-                      <ns0:VALUE>0x8000'0000'0000'0701</ns0:VALUE>
+                      <ns0:VALUE>0x8000'0000'0000'1280</ns0:VALUE>
                     </ns0:NUMERICAL-VALUE-SPECIFICATION>
                   </ns0:VALUE-SPEC>
                 </ns0:CONSTANT-SPECIFICATION>
-                <ns0:CONSTANT-SPECIFICATION>
-                  <ns0:SHORT-NAME>CryptoErrorDomain</ns0:SHORT-NAME>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>rds</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::crypto</ns0:L-4>
+                    <ns0:L-4 L="EN">ara::rds</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Raw Data Stream</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#RDS</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>rds</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8000'f000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8000'ffff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_rper</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>rper</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::rper</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Remote Persistency</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:CONSTANT-SPECIFICATION>
+                  <ns0:SHORT-NAME>RemotePerErrorDomain</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::rper</ns0:L-4>
                   </ns0:LONG-NAME>
                   <ns0:INTRODUCTION>
                     <ns0:P>
-                      <ns0:L-1 L="EN">Crypto</ns0:L-1>
+                      <ns0:L-1 L="EN">RemotePer</ns0:L-1>
                     </ns0:P>
                   </ns0:INTRODUCTION>
                   <ns0:VALUE-SPEC>
                     <ns0:NUMERICAL-VALUE-SPECIFICATION>
-                      <ns0:VALUE>0x8000'0000'0000'0801</ns0:VALUE>
+                      <ns0:VALUE>0x8000'0000'0000'0102</ns0:VALUE>
                     </ns0:NUMERICAL-VALUE-SPECIFICATION>
                   </ns0:VALUE-SPEC>
                 </ns0:CONSTANT-SPECIFICATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>rper</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::rper</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Remote Persistency</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#RPR</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>rper</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8001'3000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8001'3fff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_shwa</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>shwa</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::shwa</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Safe Hardware Acceleration</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:CONSTANT-SPECIFICATION>
+                  <ns0:SHORT-NAME>ShwaErrorDomain</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::shwa</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">Shwa</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:VALUE-SPEC>
+                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
+                      <ns0:VALUE>0x8000'0000'0000'1302</ns0:VALUE>
+                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
+                  </ns0:VALUE-SPEC>
+                </ns0:CONSTANT-SPECIFICATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>shwa</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::shwa</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Safe Hardware Acceleration</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#SHA</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>shwa</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8001'2000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8001'2fff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_sm</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::sm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">State Management</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:CONSTANT-SPECIFICATION>
+                  <ns0:SHORT-NAME>SmErrorDomain</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::sm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:INTRODUCTION>
+                    <ns0:P>
+                      <ns0:L-1 L="EN">Sm</ns0:L-1>
+                    </ns0:P>
+                  </ns0:INTRODUCTION>
+                  <ns0:VALUE-SPEC>
+                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
+                      <ns0:VALUE>0x8000'0000'0000'0301</ns0:VALUE>
+                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
+                  </ns0:VALUE-SPEC>
+                </ns0:CONSTANT-SPECIFICATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::sm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>State Management</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#SMX</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8000'a000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8000'afff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_tsync</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>tsync</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::tsync</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:DESC>
+                    <ns0:L-2 L="EN">Time Synchronization</ns0:L-2>
+                  </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
                 <ns0:CONSTANT-SPECIFICATION>
                   <ns0:SHORT-NAME>TsyncErrorDomain</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
@@ -548,108 +1431,136 @@
                     </ns0:NUMERICAL-VALUE-SPECIFICATION>
                   </ns0:VALUE-SPEC>
                 </ns0:CONSTANT-SPECIFICATION>
-                <ns0:CONSTANT-SPECIFICATION>
-                  <ns0:SHORT-NAME>NmErrorDomain</ns0:SHORT-NAME>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>tsync</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::nm</ns0:L-4>
+                    <ns0:L-4 L="EN">ara::tsync</ns0:L-4>
                   </ns0:LONG-NAME>
-                  <ns0:INTRODUCTION>
-                    <ns0:P>
-                      <ns0:L-1 L="EN">Nm</ns0:L-1>
-                    </ns0:P>
-                  </ns0:INTRODUCTION>
-                  <ns0:VALUE-SPEC>
-                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
-                      <ns0:VALUE>0x8000'0000'0000'1001</ns0:VALUE>
-                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
-                  </ns0:VALUE-SPEC>
-                </ns0:CONSTANT-SPECIFICATION>
-                <ns0:CONSTANT-SPECIFICATION>
-                  <ns0:SHORT-NAME>IdsmErrorDomain</ns0:SHORT-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Time Synchronization</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#TSY</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>tsync</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8000'b000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8000'bfff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_ucm</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::idsm</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:INTRODUCTION>
-                    <ns0:P>
-                      <ns0:L-1 L="EN">Idsm</ns0:L-1>
-                    </ns0:P>
-                  </ns0:INTRODUCTION>
-                  <ns0:VALUE-SPEC>
-                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
-                      <ns0:VALUE>0x8000'0000'0000'1101</ns0:VALUE>
-                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
-                  </ns0:VALUE-SPEC>
-                </ns0:CONSTANT-SPECIFICATION>
-                <ns0:CONSTANT-SPECIFICATION>
-                  <ns0:SHORT-NAME>ComErrorDomain</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::com</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:INTRODUCTION>
-                    <ns0:P>
-                      <ns0:L-1 L="EN">Com</ns0:L-1>
-                    </ns0:P>
-                  </ns0:INTRODUCTION>
-                  <ns0:VALUE-SPEC>
-                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
-                      <ns0:VALUE>0x8000'0000'0000'1267</ns0:VALUE>
-                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
-                  </ns0:VALUE-SPEC>
-                </ns0:CONSTANT-SPECIFICATION>
-                <ns0:CONSTANT-SPECIFICATION>
-                  <ns0:SHORT-NAME>ComE2eErrorDomain</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::com</ns0:L-4>
+                    <ns0:L-4 L="EN">ara::ucm</ns0:L-4>
                   </ns0:LONG-NAME>
                   <ns0:DESC>
-                    <ns0:L-2 L="EN">ara::com::e2e</ns0:L-2>
+                    <ns0:L-2 L="EN">Update and Configuration Management</ns0:L-2>
                   </ns0:DESC>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:CONSTANT-SPECIFICATION>
+                  <ns0:SHORT-NAME>UcmErrorDomain</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::ucm</ns0:L-4>
+                  </ns0:LONG-NAME>
                   <ns0:INTRODUCTION>
                     <ns0:P>
-                      <ns0:L-1 L="EN">ComE2e</ns0:L-1>
+                      <ns0:L-1 L="EN">Ucm</ns0:L-1>
                     </ns0:P>
                   </ns0:INTRODUCTION>
                   <ns0:VALUE-SPEC>
                     <ns0:NUMERICAL-VALUE-SPECIFICATION>
-                      <ns0:VALUE>0x8000'0000'0000'1268</ns0:VALUE>
+                      <ns0:VALUE>0x8000'0000'0000'0701</ns0:VALUE>
                     </ns0:NUMERICAL-VALUE-SPECIFICATION>
                   </ns0:VALUE-SPEC>
                 </ns0:CONSTANT-SPECIFICATION>
-                <ns0:CONSTANT-SPECIFICATION>
-                  <ns0:SHORT-NAME>ComSecOcFvmErrorDomain</ns0:SHORT-NAME>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DLT-CONTEXT>
+                  <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::com</ns0:L-4>
+                    <ns0:L-4 L="EN">ara::ucm</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:CONTEXT-DESCRIPTION>Update and Configuration Management</ns0:CONTEXT-DESCRIPTION>
+                  <ns0:CONTEXT-ID>#UCM</ns0:CONTEXT-ID>
+                </ns0:DLT-CONTEXT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DATA-CONSTR>
+                  <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
+                  <ns0:DATA-CONSTR-RULES>
+                    <ns0:DATA-CONSTR-RULE>
+                      <ns0:INTERNAL-CONSTRS>
+                        <ns0:LOWER-LIMIT>0x8000'c000</ns0:LOWER-LIMIT>
+                        <ns0:UPPER-LIMIT>0x8000'cfff</ns0:UPPER-LIMIT>
+                      </ns0:INTERNAL-CONSTRS>
+                    </ns0:DATA-CONSTR-RULE>
+                  </ns0:DATA-CONSTR-RULES>
+                </ns0:DATA-CONSTR>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>ap_vucm</ns0:SHORT-NAME>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>Documentations</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:DOCUMENTATION>
+                  <ns0:SHORT-NAME>vucm</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">ara::vucm</ns0:L-4>
                   </ns0:LONG-NAME>
                   <ns0:DESC>
-                    <ns0:L-2 L="EN">apext::com::secoc</ns0:L-2>
+                    <ns0:L-2 L="EN">Vehicle Update and Configuration Management</ns0:L-2>
                   </ns0:DESC>
-                  <ns0:INTRODUCTION>
-                    <ns0:P>
-                      <ns0:L-1 L="EN">ComSecOcFvm</ns0:L-1>
-                    </ns0:P>
-                  </ns0:INTRODUCTION>
-                  <ns0:VALUE-SPEC>
-                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
-                      <ns0:VALUE>0x8000'0000'0000'1271</ns0:VALUE>
-                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
-                  </ns0:VALUE-SPEC>
-                </ns0:CONSTANT-SPECIFICATION>
-                <ns0:CONSTANT-SPECIFICATION>
-                  <ns0:SHORT-NAME>RdsErrorDomain</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::rds</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:INTRODUCTION>
-                    <ns0:P>
-                      <ns0:L-1 L="EN">Rds</ns0:L-1>
-                    </ns0:P>
-                  </ns0:INTRODUCTION>
-                  <ns0:VALUE-SPEC>
-                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
-                      <ns0:VALUE>0x8000'0000'0000'1280</ns0:VALUE>
-                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
-                  </ns0:VALUE-SPEC>
-                </ns0:CONSTANT-SPECIFICATION>
+                </ns0:DOCUMENTATION>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>ConstantSpecifications</ns0:SHORT-NAME>
+              <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
+              <ns0:ELEMENTS>
                 <ns0:CONSTANT-SPECIFICATION>
                   <ns0:SHORT-NAME>VucmErrorDomain</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
@@ -666,216 +1577,12 @@
                     </ns0:NUMERICAL-VALUE-SPECIFICATION>
                   </ns0:VALUE-SPEC>
                 </ns0:CONSTANT-SPECIFICATION>
-                <ns0:CONSTANT-SPECIFICATION>
-                  <ns0:SHORT-NAME>ShwaErrorDomain</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::shwa</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:INTRODUCTION>
-                    <ns0:P>
-                      <ns0:L-1 L="EN">Shwa</ns0:L-1>
-                    </ns0:P>
-                  </ns0:INTRODUCTION>
-                  <ns0:VALUE-SPEC>
-                    <ns0:NUMERICAL-VALUE-SPECIFICATION>
-                      <ns0:VALUE>0x8000'0000'0000'1302</ns0:VALUE>
-                    </ns0:NUMERICAL-VALUE-SPECIFICATION>
-                  </ns0:VALUE-SPEC>
-                </ns0:CONSTANT-SPECIFICATION>
               </ns0:ELEMENTS>
             </ns0:AR-PACKAGE>
             <ns0:AR-PACKAGE>
-              <ns0:SHORT-NAME>AraLogAndTraceContextIds</ns0:SHORT-NAME>
-              <ns0:DESC>
-                <ns0:L-2 L="EN"/>
-              </ns0:DESC>
+              <ns0:SHORT-NAME>DltContexts</ns0:SHORT-NAME>
               <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
-              <ns0:INTRODUCTION>
-                <ns0:LABELED-LIST>
-                  <ns0:LABELED-ITEM>
-                    <ns0:ITEM-LABEL>
-                      <ns0:L-2 L="EN">Name</ns0:L-2>
-                    </ns0:ITEM-LABEL>
-                  </ns0:LABELED-ITEM>
-                  <ns0:LABELED-ITEM>
-                    <ns0:ITEM-LABEL>
-                      <ns0:L-2 L="EN">Log and Trace Context Identifier</ns0:L-2>
-                    </ns0:ITEM-LABEL>
-                  </ns0:LABELED-ITEM>
-                  <ns0:LABELED-ITEM>
-                    <ns0:ITEM-LABEL>
-                      <ns0:L-2 L="EN">Log and Trace Message Identifier range (lower)</ns0:L-2>
-                    </ns0:ITEM-LABEL>
-                  </ns0:LABELED-ITEM>
-                  <ns0:LABELED-ITEM>
-                    <ns0:ITEM-LABEL>
-                      <ns0:L-2 L="EN">Log and Trace Message Identifier range (upper)</ns0:L-2>
-                    </ns0:ITEM-LABEL>
-                  </ns0:LABELED-ITEM>
-                </ns0:LABELED-LIST>
-                <ns0:TRACE>
-                  <ns0:SHORT-NAME>SWS_CORE_90024</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">AUTOSAR-standardized Functional Cluster Log and Trace settings</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:TRACE-REFS>
-                    <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00130</ns0:TRACE-REF>
-                  </ns0:TRACE-REFS>
-                </ns0:TRACE>
-              </ns0:INTRODUCTION>
               <ns0:ELEMENTS>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>aag</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::aag</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Automotive API Gateway</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#AAG</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>com</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::com</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Communication Management</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#COM</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>core</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::core</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Core</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#COR</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>crypto</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::crypto</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Cryptography</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#CRY</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>diag</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::diag</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Diagnostics</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#DIA</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>exec</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::exec</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Execution Management</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#EXE</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>fw</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::fw</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Firewall</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#FWX</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>idsm</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::idsm</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Intrusion Detection System Manager</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#IDS</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>log</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::log</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Log and Trace</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#LOG</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>nm</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::nm</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Network Management</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#NMX</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>osi</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::osi</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Operating System Interface</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#OSI</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>per</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::per</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Persistency</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#PER</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>phm</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::phm</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Platform Health Management</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#PHM</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>rds</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::rds</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Raw Data Stream</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#RDS</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>rper</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::rper</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Remote Persistency</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#RPR</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>shwa</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::shwa</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Safe Hardware Acceleration</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#SHWA</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::sm</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>State Management</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#SMX</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>tsync</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::tsync</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Time Synchronization</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#TSY</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
-                <ns0:DLT-CONTEXT>
-                  <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
-                  <ns0:LONG-NAME>
-                    <ns0:L-4 L="EN">ara::ucm</ns0:L-4>
-                  </ns0:LONG-NAME>
-                  <ns0:CONTEXT-DESCRIPTION>Update and Configuration Management</ns0:CONTEXT-DESCRIPTION>
-                  <ns0:CONTEXT-ID>#UCM</ns0:CONTEXT-ID>
-                </ns0:DLT-CONTEXT>
                 <ns0:DLT-CONTEXT>
                   <ns0:SHORT-NAME>vucm</ns0:SHORT-NAME>
                   <ns0:LONG-NAME>
@@ -887,218 +1594,9 @@
               </ns0:ELEMENTS>
             </ns0:AR-PACKAGE>
             <ns0:AR-PACKAGE>
-              <ns0:SHORT-NAME>AraLogAndTraceMessageIdRanges</ns0:SHORT-NAME>
+              <ns0:SHORT-NAME>DataConstrs</ns0:SHORT-NAME>
               <ns0:CATEGORY>STANDARD</ns0:CATEGORY>
               <ns0:ELEMENTS>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>aag</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8001'1000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8001'1fff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>com</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8000'0000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8000'0fff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>core</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8000'1000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8000'1fff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>crypto</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8000'2000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8000'2fff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>diag</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8000'3000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8000'3fff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>exec</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8000'4000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8000'4fff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>fw</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8001'0000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8001'0fff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>idsm</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8000'5000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8000'5fff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>log</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8000'6000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8000'6fff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>nm</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8000'7000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8000'7fff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>osi</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8000'e000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8000'efff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>per</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8000'8000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8000'8fff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>phm</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8000'9000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8000'9fff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>rds</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8000'f000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8000'ffff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>rper</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8001'3000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8001'3fff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>shwa</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8001'2000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8001'2fff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>sm</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8000'a000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8000'afff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>tsync</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8000'b000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8000'bfff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
-                <ns0:DATA-CONSTR>
-                  <ns0:SHORT-NAME>ucm</ns0:SHORT-NAME>
-                  <ns0:DATA-CONSTR-RULES>
-                    <ns0:DATA-CONSTR-RULE>
-                      <ns0:INTERNAL-CONSTRS>
-                        <ns0:LOWER-LIMIT>0x8000'c000</ns0:LOWER-LIMIT>
-                        <ns0:UPPER-LIMIT>0x8000'cfff</ns0:UPPER-LIMIT>
-                      </ns0:INTERNAL-CONSTRS>
-                    </ns0:DATA-CONSTR-RULE>
-                  </ns0:DATA-CONSTR-RULES>
-                </ns0:DATA-CONSTR>
                 <ns0:DATA-CONSTR>
                   <ns0:SHORT-NAME>vucm</ns0:SHORT-NAME>
                   <ns0:DATA-CONSTR-RULES>
@@ -1112,31 +1610,81 @@
                 </ns0:DATA-CONSTR>
               </ns0:ELEMENTS>
             </ns0:AR-PACKAGE>
-            <ns0:AR-PACKAGE>
-              <ns0:SHORT-NAME>LifeCycleInfoSets_ApAraFunctionalClusters</ns0:SHORT-NAME>
-              <ns0:ELEMENTS>
-                <ns0:LIFE-CYCLE-INFO-SET>
-                  <ns0:SHORT-NAME>LifeCycleInfos_ApAraFunctionalClusters</ns0:SHORT-NAME>
-                  <ns0:DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:DEFAULT-LC-STATE-REF>
-                  <ns0:LIFE-CYCLE-INFOS>
-                    <ns0:LIFE-CYCLE-INFO>
-                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">/AUTOSAR/GenDef/AraErrorDomainIds/SWS_CORE_90023</ns0:LC-OBJECT-REF>
-                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
-                    </ns0:LIFE-CYCLE-INFO>
-                    <ns0:LIFE-CYCLE-INFO>
-                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">/AUTOSAR/GenDef/AraLogAndTraceContextIds/SWS_CORE_90024</ns0:LC-OBJECT-REF>
-                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
-                    </ns0:LIFE-CYCLE-INFO>
-                    <ns0:LIFE-CYCLE-INFO>
-                      <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">/AUTOSAR/GenDef/AraFunctionalClusterNamespaces/SWS_CORE_90025</ns0:LC-OBJECT-REF>
-                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
-                    </ns0:LIFE-CYCLE-INFO>
-                  </ns0:LIFE-CYCLE-INFOS>
-                  <ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF DEST="LIFE-CYCLE-STATE-DEFINITION-GROUP">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates</ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF>
-                </ns0:LIFE-CYCLE-INFO-SET>
-              </ns0:ELEMENTS>
-            </ns0:AR-PACKAGE>
           </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>LifeCycleInfoSets</ns0:SHORT-NAME>
+          <ns0:ELEMENTS>
+            <ns0:LIFE-CYCLE-INFO-SET>
+              <ns0:SHORT-NAME>Requirements_ApAraFunctionalClusters</ns0:SHORT-NAME>
+              <ns0:INTRODUCTION>
+                <ns0:TRACE>
+                  <ns0:SHORT-NAME>AP_SWS_GENERAL_90023</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">AUTOSAR-standardized Functional Cluster Error Domain Identifiers</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:ADMIN-DATA>
+                    <ns0:SDGS>
+                      <ns0:SDG>
+                        <ns0:SD GID="TargetTable">AraErrorDomainIds</ns0:SD>
+                      </ns0:SDG>
+                    </ns0:SDGS>
+                  </ns0:ADMIN-DATA>
+                  <ns0:TRACE-REFS>
+                    <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00130</ns0:TRACE-REF>
+                  </ns0:TRACE-REFS>
+                </ns0:TRACE>
+                <ns0:TRACE>
+                  <ns0:SHORT-NAME>AP_SWS_GENERAL_90024</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">AUTOSAR-standardized Functional Cluster Log and Trace settings</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:ADMIN-DATA>
+                    <ns0:SDGS>
+                      <ns0:SDG>
+                        <ns0:SD GID="TargetTable">AraLogAndTraceContextIds</ns0:SD>
+                      </ns0:SDG>
+                    </ns0:SDGS>
+                  </ns0:ADMIN-DATA>
+                  <ns0:TRACE-REFS>
+                    <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00130</ns0:TRACE-REF>
+                  </ns0:TRACE-REFS>
+                </ns0:TRACE>
+                <ns0:TRACE>
+                  <ns0:SHORT-NAME>AP_SWS_GENERAL_90025</ns0:SHORT-NAME>
+                  <ns0:LONG-NAME>
+                    <ns0:L-4 L="EN">AUTOSAR-standardized Functional Cluster names</ns0:L-4>
+                  </ns0:LONG-NAME>
+                  <ns0:ADMIN-DATA>
+                    <ns0:SDGS>
+                      <ns0:SDG>
+                        <ns0:SD GID="TargetTable">AraFunctionalClusterNamespaces</ns0:SD>
+                      </ns0:SDG>
+                    </ns0:SDGS>
+                  </ns0:ADMIN-DATA>
+                  <ns0:TRACE-REFS>
+                    <ns0:TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_AP_00115</ns0:TRACE-REF>
+                  </ns0:TRACE-REFS>
+                </ns0:TRACE>
+              </ns0:INTRODUCTION>
+              <ns0:DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:DEFAULT-LC-STATE-REF>
+              <ns0:LIFE-CYCLE-INFOS>
+                <ns0:LIFE-CYCLE-INFO>
+                  <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">AP_SWS_GENERAL_90023</ns0:LC-OBJECT-REF>
+                  <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                </ns0:LIFE-CYCLE-INFO>
+                <ns0:LIFE-CYCLE-INFO>
+                  <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">AP_SWS_GENERAL_90024</ns0:LC-OBJECT-REF>
+                  <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                </ns0:LIFE-CYCLE-INFO>
+                <ns0:LIFE-CYCLE-INFO>
+                  <ns0:LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">AP_SWS_GENERAL_90025</ns0:LC-OBJECT-REF>
+                  <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</ns0:LC-STATE-REF>
+                </ns0:LIFE-CYCLE-INFO>
+              </ns0:LIFE-CYCLE-INFOS>
+              <ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF DEST="LIFE-CYCLE-STATE-DEFINITION-GROUP">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates</ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF>
+            </ns0:LIFE-CYCLE-INFO-SET>
+          </ns0:ELEMENTS>
         </ns0:AR-PACKAGE>
       </ns0:AR-PACKAGES>
     </ns0:AR-PACKAGE>

@@ -22,6 +22,7 @@ from .lin_configurable_frame import LinConfigurableFrame
 from .lin_ordered_configurable_frame import LinOrderedConfigurableFrame
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
+from .nm_variant_enum import NmVariantEnum
 from .physical_channel_ref_conditional import PhysicalChannelRefConditional
 from .pnc_gateway_type_enum import PncGatewayTypeEnum
 from .pnc_mapping_ident_ref_conditional import PncMappingIdentRefConditional
@@ -90,6 +91,7 @@ class LinCommunicationConnector:
         be woken up if this CommunicationConnector is the wakeup source.
         If not defined, then no restriction applies. This property was
         modified due to atpVariation (DirectedAssociationPattern).
+    :ivar nm_variant: Defines the functionality of Network Management.
     :ivar pnc_filter_array_masks: Bit mask for NM-Pdu Payload used to
         configure the NM filter mask for the Network Management.
     :ivar pnc_gateway_type: Defines if this EcuInstance shall implement
@@ -271,6 +273,14 @@ class LinCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
+    nm_variant: NmVariantEnum | None = field(
+        default=None,
+        metadata={
+            "name": "NM-VARIANT",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
     pnc_filter_array_masks: (
         LinCommunicationConnector.PncFilterArrayMasks | None
     ) = field(
@@ -389,28 +399,29 @@ class LinCommunicationConnector:
 
     @dataclass(kw_only=True)
     class EcuCommPortInstances:
-        frame_port: list[FramePort] = field(
+        frame_port_or_i_pdu_port_or_i_signal_port: list[
+            FramePort | IPduPort | ISignalPort
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "FRAME-PORT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        i_pdu_port: list[IPduPort] = field(
-            default_factory=list,
-            metadata={
-                "name": "I-PDU-PORT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        i_signal_port: list[ISignalPort] = field(
-            default_factory=list,
-            metadata={
-                "name": "I-SIGNAL-PORT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "FRAME-PORT",
+                        "type": FramePort,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "I-PDU-PORT",
+                        "type": IPduPort,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "I-SIGNAL-PORT",
+                        "type": ISignalPort,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

@@ -54,18 +54,18 @@ class LPlainText:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    l: LEnumSimple = field(
+    l: LEnumSimple | None = field(
+        default=None,
         metadata={
             "name": "L",
             "type": "Attribute",
-        }
+        },
     )
     space: SpaceValue = field(
         default=SpaceValue.PRESERVE,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
-            "required": True,
         },
     )
     content: list[object] = field(

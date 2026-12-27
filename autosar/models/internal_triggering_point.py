@@ -22,9 +22,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class InternalTriggeringPoint:
     """
-    If a [ARMetaClass{RunnableEntity}] owns an
-    [ARTechTerm{InternalTriggeringPoint}] it is entitled to trigger the
-    execution of [ARMetaClass{RunnableEntity}]s of the corresponding
+    If a RunnableEntity owns an InternalTriggeringPoint it is entitled to
+    trigger the execution of RunnableEntitys of the corresponding
     software-component.
 
     :ivar short_name: This specifies an identifying shortName for the

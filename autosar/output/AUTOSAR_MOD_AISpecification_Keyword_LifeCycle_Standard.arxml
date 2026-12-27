@@ -901,6 +901,392 @@
                         <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
                       </ns0:PERIOD-BEGIN>
                     </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Cache</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Clmg</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Conv</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Coords</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Dfi</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Fft</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Gauss</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Purfr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Flo</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Hil</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Csa</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Dht</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Dern</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Camr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Gpio</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Intrsn</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Emc</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Expc</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Flybck</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Mtrac</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Rbf</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Rtmd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Sae</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Sofc</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Ssr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Trck</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Trpz</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Wet</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Ults</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Cds</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Dma</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Dman</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Dod</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Dtr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Log</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Ptra</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Ptco</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Ptcol</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Q</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Reprog</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Rti</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Touch</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Ovs</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Ovrrn</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Sat</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Tachog</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Tacho</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Univ</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/N2</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Empc</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Escl</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Exclv</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Dly</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Soc</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Touchd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/obsolete</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.12.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                      <ns0:USE-INSTEAD-REFS>
+                        <ns0:USE-INSTEAD-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Touch</ns0:USE-INSTEAD-REF>
+                      </ns0:USE-INSTEAD-REFS>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF BASE="KeywordSets" DEST="KEYWORD">KeywordList/Spd</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                    </ns0:LIFE-CYCLE-INFO>
                   </ns0:LIFE-CYCLE-INFOS>
                   <ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF DEST="LIFE-CYCLE-STATE-DEFINITION-GROUP">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates</ns0:USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF>
                 </ns0:LIFE-CYCLE-INFO-SET>

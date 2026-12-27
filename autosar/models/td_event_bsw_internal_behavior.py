@@ -61,7 +61,7 @@ class TdEventBswInternalBehavior:
     :ivar clock_reference_ref: Optional reference to a clock that holds
         the time base for an TD event.
     :ivar occurrence_expression: The occurrence expression for this
-        event.
+        TimingDescriptionEvent
     :ivar bsw_module_entity_ref: The scope of this timing event.
     :ivar td_event_bsw_internal_behavior_type: The specific type of this
         timing event.

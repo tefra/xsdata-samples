@@ -20,8 +20,8 @@ class SegmentPosition:
 
     :ivar segment_byte_order: This attribute defines the order of the
         bytes of the segment and the packing into the MultiplexedIPdu.
-        Please consider that [constr_3247] and [constr_3224] are
-        restricting the usage of this attribute.
+        Please consider that constr_3247 and constr_3224 are restricting
+        the usage of this attribute.
     :ivar segment_length: Data Length of the segment in bits.
     :ivar segment_position: Segments bit position relatively to the
         beginning of a multiplexed IPdu. Note that the absolute position

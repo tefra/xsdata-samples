@@ -20,7 +20,7 @@ class DltConfig:
     :ivar dlt_ecu_id: This attribute defines the name of the ECU for use
         within the Dlt protocol.
     :ivar dlt_ecu_ref: Reference to the Ecu representation in the Log
-        And Trace Extract.
+        And Trace Template.
     :ivar dlt_log_channels: Describes the DltLogChannels that are
         configured for the log/trace message output
     :ivar global_time_domains: Reference to the GlobalTimeDomain this

@@ -70,9 +70,8 @@ class RPortPrototype:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar client_server_annotations: Annotation of this
-        [ARTechTerm{PortPrototype}] with respect to client/server
-        communication.
+    :ivar client_server_annotations: Annotation of this PortPrototype
+        with respect to client/server communication.
     :ivar delegated_port_annotation: Annotations on this delegated port.
     :ivar io_hw_abstraction_server_annotations: Annotations on this IO
         Hardware Abstraction port.
@@ -91,9 +90,9 @@ class RPortPrototype:
     :ivar required_com_specs: Required communication attributes, one for
         each interface element.
     :ivar may_be_unconnected: If set to true, this attribute indicates
-        that the enclosing [ARTechTerm{RPortPrototype}] may be left
-        unconnected and that this aspect has explicitly been considered
-        in the software-component's design.
+        that the enclosing RPortPrototype may be left unconnected and
+        that this aspect has explicitly been considered in the software-
+        component's design.
     :ivar required_interface_tref: The interface that this port
         requires.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -424,20 +423,24 @@ class RPortPrototype:
 
     @dataclass(kw_only=True)
     class SenderReceiverAnnotations:
-        receiver_annotation: list[ReceiverAnnotation] = field(
+        receiver_annotation_or_sender_annotation: list[
+            ReceiverAnnotation | SenderAnnotation
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "RECEIVER-ANNOTATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        sender_annotation: list[SenderAnnotation] = field(
-            default_factory=list,
-            metadata={
-                "name": "SENDER-ANNOTATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "RECEIVER-ANNOTATION",
+                        "type": ReceiverAnnotation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SENDER-ANNOTATION",
+                        "type": SenderAnnotation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -454,72 +457,61 @@ class RPortPrototype:
 
     @dataclass(kw_only=True)
     class RequiredComSpecs:
-        client_com_spec: list[ClientComSpec] = field(
-            default_factory=list,
-            metadata={
-                "name": "CLIENT-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        mode_switch_receiver_com_spec: list[ModeSwitchReceiverComSpec] = field(
-            default_factory=list,
-            metadata={
-                "name": "MODE-SWITCH-RECEIVER-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        nonqueued_receiver_com_spec: list[NonqueuedReceiverComSpec] = field(
-            default_factory=list,
-            metadata={
-                "name": "NONQUEUED-RECEIVER-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        nv_require_com_spec: list[NvRequireComSpec] = field(
-            default_factory=list,
-            metadata={
-                "name": "NV-REQUIRE-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        parameter_require_com_spec: list[ParameterRequireComSpec] = field(
-            default_factory=list,
-            metadata={
-                "name": "PARAMETER-REQUIRE-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        persistency_data_required_com_spec: list[
-            PersistencyDataRequiredComSpec
+        choice: list[
+            ClientComSpec
+            | ModeSwitchReceiverComSpec
+            | NonqueuedReceiverComSpec
+            | NvRequireComSpec
+            | ParameterRequireComSpec
+            | PersistencyDataRequiredComSpec
+            | PersistencyFileRequiredComSpec
+            | QueuedReceiverComSpec
         ] = field(
             default_factory=list,
             metadata={
-                "name": "PERSISTENCY-DATA-REQUIRED-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        persistency_file_required_com_spec: list[
-            PersistencyFileRequiredComSpec
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "PERSISTENCY-FILE-REQUIRED-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        queued_receiver_com_spec: list[QueuedReceiverComSpec] = field(
-            default_factory=list,
-            metadata={
-                "name": "QUEUED-RECEIVER-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CLIENT-COM-SPEC",
+                        "type": ClientComSpec,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "MODE-SWITCH-RECEIVER-COM-SPEC",
+                        "type": ModeSwitchReceiverComSpec,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "NONQUEUED-RECEIVER-COM-SPEC",
+                        "type": NonqueuedReceiverComSpec,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "NV-REQUIRE-COM-SPEC",
+                        "type": NvRequireComSpec,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PARAMETER-REQUIRE-COM-SPEC",
+                        "type": ParameterRequireComSpec,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PERSISTENCY-DATA-REQUIRED-COM-SPEC",
+                        "type": PersistencyDataRequiredComSpec,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PERSISTENCY-FILE-REQUIRED-COM-SPEC",
+                        "type": PersistencyFileRequiredComSpec,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "QUEUED-RECEIVER-COM-SPEC",
+                        "type": QueuedReceiverComSpec,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

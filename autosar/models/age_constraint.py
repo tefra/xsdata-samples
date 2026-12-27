@@ -27,9 +27,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class AgeConstraint:
     """
-    Constrains the [ARMetaClassRole{scope}{AgeConstraint}] by a
-    [ARMetaClassRole{minimum}{AgeConstraint}] and
-    [ARMetaClassRole{maximum}{AgeConstraint}] time boundary.
+    Constrains the scope by a minimum and maximum time boundary.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -68,14 +66,11 @@ class AgeConstraint:
         atpVariation stereotype. Applicable for:
         TimingExtension.timingGuarantee Applicable for:
         TimingExtension.timingRequirement
-    :ivar maximum: The received event referenced by
-        [ARMetaClassRole{scope}{AgeConstraint}] should not exceed this
-        upper bound.
-    :ivar minimum: The received event referenced by
-        [ARMetaClassRole{scope}{AgeConstraint}] should not precede this
-        lower bound.
-    :ivar scope_ref: [ARMetaClass{TimingDescriptionEvent}] to be
-        constrained.
+    :ivar maximum: The received event referenced by scope should not
+        exceed this upper bound.
+    :ivar minimum: The received event referenced by scope should not
+        precede this lower bound.
+    :ivar scope_ref: TimingDescriptionEvent to be constrained.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

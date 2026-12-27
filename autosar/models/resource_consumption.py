@@ -290,65 +290,65 @@ class ResourceConsumption:
 
     @dataclass(kw_only=True)
     class ExecutionTimes:
-        analyzed_execution_time: list[AnalyzedExecutionTime] = field(
-            default_factory=list,
-            metadata={
-                "name": "ANALYZED-EXECUTION-TIME",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        measured_execution_time: list[MeasuredExecutionTime] = field(
-            default_factory=list,
-            metadata={
-                "name": "MEASURED-EXECUTION-TIME",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        rough_estimate_of_execution_time: list[
-            RoughEstimateOfExecutionTime
+        choice: list[
+            AnalyzedExecutionTime
+            | MeasuredExecutionTime
+            | RoughEstimateOfExecutionTime
+            | SimulatedExecutionTime
         ] = field(
             default_factory=list,
             metadata={
-                "name": "ROUGH-ESTIMATE-OF-EXECUTION-TIME",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        simulated_execution_time: list[SimulatedExecutionTime] = field(
-            default_factory=list,
-            metadata={
-                "name": "SIMULATED-EXECUTION-TIME",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ANALYZED-EXECUTION-TIME",
+                        "type": AnalyzedExecutionTime,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "MEASURED-EXECUTION-TIME",
+                        "type": MeasuredExecutionTime,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ROUGH-ESTIMATE-OF-EXECUTION-TIME",
+                        "type": RoughEstimateOfExecutionTime,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SIMULATED-EXECUTION-TIME",
+                        "type": SimulatedExecutionTime,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class HeapUsages:
-        measured_heap_usage: list[MeasuredHeapUsage] = field(
+        measured_heap_usage_or_rough_estimate_heap_usage_or_worst_case_heap_usage: list[
+            MeasuredHeapUsage | RoughEstimateHeapUsage | WorstCaseHeapUsage
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "MEASURED-HEAP-USAGE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        rough_estimate_heap_usage: list[RoughEstimateHeapUsage] = field(
-            default_factory=list,
-            metadata={
-                "name": "ROUGH-ESTIMATE-HEAP-USAGE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        worst_case_heap_usage: list[WorstCaseHeapUsage] = field(
-            default_factory=list,
-            metadata={
-                "name": "WORST-CASE-HEAP-USAGE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "MEASURED-HEAP-USAGE",
+                        "type": MeasuredHeapUsage,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ROUGH-ESTIMATE-HEAP-USAGE",
+                        "type": RoughEstimateHeapUsage,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "WORST-CASE-HEAP-USAGE",
+                        "type": WorstCaseHeapUsage,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -387,27 +387,28 @@ class ResourceConsumption:
 
     @dataclass(kw_only=True)
     class StackUsages:
-        measured_stack_usage: list[MeasuredStackUsage] = field(
+        measured_stack_usage_or_rough_estimate_stack_usage_or_worst_case_stack_usage: list[
+            MeasuredStackUsage | RoughEstimateStackUsage | WorstCaseStackUsage
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "MEASURED-STACK-USAGE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        rough_estimate_stack_usage: list[RoughEstimateStackUsage] = field(
-            default_factory=list,
-            metadata={
-                "name": "ROUGH-ESTIMATE-STACK-USAGE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        worst_case_stack_usage: list[WorstCaseStackUsage] = field(
-            default_factory=list,
-            metadata={
-                "name": "WORST-CASE-STACK-USAGE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "MEASURED-STACK-USAGE",
+                        "type": MeasuredStackUsage,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ROUGH-ESTIMATE-STACK-USAGE",
+                        "type": RoughEstimateStackUsage,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "WORST-CASE-STACK-USAGE",
+                        "type": WorstCaseStackUsage,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

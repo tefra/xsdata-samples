@@ -23,8 +23,7 @@ class InstantiationTimingEventProps:
     :ivar refined_event_iref: This instance ref denotes the Timing Event
         for which the period shall be refined on an instance level.
     :ivar short_label: The main purpose of the shortLabel is to
-        contribute to the splitkey of aggregations that are
-        &lt;&lt;atpSplitable&gt;&gt;.
+        contribute to the splitability.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         CompositionSwComponentType.instantiationRTEEventProps

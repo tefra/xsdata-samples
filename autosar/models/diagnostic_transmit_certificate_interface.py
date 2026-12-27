@@ -71,16 +71,14 @@ class DiagnosticTransmitCertificateInterface:
         is marked as obsolete. Use the xml attribute namePattern instead
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
-    :ivar is_service: This flag is set if the
-        [ARTechTerm{PortInterface}] is to be used for communication
-        between an * [ARMetaClass{ApplicationSwComponentType}] or *
-        [ARMetaClass{ServiceProxySwComponentType}] or *
-        [ARMetaClass{SensorActuatorSwComponentType}] or *
-        [ARMetaClass{ComplexDeviceDriverSwComponentType}] *
-        [ARMetaClass{ServiceSwComponentType}] *
-        [ARMetaClass{EcuAbstractionSwComponentType}] and a
-        [ARMetaClass{ServiceSwComponentType}] (namely an AUTOSAR
-        Service) located on the same ECU. Otherwise the flag is not set.
+    :ivar is_service: This flag is set if the PortInterface is to be
+        used for communication between an * ApplicationSwComponentType
+        or * ServiceProxySwComponentType or *
+        SensorActuatorSwComponentType or *
+        ComplexDeviceDriverSwComponentType * ServiceSwComponentType *
+        EcuAbstractionSwComponentType and a ServiceSwComponentType
+        (namely an AUTOSAR Service) located on the same ECU. Otherwise
+        the flag is not set.
     :ivar namespaces: This represents the SymbolProps used for the
         definition of a hierarchical namespace applicable for the
         generation of code artifacts out of the definition of a
@@ -285,30 +283,31 @@ class DiagnosticTransmitCertificateInterface:
 
     @dataclass(kw_only=True)
     class BlueprintPolicys:
-        blueprint_policy_list: list[BlueprintPolicyList] = field(
+        blueprint_policy_list_or_blueprint_policy_not_modifiable_or_blueprint_policy_single: list[
+            BlueprintPolicyList
+            | BlueprintPolicyNotModifiable
+            | BlueprintPolicySingle
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "BLUEPRINT-POLICY-LIST",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        blueprint_policy_not_modifiable: list[BlueprintPolicyNotModifiable] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        blueprint_policy_single: list[BlueprintPolicySingle] = field(
-            default_factory=list,
-            metadata={
-                "name": "BLUEPRINT-POLICY-SINGLE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BLUEPRINT-POLICY-LIST",
+                        "type": BlueprintPolicyList,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
+                        "type": BlueprintPolicyNotModifiable,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-SINGLE",
+                        "type": BlueprintPolicySingle,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

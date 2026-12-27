@@ -28,7 +28,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class EocEventRef:
     """
-    This is used to define a reference to an RTE or BSW Event.
+    This is used to define a reference to an RTEEvent or BswEvent.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended

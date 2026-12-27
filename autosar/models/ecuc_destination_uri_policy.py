@@ -114,149 +114,137 @@ class EcucDestinationUriPolicy:
 
     @dataclass(kw_only=True)
     class Containers:
-        ecuc_choice_container_def: list[EcucChoiceContainerDef] = field(
+        ecuc_choice_container_def_or_ecuc_param_conf_container_def: list[
+            EcucChoiceContainerDef | EcucParamConfContainerDef
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "ECUC-CHOICE-CONTAINER-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_param_conf_container_def: list[EcucParamConfContainerDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-PARAM-CONF-CONTAINER-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ECUC-CHOICE-CONTAINER-DEF",
+                        "type": EcucChoiceContainerDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-PARAM-CONF-CONTAINER-DEF",
+                        "type": EcucParamConfContainerDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class Parameters:
-        ecuc_add_info_param_def: list[EcucAddInfoParamDef] = field(
+        choice: list[
+            EcucAddInfoParamDef
+            | EcucBooleanParamDef
+            | EcucEnumerationParamDef
+            | EcucFloatParamDef
+            | EcucFunctionNameDef
+            | EcucIntegerParamDef
+            | EcucLinkerSymbolDef
+            | EcucMultilineStringParamDef
+            | EcucStringParamDef
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "ECUC-ADD-INFO-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_boolean_param_def: list[EcucBooleanParamDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-BOOLEAN-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_enumeration_param_def: list[EcucEnumerationParamDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-ENUMERATION-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_float_param_def: list[EcucFloatParamDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-FLOAT-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_function_name_def: list[EcucFunctionNameDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-FUNCTION-NAME-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_integer_param_def: list[EcucIntegerParamDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-INTEGER-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_linker_symbol_def: list[EcucLinkerSymbolDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-LINKER-SYMBOL-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_multiline_string_param_def: list[EcucMultilineStringParamDef] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "ECUC-MULTILINE-STRING-PARAM-DEF",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        ecuc_string_param_def: list[EcucStringParamDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-STRING-PARAM-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ECUC-ADD-INFO-PARAM-DEF",
+                        "type": EcucAddInfoParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-BOOLEAN-PARAM-DEF",
+                        "type": EcucBooleanParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-ENUMERATION-PARAM-DEF",
+                        "type": EcucEnumerationParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-FLOAT-PARAM-DEF",
+                        "type": EcucFloatParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-FUNCTION-NAME-DEF",
+                        "type": EcucFunctionNameDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-INTEGER-PARAM-DEF",
+                        "type": EcucIntegerParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-LINKER-SYMBOL-DEF",
+                        "type": EcucLinkerSymbolDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-MULTILINE-STRING-PARAM-DEF",
+                        "type": EcucMultilineStringParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-STRING-PARAM-DEF",
+                        "type": EcucStringParamDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class References:
-        ecuc_choice_reference_def: list[EcucChoiceReferenceDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-CHOICE-REFERENCE-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_foreign_reference_def: list[EcucForeignReferenceDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-FOREIGN-REFERENCE-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_instance_reference_def: list[EcucInstanceReferenceDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-INSTANCE-REFERENCE-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_reference_def: list[EcucReferenceDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-REFERENCE-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_symbolic_name_reference_def: list[
-            EcucSymbolicNameReferenceDef
+        choice: list[
+            EcucChoiceReferenceDef
+            | EcucForeignReferenceDef
+            | EcucInstanceReferenceDef
+            | EcucReferenceDef
+            | EcucSymbolicNameReferenceDef
+            | EcucUriReferenceDef
         ] = field(
             default_factory=list,
             metadata={
-                "name": "ECUC-SYMBOLIC-NAME-REFERENCE-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_uri_reference_def: list[EcucUriReferenceDef] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-URI-REFERENCE-DEF",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ECUC-CHOICE-REFERENCE-DEF",
+                        "type": EcucChoiceReferenceDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-FOREIGN-REFERENCE-DEF",
+                        "type": EcucForeignReferenceDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-INSTANCE-REFERENCE-DEF",
+                        "type": EcucInstanceReferenceDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-REFERENCE-DEF",
+                        "type": EcucReferenceDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-SYMBOLIC-NAME-REFERENCE-DEF",
+                        "type": EcucSymbolicNameReferenceDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-URI-REFERENCE-DEF",
+                        "type": EcucUriReferenceDef,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

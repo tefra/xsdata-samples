@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from .admin_data import DocumentationBlock
 from .numerical_value import NumericalValue
@@ -21,16 +22,7 @@ class PrmChar:
 
     :ivar cond: This represents the particular conditions under which
         the parameter characteristic is valid.
-    :ivar abs: This represnts the absolute value of the parameter.
-    :ivar tol: This represnts the tolerance of the parameter in the same
-        units as the paramter: E.g. Tmperature= 50 +- 0.5 grad.
-    :ivar min: This represnts the minimum value of the parameter.
-    :ivar typ: This represnts the typical value of the parameter.
-    :ivar max: This represnts the maximum value of the parameter.
-    :ivar prm_unit: This is the measurement unit. Note that due to the
-        fact that Prm is also available outside of MSRSW / AUTOSAR, this
-        is not a formal reference  to a unit.
-    :ivar text: This is the value of a textual parameter
+    :ivar choice:
     :ivar remark: This represents further remarks about the particular
         parameter characteristics.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -56,60 +48,56 @@ class PrmChar:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    abs: NumericalValue | None = field(
-        default=None,
+    choice: list[
+        PrmChar.Abs
+        | PrmChar.Tol
+        | PrmChar.Min
+        | PrmChar.Typ
+        | PrmChar.Max
+        | SingleLanguageUnitNames
+        | String
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "ABS",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    tol: NumericalValue | None = field(
-        default=None,
-        metadata={
-            "name": "TOL",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    min: NumericalValue | None = field(
-        default=None,
-        metadata={
-            "name": "MIN",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    typ: NumericalValue | None = field(
-        default=None,
-        metadata={
-            "name": "TYP",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    max: NumericalValue | None = field(
-        default=None,
-        metadata={
-            "name": "MAX",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    prm_unit: SingleLanguageUnitNames | None = field(
-        default=None,
-        metadata={
-            "name": "PRM-UNIT",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    text: String | None = field(
-        default=None,
-        metadata={
-            "name": "TEXT",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ABS",
+                    "type": ForwardRef("PrmChar.Abs"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "TOL",
+                    "type": ForwardRef("PrmChar.Tol"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "MIN",
+                    "type": ForwardRef("PrmChar.Min"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "TYP",
+                    "type": ForwardRef("PrmChar.Typ"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "MAX",
+                    "type": ForwardRef("PrmChar.Max"),
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "PRM-UNIT",
+                    "type": SingleLanguageUnitNames,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "TEXT",
+                    "type": String,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
+            "max_occurs": 4,
         },
     )
     remark: DocumentationBlock | None = field(
@@ -135,3 +123,23 @@ class PrmChar:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
+
+    @dataclass(kw_only=True)
+    class Abs(NumericalValue):
+        pass
+
+    @dataclass(kw_only=True)
+    class Tol(NumericalValue):
+        pass
+
+    @dataclass(kw_only=True)
+    class Min(NumericalValue):
+        pass
+
+    @dataclass(kw_only=True)
+    class Typ(NumericalValue):
+        pass
+
+    @dataclass(kw_only=True)
+    class Max(NumericalValue):
+        pass

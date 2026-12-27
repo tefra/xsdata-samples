@@ -506,6 +506,13 @@
                       </ns0:PERIOD-BEGIN>
                     </ns0:LIFE-CYCLE-INFO>
                     <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="ASSEMBLY-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/ElecBascFildOfDrvrSnsrElecToElecBascFildOfDevDrvrSnsr</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
                       <ns0:LC-OBJECT-REF DEST="ASSEMBLY-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/ElecRawOfDrvrSnsrElecToElecRawOfDevDrvrSnsr</ns0:LC-OBJECT-REF>
                       <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
                       <ns0:PERIOD-BEGIN>
@@ -541,6 +548,13 @@
                     </ns0:LIFE-CYCLE-INFO>
                     <ns0:LIFE-CYCLE-INFO>
                       <ns0:LC-OBJECT-REF DEST="DELEGATION-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/ReqdToReqdOfDevCoorrVirt</ns0:LC-OBJECT-REF>
+                      <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
+                      <ns0:PERIOD-BEGIN>
+                        <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>
+                      </ns0:PERIOD-BEGIN>
+                    </ns0:LIFE-CYCLE-INFO>
+                    <ns0:LIFE-CYCLE-INFO>
+                      <ns0:LC-OBJECT-REF DEST="ASSEMBLY-SW-CONNECTOR">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/ElecBascFildOfDrvrSnsrElecToElecBascFildOfDevDrvrSnsr</ns0:LC-OBJECT-REF>
                       <ns0:LC-STATE-REF BASE="LifeCycleStateDefinitionGroups" DEST="LIFE-CYCLE-STATE">AutosarLifeCycleStates/valid</ns0:LC-STATE-REF>
                       <ns0:PERIOD-BEGIN>
                         <ns0:AR-RELEASE-VERSION>4.10.0</ns0:AR-RELEASE-VERSION>

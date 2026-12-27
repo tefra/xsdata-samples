@@ -15,17 +15,14 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class InvalidationPolicy:
     """
     Specifies whether the component can actively invalidate a particular
-    [ARMetaClassRole{dataElement}{SenderReceiverInterface}].
+    dataElement.
 
-    If no [ARMetaClassRole{invalidationPolicy}{SenderReceiverInterface}]
-    points to a [ARMetaClassRole{dataElement}{SenderReceiverInterface}]
-    this is considered to yield the identical result as if the
-    [ARMetaClassRole{handleInvalid}{InvalidationPolicy}] attribute was set
-    to [ARMetaClassRole{dontInvalidate}{HandleInvalidEnum}].
+    If no invalidationPolicy points to a dataElement this is considered to
+    yield the identical result as if the handleInvalid attribute was set to
+    dontInvalidate.
 
-    :ivar data_element_ref: Reference to the
-        [ARMetaClassRole{dataElement}{SenderReceiverInterface}] for
-        which the [ARTechTerm{InvalidationPolicy}] applies.
+    :ivar data_element_ref: Reference to the dataElement for which the
+        InvalidationPolicy applies.
     :ivar handle_invalid: This attribute controls how invalidation is
         applied to the dataElement.
     :ivar s: Checksum calculated by the user's tool environment for an

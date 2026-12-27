@@ -26,13 +26,11 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class DataTypeMappingSet:
     """
-    This class represents a list of mappings between
-    [ARMetaClass{ApplicationDataType}]s and
-    [ARMetaClass{ImplementationDataType}]s.
+    This class represents a list of mappings between ApplicationDataTypes
+    and ImplementationDataTypes.
 
-    In addition, it can contain mappings between
-    [ARMetaClass{ImplementationDataType}]s and
-    [ARMetaClass{ModeDeclarationGroup}]s.
+    In addition, it can contain mappings between ImplementationDataTypes
+    and ModeDeclarationGroups.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -76,11 +74,10 @@ class DataTypeMappingSet:
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
     :ivar data_type_maps: This is one particular association between an
-        [ARMetaClass{ApplicationDataType}] and its
-        [ARMetaClass{AbstractImplementationDataType}].
+        ApplicationDataType and its AbstractImplementationDataType.
     :ivar mode_request_type_maps: This is one particular association
-        between an [ARMetaClass{ModeDeclarationGroup}] and its
-        [ARMetaClass{AbstractImplementationDataType}].
+        between an ModeDeclarationGroup and its
+        AbstractImplementationDataType.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -265,30 +262,31 @@ class DataTypeMappingSet:
 
     @dataclass(kw_only=True)
     class BlueprintPolicys:
-        blueprint_policy_list: list[BlueprintPolicyList] = field(
+        blueprint_policy_list_or_blueprint_policy_not_modifiable_or_blueprint_policy_single: list[
+            BlueprintPolicyList
+            | BlueprintPolicyNotModifiable
+            | BlueprintPolicySingle
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "BLUEPRINT-POLICY-LIST",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        blueprint_policy_not_modifiable: list[BlueprintPolicyNotModifiable] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        blueprint_policy_single: list[BlueprintPolicySingle] = field(
-            default_factory=list,
-            metadata={
-                "name": "BLUEPRINT-POLICY-SINGLE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BLUEPRINT-POLICY-LIST",
+                        "type": BlueprintPolicyList,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
+                        "type": BlueprintPolicyNotModifiable,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-SINGLE",
+                        "type": BlueprintPolicySingle,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

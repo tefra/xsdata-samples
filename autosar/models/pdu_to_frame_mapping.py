@@ -53,8 +53,8 @@ class PduToFrameMapping:
         design notes.
     :ivar packing_byte_order: This attribute defines the order of the
         bytes of the Pdu and the packing into the Frame. Please consider
-        that [constr_3246] and [constr_3222] are restricting the usage
-        of this attribute.
+        that constr_3246 and constr_3222 are restricting the usage of
+        this attribute.
     :ivar pdu_ref: Reference to a I-Pdu, N-Pdu or NmPdu that is
         transmitted in the Frame.
     :ivar start_position: This attribute describes the bitposition of a

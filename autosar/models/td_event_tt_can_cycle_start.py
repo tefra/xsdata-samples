@@ -60,7 +60,7 @@ class TdEventTtCanCycleStart:
     :ivar clock_reference_ref: Optional reference to a clock that holds
         the time base for an TD event.
     :ivar occurrence_expression: The occurrence expression for this
-        event.
+        TimingDescriptionEvent
     :ivar ecu_instance_ref: The ECU context for a particular timing
         event. The link is optional, because the EcuInstance can not be
         defined for events of type TDEventCycleStart.

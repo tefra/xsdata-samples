@@ -57,7 +57,7 @@ class StateManagementSetFunctionGroupStateActionItem:
         PortPrototype over which the function group state switch shall
         be communicated.
     :ivar set_function_group_state_iref: This reference identifies the
-        funtion group step that shall become active after the action
+        function group step that shall become active after the action
         step terminates.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

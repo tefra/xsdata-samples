@@ -75,8 +75,8 @@ class CryptoKeySlot:
         can be specified partially: family &amp; length, mode, padding.
         Future Crypto Providers can support some crypto algorithms that
         are not well known/ standardized today, therefore AUTOSAR
-        doesn't provide a concrete list of crypto algorithms'
-        identifiers and doesn't suppose usage of numerical identifiers.
+        doesn’t provide a concrete list of crypto algorithms’
+        identifiers and doesn’t suppose usage of numerical identifiers.
         Instead of this a provider supplier should provide string names
         of supported algorithms in accompanying documentation. The name
         of a crypto algorithm shall follow the rules defined in the
@@ -85,8 +85,7 @@ class CryptoKeySlot:
         CryptoKeySlotDesign from which the referencing CryptoKeySlot was
         derived.
     :ivar crypto_object_type: Object type that can be stored in the
-        slot. If this field contains "Undefined" then mSlotCapacity must
-        be provided and larger then 0.
+        slot.
     :ivar key_slot_allowed_modification: Restricts how this keySlot may
         be used
     :ivar key_slot_content_allowed_usages: Restriction of allowed usage

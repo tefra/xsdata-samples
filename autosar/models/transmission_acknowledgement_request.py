@@ -13,8 +13,7 @@ class TransmissionAcknowledgementRequest:
     Requests transmission acknowledgement that data has been sent
     successfully.
 
-    Success/failure is reported via a SendPoint of a
-    [ARMetaClass{RunnableEntity}].
+    Success/failure is reported via a SendPoint of a RunnableEntity.
 
     :ivar timeout: Number of seconds before an error is reported or in
         case of allowed redundancy, the value is sent again.

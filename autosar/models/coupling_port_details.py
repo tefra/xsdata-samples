@@ -164,28 +164,29 @@ class CouplingPortDetails:
 
     @dataclass(kw_only=True)
     class CouplingPortStructuralElements:
-        coupling_port_fifo: list[CouplingPortFifo] = field(
+        coupling_port_fifo_or_coupling_port_scheduler_or_coupling_port_shaper: list[
+            CouplingPortFifo | CouplingPortScheduler | CouplingPortShaper
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "COUPLING-PORT-FIFO",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        coupling_port_scheduler: list[CouplingPortScheduler] = field(
-            default_factory=list,
-            metadata={
-                "name": "COUPLING-PORT-SCHEDULER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        coupling_port_shaper: list[CouplingPortShaper] = field(
-            default_factory=list,
-            metadata={
-                "name": "COUPLING-PORT-SHAPER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "COUPLING-PORT-FIFO",
+                        "type": CouplingPortFifo,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "COUPLING-PORT-SCHEDULER",
+                        "type": CouplingPortScheduler,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "COUPLING-PORT-SHAPER",
+                        "type": CouplingPortShaper,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

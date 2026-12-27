@@ -71,7 +71,7 @@ class MultiplexedIPdu:
         Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar has_dynamic_length: This attribute defines whether the Pdu has
         dynamic length (true) or not (false). Please note that the usage
-        of this attribute is restricted by [constr_3448].
+        of this attribute is restricted by constr_3448.
     :ivar length: Pdu length in bytes. In case of dynamic length IPdus
         (containing a dynamical length signal), this value indicates the
         maximum data length. It should be noted that in former AUTOSAR
@@ -99,8 +99,8 @@ class MultiplexedIPdu:
         resolving an atpVariation stereotype. The previous value was 1.
     :ivar selector_field_byte_order: This attribute defines the order of
         the bytes of the selectorField and the packing into the
-        MultiplexedIPdu. Please consider that [constr_3247] and
-        [constr_3223] are restricting the usage of this attribute. In a
+        MultiplexedIPdu. Please consider that constr_3247 and
+        constr_3223 are restricting the usage of this attribute. In a
         complete System Description this attribute is mandatory. If a
         MultiplexedPdu is received by a Pdu Gateway and is not delivered
         to the IPduM but routed directly to a bus interface then the

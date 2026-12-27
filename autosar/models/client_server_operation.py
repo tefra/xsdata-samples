@@ -58,8 +58,7 @@ class ClientServerOperation:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar arguments: An argument of this
-        [ARTechTerm{ClientServerOperation}].
+    :ivar arguments: An argument of this ClientServerOperation.
     :ivar diag_arg_integrity: This attribute shall only be used in the
         implementation of diagnostic routines to support the case where
         input and output arguments are allocated in a shared buffer and
@@ -67,11 +66,11 @@ class ClientServerOperation:
         write operations to output arguments. This situation can happen
         during sliced execution or while output parameters are arrays
         (call by reference). The value true means that the
-        [ARTechTerm{ClientServerOperation}] is aware of the usage of a
-        shared buffer and takes precautions to avoid unintentional
-        overwrite of input arguments. If the attribute does not exist or
-        is set to false the [ARTechTerm{ClientServerOperation}] does not
-        have to consider the usage of a shared buffer.
+        ClientServerOperation is aware of the usage of a shared buffer
+        and takes precautions to avoid unintentional overwrite of input
+        arguments. If the attribute does not exist or is set to false
+        the ClientServerOperation does not have to consider the usage of
+        a shared buffer.
     :ivar fire_and_forget: This attribute defines whether this method is
         a fire&amp;forget method (true) or not (false).
     :ivar possible_ap_error_refs: This reference identifies

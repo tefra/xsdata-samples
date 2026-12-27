@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns0:AUTOSAR xmlns:ns0="http://autosar.org/schema/r4.0">
+  <ns0:ADMIN-DATA>
+    <ns0:LANGUAGE>EN</ns0:LANGUAGE>
+    <ns0:USED-LANGUAGES>
+      <ns0:L-10 L="EN">EN</ns0:L-10>
+    </ns0:USED-LANGUAGES>
+  </ns0:ADMIN-DATA>
+  <ns0:AR-PACKAGES>
+    <ns0:AR-PACKAGE>
+      <ns0:SHORT-NAME>AUTOSAR</ns0:SHORT-NAME>
+      <ns0:AR-PACKAGES>
+        <ns0:AR-PACKAGE>
+          <ns0:SHORT-NAME>Ifx</ns0:SHORT-NAME>
+          <ns0:REFERENCE-BASES>
+            <ns0:REFERENCE-BASE>
+              <ns0:SHORT-LABEL>ifxBase</ns0:SHORT-LABEL>
+              <ns0:PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Ifx</ns0:PACKAGE-REF>
+            </ns0:REFERENCE-BASE>
+          </ns0:REFERENCE-BASES>
+          <ns0:AR-PACKAGES>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>InterpolationRoutineMappingSets_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:INTERPOLATION-ROUTINE-MAPPING-SET>
+                  <ns0:SHORT-NAME NAME-PATTERN="{anyName}">Ifx_Mappings</ns0:SHORT-NAME>
+                  <ns0:INTERPOLATION-ROUTINE-MAPPINGS>
+                    <ns0:INTERPOLATION-ROUTINE-MAPPING>
+                      <ns0:INTERPOLATION-ROUTINES>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="DPSearch_{InTypeMn}">DPSearch_InTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_DPSearch_InTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                      </ns0:INTERPOLATION-ROUTINES>
+                      <ns0:SW-RECORD-LAYOUT-REF BASE="ifxBase" DEST="SW-RECORD-LAYOUT">SwRecordLayouts_Blueprint/Distr</ns0:SW-RECORD-LAYOUT-REF>
+                    </ns0:INTERPOLATION-ROUTINE-MAPPING>
+                    <ns0:INTERPOLATION-ROUTINE-MAPPING>
+                      <ns0:INTERPOLATION-ROUTINES>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IntIpoCur_{InTypeMn}_{OutTypeMn}">IntIpoCur_InTypeMn_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IntIpoCur_InTypeMn_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IntLkUpCur_{InTypeMn}_{OutTypeMn}">IntLkUpCur_InTypeMn_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IntLkUpCur_InTypeMn_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                      </ns0:INTERPOLATION-ROUTINES>
+                      <ns0:SW-RECORD-LAYOUT-REF BASE="ifxBase" DEST="SW-RECORD-LAYOUT">SwRecordLayouts_Blueprint/IntCur</ns0:SW-RECORD-LAYOUT-REF>
+                    </ns0:INTERPOLATION-ROUTINE-MAPPING>
+                    <ns0:INTERPOLATION-ROUTINE-MAPPING>
+                      <ns0:INTERPOLATION-ROUTINES>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IntIpoFixCur_{InTypeMn}_{OutTypeMn}">IntIpoFixCur_InTypeMn_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IntIpoFixCur_InTypeMn_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IntLkUpFixCur_{InTypeMn}_{OutTypeMn}">IntLkUpFixCur_InTypeMn_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IntLkUpFixCur_InTypeMn_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IntIpoFixICur_{InTypeMn}_{OutTypeMn}">IntIpoFixICur_InTypeMn_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IntIpoFixICur_InTypeMn_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IntLkUpFixICur_{InTypeMn}_{OutTypeMn}">IntLkUpFixICur_InTypeMn_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IntLkUpFixICur_InTypeMn_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                      </ns0:INTERPOLATION-ROUTINES>
+                      <ns0:SW-RECORD-LAYOUT-REF BASE="ifxBase" DEST="SW-RECORD-LAYOUT">SwRecordLayouts_Blueprint/FixIntCur</ns0:SW-RECORD-LAYOUT-REF>
+                    </ns0:INTERPOLATION-ROUTINE-MAPPING>
+                    <ns0:INTERPOLATION-ROUTINE-MAPPING>
+                      <ns0:INTERPOLATION-ROUTINES>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IntIpoFixMap_{InTypeMn}{InTypeMn}_{OutTypeMn}">IntIpoFixMap_InTypeMnInTypeMn_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IntIpoFixMap_InTypeMnInTypeMn_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IntLkUpFixMap_{InTypeMn}{InTypeMn}_{OutTypeMn}">IntLkUpFixMap_InTypeMnInTypeMn_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IntLkUpFixMap_InTypeMnInTypeMn_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IntLkUpFixBaseMap_{InTypeMn}{InTypeMn}_{OutTypeMn}">IntLkUpFixBaseMap_InTypeMnInTypeMn_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IntLkUpFixBaseMap_InTypeMnInTypeMn_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IntIpoFixIMap_{InTypeMn}{InTypeMn}_{OutTypeMn}">IntIpoFixIMap_InTypeMnInTypeMn_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IntIpoFixIMap_InTypeMnInTypeMn_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IntLkUpFixIMap_{InTypeMn}{InTypeMn}_{OutTypeMn}">IntLkUpFixIMap_InTypeMnInTypeMn_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IntLkUpFixIMap_InTypeMnInTypeMn_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IntLkUpFixIBaseMap_{InTypeMn}{InTypeMn}_{OutTypeMn}">IntLkUpFixIBaseMap_InTypeMnInTypeMn_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IntLkUpFixIBaseMap_InTypeMnInTypeMn_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                      </ns0:INTERPOLATION-ROUTINES>
+                      <ns0:SW-RECORD-LAYOUT-REF BASE="ifxBase" DEST="SW-RECORD-LAYOUT">SwRecordLayouts_Blueprint/FixIntMap</ns0:SW-RECORD-LAYOUT-REF>
+                    </ns0:INTERPOLATION-ROUTINE-MAPPING>
+                    <ns0:INTERPOLATION-ROUTINE-MAPPING>
+                      <ns0:INTERPOLATION-ROUTINES>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IntIpoMap_{InTypeMn}{InTypeMn}_{OutTypeMn}">IntIpoMap_InTypeMnInTypeMn_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IntIpoMap_InTypeMnInTypeMn_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IntLkUpMap_{InTypeMn}{InTypeMn}_{OutTypeMn}">IntLkUpMap_InTypeMnInTypeMn_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IntLkUpMap_InTypeMnInTypeMn_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IntLkUpBaseMap_{InTypeMn}{InTypeMn}_{OutTypeMn}">IntLkUpBaseMap_InTypeMnInTypeMn_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IntLkUpBaseMap_InTypeMnInTypeMn_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                      </ns0:INTERPOLATION-ROUTINES>
+                      <ns0:SW-RECORD-LAYOUT-REF BASE="ifxBase" DEST="SW-RECORD-LAYOUT">SwRecordLayouts_Blueprint/IntMap</ns0:SW-RECORD-LAYOUT-REF>
+                    </ns0:INTERPOLATION-ROUTINE-MAPPING>
+                    <ns0:INTERPOLATION-ROUTINE-MAPPING>
+                      <ns0:INTERPOLATION-ROUTINES>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IpoCur_{OutTypeMn}">IpoCur_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IpoCur_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="LkUpCur_{OutTypeMn}">LkUpCur_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_LkUpCur_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                      </ns0:INTERPOLATION-ROUTINES>
+                      <ns0:SW-RECORD-LAYOUT-REF BASE="ifxBase" DEST="SW-RECORD-LAYOUT">SwRecordLayouts_Blueprint/Cur</ns0:SW-RECORD-LAYOUT-REF>
+                    </ns0:INTERPOLATION-ROUTINE-MAPPING>
+                    <ns0:INTERPOLATION-ROUTINE-MAPPING>
+                      <ns0:INTERPOLATION-ROUTINES>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IpoMap_{OutTypeMn}">IpoMap_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IpoMap_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="LkUpMap_{OutTypeMn}">LkUpMap_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_LkUpMap_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="LkUpBaseMap_{OutTypeMn}">LkUpBaseMap_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_LkUpBaseMap_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                      </ns0:INTERPOLATION-ROUTINES>
+                      <ns0:SW-RECORD-LAYOUT-REF BASE="ifxBase" DEST="SW-RECORD-LAYOUT">SwRecordLayouts_Blueprint/Map</ns0:SW-RECORD-LAYOUT-REF>
+                    </ns0:INTERPOLATION-ROUTINE-MAPPING>
+                    <ns0:INTERPOLATION-ROUTINE-MAPPING>
+                      <ns0:INTERPOLATION-ROUTINES>
+                        <ns0:INTERPOLATION-ROUTINE>
+                          <ns0:SHORT-LABEL NAME-PATTERN="IpoCub_{OutTypeMn}">IpoCub_OutTypeMn</ns0:SHORT-LABEL>
+                          <ns0:INTERPOLATION-ROUTINE-REF BASE="ifxBase" DEST="BSW-MODULE-ENTRY">BswModuleEntrys_Blueprint/Ifx_IpoCub_OutTypeMn</ns0:INTERPOLATION-ROUTINE-REF>
+                        </ns0:INTERPOLATION-ROUTINE>
+                      </ns0:INTERPOLATION-ROUTINES>
+                      <ns0:SW-RECORD-LAYOUT-REF BASE="ifxBase" DEST="SW-RECORD-LAYOUT">SwRecordLayouts_Blueprint/Cub</ns0:SW-RECORD-LAYOUT-REF>
+                    </ns0:INTERPOLATION-ROUTINE-MAPPING>
+                  </ns0:INTERPOLATION-ROUTINE-MAPPINGS>
+                </ns0:INTERPOLATION-ROUTINE-MAPPING-SET>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+            <ns0:AR-PACKAGE>
+              <ns0:SHORT-NAME>SwRecordLayouts_Blueprint</ns0:SHORT-NAME>
+              <ns0:CATEGORY>BLUEPRINT</ns0:CATEGORY>
+              <ns0:ELEMENTS>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Distr</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>COM_AXIS</ns0:CATEGORY>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">N</ns0:SHORT-LABEL>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>1</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>COUNT</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">X</ns0:SHORT-LABEL>
+                      <ns0:CATEGORY>INDEX_INCR</ns0:CATEGORY>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>1</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>1</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">IntCur</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">N</ns0:SHORT-LABEL>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>1</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>COUNT</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">X</ns0:SHORT-LABEL>
+                      <ns0:CATEGORY>INDEX_INCR</ns0:CATEGORY>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>1</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>X</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>1</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                      <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>0</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                        <ns0:SW-RECORD-LAYOUT-V-INDEX>X</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">FixIntCur</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>1</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>X</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                      <ns0:SW-RECORD-LAYOUT-V-INDEX>X</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">FixIntMap</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>1</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>X</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>2</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>Y</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                        <ns0:SW-RECORD-LAYOUT-V-INDEX>X Y</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">IntMap</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Nx</ns0:SHORT-LABEL>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>1</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>COUNT</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Ny</ns0:SHORT-LABEL>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>2</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>COUNT</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">X</ns0:SHORT-LABEL>
+                      <ns0:CATEGORY>INDEX_INCR</ns0:CATEGORY>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>1</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>X</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>1</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Y</ns0:SHORT-LABEL>
+                      <ns0:CATEGORY>INDEX_INCR</ns0:CATEGORY>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>2</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>Y</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>2</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                      <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>1</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>X</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-GROUP>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>2</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>Y</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                        <ns0:SW-RECORD-LAYOUT-V>
+                          <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                          <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                          <ns0:SW-RECORD-LAYOUT-V-INDEX>X Y</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                        </ns0:SW-RECORD-LAYOUT-V>
+                      </ns0:SW-RECORD-LAYOUT-GROUP>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">IntMapRowDir</ns0:SHORT-NAME>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Nx</ns0:SHORT-LABEL>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>1</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>COUNT</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Ny</ns0:SHORT-LABEL>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>2</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>COUNT</ns0:SW-RECORD-LAYOUT-V-PROP>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">X</ns0:SHORT-LABEL>
+                      <ns0:CATEGORY>INDEX_INCR</ns0:CATEGORY>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>1</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>X</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>1</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Y</ns0:SHORT-LABEL>
+                      <ns0:CATEGORY>INDEX_INCR</ns0:CATEGORY>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>2</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>Y</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>2</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                      <ns0:CATEGORY>ROW_DIR</ns0:CATEGORY>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>2</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>Y</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-GROUP>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>1</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>X</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                        <ns0:SW-RECORD-LAYOUT-V>
+                          <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                          <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                          <ns0:SW-RECORD-LAYOUT-V-INDEX>Y X</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                        </ns0:SW-RECORD-LAYOUT-V>
+                      </ns0:SW-RECORD-LAYOUT-GROUP>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Cur</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>CURVE</ns0:CATEGORY>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>1</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>X</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-V>
+                      <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                      <ns0:SW-RECORD-LAYOUT-V-INDEX>X</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                    </ns0:SW-RECORD-LAYOUT-V>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Map</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>MAP</ns0:CATEGORY>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>1</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>X</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>2</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>Y</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-V>
+                        <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                        <ns0:SW-RECORD-LAYOUT-V-INDEX>X Y</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                      </ns0:SW-RECORD-LAYOUT-V>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+                <ns0:SW-RECORD-LAYOUT>
+                  <ns0:SHORT-NAME NAME-PATTERN="{blueprintName}">Cub</ns0:SHORT-NAME>
+                  <ns0:CATEGORY>CUBOID</ns0:CATEGORY>
+                  <ns0:SW-RECORD-LAYOUT-GROUP>
+                    <ns0:SHORT-LABEL NAME-PATTERN="{blueprintName}">Val</ns0:SHORT-LABEL>
+                    <ns0:CATEGORY>COLUMN_DIR</ns0:CATEGORY>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>3</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>Z</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                    <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                    <ns0:SW-RECORD-LAYOUT-GROUP>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>1</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>X</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                      <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                      <ns0:SW-RECORD-LAYOUT-GROUP>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-AXIS>2</ns0:SW-RECORD-LAYOUT-GROUP-AXIS>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-INDEX>Y</ns0:SW-RECORD-LAYOUT-GROUP-INDEX>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-FROM>1</ns0:SW-RECORD-LAYOUT-GROUP-FROM>
+                        <ns0:SW-RECORD-LAYOUT-GROUP-TO>-1</ns0:SW-RECORD-LAYOUT-GROUP-TO>
+                        <ns0:SW-RECORD-LAYOUT-V>
+                          <ns0:SW-RECORD-LAYOUT-V-AXIS>0</ns0:SW-RECORD-LAYOUT-V-AXIS>
+                          <ns0:SW-RECORD-LAYOUT-V-PROP>VALUE</ns0:SW-RECORD-LAYOUT-V-PROP>
+                          <ns0:SW-RECORD-LAYOUT-V-INDEX>Z X Y</ns0:SW-RECORD-LAYOUT-V-INDEX>
+                        </ns0:SW-RECORD-LAYOUT-V>
+                      </ns0:SW-RECORD-LAYOUT-GROUP>
+                    </ns0:SW-RECORD-LAYOUT-GROUP>
+                  </ns0:SW-RECORD-LAYOUT-GROUP>
+                </ns0:SW-RECORD-LAYOUT>
+              </ns0:ELEMENTS>
+            </ns0:AR-PACKAGE>
+          </ns0:AR-PACKAGES>
+        </ns0:AR-PACKAGE>
+      </ns0:AR-PACKAGES>
+    </ns0:AR-PACKAGE>
+  </ns0:AR-PACKAGES>
+</ns0:AUTOSAR>

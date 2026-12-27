@@ -627,20 +627,24 @@ class SystemMapping:
 
     @dataclass(kw_only=True)
     class CryptoServiceMappings:
-        sec_oc_crypto_service_mapping: list[SecOcCryptoServiceMapping] = field(
+        sec_oc_crypto_service_mapping_or_tls_crypto_service_mapping: list[
+            SecOcCryptoServiceMapping | TlsCryptoServiceMapping
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "SEC-OC-CRYPTO-SERVICE-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        tls_crypto_service_mapping: list[TlsCryptoServiceMapping] = field(
-            default_factory=list,
-            metadata={
-                "name": "TLS-CRYPTO-SERVICE-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "SEC-OC-CRYPTO-SERVICE-MAPPING",
+                        "type": SecOcCryptoServiceMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TLS-CRYPTO-SERVICE-MAPPING",
+                        "type": TlsCryptoServiceMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -659,62 +663,49 @@ class SystemMapping:
 
     @dataclass(kw_only=True)
     class DataMappings:
-        client_server_to_signal_group_mapping: list[
+        choice: list[
             ClientServerToSignalGroupMapping
+            | ClientServerToSignalMapping
+            | SenderReceiverCompositeElementToSignalMapping
+            | SenderReceiverToSignalGroupMapping
+            | SenderReceiverToSignalMapping
+            | TriggerToSignalMapping
         ] = field(
             default_factory=list,
             metadata={
-                "name": "CLIENT-SERVER-TO-SIGNAL-GROUP-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        client_server_to_signal_mapping: list[ClientServerToSignalMapping] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "CLIENT-SERVER-TO-SIGNAL-MAPPING",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        sender_receiver_composite_element_to_signal_mapping: list[
-            SenderReceiverCompositeElementToSignalMapping
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SENDER-RECEIVER-COMPOSITE-ELEMENT-TO-SIGNAL-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        sender_receiver_to_signal_group_mapping: list[
-            SenderReceiverToSignalGroupMapping
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SENDER-RECEIVER-TO-SIGNAL-GROUP-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        sender_receiver_to_signal_mapping: list[
-            SenderReceiverToSignalMapping
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SENDER-RECEIVER-TO-SIGNAL-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        trigger_to_signal_mapping: list[TriggerToSignalMapping] = field(
-            default_factory=list,
-            metadata={
-                "name": "TRIGGER-TO-SIGNAL-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CLIENT-SERVER-TO-SIGNAL-GROUP-MAPPING",
+                        "type": ClientServerToSignalGroupMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CLIENT-SERVER-TO-SIGNAL-MAPPING",
+                        "type": ClientServerToSignalMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SENDER-RECEIVER-COMPOSITE-ELEMENT-TO-SIGNAL-MAPPING",
+                        "type": SenderReceiverCompositeElementToSignalMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SENDER-RECEIVER-TO-SIGNAL-GROUP-MAPPING",
+                        "type": SenderReceiverToSignalGroupMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SENDER-RECEIVER-TO-SIGNAL-MAPPING",
+                        "type": SenderReceiverToSignalMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TRIGGER-TO-SIGNAL-MAPPING",
+                        "type": TriggerToSignalMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -781,28 +772,31 @@ class SystemMapping:
 
     @dataclass(kw_only=True)
     class MappingConstraints:
-        component_clustering: list[ComponentClustering] = field(
+        component_clustering_or_component_separation_or_swc_to_ecu_mapping_constraint: list[
+            ComponentClustering
+            | ComponentSeparation
+            | SwcToEcuMappingConstraint
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "COMPONENT-CLUSTERING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        component_separation: list[ComponentSeparation] = field(
-            default_factory=list,
-            metadata={
-                "name": "COMPONENT-SEPARATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        swc_to_ecu_mapping_constraint: list[SwcToEcuMappingConstraint] = field(
-            default_factory=list,
-            metadata={
-                "name": "SWC-TO-ECU-MAPPING-CONSTRAINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "COMPONENT-CLUSTERING",
+                        "type": ComponentClustering,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "COMPONENT-SEPARATION",
+                        "type": ComponentSeparation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SWC-TO-ECU-MAPPING-CONSTRAINT",
+                        "type": SwcToEcuMappingConstraint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -882,36 +876,37 @@ class SystemMapping:
 
     @dataclass(kw_only=True)
     class SignalPathConstraints:
-        common_signal_path: list[CommonSignalPath] = field(
+        choice: list[
+            CommonSignalPath
+            | ForbiddenSignalPath
+            | PermissibleSignalPath
+            | SeparateSignalPath
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "COMMON-SIGNAL-PATH",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        forbidden_signal_path: list[ForbiddenSignalPath] = field(
-            default_factory=list,
-            metadata={
-                "name": "FORBIDDEN-SIGNAL-PATH",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        permissible_signal_path: list[PermissibleSignalPath] = field(
-            default_factory=list,
-            metadata={
-                "name": "PERMISSIBLE-SIGNAL-PATH",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        separate_signal_path: list[SeparateSignalPath] = field(
-            default_factory=list,
-            metadata={
-                "name": "SEPARATE-SIGNAL-PATH",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "COMMON-SIGNAL-PATH",
+                        "type": CommonSignalPath,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FORBIDDEN-SIGNAL-PATH",
+                        "type": ForbiddenSignalPath,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PERMISSIBLE-SIGNAL-PATH",
+                        "type": PermissibleSignalPath,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SEPARATE-SIGNAL-PATH",
+                        "type": SeparateSignalPath,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

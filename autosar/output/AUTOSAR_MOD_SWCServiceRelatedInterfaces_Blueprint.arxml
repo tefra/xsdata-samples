@@ -54,16 +54,20 @@ WHERE
                   <ns0:POSSIBLE-ERRORS>
                     <ns0:APPLICATION-ERROR>
                       <ns0:SHORT-NAME>E_OK</ns0:SHORT-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">Operation successful</ns0:L-2>
-                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Operation successful</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
                       <ns0:ERROR-CODE>0</ns0:ERROR-CODE>
                     </ns0:APPLICATION-ERROR>
                     <ns0:APPLICATION-ERROR>
                       <ns0:SHORT-NAME>E_NOT_OK</ns0:SHORT-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">Operation failed</ns0:L-2>
-                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Operation failed</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
                       <ns0:ERROR-CODE>1</ns0:ERROR-CODE>
                     </ns0:APPLICATION-ERROR>
                   </ns0:POSSIBLE-ERRORS>
@@ -102,16 +106,20 @@ WHERE
                   <ns0:POSSIBLE-ERRORS>
                     <ns0:APPLICATION-ERROR>
                       <ns0:SHORT-NAME>E_OK</ns0:SHORT-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">RAM block content was updated</ns0:L-2>
-                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">RAM block content was updated</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
                       <ns0:ERROR-CODE>0</ns0:ERROR-CODE>
                     </ns0:APPLICATION-ERROR>
                     <ns0:APPLICATION-ERROR>
                       <ns0:SHORT-NAME>RTE_E_RAM_UNCHANGED</ns0:SHORT-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">RAM block content was not changed</ns0:L-2>
-                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">RAM block content was not changed</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
                       <ns0:ERROR-CODE>1</ns0:ERROR-CODE>
                     </ns0:APPLICATION-ERROR>
                   </ns0:POSSIBLE-ERRORS>
@@ -154,9 +162,11 @@ WHERE
                   <ns0:POSSIBLE-ERRORS>
                     <ns0:APPLICATION-ERROR>
                       <ns0:SHORT-NAME>E_OK</ns0:SHORT-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">Operation successful</ns0:L-2>
-                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Operation successful</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
                       <ns0:ERROR-CODE>0</ns0:ERROR-CODE>
                     </ns0:APPLICATION-ERROR>
                   </ns0:POSSIBLE-ERRORS>
@@ -524,16 +534,20 @@ WHERE
                   <ns0:POSSIBLE-ERRORS>
                     <ns0:APPLICATION-ERROR>
                       <ns0:SHORT-NAME>E_OK</ns0:SHORT-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">Operation successful</ns0:L-2>
-                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Operation successful</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
                       <ns0:ERROR-CODE>0</ns0:ERROR-CODE>
                     </ns0:APPLICATION-ERROR>
                     <ns0:APPLICATION-ERROR>
                       <ns0:SHORT-NAME>E_NOT_OK</ns0:SHORT-NAME>
-                      <ns0:DESC>
-                        <ns0:L-2 L="EN">Operation failed</ns0:L-2>
-                      </ns0:DESC>
+                      <ns0:INTRODUCTION>
+                        <ns0:P>
+                          <ns0:L-1 L="EN">Operation failed</ns0:L-1>
+                        </ns0:P>
+                      </ns0:INTRODUCTION>
                       <ns0:ERROR-CODE>1</ns0:ERROR-CODE>
                     </ns0:APPLICATION-ERROR>
                   </ns0:POSSIBLE-ERRORS>

@@ -32,9 +32,9 @@ class Collection:
     applicable e.g. for EvaluatedVariant, even if this is not obvious.
     Usually the category of a Collection is "SET". On the other hand, a
     Collection can also express an arbitrary relationship between elements.
-    This is denoted by the category "RELATION" (see also [TPS_GST_00347]).
-    In this case the collection represents an association from
-    "sourceElement" to "targetElement" in the role "role".
+    This is denoted by the category "RELATION" (see also TPS_GST_00347). In
+    this case the collection represents an association from "sourceElement"
+    to "targetElement" in the role "role".
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -80,14 +80,14 @@ class Collection:
         Collection itself is collectable. Therefore collections can be
         nested. In case of category="RELATION" this represents the
         target end of the relation.
-    :ivar source_element_refs: Only if Category = "RELATION". This
+    :ivar source_element_refs: Only if Category = “RELATION”. This
         represents the source of a relation.
     :ivar collected_instance_irefs: This instance ref supports the use
         case that a particular instance is part of the collection. This
         aggregation contains a variation point although it is not
         variant. Therefore, this variation point shall not exist in
         models. See constr_2638.
-    :ivar source_instance_irefs: Only if Category = "RELATION". This
+    :ivar source_instance_irefs: Only if Category = “RELATION”. This
         represents the source instance of a relation. This aggregation
         contains a variation point although it is not variant.
         Therefore, this variation point shall not exist in models. See

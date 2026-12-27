@@ -28,9 +28,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class SynchronizationPointConstraint:
     """
     Specifies a synchronization point either between groups of
-    [ARMetaClass{ExecutableEntity}]s or individual
-    [ARMetaClass{ExecutableEntity}]s referenced via their corresponding RTE
-    or BSW events.
+    ExecutableEntitys or individual ExecutableEntitys referenced via their
+    corresponding RTE or BSW events.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended

@@ -17,8 +17,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class AccessCount:
     """
-    This meta-class provides one count value for a
-    [ARMetaClass{AbstractAccessPoint}].
+    This meta-class provides one count value for a AbstractAccessPoint.
 
     :ivar access_point_ref: AbstractAccessPoint for which the count
         value is applicable.

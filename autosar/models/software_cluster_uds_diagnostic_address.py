@@ -21,6 +21,9 @@ class SoftwareClusterUdsDiagnosticAddress:
         address.
     :ivar diagnostic_address: This attribute represents the collection
         of diagnostic addresses the SoftwareCluster occupies.
+    :ivar uds_address_semantics: This attribute clarifies whether the
+        address value shall be interpreted as a physical or a functional
+        address.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -50,6 +53,16 @@ class SoftwareClusterUdsDiagnosticAddress:
         default=None,
         metadata={
             "name": "DIAGNOSTIC-ADDRESS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    uds_address_semantics: (
+        SoftwareClusterDiagnosticAddressSemanticsEnum | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "UDS-ADDRESS-SEMANTICS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

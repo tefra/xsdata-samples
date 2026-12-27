@@ -24,8 +24,7 @@ class SwCalprmAxis:
         this is usually "1". In a map this is "1" or "2".
     :ivar category: This property specifies the category of a particular
         axis.
-    :ivar sw_axis_grouped:
-    :ivar sw_axis_individual:
+    :ivar sw_axis_grouped_or_sw_axis_individual:
     :ivar sw_calibration_access: Describes the applicability of
         parameters and variables.
     :ivar display_format: This property specifies how the axis values
@@ -65,20 +64,24 @@ class SwCalprmAxis:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_axis_grouped: SwAxisGrouped | None = field(
+    sw_axis_grouped_or_sw_axis_individual: (
+        SwAxisGrouped | SwAxisIndividual | None
+    ) = field(
         default=None,
         metadata={
-            "name": "SW-AXIS-GROUPED",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
-        },
-    )
-    sw_axis_individual: SwAxisIndividual | None = field(
-        default=None,
-        metadata={
-            "name": "SW-AXIS-INDIVIDUAL",
-            "type": "Element",
-            "namespace": "http://autosar.org/schema/r4.0",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "SW-AXIS-GROUPED",
+                    "type": SwAxisGrouped,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+                {
+                    "name": "SW-AXIS-INDIVIDUAL",
+                    "type": SwAxisIndividual,
+                    "namespace": "http://autosar.org/schema/r4.0",
+                },
+            ),
         },
     )
     sw_calibration_access: SwCalibrationAccessEnum | None = field(

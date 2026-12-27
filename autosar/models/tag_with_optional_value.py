@@ -36,7 +36,8 @@ class TagWithOptionalValue:
         for: RequiredSomeipServiceInstance.capabilityRecord Not
         Applicable for: SdClientConfig.capabilityRecord Not Applicable
         for: SdServerConfig.capabilityRecord Not Applicable for:
-        StartupConfig.environmentVariable
+        StartupConfig.environmentVariable Not Applicable for:
+        StateDependentStartupConfig.environmentVariable
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

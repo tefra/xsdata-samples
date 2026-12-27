@@ -27,10 +27,10 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class TdEventVfbReference:
     """
-    Reference to "other" [ARMetaClass{TimingDescriptionEvent}]s.
+    Reference to "other" TimingDescriptionEvents.
 
-    These other [ARMetaClass{TimingDescriptionEvent}]s may be specified in
-    other views and re-used in this view.
+    These other TimingDescriptionEvents may be specified in other
+    TimingExtensions (Timing Views) and re-used in this view.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -63,7 +63,7 @@ class TdEventVfbReference:
     :ivar clock_reference_ref: Optional reference to a clock that holds
         the time base for an TD event.
     :ivar occurrence_expression: The occurrence expression for this
-        event.
+        TimingDescriptionEvent
     :ivar component_iref: The context for the scope of this timing
         event.
     :ivar referenced_td_event_vfb_ref: The referenced timing description

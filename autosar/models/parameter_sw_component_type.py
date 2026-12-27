@@ -88,23 +88,21 @@ class ParameterSwComponentType:
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
     :ivar sw_component_documentations: This adds a documentation to the
-        [ARTechTerm{SwComponentType}]. The upper multiplicity of this
-        role has been increased to * due to resolving an atpVariation
-        stereotype. The previous value was 1.
+        SwComponentType. The upper multiplicity of this role has been
+        increased to * due to resolving an atpVariation stereotype. The
+        previous value was 1.
     :ivar consistency_needss: This represents the collection of
-        [ARMetaClass{ConsistencyNeeds}] owned by the enclosing
-        [ARTechTerm{SwComponentType}].
-    :ivar ports: The [ARMetaClass{PortPrototype}]s through which this
-        [ARTechTerm{SwComponentType}] can communicate. The aggregation
-        of [ARMetaClass{PortPrototype}] is subject to variability with
-        the purpose to support the conditional existence of
-        [ARMetaClass{PortPrototype}]s.
+        ConsistencyNeeds owned by the enclosing SwComponentType.
+    :ivar ports: The PortPrototypes through which this SwComponentType
+        can communicate. The aggregation of PortPrototype is subject to
+        variability with the purpose to support the conditional
+        existence of PortPrototypes.
     :ivar port_groups: A port group being part of this component.
     :ivar swc_mapping_constraint_refs: Reference to constraints that are
         valid for this SwComponentType.
     :ivar unit_group_refs: This allows for the specification of which
-        [ARMetaClass{UnitGroup}]s are relevant in the context of
-        referencing [ARTechTerm{SwComponentType}].
+        UnitGroups are relevant in the context of referencing
+        SwComponentType.
     :ivar constant_mapping_refs: Reference to the
         ConstantSpecificationMapping to be applied for the particular
         ParameterSwComponentType
@@ -370,30 +368,31 @@ class ParameterSwComponentType:
 
     @dataclass(kw_only=True)
     class BlueprintPolicys:
-        blueprint_policy_list: list[BlueprintPolicyList] = field(
+        blueprint_policy_list_or_blueprint_policy_not_modifiable_or_blueprint_policy_single: list[
+            BlueprintPolicyList
+            | BlueprintPolicyNotModifiable
+            | BlueprintPolicySingle
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "BLUEPRINT-POLICY-LIST",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        blueprint_policy_not_modifiable: list[BlueprintPolicyNotModifiable] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        blueprint_policy_single: list[BlueprintPolicySingle] = field(
-            default_factory=list,
-            metadata={
-                "name": "BLUEPRINT-POLICY-SINGLE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BLUEPRINT-POLICY-LIST",
+                        "type": BlueprintPolicyList,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
+                        "type": BlueprintPolicyNotModifiable,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-SINGLE",
+                        "type": BlueprintPolicySingle,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -421,28 +420,29 @@ class ParameterSwComponentType:
 
     @dataclass(kw_only=True)
     class Ports:
-        p_port_prototype: list[PPortPrototype] = field(
+        p_port_prototype_or_pr_port_prototype_or_r_port_prototype: list[
+            PPortPrototype | PrPortPrototype | RPortPrototype
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "P-PORT-PROTOTYPE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        pr_port_prototype: list[PrPortPrototype] = field(
-            default_factory=list,
-            metadata={
-                "name": "PR-PORT-PROTOTYPE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        r_port_prototype: list[RPortPrototype] = field(
-            default_factory=list,
-            metadata={
-                "name": "R-PORT-PROTOTYPE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "P-PORT-PROTOTYPE",
+                        "type": PPortPrototype,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PR-PORT-PROTOTYPE",
+                        "type": PrPortPrototype,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "R-PORT-PROTOTYPE",
+                        "type": RPortPrototype,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

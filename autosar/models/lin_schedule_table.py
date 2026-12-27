@@ -247,75 +247,66 @@ class LinScheduleTable:
 
     @dataclass(kw_only=True)
     class TableEntrys:
-        application_entry: list[ApplicationEntry] = field(
+        choice: list[
+            ApplicationEntry
+            | AssignFrameId
+            | AssignFrameIdRange
+            | AssignNad
+            | ConditionalChangeNad
+            | DataDumpEntry
+            | FreeFormat
+            | SaveConfigurationEntry
+            | UnassignFrameId
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "APPLICATION-ENTRY",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        assign_frame_id: list[AssignFrameId] = field(
-            default_factory=list,
-            metadata={
-                "name": "ASSIGN-FRAME-ID",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        assign_frame_id_range: list[AssignFrameIdRange] = field(
-            default_factory=list,
-            metadata={
-                "name": "ASSIGN-FRAME-ID-RANGE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        assign_nad: list[AssignNad] = field(
-            default_factory=list,
-            metadata={
-                "name": "ASSIGN-NAD",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        conditional_change_nad: list[ConditionalChangeNad] = field(
-            default_factory=list,
-            metadata={
-                "name": "CONDITIONAL-CHANGE-NAD",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        data_dump_entry: list[DataDumpEntry] = field(
-            default_factory=list,
-            metadata={
-                "name": "DATA-DUMP-ENTRY",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        free_format: list[FreeFormat] = field(
-            default_factory=list,
-            metadata={
-                "name": "FREE-FORMAT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        save_configuration_entry: list[SaveConfigurationEntry] = field(
-            default_factory=list,
-            metadata={
-                "name": "SAVE-CONFIGURATION-ENTRY",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        unassign_frame_id: list[UnassignFrameId] = field(
-            default_factory=list,
-            metadata={
-                "name": "UNASSIGN-FRAME-ID",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "APPLICATION-ENTRY",
+                        "type": ApplicationEntry,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ASSIGN-FRAME-ID",
+                        "type": AssignFrameId,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ASSIGN-FRAME-ID-RANGE",
+                        "type": AssignFrameIdRange,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ASSIGN-NAD",
+                        "type": AssignNad,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CONDITIONAL-CHANGE-NAD",
+                        "type": ConditionalChangeNad,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DATA-DUMP-ENTRY",
+                        "type": DataDumpEntry,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FREE-FORMAT",
+                        "type": FreeFormat,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SAVE-CONFIGURATION-ENTRY",
+                        "type": SaveConfigurationEntry,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "UNASSIGN-FRAME-ID",
+                        "type": UnassignFrameId,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

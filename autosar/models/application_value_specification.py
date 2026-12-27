@@ -62,8 +62,8 @@ class ApplicationValueSpecification:
     :ivar category: Specifies to which category of ApplicationDataType
         this ApplicationValueSpecification can be applied (e.g. as an
         initial value), thus imposing constraints on the structure and
-        semantics of the contained values, see [constr_1006] and
-        [constr_1519].
+        semantics of the contained values, see constr_1006 and
+        constr_1519.
     :ivar sw_axis_conts: This represents the axis values of a Compound
         Primitive Data Type (curve or map). The first swAxisCont
         describes the x-axis, the second swAxisCont describes the

@@ -28,9 +28,24 @@
                             <ns0:L-4 L="EN">Actuator without Feedback</ns0:L-4>
                           </ns0:LONG-NAME>
                           <ns0:DESC>
-                            <ns0:L-2 L="EN">Design pattern of components for a typical  device without feedback</ns0:L-2>
+                            <ns0:L-2 L="EN">Design pattern of components for a typical device without feedback</ns0:L-2>
                           </ns0:DESC>
                           <ns0:PORTS>
+                            <ns0:R-PORT-PROTOTYPE>
+                              <ns0:SHORT-NAME>Reqd</ns0:SHORT-NAME>
+                              <ns0:LONG-NAME>
+                                <ns0:L-4 L="EN">Requested Setpoint</ns0:L-4>
+                              </ns0:LONG-NAME>
+                              <ns0:DESC>
+                                <ns0:L-2 L="EN">Requested physical actuator setpoint</ns0:L-2>
+                              </ns0:DESC>
+                              <ns0:INTRODUCTION>
+                                <ns0:P>
+                                  <ns0:L-1 L="EN">Final requested physical actuator setpoint. Typically expressed as percentage but could also be expressed e.g. as factor.</ns0:L-1>
+                                </ns0:P>
+                              </ns0:INTRODUCTION>
+                              <ns0:REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Reqd</ns0:REQUIRED-INTERFACE-TREF>
+                            </ns0:R-PORT-PROTOTYPE>
                             <ns0:P-PORT-PROTOTYPE>
                               <ns0:SHORT-NAME>Consold</ns0:SHORT-NAME>
                               <ns0:LONG-NAME>
@@ -61,21 +76,6 @@
                               </ns0:INTRODUCTION>
                               <ns0:PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Cpby</ns0:PROVIDED-INTERFACE-TREF>
                             </ns0:P-PORT-PROTOTYPE>
-                            <ns0:R-PORT-PROTOTYPE>
-                              <ns0:SHORT-NAME>Reqd</ns0:SHORT-NAME>
-                              <ns0:LONG-NAME>
-                                <ns0:L-4 L="EN">Requested Setpoint</ns0:L-4>
-                              </ns0:LONG-NAME>
-                              <ns0:DESC>
-                                <ns0:L-2 L="EN">Requested physical actuator setpoint</ns0:L-2>
-                              </ns0:DESC>
-                              <ns0:INTRODUCTION>
-                                <ns0:P>
-                                  <ns0:L-1 L="EN">Final requested physical actuator setpoint. Typically expressed as percentage but could also be expressed e.g. as factor.</ns0:L-1>
-                                </ns0:P>
-                              </ns0:INTRODUCTION>
-                              <ns0:REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Reqd</ns0:REQUIRED-INTERFACE-TREF>
-                            </ns0:R-PORT-PROTOTYPE>
                           </ns0:PORTS>
                           <ns0:COMPONENTS>
                             <ns0:SW-COMPONENT-PROTOTYPE>
@@ -111,6 +111,36 @@
                             </ns0:SW-COMPONENT-PROTOTYPE>
                           </ns0:COMPONENTS>
                           <ns0:CONNECTORS>
+                            <ns0:DELEGATION-SW-CONNECTOR>
+                              <ns0:SHORT-NAME>ReqdToReqdOfDevCoorrVirt</ns0:SHORT-NAME>
+                              <ns0:INNER-PORT-IREF>
+                                <ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevCoorrVirt</ns0:CONTEXT-COMPONENT-REF>
+                                  <ns0:TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevCoorrVirt/Reqd</ns0:TARGET-R-PORT-REF>
+                                </ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </ns0:INNER-PORT-IREF>
+                              <ns0:OUTER-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/Reqd</ns0:OUTER-PORT-REF>
+                            </ns0:DELEGATION-SW-CONNECTOR>
+                            <ns0:DELEGATION-SW-CONNECTOR>
+                              <ns0:SHORT-NAME>CpbyToCpbyOfDevDrvrActr</ns0:SHORT-NAME>
+                              <ns0:INNER-PORT-IREF>
+                                <ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevDrvrActr</ns0:CONTEXT-COMPONENT-REF>
+                                  <ns0:TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr/Cpby</ns0:TARGET-P-PORT-REF>
+                                </ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </ns0:INNER-PORT-IREF>
+                              <ns0:OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/Cpby</ns0:OUTER-PORT-REF>
+                            </ns0:DELEGATION-SW-CONNECTOR>
+                            <ns0:DELEGATION-SW-CONNECTOR>
+                              <ns0:SHORT-NAME>ConsoldToConsoldOfDevSnsrVirt</ns0:SHORT-NAME>
+                              <ns0:INNER-PORT-IREF>
+                                <ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevSnsrVirt</ns0:CONTEXT-COMPONENT-REF>
+                                  <ns0:TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Consold</ns0:TARGET-P-PORT-REF>
+                                </ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </ns0:INNER-PORT-IREF>
+                              <ns0:OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/Consold</ns0:OUTER-PORT-REF>
+                            </ns0:DELEGATION-SW-CONNECTOR>
                             <ns0:ASSEMBLY-SW-CONNECTOR>
                               <ns0:SHORT-NAME>SpOfDevCoorrVirtToSpOfDevDrvrActr</ns0:SHORT-NAME>
                               <ns0:PROVIDER-IREF>
@@ -144,36 +174,6 @@
                                 <ns0:TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Measd</ns0:TARGET-R-PORT-REF>
                               </ns0:REQUESTER-IREF>
                             </ns0:ASSEMBLY-SW-CONNECTOR>
-                            <ns0:DELEGATION-SW-CONNECTOR>
-                              <ns0:SHORT-NAME>ReqdToReqdOfDevCoorrVirt</ns0:SHORT-NAME>
-                              <ns0:INNER-PORT-IREF>
-                                <ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
-                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevCoorrVirt</ns0:CONTEXT-COMPONENT-REF>
-                                  <ns0:TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevCoorrVirt/Reqd</ns0:TARGET-R-PORT-REF>
-                                </ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
-                              </ns0:INNER-PORT-IREF>
-                              <ns0:OUTER-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/Reqd</ns0:OUTER-PORT-REF>
-                            </ns0:DELEGATION-SW-CONNECTOR>
-                            <ns0:DELEGATION-SW-CONNECTOR>
-                              <ns0:SHORT-NAME>CpbyToCpbyOfDevDrvrActr</ns0:SHORT-NAME>
-                              <ns0:INNER-PORT-IREF>
-                                <ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
-                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevDrvrActr</ns0:CONTEXT-COMPONENT-REF>
-                                  <ns0:TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr/Cpby</ns0:TARGET-P-PORT-REF>
-                                </ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
-                              </ns0:INNER-PORT-IREF>
-                              <ns0:OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/Cpby</ns0:OUTER-PORT-REF>
-                            </ns0:DELEGATION-SW-CONNECTOR>
-                            <ns0:DELEGATION-SW-CONNECTOR>
-                              <ns0:SHORT-NAME>ConsoldToConsoldOfDevSnsrVirt</ns0:SHORT-NAME>
-                              <ns0:INNER-PORT-IREF>
-                                <ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
-                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/DevSnsrVirt</ns0:CONTEXT-COMPONENT-REF>
-                                  <ns0:TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Consold</ns0:TARGET-P-PORT-REF>
-                                </ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
-                              </ns0:INNER-PORT-IREF>
-                              <ns0:OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Actr/Consold</ns0:OUTER-PORT-REF>
-                            </ns0:DELEGATION-SW-CONNECTOR>
                           </ns0:CONNECTORS>
                         </ns0:COMPOSITION-SW-COMPONENT-TYPE>
                         <ns0:COMPOSITION-SW-COMPONENT-TYPE>
@@ -185,6 +185,21 @@
                             <ns0:L-2 L="EN">Design pattern of components for a typical closed loop controlled device with (position) feedback</ns0:L-2>
                           </ns0:DESC>
                           <ns0:PORTS>
+                            <ns0:R-PORT-PROTOTYPE>
+                              <ns0:SHORT-NAME>Reqd</ns0:SHORT-NAME>
+                              <ns0:LONG-NAME>
+                                <ns0:L-4 L="EN">Requested Setpoint</ns0:L-4>
+                              </ns0:LONG-NAME>
+                              <ns0:DESC>
+                                <ns0:L-2 L="EN">Requested physical actuator setpoint</ns0:L-2>
+                              </ns0:DESC>
+                              <ns0:INTRODUCTION>
+                                <ns0:P>
+                                  <ns0:L-1 L="EN">Requested physical actuator setpoint. Typically expressed as percentage but could also be expressed e.g. as factor.</ns0:L-1>
+                                </ns0:P>
+                              </ns0:INTRODUCTION>
+                              <ns0:REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Reqd</ns0:REQUIRED-INTERFACE-TREF>
+                            </ns0:R-PORT-PROTOTYPE>
                             <ns0:P-PORT-PROTOTYPE>
                               <ns0:SHORT-NAME>Consold</ns0:SHORT-NAME>
                               <ns0:LONG-NAME>
@@ -215,21 +230,6 @@
                               </ns0:INTRODUCTION>
                               <ns0:PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Cpby</ns0:PROVIDED-INTERFACE-TREF>
                             </ns0:P-PORT-PROTOTYPE>
-                            <ns0:R-PORT-PROTOTYPE>
-                              <ns0:SHORT-NAME>Reqd</ns0:SHORT-NAME>
-                              <ns0:LONG-NAME>
-                                <ns0:L-4 L="EN">Requested Setpoint</ns0:L-4>
-                              </ns0:LONG-NAME>
-                              <ns0:DESC>
-                                <ns0:L-2 L="EN">Requested physical actuator setpoint</ns0:L-2>
-                              </ns0:DESC>
-                              <ns0:INTRODUCTION>
-                                <ns0:P>
-                                  <ns0:L-1 L="EN">Requested physical actuator setpoint. Typically expressed as percentage but could also be expressed e.g. as factor.</ns0:L-1>
-                                </ns0:P>
-                              </ns0:INTRODUCTION>
-                              <ns0:REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Reqd</ns0:REQUIRED-INTERFACE-TREF>
-                            </ns0:R-PORT-PROTOTYPE>
                             <ns0:R-PORT-PROTOTYPE>
                               <ns0:SHORT-NAME>Estimd</ns0:SHORT-NAME>
                               <ns0:LONG-NAME>
@@ -294,6 +294,46 @@
                             </ns0:SW-COMPONENT-PROTOTYPE>
                           </ns0:COMPONENTS>
                           <ns0:CONNECTORS>
+                            <ns0:DELEGATION-SW-CONNECTOR>
+                              <ns0:SHORT-NAME>ReqdToReqdOfDevCoorrVirt</ns0:SHORT-NAME>
+                              <ns0:INNER-PORT-IREF>
+                                <ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevCoorrVirt</ns0:CONTEXT-COMPONENT-REF>
+                                  <ns0:TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevCoorrVirt/Reqd</ns0:TARGET-R-PORT-REF>
+                                </ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </ns0:INNER-PORT-IREF>
+                              <ns0:OUTER-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Reqd</ns0:OUTER-PORT-REF>
+                            </ns0:DELEGATION-SW-CONNECTOR>
+                            <ns0:DELEGATION-SW-CONNECTOR>
+                              <ns0:SHORT-NAME>EstimdToEstimdOfDevSnsrVirt</ns0:SHORT-NAME>
+                              <ns0:INNER-PORT-IREF>
+                                <ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevSnsrVirt</ns0:CONTEXT-COMPONENT-REF>
+                                  <ns0:TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Estimd</ns0:TARGET-R-PORT-REF>
+                                </ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </ns0:INNER-PORT-IREF>
+                              <ns0:OUTER-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Estimd</ns0:OUTER-PORT-REF>
+                            </ns0:DELEGATION-SW-CONNECTOR>
+                            <ns0:DELEGATION-SW-CONNECTOR>
+                              <ns0:SHORT-NAME>CpbyToCpbyOfDevDrvrActr</ns0:SHORT-NAME>
+                              <ns0:INNER-PORT-IREF>
+                                <ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevDrvrActr</ns0:CONTEXT-COMPONENT-REF>
+                                  <ns0:TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr/Cpby</ns0:TARGET-P-PORT-REF>
+                                </ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </ns0:INNER-PORT-IREF>
+                              <ns0:OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Cpby</ns0:OUTER-PORT-REF>
+                            </ns0:DELEGATION-SW-CONNECTOR>
+                            <ns0:DELEGATION-SW-CONNECTOR>
+                              <ns0:SHORT-NAME>ConsoldToConsoldOfDevSnsrVirt</ns0:SHORT-NAME>
+                              <ns0:INNER-PORT-IREF>
+                                <ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevSnsrVirt</ns0:CONTEXT-COMPONENT-REF>
+                                  <ns0:TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Consold</ns0:TARGET-P-PORT-REF>
+                                </ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </ns0:INNER-PORT-IREF>
+                              <ns0:OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Consold</ns0:OUTER-PORT-REF>
+                            </ns0:DELEGATION-SW-CONNECTOR>
                             <ns0:ASSEMBLY-SW-CONNECTOR>
                               <ns0:SHORT-NAME>SpOfDevCoorrVirtToSpOfDevDrvrActr</ns0:SHORT-NAME>
                               <ns0:PROVIDER-IREF>
@@ -350,6 +390,17 @@
                               </ns0:REQUESTER-IREF>
                             </ns0:ASSEMBLY-SW-CONNECTOR>
                             <ns0:ASSEMBLY-SW-CONNECTOR>
+                              <ns0:SHORT-NAME>ElecBascFildOfDrvrSnsrElecToElecBascFildOfDevDrvrSnsr</ns0:SHORT-NAME>
+                              <ns0:PROVIDER-IREF>
+                                <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DrvrSnsrElec</ns0:CONTEXT-COMPONENT-REF>
+                                <ns0:TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DrvrSnsrElec/ElecBascFild</ns0:TARGET-P-PORT-REF>
+                              </ns0:PROVIDER-IREF>
+                              <ns0:REQUESTER-IREF>
+                                <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevDrvrSnsr</ns0:CONTEXT-COMPONENT-REF>
+                                <ns0:TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr/ElecBascFild</ns0:TARGET-R-PORT-REF>
+                              </ns0:REQUESTER-IREF>
+                            </ns0:ASSEMBLY-SW-CONNECTOR>
+                            <ns0:ASSEMBLY-SW-CONNECTOR>
                               <ns0:SHORT-NAME>ElecRawOfDrvrSnsrElecToElecRawOfDevDrvrSnsr</ns0:SHORT-NAME>
                               <ns0:PROVIDER-IREF>
                                 <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DrvrSnsrElec</ns0:CONTEXT-COMPONENT-REF>
@@ -360,46 +411,6 @@
                                 <ns0:TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr/ElecRaw</ns0:TARGET-R-PORT-REF>
                               </ns0:REQUESTER-IREF>
                             </ns0:ASSEMBLY-SW-CONNECTOR>
-                            <ns0:DELEGATION-SW-CONNECTOR>
-                              <ns0:SHORT-NAME>ReqdToReqdOfDevCoorrVirt</ns0:SHORT-NAME>
-                              <ns0:INNER-PORT-IREF>
-                                <ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
-                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevCoorrVirt</ns0:CONTEXT-COMPONENT-REF>
-                                  <ns0:TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevCoorrVirt/Reqd</ns0:TARGET-R-PORT-REF>
-                                </ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
-                              </ns0:INNER-PORT-IREF>
-                              <ns0:OUTER-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Reqd</ns0:OUTER-PORT-REF>
-                            </ns0:DELEGATION-SW-CONNECTOR>
-                            <ns0:DELEGATION-SW-CONNECTOR>
-                              <ns0:SHORT-NAME>EstimdToEstimdOfDevSnsrVirt</ns0:SHORT-NAME>
-                              <ns0:INNER-PORT-IREF>
-                                <ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
-                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevSnsrVirt</ns0:CONTEXT-COMPONENT-REF>
-                                  <ns0:TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Estimd</ns0:TARGET-R-PORT-REF>
-                                </ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
-                              </ns0:INNER-PORT-IREF>
-                              <ns0:OUTER-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Estimd</ns0:OUTER-PORT-REF>
-                            </ns0:DELEGATION-SW-CONNECTOR>
-                            <ns0:DELEGATION-SW-CONNECTOR>
-                              <ns0:SHORT-NAME>CpbyToCpbyOfDevDrvrActr</ns0:SHORT-NAME>
-                              <ns0:INNER-PORT-IREF>
-                                <ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
-                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevDrvrActr</ns0:CONTEXT-COMPONENT-REF>
-                                  <ns0:TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrActr/Cpby</ns0:TARGET-P-PORT-REF>
-                                </ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
-                              </ns0:INNER-PORT-IREF>
-                              <ns0:OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Cpby</ns0:OUTER-PORT-REF>
-                            </ns0:DELEGATION-SW-CONNECTOR>
-                            <ns0:DELEGATION-SW-CONNECTOR>
-                              <ns0:SHORT-NAME>ConsoldToConsoldOfDevSnsrVirt</ns0:SHORT-NAME>
-                              <ns0:INNER-PORT-IREF>
-                                <ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
-                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/DevSnsrVirt</ns0:CONTEXT-COMPONENT-REF>
-                                  <ns0:TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Consold</ns0:TARGET-P-PORT-REF>
-                                </ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
-                              </ns0:INNER-PORT-IREF>
-                              <ns0:OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/ActrWithFb/Consold</ns0:OUTER-PORT-REF>
-                            </ns0:DELEGATION-SW-CONNECTOR>
                           </ns0:CONNECTORS>
                         </ns0:COMPOSITION-SW-COMPONENT-TYPE>
                         <ns0:COMPOSITION-SW-COMPONENT-TYPE>
@@ -414,8 +425,7 @@
                             <ns0:P-PORT-PROTOTYPE>
                               <ns0:SHORT-NAME>Sp</ns0:SHORT-NAME>
                               <ns0:LONG-NAME>
-                                <ns0:L-4 L="EN">Setpoint Value&#13;
-</ns0:L-4>
+                                <ns0:L-4 L="EN">Setpoint Value</ns0:L-4>
                               </ns0:LONG-NAME>
                               <ns0:DESC>
                                 <ns0:L-2 L="EN">Final actuator setpoint</ns0:L-2>
@@ -518,6 +528,36 @@
                             <ns0:L-4 L="EN">Sensor Device Driver</ns0:L-4>
                           </ns0:LONG-NAME>
                           <ns0:PORTS>
+                            <ns0:R-PORT-PROTOTYPE>
+                              <ns0:SHORT-NAME>ElecRaw</ns0:SHORT-NAME>
+                              <ns0:LONG-NAME>
+                                <ns0:L-4 L="EN">Electrical Raw Value</ns0:L-4>
+                              </ns0:LONG-NAME>
+                              <ns0:DESC>
+                                <ns0:L-2 L="EN">Electrical raw sensor value as provided by the ECU Abstraction</ns0:L-2>
+                              </ns0:DESC>
+                              <ns0:INTRODUCTION>
+                                <ns0:P>
+                                  <ns0:L-1 L="EN">Electrical raw sensor value as provided by the ECU Abstraction. Typically this value is unfiltered. However, there are for example smart components doing some filtering themselves. This signal can only be represented in voltage, current, (period) time, binary value, frequency, duty cycle.</ns0:L-1>
+                                </ns0:P>
+                              </ns0:INTRODUCTION>
+                              <ns0:REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/ElecRaw1</ns0:REQUIRED-INTERFACE-TREF>
+                            </ns0:R-PORT-PROTOTYPE>
+                            <ns0:R-PORT-PROTOTYPE>
+                              <ns0:SHORT-NAME>ElecBascFild</ns0:SHORT-NAME>
+                              <ns0:LONG-NAME>
+                                <ns0:L-4 L="EN">Electrical Basic Filtered Value</ns0:L-4>
+                              </ns0:LONG-NAME>
+                              <ns0:DESC>
+                                <ns0:L-2 L="EN">Basic filtered electrical raw sensor value</ns0:L-2>
+                              </ns0:DESC>
+                              <ns0:INTRODUCTION>
+                                <ns0:P>
+                                  <ns0:L-1 L="EN">Basic filtered electrical raw sensor value (e.g. maximum allowed phase shift is one scheduling raster or maximum 360 degree crankshaft rotation if exhaust gas pulsation dependent). Electrical representation of a technical signal. This signal can only be represented in voltage, current, (period) time, binary value, frequency, duty cycle.</ns0:L-1>
+                                </ns0:P>
+                              </ns0:INTRODUCTION>
+                              <ns0:REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/ElecBascFild1</ns0:REQUIRED-INTERFACE-TREF>
+                            </ns0:R-PORT-PROTOTYPE>
                             <ns0:P-PORT-PROTOTYPE>
                               <ns0:SHORT-NAME>Measd</ns0:SHORT-NAME>
                               <ns0:LONG-NAME>
@@ -548,21 +588,6 @@
                               </ns0:INTRODUCTION>
                               <ns0:PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Raw</ns0:PROVIDED-INTERFACE-TREF>
                             </ns0:P-PORT-PROTOTYPE>
-                            <ns0:R-PORT-PROTOTYPE>
-                              <ns0:SHORT-NAME>ElecRaw</ns0:SHORT-NAME>
-                              <ns0:LONG-NAME>
-                                <ns0:L-4 L="EN">Electrical Raw Value</ns0:L-4>
-                              </ns0:LONG-NAME>
-                              <ns0:DESC>
-                                <ns0:L-2 L="EN">Electrical raw sensor value as provided by the ECU Abstraction</ns0:L-2>
-                              </ns0:DESC>
-                              <ns0:INTRODUCTION>
-                                <ns0:P>
-                                  <ns0:L-1 L="EN">Electrical raw sensor value as provided by the ECU Abstraction. Typically this value is unfiltered. However, there are for example smart components doing some filtering themselves. This signal can only be represented in voltage, current, (period) time, binary value, frequency, duty cycle.</ns0:L-1>
-                                </ns0:P>
-                              </ns0:INTRODUCTION>
-                              <ns0:REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/ElecRaw1</ns0:REQUIRED-INTERFACE-TREF>
-                            </ns0:R-PORT-PROTOTYPE>
                           </ns0:PORTS>
                         </ns0:COMPOSITION-SW-COMPONENT-TYPE>
                         <ns0:COMPOSITION-SW-COMPONENT-TYPE>
@@ -571,21 +596,6 @@
                             <ns0:L-4 L="EN">Virtual Sensor Device Driver</ns0:L-4>
                           </ns0:LONG-NAME>
                           <ns0:PORTS>
-                            <ns0:P-PORT-PROTOTYPE>
-                              <ns0:SHORT-NAME>Consold</ns0:SHORT-NAME>
-                              <ns0:LONG-NAME>
-                                <ns0:L-4 L="EN">Consolidated Physical Value</ns0:L-4>
-                              </ns0:LONG-NAME>
-                              <ns0:DESC>
-                                <ns0:L-2 L="EN">Consolidated physical value, either a measured value or a modeled value</ns0:L-2>
-                              </ns0:DESC>
-                              <ns0:INTRODUCTION>
-                                <ns0:P>
-                                  <ns0:L-1 L="EN">Consolidated physical value, either a measured value (Measd) or a modeled value (Estimd). Final filtered and offset corrected consolidated actuator value/physical sensor value. Virtual physical sensor value/fused sensor value that comes as close as possible to the technical signal. In case of inability to provide a physical sensor value (e.g. failure, implausibility or other reasons) a substitute value/default value or a frozen value is provided.</ns0:L-1>
-                                </ns0:P>
-                              </ns0:INTRODUCTION>
-                              <ns0:PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Consold</ns0:PROVIDED-INTERFACE-TREF>
-                            </ns0:P-PORT-PROTOTYPE>
                             <ns0:R-PORT-PROTOTYPE>
                               <ns0:SHORT-NAME>Estimd</ns0:SHORT-NAME>
                               <ns0:LONG-NAME>
@@ -631,6 +641,21 @@
                               </ns0:INTRODUCTION>
                               <ns0:REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Raw</ns0:REQUIRED-INTERFACE-TREF>
                             </ns0:R-PORT-PROTOTYPE>
+                            <ns0:P-PORT-PROTOTYPE>
+                              <ns0:SHORT-NAME>Consold</ns0:SHORT-NAME>
+                              <ns0:LONG-NAME>
+                                <ns0:L-4 L="EN">Consolidated Physical Value</ns0:L-4>
+                              </ns0:LONG-NAME>
+                              <ns0:DESC>
+                                <ns0:L-2 L="EN">Consolidated physical value, either a measured value or a modeled value</ns0:L-2>
+                              </ns0:DESC>
+                              <ns0:INTRODUCTION>
+                                <ns0:P>
+                                  <ns0:L-1 L="EN">Consolidated physical value, either a measured value (Measd) or a modeled value (Estimd). Final filtered and offset corrected consolidated actuator value/physical sensor value. Virtual physical sensor value/fused sensor value that comes as close as possible to the technical signal. In case of inability to provide a physical sensor value (e.g. failure, implausibility or other reasons) a substitute value/default value or a frozen value is provided.</ns0:L-1>
+                                </ns0:P>
+                              </ns0:INTRODUCTION>
+                              <ns0:PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/PortInterfaces_Example/Consold</ns0:PROVIDED-INTERFACE-TREF>
+                            </ns0:P-PORT-PROTOTYPE>
                           </ns0:PORTS>
                         </ns0:COMPOSITION-SW-COMPONENT-TYPE>
                         <ns0:COMPOSITION-SW-COMPONENT-TYPE>
@@ -700,7 +725,7 @@
                             <ns0:L-4 L="EN">Sensor</ns0:L-4>
                           </ns0:LONG-NAME>
                           <ns0:DESC>
-                            <ns0:L-2 L="EN">Design pattern of components for a typical  device</ns0:L-2>
+                            <ns0:L-2 L="EN">Design pattern of components for a typical device</ns0:L-2>
                           </ns0:DESC>
                           <ns0:PORTS>
                             <ns0:P-PORT-PROTOTYPE>
@@ -758,6 +783,26 @@
                             </ns0:SW-COMPONENT-PROTOTYPE>
                           </ns0:COMPONENTS>
                           <ns0:CONNECTORS>
+                            <ns0:DELEGATION-SW-CONNECTOR>
+                              <ns0:SHORT-NAME>EstimdToEstimdOfDevSnsrVirt</ns0:SHORT-NAME>
+                              <ns0:INNER-PORT-IREF>
+                                <ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DevSnsrVirt</ns0:CONTEXT-COMPONENT-REF>
+                                  <ns0:TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Estimd</ns0:TARGET-R-PORT-REF>
+                                </ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </ns0:INNER-PORT-IREF>
+                              <ns0:OUTER-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/Estimd</ns0:OUTER-PORT-REF>
+                            </ns0:DELEGATION-SW-CONNECTOR>
+                            <ns0:DELEGATION-SW-CONNECTOR>
+                              <ns0:SHORT-NAME>ConsoldToConsoldOfDevSnsrVirt</ns0:SHORT-NAME>
+                              <ns0:INNER-PORT-IREF>
+                                <ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DevSnsrVirt</ns0:CONTEXT-COMPONENT-REF>
+                                  <ns0:TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Consold</ns0:TARGET-P-PORT-REF>
+                                </ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                              </ns0:INNER-PORT-IREF>
+                              <ns0:OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/Consold</ns0:OUTER-PORT-REF>
+                            </ns0:DELEGATION-SW-CONNECTOR>
                             <ns0:ASSEMBLY-SW-CONNECTOR>
                               <ns0:SHORT-NAME>MeasdOfDevDrvrSnsrToMeasdOfDevSnsrVirt</ns0:SHORT-NAME>
                               <ns0:PROVIDER-IREF>
@@ -781,6 +826,17 @@
                               </ns0:REQUESTER-IREF>
                             </ns0:ASSEMBLY-SW-CONNECTOR>
                             <ns0:ASSEMBLY-SW-CONNECTOR>
+                              <ns0:SHORT-NAME>ElecBascFildOfDrvrSnsrElecToElecBascFildOfDevDrvrSnsr</ns0:SHORT-NAME>
+                              <ns0:PROVIDER-IREF>
+                                <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DrvrSnsrElec</ns0:CONTEXT-COMPONENT-REF>
+                                <ns0:TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DrvrSnsrElec/ElecBascFild</ns0:TARGET-P-PORT-REF>
+                              </ns0:PROVIDER-IREF>
+                              <ns0:REQUESTER-IREF>
+                                <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DevDrvrSnsr</ns0:CONTEXT-COMPONENT-REF>
+                                <ns0:TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr/ElecBascFild</ns0:TARGET-R-PORT-REF>
+                              </ns0:REQUESTER-IREF>
+                            </ns0:ASSEMBLY-SW-CONNECTOR>
+                            <ns0:ASSEMBLY-SW-CONNECTOR>
                               <ns0:SHORT-NAME>ElecRawOfDrvrSnsrElecToElecRawOfDevDrvrSnsr</ns0:SHORT-NAME>
                               <ns0:PROVIDER-IREF>
                                 <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DrvrSnsrElec</ns0:CONTEXT-COMPONENT-REF>
@@ -791,26 +847,6 @@
                                 <ns0:TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevDrvrSnsr/ElecRaw</ns0:TARGET-R-PORT-REF>
                               </ns0:REQUESTER-IREF>
                             </ns0:ASSEMBLY-SW-CONNECTOR>
-                            <ns0:DELEGATION-SW-CONNECTOR>
-                              <ns0:SHORT-NAME>EstimdToEstimdOfDevSnsrVirt</ns0:SHORT-NAME>
-                              <ns0:INNER-PORT-IREF>
-                                <ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
-                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DevSnsrVirt</ns0:CONTEXT-COMPONENT-REF>
-                                  <ns0:TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Estimd</ns0:TARGET-R-PORT-REF>
-                                </ns0:R-PORT-IN-COMPOSITION-INSTANCE-REF>
-                              </ns0:INNER-PORT-IREF>
-                              <ns0:OUTER-PORT-REF DEST="R-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/Estimd</ns0:OUTER-PORT-REF>
-                            </ns0:DELEGATION-SW-CONNECTOR>
-                            <ns0:DELEGATION-SW-CONNECTOR>
-                              <ns0:SHORT-NAME>ConsoldToConsoldOfDevSnsrVirt</ns0:SHORT-NAME>
-                              <ns0:INNER-PORT-IREF>
-                                <ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
-                                  <ns0:CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/DevSnsrVirt</ns0:CONTEXT-COMPONENT-REF>
-                                  <ns0:TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/DevSnsrVirt/Consold</ns0:TARGET-P-PORT-REF>
-                                </ns0:P-PORT-IN-COMPOSITION-INSTANCE-REF>
-                              </ns0:INNER-PORT-IREF>
-                              <ns0:OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/AUTOSAR/AISpecification/SwComponentTypes_Example/SwDesignPatterns/SnsrActrAbstraction/Snsr/Consold</ns0:OUTER-PORT-REF>
-                            </ns0:DELEGATION-SW-CONNECTOR>
                           </ns0:CONNECTORS>
                         </ns0:COMPOSITION-SW-COMPONENT-TYPE>
                       </ns0:ELEMENTS>

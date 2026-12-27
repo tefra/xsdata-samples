@@ -24,8 +24,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ModeSwitchPoint:
     """
-    A [ARTechTerm{ModeSwitchPoint}] is required by a
-    [ARMetaClass{RunnableEntity}] owned a Mode Manager.
+    A ModeSwitchPoint is required by a RunnableEntity owned a Mode Manager.
 
     Its semantics implies the ability to initiate a mode switch.
 

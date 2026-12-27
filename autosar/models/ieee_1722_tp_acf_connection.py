@@ -377,19 +377,23 @@ class Ieee1722TpAcfConnection:
 
     @dataclass(kw_only=True)
     class AcfTransportedBuss:
-        ieee_1722_tp_acf_can: list[Ieee1722TpAcfCan] = field(
+        ieee_1722_tp_acf_can_or_ieee_1722_tp_acf_lin: list[
+            Ieee1722TpAcfCan | Ieee1722TpAcfLin
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "IEEE-1722-TP-ACF-CAN",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ieee_1722_tp_acf_lin: list[Ieee1722TpAcfLin] = field(
-            default_factory=list,
-            metadata={
-                "name": "IEEE-1722-TP-ACF-LIN",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "IEEE-1722-TP-ACF-CAN",
+                        "type": Ieee1722TpAcfCan,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IEEE-1722-TP-ACF-LIN",
+                        "type": Ieee1722TpAcfLin,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

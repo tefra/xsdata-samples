@@ -83,6 +83,12 @@ class GlobalTimeDomain:
         Applicable for:
         DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
         Not Applicable for: FlexrayArTpChannel.pduPool
+    :ivar cloned_from_time_domains: Reference to a set of
+        GlobalTimeDomains from which the time information of the
+        reference source GlobalTimeDomain is cloned. This allows to
+        model the cloning source of global time information. This
+        property was modified due to atpVariation
+        (DirectedAssociationPattern).
     :ivar communication_cluster_refs: This represents the collection of
         CommunicationClusters that shall implement the GlobalTimeDomain
         in terms of communication of global time information.
@@ -264,6 +270,16 @@ class GlobalTimeDomain:
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },
+    )
+    cloned_from_time_domains: GlobalTimeDomain.ClonedFromTimeDomains | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "CLONED-FROM-TIME-DOMAINS",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
     )
     communication_cluster_refs: (
         GlobalTimeDomain.CommunicationClusterRefs | None
@@ -507,6 +523,19 @@ class GlobalTimeDomain:
         )
 
     @dataclass(kw_only=True)
+    class ClonedFromTimeDomains:
+        global_time_domain_ref_conditional: list[
+            GlobalTimeDomainRefConditional
+        ] = field(
+            default_factory=list,
+            metadata={
+                "name": "GLOBAL-TIME-DOMAIN-REF-CONDITIONAL",
+                "type": "Element",
+                "namespace": "http://autosar.org/schema/r4.0",
+            },
+        )
+
+    @dataclass(kw_only=True)
     class CommunicationClusterRefs:
         communication_cluster_ref: list[
             GlobalTimeDomain.CommunicationClusterRefs.CommunicationClusterRef
@@ -541,93 +570,99 @@ class GlobalTimeDomain:
 
     @dataclass(kw_only=True)
     class GlobalTimeDomainPropertys:
-        can_global_time_domain_props: list[CanGlobalTimeDomainProps] = field(
+        can_global_time_domain_props_or_eth_global_time_domain_props_or_fr_global_time_domain_props: list[
+            CanGlobalTimeDomainProps
+            | EthGlobalTimeDomainProps
+            | FrGlobalTimeDomainProps
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "CAN-GLOBAL-TIME-DOMAIN-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        eth_global_time_domain_props: list[EthGlobalTimeDomainProps] = field(
-            default_factory=list,
-            metadata={
-                "name": "ETH-GLOBAL-TIME-DOMAIN-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        fr_global_time_domain_props: list[FrGlobalTimeDomainProps] = field(
-            default_factory=list,
-            metadata={
-                "name": "FR-GLOBAL-TIME-DOMAIN-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CAN-GLOBAL-TIME-DOMAIN-PROPS",
+                        "type": CanGlobalTimeDomainProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ETH-GLOBAL-TIME-DOMAIN-PROPS",
+                        "type": EthGlobalTimeDomainProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FR-GLOBAL-TIME-DOMAIN-PROPS",
+                        "type": FrGlobalTimeDomainProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class GlobalTimeDomainProps:
-        can_global_time_domain_props: CanGlobalTimeDomainProps | None = field(
+        can_global_time_domain_props_or_eth_global_time_domain_props_or_fr_global_time_domain_props: (
+            CanGlobalTimeDomainProps
+            | EthGlobalTimeDomainProps
+            | FrGlobalTimeDomainProps
+            | None
+        ) = field(
             default=None,
             metadata={
-                "name": "CAN-GLOBAL-TIME-DOMAIN-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        eth_global_time_domain_props: EthGlobalTimeDomainProps | None = field(
-            default=None,
-            metadata={
-                "name": "ETH-GLOBAL-TIME-DOMAIN-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        fr_global_time_domain_props: FrGlobalTimeDomainProps | None = field(
-            default=None,
-            metadata={
-                "name": "FR-GLOBAL-TIME-DOMAIN-PROPS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CAN-GLOBAL-TIME-DOMAIN-PROPS",
+                        "type": CanGlobalTimeDomainProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ETH-GLOBAL-TIME-DOMAIN-PROPS",
+                        "type": EthGlobalTimeDomainProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FR-GLOBAL-TIME-DOMAIN-PROPS",
+                        "type": FrGlobalTimeDomainProps,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class GlobalTimeMasters:
-        global_time_can_master: list[GlobalTimeCanMaster] = field(
+        choice: list[
+            GlobalTimeCanMaster
+            | GlobalTimeEthMaster
+            | GlobalTimeFrMaster
+            | UserDefinedGlobalTimeMaster
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "GLOBAL-TIME-CAN-MASTER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "GLOBAL-TIME-CAN-MASTER",
+                        "type": GlobalTimeCanMaster,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "GLOBAL-TIME-ETH-MASTER",
+                        "type": GlobalTimeEthMaster,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "GLOBAL-TIME-FR-MASTER",
+                        "type": GlobalTimeFrMaster,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "USER-DEFINED-GLOBAL-TIME-MASTER",
+                        "type": UserDefinedGlobalTimeMaster,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
-        )
-        global_time_eth_master: list[GlobalTimeEthMaster] = field(
-            default_factory=list,
-            metadata={
-                "name": "GLOBAL-TIME-ETH-MASTER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        global_time_fr_master: list[GlobalTimeFrMaster] = field(
-            default_factory=list,
-            metadata={
-                "name": "GLOBAL-TIME-FR-MASTER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        user_defined_global_time_master: list[UserDefinedGlobalTimeMaster] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "USER-DEFINED-GLOBAL-TIME-MASTER",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
         )
 
     @dataclass(kw_only=True)
@@ -676,39 +711,39 @@ class GlobalTimeDomain:
 
     @dataclass(kw_only=True)
     class Master:
-        global_time_can_master: GlobalTimeCanMaster | None = field(
+        choice: (
+            GlobalTimeCanMaster
+            | GlobalTimeEthMaster
+            | GlobalTimeFrMaster
+            | UserDefinedGlobalTimeMaster
+            | None
+        ) = field(
             default=None,
             metadata={
-                "name": "GLOBAL-TIME-CAN-MASTER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "GLOBAL-TIME-CAN-MASTER",
+                        "type": GlobalTimeCanMaster,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "GLOBAL-TIME-ETH-MASTER",
+                        "type": GlobalTimeEthMaster,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "GLOBAL-TIME-FR-MASTER",
+                        "type": GlobalTimeFrMaster,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "USER-DEFINED-GLOBAL-TIME-MASTER",
+                        "type": UserDefinedGlobalTimeMaster,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
-        )
-        global_time_eth_master: GlobalTimeEthMaster | None = field(
-            default=None,
-            metadata={
-                "name": "GLOBAL-TIME-ETH-MASTER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        global_time_fr_master: GlobalTimeFrMaster | None = field(
-            default=None,
-            metadata={
-                "name": "GLOBAL-TIME-FR-MASTER",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        user_defined_global_time_master: UserDefinedGlobalTimeMaster | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "USER-DEFINED-GLOBAL-TIME-MASTER",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
         )
 
     @dataclass(kw_only=True)
@@ -735,39 +770,38 @@ class GlobalTimeDomain:
 
     @dataclass(kw_only=True)
     class Slaves:
-        global_time_can_slave: list[GlobalTimeCanSlave] = field(
+        choice: list[
+            GlobalTimeCanSlave
+            | GlobalTimeEthSlave
+            | GlobalTimeFrSlave
+            | UserDefinedGlobalTimeSlave
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "GLOBAL-TIME-CAN-SLAVE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "GLOBAL-TIME-CAN-SLAVE",
+                        "type": GlobalTimeCanSlave,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "GLOBAL-TIME-ETH-SLAVE",
+                        "type": GlobalTimeEthSlave,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "GLOBAL-TIME-FR-SLAVE",
+                        "type": GlobalTimeFrSlave,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "USER-DEFINED-GLOBAL-TIME-SLAVE",
+                        "type": UserDefinedGlobalTimeSlave,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
-        )
-        global_time_eth_slave: list[GlobalTimeEthSlave] = field(
-            default_factory=list,
-            metadata={
-                "name": "GLOBAL-TIME-ETH-SLAVE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        global_time_fr_slave: list[GlobalTimeFrSlave] = field(
-            default_factory=list,
-            metadata={
-                "name": "GLOBAL-TIME-FR-SLAVE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        user_defined_global_time_slave: list[UserDefinedGlobalTimeSlave] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "USER-DEFINED-GLOBAL-TIME-SLAVE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
         )
 
     @dataclass(kw_only=True)

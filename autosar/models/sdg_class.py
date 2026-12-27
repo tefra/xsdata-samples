@@ -254,58 +254,49 @@ class SdgClass:
 
     @dataclass(kw_only=True)
     class Attributes:
-        sdg_aggregation_with_variation: list[SdgAggregationWithVariation] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "SDG-AGGREGATION-WITH-VARIATION",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        sdg_foreign_reference: list[SdgForeignReference] = field(
-            default_factory=list,
-            metadata={
-                "name": "SDG-FOREIGN-REFERENCE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        sdg_foreign_reference_with_variation: list[
-            SdgForeignReferenceWithVariation
+        choice: list[
+            SdgAggregationWithVariation
+            | SdgForeignReference
+            | SdgForeignReferenceWithVariation
+            | SdgPrimitiveAttribute
+            | SdgPrimitiveAttributeWithVariation
+            | SdgReference
         ] = field(
             default_factory=list,
             metadata={
-                "name": "SDG-FOREIGN-REFERENCE-WITH-VARIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        sdg_primitive_attribute: list[SdgPrimitiveAttribute] = field(
-            default_factory=list,
-            metadata={
-                "name": "SDG-PRIMITIVE-ATTRIBUTE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        sdg_primitive_attribute_with_variation: list[
-            SdgPrimitiveAttributeWithVariation
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SDG-PRIMITIVE-ATTRIBUTE-WITH-VARIATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        sdg_reference: list[SdgReference] = field(
-            default_factory=list,
-            metadata={
-                "name": "SDG-REFERENCE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "SDG-AGGREGATION-WITH-VARIATION",
+                        "type": SdgAggregationWithVariation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SDG-FOREIGN-REFERENCE",
+                        "type": SdgForeignReference,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SDG-FOREIGN-REFERENCE-WITH-VARIATION",
+                        "type": SdgForeignReferenceWithVariation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SDG-PRIMITIVE-ATTRIBUTE",
+                        "type": SdgPrimitiveAttribute,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SDG-PRIMITIVE-ATTRIBUTE-WITH-VARIATION",
+                        "type": SdgPrimitiveAttributeWithVariation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SDG-REFERENCE",
+                        "type": SdgReference,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

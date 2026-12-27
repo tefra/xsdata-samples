@@ -110,12 +110,14 @@ class DiagnosticCommonPropsConditional:
     :ivar occurrence_counter_processing: This attribute defines the
         consideration of the fault confirmation process for the
         occurrence counter.
-    :ivar reset_confirmed_bit_on_overflow: This attribute defines,
+    :ivar reset_confirmed_bit_on_overflow: This attribute defines
         whether the confirmed bit is reset or not while an event memory
-        entry will be displaced.
-    :ivar reset_pending_bit_on_overflow: This attribute defines, whether
+        entry will be displaced or could not acquire an entry in the
+        event memory.
+    :ivar reset_pending_bit_on_overflow: This attribute defines whether
         the pending bit is reset or not while an event memory entry will
-        be displaced. In order to be compliant to ISO 14229-1 [1], this
+        be displaced or could not acquire an entry in the event memory.
+        In order to be compliant to ISO 14229-1 ISO-14229-1, this
         parameter needs to be set to "false".
     :ivar response_on_all_request_sids: If set to FALSE the DCM will not
         respond to diagnostic request that contains a service ID which
@@ -433,34 +435,31 @@ class DiagnosticCommonPropsConditional:
 
     @dataclass(kw_only=True)
     class DiagnosticAddresses:
-        software_cluster_doip_diagnostic_address: list[
+        software_cluster_doip_diagnostic_address_or_software_cluster_sovd_address_or_software_cluster_uds_diagnostic_address: list[
             SoftwareClusterDoipDiagnosticAddress
+            | SoftwareClusterSovdAddress
+            | SoftwareClusterUdsDiagnosticAddress
         ] = field(
             default_factory=list,
             metadata={
-                "name": "SOFTWARE-CLUSTER-DOIP-DIAGNOSTIC-ADDRESS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        software_cluster_sovd_address: list[SoftwareClusterSovdAddress] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "SOFTWARE-CLUSTER-SOVD-ADDRESS",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        software_cluster_uds_diagnostic_address: list[
-            SoftwareClusterUdsDiagnosticAddress
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SOFTWARE-CLUSTER-UDS-DIAGNOSTIC-ADDRESS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "SOFTWARE-CLUSTER-DOIP-DIAGNOSTIC-ADDRESS",
+                        "type": SoftwareClusterDoipDiagnosticAddress,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SOFTWARE-CLUSTER-SOVD-ADDRESS",
+                        "type": SoftwareClusterSovdAddress,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SOFTWARE-CLUSTER-UDS-DIAGNOSTIC-ADDRESS",
+                        "type": SoftwareClusterUdsDiagnosticAddress,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

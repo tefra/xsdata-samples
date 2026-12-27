@@ -831,133 +831,113 @@ class BswInternalBehavior:
 
     @dataclass(kw_only=True)
     class Entitys:
-        bsw_called_entity: list[BswCalledEntity] = field(
+        bsw_called_entity_or_bsw_interrupt_entity_or_bsw_schedulable_entity: list[
+            BswCalledEntity | BswInterruptEntity | BswSchedulableEntity
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "BSW-CALLED-ENTITY",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_interrupt_entity: list[BswInterruptEntity] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-INTERRUPT-ENTITY",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_schedulable_entity: list[BswSchedulableEntity] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-SCHEDULABLE-ENTITY",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BSW-CALLED-ENTITY",
+                        "type": BswCalledEntity,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-INTERRUPT-ENTITY",
+                        "type": BswInterruptEntity,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-SCHEDULABLE-ENTITY",
+                        "type": BswSchedulableEntity,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class Events:
-        bsw_asynchronous_server_call_returns_event: list[
+        choice: list[
             BswAsynchronousServerCallReturnsEvent
+            | BswBackgroundEvent
+            | BswDataReceivedEvent
+            | BswExternalTriggerOccurredEvent
+            | BswInternalTriggerOccurredEvent
+            | BswInterruptEvent
+            | BswModeManagerErrorEvent
+            | BswModeSwitchEvent
+            | BswModeSwitchedAckEvent
+            | BswOperationInvokedEvent
+            | BswOsTaskExecutionEvent
+            | BswTimingEvent
         ] = field(
             default_factory=list,
             metadata={
-                "name": "BSW-ASYNCHRONOUS-SERVER-CALL-RETURNS-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_background_event: list[BswBackgroundEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-BACKGROUND-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_data_received_event: list[BswDataReceivedEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-DATA-RECEIVED-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_external_trigger_occurred_event: list[
-            BswExternalTriggerOccurredEvent
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-EXTERNAL-TRIGGER-OCCURRED-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_internal_trigger_occurred_event: list[
-            BswInternalTriggerOccurredEvent
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-INTERNAL-TRIGGER-OCCURRED-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_interrupt_event: list[BswInterruptEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-INTERRUPT-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_mode_manager_error_event: list[BswModeManagerErrorEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-MODE-MANAGER-ERROR-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_mode_switch_event: list[BswModeSwitchEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-MODE-SWITCH-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_mode_switched_ack_event: list[BswModeSwitchedAckEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-MODE-SWITCHED-ACK-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_operation_invoked_event: list[BswOperationInvokedEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-OPERATION-INVOKED-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_os_task_execution_event: list[BswOsTaskExecutionEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-OS-TASK-EXECUTION-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        bsw_timing_event: list[BswTimingEvent] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-TIMING-EVENT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BSW-ASYNCHRONOUS-SERVER-CALL-RETURNS-EVENT",
+                        "type": BswAsynchronousServerCallReturnsEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-BACKGROUND-EVENT",
+                        "type": BswBackgroundEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-DATA-RECEIVED-EVENT",
+                        "type": BswDataReceivedEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-EXTERNAL-TRIGGER-OCCURRED-EVENT",
+                        "type": BswExternalTriggerOccurredEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-INTERNAL-TRIGGER-OCCURRED-EVENT",
+                        "type": BswInternalTriggerOccurredEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-INTERRUPT-EVENT",
+                        "type": BswInterruptEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-MODE-MANAGER-ERROR-EVENT",
+                        "type": BswModeManagerErrorEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-MODE-SWITCH-EVENT",
+                        "type": BswModeSwitchEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-MODE-SWITCHED-ACK-EVENT",
+                        "type": BswModeSwitchedAckEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-OPERATION-INVOKED-EVENT",
+                        "type": BswOperationInvokedEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-OS-TASK-EXECUTION-EVENT",
+                        "type": BswOsTaskExecutionEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BSW-TIMING-EVENT",
+                        "type": BswTimingEvent,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

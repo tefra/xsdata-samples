@@ -29,20 +29,16 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class ExecutionTimeConstraint:
     """
-    Constrains the execution time of the referenced
-    [ARMetaClassRole{executable}{ExecutionTimeConstraint}] in
-    [ARMetaClassRole{component}{ExecutionTimeConstraint}] between a
-    [ARMetaClassRole{minimum}{ExecutionTimeConstraint}] and
-    [ARMetaClassRole{maximum}{ExecutionTimeConstraint}] interval.
+    Constrains the execution time of the referenced executable in component
+    between a minimum and maximum interval.
 
-    The time to execute the
-    [ARMetaClassRole{executable}{ExecutionTimeConstraint}] including
-    interruptions by other entities and including external calls is
-    commonly called "response time". The TimingExtensions provide the
-    concept of event chains and latency constraints for that purpose. An
-    event chain from the start of the entity to the termination of the
-    entity with according latency constraint represents a response time
-    constraint for that executable entity.
+    The time to execute the executable including interruptions by other
+    entities and including external calls is commonly called "response
+    time". The TimingExtensions provide the concept of event chains and
+    latency constraints for that purpose. An event chain from the start of
+    the entity to the termination of the entity with according latency
+    constraint represents a response time constraint for that executable
+    entity.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended

@@ -8,6 +8,7 @@ from .admin_data import (
     DocumentationBlock,
     VariationPoint,
 )
+from .boolean import Boolean
 from .category_string import CategoryString
 from .crypto_service_primitive_subtypes_enum import (
     CryptoServicePrimitiveSubtypesEnum,
@@ -67,7 +68,8 @@ class SecOcSecureComProps:
         information failed for a given message. If zero is set then only
         one authentication attempt is done.
     :ivar authentication_ref: This reference defines the authentication
-        algorithm used for MAC generation and verification.
+        or authenticated encryption algorithm used for MAC generation
+        and verification or AEAD encryption and decryption.
     :ivar authentication_verify_attempts: This attribute defines the
         additional number of authentication attempts that are to be
         carried out when the generation of the authentication
@@ -80,6 +82,10 @@ class SecOcSecureComProps:
         the secured message.
     :ivar job_requirements: Collection of cryptographic job
         requirements.
+    :ivar use_authenticated_encryption: A Boolean value that indicates
+        if the payload shall be handled as confidential. If it set to
+        TRUE, Authenticated Encryption with Associated Data (AEAD) shall
+        be applied.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -237,6 +243,14 @@ class SecOcSecureComProps:
         default=None,
         metadata={
             "name": "JOB-REQUIREMENTS",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    use_authenticated_encryption: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "USE-AUTHENTICATED-ENCRYPTION",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

@@ -315,24 +315,24 @@ class ClientServerToSignalGroupMapping:
 
     @dataclass(kw_only=True)
     class CompositeTypeMappings:
-        client_server_array_type_mapping: list[
-            ClientServerArrayTypeMapping
+        client_server_array_type_mapping_or_client_server_record_type_mapping: list[
+            ClientServerArrayTypeMapping | ClientServerRecordTypeMapping
         ] = field(
             default_factory=list,
             metadata={
-                "name": "CLIENT-SERVER-ARRAY-TYPE-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        client_server_record_type_mapping: list[
-            ClientServerRecordTypeMapping
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "CLIENT-SERVER-RECORD-TYPE-MAPPING",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "CLIENT-SERVER-ARRAY-TYPE-MAPPING",
+                        "type": ClientServerArrayTypeMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CLIENT-SERVER-RECORD-TYPE-MAPPING",
+                        "type": ClientServerRecordTypeMapping,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

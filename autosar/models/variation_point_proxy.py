@@ -322,139 +322,97 @@ class VariationPointProxy:
 
     @dataclass(kw_only=True)
     class ValueAccess:
-        boolean_value_variation_point: BooleanValueVariationPoint | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "BOOLEAN-VALUE-VARIATION-POINT",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        diagnostic_debounce_behavior_enum_value_variation_point: (
-            DiagnosticDebounceBehaviorEnumValueVariationPoint | None
+        choice: (
+            BooleanValueVariationPoint
+            | DiagnosticDebounceBehaviorEnumValueVariationPoint
+            | DiagnosticIndicatorTypeEnumValueVariationPoint
+            | DiagnosticTestResultUpdateEnumValueVariationPoint
+            | DiagnosticUdsSeverityEnumValueVariationPoint
+            | DiagnosticWwhObdDtcClassEnumValueVariationPoint
+            | FloatValueVariationPoint
+            | IntegerValueVariationPoint
+            | Limit
+            | NameTokenValueVariationPoint
+            | NumericalValueVariationPoint
+            | PositiveIntegerValueVariationPoint
+            | TimeValueValueVariationPoint
+            | UnlimitedIntegerValueVariationPoint
+            | None
         ) = field(
             default=None,
             metadata={
-                "name": "DIAGNOSTIC-DEBOUNCE-BEHAVIOR-ENUM-VALUE-VARIATION-POINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_indicator_type_enum_value_variation_point: (
-            DiagnosticIndicatorTypeEnumValueVariationPoint | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "DIAGNOSTIC-INDICATOR-TYPE-ENUM-VALUE-VARIATION-POINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_test_result_update_enum_value_variation_point: (
-            DiagnosticTestResultUpdateEnumValueVariationPoint | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "DIAGNOSTIC-TEST-RESULT-UPDATE-ENUM-VALUE-VARIATION-POINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_uds_severity_enum_value_variation_point: (
-            DiagnosticUdsSeverityEnumValueVariationPoint | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "DIAGNOSTIC-UDS-SEVERITY-ENUM-VALUE-VARIATION-POINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_wwh_obd_dtc_class_enum_value_variation_point: (
-            DiagnosticWwhObdDtcClassEnumValueVariationPoint | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "DIAGNOSTIC-WWH-OBD-DTC-CLASS-ENUM-VALUE-VARIATION-POINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        float_value_variation_point: FloatValueVariationPoint | None = field(
-            default=None,
-            metadata={
-                "name": "FLOAT-VALUE-VARIATION-POINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        integer_value_variation_point: IntegerValueVariationPoint | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "INTEGER-VALUE-VARIATION-POINT",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        limit: Limit | None = field(
-            default=None,
-            metadata={
-                "name": "LIMIT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        name_token_value_variation_point: (
-            NameTokenValueVariationPoint | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "NAME-TOKEN-VALUE-VARIATION-POINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        numerical_value_variation_point: (
-            NumericalValueVariationPoint | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "NUMERICAL-VALUE-VARIATION-POINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        positive_integer_value_variation_point: (
-            PositiveIntegerValueVariationPoint | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "POSITIVE-INTEGER-VALUE-VARIATION-POINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        time_value_value_variation_point: (
-            TimeValueValueVariationPoint | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "TIME-VALUE-VALUE-VARIATION-POINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        unlimited_integer_value_variation_point: (
-            UnlimitedIntegerValueVariationPoint | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "UNLIMITED-INTEGER-VALUE-VARIATION-POINT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BOOLEAN-VALUE-VARIATION-POINT",
+                        "type": BooleanValueVariationPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-DEBOUNCE-BEHAVIOR-ENUM-VALUE-VARIATION-POINT",
+                        "type": DiagnosticDebounceBehaviorEnumValueVariationPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-INDICATOR-TYPE-ENUM-VALUE-VARIATION-POINT",
+                        "type": DiagnosticIndicatorTypeEnumValueVariationPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-TEST-RESULT-UPDATE-ENUM-VALUE-VARIATION-POINT",
+                        "type": DiagnosticTestResultUpdateEnumValueVariationPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-UDS-SEVERITY-ENUM-VALUE-VARIATION-POINT",
+                        "type": DiagnosticUdsSeverityEnumValueVariationPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-WWH-OBD-DTC-CLASS-ENUM-VALUE-VARIATION-POINT",
+                        "type": DiagnosticWwhObdDtcClassEnumValueVariationPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FLOAT-VALUE-VARIATION-POINT",
+                        "type": FloatValueVariationPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "INTEGER-VALUE-VARIATION-POINT",
+                        "type": IntegerValueVariationPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "LIMIT",
+                        "type": Limit,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "NAME-TOKEN-VALUE-VARIATION-POINT",
+                        "type": NameTokenValueVariationPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "NUMERICAL-VALUE-VARIATION-POINT",
+                        "type": NumericalValueVariationPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "POSITIVE-INTEGER-VALUE-VARIATION-POINT",
+                        "type": PositiveIntegerValueVariationPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TIME-VALUE-VALUE-VARIATION-POINT",
+                        "type": TimeValueValueVariationPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "UNLIMITED-INTEGER-VALUE-VARIATION-POINT",
+                        "type": UnlimitedIntegerValueVariationPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

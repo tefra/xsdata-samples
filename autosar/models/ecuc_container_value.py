@@ -268,49 +268,54 @@ class EcucContainerValue:
 
     @dataclass(kw_only=True)
     class ParameterValues:
-        ecuc_add_info_param_value: list[EcucAddInfoParamValue] = field(
+        ecuc_add_info_param_value_or_ecuc_numerical_param_value_or_ecuc_textual_param_value: list[
+            EcucAddInfoParamValue
+            | EcucNumericalParamValue
+            | EcucTextualParamValue
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "ECUC-ADD-INFO-PARAM-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_numerical_param_value: list[EcucNumericalParamValue] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-NUMERICAL-PARAM-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecuc_textual_param_value: list[EcucTextualParamValue] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECUC-TEXTUAL-PARAM-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ECUC-ADD-INFO-PARAM-VALUE",
+                        "type": EcucAddInfoParamValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-NUMERICAL-PARAM-VALUE",
+                        "type": EcucNumericalParamValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-TEXTUAL-PARAM-VALUE",
+                        "type": EcucTextualParamValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
     @dataclass(kw_only=True)
     class ReferenceValues:
-        ecuc_instance_reference_value: list[EcucInstanceReferenceValue] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "ECUC-INSTANCE-REFERENCE-VALUE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        ecuc_reference_value: list[EcucReferenceValue] = field(
+        ecuc_instance_reference_value_or_ecuc_reference_value: list[
+            EcucInstanceReferenceValue | EcucReferenceValue
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "ECUC-REFERENCE-VALUE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ECUC-INSTANCE-REFERENCE-VALUE",
+                        "type": EcucInstanceReferenceValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECUC-REFERENCE-VALUE",
+                        "type": EcucReferenceValue,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

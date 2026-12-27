@@ -8,6 +8,7 @@ from .admin_data import (
     DocumentationBlock,
     VariationPoint,
 )
+from .boolean import Boolean
 from .category_string import CategoryString
 from .crypto_certificate_group_subtypes_enum import (
     CryptoCertificateGroupSubtypesEnum,
@@ -69,6 +70,9 @@ class CryptoCertificateGroupToPortPrototypeMapping:
     :ivar process_ref: This reference represents the process required as
         context for the mapping.This reference represents the process
         required as context for the mapping.
+    :ivar write_access: This attribute defines whether the application
+        has write-access to the CryptoCertificateGroup (true) or only
+        read-access (false).
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -200,6 +204,14 @@ class CryptoCertificateGroupToPortPrototypeMapping:
         default=None,
         metadata={
             "name": "PROCESS-REF",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    write_access: Boolean | None = field(
+        default=None,
+        metadata={
+            "name": "WRITE-ACCESS",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

@@ -376,51 +376,43 @@ class ApplicationEndpoint:
 
     @dataclass(kw_only=True)
     class TpConfiguration:
-        generic_tp: GenericTp | None = field(
+        choice: (
+            GenericTp | HttpTp | Ieee1722Tp | RtpTp | TcpTp | UdpTp | None
+        ) = field(
             default=None,
             metadata={
-                "name": "GENERIC-TP",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        http_tp: HttpTp | None = field(
-            default=None,
-            metadata={
-                "name": "HTTP-TP",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ieee_1722_tp: Ieee1722Tp | None = field(
-            default=None,
-            metadata={
-                "name": "IEEE-1722-TP",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        rtp_tp: RtpTp | None = field(
-            default=None,
-            metadata={
-                "name": "RTP-TP",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        tcp_tp: TcpTp | None = field(
-            default=None,
-            metadata={
-                "name": "TCP-TP",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        udp_tp: UdpTp | None = field(
-            default=None,
-            metadata={
-                "name": "UDP-TP",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "GENERIC-TP",
+                        "type": GenericTp,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "HTTP-TP",
+                        "type": HttpTp,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IEEE-1722-TP",
+                        "type": Ieee1722Tp,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "RTP-TP",
+                        "type": RtpTp,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "TCP-TP",
+                        "type": TcpTp,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "UDP-TP",
+                        "type": UdpTp,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

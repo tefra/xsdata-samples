@@ -47,11 +47,11 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class RunnableEntity:
     """
-    A [ARTechTerm{RunnableEntity}] represents the smallest code-fragment
-    that is provided by an [ARMetaClass{AtomicSwComponentType}] and are
-    executed under control of the RTE. [ARTechTerm{RunnableEntity}]s are
-    for instance set up to respond to data reception or operation
-    invocation on a server.
+    A RunnableEntity represents the smallest code-fragment that is provided
+    by an AtomicSwComponentType and are executed under control of the RTE.
+
+    RunnableEntitys are for instance set up to respond to data reception or
+    operation invocation on a server.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -78,13 +78,12 @@ class RunnableEntity:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar activation_reasons: If the [ARMetaClass{ExecutableEntity}]
-        provides at least one [ARTechTerm{activationReason}] element the
-        RTE resp. BSW Scheduler shall provide means to read the
-        activation vector of this executable entity execution. If no
-        [ARTechTerm{activationReason}] element is provided the feature
-        of being able to determine the activating RTEEvent is disabled
-        for this [ARMetaClass{ExecutableEntity}].
+    :ivar activation_reasons: If the ExecutableEntity provides at least
+        one activationReason element the RTE resp. BSW Scheduler shall
+        provide means to read the activation vector of this executable
+        entity execution. If no activationReason element is provided the
+        feature of being able to determine the activating RTEEvent is
+        disabled for this ExecutableEntity.
     :ivar can_enters: This means that the executable entity can
         enter/leave the referenced exclusive area through explicit API
         calls. This property was modified due to atpVariation
@@ -113,7 +112,7 @@ class RunnableEntity:
         specified that several code entities (even of different modules
         or components)  shall be located in the same memory without
         already specifying the memory section itself.
-    :ivar arguments: This represents the formal definition of a an
+    :ivar arguments: This represents the formal definition of an
         argument to a RunnableEntity.
     :ivar asynchronous_server_call_result_points: The server call result
         point admits a runnable to fetch the result of an asynchronous
@@ -123,12 +122,11 @@ class RunnableEntity:
         server PortPrototypes and the variant existence of server call
         result points in the implementation.
     :ivar can_be_invoked_concurrently: If the value of this attribute is
-        set to "true" the enclosing [ARTechTerm{RunnableEntity}] can be
-        invoked concurrently (even for one instance of the corresponding
-        [ARMetaClass{AtomicSwComponentType}]). This implies that it is
-        the responsibility of the implementation of the
-        [ARTechTerm{RunnableEntity}] to take care of this form of
-        concurrency.
+        set to "true" the enclosing RunnableEntity can be invoked
+        concurrently (even for one instance of the corresponding
+        AtomicSwComponentType). This implies that it is the
+        responsibility of the implementation of the RunnableEntity to
+        take care of this form of concurrency.
     :ivar data_read_accesss: RunnableEntity has implicit read access to
         dataElement of a sender-receiver PortPrototype or nv data of a
         nv data PortPrototype. The aggregation of dataReadAccess is
@@ -204,12 +202,10 @@ class RunnableEntity:
         with the purpose to support the conditional existence of client
         server PortPrototypes or the variant existence of server call
         points in the implementation.
-    :ivar symbol: The symbol describing this
-        [ARTechTerm{RunnableEntity}]'s entry point. This is considered
-        the API of the [ARTechTerm{RunnableEntity}] and is required
-        during the RTE contract phase.
-    :ivar wait_points: The [ARMetaClass{WaitPoint}] associated with the
-        [ARTechTerm{RunnableEntity}].
+    :ivar symbol: The symbol describing this RunnableEntity's entry
+        point. This is considered the API of the RunnableEntity and is
+        required during the RTE contract phase.
+    :ivar wait_points: The WaitPoint associated with the RunnableEntity.
     :ivar written_local_variables: The presence of a
         writtenLocalVariable implies that a RunnableEntity needs write
         access to a VariableDataPrototype in the role of
@@ -865,25 +861,25 @@ class RunnableEntity:
 
     @dataclass(kw_only=True)
     class ServerCallPoints:
-        asynchronous_server_call_point: list[AsynchronousServerCallPoint] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "ASYNCHRONOUS-SERVER-CALL-POINT",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        synchronous_server_call_point: list[SynchronousServerCallPoint] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "SYNCHRONOUS-SERVER-CALL-POINT",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
+        asynchronous_server_call_point_or_synchronous_server_call_point: list[
+            AsynchronousServerCallPoint | SynchronousServerCallPoint
+        ] = field(
+            default_factory=list,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ASYNCHRONOUS-SERVER-CALL-POINT",
+                        "type": AsynchronousServerCallPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SYNCHRONOUS-SERVER-CALL-POINT",
+                        "type": SynchronousServerCallPoint,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
+            },
         )
 
     @dataclass(kw_only=True)

@@ -74,16 +74,14 @@ class SenderReceiverInterface:
         is marked as obsolete. Use the xml attribute namePattern instead
         as it applies to Identifier and CIdentifier (shortName, symbol
         etc.)
-    :ivar is_service: This flag is set if the
-        [ARTechTerm{PortInterface}] is to be used for communication
-        between an * [ARMetaClass{ApplicationSwComponentType}] or *
-        [ARMetaClass{ServiceProxySwComponentType}] or *
-        [ARMetaClass{SensorActuatorSwComponentType}] or *
-        [ARMetaClass{ComplexDeviceDriverSwComponentType}] *
-        [ARMetaClass{ServiceSwComponentType}] *
-        [ARMetaClass{EcuAbstractionSwComponentType}] and a
-        [ARMetaClass{ServiceSwComponentType}] (namely an AUTOSAR
-        Service) located on the same ECU. Otherwise the flag is not set.
+    :ivar is_service: This flag is set if the PortInterface is to be
+        used for communication between an * ApplicationSwComponentType
+        or * ServiceProxySwComponentType or *
+        SensorActuatorSwComponentType or *
+        ComplexDeviceDriverSwComponentType * ServiceSwComponentType *
+        EcuAbstractionSwComponentType and a ServiceSwComponentType
+        (namely an AUTOSAR Service) located on the same ECU. Otherwise
+        the flag is not set.
     :ivar namespaces: This represents the SymbolProps used for the
         definition of a hierarchical namespace applicable for the
         generation of code artifacts out of the definition of a
@@ -91,14 +89,14 @@ class SenderReceiverInterface:
     :ivar service_kind: This attribute provides further details about
         the nature of the applied service.
     :ivar data_elements: The data elements of this
-        [ARTechTerm{SenderReceiverInterface}]. This aggregation contains
-        a variation point although it is not variant. Therefore, this
-        variation point shall not exist in models. See constr_2638.
+        SenderReceiverInterface. This aggregation contains a variation
+        point although it is not variant. Therefore, this variation
+        point shall not exist in models. See constr_2638.
     :ivar invalidation_policys: InvalidationPolicy for a particular
         dataElement
     :ivar meta_data_item_sets: This aggregation defines fixed sets of
-        meta-data items associated with [ARTechTerm{dataElement}]s of
-        the enclosing[ARTechTerm{ SenderReceiverInterface}]
+        meta-data items associated with dataElements of the enclosing
+        SenderReceiverInterface
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -319,30 +317,31 @@ class SenderReceiverInterface:
 
     @dataclass(kw_only=True)
     class BlueprintPolicys:
-        blueprint_policy_list: list[BlueprintPolicyList] = field(
+        blueprint_policy_list_or_blueprint_policy_not_modifiable_or_blueprint_policy_single: list[
+            BlueprintPolicyList
+            | BlueprintPolicyNotModifiable
+            | BlueprintPolicySingle
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "BLUEPRINT-POLICY-LIST",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        blueprint_policy_not_modifiable: list[BlueprintPolicyNotModifiable] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        blueprint_policy_single: list[BlueprintPolicySingle] = field(
-            default_factory=list,
-            metadata={
-                "name": "BLUEPRINT-POLICY-SINGLE",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BLUEPRINT-POLICY-LIST",
+                        "type": BlueprintPolicyList,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-NOT-MODIFIABLE",
+                        "type": BlueprintPolicyNotModifiable,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "BLUEPRINT-POLICY-SINGLE",
+                        "type": BlueprintPolicySingle,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 

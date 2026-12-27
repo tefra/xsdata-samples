@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from .identifier import Identifier
 from .persistency_access_enum import PersistencyAccessEnum
 
 __NAMESPACE__ = "http://autosar.org/schema/r4.0"
@@ -16,6 +17,8 @@ class PersistencyFileRequiredComSpec:
 
     :ivar access_mode: This attribute controls how persistent data can
         be accessed.
+    :ivar short_label: The shortLabel does not carry a semantics and is
+        only needed to support the merging of partial models.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -35,6 +38,14 @@ class PersistencyFileRequiredComSpec:
         default=None,
         metadata={
             "name": "ACCESS-MODE",
+            "type": "Element",
+            "namespace": "http://autosar.org/schema/r4.0",
+        },
+    )
+    short_label: Identifier | None = field(
+        default=None,
+        metadata={
+            "name": "SHORT-LABEL",
             "type": "Element",
             "namespace": "http://autosar.org/schema/r4.0",
         },

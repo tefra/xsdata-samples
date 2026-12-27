@@ -21,14 +21,11 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class AutosarVariableInstance:
     """
-    This class represents a reference to a variable instance within
-    AUTOSAR.
+    Represents a reference to a variable instance.
 
-    This way it is possible to reference a variable instance in the
-    occurrence expression formula. The variable instance can target to one
-    of the following variables: * a variable provided via a PortPrototype
-    as whole * an element inside of a composite variable provided via a
-    PortPrototype.
+    The target of the variable instance can be either: * a variable
+    provided via a PortPrototype * an element inside of a composite
+    variable (e.g. struct) provided via a PortPrototype.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended

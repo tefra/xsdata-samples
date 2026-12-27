@@ -63,15 +63,14 @@ class DataWriteCompletedEvent:
         ExecutableEntityActivationReason.
     :ivar disabled_mode_irefs: Reference to the Modes that disable the
         Event.
-    :ivar start_on_event_ref: The referenced
-        [ARMetaClass{RunnableEntity}] starts when the corresponding
-        [ARMetaClass{RTEEvent}] is raised.
+    :ivar start_on_event_ref: The referenced RunnableEntity starts when
+        the corresponding RTEEvent is raised.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         SwcInternalBehavior.event
-    :ivar event_source_ref: The referenced [ARMetaClass{VariableAccess}]
-        raises this [ARTechTerm{DataWriteCompletedEvent}] when the
-        implicit write access was successful or an error occurred.
+    :ivar event_source_ref: The referenced VariableAccess raises this
+        DataWriteCompletedEvent when the implicit write access was
+        successful or an error occurred.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

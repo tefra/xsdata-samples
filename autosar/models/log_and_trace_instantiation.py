@@ -53,7 +53,7 @@ class LogAndTraceInstantiation:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar dlt_ecu_ref: Reference to the Ecu representation in the Log
-        And Trace Extract.
+        And Trace configuration.
     :ivar log_sink_refs: Reference to output sinks for log or trace
         messages that are produced on the Machine.
     :ivar session_id_support: This attribute defines whether the

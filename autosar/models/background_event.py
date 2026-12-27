@@ -26,8 +26,8 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class BackgroundEvent:
     """
-    This event is used to start [ARMetaClass{RunnableEntity}]s that are
-    supposed to be executed in the background.
+    This event is used to start RunnableEntitys that are supposed to be
+    executed in the background.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -62,9 +62,8 @@ class BackgroundEvent:
         ExecutableEntityActivationReason.
     :ivar disabled_mode_irefs: Reference to the Modes that disable the
         Event.
-    :ivar start_on_event_ref: The referenced
-        [ARMetaClass{RunnableEntity}] starts when the corresponding
-        [ARMetaClass{RTEEvent}] is raised.
+    :ivar start_on_event_ref: The referenced RunnableEntity starts when
+        the corresponding RTEEvent is raised.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         SwcInternalBehavior.event

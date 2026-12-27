@@ -10,7 +10,7 @@ class DoIpEidRetrievalEnumSimple(StrEnum):
     :cvar EID_USE_API: API DiagnosticDoIPEntityIdentification is used to
         retrieve eid
     :cvar EID_USE_CONFIG_VALUE: eid is configured manually by
-        DoIpInstantiation.eid
+        DoIpFunctionalClusterDesign.eid.
     :cvar EID_USE_MAC: MAC of the network interface is used as eid
     """
 

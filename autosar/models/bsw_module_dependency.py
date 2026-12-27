@@ -400,573 +400,402 @@ class BswModuleDependency:
 
     @dataclass(kw_only=True)
     class ServiceItems:
-        bsw_mgr_needs: list[BswMgrNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "BSW-MGR-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        charge_manager_needs: list[ChargeManagerNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "CHARGE-MANAGER-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        com_mgr_user_needs: list[ComMgrUserNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "COM-MGR-USER-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        crypto_certificate_key_slot_needs: list[
-            CryptoCertificateKeySlotNeeds
+        choice: list[
+            BswMgrNeeds
+            | ChargeManagerNeeds
+            | ComMgrUserNeeds
+            | CryptoCertificateKeySlotNeeds
+            | CryptoKeyManagementNeeds
+            | CryptoServiceJobNeeds
+            | CryptoServiceNeeds
+            | DiagnosticClearConditionNeeds
+            | DiagnosticCommunicationManagerNeeds
+            | DiagnosticComponentNeeds
+            | DiagnosticControlNeeds
+            | DiagnosticEnableConditionNeeds
+            | DiagnosticEventInfoNeeds
+            | DiagnosticEventManagerNeeds
+            | DiagnosticEventNeeds
+            | DiagnosticExtendedDataRecordNeeds
+            | DiagnosticGenericUdsNeeds
+            | DiagnosticIndicatorNeeds
+            | DiagnosticIoControlNeeds
+            | DiagnosticOperationCycleNeeds
+            | DiagnosticRequestFileTransferNeeds
+            | DiagnosticResponseOnEventNeeds
+            | DiagnosticRoutineNeeds
+            | DiagnosticStorageConditionNeeds
+            | DiagnosticUploadDownloadNeeds
+            | DiagnosticValueNeeds
+            | DiagnosticsCommunicationSecurityNeeds
+            | DltUserNeeds
+            | DoIpActivationLineNeeds
+            | DoIpGidNeeds
+            | DoIpGidSynchronizationNeeds
+            | DoIpPowerModeStatusNeeds
+            | DoIpRoutingActivationAuthenticationNeeds
+            | DoIpRoutingActivationConfirmationNeeds
+            | DtcStatusChangeNotificationNeeds
+            | EcuStateMgrUserNeeds
+            | ErrorTracerNeeds
+            | FunctionInhibitionAvailabilityNeeds
+            | FunctionInhibitionNeeds
+            | FurtherActionByteNeeds
+            | GeneralPurposeTimerServiceNeeds
+            | GlobalSupervisionNeeds
+            | HardwareTestNeeds
+            | IdsMgrCustomTimestampNeeds
+            | IdsMgrNeeds
+            | IndicatorStatusNeeds
+            | J1939DcmDm19Support
+            | J1939RmIncomingRequestServiceNeeds
+            | J1939RmOutgoingRequestServiceNeeds
+            | NvBlockNeeds
+            | ObdControlServiceNeeds
+            | ObdInfoServiceNeeds
+            | ObdMonitorServiceNeeds
+            | ObdPidServiceNeeds
+            | ObdRatioDenominatorNeeds
+            | ObdRatioServiceNeeds
+            | SecureOnBoardCommunicationNeeds
+            | SupervisedEntityCheckpointNeeds
+            | SupervisedEntityNeeds
+            | SyncTimeBaseMgrUserNeeds
+            | V2XDataManagerNeeds
+            | V2XFacUserNeeds
+            | V2XMUserNeeds
+            | VendorSpecificServiceNeeds
+            | WarningIndicatorRequestedBitNeeds
         ] = field(
             default_factory=list,
             metadata={
-                "name": "CRYPTO-CERTIFICATE-KEY-SLOT-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        crypto_key_management_needs: list[CryptoKeyManagementNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "CRYPTO-KEY-MANAGEMENT-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        crypto_service_job_needs: list[CryptoServiceJobNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "CRYPTO-SERVICE-JOB-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        crypto_service_needs: list[CryptoServiceNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "CRYPTO-SERVICE-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_clear_condition_needs: list[
-            DiagnosticClearConditionNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-CLEAR-CONDITION-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_communication_manager_needs: list[
-            DiagnosticCommunicationManagerNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-COMMUNICATION-MANAGER-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_component_needs: list[DiagnosticComponentNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-COMPONENT-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_control_needs: list[DiagnosticControlNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-CONTROL-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_enable_condition_needs: list[
-            DiagnosticEnableConditionNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-ENABLE-CONDITION-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_event_info_needs: list[DiagnosticEventInfoNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-EVENT-INFO-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_event_manager_needs: list[DiagnosticEventManagerNeeds] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "DIAGNOSTIC-EVENT-MANAGER-NEEDS",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        diagnostic_event_needs: list[DiagnosticEventNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-EVENT-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_extended_data_record_needs: list[
-            DiagnosticExtendedDataRecordNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-EXTENDED-DATA-RECORD-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_generic_uds_needs: list[DiagnosticGenericUdsNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-GENERIC-UDS-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_indicator_needs: list[DiagnosticIndicatorNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-INDICATOR-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_io_control_needs: list[DiagnosticIoControlNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-IO-CONTROL-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_operation_cycle_needs: list[
-            DiagnosticOperationCycleNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-OPERATION-CYCLE-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_request_file_transfer_needs: list[
-            DiagnosticRequestFileTransferNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-REQUEST-FILE-TRANSFER-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_response_on_event_needs: list[
-            DiagnosticResponseOnEventNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-RESPONSE-ON-EVENT-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_routine_needs: list[DiagnosticRoutineNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-ROUTINE-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_storage_condition_needs: list[
-            DiagnosticStorageConditionNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-STORAGE-CONDITION-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_upload_download_needs: list[
-            DiagnosticUploadDownloadNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-UPLOAD-DOWNLOAD-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostic_value_needs: list[DiagnosticValueNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTIC-VALUE-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        diagnostics_communication_security_needs: list[
-            DiagnosticsCommunicationSecurityNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DIAGNOSTICS-COMMUNICATION-SECURITY-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        dlt_user_needs: list[DltUserNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "DLT-USER-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        do_ip_activation_line_needs: list[DoIpActivationLineNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "DO-IP-ACTIVATION-LINE-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        do_ip_gid_needs: list[DoIpGidNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "DO-IP-GID-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        do_ip_gid_synchronization_needs: list[DoIpGidSynchronizationNeeds] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "DO-IP-GID-SYNCHRONIZATION-NEEDS",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        do_ip_power_mode_status_needs: list[DoIpPowerModeStatusNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "DO-IP-POWER-MODE-STATUS-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        do_ip_routing_activation_authentication_needs: list[
-            DoIpRoutingActivationAuthenticationNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DO-IP-ROUTING-ACTIVATION-AUTHENTICATION-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        do_ip_routing_activation_confirmation_needs: list[
-            DoIpRoutingActivationConfirmationNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DO-IP-ROUTING-ACTIVATION-CONFIRMATION-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        dtc_status_change_notification_needs: list[
-            DtcStatusChangeNotificationNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "DTC-STATUS-CHANGE-NOTIFICATION-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ecu_state_mgr_user_needs: list[EcuStateMgrUserNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "ECU-STATE-MGR-USER-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        error_tracer_needs: list[ErrorTracerNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "ERROR-TRACER-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        function_inhibition_availability_needs: list[
-            FunctionInhibitionAvailabilityNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "FUNCTION-INHIBITION-AVAILABILITY-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        function_inhibition_needs: list[FunctionInhibitionNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "FUNCTION-INHIBITION-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        further_action_byte_needs: list[FurtherActionByteNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "FURTHER-ACTION-BYTE-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        general_purpose_timer_service_needs: list[
-            GeneralPurposeTimerServiceNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "GENERAL-PURPOSE-TIMER-SERVICE-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        global_supervision_needs: list[GlobalSupervisionNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "GLOBAL-SUPERVISION-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        hardware_test_needs: list[HardwareTestNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "HARDWARE-TEST-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        ids_mgr_custom_timestamp_needs: list[IdsMgrCustomTimestampNeeds] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "IDS-MGR-CUSTOM-TIMESTAMP-NEEDS",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        ids_mgr_needs: list[IdsMgrNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "IDS-MGR-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        indicator_status_needs: list[IndicatorStatusNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "INDICATOR-STATUS-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        j_1939_dcm_dm_19_support: list[J1939DcmDm19Support] = field(
-            default_factory=list,
-            metadata={
-                "name": "J-1939-DCM-DM-19-SUPPORT",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        j_1939_rm_incoming_request_service_needs: list[
-            J1939RmIncomingRequestServiceNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "J-1939-RM-INCOMING-REQUEST-SERVICE-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        j_1939_rm_outgoing_request_service_needs: list[
-            J1939RmOutgoingRequestServiceNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "J-1939-RM-OUTGOING-REQUEST-SERVICE-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        nv_block_needs: list[NvBlockNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "NV-BLOCK-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        obd_control_service_needs: list[ObdControlServiceNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "OBD-CONTROL-SERVICE-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        obd_info_service_needs: list[ObdInfoServiceNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "OBD-INFO-SERVICE-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        obd_monitor_service_needs: list[ObdMonitorServiceNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "OBD-MONITOR-SERVICE-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        obd_pid_service_needs: list[ObdPidServiceNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "OBD-PID-SERVICE-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        obd_ratio_denominator_needs: list[ObdRatioDenominatorNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "OBD-RATIO-DENOMINATOR-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        obd_ratio_service_needs: list[ObdRatioServiceNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "OBD-RATIO-SERVICE-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        secure_on_board_communication_needs: list[
-            SecureOnBoardCommunicationNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SECURE-ON-BOARD-COMMUNICATION-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        supervised_entity_checkpoint_needs: list[
-            SupervisedEntityCheckpointNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "SUPERVISED-ENTITY-CHECKPOINT-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        supervised_entity_needs: list[SupervisedEntityNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "SUPERVISED-ENTITY-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        sync_time_base_mgr_user_needs: list[SyncTimeBaseMgrUserNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "SYNC-TIME-BASE-MGR-USER-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        v_2_x_data_manager_needs: list[V2XDataManagerNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "V-2-X-DATA-MANAGER-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        v_2_x_fac_user_needs: list[V2XFacUserNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "V-2-X-FAC-USER-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        v_2_x_m_user_needs: list[V2XMUserNeeds] = field(
-            default_factory=list,
-            metadata={
-                "name": "V-2-X-M-USER-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        vendor_specific_service_needs: list[VendorSpecificServiceNeeds] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "VENDOR-SPECIFIC-SERVICE-NEEDS",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        warning_indicator_requested_bit_needs: list[
-            WarningIndicatorRequestedBitNeeds
-        ] = field(
-            default_factory=list,
-            metadata={
-                "name": "WARNING-INDICATOR-REQUESTED-BIT-NEEDS",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "BSW-MGR-NEEDS",
+                        "type": BswMgrNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CHARGE-MANAGER-NEEDS",
+                        "type": ChargeManagerNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "COM-MGR-USER-NEEDS",
+                        "type": ComMgrUserNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CRYPTO-CERTIFICATE-KEY-SLOT-NEEDS",
+                        "type": CryptoCertificateKeySlotNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CRYPTO-KEY-MANAGEMENT-NEEDS",
+                        "type": CryptoKeyManagementNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CRYPTO-SERVICE-JOB-NEEDS",
+                        "type": CryptoServiceJobNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "CRYPTO-SERVICE-NEEDS",
+                        "type": CryptoServiceNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-CLEAR-CONDITION-NEEDS",
+                        "type": DiagnosticClearConditionNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-COMMUNICATION-MANAGER-NEEDS",
+                        "type": DiagnosticCommunicationManagerNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-COMPONENT-NEEDS",
+                        "type": DiagnosticComponentNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-CONTROL-NEEDS",
+                        "type": DiagnosticControlNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-ENABLE-CONDITION-NEEDS",
+                        "type": DiagnosticEnableConditionNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-EVENT-INFO-NEEDS",
+                        "type": DiagnosticEventInfoNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-EVENT-MANAGER-NEEDS",
+                        "type": DiagnosticEventManagerNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-EVENT-NEEDS",
+                        "type": DiagnosticEventNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-EXTENDED-DATA-RECORD-NEEDS",
+                        "type": DiagnosticExtendedDataRecordNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-GENERIC-UDS-NEEDS",
+                        "type": DiagnosticGenericUdsNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-INDICATOR-NEEDS",
+                        "type": DiagnosticIndicatorNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-IO-CONTROL-NEEDS",
+                        "type": DiagnosticIoControlNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-OPERATION-CYCLE-NEEDS",
+                        "type": DiagnosticOperationCycleNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-REQUEST-FILE-TRANSFER-NEEDS",
+                        "type": DiagnosticRequestFileTransferNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-RESPONSE-ON-EVENT-NEEDS",
+                        "type": DiagnosticResponseOnEventNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-ROUTINE-NEEDS",
+                        "type": DiagnosticRoutineNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-STORAGE-CONDITION-NEEDS",
+                        "type": DiagnosticStorageConditionNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-UPLOAD-DOWNLOAD-NEEDS",
+                        "type": DiagnosticUploadDownloadNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTIC-VALUE-NEEDS",
+                        "type": DiagnosticValueNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DIAGNOSTICS-COMMUNICATION-SECURITY-NEEDS",
+                        "type": DiagnosticsCommunicationSecurityNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DLT-USER-NEEDS",
+                        "type": DltUserNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DO-IP-ACTIVATION-LINE-NEEDS",
+                        "type": DoIpActivationLineNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DO-IP-GID-NEEDS",
+                        "type": DoIpGidNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DO-IP-GID-SYNCHRONIZATION-NEEDS",
+                        "type": DoIpGidSynchronizationNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DO-IP-POWER-MODE-STATUS-NEEDS",
+                        "type": DoIpPowerModeStatusNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DO-IP-ROUTING-ACTIVATION-AUTHENTICATION-NEEDS",
+                        "type": DoIpRoutingActivationAuthenticationNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DO-IP-ROUTING-ACTIVATION-CONFIRMATION-NEEDS",
+                        "type": DoIpRoutingActivationConfirmationNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "DTC-STATUS-CHANGE-NOTIFICATION-NEEDS",
+                        "type": DtcStatusChangeNotificationNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ECU-STATE-MGR-USER-NEEDS",
+                        "type": EcuStateMgrUserNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "ERROR-TRACER-NEEDS",
+                        "type": ErrorTracerNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FUNCTION-INHIBITION-AVAILABILITY-NEEDS",
+                        "type": FunctionInhibitionAvailabilityNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FUNCTION-INHIBITION-NEEDS",
+                        "type": FunctionInhibitionNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "FURTHER-ACTION-BYTE-NEEDS",
+                        "type": FurtherActionByteNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "GENERAL-PURPOSE-TIMER-SERVICE-NEEDS",
+                        "type": GeneralPurposeTimerServiceNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "GLOBAL-SUPERVISION-NEEDS",
+                        "type": GlobalSupervisionNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "HARDWARE-TEST-NEEDS",
+                        "type": HardwareTestNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IDS-MGR-CUSTOM-TIMESTAMP-NEEDS",
+                        "type": IdsMgrCustomTimestampNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "IDS-MGR-NEEDS",
+                        "type": IdsMgrNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "INDICATOR-STATUS-NEEDS",
+                        "type": IndicatorStatusNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "J-1939-DCM-DM-19-SUPPORT",
+                        "type": J1939DcmDm19Support,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "J-1939-RM-INCOMING-REQUEST-SERVICE-NEEDS",
+                        "type": J1939RmIncomingRequestServiceNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "J-1939-RM-OUTGOING-REQUEST-SERVICE-NEEDS",
+                        "type": J1939RmOutgoingRequestServiceNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "NV-BLOCK-NEEDS",
+                        "type": NvBlockNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "OBD-CONTROL-SERVICE-NEEDS",
+                        "type": ObdControlServiceNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "OBD-INFO-SERVICE-NEEDS",
+                        "type": ObdInfoServiceNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "OBD-MONITOR-SERVICE-NEEDS",
+                        "type": ObdMonitorServiceNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "OBD-PID-SERVICE-NEEDS",
+                        "type": ObdPidServiceNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "OBD-RATIO-DENOMINATOR-NEEDS",
+                        "type": ObdRatioDenominatorNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "OBD-RATIO-SERVICE-NEEDS",
+                        "type": ObdRatioServiceNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SECURE-ON-BOARD-COMMUNICATION-NEEDS",
+                        "type": SecureOnBoardCommunicationNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SUPERVISED-ENTITY-CHECKPOINT-NEEDS",
+                        "type": SupervisedEntityCheckpointNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SUPERVISED-ENTITY-NEEDS",
+                        "type": SupervisedEntityNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SYNC-TIME-BASE-MGR-USER-NEEDS",
+                        "type": SyncTimeBaseMgrUserNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "V-2-X-DATA-MANAGER-NEEDS",
+                        "type": V2XDataManagerNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "V-2-X-FAC-USER-NEEDS",
+                        "type": V2XFacUserNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "V-2-X-M-USER-NEEDS",
+                        "type": V2XMUserNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "VENDOR-SPECIFIC-SERVICE-NEEDS",
+                        "type": VendorSpecificServiceNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "WARNING-INDICATOR-REQUESTED-BIT-NEEDS",
+                        "type": WarningIndicatorRequestedBitNeeds,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

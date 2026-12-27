@@ -293,21 +293,23 @@ class PlatformHealthManagementContribution:
 
     @dataclass(kw_only=True)
     class HealthChannels:
-        health_channel_external_status: list[HealthChannelExternalStatus] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "HEALTH-CHANNEL-EXTERNAL-STATUS",
-                    "type": "Element",
-                    "namespace": "http://autosar.org/schema/r4.0",
-                },
-            )
-        )
-        health_channel_supervision: list[HealthChannelSupervision] = field(
+        health_channel_external_status_or_health_channel_supervision: list[
+            HealthChannelExternalStatus | HealthChannelSupervision
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "HEALTH-CHANNEL-SUPERVISION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "HEALTH-CHANNEL-EXTERNAL-STATUS",
+                        "type": HealthChannelExternalStatus,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "HEALTH-CHANNEL-SUPERVISION",
+                        "type": HealthChannelSupervision,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )

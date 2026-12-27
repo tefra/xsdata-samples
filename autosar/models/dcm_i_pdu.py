@@ -59,7 +59,7 @@ class DcmIPdu:
         Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar has_dynamic_length: This attribute defines whether the Pdu has
         dynamic length (true) or not (false). Please note that the usage
-        of this attribute is restricted by [constr_3448].
+        of this attribute is restricted by constr_3448.
     :ivar length: Pdu length in bytes. In case of dynamic length IPdus
         (containing a dynamical length signal), this value indicates the
         maximum data length. It should be noted that in former AUTOSAR

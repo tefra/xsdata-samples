@@ -17,14 +17,14 @@ class AutosarParameterRef:
     This class represents a reference to a parameter within AUTOSAR which
     can be one of the following use cases: localParameter: * localParameter
     which is used as whole (e.g. sharedAxis for curve) autosarVariable: * a
-    parameter provided via [ARMetaClass{PortPrototype}] which is used as
-    whole (e.g. parameterAccess) * an element inside of a composite local
-    parameter typed by [ARMetaClass{ApplicationDataType}] (e.g. sharedAxis
-    for a curve) * an element inside of a composite parameter provided via
-    Port and typed by [ARMetaClass{ApplicationDataType}] (e.g. sharedAxis
-    for a curve) autosarParameterInImplDatatype: * an element inside of a
-    composite local parameter typed by ImplementationDatatype * an element
-    inside of a composite parameter provided via PortPrototype and typed by
+    parameter provided via PortPrototype which is used as whole (e.g.
+    parameterAccess) * an element inside of a composite local parameter
+    typed by ApplicationDataType (e.g. sharedAxis for a curve) * an element
+    inside of a composite parameter provided via Port and typed by
+    ApplicationDataType (e.g. sharedAxis for a curve)
+    autosarParameterInImplDatatype: * an element inside of a composite
+    local parameter typed by ImplementationDatatype * an element inside of
+    a composite parameter provided via PortPrototype and typed by
     ImplementationDatatype.
 
     :ivar autosar_parameter_iref: This instance reference is used if the

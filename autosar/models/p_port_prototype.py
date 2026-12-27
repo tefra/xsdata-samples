@@ -68,9 +68,8 @@ class PPortPrototype:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar client_server_annotations: Annotation of this
-        [ARTechTerm{PortPrototype}] with respect to client/server
-        communication.
+    :ivar client_server_annotations: Annotation of this PortPrototype
+        with respect to client/server communication.
     :ivar delegated_port_annotation: Annotations on this delegated port.
     :ivar io_hw_abstraction_server_annotations: Annotations on this IO
         Hardware Abstraction port.
@@ -410,20 +409,24 @@ class PPortPrototype:
 
     @dataclass(kw_only=True)
     class SenderReceiverAnnotations:
-        receiver_annotation: list[ReceiverAnnotation] = field(
+        receiver_annotation_or_sender_annotation: list[
+            ReceiverAnnotation | SenderAnnotation
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "RECEIVER-ANNOTATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        sender_annotation: list[SenderAnnotation] = field(
-            default_factory=list,
-            metadata={
-                "name": "SENDER-ANNOTATION",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "RECEIVER-ANNOTATION",
+                        "type": ReceiverAnnotation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SENDER-ANNOTATION",
+                        "type": SenderAnnotation,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
@@ -440,60 +443,55 @@ class PPortPrototype:
 
     @dataclass(kw_only=True)
     class ProvidedComSpecs:
-        field_sender_com_spec: list[FieldSenderComSpec] = field(
+        choice: list[
+            FieldSenderComSpec
+            | ModeSwitchSenderComSpec
+            | NonqueuedSenderComSpec
+            | NvProvideComSpec
+            | ParameterProvideComSpec
+            | QueuedSenderComSpec
+            | ServerComSpec
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "FIELD-SENDER-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        mode_switch_sender_com_spec: list[ModeSwitchSenderComSpec] = field(
-            default_factory=list,
-            metadata={
-                "name": "MODE-SWITCH-SENDER-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        nonqueued_sender_com_spec: list[NonqueuedSenderComSpec] = field(
-            default_factory=list,
-            metadata={
-                "name": "NONQUEUED-SENDER-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        nv_provide_com_spec: list[NvProvideComSpec] = field(
-            default_factory=list,
-            metadata={
-                "name": "NV-PROVIDE-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        parameter_provide_com_spec: list[ParameterProvideComSpec] = field(
-            default_factory=list,
-            metadata={
-                "name": "PARAMETER-PROVIDE-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        queued_sender_com_spec: list[QueuedSenderComSpec] = field(
-            default_factory=list,
-            metadata={
-                "name": "QUEUED-SENDER-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
-            },
-        )
-        server_com_spec: list[ServerComSpec] = field(
-            default_factory=list,
-            metadata={
-                "name": "SERVER-COM-SPEC",
-                "type": "Element",
-                "namespace": "http://autosar.org/schema/r4.0",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "FIELD-SENDER-COM-SPEC",
+                        "type": FieldSenderComSpec,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "MODE-SWITCH-SENDER-COM-SPEC",
+                        "type": ModeSwitchSenderComSpec,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "NONQUEUED-SENDER-COM-SPEC",
+                        "type": NonqueuedSenderComSpec,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "NV-PROVIDE-COM-SPEC",
+                        "type": NvProvideComSpec,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "PARAMETER-PROVIDE-COM-SPEC",
+                        "type": ParameterProvideComSpec,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "QUEUED-SENDER-COM-SPEC",
+                        "type": QueuedSenderComSpec,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                    {
+                        "name": "SERVER-COM-SPEC",
+                        "type": ServerComSpec,
+                        "namespace": "http://autosar.org/schema/r4.0",
+                    },
+                ),
             },
         )
 
