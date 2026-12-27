@@ -63,7 +63,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RW_TRANSACTION'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='pSerialOut'
                                         )
                                     ),
@@ -72,7 +72,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 ),
                 connection_required=True
@@ -100,7 +100,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RW_TRANSACTION'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='pSerialIn'
                                         )
                                     ),
@@ -109,7 +109,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
+                choice=BusInterfaceType.Target(
 
                 ),
                 connection_required=True
@@ -131,7 +131,7 @@ obj = Component(
             ]
         ),
         instantiations=ModelType.Instantiations(
-            component_instantiation=[
+            component_instantiation_or_design_instantiation_or_design_configuration_instantiation=[
                 ComponentInstantiationType(
                     name='PVPVT',
                     language=LanguageType(
@@ -150,7 +150,7 @@ obj = Component(
             port=[
                 Port(
                     name='pSerialOut',
-                    transactional=PortTransactionalType(
+                    wire_or_transactional_or_structured=PortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.REQUIRES
                         ),
@@ -216,7 +216,7 @@ obj = Component(
                 ),
                 Port(
                     name='pSerialIn',
-                    transactional=PortTransactionalType(
+                    wire_or_transactional_or_structured=PortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.PROVIDES
                         ),

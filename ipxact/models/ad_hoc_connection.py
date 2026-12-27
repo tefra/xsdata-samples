@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.complex_tied_value_expression import (
     ComplexTiedValueExpression,
@@ -95,26 +96,26 @@ class AdHocConnection:
 
     @dataclass(kw_only=True)
     class PortReferences:
-        """
-        :ivar internal_port_reference: Defines a reference to a port on
-            a component contained within the design.
-        :ivar external_port_reference:
-        """
-
-        internal_port_reference: list[
+        internal_port_reference_or_external_port_reference: list[
             AdHocConnection.PortReferences.InternalPortReference
+            | ExternalPortReference
         ] = field(
             default_factory=list,
             metadata={
-                "name": "internalPortReference",
-                "type": "Element",
-            },
-        )
-        external_port_reference: list[ExternalPortReference] = field(
-            default_factory=list,
-            metadata={
-                "name": "externalPortReference",
-                "type": "Element",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "internalPortReference",
+                        "type": ForwardRef(
+                            "AdHocConnection.PortReferences.InternalPortReference"
+                        ),
+                    },
+                    {
+                        "name": "externalPortReference",
+                        "type": ExternalPortReference,
+                    },
+                ),
+                "min_occurs": 1,
             },
         )
 

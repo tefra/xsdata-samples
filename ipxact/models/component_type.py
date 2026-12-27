@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.address_block_ref import AddressBlockRef
 from ipxact.models.address_spaces import AddressSpaces
@@ -576,9 +577,8 @@ class ComponentType:
                 :ivar display_name:
                 :ivar short_description:
                 :ivar description:
-                :ivar address_space_ref:
-                :ivar memory_map_ref:
-                :ivar memory_remap_ref:
+                :ivar
+                    address_space_ref_or_memory_map_ref_or_memory_remap_ref:
                 :ivar bank_ref:
                 :ivar address_block_ref:
                 :ivar register_file_ref:
@@ -618,32 +618,37 @@ class ComponentType:
                         "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                     },
                 )
-                address_space_ref: (
-                    ComponentType.Modes.Mode.FieldSlice.AddressSpaceRef | None
-                ) = field(
-                    default=None,
+                address_space_ref_or_memory_map_ref_or_memory_remap_ref: list[
+                    ComponentType.Modes.Mode.FieldSlice.AddressSpaceRef
+                    | ComponentType.Modes.Mode.FieldSlice.MemoryMapRef
+                    | MemoryRemapRef
+                ] = field(
+                    default_factory=list,
                     metadata={
-                        "name": "addressSpaceRef",
-                        "type": "Element",
-                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                    },
-                )
-                memory_map_ref: (
-                    ComponentType.Modes.Mode.FieldSlice.MemoryMapRef | None
-                ) = field(
-                    default=None,
-                    metadata={
-                        "name": "memoryMapRef",
-                        "type": "Element",
-                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                    },
-                )
-                memory_remap_ref: MemoryRemapRef | None = field(
-                    default=None,
-                    metadata={
-                        "name": "memoryRemapRef",
-                        "type": "Element",
-                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                        "type": "Elements",
+                        "choices": (
+                            {
+                                "name": "addressSpaceRef",
+                                "type": ForwardRef(
+                                    "ComponentType.Modes.Mode.FieldSlice.AddressSpaceRef"
+                                ),
+                                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                            },
+                            {
+                                "name": "memoryMapRef",
+                                "type": ForwardRef(
+                                    "ComponentType.Modes.Mode.FieldSlice.MemoryMapRef"
+                                ),
+                                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                            },
+                            {
+                                "name": "memoryRemapRef",
+                                "type": MemoryRemapRef,
+                                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                            },
+                        ),
+                        "min_occurs": 1,
+                        "max_occurs": 2,
                     },
                 )
                 bank_ref: list[BankRef] = field(

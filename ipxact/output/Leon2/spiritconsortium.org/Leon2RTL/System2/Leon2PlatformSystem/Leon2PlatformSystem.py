@@ -44,7 +44,7 @@ obj = Component(
             ]
         ),
         instantiations=ModelType.Instantiations(
-            design_instantiation=[
+            component_instantiation_or_design_instantiation_or_design_configuration_instantiation=[
                 DesignInstantiationType(
                     name='spirit-design',
                     design_ref=ConfigurableLibraryRefType(
@@ -60,12 +60,12 @@ obj = Component(
             port=[
                 Port(
                     name='clkin',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         drivers=Drivers(
                             driver=[
                                 Driver(
-                                    clock_driver=ClockDriver(
+                                    default_value_or_clock_driver_or_single_shot_driver=ClockDriver(
                                         clock_period=ClockDriverType.ClockPeriod(
                                             value='100'
                                         ),
@@ -87,13 +87,13 @@ obj = Component(
                 ),
                 Port(
                     name='dac_clk',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN
                     )
                 ),
                 Port(
                     name='gpi',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -111,7 +111,7 @@ obj = Component(
                 ),
                 Port(
                     name='i2c_gpio_address',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -129,7 +129,7 @@ obj = Component(
                 ),
                 Port(
                     name='i2c_memory_address',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -147,12 +147,12 @@ obj = Component(
                 ),
                 Port(
                     name='rstin_an',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         drivers=Drivers(
                             driver=[
                                 Driver(
-                                    single_shot_driver=SingleShotDriver(
+                                    default_value_or_clock_driver_or_single_shot_driver=SingleShotDriver(
                                         single_shot_offset=SingleShotDriver.SingleShotOffset(
                                             value='500'
                                         ),
@@ -170,13 +170,13 @@ obj = Component(
                 ),
                 Port(
                     name='SimDone',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT
                     )
                 ),
                 Port(
                     name='gpo',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[

@@ -27,9 +27,7 @@ class IndirectInterfaceType:
     :ivar description:
     :ivar indirect_address_ref:
     :ivar indirect_data_ref:
-    :ivar memory_map_ref: A reference to a memoryMap. This memoryMap is
-        indirectly accessible through this interface.
-    :ivar transparent_bridge:
+    :ivar memory_map_ref_or_transparent_bridge:
     :ivar bits_in_lau:
     :ivar endianness: 'big': means the most significant element of any
         multi-element  data field is stored at the lowest memory
@@ -88,21 +86,26 @@ class IndirectInterfaceType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    memory_map_ref: str | None = field(
-        default=None,
-        metadata={
-            "name": "memoryMapRef",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    transparent_bridge: list[TransparentBridge] = field(
-        default_factory=list,
-        metadata={
-            "name": "transparentBridge",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
+    memory_map_ref_or_transparent_bridge: list[str | TransparentBridge] = (
+        field(
+            default_factory=list,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "memoryMapRef",
+                        "type": str,
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                    {
+                        "name": "transparentBridge",
+                        "type": TransparentBridge,
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                ),
+                "min_occurs": 1,
+            },
+        )
     )
     bits_in_lau: BitsInLau | None = field(
         default=None,

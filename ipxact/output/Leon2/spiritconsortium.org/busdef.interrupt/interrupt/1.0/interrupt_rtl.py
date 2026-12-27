@@ -19,7 +19,7 @@ obj = AbstractionDefinition(
         port=[
             AbstractionDefinition.Ports.Port(
                 logical_name='IRQ',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'

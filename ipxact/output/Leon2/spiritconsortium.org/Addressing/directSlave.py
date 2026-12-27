@@ -72,7 +72,7 @@ obj = Component(
                                                 )
                                             )
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='paddr_s'
                                         )
                                     ),
@@ -80,7 +80,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PWDATA'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='pwdata_s'
                                         )
                                     ),
@@ -88,7 +88,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PRDATA'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='prdata_s'
                                         )
                                     ),
@@ -97,10 +97,12 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
-                    memory_map_ref=MemoryMapRef(
-                        memory_map_ref='ambaDirect'
-                    )
+                choice=BusInterfaceType.Target(
+                    memory_map_ref_or_transparent_bridge=[
+                        MemoryMapRef(
+                            memory_map_ref='ambaDirect'
+                        ),
+                    ]
                 ),
                 bits_in_lau=BitsInLau(
                     value='8'
@@ -143,69 +145,71 @@ obj = Component(
         memory_map=[
             MemoryMapType(
                 name='ambaDirect',
-                address_block=[
+                choice=[
                     AddressBlock(
                         name='defaultid4489935',
                         base_address=BaseAddress(
                             value='mmBase'
                         ),
-                        range=UnsignedPositiveLongintExpression(
-                            value='mmRange'
-                        ),
-                        width=UnsignedPositiveIntExpression(
-                            value='mmWidth'
-                        ),
-                        usage=UsageType.MEMORY,
-                        access_policies=AccessPolicies(
-                            access_policy=[
-                                AccessPolicies.AccessPolicy(
-                                    access=AccessType.READ_WRITE
-                                ),
-                            ]
-                        ),
-                        parameters=Parameters(
-                            parameter=[
-                                Parameter(
-                                    name='mmBase',
-                                    value=Value(
-                                        value="'h00000000"
+                        choice=[
+                            UnsignedPositiveLongintExpression(
+                                value='mmRange'
+                            ),
+                            UnsignedPositiveIntExpression(
+                                value='mmWidth'
+                            ),
+                            UsageType.MEMORY,
+                            AccessPolicies(
+                                access_policy=[
+                                    AccessPolicies.AccessPolicy(
+                                        access=AccessType.READ_WRITE
                                     ),
-                                    parameter_id='mmBase',
-                                    prompt='memoryMap Base address:',
-                                    config_groups=[
-                                        'requiredConfig',
-                                    ],
-                                    type_value=FormatType.LONGINT,
-                                    resolve=ParameterResolveAttResolve.USER
-                                ),
-                                Parameter(
-                                    name='mmRange',
-                                    value=Value(
-                                        value="'h100"
+                                ]
+                            ),
+                            Parameters(
+                                parameter=[
+                                    Parameter(
+                                        name='mmBase',
+                                        value=Value(
+                                            value="'h00000000"
+                                        ),
+                                        parameter_id='mmBase',
+                                        prompt='memoryMap Base address:',
+                                        config_groups=[
+                                            'requiredConfig',
+                                        ],
+                                        type_value=FormatType.LONGINT,
+                                        resolve=ParameterResolveAttResolve.USER
                                     ),
-                                    parameter_id='mmRange',
-                                    prompt='memoryMap Range (bytes):',
-                                    config_groups=[
-                                        'requiredConfig',
-                                    ],
-                                    type_value=FormatType.LONGINT,
-                                    resolve=ParameterResolveAttResolve.USER
-                                ),
-                                Parameter(
-                                    name='mmWidth',
-                                    value=Value(
-                                        value='32'
+                                    Parameter(
+                                        name='mmRange',
+                                        value=Value(
+                                            value="'h100"
+                                        ),
+                                        parameter_id='mmRange',
+                                        prompt='memoryMap Range (bytes):',
+                                        config_groups=[
+                                            'requiredConfig',
+                                        ],
+                                        type_value=FormatType.LONGINT,
+                                        resolve=ParameterResolveAttResolve.USER
                                     ),
-                                    parameter_id='mmWidth',
-                                    prompt='memoryMap Width:',
-                                    config_groups=[
-                                        'requiredConfig',
-                                    ],
-                                    type_value=FormatType.LONGINT,
-                                    resolve=ParameterResolveAttResolve.USER
-                                ),
-                            ]
-                        )
+                                    Parameter(
+                                        name='mmWidth',
+                                        value=Value(
+                                            value='32'
+                                        ),
+                                        parameter_id='mmWidth',
+                                        prompt='memoryMap Width:',
+                                        config_groups=[
+                                            'requiredConfig',
+                                        ],
+                                        type_value=FormatType.LONGINT,
+                                        resolve=ParameterResolveAttResolve.USER
+                                    ),
+                                ]
+                            ),
+                        ]
                     ),
                 ]
             ),
@@ -216,7 +220,7 @@ obj = Component(
             port=[
                 Port(
                     name='paddr_s',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -234,7 +238,7 @@ obj = Component(
                 ),
                 Port(
                     name='pwdata_s',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -252,7 +256,7 @@ obj = Component(
                 ),
                 Port(
                     name='prdata_s',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[

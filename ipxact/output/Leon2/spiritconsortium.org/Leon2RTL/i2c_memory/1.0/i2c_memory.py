@@ -69,7 +69,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='SCL'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='scl'
                                         )
                                     ),
@@ -77,7 +77,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='SDA'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='sda'
                                         )
                                     ),
@@ -86,10 +86,12 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
-                    memory_map_ref=MemoryMapRef(
-                        memory_map_ref='memory'
-                    )
+                choice=BusInterfaceType.Target(
+                    memory_map_ref_or_transparent_bridge=[
+                        MemoryMapRef(
+                            memory_map_ref='memory'
+                        ),
+                    ]
                 )
             ),
         ]
@@ -98,38 +100,40 @@ obj = Component(
         memory_map=[
             MemoryMapType(
                 name='memory',
-                address_block=[
+                choice=[
                     AddressBlock(
                         name='memory',
                         base_address=BaseAddress(
                             value='0'
                         ),
-                        range=UnsignedPositiveLongintExpression(
-                            value='range'
-                        ),
-                        width=UnsignedPositiveIntExpression(
-                            value='8'
-                        ),
-                        usage=UsageType.MEMORY,
-                        access_policies=AccessPolicies(
-                            access_policy=[
-                                AccessPolicies.AccessPolicy(
-                                    access=AccessType.READ_WRITE
-                                ),
-                            ]
-                        ),
-                        parameters=Parameters(
-                            parameter=[
-                                Parameter(
-                                    name='AB_range',
-                                    value=Value(
-                                        value='range'
+                        choice=[
+                            UnsignedPositiveLongintExpression(
+                                value='range'
+                            ),
+                            UnsignedPositiveIntExpression(
+                                value='8'
+                            ),
+                            UsageType.MEMORY,
+                            AccessPolicies(
+                                access_policy=[
+                                    AccessPolicies.AccessPolicy(
+                                        access=AccessType.READ_WRITE
                                     ),
-                                    parameter_id='AB_range',
-                                    type_value=FormatType.LONGINT
-                                ),
-                            ]
-                        )
+                                ]
+                            ),
+                            Parameters(
+                                parameter=[
+                                    Parameter(
+                                        name='AB_range',
+                                        value=Value(
+                                            value='range'
+                                        ),
+                                        parameter_id='AB_range',
+                                        type_value=FormatType.LONGINT
+                                    ),
+                                ]
+                            ),
+                        ]
                     ),
                 ]
             ),
@@ -165,7 +169,7 @@ obj = Component(
             ]
         ),
         instantiations=ModelType.Instantiations(
-            component_instantiation=[
+            component_instantiation_or_design_instantiation_or_design_configuration_instantiation=[
                 ComponentInstantiationType(
                     name='verilogSource',
                     language=LanguageType(
@@ -235,19 +239,19 @@ obj = Component(
             port=[
                 Port(
                     name='scl',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN
                     )
                 ),
                 Port(
                     name='sda',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.INOUT
                     )
                 ),
                 Port(
                     name='address',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[

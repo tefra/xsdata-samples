@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.configurable_library_ref_type import (
     ConfigurableLibraryRefType,
@@ -104,9 +105,7 @@ class AbstractionTypes:
                 """
                 :ivar logical_port: Logical port from abstraction
                     definition
-                :ivar physical_port: Physical port from this component
-                :ivar logical_tie_off: Identifies a value to tie this
-                    logical port to.
+                :ivar physical_port_or_logical_tie_off:
                 :ivar is_informative: When true, indicates that this
                     portMap element is for information purpose only.
                 :ivar vendor_extensions:
@@ -122,22 +121,25 @@ class AbstractionTypes:
                         "type": "Element",
                     }
                 )
-                physical_port: (
+                physical_port_or_logical_tie_off: (
                     AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort
-                    | None
+                    | UnsignedBitVectorExpression
                 ) = field(
-                    default=None,
                     metadata={
-                        "name": "physicalPort",
-                        "type": "Element",
-                    },
-                )
-                logical_tie_off: UnsignedBitVectorExpression | None = field(
-                    default=None,
-                    metadata={
-                        "name": "logicalTieOff",
-                        "type": "Element",
-                    },
+                        "type": "Elements",
+                        "choices": (
+                            {
+                                "name": "physicalPort",
+                                "type": ForwardRef(
+                                    "AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort"
+                                ),
+                            },
+                            {
+                                "name": "logicalTieOff",
+                                "type": UnsignedBitVectorExpression,
+                            },
+                        ),
+                    }
                 )
                 is_informative: bool | None = field(
                     default=None,

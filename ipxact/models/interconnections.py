@@ -18,16 +18,21 @@ class Interconnections:
         name = "interconnections"
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
-    interconnection: list[Interconnection] = field(
+    interconnection_or_monitor_interconnection: list[
+        Interconnection | MonitorInterconnection
+    ] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-        },
-    )
-    monitor_interconnection: list[MonitorInterconnection] = field(
-        default_factory=list,
-        metadata={
-            "name": "monitorInterconnection",
-            "type": "Element",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "interconnection",
+                    "type": Interconnection,
+                },
+                {
+                    "name": "monitorInterconnection",
+                    "type": MonitorInterconnection,
+                },
+            ),
         },
     )

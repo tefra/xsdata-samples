@@ -64,7 +64,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PV_TRANS'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='tlmpv_slave_port'
                                     )
                                 ),
@@ -91,7 +91,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PSELx'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='psel'
                                     )
                                 ),
@@ -99,7 +99,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PENABLE'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='penable'
                                     )
                                 ),
@@ -107,7 +107,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PADDR'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='paddr'
                                     )
                                 ),
@@ -115,7 +115,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PWRITE'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='pwrite'
                                     )
                                 ),
@@ -123,7 +123,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PWDATA'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='pwdata'
                                     )
                                 ),
@@ -131,7 +131,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PRDATA'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='prdata'
                                     )
                                 ),
@@ -139,7 +139,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PCLK'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='pclk'
                                     )
                                 ),
@@ -147,7 +147,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PRESETn'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='presetn'
                                     )
                                 ),
@@ -195,7 +195,7 @@ obj = Abstractor(
             port=[
                 AbstractorPortType(
                     name='tlmpv_slave_port',
-                    transactional=AbstractorPortTransactionalType(
+                    wire_or_transactional_or_structured=AbstractorPortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.PROVIDES
                         ),
@@ -243,31 +243,31 @@ obj = Abstractor(
                 ),
                 AbstractorPortType(
                     name='pclk',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.IN
                     )
                 ),
                 AbstractorPortType(
                     name='presetn',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.IN
                     )
                 ),
                 AbstractorPortType(
                     name='psel',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.OUT
                     )
                 ),
                 AbstractorPortType(
                     name='penable',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.OUT
                     )
                 ),
                 AbstractorPortType(
                     name='paddr',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -285,13 +285,13 @@ obj = Abstractor(
                 ),
                 AbstractorPortType(
                     name='pwrite',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.OUT
                     )
                 ),
                 AbstractorPortType(
                     name='pwdata',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -309,7 +309,7 @@ obj = Abstractor(
                 ),
                 AbstractorPortType(
                     name='prdata',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[

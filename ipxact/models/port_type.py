@@ -27,10 +27,7 @@ class PortType:
     :ivar display_name:
     :ivar short_description:
     :ivar description:
-    :ivar wire: Defines a port whose type resolves to simple bits.
-    :ivar transactional: Defines a port that implements or uses a
-        service that can be implemented with functions or methods.
-    :ivar structured: Represents a port that has subport structure.
+    :ivar wire_or_transactional_or_structured:
     :ivar field_maps:
     :ivar arrays:
     :ivar access: Port access characteristics.
@@ -73,26 +70,29 @@ class PortType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    wire: PortWireType | None = field(
-        default=None,
+    wire_or_transactional_or_structured: (
+        PortWireType | PortTransactionalType | PortStructuredType
+    ) = field(
         metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    transactional: PortTransactionalType | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    structured: PortStructuredType | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "wire",
+                    "type": PortWireType,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "transactional",
+                    "type": PortTransactionalType,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "structured",
+                    "type": PortStructuredType,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
+        }
     )
     field_maps: FieldMaps | None = field(
         default=None,

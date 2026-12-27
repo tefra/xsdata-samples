@@ -30,7 +30,7 @@ obj = AbstractionDefinition(
         port=[
             AbstractionDefinition.Ports.Port(
                 logical_name='CLK',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_clock=True
                     ),

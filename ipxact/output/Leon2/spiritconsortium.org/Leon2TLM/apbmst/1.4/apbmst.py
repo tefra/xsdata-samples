@@ -73,7 +73,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PV_TRANS'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='target_port'
                                         )
                                     ),
@@ -82,10 +82,12 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
-                    memory_map_ref=MemoryMapRef(
-                        memory_map_ref='AHB_MM'
-                    )
+                choice=BusInterfaceType.Target(
+                    memory_map_ref_or_transparent_bridge=[
+                        MemoryMapRef(
+                            memory_map_ref='AHB_MM'
+                        ),
+                    ]
                 ),
                 connection_required=True
             ),
@@ -112,7 +114,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PV_TRANS'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='initiator_port'
                                         )
                                     ),
@@ -121,7 +123,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
                     address_space_ref=BusInterfaceType.Initiator.AddressSpaceRef(
                         address_space_ref='APB_AS'
                     )
@@ -164,7 +166,7 @@ obj = Component(
         memory_map=[
             MemoryMapType(
                 name='AHB_MM',
-                subspace_map=[
+                choice=[
                     SubspaceMap(
                         name='ahbMemoryMap',
                         base_address=SignedLongintExpression(
@@ -191,7 +193,7 @@ obj = Component(
             ]
         ),
         instantiations=ModelType.Instantiations(
-            component_instantiation=[
+            component_instantiation_or_design_instantiation_or_design_configuration_instantiation=[
                 ComponentInstantiationType(
                     name='TLM_PV',
                     language=LanguageType(
@@ -222,7 +224,7 @@ obj = Component(
             port=[
                 Port(
                     name='target_port',
-                    transactional=PortTransactionalType(
+                    wire_or_transactional_or_structured=PortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.PROVIDES
                         ),
@@ -270,7 +272,7 @@ obj = Component(
                 ),
                 Port(
                     name='initiator_port',
-                    transactional=PortTransactionalType(
+                    wire_or_transactional_or_structured=PortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.REQUIRES
                         ),

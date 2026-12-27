@@ -77,7 +77,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PV_TRANS'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='ahb_slave_port'
                                         )
                                     ),
@@ -86,10 +86,12 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
-                    memory_map_ref=MemoryMapRef(
-                        memory_map_ref='AHB_MM'
-                    )
+                choice=BusInterfaceType.Target(
+                    memory_map_ref_or_transparent_bridge=[
+                        MemoryMapRef(
+                            memory_map_ref='AHB_MM'
+                        ),
+                    ]
                 )
             ),
         ]
@@ -98,13 +100,13 @@ obj = Component(
         memory_map=[
             MemoryMapType(
                 name='AHB_MM',
-                bank=[
+                choice=[
                     Bank(
                         name='ahbMemoryMap',
                         base_address=BaseAddress(
                             value='memoryBaseAddress'
                         ),
-                        address_block=[
+                        choice=[
                             BankedBlockType(
                                 name='defaultid4489955',
                                 range=UnsignedPositiveLongintExpression(
@@ -221,24 +223,24 @@ obj = Component(
                                     ]
                                 )
                             ),
-                        ],
-                        parameters=Parameters(
-                            parameter=[
-                                Parameter(
-                                    name='memoryBaseAddress',
-                                    value=Value(
-                                        value="'h00000000"
+                            Parameters(
+                                parameter=[
+                                    Parameter(
+                                        name='memoryBaseAddress',
+                                        value=Value(
+                                            value="'h00000000"
+                                        ),
+                                        parameter_id='memoryBaseAddress',
+                                        prompt='Base address offset:',
+                                        config_groups=[
+                                            'immediate',
+                                        ],
+                                        type_value=FormatType.LONGINT,
+                                        resolve=ParameterResolveAttResolve.USER
                                     ),
-                                    parameter_id='memoryBaseAddress',
-                                    prompt='Base address offset:',
-                                    config_groups=[
-                                        'immediate',
-                                    ],
-                                    type_value=FormatType.LONGINT,
-                                    resolve=ParameterResolveAttResolve.USER
-                                ),
-                            ]
-                        ),
+                                ]
+                            ),
+                        ],
                         bank_alignment=BankAlignmentType.PARALLEL
                     ),
                 ]
@@ -260,7 +262,7 @@ obj = Component(
             ]
         ),
         instantiations=ModelType.Instantiations(
-            component_instantiation=[
+            component_instantiation_or_design_instantiation_or_design_configuration_instantiation=[
                 ComponentInstantiationType(
                     name='TLM_PV',
                     language=LanguageType(
@@ -292,7 +294,7 @@ obj = Component(
             port=[
                 Port(
                     name='ahb_slave_port',
-                    transactional=PortTransactionalType(
+                    wire_or_transactional_or_structured=PortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.PROVIDES
                         ),

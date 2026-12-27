@@ -58,7 +58,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='SCL'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i2c_SCL'
                                         )
                                     ),
@@ -66,7 +66,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='SDA'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i2c_SDA'
                                         )
                                     ),
@@ -75,7 +75,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -96,7 +96,7 @@ obj = Component(
             ]
         ),
         instantiations=ModelType.Instantiations(
-            design_instantiation=[
+            component_instantiation_or_design_instantiation_or_design_configuration_instantiation=[
                 DesignInstantiationType(
                     name='spirit-design',
                     design_ref=ConfigurableLibraryRefType(
@@ -112,24 +112,24 @@ obj = Component(
             port=[
                 Port(
                     name='i2c_SCL',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.INOUT
                     )
                 ),
                 Port(
                     name='i2c_SDA',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.INOUT
                     )
                 ),
                 Port(
                     name='clkin',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         drivers=Drivers(
                             driver=[
                                 Driver(
-                                    clock_driver=ClockDriver(
+                                    default_value_or_clock_driver_or_single_shot_driver=ClockDriver(
                                         clock_period=ClockDriverType.ClockPeriod(
                                             value='100'
                                         ),
@@ -151,12 +151,12 @@ obj = Component(
                 ),
                 Port(
                     name='rstin_an',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         drivers=Drivers(
                             driver=[
                                 Driver(
-                                    single_shot_driver=SingleShotDriver(
+                                    default_value_or_clock_driver_or_single_shot_driver=SingleShotDriver(
                                         single_shot_offset=SingleShotDriver.SingleShotOffset(
                                             value='500'
                                         ),
@@ -174,13 +174,13 @@ obj = Component(
                 ),
                 Port(
                     name='SimDone',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT
                     )
                 ),
                 Port(
                     name='mp3Decode_dac_data',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[

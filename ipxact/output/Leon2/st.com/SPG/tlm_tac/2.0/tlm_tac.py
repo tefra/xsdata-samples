@@ -20,7 +20,7 @@ obj = AbstractionDefinition(
         port=[
             AbstractionDefinition.Ports.Port(
                 logical_name='tac_if',
-                transactional=AbstractionDefinition.Ports.Port.Transactional(
+                wire_or_transactional=AbstractionDefinition.Ports.Port.Transactional(
                     on_initiator=AbstractionDefinition.Ports.Port.Transactional.OnInitiator(
                         initiative=TransactionalPortInitiative.REQUIRES,
                         protocol=Protocol(

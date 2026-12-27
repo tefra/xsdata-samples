@@ -92,7 +92,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PV_TRANS'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='apb_slave_port'
                                         )
                                     ),
@@ -101,10 +101,12 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
-                    memory_map_ref=MemoryMapRef(
-                        memory_map_ref='APB_MM'
-                    )
+                choice=BusInterfaceType.Target(
+                    memory_map_ref_or_transparent_bridge=[
+                        MemoryMapRef(
+                            memory_map_ref='APB_MM'
+                        ),
+                    ]
                 ),
                 connection_required=True
             ),
@@ -131,17 +133,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='0'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='0'
+                                                        ),
+                                                        right=Right(
+                                                            value='0'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='0'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -150,7 +154,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -177,17 +181,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='1'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='1'
+                                                        ),
+                                                        right=Right(
+                                                            value='1'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='1'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -196,7 +202,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -223,17 +229,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='2'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='2'
+                                                        ),
+                                                        right=Right(
+                                                            value='2'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='2'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -242,7 +250,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -269,17 +277,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='3'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='3'
+                                                        ),
+                                                        right=Right(
+                                                            value='3'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='3'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -288,7 +298,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -315,17 +325,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='4'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='4'
+                                                        ),
+                                                        right=Right(
+                                                            value='4'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='4'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -334,7 +346,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -361,17 +373,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='5'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='5'
+                                                        ),
+                                                        right=Right(
+                                                            value='5'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='5'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -380,7 +394,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -407,17 +421,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='6'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='6'
+                                                        ),
+                                                        right=Right(
+                                                            value='6'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='6'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -426,7 +442,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -453,17 +469,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='7'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='7'
+                                                        ),
+                                                        right=Right(
+                                                            value='7'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='7'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -472,7 +490,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -499,17 +517,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='0'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='0'
+                                                        ),
+                                                        right=Right(
+                                                            value='0'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='0'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -518,7 +538,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -545,17 +565,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='1'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='1'
+                                                        ),
+                                                        right=Right(
+                                                            value='1'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='1'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -564,7 +586,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -591,17 +613,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='2'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='2'
+                                                        ),
+                                                        right=Right(
+                                                            value='2'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='2'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -610,7 +634,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -637,17 +661,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='3'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='3'
+                                                        ),
+                                                        right=Right(
+                                                            value='3'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='3'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -656,7 +682,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -683,17 +709,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='4'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='4'
+                                                        ),
+                                                        right=Right(
+                                                            value='4'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='4'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -702,7 +730,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -729,17 +757,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='5'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='5'
+                                                        ),
+                                                        right=Right(
+                                                            value='5'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='5'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -748,7 +778,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -775,17 +805,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='6'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='6'
+                                                        ),
+                                                        right=Right(
+                                                            value='6'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='6'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -794,7 +826,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -821,17 +853,19 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rstout_an',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='7'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='7'
+                                                        ),
+                                                        right=Right(
+                                                            value='7'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='7'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -840,7 +874,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -850,13 +884,13 @@ obj = Component(
         memory_map=[
             MemoryMapType(
                 name='APB_MM',
-                bank=[
+                choice=[
                     Bank(
                         name='defaultid4490635',
                         base_address=BaseAddress(
                             value='0'
                         ),
-                        address_block=[
+                        choice=[
                             BankedBlockType(
                                 name='resetDelays',
                                 range=UnsignedPositiveLongintExpression(
@@ -876,26 +910,26 @@ obj = Component(
                                         ),
                                     ]
                                 ),
-                                register=[
+                                register_or_register_file=[
                                     BankedBlockType.Register(
                                         name='reset0Delay',
                                         address_offset=UnsignedLongintExpression(
                                             value="'h0"
                                         ),
-                                        size=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        volatile=Volatile(
-                                            value=False
-                                        ),
-                                        access_policies=AccessPolicies(
-                                            access_policy=[
-                                                AccessPolicies.AccessPolicy(
-                                                    access=AccessType.READ_ONLY
-                                                ),
-                                            ]
-                                        ),
-                                        field_value=[
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            Volatile(
+                                                value=False
+                                            ),
+                                            AccessPolicies(
+                                                access_policy=[
+                                                    AccessPolicies.AccessPolicy(
+                                                        access=AccessType.READ_ONLY
+                                                    ),
+                                                ]
+                                            ),
                                             FieldType(
                                                 name='Reserved',
                                                 description=Description(
@@ -904,27 +938,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='8'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='24'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h0) >> 8) & {24{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='24'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h0) >> 8) & {24{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                             FieldType(
                                                 name='delay',
@@ -934,27 +972,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='0'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='8'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h0) >> 0) & {8{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='8'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h0) >> 0) & {8{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                         ]
                                     ),
@@ -963,20 +1005,20 @@ obj = Component(
                                         address_offset=UnsignedLongintExpression(
                                             value="'h4"
                                         ),
-                                        size=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        volatile=Volatile(
-                                            value=False
-                                        ),
-                                        access_policies=AccessPolicies(
-                                            access_policy=[
-                                                AccessPolicies.AccessPolicy(
-                                                    access=AccessType.READ_ONLY
-                                                ),
-                                            ]
-                                        ),
-                                        field_value=[
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            Volatile(
+                                                value=False
+                                            ),
+                                            AccessPolicies(
+                                                access_policy=[
+                                                    AccessPolicies.AccessPolicy(
+                                                        access=AccessType.READ_ONLY
+                                                    ),
+                                                ]
+                                            ),
                                             FieldType(
                                                 name='Reserved',
                                                 description=Description(
@@ -985,27 +1027,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='8'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='24'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h1) >> 8) & {24{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='24'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h1) >> 8) & {24{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                             FieldType(
                                                 name='delay',
@@ -1015,27 +1061,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='0'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='8'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h1) >> 0) & {8{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='8'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h1) >> 0) & {8{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                         ]
                                     ),
@@ -1044,20 +1094,20 @@ obj = Component(
                                         address_offset=UnsignedLongintExpression(
                                             value="'h8"
                                         ),
-                                        size=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        volatile=Volatile(
-                                            value=False
-                                        ),
-                                        access_policies=AccessPolicies(
-                                            access_policy=[
-                                                AccessPolicies.AccessPolicy(
-                                                    access=AccessType.READ_ONLY
-                                                ),
-                                            ]
-                                        ),
-                                        field_value=[
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            Volatile(
+                                                value=False
+                                            ),
+                                            AccessPolicies(
+                                                access_policy=[
+                                                    AccessPolicies.AccessPolicy(
+                                                        access=AccessType.READ_ONLY
+                                                    ),
+                                                ]
+                                            ),
                                             FieldType(
                                                 name='Reserved',
                                                 description=Description(
@@ -1066,27 +1116,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='8'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='24'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h2) >> 8) & {24{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='24'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h2) >> 8) & {24{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                             FieldType(
                                                 name='delay',
@@ -1096,27 +1150,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='0'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='8'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h2) >> 0) & {8{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='8'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h2) >> 0) & {8{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                         ]
                                     ),
@@ -1125,20 +1183,20 @@ obj = Component(
                                         address_offset=UnsignedLongintExpression(
                                             value="'hC"
                                         ),
-                                        size=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        volatile=Volatile(
-                                            value=False
-                                        ),
-                                        access_policies=AccessPolicies(
-                                            access_policy=[
-                                                AccessPolicies.AccessPolicy(
-                                                    access=AccessType.READ_ONLY
-                                                ),
-                                            ]
-                                        ),
-                                        field_value=[
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            Volatile(
+                                                value=False
+                                            ),
+                                            AccessPolicies(
+                                                access_policy=[
+                                                    AccessPolicies.AccessPolicy(
+                                                        access=AccessType.READ_ONLY
+                                                    ),
+                                                ]
+                                            ),
                                             FieldType(
                                                 name='Reserved',
                                                 description=Description(
@@ -1147,27 +1205,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='8'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='24'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h4) >> 8) & {24{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='24'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h4) >> 8) & {24{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                             FieldType(
                                                 name='delay',
@@ -1177,27 +1239,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='0'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='8'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h4) >> 0) & {8{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='8'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h4) >> 0) & {8{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                         ]
                                     ),
@@ -1206,20 +1272,20 @@ obj = Component(
                                         address_offset=UnsignedLongintExpression(
                                             value="'h10"
                                         ),
-                                        size=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        volatile=Volatile(
-                                            value=False
-                                        ),
-                                        access_policies=AccessPolicies(
-                                            access_policy=[
-                                                AccessPolicies.AccessPolicy(
-                                                    access=AccessType.READ_ONLY
-                                                ),
-                                            ]
-                                        ),
-                                        field_value=[
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            Volatile(
+                                                value=False
+                                            ),
+                                            AccessPolicies(
+                                                access_policy=[
+                                                    AccessPolicies.AccessPolicy(
+                                                        access=AccessType.READ_ONLY
+                                                    ),
+                                                ]
+                                            ),
                                             FieldType(
                                                 name='Reserved',
                                                 description=Description(
@@ -1228,27 +1294,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='8'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='24'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h8) >> 8) & {24{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='24'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h8) >> 8) & {24{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                             FieldType(
                                                 name='delay',
@@ -1258,27 +1328,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='0'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='8'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h8) >> 0) & {8{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='8'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h8) >> 0) & {8{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                         ]
                                     ),
@@ -1287,20 +1361,20 @@ obj = Component(
                                         address_offset=UnsignedLongintExpression(
                                             value="'h14"
                                         ),
-                                        size=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        volatile=Volatile(
-                                            value=False
-                                        ),
-                                        access_policies=AccessPolicies(
-                                            access_policy=[
-                                                AccessPolicies.AccessPolicy(
-                                                    access=AccessType.READ_ONLY
-                                                ),
-                                            ]
-                                        ),
-                                        field_value=[
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            Volatile(
+                                                value=False
+                                            ),
+                                            AccessPolicies(
+                                                access_policy=[
+                                                    AccessPolicies.AccessPolicy(
+                                                        access=AccessType.READ_ONLY
+                                                    ),
+                                                ]
+                                            ),
                                             FieldType(
                                                 name='Reserved',
                                                 description=Description(
@@ -1309,27 +1383,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='8'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='24'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h10) >> 8) & {24{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='24'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h10) >> 8) & {24{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                             FieldType(
                                                 name='delay',
@@ -1339,27 +1417,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='0'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='8'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h10) >> 0) & {8{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='8'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h10) >> 0) & {8{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                         ]
                                     ),
@@ -1368,20 +1450,20 @@ obj = Component(
                                         address_offset=UnsignedLongintExpression(
                                             value="'h18"
                                         ),
-                                        size=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        volatile=Volatile(
-                                            value=False
-                                        ),
-                                        access_policies=AccessPolicies(
-                                            access_policy=[
-                                                AccessPolicies.AccessPolicy(
-                                                    access=AccessType.READ_ONLY
-                                                ),
-                                            ]
-                                        ),
-                                        field_value=[
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            Volatile(
+                                                value=False
+                                            ),
+                                            AccessPolicies(
+                                                access_policy=[
+                                                    AccessPolicies.AccessPolicy(
+                                                        access=AccessType.READ_ONLY
+                                                    ),
+                                                ]
+                                            ),
                                             FieldType(
                                                 name='Reserved',
                                                 description=Description(
@@ -1390,27 +1472,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='8'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='24'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h20) >> 8) & {24{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='24'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h20) >> 8) & {24{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                             FieldType(
                                                 name='delay',
@@ -1420,27 +1506,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='0'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='8'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h20) >> 0) & {8{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='8'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h20) >> 0) & {8{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                         ]
                                     ),
@@ -1449,20 +1539,20 @@ obj = Component(
                                         address_offset=UnsignedLongintExpression(
                                             value="'h1C"
                                         ),
-                                        size=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        volatile=Volatile(
-                                            value=False
-                                        ),
-                                        access_policies=AccessPolicies(
-                                            access_policy=[
-                                                AccessPolicies.AccessPolicy(
-                                                    access=AccessType.READ_ONLY
-                                                ),
-                                            ]
-                                        ),
-                                        field_value=[
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            Volatile(
+                                                value=False
+                                            ),
+                                            AccessPolicies(
+                                                access_policy=[
+                                                    AccessPolicies.AccessPolicy(
+                                                        access=AccessType.READ_ONLY
+                                                    ),
+                                                ]
+                                            ),
                                             FieldType(
                                                 name='Reserved',
                                                 description=Description(
@@ -1471,27 +1561,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='8'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='24'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h40) >> 8) & {24{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='24'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h40) >> 8) & {24{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                             FieldType(
                                                 name='delay',
@@ -1501,27 +1595,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='0'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='8'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h40) >> 0) & {8{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='8'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h40) >> 0) & {8{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                         ]
                                     ),
@@ -1546,7 +1644,7 @@ obj = Component(
                                         ),
                                     ]
                                 ),
-                                register=[
+                                register_or_register_file=[
                                     BankedBlockType.Register(
                                         name='eeprom',
                                         array=Array(
@@ -1559,20 +1657,20 @@ obj = Component(
                                         address_offset=UnsignedLongintExpression(
                                             value="'h0"
                                         ),
-                                        size=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        volatile=Volatile(
-                                            value=False
-                                        ),
-                                        access_policies=AccessPolicies(
-                                            access_policy=[
-                                                AccessPolicies.AccessPolicy(
-                                                    access=AccessType.READ_WRITE
-                                                ),
-                                            ]
-                                        ),
-                                        field_value=[
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            Volatile(
+                                                value=False
+                                            ),
+                                            AccessPolicies(
+                                                access_policy=[
+                                                    AccessPolicies.AccessPolicy(
+                                                        access=AccessType.READ_WRITE
+                                                    ),
+                                                ]
+                                            ),
                                             FieldType(
                                                 name='data',
                                                 description=Description(
@@ -1581,27 +1679,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='0'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='32'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h0) >> 0) & {32{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_WRITE
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='32'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h0) >> 0) & {32{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_WRITE
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                         ]
                                     ),
@@ -1646,7 +1748,7 @@ obj = Component(
                                         ),
                                     ]
                                 ),
-                                register=[
+                                register_or_register_file=[
                                     BankedBlockType.Register(
                                         name='IDReg',
                                         description=Description(
@@ -1655,17 +1757,17 @@ obj = Component(
                                         address_offset=UnsignedLongintExpression(
                                             value="'h0"
                                         ),
-                                        size=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        access_policies=AccessPolicies(
-                                            access_policy=[
-                                                AccessPolicies.AccessPolicy(
-                                                    access=AccessType.READ_ONLY
-                                                ),
-                                            ]
-                                        ),
-                                        field_value=[
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            AccessPolicies(
+                                                access_policy=[
+                                                    AccessPolicies.AccessPolicy(
+                                                        access=AccessType.READ_ONLY
+                                                    ),
+                                                ]
+                                            ),
                                             FieldType(
                                                 name='ID',
                                                 description=Description(
@@ -1674,27 +1776,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='0'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='32'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h00000D01) >> 0) & {32{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='32'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h00000D01) >> 0) & {32{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                         ]
                                     ),
@@ -1722,7 +1828,7 @@ obj = Component(
             ]
         ),
         instantiations=ModelType.Instantiations(
-            component_instantiation=[
+            component_instantiation_or_design_instantiation_or_design_configuration_instantiation=[
                 ComponentInstantiationType(
                     name='TLM_PV',
                     language=LanguageType(
@@ -1741,7 +1847,7 @@ obj = Component(
             port=[
                 Port(
                     name='apb_slave_port',
-                    transactional=PortTransactionalType(
+                    wire_or_transactional_or_structured=PortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.PROVIDES
                         ),
@@ -1789,7 +1895,7 @@ obj = Component(
                 ),
                 Port(
                     name='ipclk',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[
@@ -1814,7 +1920,7 @@ obj = Component(
                 ),
                 Port(
                     name='rstin_an',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[
@@ -1838,7 +1944,7 @@ obj = Component(
                         drivers=Drivers(
                             driver=[
                                 Driver(
-                                    single_shot_driver=SingleShotDriver(
+                                    default_value_or_clock_driver_or_single_shot_driver=SingleShotDriver(
                                         single_shot_offset=SingleShotDriver.SingleShotOffset(
                                             value='0.0'
                                         ),
@@ -1856,7 +1962,7 @@ obj = Component(
                 ),
                 Port(
                     name='rstout_an',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[

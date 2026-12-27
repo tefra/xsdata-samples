@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.address_block_ref import AddressBlockRef
 from ipxact.models.alternate_register_ref import AlternateRegisterRef
@@ -69,25 +70,32 @@ class FieldMap:
 
     @dataclass(kw_only=True)
     class FieldSlice:
-        address_space_ref: FieldMap.FieldSlice.AddressSpaceRef | None = field(
-            default=None,
+        address_space_ref_or_memory_map_ref_or_memory_remap_ref: list[
+            FieldMap.FieldSlice.AddressSpaceRef
+            | FieldMap.FieldSlice.MemoryMapRef
+            | MemoryRemapRef
+        ] = field(
+            default_factory=list,
             metadata={
-                "name": "addressSpaceRef",
-                "type": "Element",
-            },
-        )
-        memory_map_ref: FieldMap.FieldSlice.MemoryMapRef | None = field(
-            default=None,
-            metadata={
-                "name": "memoryMapRef",
-                "type": "Element",
-            },
-        )
-        memory_remap_ref: MemoryRemapRef | None = field(
-            default=None,
-            metadata={
-                "name": "memoryRemapRef",
-                "type": "Element",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "addressSpaceRef",
+                        "type": ForwardRef(
+                            "FieldMap.FieldSlice.AddressSpaceRef"
+                        ),
+                    },
+                    {
+                        "name": "memoryMapRef",
+                        "type": ForwardRef("FieldMap.FieldSlice.MemoryMapRef"),
+                    },
+                    {
+                        "name": "memoryRemapRef",
+                        "type": MemoryRemapRef,
+                    },
+                ),
+                "min_occurs": 1,
+                "max_occurs": 2,
             },
         )
         bank_ref: list[BankRef] = field(

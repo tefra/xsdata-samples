@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.assertions import Assertions
 from ipxact.models.choices import Choices
@@ -30,16 +31,8 @@ class GeneratorChain:
         vlnv.
     :ivar short_description:
     :ivar description:
-    :ivar generator_chain_selector: Select other generator chain files
-        for inclusion into this chain. The boolean attribute "unique"
-        (default false) specifies that only a single generator is valid
-        in this context. If more that one generator is selected based on
-        the selection criteria, DE will prompt the user to resolve to a
-        single generator.
-    :ivar component_generator_selector: Selects generators declared in
-        components of the current design for inclusion into this
-        generator chain.
-    :ivar generator:
+    :ivar
+        generator_chain_selector_or_component_generator_selector_or_generator:
     :ivar chain_group: Identifies this generator chain as belonging to
         the named group. This is used by other generator chains to
         select this chain for programmatic inclusion.
@@ -97,26 +90,31 @@ class GeneratorChain:
             "type": "Element",
         },
     )
-    generator_chain_selector: list[GeneratorChain.GeneratorChainSelector] = (
-        field(
-            default_factory=list,
-            metadata={
-                "name": "generatorChainSelector",
-                "type": "Element",
-            },
-        )
-    )
-    component_generator_selector: list[GeneratorSelectorType] = field(
+    generator_chain_selector_or_component_generator_selector_or_generator: list[
+        GeneratorChain.GeneratorChainSelector
+        | GeneratorSelectorType
+        | Generator
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "componentGeneratorSelector",
-            "type": "Element",
-        },
-    )
-    generator: list[Generator] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "generatorChainSelector",
+                    "type": ForwardRef(
+                        "GeneratorChain.GeneratorChainSelector"
+                    ),
+                },
+                {
+                    "name": "componentGeneratorSelector",
+                    "type": GeneratorSelectorType,
+                },
+                {
+                    "name": "generator",
+                    "type": Generator,
+                },
+            ),
+            "min_occurs": 1,
         },
     )
     chain_group: list[GeneratorChain.ChainGroup] = field(
@@ -179,9 +177,7 @@ class GeneratorChain:
     @dataclass(kw_only=True)
     class GeneratorChainSelector:
         """
-        :ivar group_selector:
-        :ivar generator_chain_ref: Select another generator chain using
-            the unique identifier of this generator chain.
+        :ivar group_selector_or_generator_chain_ref:
         :ivar unique: Specifies that only a single generator is valid in
             this context. If more that one generator is selcted based on
             the selection criteria, DE will prompt the user to resolve
@@ -189,19 +185,22 @@ class GeneratorChain:
         :ivar id:
         """
 
-        group_selector: GroupSelector | None = field(
-            default=None,
+        group_selector_or_generator_chain_ref: (
+            GroupSelector | ConfigurableLibraryRefType
+        ) = field(
             metadata={
-                "name": "groupSelector",
-                "type": "Element",
-            },
-        )
-        generator_chain_ref: ConfigurableLibraryRefType | None = field(
-            default=None,
-            metadata={
-                "name": "generatorChainRef",
-                "type": "Element",
-            },
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "groupSelector",
+                        "type": GroupSelector,
+                    },
+                    {
+                        "name": "generatorChainRef",
+                        "type": ConfigurableLibraryRefType,
+                    },
+                ),
+            }
         )
         unique: bool = field(
             default=False,

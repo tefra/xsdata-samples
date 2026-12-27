@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.access_policies import AccessPolicies
 from ipxact.models.alternate_registers import AlternateRegisters
@@ -39,17 +40,7 @@ class RegisterFile:
         the containing register file's addressOffset, expressed as the
         number of addressUnitBits from the containing memoryMap or
         localMemoryMap.
-    :ivar register_file_definition_ref:
-    :ivar type_identifier: Identifier name used to indicate that
-        multiple registerFile elements contain the exact same
-        information except for the elements in the
-        registerFileInstanceGroup.
-    :ivar range: The range of a register file.  Expressed as the number
-        of addressable units accessible to the block. Specified in units
-        of addressUnitBits.
-    :ivar access_policies:
-    :ivar register: A single register
-    :ivar register_file: A structure of registers and register files
+    :ivar choice:
     :ivar parameters:
     :ivar vendor_extensions:
     :ivar id:
@@ -103,46 +94,46 @@ class RegisterFile:
             "type": "Element",
         }
     )
-    register_file_definition_ref: (
-        RegisterFile.RegisterFileDefinitionRef | None
-    ) = field(
-        default=None,
-        metadata={
-            "name": "registerFileDefinitionRef",
-            "type": "Element",
-        },
-    )
-    type_identifier: str | None = field(
-        default=None,
-        metadata={
-            "name": "typeIdentifier",
-            "type": "Element",
-        },
-    )
-    range: UnsignedPositiveLongintExpression | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-        },
-    )
-    access_policies: AccessPolicies | None = field(
-        default=None,
-        metadata={
-            "name": "accessPolicies",
-            "type": "Element",
-        },
-    )
-    register: list[RegisterFile.Register] = field(
+    choice: list[
+        RegisterFile.RegisterFileDefinitionRef
+        | str
+        | UnsignedPositiveLongintExpression
+        | AccessPolicies
+        | RegisterFile.Register
+        | RegisterFile
+    ] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-        },
-    )
-    register_file: list[RegisterFile] = field(
-        default_factory=list,
-        metadata={
-            "name": "registerFile",
-            "type": "Element",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "registerFileDefinitionRef",
+                    "type": ForwardRef(
+                        "RegisterFile.RegisterFileDefinitionRef"
+                    ),
+                },
+                {
+                    "name": "typeIdentifier",
+                    "type": str,
+                },
+                {
+                    "name": "range",
+                    "type": UnsignedPositiveLongintExpression,
+                },
+                {
+                    "name": "accessPolicies",
+                    "type": AccessPolicies,
+                },
+                {
+                    "name": "register",
+                    "type": ForwardRef("RegisterFile.Register"),
+                },
+                {
+                    "name": "registerFile",
+                    "type": ForwardRef("RegisterFile"),
+                },
+            ),
+            "min_occurs": 1,
         },
     )
     parameters: Parameters | None = field(
@@ -200,15 +191,7 @@ class RegisterFile:
             baseAddress or the containing register file's addressOffset,
             expressed as the number of addressUnitBits from the
             containing memoryMap or localMemoryMap.
-        :ivar register_definition_ref:
-        :ivar type_identifier: Identifier name used to indicate that
-            multiple register elements contain the exact same
-            information for the elements in the registerDefinitionGroup.
-        :ivar size: Width of the register in bits.
-        :ivar volatile:
-        :ivar access_policies:
-        :ivar field_value: Describes individual bit fields within the
-            register.
+        :ivar choice:
         :ivar alternate_registers:
         :ivar parameters:
         :ivar vendor_extensions:
@@ -259,46 +242,46 @@ class RegisterFile:
                 "type": "Element",
             }
         )
-        register_definition_ref: (
-            RegisterFile.Register.RegisterDefinitionRef | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "registerDefinitionRef",
-                "type": "Element",
-            },
-        )
-        type_identifier: str | None = field(
-            default=None,
-            metadata={
-                "name": "typeIdentifier",
-                "type": "Element",
-            },
-        )
-        size: UnsignedPositiveIntExpression | None = field(
-            default=None,
-            metadata={
-                "type": "Element",
-            },
-        )
-        volatile: Volatile | None = field(
-            default=None,
-            metadata={
-                "type": "Element",
-            },
-        )
-        access_policies: AccessPolicies | None = field(
-            default=None,
-            metadata={
-                "name": "accessPolicies",
-                "type": "Element",
-            },
-        )
-        field_value: list[FieldType] = field(
+        choice: list[
+            RegisterFile.Register.RegisterDefinitionRef
+            | str
+            | UnsignedPositiveIntExpression
+            | Volatile
+            | AccessPolicies
+            | FieldType
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "field",
-                "type": "Element",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "registerDefinitionRef",
+                        "type": ForwardRef(
+                            "RegisterFile.Register.RegisterDefinitionRef"
+                        ),
+                    },
+                    {
+                        "name": "typeIdentifier",
+                        "type": str,
+                    },
+                    {
+                        "name": "size",
+                        "type": UnsignedPositiveIntExpression,
+                    },
+                    {
+                        "name": "volatile",
+                        "type": Volatile,
+                    },
+                    {
+                        "name": "accessPolicies",
+                        "type": AccessPolicies,
+                    },
+                    {
+                        "name": "field",
+                        "type": FieldType,
+                    },
+                ),
+                "min_occurs": 1,
             },
         )
         alternate_registers: AlternateRegisters | None = field(

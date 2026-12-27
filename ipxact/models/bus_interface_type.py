@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.abstraction_types import AbstractionTypes
 from ipxact.models.addr_space_ref_type import AddrSpaceRefType
@@ -44,31 +45,7 @@ class BusInterfaceType:
         with any configurable element values needed to configure this
         interface.
     :ivar abstraction_types:
-    :ivar initiator: If this element is present, the bus interface can
-        serve as a initiator.  This element encapsulates additional
-        information related to its role as initiator.
-    :ivar target: If this element is present, the bus interface can
-        serve as a target.
-    :ivar system: If this element is present, the bus interface is a
-        system interface, neither initiator nor target, with a specific
-        function on the bus.
-    :ivar mirrored_target: If this element is present, the bus interface
-        represents a mirrored target interface. All directional
-        constraints on ports are reversed relative to the specification
-        in the bus definition.
-    :ivar mirrored_initiator: If this element is present, the bus
-        interface represents a mirrored initiator interface. All
-        directional constraints on ports are reversed relative to the
-        specification in the bus definition.
-    :ivar mirrored_system: If this element is present, the bus interface
-        represents a mirrored system interface. All directional
-        constraints on ports are reversed relative to the specification
-        in the bus definition.
-    :ivar monitor: Indicates that this is a (passive) monitor interface.
-        All of the ports in the interface must be inputs. The type of
-        interface to be monitored is specified with the required
-        interfaceType attribute. The ipxact:group element must be
-        specified if monitoring a system interface.
+    :ivar choice:
     :ivar connection_required: Indicates whether a connection to this
         interface is required for proper component functionality.
     :ivar bits_in_lau:
@@ -133,57 +110,55 @@ class BusInterfaceType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    initiator: BusInterfaceType.Initiator | None = field(
-        default=None,
+    choice: (
+        BusInterfaceType.Initiator
+        | BusInterfaceType.Target
+        | BusInterfaceType.System
+        | BusInterfaceType.MirroredTarget
+        | object
+        | BusInterfaceType.MirroredSystem
+        | BusInterfaceType.Monitor
+    ) = field(
         metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    target: BusInterfaceType.Target | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    system: BusInterfaceType.System | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    mirrored_target: BusInterfaceType.MirroredTarget | None = field(
-        default=None,
-        metadata={
-            "name": "mirroredTarget",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    mirrored_initiator: object | None = field(
-        default=None,
-        metadata={
-            "name": "mirroredInitiator",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    mirrored_system: BusInterfaceType.MirroredSystem | None = field(
-        default=None,
-        metadata={
-            "name": "mirroredSystem",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    monitor: BusInterfaceType.Monitor | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "initiator",
+                    "type": ForwardRef("BusInterfaceType.Initiator"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "target",
+                    "type": ForwardRef("BusInterfaceType.Target"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "system",
+                    "type": ForwardRef("BusInterfaceType.System"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "mirroredTarget",
+                    "type": ForwardRef("BusInterfaceType.MirroredTarget"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "mirroredInitiator",
+                    "type": object,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "mirroredSystem",
+                    "type": ForwardRef("BusInterfaceType.MirroredSystem"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "monitor",
+                    "type": ForwardRef("BusInterfaceType.Monitor"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
+        }
     )
     connection_required: bool | None = field(
         default=None,
@@ -311,8 +286,7 @@ class BusInterfaceType:
     @dataclass(kw_only=True)
     class Target:
         """
-        :ivar memory_map_ref:
-        :ivar transparent_bridge:
+        :ivar memory_map_ref_or_transparent_bridge:
         :ivar file_set_ref_group: This reference is used to point the
             filesets that are associated with this target port.
             Depending on the target port function, there may be
@@ -320,20 +294,24 @@ class BusInterfaceType:
             different ports.
         """
 
-        memory_map_ref: MemoryMapRef | None = field(
-            default=None,
-            metadata={
-                "name": "memoryMapRef",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
-        )
-        transparent_bridge: list[TransparentBridge] = field(
+        memory_map_ref_or_transparent_bridge: list[
+            MemoryMapRef | TransparentBridge
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "transparentBridge",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "memoryMapRef",
+                        "type": MemoryMapRef,
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                    {
+                        "name": "transparentBridge",
+                        "type": TransparentBridge,
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                ),
             },
         )
         file_set_ref_group: list[BusInterfaceType.Target.FileSetRefGroup] = (

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.access_policies import AccessPolicies
 from ipxact.models.alternate_registers import AlternateRegisters
@@ -40,28 +41,7 @@ class AddressBlockType:
     :ivar access_handles:
     :ivar array:
     :ivar base_address:
-    :ivar address_block_definition_ref:
-    :ivar type_identifier: Identifier name used to indicate that
-        multiple addressBlock elements contain the exact same
-        information except for the elements in the
-        addressBlockInstanceGroup.
-    :ivar range: The address range of an address block.  Expressed as
-        the number of addressable units accessible to the block. The
-        range and the width are related by the following formulas:
-        number_of_bits_in_block = ipxact:addressUnitBits * ipxact:range
-        number_of_rows_in_block = number_of_bits_in_block / ipxact:width
-    :ivar width: The bit width of a row in the address block. The range
-        and the width are related by the following formulas:
-        number_of_bits_in_block = ipxact:addressUnitBits * ipxact:range
-        number_of_rows_in_block = number_of_bits_in_block / ipxact:width
-    :ivar usage: Indicates the usage of this block.  Possible values are
-        'memory', 'register' and 'reserved'.
-    :ivar volatile:
-    :ivar access_policies:
-    :ivar parameters: Any additional parameters needed to describe this
-        address block to the generators.
-    :ivar register: A single register
-    :ivar register_file: A structure of registers and register files
+    :ivar choice:
     :ivar vendor_extensions:
     :ivar id:
     :ivar misalignment_allowed: If true, register alignment is not
@@ -122,80 +102,76 @@ class AddressBlockType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    address_block_definition_ref: (
-        AddressBlockType.AddressBlockDefinitionRef | None
-    ) = field(
-        default=None,
-        metadata={
-            "name": "addressBlockDefinitionRef",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    type_identifier: str | None = field(
-        default=None,
-        metadata={
-            "name": "typeIdentifier",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    range: UnsignedPositiveLongintExpression | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    width: UnsignedPositiveIntExpression | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    usage: UsageType | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    volatile: Volatile | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    access_policies: AccessPolicies | None = field(
-        default=None,
-        metadata={
-            "name": "accessPolicies",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    parameters: Parameters | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    register: list[AddressBlockType.Register] = field(
+    choice: list[
+        AddressBlockType.AddressBlockDefinitionRef
+        | str
+        | UnsignedPositiveLongintExpression
+        | UnsignedPositiveIntExpression
+        | UsageType
+        | Volatile
+        | AccessPolicies
+        | Parameters
+        | AddressBlockType.Register
+        | RegisterFile
+    ] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    register_file: list[RegisterFile] = field(
-        default_factory=list,
-        metadata={
-            "name": "registerFile",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "addressBlockDefinitionRef",
+                    "type": ForwardRef(
+                        "AddressBlockType.AddressBlockDefinitionRef"
+                    ),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "typeIdentifier",
+                    "type": str,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "range",
+                    "type": UnsignedPositiveLongintExpression,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "width",
+                    "type": UnsignedPositiveIntExpression,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "usage",
+                    "type": UsageType,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "volatile",
+                    "type": Volatile,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "accessPolicies",
+                    "type": AccessPolicies,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "parameters",
+                    "type": Parameters,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "register",
+                    "type": ForwardRef("AddressBlockType.Register"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "registerFile",
+                    "type": RegisterFile,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
+            "min_occurs": 1,
         },
     )
     vendor_extensions: VendorExtensions | None = field(
@@ -256,15 +232,7 @@ class AddressBlockType:
             baseAddress or the containing register file's addressOffset,
             expressed as the number of addressUnitBits from the
             containing memoryMap or localMemoryMap.
-        :ivar register_definition_ref:
-        :ivar type_identifier: Identifier name used to indicate that
-            multiple register elements contain the exact same
-            information for the elements in the registerDefinitionGroup.
-        :ivar size: Width of the register in bits.
-        :ivar volatile:
-        :ivar access_policies:
-        :ivar field_value: Describes individual bit fields within the
-            register.
+        :ivar choice:
         :ivar alternate_registers:
         :ivar parameters:
         :ivar vendor_extensions:
@@ -322,52 +290,52 @@ class AddressBlockType:
                 "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
             }
         )
-        register_definition_ref: (
-            AddressBlockType.Register.RegisterDefinitionRef | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "registerDefinitionRef",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
-        )
-        type_identifier: str | None = field(
-            default=None,
-            metadata={
-                "name": "typeIdentifier",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
-        )
-        size: UnsignedPositiveIntExpression | None = field(
-            default=None,
-            metadata={
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
-        )
-        volatile: Volatile | None = field(
-            default=None,
-            metadata={
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
-        )
-        access_policies: AccessPolicies | None = field(
-            default=None,
-            metadata={
-                "name": "accessPolicies",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
-        )
-        field_value: list[FieldType] = field(
+        choice: list[
+            AddressBlockType.Register.RegisterDefinitionRef
+            | str
+            | UnsignedPositiveIntExpression
+            | Volatile
+            | AccessPolicies
+            | FieldType
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "field",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "registerDefinitionRef",
+                        "type": ForwardRef(
+                            "AddressBlockType.Register.RegisterDefinitionRef"
+                        ),
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                    {
+                        "name": "typeIdentifier",
+                        "type": str,
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                    {
+                        "name": "size",
+                        "type": UnsignedPositiveIntExpression,
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                    {
+                        "name": "volatile",
+                        "type": Volatile,
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                    {
+                        "name": "accessPolicies",
+                        "type": AccessPolicies,
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                    {
+                        "name": "field",
+                        "type": FieldType,
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                ),
+                "min_occurs": 1,
             },
         )
         alternate_registers: AlternateRegisters | None = field(

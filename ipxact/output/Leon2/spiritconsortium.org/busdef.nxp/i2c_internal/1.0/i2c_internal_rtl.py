@@ -21,7 +21,7 @@ obj = AbstractionDefinition(
         port=[
             AbstractionDefinition.Ports.Port(
                 logical_name='SDA_IN',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -34,14 +34,14 @@ obj = AbstractionDefinition(
                         ),
                         direction=Direction.OUT
                     ),
-                    requires_driver=RequiresDriver(
+                    default_value_or_requires_driver=RequiresDriver(
                         value=True
                     )
                 )
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='SDA_OUT',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -54,14 +54,14 @@ obj = AbstractionDefinition(
                         ),
                         direction=Direction.IN
                     ),
-                    default_value=UnsignedBitVectorExpression(
+                    default_value_or_requires_driver=UnsignedBitVectorExpression(
                         value='0'
                     )
                 )
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='SDA_OEN',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -74,14 +74,14 @@ obj = AbstractionDefinition(
                         ),
                         direction=Direction.IN
                     ),
-                    requires_driver=RequiresDriver(
+                    default_value_or_requires_driver=RequiresDriver(
                         value=True
                     )
                 )
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='SCL_IN',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -94,14 +94,14 @@ obj = AbstractionDefinition(
                         ),
                         direction=Direction.OUT
                     ),
-                    requires_driver=RequiresDriver(
+                    default_value_or_requires_driver=RequiresDriver(
                         value=True
                     )
                 )
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='SCL_OUT',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -114,14 +114,14 @@ obj = AbstractionDefinition(
                         ),
                         direction=Direction.IN
                     ),
-                    default_value=UnsignedBitVectorExpression(
+                    default_value_or_requires_driver=UnsignedBitVectorExpression(
                         value='0'
                     )
                 )
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='SCL_OEN',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -134,7 +134,7 @@ obj = AbstractionDefinition(
                         ),
                         direction=Direction.IN
                     ),
-                    default_value=UnsignedBitVectorExpression(
+                    default_value_or_requires_driver=UnsignedBitVectorExpression(
                         value='1'
                     )
                 )

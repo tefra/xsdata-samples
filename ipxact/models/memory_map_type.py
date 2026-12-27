@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.address_block import AddressBlock
 from ipxact.models.address_unit_bits import AddressUnitBits
@@ -25,17 +26,7 @@ class MemoryMapType:
     :ivar display_name:
     :ivar short_description:
     :ivar description:
-    :ivar memory_map_definition_ref:
-    :ivar address_block:
-    :ivar bank:
-    :ivar subspace_map:
-    :ivar memory_remap:
-    :ivar address_unit_bits:
-    :ivar shared: When the value is 'yes', the contents of the memoryMap
-        are shared by all the references to this memoryMap, when the
-        value is 'no' the contents of the memoryMap is not shared and
-        when the value is 'undefined' (default) the sharing of the
-        memoryMap is undefined.
+    :ivar choice:
     :ivar vendor_extensions:
     :ivar id:
     """
@@ -72,60 +63,55 @@ class MemoryMapType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    memory_map_definition_ref: MemoryMapType.MemoryMapDefinitionRef | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "memoryMapDefinitionRef",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
-        )
-    )
-    address_block: list[AddressBlock] = field(
+    choice: list[
+        MemoryMapType.MemoryMapDefinitionRef
+        | AddressBlock
+        | Bank
+        | SubspaceMap
+        | MemoryRemap
+        | AddressUnitBits
+        | SharedType
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "addressBlock",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    bank: list[Bank] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    subspace_map: list[SubspaceMap] = field(
-        default_factory=list,
-        metadata={
-            "name": "subspaceMap",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    memory_remap: list[MemoryRemap] = field(
-        default_factory=list,
-        metadata={
-            "name": "memoryRemap",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    address_unit_bits: AddressUnitBits | None = field(
-        default=None,
-        metadata={
-            "name": "addressUnitBits",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    shared: SharedType | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "memoryMapDefinitionRef",
+                    "type": ForwardRef("MemoryMapType.MemoryMapDefinitionRef"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "addressBlock",
+                    "type": AddressBlock,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "bank",
+                    "type": Bank,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "subspaceMap",
+                    "type": SubspaceMap,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "memoryRemap",
+                    "type": MemoryRemap,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "addressUnitBits",
+                    "type": AddressUnitBits,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "shared",
+                    "type": SharedType,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
         },
     )
     vendor_extensions: VendorExtensions | None = field(

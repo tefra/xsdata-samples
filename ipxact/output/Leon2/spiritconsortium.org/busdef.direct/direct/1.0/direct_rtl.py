@@ -24,7 +24,7 @@ obj = AbstractionDefinition(
         port=[
             AbstractionDefinition.Ports.Port(
                 logical_name='PADDR',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_address=True
                     ),
@@ -38,7 +38,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='PRDATA',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_data=True
                     ),
@@ -52,7 +52,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='PWDATA',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_data=True
                     ),

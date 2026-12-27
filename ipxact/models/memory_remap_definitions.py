@@ -39,9 +39,7 @@ class MemoryRemapDefinitions:
         :ivar display_name:
         :ivar short_description:
         :ivar description:
-        :ivar address_block:
-        :ivar bank: An addressable bank of blocks within a bank
-            definition.
+        :ivar address_block_or_bank:
         :ivar address_unit_bits:
         :ivar vendor_extensions:
         :ivar id:
@@ -72,17 +70,23 @@ class MemoryRemapDefinitions:
                 "type": "Element",
             },
         )
-        address_block: list[AddressBlock] = field(
+        address_block_or_bank: list[
+            AddressBlock | AddressBankDefinitionType
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "addressBlock",
-                "type": "Element",
-            },
-        )
-        bank: list[AddressBankDefinitionType] = field(
-            default_factory=list,
-            metadata={
-                "type": "Element",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "addressBlock",
+                        "type": AddressBlock,
+                    },
+                    {
+                        "name": "bank",
+                        "type": AddressBankDefinitionType,
+                    },
+                ),
+                "min_occurs": 1,
             },
         )
         address_unit_bits: AddressUnitBits | None = field(

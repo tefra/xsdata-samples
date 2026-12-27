@@ -176,7 +176,7 @@ obj = Design(
         ]
     ),
     interconnections=Interconnections(
-        interconnection=[
+        interconnection_or_monitor_interconnection=[
             Interconnection(
                 name='defaultid4489931',
                 active_interface=[
@@ -314,13 +314,11 @@ obj = Design(
             AdHocConnection(
                 name='rstin_an',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='rstin_an',
                             component_instance_ref='i_rgu'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='rstin_an'
                         ),
@@ -330,21 +328,23 @@ obj = Design(
             AdHocConnection(
                 name='clkdiv0',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='clk',
                             component_instance_ref='i_proc'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='0'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='0'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='clkout',
                             component_instance_ref='i_cgu'
@@ -363,21 +363,23 @@ obj = Design(
             AdHocConnection(
                 name='rstdiv0',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='rst_an',
                             component_instance_ref='i_proc'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='0'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='0'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='rstout_an',
                             component_instance_ref='i_rgu'

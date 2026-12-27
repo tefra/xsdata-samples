@@ -4,6 +4,7 @@ import pytest
 from lxml import etree
 from lxml.etree import DocumentInvalid
 
+from conftest import get_tags
 from ipxact.models import *
 
 here = Path(__file__).parent
@@ -39,3 +40,6 @@ def test_bindings(sample, xml_parser, xml_serializer, code_serializer):
             pytest.skip("Failed original.")
         else:
             raise
+
+    source = etree.parse(examples.joinpath(sample)).getroot()
+    assert get_tags(etree.fromstring(result.encode())) == get_tags(source)

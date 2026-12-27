@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.access_policies import AccessPolicies
 from ipxact.models.bank_alignment_type import BankAlignmentType
@@ -31,19 +32,7 @@ class AddressBankType:
     :ivar description:
     :ivar access_handles:
     :ivar base_address:
-    :ivar bank_definition_ref:
-    :ivar address_block: An address block within the bank.  No address
-        information is supplied.
-    :ivar bank: A nested bank of blocks within a bank.  No address
-        information is supplied.
-    :ivar subspace_map: A subspace map within the bank.  No address
-        information is supplied.
-    :ivar usage: Indicates the usage of this block.  Possible values are
-        'memory', 'register' and 'reserved'.
-    :ivar volatile:
-    :ivar access_policies:
-    :ivar parameters: Any additional parameters needed to describe this
-        address block to the generators.
+    :ivar choice:
     :ivar vendor_extensions:
     :ivar bank_alignment: Describes whether this bank's blocks are
         aligned in 'parallel' or 'serial'.
@@ -97,64 +86,62 @@ class AddressBankType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    bank_definition_ref: AddressBankType.BankDefinitionRef | None = field(
-        default=None,
-        metadata={
-            "name": "bankDefinitionRef",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    address_block: list[BankedBlockType] = field(
+    choice: list[
+        AddressBankType.BankDefinitionRef
+        | BankedBlockType
+        | AddressBankType.Bank
+        | BankedSubspaceType
+        | UsageType
+        | Volatile
+        | AccessPolicies
+        | Parameters
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "addressBlock",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    bank: list[AddressBankType.Bank] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    subspace_map: list[BankedSubspaceType] = field(
-        default_factory=list,
-        metadata={
-            "name": "subspaceMap",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    usage: UsageType | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    volatile: Volatile | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    access_policies: AccessPolicies | None = field(
-        default=None,
-        metadata={
-            "name": "accessPolicies",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    parameters: Parameters | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "bankDefinitionRef",
+                    "type": ForwardRef("AddressBankType.BankDefinitionRef"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "addressBlock",
+                    "type": BankedBlockType,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "bank",
+                    "type": ForwardRef("AddressBankType.Bank"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "subspaceMap",
+                    "type": BankedSubspaceType,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "usage",
+                    "type": UsageType,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "volatile",
+                    "type": Volatile,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "accessPolicies",
+                    "type": AccessPolicies,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "parameters",
+                    "type": Parameters,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
+            "min_occurs": 1,
         },
     )
     vendor_extensions: VendorExtensions | None = field(

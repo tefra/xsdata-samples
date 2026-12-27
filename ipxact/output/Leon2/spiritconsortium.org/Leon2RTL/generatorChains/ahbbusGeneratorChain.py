@@ -14,7 +14,7 @@ obj = GeneratorChain(
     description=Description(
         value='Simple generator definition'
     ),
-    generator=[
+    generator_chain_selector_or_component_generator_selector_or_generator=[
         Generator(
             name='rotateDefaultMaster',
             description=Description(

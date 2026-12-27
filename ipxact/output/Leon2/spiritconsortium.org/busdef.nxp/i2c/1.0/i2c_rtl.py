@@ -18,13 +18,13 @@ obj = AbstractionDefinition(
         port=[
             AbstractionDefinition.Ports.Port(
                 logical_name='SDA',
-                wire=Wire(
+                wire_or_transactional=Wire(
 
                 )
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='SCL',
-                wire=Wire(
+                wire_or_transactional=Wire(
 
                 )
             ),

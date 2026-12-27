@@ -22,7 +22,7 @@ obj = AbstractionDefinition(
         port=[
             AbstractionDefinition.Ports.Port(
                 logical_name='TCK',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_clock=True
                     ),
@@ -38,7 +38,7 @@ obj = AbstractionDefinition(
                         ),
                         direction=Direction.IN
                     ),
-                    requires_driver=RequiresDriver(
+                    default_value_or_requires_driver=RequiresDriver(
                         value=True,
                         driver_type=RequiresDriverDriverType.CLOCK
                     )
@@ -46,7 +46,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='NTRST',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_reset=QualifierType.IsReset(
                             value=True
@@ -64,7 +64,7 @@ obj = AbstractionDefinition(
                         ),
                         direction=Direction.IN
                     ),
-                    requires_driver=RequiresDriver(
+                    default_value_or_requires_driver=RequiresDriver(
                         value=True,
                         driver_type=RequiresDriverDriverType.SINGLE_SHOT
                     )
@@ -72,7 +72,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='TDI',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -89,7 +89,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='TDO',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -106,7 +106,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='TMS',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'

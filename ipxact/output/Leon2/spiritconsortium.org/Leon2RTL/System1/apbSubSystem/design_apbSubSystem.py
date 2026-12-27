@@ -281,7 +281,7 @@ obj = Design(
         ]
     ),
     interconnections=Interconnections(
-        interconnection=[
+        interconnection_or_monitor_interconnection=[
             Interconnection(
                 name='defaultid4490143',
                 active_interface=[
@@ -516,45 +516,51 @@ obj = Design(
             AdHocConnection(
                 name='id4490329',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='7'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='7'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='scaler',
                             component_instance_ref='i_uart_1'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='7'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='7'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='scaler',
                             component_instance_ref='i_uart'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='7'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='7'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='scaler',
                             component_instance_ref='i_uartcrosser'
@@ -568,7 +574,7 @@ obj = Design(
                     value='1'
                 ),
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='freezetime',
                             component_instance_ref='i_timers'
@@ -582,17 +588,19 @@ obj = Design(
                     value='0'
                 ),
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='14'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='14'
+                                        ),
+                                        right=Right(
+                                            value='4'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='4'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='irq',
                             component_instance_ref='i_irqctrl'

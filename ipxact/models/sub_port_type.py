@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.arrays import Arrays
 from ipxact.models.component_port_direction_type import (
@@ -28,8 +29,7 @@ class SubPortType:
     :ivar display_name:
     :ivar short_description:
     :ivar description:
-    :ivar wire: Defines a port whose type resolves to simple bits.
-    :ivar structured:
+    :ivar wire_or_structured:
     :ivar arrays:
     :ivar access: Port access characteristics.
     :ivar vendor_extensions:
@@ -74,19 +74,22 @@ class SubPortType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    wire: PortWireType | None = field(
-        default=None,
+    wire_or_structured: PortWireType | PortStructuredType = field(
         metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    structured: PortStructuredType | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "wire",
+                    "type": PortWireType,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "structured",
+                    "type": ForwardRef("PortStructuredType"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
+        }
     )
     arrays: Arrays | None = field(
         default=None,
@@ -129,9 +132,7 @@ class SubPortType:
 @dataclass(kw_only=True)
 class PortStructuredType:
     """
-    :ivar struct:
-    :ivar union:
-    :ivar interface:
+    :ivar struct_or_union_or_interface:
     :ivar vectors: Vectored information.
     :ivar sub_ports:
     :ivar struct_port_type_defs:
@@ -143,26 +144,31 @@ class PortStructuredType:
     class Meta:
         name = "portStructuredType"
 
-    struct: PortStructuredType.Struct | None = field(
-        default=None,
+    struct_or_union_or_interface: (
+        PortStructuredType.Struct
+        | PortStructuredType.UnionType
+        | PortStructuredType.Interface
+    ) = field(
         metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    union: PortStructuredType.UnionType | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    interface: PortStructuredType.Interface | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "struct",
+                    "type": ForwardRef("PortStructuredType.Struct"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "union",
+                    "type": ForwardRef("PortStructuredType.UnionType"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "interface",
+                    "type": ForwardRef("PortStructuredType.Interface"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
+        }
     )
     vectors: ExtendedVectorsType | None = field(
         default=None,

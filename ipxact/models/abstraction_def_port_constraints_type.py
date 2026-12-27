@@ -19,27 +19,29 @@ class AbstractionDefPortConstraintsType:
     class Meta:
         name = "abstractionDefPortConstraintsType"
 
-    timing_constraint: list[TimingConstraint] = field(
+    timing_constraint_or_drive_constraint_or_load_constraint: list[
+        TimingConstraint | DriveConstraint | LoadConstraint
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "timingConstraint",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    drive_constraint: DriveConstraint | None = field(
-        default=None,
-        metadata={
-            "name": "driveConstraint",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    load_constraint: LoadConstraint | None = field(
-        default=None,
-        metadata={
-            "name": "loadConstraint",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "timingConstraint",
+                    "type": TimingConstraint,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "driveConstraint",
+                    "type": DriveConstraint,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "loadConstraint",
+                    "type": LoadConstraint,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
+            "min_occurs": 1,
         },
     )

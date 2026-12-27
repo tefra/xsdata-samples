@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.cell_class_value_type import CellClassValueType
 from ipxact.models.cell_function_value_type import CellFunctionValueType
@@ -14,12 +15,7 @@ class CellSpecification:
     """
     Used to provide a generic description of a technology library cell.
 
-    :ivar cell_function: Defines a technology library cell in library
-        independent fashion, based on specification of a cell function
-        and strength.
-    :ivar cell_class: Defines a technology library cell in library
-        independent fashion, based on specification of a cell class and
-        strength.
+    :ivar cell_function_or_cell_class:
     :ivar cell_strength: Indicates the desired strength of the specified
         cell.
     """
@@ -28,19 +24,22 @@ class CellSpecification:
         name = "cellSpecification"
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
-    cell_function: CellSpecification.CellFunction | None = field(
-        default=None,
+    cell_function_or_cell_class: (
+        CellSpecification.CellFunction | CellClassValueType
+    ) = field(
         metadata={
-            "name": "cellFunction",
-            "type": "Element",
-        },
-    )
-    cell_class: CellClassValueType | None = field(
-        default=None,
-        metadata={
-            "name": "cellClass",
-            "type": "Element",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "cellFunction",
+                    "type": ForwardRef("CellSpecification.CellFunction"),
+                },
+                {
+                    "name": "cellClass",
+                    "type": CellClassValueType,
+                },
+            ),
+        }
     )
     cell_strength: CellStrengthValueType | None = field(
         default=None,

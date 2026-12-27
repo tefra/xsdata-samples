@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.unsigned_bit_vector_expression import (
     UnsignedBitVectorExpression,
@@ -16,47 +17,61 @@ class WriteValueConstraintType:
 
     Absence of this element implies that any value that fits can be written
     to it.
-
-    :ivar write_as_read: writeAsRead indicates that only a value
-        immediately read before a write is a legal value to be written.
-    :ivar use_enumerated_values: useEnumeratedValues indicates that only
-        write enumeration value shall be legal values to be written.
-    :ivar minimum: The minimum legal value that may be written to a
-        field
-    :ivar maximum: The maximum legal value that may be written to a
-        field
     """
 
     class Meta:
         name = "writeValueConstraintType"
 
-    write_as_read: bool | None = field(
-        default=None,
+    choice: list[
+        WriteValueConstraintType.WriteAsRead
+        | WriteValueConstraintType.UseEnumeratedValues
+        | WriteValueConstraintType.Minimum
+        | WriteValueConstraintType.Maximum
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "writeAsRead",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "writeAsRead",
+                    "type": ForwardRef("WriteValueConstraintType.WriteAsRead"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "useEnumeratedValues",
+                    "type": ForwardRef(
+                        "WriteValueConstraintType.UseEnumeratedValues"
+                    ),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "minimum",
+                    "type": ForwardRef("WriteValueConstraintType.Minimum"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "maximum",
+                    "type": ForwardRef("WriteValueConstraintType.Maximum"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
+            "min_occurs": 1,
+            "max_occurs": 2,
         },
     )
-    use_enumerated_values: bool | None = field(
-        default=None,
-        metadata={
-            "name": "useEnumeratedValues",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    minimum: UnsignedBitVectorExpression | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    maximum: UnsignedBitVectorExpression | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
+
+    @dataclass(kw_only=True)
+    class WriteAsRead:
+        value: bool = field()
+
+    @dataclass(kw_only=True)
+    class UseEnumeratedValues:
+        value: bool = field()
+
+    @dataclass(kw_only=True)
+    class Minimum(UnsignedBitVectorExpression):
+        pass
+
+    @dataclass(kw_only=True)
+    class Maximum(UnsignedBitVectorExpression):
+        pass
