@@ -2,7 +2,6 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from enum import StrEnum
-from typing import Any
 
 from xsdata.models.datatype import XmlDateTime
 
@@ -168,22 +167,23 @@ class ResponderIdtype:
     class Meta:
         name = "ResponderIDType"
 
-    by_name: str | None = field(
-        default=None,
+    by_name_or_by_key: str | bytes = field(
         metadata={
-            "name": "ByName",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    by_key: bytes | None = field(
-        default=None,
-        metadata={
-            "name": "ByKey",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            "format": "base64",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ByName",
+                    "type": str,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "ByKey",
+                    "type": bytes,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                    "format": "base64",
+                },
+            ),
+        }
     )
 
 
@@ -309,20 +309,24 @@ class CrlvaluesType:
 
 @dataclass(frozen=True, kw_only=True)
 class CertificateValuesType:
-    encapsulated_x509_certificate: tuple[EncapsulatedPkidataType, ...] = field(
+    encapsulated_x509_certificate_or_other_certificate: tuple[
+        EncapsulatedPkidataType | AnyType, ...
+    ] = field(
         default_factory=tuple,
         metadata={
-            "name": "EncapsulatedX509Certificate",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    other_certificate: tuple[AnyType, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "OtherCertificate",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "EncapsulatedX509Certificate",
+                    "type": EncapsulatedPkidataType,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "OtherCertificate",
+                    "type": AnyType,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+            ),
         },
     )
     id: str | None = field(
@@ -716,21 +720,24 @@ class CertificateValues(CertificateValuesType):
 
 @dataclass(frozen=True, kw_only=True)
 class CertifiedRoleTypeV2:
-    x509_attribute_certificate: X509AttributeCertificate | None = field(
-        default=None,
+    x509_attribute_certificate_or_other_attribute_certificate: (
+        X509AttributeCertificate | OtherAttributeCertificate
+    ) = field(
         metadata={
-            "name": "X509AttributeCertificate",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    other_attribute_certificate: OtherAttributeCertificate | None = field(
-        default=None,
-        metadata={
-            "name": "OtherAttributeCertificate",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "X509AttributeCertificate",
+                    "type": X509AttributeCertificate,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "OtherAttributeCertificate",
+                    "type": OtherAttributeCertificate,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+            ),
+        }
     )
 
 
@@ -974,21 +981,26 @@ class CommitmentTypeIndicationType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         }
     )
-    object_reference: tuple[str, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "ObjectReference",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    all_signed_data_objects: object | None = field(
-        default=None,
-        metadata={
-            "name": "AllSignedDataObjects",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
+    object_reference_or_all_signed_data_objects: tuple[str | object, ...] = (
+        field(
+            default_factory=tuple,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ObjectReference",
+                        "type": str,
+                        "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                    },
+                    {
+                        "name": "AllSignedDataObjects",
+                        "type": object,
+                        "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                    },
+                ),
+                "min_occurs": 1,
+            },
+        )
     )
     commitment_type_qualifiers: CommitmentTypeQualifiersListType | None = (
         field(
@@ -1046,20 +1058,22 @@ class DataObjectFormatType:
 
 @dataclass(frozen=True, kw_only=True)
 class GenericTimeStampType:
-    include: tuple[Include, ...] = field(
+    include_or_reference_info: tuple[Include | ReferenceInfo, ...] = field(
         default_factory=tuple,
         metadata={
-            "name": "Include",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    reference_info: tuple[ReferenceInfo, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "ReferenceInfo",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "Include",
+                    "type": Include,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "ReferenceInfo",
+                    "type": ReferenceInfo,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+            ),
         },
     )
     canonicalization_method: CanonicalizationMethod | None = field(
@@ -1070,20 +1084,25 @@ class GenericTimeStampType:
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
         },
     )
-    encapsulated_time_stamp: tuple[EncapsulatedPkidataType, ...] = field(
+    encapsulated_time_stamp_or_xmltime_stamp: tuple[
+        EncapsulatedPkidataType | AnyType, ...
+    ] = field(
         default_factory=tuple,
         metadata={
-            "name": "EncapsulatedTimeStamp",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    xmltime_stamp: tuple[AnyType, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "XMLTimeStamp",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "EncapsulatedTimeStamp",
+                    "type": EncapsulatedPkidataType,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "XMLTimeStamp",
+                    "type": AnyType,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+            ),
+            "min_occurs": 1,
         },
     )
     id: str | None = field(
@@ -1249,19 +1268,17 @@ class DataObjectFormat(DataObjectFormatType):
 
 @dataclass(frozen=True, kw_only=True)
 class OtherTimeStampType(GenericTimeStampType):
-    include: Any = field(
-        init=False,
-        default=None,
-        metadata={
-            "type": "Ignore",
-        },
-    )
-    reference_info: tuple[ReferenceInfo, ...] = field(
+    include_or_reference_info: tuple[ReferenceInfo, ...] = field(
         default_factory=tuple,
         metadata={
-            "name": "ReferenceInfo",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ReferenceInfo",
+                    "type": ReferenceInfo,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+            ),
             "min_occurs": 1,
         },
     )
@@ -1269,21 +1286,24 @@ class OtherTimeStampType(GenericTimeStampType):
 
 @dataclass(frozen=True, kw_only=True)
 class SignaturePolicyIdentifierType:
-    signature_policy_id: SignaturePolicyIdType | None = field(
-        default=None,
+    signature_policy_id_or_signature_policy_implied: (
+        SignaturePolicyIdType | object
+    ) = field(
         metadata={
-            "name": "SignaturePolicyId",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    signature_policy_implied: object | None = field(
-        default=None,
-        metadata={
-            "name": "SignaturePolicyImplied",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "SignaturePolicyId",
+                    "type": SignaturePolicyIdType,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "SignaturePolicyImplied",
+                    "type": object,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+            ),
+        }
     )
 
 
@@ -1304,11 +1324,17 @@ class XadEstimeStampType(GenericTimeStampType):
     class Meta:
         name = "XAdESTimeStampType"
 
-    reference_info: Any = field(
-        init=False,
-        default=None,
+    include_or_reference_info: tuple[Include, ...] = field(
+        default_factory=tuple,
         metadata={
-            "type": "Ignore",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "Include",
+                    "type": Include,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+            ),
         },
     )
 
@@ -1480,117 +1506,98 @@ class SignerRoleV2(SignerRoleV2Type):
 
 @dataclass(frozen=True, kw_only=True)
 class UnsignedSignaturePropertiesType:
-    counter_signature: tuple[CounterSignature, ...] = field(
+    choice: tuple[
+        CounterSignature
+        | SignatureTimeStamp
+        | CompleteCertificateRefs
+        | CompleteRevocationRefs
+        | AttributeCertificateRefs
+        | AttributeRevocationRefs
+        | SigAndRefsTimeStamp
+        | RefsOnlyTimeStamp
+        | CertificateValues
+        | RevocationValues
+        | AttrAuthoritiesCertValues
+        | AttributeRevocationValues
+        | ArchiveTimeStamp
+        | object,
+        ...,
+    ] = field(
         default_factory=tuple,
         metadata={
-            "name": "CounterSignature",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    signature_time_stamp: tuple[SignatureTimeStamp, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "SignatureTimeStamp",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    complete_certificate_refs: tuple[CompleteCertificateRefs, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "CompleteCertificateRefs",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    complete_revocation_refs: tuple[CompleteRevocationRefs, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "CompleteRevocationRefs",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    attribute_certificate_refs: tuple[AttributeCertificateRefs, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "AttributeCertificateRefs",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    attribute_revocation_refs: tuple[AttributeRevocationRefs, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "AttributeRevocationRefs",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    sig_and_refs_time_stamp: tuple[SigAndRefsTimeStamp, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "SigAndRefsTimeStamp",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    refs_only_time_stamp: tuple[RefsOnlyTimeStamp, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "RefsOnlyTimeStamp",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    certificate_values: tuple[CertificateValues, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "CertificateValues",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    revocation_values: tuple[RevocationValues, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "RevocationValues",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    attr_authorities_cert_values: tuple[AttrAuthoritiesCertValues, ...] = (
-        field(
-            default_factory=tuple,
-            metadata={
-                "name": "AttrAuthoritiesCertValues",
-                "type": "Element",
-                "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-            },
-        )
-    )
-    attribute_revocation_values: tuple[AttributeRevocationValues, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "AttributeRevocationValues",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    archive_time_stamp: tuple[ArchiveTimeStamp, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "ArchiveTimeStamp",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.3.2#",
-        },
-    )
-    other_element: tuple[object, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##other",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "CounterSignature",
+                    "type": CounterSignature,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "SignatureTimeStamp",
+                    "type": SignatureTimeStamp,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "CompleteCertificateRefs",
+                    "type": CompleteCertificateRefs,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "CompleteRevocationRefs",
+                    "type": CompleteRevocationRefs,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "AttributeCertificateRefs",
+                    "type": AttributeCertificateRefs,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "AttributeRevocationRefs",
+                    "type": AttributeRevocationRefs,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "SigAndRefsTimeStamp",
+                    "type": SigAndRefsTimeStamp,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "RefsOnlyTimeStamp",
+                    "type": RefsOnlyTimeStamp,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "CertificateValues",
+                    "type": CertificateValues,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "RevocationValues",
+                    "type": RevocationValues,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "AttrAuthoritiesCertValues",
+                    "type": AttrAuthoritiesCertValues,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "AttributeRevocationValues",
+                    "type": AttributeRevocationValues,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "name": "ArchiveTimeStamp",
+                    "type": ArchiveTimeStamp,
+                    "namespace": "http://uri.etsi.org/01903/v1.3.2#",
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##other",
+                },
+            ),
         },
     )
     id: str | None = field(

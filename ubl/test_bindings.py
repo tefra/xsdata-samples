@@ -4,6 +4,7 @@ from pathlib import Path
 import pytest
 from lxml import etree
 
+from conftest import get_tags
 from ubl.models.maindoc import *
 
 cases = []
@@ -41,4 +42,6 @@ def test_serialize(schema, sample, xml_parser, xml_serializer, code_serializer):
         expected.write_text(result)
 
     validator = get_validator(schema)
-    validator.assertValid(etree.fromstring(result.encode()))
+    root = etree.fromstring(result.encode())
+    validator.assertValid(root)
+    assert get_tags(root) == get_tags(etree.parse(samples / sample).getroot())
