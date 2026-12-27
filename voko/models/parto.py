@@ -17,15 +17,20 @@ class Parto:
             "type": "Attribute",
         },
     )
-    sekcio: list[Sekcio] = field(
+    sekcio_or_art: list[Sekcio | Art] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-        },
-    )
-    art: list[Art] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "sekcio",
+                    "type": Sekcio,
+                },
+                {
+                    "name": "art",
+                    "type": Art,
+                },
+            ),
+            "min_occurs": 1,
         },
     )

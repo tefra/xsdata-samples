@@ -11,6 +11,9 @@
       <kap>
         <ofc>*</ofc>
         <tld/>i</kap>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
       <snc mrk="ir.0i.deAl">
         <dif>
           <ref tip="super" cel="mov.0igxi">Moviĝi</ref> per siaj membroj, per veturilo ks:
@@ -149,11 +152,11 @@
       <ref cel="rajd.0i">rajdi</ref>,
       <ref cel="vetur.0i">veturi</ref>
         </refgrp>
-        <trd lng="th">ไป</trd>
         <trdgrp lng="hu">
           <trd>megy</trd>,
       <trd>jár</trd>
         </trdgrp>
+        <trd lng="th">ไป</trd>
       </snc>
       <snc mrk="ir.0i.al">
         <dif>
@@ -329,14 +332,14 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="id">
-          <baz>arah</baz>mengarah</trd>
         <trdgrp lng="de">
           <trd>entlang <ind>führen</ind>
           </trd>,
     <trd>reichen <klr>(von..bis)</klr>
           </trd>
         </trdgrp>
+        <trd lng="id">
+          <baz>arah</baz>mengarah</trd>
       </snc>
       <snc mrk="ir.0i.funkcii">
         <dif>
@@ -358,7 +361,6 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="th">ทำงาน</trd>
         <trdgrp lng="hu">
           <trd>jár <klr tip="ind"> (működik)</klr>
           </trd>,
@@ -371,6 +373,7 @@
             <baz>kerja</baz>bekerja<klr> (ttg mesin dsb.)</klr>
           </trd>
         </trdgrp>
+        <trd lng="th">ทำงาน</trd>
       </snc>
       <snc mrk="ir.0i.progresi">
         <uzo tip="stl">FIG</uzo>
@@ -442,21 +445,26 @@
       </ekz>
         </dif>
         <trd lng="de">verlaufen</trd>
-        <trd lng="id">
-          <baz>jalan</baz>berjalan</trd>
         <trdgrp lng="hu">
           <trd>megy <klr tip="ind">(halad)</klr>
           </trd>,
       <trd>halad</trd>
         </trdgrp>
+        <trd lng="id">
+          <baz>jalan</baz>berjalan</trd>
       </snc>
-      <gra>
-        <vspec>ntr</vspec>
-      </gra>
       <trd lng="af">loop</trd>
       <trd lng="am">መራመድ</trd>
       <trd lng="ar">سير</trd>
       <trd lng="az">gəzmək</trd>
+      <trdgrp lng="be">
+        <trd>ісьці</trd>,
+    <trd>хадзіць</trd>
+      </trdgrp>
+      <trdgrp lng="bg">
+        <trd>вървя</trd>,
+    <trd>ходя</trd>
+      </trdgrp>
       <trd lng="bn">পদব্রজে
   ভ্রমণ</trd>
       <trd lng="bo">གོམ་པ་རྒྱག་</trd>
@@ -474,6 +482,16 @@
       <trd lng="es">ir</trd>
       <trd lng="et">minna</trd>
       <trd lng="eu">oinez</trd>
+      <trdgrp lng="fr">
+        <trd>
+          <ofc>*</ofc>aller<klr tip="ind"> (v., tous sens)</klr>
+        </trd>,
+    <trd>marcher<klr tip="ind"> (fonctionner)</klr>
+        </trd>,
+    <trd>tourner<klr tip="ind"> (fonctionner)</klr>
+        </trd>,
+    <trd>fonctionner</trd>
+      </trdgrp>
       <trd lng="fy">kuier</trd>
       <trd lng="ga">siúl</trd>
       <trd lng="gd">coiseachd</trd>
@@ -496,6 +514,10 @@
       <trd lng="km">ដើរ</trd>
       <trd lng="kn">ನಡೆಯಲು</trd>
       <trd lng="ko">도보</trd>
+      <trdgrp lng="ku">
+        <trd>çûyîn</trd>,
+    <trd>çûn</trd>
+      </trdgrp>
       <trd lng="ky">басуу</trd>
       <trd lng="lat">ambulate</trd>
       <trd lng="lo">ຍ່າງ</trd>
@@ -545,29 +567,6 @@
       <trd lng="xh">ukuhamba</trd>
       <trd lng="yi">ℷיין</trd>
       <trd lng="yo">rin</trd>
-      <trd lng="zu">uhambe</trd>
-      <trdgrp lng="be">
-        <trd>ісьці</trd>,
-    <trd>хадзіць</trd>
-      </trdgrp>
-      <trdgrp lng="bg">
-        <trd>вървя</trd>,
-    <trd>ходя</trd>
-      </trdgrp>
-      <trdgrp lng="fr">
-        <trd>
-          <ofc>*</ofc>aller<klr tip="ind"> (v., tous sens)</klr>
-        </trd>,
-    <trd>marcher<klr tip="ind"> (fonctionner)</klr>
-        </trd>,
-    <trd>tourner<klr tip="ind"> (fonctionner)</klr>
-        </trd>,
-    <trd>fonctionner</trd>
-      </trdgrp>
-      <trdgrp lng="ku">
-        <trd>çûyîn</trd>,
-    <trd>çûn</trd>
-      </trdgrp>
       <trdgrp lng="zh">
         <trd>跞 <pr>lì</pr>
         </trd>,
@@ -592,6 +591,7 @@
     <trd>行走 <pr>xíngzǒu</pr>
         </trd>
       </trdgrp>
+      <trd lng="zu">uhambe</trd>
     </drv>
     <drv mrk="ir.0o">
       <kap>
@@ -615,8 +615,6 @@
       </ekz>
         </dif>
         <trd lng="de">Gehen</trd>
-        <trd lng="id">
-          <baz>pergi</baz>kepergian</trd>
         <trdgrp lng="es">
           <trd>ronda</trd>,
       <trd>paso<klr> (manera de andar)</klr>
@@ -636,8 +634,47 @@
       <trd>járás <klr tip="ind">(-mód)</klr>
           </trd>
         </trdgrp>
+        <trd lng="id">
+          <baz>pergi</baz>kepergian</trd>
       </snc>
       <snc mrk="ir.0o.alcela">
+        <dif>
+      Moviĝo al iu loko, iu celo:
+      <ekz>
+            <tld/>o kaj reveno
+        <fnt>
+              <bib>DKM</bib>
+              <lok>Ĉapitro LXIII</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+            <tld/>o en la preĝejon havis la karakteron de festotaga vizito
+        <fnt>
+              <bib>Fab4</bib>
+              <lok>Historio el la dunoj</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        post pli ol dek senrezultataj <tld/>oj al la informa oficejo, Ludovikino <nom>Zminska</nom>
+        sciigis al la juna virino, ke ŝi ricevis por ŝi lecionon
+        <fnt>
+              <bib>Marta</bib>
+            </fnt>;
+      </ekz>
+          <ekz>
+        konstantaj haltoj kaj turniĝoj ne faciligis la <tld/>on
+        <fnt>
+              <bib>ChV</bib>
+              <lok>2</lok>
+            </fnt>;
+      </ekz>
+          <ekz>
+        unua paŝo <tld/>on direktas
+        <fnt>
+              <bib>PrV</bib>
+            </fnt>.
+      </ekz>
+        </dif>
         <subsnc mrk="ir.0o.irantaro">
           <dif>
         Moviĝo de <tld/>antaro; milit<tld/>o, procesio ks:
@@ -690,43 +727,6 @@
           <trd lng="en">move</trd>
           <trd lng="id">jalannya (permainan)</trd>
         </subsnc>
-        <dif>
-      Moviĝo al iu loko, iu celo:
-      <ekz>
-            <tld/>o kaj reveno
-        <fnt>
-              <bib>DKM</bib>
-              <lok>Ĉapitro LXIII</lok>
-            </fnt>;
-      </ekz>
-          <ekz>
-            <tld/>o en la preĝejon havis la karakteron de festotaga vizito
-        <fnt>
-              <bib>Fab4</bib>
-              <lok>Historio el la dunoj</lok>
-            </fnt>;
-      </ekz>
-          <ekz>
-        post pli ol dek senrezultataj <tld/>oj al la informa oficejo, Ludovikino <nom>Zminska</nom>
-        sciigis al la juna virino, ke ŝi ricevis por ŝi lecionon
-        <fnt>
-              <bib>Marta</bib>
-            </fnt>;
-      </ekz>
-          <ekz>
-        konstantaj haltoj kaj turniĝoj ne faciligis la <tld/>on
-        <fnt>
-              <bib>ChV</bib>
-              <lok>2</lok>
-            </fnt>;
-      </ekz>
-          <ekz>
-        unua paŝo <tld/>on direktas
-        <fnt>
-              <bib>PrV</bib>
-            </fnt>.
-      </ekz>
-        </dif>
         <trd lng="de">Gang <klr>(zu...)</klr>
         </trd>
         <trdgrp lng="es">
@@ -854,8 +854,6 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="es">progreso</trd>
-        <trd lng="id">jalan</trd>
         <trdgrp lng="de">
           <trd>Gang <klr>(Verlauf)</klr>
           </trd>,
@@ -863,23 +861,20 @@
       <trd>Ausgang <klr>(Verlauf)</klr>
           </trd>
         </trdgrp>
+        <trd lng="es">progreso</trd>
         <trdgrp lng="hu">
           <trd>menet</trd>,
       <trd>haladás</trd>
         </trdgrp>
+        <trd lng="id">jalan</trd>
       </snc>
-      <trd lng="en">motion</trd>
-      <trd lng="nl">gang</trd>
-      <trd lng="pl">chód</trd>
-      <trd lng="pt">ida<klr tip="amb"> (ação)</klr>
-      </trd>
-      <trd lng="uk">хід</trd>
       <trdgrp lng="be">
         <trd>ход</trd>,
     <trd>рух</trd>,
     <trd>прасуваньне</trd>,
     <trd>пасуваньне</trd>
       </trdgrp>
+      <trd lng="en">motion</trd>
       <trdgrp lng="es">
         <trd>marcha</trd>,
     <trd>funcionamiento</trd>
@@ -903,10 +898,15 @@
     <trd>動き  <pr>うごき</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">gang</trd>
+      <trd lng="pl">chód</trd>
+      <trd lng="pt">ida<klr tip="amb"> (ação)</klr>
+      </trd>
       <trdgrp lng="ru">
         <trd>ход</trd>,
     <trd>хождение</trd>
       </trdgrp>
+      <trd lng="uk">хід</trd>
     </drv>
     <drv mrk="ir.0ado">
       <kap>
@@ -978,9 +978,6 @@
       </ekz>
         </dif>
       </snc>
-      <trd lng="id">
-        <baz>jalan</baz>perjalanan</trd>
-      <trd lng="pl">chodzenie</trd>
       <trdgrp lng="be">
         <trd>хаджэньне</trd>,
     <trd>хадзеньне</trd>
@@ -990,6 +987,8 @@
     <trd>Gang<klr>(art)</klr>
         </trd>
       </trdgrp>
+      <trd lng="id">
+        <baz>jalan</baz>perjalanan</trd>
       <trdgrp lng="ja">
         <trd>進行  <pr>しんこう</pr>
         </trd>,
@@ -1000,6 +999,7 @@
     <trd>作動  <pr>さどう</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">chodzenie</trd>
       <trdgrp lng="zh">
         <trd>蹡 <pr>qiāng</pr>
         </trd>,
@@ -1054,8 +1054,6 @@
       <trd lng="be">гурт <klr>(тых хто йдзе
   разам)</klr>
       </trd>
-      <trd lng="zh">行列 <pr>hángliè</pr>
-      </trd>
       <trdgrp lng="de">
         <trd>Zug <klr>(Gruppe)</klr>
         </trd>,
@@ -1082,6 +1080,8 @@
     <trd>defilada</trd>,
     <trd>eskorta</trd>
       </trdgrp>
+      <trd lng="zh">行列 <pr>hángliè</pr>
+      </trd>
     </drv>
     <drv mrk="ir.0ebla">
       <kap>
@@ -1122,19 +1122,6 @@
       </ekz>
         </dif>
       </snc>
-      <trd lng="de">gangbar</trd>
-      <trd lng="en">attainable <klr>(for going to)</klr>
-      </trd>
-      <trd lng="fr">praticable<klr tip="ind"> (en p. d'une
-  voie)</klr>
-      </trd>
-      <trd lng="hu">járható</trd>
-      <trd lng="nl">begaanbaar</trd>
-      <trd lng="pl">przejezdna <klr>(droga)</klr>
-      </trd>
-      <trd lng="pt">viável</trd>
-      <trd lng="ru">проходимый</trd>
-      <trd lng="uk">прохідний</trd>
       <trdgrp lng="be">
         <trd>праходны</trd>,
     <trd>прахадны</trd>
@@ -1143,11 +1130,18 @@
         <trd>transitable</trd>,
     <trd>practicable</trd>
       </trdgrp>
+      <trd lng="de">gangbar</trd>
+      <trd lng="en">attainable <klr>(for going to)</klr>
+      </trd>
       <trdgrp lng="es">
         <trd>transitable</trd>,
     <trd>practicable</trd>,
     <trd>andadero</trd>
       </trdgrp>
+      <trd lng="fr">praticable<klr tip="ind"> (en p. d'une
+  voie)</klr>
+      </trd>
+      <trd lng="hu">járható</trd>
       <trdgrp lng="id">
         <trd>dapat dicapai</trd>,
     <trd>
@@ -1159,6 +1153,12 @@
     <trd>通れる  <pr>とおれる</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">begaanbaar</trd>
+      <trd lng="pl">przejezdna <klr>(droga)</klr>
+      </trd>
+      <trd lng="pt">viável</trd>
+      <trd lng="ru">проходимый</trd>
+      <trd lng="uk">прохідний</trd>
     </drv>
     <drv mrk="ir.0ejo">
       <kap>
@@ -1267,20 +1267,16 @@
         </refgrp>
         <trd lng="de">Lebensweg</trd>
       </snc>
-      <trd lng="ca">camí</trd>
-      <trd lng="en">path</trd>
-      <trd lng="oc">camin</trd>
-      <trd lng="pl">przejście</trd>
-      <trd lng="pt">caminho</trd>
-      <trd lng="ru">путь</trd>
       <trdgrp lng="be">
         <trd>шлях</trd>,
     <trd>праход</trd>
       </trdgrp>
+      <trd lng="ca">camí</trd>
       <trdgrp lng="de">
         <trd>Weg</trd>,
     <trd>Bahn</trd>
       </trdgrp>
+      <trd lng="en">path</trd>
       <trdgrp lng="es">
         <trd>camino</trd>,
     <trd>sendero</trd>
@@ -1308,6 +1304,10 @@
         <trd>weg</trd>,
     <trd>baan</trd>
       </trdgrp>
+      <trd lng="oc">camin</trd>
+      <trd lng="pl">przejście</trd>
+      <trd lng="pt">caminho</trd>
+      <trd lng="ru">путь</trd>
       <trdgrp lng="zh">
         <trd>蹊径 <pr>xījìng</pr>
         </trd>,
@@ -1393,10 +1393,6 @@
       <ref cel="send.0i.iun">sendi<sncref/>
           </ref>
         </refgrp>
-        <trd lng="de">antreiben</trd>
-        <trd lng="en">make <ind>move</ind>
-        </trd>
-        <trd lng="es">mover</trd>
         <trdgrp lng="be">
           <trd>прымушаць
       <ind>ісьці</ind>
@@ -1405,6 +1401,10 @@
       <ind>рух</ind>
           </trd>
         </trdgrp>
+        <trd lng="de">antreiben</trd>
+        <trd lng="en">make <ind>move</ind>
+        </trd>
+        <trd lng="es">mover</trd>
         <trdgrp lng="hu">
           <trd>járat</trd>,
       <trd>menet</trd>
@@ -1451,8 +1451,6 @@
         </trd>
         <trd lng="es">hacer funcionar</trd>
         <trd lng="hu">működtet</trd>
-        <trd lng="nl">doen <ind>gaan</ind>
-        </trd>
         <trdgrp lng="id">
           <trd>
             <baz>fungsi</baz>memfungsikan</trd>,
@@ -1461,6 +1459,8 @@
       <trd>
             <baz>nyala</baz>menyalakan</trd>
         </trdgrp>
+        <trd lng="nl">doen <ind>gaan</ind>
+        </trd>
       </snc>
       <snc mrk="ir.0igi.irebligi">
         <dif>
@@ -1491,9 +1491,6 @@
           <baz>tuntun</baz>menuntun</trd>
         <trd lng="nl">leiden</trd>
       </snc>
-      <trd lng="pl">uruchomić</trd>
-      <trd lng="pt">fazer <ind>ir</ind>
-      </trd>
       <trdgrp lng="de">
         <trd>führen</trd>,
     <trd>schicken</trd>,
@@ -1515,6 +1512,9 @@
     <trd>作動させる  <pr>さどうさせる</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">uruchomić</trd>
+      <trd lng="pt">fazer <ind>ir</ind>
+      </trd>
       <trdgrp lng="ru">
         <trd>привести в
     движение</trd>,
@@ -1560,34 +1560,37 @@
       <ref cel="stilz.0o">stilzo</ref>
         </refgrp>
       </snc>
+      <trdgrp lng="be">
+        <trd>дыба</trd>,
+    <trd>хадуля</trd>
+      </trdgrp>
       <trd lng="ca">xanca</trd>
       <trd lng="de">Stelze</trd>
       <trd lng="en">stilt</trd>
       <trd lng="es">zanco</trd>
       <trd lng="fr">échasse</trd>
       <trd lng="hu">gólyaláb</trd>
-      <trd lng="ja">竹馬  <pr>たけうま</pr>
-      </trd>
-      <trd lng="nl">stelt</trd>
-      <trd lng="pl">szczudło</trd>
-      <trd lng="ru">ходуля</trd>
-      <trd lng="zh">跷 <pr>qiāo</pr>
-      </trd>
-      <trdgrp lng="be">
-        <trd>дыба</trd>,
-    <trd>хадуля</trd>
-      </trdgrp>
       <trdgrp lng="id">
         <trd>jangkungan</trd>,
     <trd>egrang</trd>
       </trdgrp>
+      <trd lng="ja">竹馬  <pr>たけうま</pr>
+      </trd>
+      <trd lng="nl">stelt</trd>
+      <trd lng="pl">szczudło</trd>
       <trdgrp lng="pt">
         <trd>andas</trd>,
     <trd>pernas-de-pau</trd>
       </trdgrp>
+      <trd lng="ru">ходуля</trd>
+      <trd lng="zh">跷 <pr>qiāo</pr>
+      </trd>
     </drv>
     <drv mrk="ir.al0i">
       <kap>al<tld/>i</kap>
+      <gra>
+        <vspec>x</vspec>
+      </gra>
       <snc mrk="ir.al0i.KOMUNE">
         <dif>
       Moviĝi por atingi iun aŭ ion:
@@ -1686,7 +1689,6 @@
       <ref cel="ating.0i">atingi</ref>,
       <ref cel="vizit.0i">viziti</ref>
         </refgrp>
-        <trd lng="th">ไปยัง</trd>
         <trdgrp lng="id">
           <trd>
             <baz>tuju</baz>tertuju</trd>,
@@ -1695,6 +1697,7 @@
       <trd>
             <baz>tuju</baz>menuju</trd>
         </trdgrp>
+        <trd lng="th">ไปยัง</trd>
       </snc>
       <snc mrk="ir.al0i.FIG">
         <dif>
@@ -1767,15 +1770,6 @@
         <trd lng="id">
           <baz>dekat</baz>mendekati</trd>
       </snc>
-      <gra>
-        <vspec>x</vspec>
-      </gra>
-      <trd lng="pl">przystępować</trd>
-      <trd lng="pt">dirigir-se para</trd>
-      <trd lng="ru">подойти</trd>
-      <trd lng="uk">підходити <klr>(до
-  чого-н.)</klr>
-      </trd>
       <trdgrp lng="be">
         <trd>падыходзіць</trd>,
     <trd>набліжацца</trd>
@@ -1815,6 +1809,12 @@
         <trd>gaan naar</trd>,
     <trd>benaderen</trd>
       </trdgrp>
+      <trd lng="pl">przystępować</trd>
+      <trd lng="pt">dirigir-se para</trd>
+      <trd lng="ru">подойти</trd>
+      <trd lng="uk">підходити <klr>(до
+  чого-н.)</klr>
+      </trd>
     </drv>
     <drv mrk="ir.al0o">
       <kap>
@@ -1947,13 +1947,13 @@
       <trd>ancangan</trd>
         </trdgrp>
       </snc>
-      <trd lng="ca">accés</trd>
-      <trd lng="de">Zugang</trd>
-      <trd lng="en">approach</trd>
       <trdgrp lng="be">
         <trd>падыход</trd>,
     <trd>надыход</trd>
       </trdgrp>
+      <trd lng="ca">accés</trd>
+      <trd lng="de">Zugang</trd>
+      <trd lng="en">approach</trd>
       <trdgrp lng="ja">
         <trd>接近  <pr>せっきん</pr>
         </trd>,
@@ -2006,11 +2006,11 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="th">เข้าถึงได้</trd>
         <trdgrp lng="de">
           <trd>begehbar</trd>,
       <trd>erreichbar</trd>
         </trdgrp>
+        <trd lng="th">เข้าถึงได้</trd>
       </snc>
       <snc mrk="ir.al0ebla.FIG">
         <uzo tip="stl">FIG</uzo>
@@ -2035,10 +2035,6 @@
         </dif>
         <trd lng="de">zugänglich</trd>
       </snc>
-      <trd lng="en">accessible</trd>
-      <trd lng="fr">accessible</trd>
-      <trd lng="zh">易取得 <pr>yìqǔdé</pr>
-      </trd>
       <trdgrp lng="be">
         <trd>даступны</trd>,
     <trd>дасяжны</trd>
@@ -2047,6 +2043,8 @@
         <trd>accessible</trd>,
     <trd>abordable</trd>
       </trdgrp>
+      <trd lng="en">accessible</trd>
+      <trd lng="fr">accessible</trd>
       <trdgrp lng="id">
         <trd>dapat diakses</trd>,
     <trd>
@@ -2068,9 +2066,14 @@
         <trd>досяжний</trd>,
     <trd>доступний</trd>
       </trdgrp>
+      <trd lng="zh">易取得 <pr>yìqǔdé</pr>
+      </trd>
     </drv>
     <drv mrk="ir.antaux0i">
       <kap>antaŭ<tld/>i</kap>
+      <gra>
+        <vspec>x</vspec>
+      </gra>
       <snc mrk="ir.antaux0i.KOMUNE">
         <dif>
           <tld lit="I"/>i antaŭ io aŭ iu:
@@ -2103,11 +2106,6 @@
       <ref cel="gvid.0i.vojo">gvidi<sncref/>
           </ref>
         </refgrp>
-        <trd lng="es">preceder</trd>
-        <trd lng="fr">précéder</trd>
-        <trd lng="nl">voorgaan</trd>
-        <trd lng="pl">przodować</trd>
-        <trd lng="ru">предшествовать</trd>
         <trdgrp lng="be">
           <trd>ісьці
       <ind>наперадзе</ind>
@@ -2126,6 +2124,8 @@
       <trd>
             <ind>go</ind> straight ahead</trd>
         </trdgrp>
+        <trd lng="es">preceder</trd>
+        <trd lng="fr">précéder</trd>
         <trdgrp lng="hu">
           <trd>elöl megy</trd>,
       <trd>elöl halad</trd>,
@@ -2137,10 +2137,13 @@
       <trd>
             <baz>dulu</baz>mendului</trd>
         </trdgrp>
+        <trd lng="nl">voorgaan</trd>
+        <trd lng="pl">przodować</trd>
         <trdgrp lng="pt">
           <trd>preceder</trd>,
       <trd>anteceder</trd>
         </trdgrp>
+        <trd lng="ru">предшествовать</trd>
         <trdgrp lng="uk">
           <trd>іти попереду</trd>,
       <trd>випереджати</trd>
@@ -2175,13 +2178,13 @@
         <trd lng="id">maju</trd>
         <trd lng="pl">postępować</trd>
       </snc>
-      <gra>
-        <vspec>x</vspec>
-      </gra>
       <trd lng="ca">precedir</trd>
     </drv>
     <drv mrk="ir.antauxen0i">
       <kap>antaŭen<tld/>i</kap>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
       <snc mrk="ir.antauxen0i.KOMUNE">
         <dif>
           <tld lit="I"/>i celante antaŭen:
@@ -2213,14 +2216,6 @@
       </ekz>
         </rim>
       </snc>
-      <gra>
-        <vspec>ntr</vspec>
-      </gra>
-      <trd lng="hu">előre megy</trd>
-      <trd lng="id">maju</trd>
-      <trd lng="nl">vooruitgaan</trd>
-      <trd lng="oc">avançar</trd>
-      <trd lng="pl">iść naprzód</trd>
       <trdgrp lng="be">
         <trd>ісьці <ind>наперад</ind>
         </trd>,
@@ -2253,6 +2248,11 @@
         </trd>,
     <trd>progresser</trd>
       </trdgrp>
+      <trd lng="hu">előre megy</trd>
+      <trd lng="id">maju</trd>
+      <trd lng="nl">vooruitgaan</trd>
+      <trd lng="oc">avançar</trd>
+      <trd lng="pl">iść naprzód</trd>
       <trdgrp lng="pt">
         <trd>avançar</trd>,
     <trd>adiantar-se</trd>
@@ -2278,6 +2278,9 @@
     </drv>
     <drv mrk="ir.cxirkaux0i">
       <kap>ĉirkaŭ<tld/>i</kap>
+      <gra>
+        <vspec>x</vspec>
+      </gra>
       <snc mrk="ir.cxirkaux0i.lauxrondo">
         <dif>
       Moviĝi ĉirkaŭ io aŭ iu, formante rondon,
@@ -2378,8 +2381,6 @@
         <trd lng="fr">contournable</trd>
           </ekz>
         </dif>
-        <trd lng="hu">kikerül <klr tip="ind">(vmit)</klr>
-        </trd>
         <trdgrp lng="de">
           <trd>umgehen</trd>
         </trdgrp>
@@ -2392,6 +2393,8 @@
       <trd>faire un <ind>détour</ind>
           </trd>
         </trdgrp>
+        <trd lng="hu">kikerül <klr tip="ind">(vmit)</klr>
+        </trd>
       </snc>
       <snc mrk="ir.cxirkaux0i.cxien">
         <dif>
@@ -2443,28 +2446,20 @@
           </trd>.
     </trdgrp>
       </snc>
-      <gra>
-        <vspec>x</vspec>
-      </gra>
-      <trd lng="bo">སྐོར་ར་རྒྱག་</trd>
-      <trd lng="id">
-        <baz>keliling</baz>berkeliling</trd>
-      <trd lng="nl">rondgaan</trd>
-      <trd lng="pl">okrążać</trd>
-      <trd lng="uk">обходити
-  <klr>(навколо)</klr>
-      </trd>
-      <trd lng="zh">巡回 <pr>xúnhuí</pr>
-      </trd>
       <trdgrp lng="be">
         <trd>абыходзіць</trd>,
     <trd>абысьці</trd>
       </trdgrp>
+      <trd lng="bo">སྐོར་ར་རྒྱག་</trd>
       <trdgrp lng="en">
         <trd>
           <ind>go</ind> around</trd>,
     <trd>circulate</trd>
       </trdgrp>
+      <trd lng="id">
+        <baz>keliling</baz>berkeliling</trd>
+      <trd lng="nl">rondgaan</trd>
+      <trd lng="pl">okrążać</trd>
       <trdgrp lng="pt">
         <trd>circular</trd>,
     <trd>rodear</trd>
@@ -2473,9 +2468,17 @@
         <trd>обойти</trd>,
     <trd>обходить</trd>
       </trdgrp>
+      <trd lng="uk">обходити
+  <klr>(навколо)</klr>
+      </trd>
+      <trd lng="zh">巡回 <pr>xúnhuí</pr>
+      </trd>
     </drv>
     <drv mrk="ir.de0i">
       <kap>de<tld/>i</kap>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
       <snc mrk="ir.de0i.KOMUNE">
         <dif>
           <tld lit="I"/>i komencante de iu loko, punkto:
@@ -2564,19 +2567,6 @@
           </ekz>
         </dif>
       </snc>
-      <gra>
-        <vspec>ntr</vspec>
-      </gra>
-      <trd lng="en">get <ind>go</ind>ing</trd>
-      <trd lng="hu">kiindul <klr tip="amb">(vhonnan)</klr>
-      </trd>
-      <trd lng="id">berangkat</trd>
-      <trd lng="nl">vertrekken</trd>
-      <trd lng="pl">wychodzić <klr>(z miejsca)</klr>
-      </trd>
-      <trd lng="pt">ir-se</trd>
-      <trd lng="zh">走 <pr>zǒu</pr>
-      </trd>
       <trdgrp lng="be">
         <trd>адыходзіць <klr>(ад
     месца)</klr>
@@ -2591,6 +2581,7 @@
     <trd>losgehen</trd>,
     <trd>verlassen</trd>
       </trdgrp>
+      <trd lng="en">get <ind>go</ind>ing</trd>
       <trdgrp lng="es">
         <trd>partir</trd>,
     <trd>distanciarse</trd>
@@ -2600,12 +2591,19 @@
     <trd>quitter</trd>,
     <trd>s'<ind>éloigner</ind> (de)</trd>
       </trdgrp>
+      <trd lng="hu">kiindul <klr tip="amb">(vhonnan)</klr>
+      </trd>
+      <trd lng="id">berangkat</trd>
       <trdgrp lng="ja">
         <trd>離れる  <pr>はなれる</pr>
         </trd>,
     <trd>立ち去る  <pr>たちさる</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">vertrekken</trd>
+      <trd lng="pl">wychodzić <klr>(z miejsca)</klr>
+      </trd>
+      <trd lng="pt">ir-se</trd>
       <trdgrp lng="ru">
         <trd>отойти <klr>(от
     чего-то)</klr>
@@ -2620,10 +2618,15 @@
     чого-н.)</klr>
         </trd>
       </trdgrp>
+      <trd lng="zh">走 <pr>zǒu</pr>
+      </trd>
     </drv>
     <drv mrk="ir.dis0i">
       <kap>
         <ofc>*</ofc>dis<tld/>i</kap>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
       <snc mrk="ir.dis0i.KOMUNE">
         <dif>
           <tld lit="I"/>i en diversajn direktojn:
@@ -2670,18 +2673,7 @@
         <trd lng="zh">散摊子 <pr>sàntānzi</pr>
         </trd>
       </snc>
-      <gra>
-        <vspec>ntr</vspec>
-      </gra>
       <trd lng="be">разыходзіцца</trd>
-      <trd lng="pl">rozchodzić się</trd>
-      <trd lng="pt">separar-se</trd>
-      <trd lng="ru">разойтись</trd>
-      <trd lng="uk">розходитися <klr>(у
-  різні боки)</klr>
-      </trd>
-      <trd lng="zh">分手 <pr>fēnshǒu</pr>
-      </trd>
       <trdgrp lng="de">
         <trd>auseinander <ind>gehen</ind>
         </trd>,
@@ -2741,9 +2733,20 @@
     <trd>uit elkaar <ind>gaan</ind>
         </trd>
       </trdgrp>
+      <trd lng="pl">rozchodzić się</trd>
+      <trd lng="pt">separar-se</trd>
+      <trd lng="ru">разойтись</trd>
+      <trd lng="uk">розходитися <klr>(у
+  різні боки)</klr>
+      </trd>
+      <trd lng="zh">分手 <pr>fēnshǒu</pr>
+      </trd>
     </drv>
     <drv mrk="ir.ek0i">
       <kap>ek<tld/>i</kap>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
       <snc mrk="ir.ek0i.KOMUNE">
         <dif>
       Komenci <tld/>i:
@@ -2784,15 +2787,27 @@
       </ekz>
         </dif>
       </snc>
-      <gra>
-        <vspec>ntr</vspec>
-      </gra>
+      <trdgrp lng="be">
+        <trd>пачынаць <ind>рух</ind>
+        </trd>,
+    <trd>выпраўляцца</trd>,
+    <trd>рушыць</trd>
+      </trdgrp>
       <trd lng="bg">отивам</trd>
+      <trdgrp lng="de">
+        <trd>losgehen</trd>,
+    <trd>aufbrechen</trd>
+      </trdgrp>
       <trd lng="en">begin to <ind>go</ind>
       </trd>
       <trd lng="es">partir</trd>
       <trd lng="fr">partir</trd>
       <trd lng="hu">elindul</trd>
+      <trdgrp lng="id">
+        <trd>mulai bergerak</trd>,
+    <trd>mulai berjalan</trd>,
+    <trd>mulai pergi</trd>
+      </trdgrp>
       <trd lng="ja">出発する  <pr>しゅっぱつする</pr>
       </trd>
       <trd lng="nl">vertrekken</trd>
@@ -2800,21 +2815,6 @@
       <trd lng="pt">pôr-se em <ind>marcha</ind>
       </trd>
       <trd lng="ru">пойти</trd>
-      <trdgrp lng="be">
-        <trd>пачынаць <ind>рух</ind>
-        </trd>,
-    <trd>выпраўляцца</trd>,
-    <trd>рушыць</trd>
-      </trdgrp>
-      <trdgrp lng="de">
-        <trd>losgehen</trd>,
-    <trd>aufbrechen</trd>
-      </trdgrp>
-      <trdgrp lng="id">
-        <trd>mulai bergerak</trd>,
-    <trd>mulai berjalan</trd>,
-    <trd>mulai pergi</trd>
-      </trdgrp>
       <trdgrp lng="zh">
         <trd>起程 <pr>qǐchéng</pr>
         </trd>,
@@ -2829,6 +2829,9 @@
     <drv mrk="ir.el0i">
       <kap>
         <ofc>*</ofc>el<tld/>i</kap>
+      <gra>
+        <vspec>x</vspec>
+      </gra>
       <snc mrk="ir.el0i.eksteren">
         <dif>
           <tld lit="I"/>i eksteren el iu loko:
@@ -2982,9 +2985,6 @@
         </refgrp>
         <trd lng="ar">خَرَجَ -ُ
     خُرُوجًا</trd>
-        <trd lng="id">keluar</trd>
-        <trd lng="nl">verlaten</trd>
-        <trd lng="th">ออกจาก</trd>
         <trdgrp lng="de">
           <trd>nach <ind>draußen gehen</ind>
           </trd>,
@@ -3008,6 +3008,9 @@
           <trd>kimegy</trd>,
       <trd>kiindul</trd>
         </trdgrp>
+        <trd lng="id">keluar</trd>
+        <trd lng="nl">verlaten</trd>
+        <trd lng="th">ออกจาก</trd>
         <trdgrp lng="zh">
           <trd>出去 <pr>chūqù</pr>
           </trd>,
@@ -3059,16 +3062,14 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="en">
-          <ind>step</ind> out <klr>(in public)</klr>
-        </trd>
-        <trd lng="hu">megjelenik</trd>
-        <trd lng="id">terbit</trd>
         <trdgrp lng="de">
           <trd>nach <ind>außen</ind> gehen</trd>,
       <trd>
             <klr>sich </klr>zeigen</trd>
         </trdgrp>
+        <trd lng="en">
+          <ind>step</ind> out <klr>(in public)</klr>
+        </trd>
         <trdgrp lng="es">
           <trd>salir</trd>,
       <trd>publicar</trd>,
@@ -3081,15 +3082,10 @@
           </trd>,
       <trd>annoncer</trd>
         </trdgrp>
+        <trd lng="hu">megjelenik</trd>
+        <trd lng="id">terbit</trd>
       </snc>
-      <gra>
-        <vspec>x</vspec>
-      </gra>
       <trd lng="be">выходзіць</trd>
-      <trd lng="pl">wychodzić</trd>
-      <trd lng="pt">sair</trd>
-      <trd lng="ru">выйти</trd>
-      <trd lng="uk">виходити</trd>
       <trdgrp lng="ca">
         <trd>sortir</trd>,
     <trd>eixir</trd>
@@ -3102,6 +3098,10 @@
     <trd>抜け出る  <pr>ぬけでる</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">wychodzić</trd>
+      <trd lng="pt">sair</trd>
+      <trd lng="ru">выйти</trd>
+      <trd lng="uk">виходити</trd>
     </drv>
     <drv mrk="ir.el0ejo">
       <kap>el<tld/>ejo</kap>
@@ -3139,6 +3139,11 @@
         <trd lng="de">Ausgang</trd>
         <trd lng="en">exit</trd>
         <trd lng="es">salida</trd>
+        <trdgrp lng="fr">
+          <trd>sortie<klr tip="ind"> (lieu)</klr>
+          </trd>,
+      <trd>issue</trd>
+        </trdgrp>
         <trd lng="hu">kijárat</trd>
         <trd lng="id">pintu keluar</trd>
         <trd lng="nl">uitgang</trd>
@@ -3150,11 +3155,6 @@
         <trd lng="vo">segol</trd>
         <trd lng="zh">出口 <pr>chūkǒu</pr>
         </trd>
-        <trdgrp lng="fr">
-          <trd>sortie<klr tip="ind"> (lieu)</klr>
-          </trd>,
-      <trd>issue</trd>
-        </trdgrp>
       </snc>
       <snc mrk="ir.el0ejo.FIG">
         <dif>
@@ -3193,9 +3193,6 @@
           </trd>
         </trdgrp>
       </snc>
-      <trd lng="id">jalan keluar</trd>
-      <trd lng="ja">出口  <pr>でぐち</pr>
-      </trd>
       <trdgrp lng="be">
         <trd>выхад</trd>,
     <trd>выйсьце</trd>
@@ -3204,9 +3201,15 @@
         <trd>sortida</trd>,
     <trd>eixida</trd>
       </trdgrp>
+      <trd lng="id">jalan keluar</trd>
+      <trd lng="ja">出口  <pr>でぐち</pr>
+      </trd>
     </drv>
     <drv mrk="ir.en0i">
       <kap>en<tld/>i</kap>
+      <gra>
+        <vspec>x</vspec>
+      </gra>
       <snc mrk="ir.en0i.KOMUNE">
         <dif>
           <tld lit="I"/>i internen de iu loko:
@@ -3379,9 +3382,6 @@
         <trd lng="id">
           <baz>rasuk</baz>merasuk</trd>
       </snc>
-      <gra>
-        <vspec>x</vspec>
-      </gra>
       <trd lng="af">betree</trd>
       <trd lng="am">አስገባ</trd>
       <trd lng="ar">دَخَلَ -ُ
@@ -3397,6 +3397,10 @@
       <trd lng="co">inserisce</trd>
       <trd lng="cy">fynd i mewn</trd>
       <trd lng="da">indtaste</trd>
+      <trdgrp lng="de">
+        <trd>hineingehen</trd>,
+    <trd>eintreten</trd>
+      </trdgrp>
       <trd lng="en">enter</trd>
       <trd lng="es">entrar</trd>
       <trd lng="et">sisestage</trd>
@@ -3412,7 +3416,17 @@
       <trd lng="hmn">nkag mus</trd>
       <trd lng="hr">ući</trd>
       <trd lng="ht">antre nan</trd>
+      <trdgrp lng="hu">
+        <trd>bemegy</trd>,
+    <trd>belép</trd>,
+    <trd>behatol</trd>
+      </trdgrp>
       <trd lng="hy">մտնել</trd>
+      <trdgrp lng="id">
+        <trd>masuk</trd>,
+    <trd>
+          <baz>masuk</baz>memasuki</trd>
+      </trdgrp>
       <trd lng="ig">banye</trd>
       <trd lng="is">sláðu</trd>
       <trd lng="ja">入力する <pr>にゅうりょくする</pr>
@@ -3469,21 +3483,6 @@
       <trd lng="xh">faka</trd>
       <trd lng="yi">אַרייַן</trd>
       <trd lng="yo">tẹ</trd>
-      <trd lng="zu">faka</trd>
-      <trdgrp lng="de">
-        <trd>hineingehen</trd>,
-    <trd>eintreten</trd>
-      </trdgrp>
-      <trdgrp lng="hu">
-        <trd>bemegy</trd>,
-    <trd>belép</trd>,
-    <trd>behatol</trd>
-      </trdgrp>
-      <trdgrp lng="id">
-        <trd>masuk</trd>,
-    <trd>
-          <baz>masuk</baz>memasuki</trd>
-      </trdgrp>
       <trdgrp lng="zh">
         <trd>步入 <pr>bùrù</pr>
         </trd>,
@@ -3502,6 +3501,7 @@
     <trd>进去 <pr>jìnqù</pr>
         </trd>
       </trdgrp>
+      <trd lng="zu">faka</trd>
     </drv>
     <drv mrk="ir.en0ejo">
       <kap>en<tld/>ejo</kap>
@@ -3570,11 +3570,6 @@
       <trd lng="fr">entrée<klr tip="ind"> (lieu)</klr>
       </trd>
       <trd lng="hu">bejárat</trd>
-      <trd lng="nl">ingang</trd>
-      <trd lng="pl">wejście</trd>
-      <trd lng="pt">entrada</trd>
-      <trd lng="ru">вход</trd>
-      <trd lng="uk">вхід (місце)</trd>
       <trdgrp lng="id">
         <trd>jalan masuk</trd>,
     <trd>pintu masuk</trd>
@@ -3585,6 +3580,11 @@
     <trd>玄関  <pr>げんかん</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">ingang</trd>
+      <trd lng="pl">wejście</trd>
+      <trd lng="pt">entrada</trd>
+      <trd lng="ru">вход</trd>
+      <trd lng="uk">вхід (місце)</trd>
       <trdgrp lng="zh">
         <trd>入口 <pr>rùkǒu</pr>
         </trd>,
@@ -3600,6 +3600,9 @@
     </drv>
     <drv mrk="ir.for0i">
       <kap>for<tld/>i</kap>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
       <snc mrk="ir.for0i.KOMUNE">
         <dif>
           <tld lit="I"/>i for de iu loko:
@@ -3703,18 +3706,40 @@
       <ref cel="las.for0i">forlasi</ref>
         </refgrp>
       </snc>
-      <gra>
-        <vspec>ntr</vspec>
-      </gra>
       <trd lng="af">verlaat</trd>
       <trd lng="am">ተወው</trd>
       <trd lng="ar">ترك</trd>
       <trd lng="az">tərk etmək</trd>
+      <trdgrp lng="be">
+        <trd>пайсьці</trd>,
+    <trd>сысьці <klr>(удалеч)</klr>
+        </trd>
+      </trdgrp>
       <trd lng="bn">ত্যাগ</trd>
       <trd lng="bs">ostaviti</trd>
+      <trdgrp lng="ca">
+        <trd>anar-se’n</trd>,
+    <trd>marxar</trd>,
+    <trd>partir</trd>
+      </trdgrp>
       <trd lng="co">lasciarà</trd>
       <trd lng="cy">gadael</trd>
       <trd lng="da">forlade</trd>
+      <trdgrp lng="de">
+        <trd>weggehen</trd>,
+    <trd>fortgehen</trd>,
+    <trd>verlassen</trd>,
+    <trd>abreisen</trd>
+      </trdgrp>
+      <trdgrp lng="en">
+        <trd>
+          <ind>go</ind> away</trd>,
+    <trd>leave</trd>
+      </trdgrp>
+      <trdgrp lng="es">
+        <trd>salir</trd>,
+    <trd>partir</trd>
+      </trdgrp>
       <trd lng="et">lahkuma</trd>
       <trd lng="eu">utzi</trd>
       <trd lng="fr">partir</trd>
@@ -3728,6 +3753,10 @@
       <trd lng="hmn">tawm</trd>
       <trd lng="hr">ostavite</trd>
       <trd lng="ht">kite</trd>
+      <trdgrp lng="hu">
+        <trd>elmegy</trd>,
+    <trd>eltávozik</trd>
+      </trdgrp>
       <trd lng="hy">լքել</trd>
       <trd lng="id">pergi jauh</trd>
       <trd lng="ig">ahapụ</trd>
@@ -3777,6 +3806,10 @@
       <trd lng="ta">விட்டு</trd>
       <trd lng="te">వదిలి</trd>
       <trd lng="tg">тарк</trd>
+      <trdgrp lng="th">
+        <trd>ออกจาก</trd>,
+    <trd>จากไป</trd>
+      </trdgrp>
       <trd lng="tl">mag-iwan</trd>
       <trd lng="tt">китү</trd>
       <trd lng="uk">залишити</trd>
@@ -3786,40 +3819,6 @@
       <trd lng="xh">shiya</trd>
       <trd lng="yi">לאָזן</trd>
       <trd lng="yo">fi</trd>
-      <trd lng="zu">ushiye</trd>
-      <trdgrp lng="be">
-        <trd>пайсьці</trd>,
-    <trd>сысьці <klr>(удалеч)</klr>
-        </trd>
-      </trdgrp>
-      <trdgrp lng="ca">
-        <trd>anar-se’n</trd>,
-    <trd>marxar</trd>,
-    <trd>partir</trd>
-      </trdgrp>
-      <trdgrp lng="de">
-        <trd>weggehen</trd>,
-    <trd>fortgehen</trd>,
-    <trd>verlassen</trd>,
-    <trd>abreisen</trd>
-      </trdgrp>
-      <trdgrp lng="en">
-        <trd>
-          <ind>go</ind> away</trd>,
-    <trd>leave</trd>
-      </trdgrp>
-      <trdgrp lng="es">
-        <trd>salir</trd>,
-    <trd>partir</trd>
-      </trdgrp>
-      <trdgrp lng="hu">
-        <trd>elmegy</trd>,
-    <trd>eltávozik</trd>
-      </trdgrp>
-      <trdgrp lng="th">
-        <trd>ออกจาก</trd>,
-    <trd>จากไป</trd>
-      </trdgrp>
       <trdgrp lng="zh">
         <trd>走 <pr>zǒu</pr>
         </trd>,
@@ -3834,6 +3833,7 @@
     <trd>启程 <pr>qǐchéng</pr>
         </trd>
       </trdgrp>
+      <trd lng="zu">ushiye</trd>
     </drv>
     <drv mrk="ir.for0o">
       <kap>for<tld/>o
@@ -3874,10 +3874,6 @@
       </snc>
       <trd lng="be">сыход</trd>
       <trd lng="bo">ཐོན་ཡག་</trd>
-      <trd lng="es">salida</trd>
-      <trd lng="fr">départ</trd>
-      <trd lng="id">
-        <baz>pergi</baz>kepergian</trd>
       <trdgrp lng="ca">
         <trd>partida</trd>,
     <trd>marxa</trd>,
@@ -3893,6 +3889,10 @@
           <ind>go</ind>ing away</trd>,
     <trd>leaving</trd>
       </trdgrp>
+      <trd lng="es">salida</trd>
+      <trd lng="fr">départ</trd>
+      <trd lng="id">
+        <baz>pergi</baz>kepergian</trd>
       <trdgrp lng="ja">
         <trd>立ち去ること  <pr>たちさること</pr>
         </trd>,
@@ -3951,22 +3951,15 @@
       </ekz>
         </dif>
       </snc>
+      <trdgrp lng="be">
+        <trd>даходзіць</trd>,
+    <trd>дасягаць</trd>
+      </trdgrp>
       <trd lng="de">hingehen</trd>
       <trd lng="en">reach <klr>(go to)</klr>
       </trd>
       <trd lng="es">alcanzar</trd>
       <trd lng="fr">atteindre</trd>
-      <trd lng="ja">行き着く  <pr>いきつく</pr>
-      </trd>
-      <trd lng="nl">bereiken</trd>
-      <trd lng="pl">dojść</trd>
-      <trd lng="pt">atingir<klr tip="amb"> (chegar a)</klr>
-      </trd>
-      <trd lng="ru">дойти</trd>
-      <trdgrp lng="be">
-        <trd>даходзіць</trd>,
-    <trd>дасягаць</trd>
-      </trdgrp>
       <trdgrp lng="hu">
         <trd>elmegy <klr tip="ind">(vmeddig)</klr>
         </trd>,
@@ -3980,6 +3973,13 @@
           <baz>capai</baz>mencapai</trd>,
     <trd>tiba</trd>
       </trdgrp>
+      <trd lng="ja">行き着く  <pr>いきつく</pr>
+      </trd>
+      <trd lng="nl">bereiken</trd>
+      <trd lng="pl">dojść</trd>
+      <trd lng="pt">atingir<klr tip="amb"> (chegar a)</klr>
+      </trd>
+      <trd lng="ru">дойти</trd>
       <trdgrp lng="zh">
         <trd>到达 <pr>dàodá</pr>
         </trd>,
@@ -4024,6 +4024,9 @@
     </drv>
     <drv mrk="ir.kun0i">
       <kap>kun<tld/>i</kap>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
       <snc mrk="ir.kun0i.KOMUNE">
         <dif>
           <tld lit="I"/>i kune kun iu:
@@ -4065,17 +4068,7 @@
       <trd>เข้าร่วม</trd>
         </trdgrp>
       </snc>
-      <gra>
-        <vspec>ntr</vspec>
-      </gra>
       <trd lng="be">ісьці разам</trd>
-      <trd lng="es">acompañar</trd>
-      <trd lng="id">pergi bersama</trd>
-      <trd lng="ja">同行する  <pr>どうこうする</pr>
-      </trd>
-      <trd lng="pl">iść razem</trd>
-      <trd lng="pt">acompanhar</trd>
-      <trd lng="ru">сопровождать</trd>
       <trdgrp lng="de">
         <trd>zusammen <ind>gehen</ind>
         </trd>,
@@ -4089,6 +4082,7 @@
           <ind>go</ind> together</trd>,
     <trd>participate</trd>
       </trdgrp>
+      <trd lng="es">acompañar</trd>
       <trdgrp lng="fr">
         <trd>accompagner</trd>,
     <trd>prendre part</trd>
@@ -4099,6 +4093,12 @@
     <trd>vele <ind>megy</ind>
         </trd>
       </trdgrp>
+      <trd lng="id">pergi bersama</trd>
+      <trd lng="ja">同行する  <pr>どうこうする</pr>
+      </trd>
+      <trd lng="pl">iść razem</trd>
+      <trd lng="pt">acompanhar</trd>
+      <trd lng="ru">сопровождать</trd>
       <trdgrp lng="uk">
         <trd>сходитися</trd>,
     <trd>з’їжджатися</trd>,
@@ -4123,6 +4123,9 @@
     </drv>
     <drv mrk="ir.laux0i">
       <kap>laŭ<tld/>i</kap>
+      <gra>
+        <vspec>tr</vspec>
+      </gra>
       <snc mrk="ir.laux0i.KOMUNE">
         <dif>
           <tld lit="I"/>i laŭlonge de io:
@@ -4180,24 +4183,16 @@
         </dif>
         <ref tip="vid" cel="sekv.0i.FIG">sekvi</ref>
       </snc>
-      <gra>
-        <vspec>tr</vspec>
-      </gra>
       <trd lng="be">ісьці ўздоўж</trd>
-      <trd lng="en">
-        <ind>go</ind> along <klr>(follow a path)</klr>
-      </trd>
-      <trd lng="id">
-        <baz>susur</baz>menyusuri</trd>
-      <trd lng="pl">iść wzdłuż</trd>
-      <trd lng="pt">acompanhar<klr tip="amb"> (um rio etc)</klr>
-      </trd>
       <trdgrp lng="de">
         <trd>entlanggehen</trd>,
     <trd>entlangschreiten</trd>,
     <trd>ablaufen <klr>(entlang gehen)</klr>
         </trd>
       </trdgrp>
+      <trd lng="en">
+        <ind>go</ind> along <klr>(follow a path)</klr>
+      </trd>
       <trdgrp lng="es">
         <trd>seguir</trd>,
     <trd>bordear</trd>,
@@ -4218,6 +4213,11 @@
     <trd>követ <klr tip="ind">(irányt)</klr>
         </trd>
       </trdgrp>
+      <trd lng="id">
+        <baz>susur</baz>menyusuri</trd>
+      <trd lng="pl">iść wzdłuż</trd>
+      <trd lng="pt">acompanhar<klr tip="amb"> (um rio etc)</klr>
+      </trd>
       <trdgrp lng="ru">
         <trd>идти вдоль</trd>,
     <trd>идти по</trd>
@@ -4230,6 +4230,9 @@
     </drv>
     <drv mrk="ir.malantauxen0i">
       <kap>malantaŭen<tld/>i</kap>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
       <snc mrk="ir.malantauxen0i.KOMUNE">
         <dif>
           <tld lit="I"/>i celante malantaŭen:
@@ -4242,20 +4245,14 @@
             </fnt>.
       </ekz>
         </dif>
-        <rim>
-      Prefere oni skribu la adverbon kaj verbon aparte.
-    </rim>
         <refgrp>
           <ref cel="progre.mal0i">malprogresi</ref>,
       <ref cel="tir.re0i">retiri</ref> sin
     </refgrp>
+        <rim>
+      Prefere oni skribu la adverbon kaj verbon aparte.
+    </rim>
       </snc>
-      <gra>
-        <vspec>ntr</vspec>
-      </gra>
-      <trd lng="hu">hátramegy</trd>
-      <trd lng="id">mundur</trd>
-      <trd lng="pl">cofać się</trd>
       <trdgrp lng="be">
         <trd>адступаць</trd>,
     <trd>ісьці назад</trd>
@@ -4277,6 +4274,9 @@
     <trd>marcher à <ind>reculons</ind>
         </trd>
       </trdgrp>
+      <trd lng="hu">hátramegy</trd>
+      <trd lng="id">mundur</trd>
+      <trd lng="pl">cofać się</trd>
       <trdgrp lng="pt">
         <trd>recuar</trd>,
     <trd>retroceder</trd>
@@ -4300,6 +4300,9 @@
     </drv>
     <drv mrk="ir.malsupren0i">
       <kap>malsupren<tld/>i</kap>
+      <gra>
+        <vspec>tr</vspec>
+      </gra>
       <snc mrk="ir.malsupren0i.KOMUNE">
         <dif>
           <tld lit="I"/>i ĝis la malsupro de io, aŭ en
@@ -4359,7 +4362,6 @@
           <ref cel="descend.0i">descendi</ref>,
       <ref cel="lev.mal0igxi">malleviĝi</ref>
         </refgrp>
-        <trd lng="th">ไปข้างล่าง</trd>
         <trdgrp lng="ca">
           <trd>baixar</trd>,
       <trd>davallar</trd>
@@ -4376,22 +4378,18 @@
           <trd>descendre<klr tip="ind"> (ex. un escalier)</klr>
           </trd>
         </trdgrp>
+        <trd lng="th">ไปข้างล่าง</trd>
       </snc>
-      <gra>
-        <vspec>tr</vspec>
-      </gra>
-      <trd lng="bo">མར་བབས་</trd>
-      <trd lng="en">
-        <ind>go</ind> downwards</trd>
-      <trd lng="hu">lemegy</trd>
-      <trd lng="id">turun</trd>
-      <trd lng="pl">zejść</trd>
-      <trd lng="pt">descer</trd>
       <trdgrp lng="be">
         <trd>спускацца</trd>,
     <trd>сыходзіць <klr>(уніз)</klr>
         </trd>
       </trdgrp>
+      <trd lng="bo">མར་བབས་</trd>
+      <trd lng="en">
+        <ind>go</ind> downwards</trd>
+      <trd lng="hu">lemegy</trd>
+      <trd lng="id">turun</trd>
       <trdgrp lng="ja">
         <trd>下る  <pr>くだる</pr>
         </trd>,
@@ -4400,6 +4398,8 @@
     <trd>下降する  <pr>かこうする</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">zejść</trd>
+      <trd lng="pt">descer</trd>
       <trdgrp lng="ru">
         <trd>спускаться</trd>,
     <trd>спуститься</trd>
@@ -4453,7 +4453,6 @@
       <ref cel="orient.mis0igxi">misorientiĝi</ref>
         </refgrp>
       </snc>
-      <trd lng="id">salah jalan</trd>
       <trdgrp lng="de">
         <trd>falsch <ind>laufen</ind>
         </trd>,
@@ -4462,6 +4461,7 @@
     <trd>sich <ind>verirren</ind>
         </trd>
       </trdgrp>
+      <trd lng="id">salah jalan</trd>
     </drv>
     <drv mrk="ir.neal0ebla">
       <kap>
@@ -4494,9 +4494,6 @@
       </ekz>
         </dif>
       </snc>
-      <trd lng="en">inaccessible</trd>
-      <trd lng="fr">inaccessible</trd>
-      <trd lng="nl">onbereikbaar</trd>
       <trdgrp lng="be">
         <trd>недаступны</trd>,
     <trd>недасяжны</trd>
@@ -4505,11 +4502,14 @@
         <trd>inaccessible</trd>,
     <trd>inabordable</trd>
       </trdgrp>
+      <trd lng="en">inaccessible</trd>
+      <trd lng="fr">inaccessible</trd>
       <trdgrp lng="id">
         <trd>tidak dapat diakses</trd>,
     <trd>tidak terakses</trd>,
     <trd>inaksesibel</trd>
       </trdgrp>
+      <trd lng="nl">onbereikbaar</trd>
       <trdgrp lng="pl">
         <trd>nieprzystępny</trd>,
     <trd>niedostępny</trd>
@@ -4531,6 +4531,9 @@
     </drv>
     <drv mrk="ir.post0i">
       <kap>post<tld/>i</kap>
+      <gra>
+        <vspec>x</vspec>
+      </gra>
       <snc mrk="ir.post0i.KOMUNE">
         <dif>
           <tld lit="I"/>i post <sncref ref="post.0.loke"/>
@@ -4570,23 +4573,14 @@
         <ref tip="sin" cel="sekv.0i.postiri">sekvi<sncref/>
         </ref>
       </snc>
-      <gra>
-        <vspec>x</vspec>
-      </gra>
       <trd lng="be">ісьці сьледам</trd>
-      <trd lng="en">
-        <ind>go</ind> after <klr>(follow)</klr>
-      </trd>
-      <trd lng="id">
-        <baz>ikut</baz>mengikuti</trd>
-      <trd lng="ja">後について行く  <pr>あとについていく</pr>
-      </trd>
-      <trd lng="pl">podążać</trd>
-      <trd lng="ru">следовать</trd>
       <trdgrp lng="ca">
         <trd>seguir</trd>,
     <trd>anar al darrere</trd>
       </trdgrp>
+      <trd lng="en">
+        <ind>go</ind> after <klr>(follow)</klr>
+      </trd>
       <trdgrp lng="es">
         <trd>seguir</trd>,
     <trd>ir detrás</trd>
@@ -4595,10 +4589,16 @@
         <trd>suivre<klr tip="ind"> (marcher derrière)</klr>
         </trd>
       </trdgrp>
+      <trd lng="id">
+        <baz>ikut</baz>mengikuti</trd>
+      <trd lng="ja">後について行く  <pr>あとについていく</pr>
+      </trd>
+      <trd lng="pl">podążać</trd>
       <trdgrp lng="pt">
         <trd>seguir</trd>,
     <trd>ir atrás</trd>
       </trdgrp>
+      <trd lng="ru">следовать</trd>
       <trdgrp lng="uk">
         <trd>іти слідом (або
     услід)</trd>,
@@ -4616,6 +4616,9 @@
     </drv>
     <drv mrk="ir.preter0i">
       <kap>preter<tld/>i</kap>
+      <gra>
+        <vspec>tr</vspec>
+      </gra>
       <snc mrk="ir.preter0i.KOMUNE">
         <dif>
           <ref cel="pas.0i">Pasi</ref> laŭlonge kaj flanke de io, kaj ĝin lasi post si:
@@ -4650,11 +4653,6 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="es">pasar</trd>
-        <trd lng="hu">elmegy <klr tip="amb">(vmi mellett)</klr>
-        </trd>
-        <trd lng="pl">mijać</trd>
-        <trd lng="pt">passar ao lado de</trd>
         <trdgrp lng="de">
           <trd>vorbeigehen</trd>,
       <trd>vorübergehen</trd>,
@@ -4666,12 +4664,17 @@
       <trd>
             <ind>go</ind> past</trd>
         </trdgrp>
+        <trd lng="es">pasar</trd>
         <trdgrp lng="fr">
           <trd>dépasser<klr tip="ind"> (un lieu)</klr>
           </trd>,
       <trd>passer<klr tip="ind"> (dépasser)</klr>
           </trd>
         </trdgrp>
+        <trd lng="hu">elmegy <klr tip="amb">(vmi mellett)</klr>
+        </trd>
+        <trd lng="pl">mijać</trd>
+        <trd lng="pt">passar ao lado de</trd>
         <trdgrp lng="ru">
           <trd>пройти <klr>(мимо
       чего-л.)</klr>
@@ -4733,15 +4736,12 @@
         <trd lng="de">übertreten <klr>(Grenze)</klr>
         </trd>
       </snc>
-      <gra>
-        <vspec>tr</vspec>
-      </gra>
-      <trd lng="id">
-        <baz>susur</baz>menyusuri</trd>
       <trdgrp lng="be">
         <trd>праходзіць</trd>,
     <trd>прамінаць</trd>
       </trdgrp>
+      <trd lng="id">
+        <baz>susur</baz>menyusuri</trd>
       <trdgrp lng="ja">
         <trd>そばを通る  <pr>そばをとおる</pr>
         </trd>,
@@ -4752,6 +4752,9 @@
     </drv>
     <drv mrk="ir.re0i">
       <kap>re<tld/>i</kap>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
       <snc mrk="ir.re0i.returne">
         <dif>
           <tld lit="I"/>inte, veni returne al la de<tld/>a loko:
@@ -4802,13 +4805,11 @@
       </ekz>
         </dif>
         <trd lng="be">ісьці зноў</trd>
-        <trd lng="es">volver</trd>
-        <trd lng="hu">újra <ind>elmegy</ind>
-        </trd>
         <trdgrp lng="de">
           <trd>zurückgehen</trd>,
       <trd>zurückkehren</trd>
         </trdgrp>
+        <trd lng="es">volver</trd>
         <trdgrp lng="fr">
           <trd>retourner<klr tip="ind"> (aller de nouveau)</klr>
           </trd>,
@@ -4816,14 +4817,11 @@
           </trd>,
       <trd>aller de nouveau</trd>
         </trdgrp>
+        <trd lng="hu">újra <ind>elmegy</ind>
+        </trd>
       </snc>
-      <gra>
-        <vspec>ntr</vspec>
-      </gra>
       <trd lng="en">return</trd>
       <trd lng="id">kembali</trd>
-      <trd lng="pl">powracać</trd>
-      <trd lng="pt">voltar</trd>
       <trdgrp lng="ja">
         <trd>もどる</trd>,
     <trd>帰って行く  <pr>かえっていく</pr>
@@ -4831,6 +4829,8 @@
     <trd>再び行く  <pr>ふたたびいく</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">powracać</trd>
+      <trd lng="pt">voltar</trd>
       <trdgrp lng="ru">
         <trd>вернуться</trd>,
     <trd>возвратиться</trd>
@@ -4870,11 +4870,11 @@
         <refgrp>
           <ref cel="strat.sak0o">sakstrato</ref>
         </refgrp>
-        <trd lng="id">jalan buntu</trd>
         <trdgrp lng="ca">
           <trd>atzucac</trd>,
       <trd>cul-de-sac</trd>
         </trdgrp>
+        <trd lng="id">jalan buntu</trd>
       </snc>
       <snc mrk="ir.senel0ejo.FIG">
         <uzo tip="stl">FIG</uzo>
@@ -4900,25 +4900,25 @@
           <baz>buntu</baz>kebuntuan</trd>
       </snc>
       <trd lng="be">тупік</trd>
-      <trd lng="en">impasse</trd>
-      <trd lng="es">calle <ind>sin salida</ind>
-      </trd>
-      <trd lng="hu">zsákutca</trd>
-      <trd lng="ja">袋小路  <pr>ふくろこうじ</pr>
-      </trd>
-      <trd lng="nl">doodlopende straat</trd>
       <trdgrp lng="de">
         <trd>Sackgasse</trd>,
     <trd>Ausweglosigkeit</trd>,
     <trd>totes <ind>Ende</ind>
         </trd>
       </trdgrp>
+      <trd lng="en">impasse</trd>
+      <trd lng="es">calle <ind>sin salida</ind>
+      </trd>
       <trdgrp lng="fr">
         <trd>voie <ind>sans issue</ind>
         </trd>,
     <trd>impasse</trd>,
     <trd>cul-de-sac</trd>
       </trdgrp>
+      <trd lng="hu">zsákutca</trd>
+      <trd lng="ja">袋小路  <pr>ふくろこうじ</pr>
+      </trd>
+      <trd lng="nl">doodlopende straat</trd>
       <trdgrp lng="pl">
         <trd>miejsce bez <ind>wyjścia</ind>
         </trd>,
@@ -4945,6 +4945,9 @@
     </drv>
     <drv mrk="ir.sub0i">
       <kap>sub<tld/>i</kap>
+      <gra>
+        <vspec>x</vspec>
+      </gra>
       <snc mrk="ir.sub0i.KOMUNE">
         <dif>
           <tld lit="I"/>i sub ion; tra<tld/>i sub io; <tld/>i suben al io:
@@ -5044,30 +5047,16 @@
             </trd>
           </ekz>
         </dif>
-        <trd lng="fr">se <ind>coucher</ind>
-        </trd>
-        <trd lng="id">
-          <baz>benam</baz>terbenam</trd>
         <trdgrp lng="es">
           <trd>
             <ind>ocultarse</ind> bajo el horizonte</trd>,
       <trd>ponerse</trd>
         </trdgrp>
+        <trd lng="fr">se <ind>coucher</ind>
+        </trd>
+        <trd lng="id">
+          <baz>benam</baz>terbenam</trd>
       </snc>
-      <gra>
-        <vspec>x</vspec>
-      </gra>
-      <trd lng="en">
-        <ind>go</ind> down</trd>
-      <trd lng="es">bajar</trd>
-      <trd lng="pl">zachodzić <klr>(o słońcu)</klr>
-      </trd>
-      <trd lng="ru">зайти <klr>(подо что-л.,
-  напр. за
-      горизонт)</klr>
-      </trd>
-      <trd lng="uk">заходити (за
-  щось)</trd>
       <trdgrp lng="be">
         <trd>падходзіць <klr>(пад
     штосьці)</klr>
@@ -5082,6 +5071,9 @@
     <trd>heruntergehen</trd>,
     <trd>unten gehen</trd>
       </trdgrp>
+      <trd lng="en">
+        <ind>go</ind> down</trd>
+      <trd lng="es">bajar</trd>
       <trdgrp lng="hu">
         <trd>lemegy</trd>,
     <trd>alámegy</trd>
@@ -5091,9 +5083,17 @@
         </trd>,
     <trd>もぐる</trd>
       </trdgrp>
+      <trd lng="pl">zachodzić <klr>(o słońcu)</klr>
+      </trd>
       <trdgrp lng="pt">
         <trd>pôr-se</trd>
       </trdgrp>
+      <trd lng="ru">зайти <klr>(подо что-л.,
+  напр. за
+      горизонт)</klr>
+      </trd>
+      <trd lng="uk">заходити (за
+  щось)</trd>
       <trdgrp lng="zh">
         <trd>下去 <pr>xiàqu</pr>
         </trd>,
@@ -5129,13 +5129,13 @@
       </ekz>
         </dif>
       </snc>
-      <trd lng="en">
-        <ind>go</ind> downwards</trd>
       <trdgrp lng="be">
         <trd>спускацца</trd>,
     <trd>сыходзіць <klr>(уніз)</klr>
         </trd>
       </trdgrp>
+      <trd lng="en">
+        <ind>go</ind> downwards</trd>
       <trdgrp lng="id">
         <trd>turun</trd>,
   <trd>pergi ke bawah</trd>
@@ -5143,6 +5143,9 @@
     </drv>
     <drv mrk="ir.supren0i">
       <kap>supren<tld/>i</kap>
+      <gra>
+        <vspec>tr</vspec>
+      </gra>
       <snc mrk="ir.supren0i.KOMUNE">
         <dif>
           <tld lit="I"/>i ĝis la supro de io, aŭ en
@@ -5180,8 +5183,6 @@
         <refgrp>
           <ref cel="lev.0igxi">leviĝi</ref>
         </refgrp>
-        <trd lng="hu">felmegy</trd>
-        <trd lng="th">ไปข้างบน</trd>
         <trdgrp lng="ca">
           <trd>pujar</trd>,
       <trd>ascendir</trd>
@@ -5206,6 +5207,8 @@
       <trd>s'<ind>élever</ind>
           </trd>
         </trdgrp>
+        <trd lng="hu">felmegy</trd>
+        <trd lng="th">ไปข้างบน</trd>
         <trdgrp lng="zh">
           <trd>上涨 <pr>shàngzhǎng</pr>
           </trd>,
@@ -5221,15 +5224,11 @@
           </trd>
         </trdgrp>
       </snc>
-      <gra>
-        <vspec>tr</vspec>
-      </gra>
-      <trd lng="bo">&amp;t_-a;ཛེགས་</trd>
-      <trd lng="pl">iść w górę</trd>
       <trdgrp lng="be">
         <trd>ісьці наверх</trd>,
     <trd>падымацца</trd>
       </trdgrp>
+      <trd lng="bo">&amp;t_-a;ཛེགས་</trd>
       <trdgrp lng="en">
         <trd>
           <ind>go</ind> up</trd>,
@@ -5250,6 +5249,7 @@
     <trd>上がる  <pr>あがる</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">iść w górę</trd>
       <trdgrp lng="pt">
         <trd>subir</trd>,
     <trd>ascender</trd>
@@ -5271,6 +5271,9 @@
     </drv>
     <drv mrk="ir.sur0i">
       <kap>sur<tld/>i</kap>
+      <gra>
+        <vspec>tr</vspec>
+      </gra>
       <snc mrk="ir.sur0i.KOMUNE">
         <dif>
           <tld lit="I"/>i alten sur ion:
@@ -5341,14 +5344,6 @@
       <ref cel="lev.0igxi.altigxi">leviĝi</ref>
         </refgrp>
       </snc>
-      <gra>
-        <vspec>tr</vspec>
-      </gra>
-      <trd lng="en">
-        <ind>go</ind> on top of</trd>
-      <trd lng="hu">rámegy</trd>
-      <trd lng="pl">wspinać się</trd>
-      <trd lng="pt">subir</trd>
       <trdgrp lng="be">
         <trd>падымацца <klr>(на
     штосьці)</klr>
@@ -5364,6 +5359,8 @@
     <trd>beschreiten</trd>,
     <trd>betreten</trd>
       </trdgrp>
+      <trd lng="en">
+        <ind>go</ind> on top of</trd>
       <trdgrp lng="es">
         <trd>montar (sobre)</trd>,
     <trd>subir (sobre)</trd>
@@ -5372,6 +5369,7 @@
         <trd>monter (sur)</trd>,
     <trd>grimper (sur)</trd>
       </trdgrp>
+      <trd lng="hu">rámegy</trd>
       <trdgrp lng="id">
         <trd>naik</trd>,
     <trd>pergi ke atas</trd>
@@ -5382,6 +5380,8 @@
     <trd>上がる  <pr>あがる</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">wspinać się</trd>
+      <trd lng="pt">subir</trd>
       <trdgrp lng="ru">
         <trd>зайти <klr>(на что-л.)</klr>
         </trd>,
@@ -5416,6 +5416,9 @@
     </drv>
     <drv mrk="ir.tra0i">
       <kap>tra<tld/>i</kap>
+      <gra>
+        <vspec>tr</vspec>
+      </gra>
       <snc mrk="ir.tra0i.KOMUNE">
         <dif>
           <tld lit="I"/>i trae de io, de unu flanko al alia:
@@ -5446,8 +5449,6 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="fr">traverser</trd>
-        <trd lng="pl">przejść</trd>
         <trdgrp lng="de">
           <trd>hindurchgehen</trd>,
       <trd>durchgehen</trd>,
@@ -5456,6 +5457,7 @@
         <trdgrp lng="es">
           <trd>atravesar</trd>
         </trdgrp>
+        <trd lng="fr">traverser</trd>
         <trdgrp lng="hu">
           <trd>átmegy <klr tip="ind">(vmin)</klr>
           </trd>,
@@ -5470,6 +5472,7 @@
       <trd>
             <baz>lalu</baz>melalui</trd>
         </trdgrp>
+        <trd lng="pl">przejść</trd>
         <trdgrp lng="ru">
           <trd>пройти <klr>(сквозь,
       через)</klr>
@@ -5541,6 +5544,11 @@
         <trd lng="en">
           <ind>pass</ind> through<klr tip="ind">(e.g. through a point)</klr>
         </trd>
+        <trdgrp lng="es">
+          <trd>pasar<klr tip="ind"> (ej. por un punto)</klr>
+          </trd>,
+      <trd>cruzar</trd>
+        </trdgrp>
         <trd lng="fr">passer<klr tip="ind"> (ex. par un
     point)</klr>
         </trd>
@@ -5556,15 +5564,7 @@
     через точку
         )</klr>
         </trd>
-        <trdgrp lng="es">
-          <trd>pasar<klr tip="ind"> (ej. por un punto)</klr>
-          </trd>,
-      <trd>cruzar</trd>
-        </trdgrp>
       </snc>
-      <gra>
-        <vspec>tr</vspec>
-      </gra>
       <trd lng="be">праходзіць</trd>
       <trd lng="en">
         <ind>go</ind> through</trd>
@@ -5641,7 +5641,6 @@
             </fnt>.
       </ekz>
         </dif>
-        <ref tip="vid" cel="transi.0o">transito</ref>
         <refgrp tip="sub">
           <ref cel="korido.0o.ARKI">koridoro</ref>,
       <ref cel="mont.inter0o">montpasejo</ref>,
@@ -5650,11 +5649,8 @@
           </ref>,
       <ref cel="vad.tra0ejo">travadejo</ref>
         </refgrp>
+        <ref tip="vid" cel="transi.0o">transito</ref>
       </snc>
-      <trd lng="es">pasaje<klr tip="ind"> (camino)</klr>
-      </trd>
-      <trd lng="fr">passage<klr tip="ind"> (chemin)</klr>
-      </trd>
       <trdgrp lng="be">
         <trd>праход</trd>,
     <trd>праезд</trd>,
@@ -5668,6 +5664,10 @@
         <trd>passage</trd>,
     <trd>passway</trd>
       </trdgrp>
+      <trd lng="es">pasaje<klr tip="ind"> (camino)</klr>
+      </trd>
+      <trd lng="fr">passage<klr tip="ind"> (chemin)</klr>
+      </trd>
       <trdgrp lng="id">
         <trd>gang</trd>,
   <trd>lorong</trd>,
@@ -5676,6 +5676,9 @@
     </drv>
     <drv mrk="ir.trans0i">
       <kap>trans<tld/>i</kap>
+      <gra>
+        <vspec>tr</vspec>
+      </gra>
       <snc mrk="ir.trans0i.movigxi">
         <dif>
       Moviĝi transen de io, pli malproksimen ol io:
@@ -5712,8 +5715,6 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="hu">átmegy <klr tip="ind"> (vhová)</klr>
-        </trd>
         <trdgrp lng="de">
           <trd>hinübergehen</trd>,
       <trd>überschreiten</trd>
@@ -5730,6 +5731,8 @@
       <trd>dépasser<klr tip="ind"> (les bornes)</klr>
           </trd>
         </trdgrp>
+        <trd lng="hu">átmegy <klr tip="ind"> (vhová)</klr>
+        </trd>
         <trdgrp lng="id">
           <trd>
             <baz>seberang</baz>menyeberang</trd>,
@@ -5812,9 +5815,6 @@
           </ref>,
       <ref cel="parti.trans0anigxi">transpartianiĝi</ref>
         </refgrp>
-        <trd lng="hu">áttér</trd>
-        <trd lng="id">
-          <baz>seberang</baz>berseberangan</trd>
         <trdgrp lng="de">
           <trd>überlaufen <klr>(zur anderen Seite)</klr>
           </trd>,
@@ -5833,6 +5833,9 @@
           </trd>,
       <trd>changer de main</trd>
         </trdgrp>
+        <trd lng="hu">áttér</trd>
+        <trd lng="id">
+          <baz>seberang</baz>berseberangan</trd>
         <trdgrp lng="zh">
           <trd>改用 <pr>gǎiyòng</pr>
           </trd>,
@@ -5879,6 +5882,11 @@
           <ref cel="form.ali0igxi">aliformiĝi</ref>,
       <ref cel="form.trans0o">transformiĝi</ref>
         </refgrp>
+        <trdgrp lng="de">
+          <trd>übergehen <klr>(in)</klr>
+          </trd>,
+      <trd>sich <ind>wandeln</ind> zu</trd>
+        </trdgrp>
         <trd lng="es">cambiar<klr> de estado</klr>
         </trd>
         <trd lng="fr">passer<klr tip="ind"> (changer
@@ -5888,11 +5896,6 @@
         </trd>
         <trd lng="id">
           <baz>ubah</baz>berubah</trd>
-        <trdgrp lng="de">
-          <trd>übergehen <klr>(in)</klr>
-          </trd>,
-      <trd>sich <ind>wandeln</ind> zu</trd>
-        </trdgrp>
         <trdgrp lng="zh">
           <trd>变 <pr>biàn</pr>
           </trd>,
@@ -5900,9 +5903,6 @@
           </trd>
         </trdgrp>
       </snc>
-      <gra>
-        <vspec>tr</vspec>
-      </gra>
       <trd lng="af">steek</trd>
       <trd lng="am">መስቀል</trd>
       <trd lng="ar">عبور</trd>
@@ -5957,6 +5957,10 @@
       <trd lng="pa">ਪਾਰ</trd>
       <trd lng="pl">przechodzić</trd>
       <trd lng="ps">واوړي</trd>
+      <trdgrp lng="pt">
+        <trd>transpor</trd>,
+    <trd>ultrapassar</trd>
+      </trdgrp>
       <trd lng="ru">перейти</trd>
       <trd lng="rw">umusaraba</trd>
       <trd lng="sd">صليب</trd>
@@ -5983,10 +5987,6 @@
       <trd lng="yi">קרייַז</trd>
       <trd lng="yo">kọjá</trd>
       <trd lng="zu">ukuwela</trd>
-      <trdgrp lng="pt">
-        <trd>transpor</trd>,
-    <trd>ultrapassar</trd>
-      </trdgrp>
     </drv>
     <drv mrk="ir.trans0a">
       <kap>trans<tld/>a</kap>
@@ -6019,12 +6019,12 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="en">transitional</trd>
-        <trd lng="id">transisional</trd>
         <trdgrp lng="de">
           <trd>übergehend</trd>,
     <trd>passierend</trd>
         </trdgrp>
+        <trd lng="en">transitional</trd>
+        <trd lng="id">transisional</trd>
       </snc>
       <snc mrk="ir.trans0a.nedauxra">
         <dif>
@@ -6063,19 +6063,19 @@
       </ekz>
         </dif>
         <ref tip="vid" cel="inter.0a">intera</ref>
-        <trd lng="en">transitory</trd>
-        <trd lng="fr">transitoire</trd>
-        <trd lng="hu">átmeneti</trd>
-        <trd lng="id">sementara</trd>
         <trdgrp lng="de">
           <trd>vorübergehend</trd>,
       <trd>transitorisch</trd>
         </trdgrp>
+        <trd lng="en">transitory</trd>
         <trdgrp lng="es">
           <trd>transitorio</trd>,
       <trd>temporal</trd>,
       <trd>pasajero</trd>
         </trdgrp>
+        <trd lng="fr">transitoire</trd>
+        <trd lng="hu">átmeneti</trd>
+        <trd lng="id">sementara</trd>
         <trdgrp lng="pt">
           <trd>transitório</trd>,
       <trd>passageiro</trd>
@@ -6098,15 +6098,13 @@
         <trd lng="en">transitive</trd>
         <trd lng="es">transitivo</trd>
         <trd lng="fr">transitif</trd>
-        <trd lng="id">transitif</trd>
         <trdgrp lng="hu">
           <trd>tárgyas</trd>,
       <trd>tranzitív</trd>
         </trdgrp>
+        <trd lng="id">transitif</trd>
       </snc>
       <trd lng="be">пераходны</trd>
-      <trd lng="pl">przechodni</trd>
-      <trd lng="ru">переходный</trd>
       <trdgrp lng="ja">
         <trd>移り変わりの
     <pr>うつりかわりの</pr>
@@ -6116,6 +6114,8 @@
     <trd>他動の  <pr>たどうの</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">przechodni</trd>
+      <trd lng="ru">переходный</trd>
       <trdgrp lng="uk">
         <trd>скороминущий</trd>,
     <trd>короткочасний</trd>,
@@ -6188,7 +6188,6 @@
       <trd lng="ca">transició</trd>
       <trd lng="de">Übergang</trd>
       <trd lng="en">transition</trd>
-      <trd lng="pl">przejście</trd>
       <trdgrp lng="id">
         <trd>transisi</trd>,
     <trd>
@@ -6196,6 +6195,7 @@
     <trd>
           <baz>alih</baz>peralihan</trd>
       </trdgrp>
+      <trd lng="pl">przejście</trd>
     </drv>
     <drv mrk="ir.trans0ejo">
       <kap>
@@ -6237,10 +6237,6 @@
       <trd lng="be">пераход <klr>(месца,
   шлях)</klr>
       </trd>
-      <trd lng="hu">átkelő</trd>
-      <trd lng="id">
-        <baz>seberang</baz>penyeberangan</trd>
-      <trd lng="pl">przejście na drugą stronę</trd>
       <trdgrp lng="de">
         <trd>Übergang</trd>,
     <trd>Überführung</trd>,
@@ -6258,6 +6254,9 @@
         <trd>passage</trd>,
     <trd>gué</trd>
       </trdgrp>
+      <trd lng="hu">átkelő</trd>
+      <trd lng="id">
+        <baz>seberang</baz>penyeberangan</trd>
       <trdgrp lng="ja">
         <trd>峠  <pr>とうげ</pr>
         </trd>,
@@ -6266,6 +6265,7 @@
     <trd>浅瀬  <pr>あさせ</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">przejście na drugą stronę</trd>
       <trdgrp lng="zh">
         <trd>斑馬線 <pr>bānmǎxiàn</pr>
         </trd>,
@@ -6289,13 +6289,13 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="th">ทางออก</trd>
         <trdgrp lng="ca">
           <trd>camí de sortida</trd>,
       <trd>camí d'eixida</trd>,
       <trd>sortida</trd>,
       <trd>eixida</trd>
         </trdgrp>
+        <trd lng="th">ทางออก</trd>
       </snc>
       <snc mrk="ir.el0vojo.FIG">
         <uzo tip="stl">FIG</uzo>
@@ -6342,22 +6342,22 @@
       <trd>eixida</trd>
         </trdgrp>
       </snc>
+      <trdgrp lng="be">
+        <trd>выхад</trd>,
+    <trd>выйсьце</trd>
+      </trdgrp>
       <trd lng="de">Ausweg</trd>
+      <trdgrp lng="en">
+        <trd>
+          <ind>way</ind> out</trd>,
+    <trd>exit</trd>
+      </trdgrp>
       <trd lng="es">camino de salida</trd>
       <trd lng="fr">issue</trd>
       <trd lng="hu">kiút</trd>
       <trd lng="id">jalan keluar</trd>
       <trd lng="pl">droga wyjściowa</trd>
       <trd lng="ru">выход</trd>
-      <trdgrp lng="be">
-        <trd>выхад</trd>,
-    <trd>выйсьце</trd>
-      </trdgrp>
-      <trdgrp lng="en">
-        <trd>
-          <ind>way</ind> out</trd>,
-    <trd>exit</trd>
-      </trdgrp>
       <trdgrp lng="zh">
         <trd>出路 <pr>chūlù</pr>
         </trd>,
@@ -6367,6 +6367,9 @@
     </drv>
     <drv mrk="ir.flanken0i">
       <kap>flanken<tld/>i</kap>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
       <snc mrk="ir.flanken0i.KOMUNE">
         <dif>
           <tld lit="I"/>i flanken de io aŭ iu:
@@ -6406,21 +6409,11 @@
           </trd>
         </trdgrp>
       </snc>
-      <gra>
-        <vspec>ntr</vspec>
-      </gra>
       <trd lng="be">адыходзіць
   <klr>(убок)</klr>
       </trd>
       <trd lng="en">
         <ind>step</ind> aside</trd>
-      <trd lng="ja">わきにそれる</trd>
-      <trd lng="nl">opzij <ind>gaan</ind>
-      </trd>
-      <trd lng="pl">iść bokiem</trd>
-      <trd lng="ru">отойти <klr>(в
-  сторону)</klr>
-      </trd>
       <trdgrp lng="hu">
         <trd>félremegy</trd>,
     <trd>félreáll</trd>
@@ -6435,6 +6428,13 @@
     <trd>
           <baz>pinggir</baz>meminggir</trd>
       </trdgrp>
+      <trd lng="ja">わきにそれる</trd>
+      <trd lng="nl">opzij <ind>gaan</ind>
+      </trd>
+      <trd lng="pl">iść bokiem</trd>
+      <trd lng="ru">отойти <klr>(в
+  сторону)</klr>
+      </trd>
       <trdgrp lng="uk">
         <trd>відходити вбік</trd>,
     <trd>від’їжджати вбік</trd>,
@@ -6476,6 +6476,10 @@
         </refgrp>
         <trd lng="th">กลับบ้าน</trd>
       </snc>
+      <trdgrp lng="be">
+        <trd>вяртацца дадому</trd>,
+    <trd>ісьці дадому</trd>
+      </trdgrp>
       <trd lng="ca">anar a casa</trd>
       <trd lng="de">nach Hause <ind>gehen</ind>
       </trd>
@@ -6484,17 +6488,13 @@
       <trd lng="es">ir a casa</trd>
       <trd lng="fr">rentrer chez soi</trd>
       <trd lng="id">pulang</trd>
-      <trd lng="pl">pójść do domu</trd>
-      <trdgrp lng="be">
-        <trd>вяртацца дадому</trd>,
-    <trd>ісьці дадому</trd>
-      </trdgrp>
       <trdgrp lng="ja">
         <trd>帰路につく  <pr>きろにつく</pr>
         </trd>,
     <trd>家に帰っていく  <pr>いえにかえっていく</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">pójść do domu</trd>
       <trdgrp lng="zh">
         <trd>回家 <pr>huíjiā</pr>
         </trd>,
@@ -6504,6 +6504,9 @@
     </drv>
     <drv mrk="ir.pied0i">
       <kap>pied<tld/>i</kap>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
       <snc mrk="ir.pied0i.KOMUNE">
         <dif>
           <tld lit="I"/>i piede:
@@ -6531,21 +6534,6 @@
         </dif>
         <trd lng="th">เดินเท้า</trd>
       </snc>
-      <gra>
-        <vspec>ntr</vspec>
-      </gra>
-      <trd lng="en">walk</trd>
-      <trd lng="es">caminar</trd>
-      <trd lng="hu">gyalogol</trd>
-      <trd lng="id">
-        <baz>jalan</baz>berjalan kaki</trd>
-      <trd lng="ja">歩いて行く  <pr>あるいていく</pr>
-      </trd>
-      <trd lng="pl">iść pieszo</trd>
-      <trd lng="pt">caminhar<klr tip="amb"> (à pá)</klr>
-      </trd>
-      <trd lng="ru">идти пешком</trd>
-      <trd lng="uk">іти пішки</trd>
       <trdgrp lng="be">
         <trd>ісьці пешкі</trd>,
     <trd>хадзіць пешкі</trd>
@@ -6558,10 +6546,22 @@
         <trd>zu Fuß gehen</trd>,
     <trd>wandeln</trd>
       </trdgrp>
+      <trd lng="en">walk</trd>
+      <trd lng="es">caminar</trd>
       <trdgrp lng="fr">
         <trd>marcher<klr tip="ind"> (à pied)</klr>
         </trd>
       </trdgrp>
+      <trd lng="hu">gyalogol</trd>
+      <trd lng="id">
+        <baz>jalan</baz>berjalan kaki</trd>
+      <trd lng="ja">歩いて行く  <pr>あるいていく</pr>
+      </trd>
+      <trd lng="pl">iść pieszo</trd>
+      <trd lng="pt">caminhar<klr tip="amb"> (à pá)</klr>
+      </trd>
+      <trd lng="ru">идти пешком</trd>
+      <trd lng="uk">іти пішки</trd>
       <trdgrp lng="zh">
         <trd>走路 <pr>zǒulù</pr>
         </trd>,
@@ -6601,11 +6601,6 @@
         <trd lng="en">pedestrian <klr>(walker)</klr>
         </trd>
       </snc>
-      <trd lng="de">Fußgänger</trd>
-      <trd lng="fr">piéton</trd>
-      <trd lng="ja">歩行者  <pr>ほこうしゃ</pr>
-      </trd>
-      <trd lng="ru">пешеход</trd>
       <trdgrp lng="be">
         <trd>пешаход</trd>,
     <trd>хадак</trd>
@@ -6614,15 +6609,20 @@
         <trd>vianant</trd>,
     <trd>transeünt</trd>
       </trdgrp>
+      <trd lng="de">Fußgänger</trd>
+      <trd lng="fr">piéton</trd>
       <trdgrp lng="id">
         <trd>
           <baz>jalan</baz>pejalan kaki</trd>,
     <trd>pedestrian</trd>
       </trdgrp>
+      <trd lng="ja">歩行者  <pr>ほこうしゃ</pr>
+      </trd>
       <trdgrp lng="pl">
         <trd>pieszy</trd>,
     <trd>piechur</trd>
       </trdgrp>
+      <trd lng="ru">пешеход</trd>
       <trdgrp lng="zh">
         <trd>步行者 <pr>bùxíngzhě</pr>
         </trd>,
@@ -6632,6 +6632,9 @@
     </drv>
     <drv mrk="ir.rond0i">
       <kap>rond<tld/>i</kap>
+      <gra>
+        <vspec>x</vspec>
+      </gra>
       <snc mrk="ir.rond0i.lauxrondo">
         <dif>
           <tld lit="I"/>i laŭ ronda vojo, laŭ fermita
@@ -6694,8 +6697,6 @@
       <ref cel="turn.0igxi.ruligxi">turniĝi<sncref/>
           </ref>
         </refgrp>
-        <trd lng="hu">körbejár</trd>
-        <trd lng="th">เดินเป็นวงกลม</trd>
         <trdgrp lng="de">
           <trd>herumgehen</trd>,
       <trd>im <ind>Kreis laufen</ind>
@@ -6712,11 +6713,13 @@
             <klr> (de)</klr>
           </trd>
         </trdgrp>
+        <trd lng="hu">körbejár</trd>
         <trdgrp lng="ru">
           <trd>ходить кругом</trd>,
       <trd>ходить по кругу</trd>,
       <trd>циркулировать</trd>
         </trdgrp>
+        <trd lng="th">เดินเป็นวงกลม</trd>
       </snc>
       <snc mrk="ir.rond0i.cxien">
         <dif>
@@ -6764,8 +6767,6 @@
       <ref cel="turne.0i">turnei</ref>,
       <ref cel="vag.0i">vagi</ref>
         </refgrp>
-        <trd lng="pl">krążyć</trd>
-        <trd lng="pt">rodear</trd>
         <trdgrp lng="de">
           <trd>umgehen <klr>(von Ort zu Ort)</klr>
           </trd>,
@@ -6790,6 +6791,8 @@
       <trd>sorra <ind>látogat</ind>
           </trd>
         </trdgrp>
+        <trd lng="pl">krążyć</trd>
+        <trd lng="pt">rodear</trd>
         <trdgrp lng="ru">
           <trd>обходить<klr tip="ind">
       (разные
@@ -6800,17 +6803,27 @@
           </trd>
         </trdgrp>
       </snc>
-      <gra>
-        <vspec>x</vspec>
-      </gra>
+      <adm>
+    (a) PIV1 kaj PV havas duoblan artikolon kun rond~i: unu sub
+    "rond" kaj unu sub "iri". Mi provis kunfandi ĉiujn kvar.
+    (b) La ekz kun "rond~o" supozigas, ke la trairata vojo povas
+    esti nur parto de la fermita trajektorio (kp kun la diskuto pri
+    rivoluo/turno/rotacio).
+    (c) PV metis en la saman artikolon "ĉirkaŭ~i" kaj "rond~i",
+    kaj verdire kelkaj ekz-oj ne ebligas sencodistingon. Mi do metis
+    referencojn SIN  inter la respondaj sencoj.
+    (ĉ) Lanti uzas „rond~i“ parolante pri derviŝoj. Indas
+    esplori, ĉu  tia uzo estas akceptebla.
+    <aut>MB</aut>
+      </adm>
       <trd lng="be">абыходзіць</trd>
-      <trd lng="id">
-        <baz>keliling</baz>berkeliling</trd>
       <trdgrp lng="en">
         <trd>circulate</trd>,
     <trd>
           <ind>go</ind> around</trd>
       </trdgrp>
+      <trd lng="id">
+        <baz>keliling</baz>berkeliling</trd>
       <trdgrp lng="ja">
         <trd>巡回する  <pr>じゅんかいする</pr>
         </trd>,
@@ -6831,19 +6844,6 @@
     <trd>巡回 <pr>xúnhuí</pr>
         </trd>
       </trdgrp>
-      <adm>
-    (a) PIV1 kaj PV havas duoblan artikolon kun rond~i: unu sub
-    "rond" kaj unu sub "iri". Mi provis kunfandi ĉiujn kvar.
-    (b) La ekz kun "rond~o" supozigas, ke la trairata vojo povas
-    esti nur parto de la fermita trajektorio (kp kun la diskuto pri
-    rivoluo/turno/rotacio).
-    (c) PV metis en la saman artikolon "ĉirkaŭ~i" kaj "rond~i",
-    kaj verdire kelkaj ekz-oj ne ebligas sencodistingon. Mi do metis
-    referencojn SIN  inter la respondaj sencoj.
-    (ĉ) Lanti uzas „rond~i“ parolante pri derviŝoj. Indas
-    esplori, ĉu  tia uzo estas akceptebla.
-    <aut>MB</aut>
-      </adm>
     </drv>
     <drv mrk="ir.sxip0i">
       <kap>ŝip<tld/>i</kap>
@@ -6863,6 +6863,10 @@
         <ref tip="sin" cel="sxip.0i.ntr">ŝipi</ref>
       </snc>
       <trd lng="be">плыць на караблі</trd>
+      <trdgrp lng="de">
+        <trd>mit dem Schiff fahren</trd>,
+    <trd>schifffahren</trd>
+      </trdgrp>
       <trd lng="en">
         <ind>go</ind> by ship</trd>
       <trd lng="es">navegar</trd>
@@ -6870,15 +6874,6 @@
       <trd lng="hu">hajózik</trd>
       <trd lng="id">
         <baz>layar</baz>berlayar</trd>
-      <trd lng="pl">płynąć statkiem</trd>
-      <trd lng="pt">navegar<klr tip="amb"> (ir a navio)</klr>
-      </trd>
-      <trd lng="ru">плыть на корабле</trd>
-      <trd lng="uk">їхати кораблем</trd>
-      <trdgrp lng="de">
-        <trd>mit dem Schiff fahren</trd>,
-    <trd>schifffahren</trd>
-      </trdgrp>
       <trdgrp lng="ja">
         <trd>船で行く  <pr>せんでいく</pr>
         </trd>,
@@ -6887,6 +6882,11 @@
     <trd>航行する  <pr>こうこうする</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">płynąć statkiem</trd>
+      <trd lng="pt">navegar<klr tip="amb"> (ir a navio)</klr>
+      </trd>
+      <trd lng="ru">плыть на корабле</trd>
+      <trd lng="uk">їхати кораблем</trd>
       <trdgrp lng="zh">
         <trd>航 <pr>háng</pr>
         </trd>,
@@ -6902,6 +6902,9 @@
     </drv>
     <drv mrk="ir.sxtel0i">
       <kap>ŝtel<tld/>i</kap>
+      <gra>
+        <vspec>ntr</vspec>
+      </gra>
       <snc mrk="ir.sxtel0i.kasxe">
         <dif>
           <tld lit="I"/>i kaŝe kaj sekrete, kvazaŭ ŝtelisto:
@@ -6928,19 +6931,6 @@
       <em>ŝteliri</em> estas evitinda, ĉar dubasenca.
     </rim>
       </snc>
-      <gra>
-        <vspec>ntr</vspec>
-      </gra>
-      <trd lng="de">schleichen</trd>
-      <trd lng="en">steal <klr>(go stealthily)</klr>
-      </trd>
-      <trd lng="es">ir furtivamente</trd>
-      <trd lng="hu">lopakodik</trd>
-      <trd lng="id">pergi diam-diam</trd>
-      <trd lng="nl">sluipen</trd>
-      <trd lng="pl">skradać się</trd>
-      <trd lng="pt">ir furtivamente</trd>
-      <trd lng="sv">smyga</trd>
       <trdgrp lng="be">
         <trd>красьціся</trd>,
     <trd>падкрадацца</trd>
@@ -6950,17 +6940,27 @@
     <trd>esquitllar-se</trd>,
     <trd>moure's d’amagat</trd>
       </trdgrp>
+      <trd lng="de">schleichen</trd>
+      <trd lng="en">steal <klr>(go stealthily)</klr>
+      </trd>
+      <trd lng="es">ir furtivamente</trd>
+      <trd lng="hu">lopakodik</trd>
+      <trd lng="id">pergi diam-diam</trd>
       <trdgrp lng="ja">
         <trd>こっそり行く  <pr>こっそりいく</pr>
         </trd>,
     <trd>忍び足で歩く  <pr>しのびあしであるく</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">sluipen</trd>
+      <trd lng="pl">skradać się</trd>
+      <trd lng="pt">ir furtivamente</trd>
       <trdgrp lng="ru">
         <trd>красться</trd>,
     <trd>подкрасться</trd>,
     <trd>подкрадываться</trd>
       </trdgrp>
+      <trd lng="sv">smyga</trd>
       <trdgrp lng="uk">
         <trd>прокрадатися</trd>,
     <trd>крастися</trd>
@@ -7073,9 +7073,6 @@
   <klr>(пешкі)</klr>
       </trd>
       <trd lng="de">wandern</trd>
-      <trd lng="hu">vándorol</trd>
-      <trd lng="pl">wędrować</trd>
-      <trd lng="pt">ir a lugar distante</trd>
       <trdgrp lng="en">
         <trd>take a <ind>trip</ind>
         </trd>,
@@ -7091,6 +7088,7 @@
     <trd>voyager<klr tip="ind"> (à pied)</klr>
         </trd>
       </trdgrp>
+      <trd lng="hu">vándorol</trd>
       <trdgrp lng="id">
         <trd>
           <baz>pergi</baz>bepergian</trd>,
@@ -7106,6 +7104,8 @@
     <trd>旅をする  <pr>たびをする</pr>
         </trd>
       </trdgrp>
+      <trd lng="pl">wędrować</trd>
+      <trd lng="pt">ir a lugar distante</trd>
       <trdgrp lng="uk">
         <trd>вирушати в дорогу</trd>,
     <trd>іти</trd>,

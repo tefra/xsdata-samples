@@ -12,21 +12,24 @@ class PrecipaParto:
     class Meta:
         name = "precipa-parto"
 
-    parto: list[Parto] = field(
+    parto_or_sekcio_or_art: list[Parto | Sekcio | Art] = field(
         default_factory=list,
         metadata={
-            "type": "Element",
-        },
-    )
-    sekcio: list[Sekcio] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
-    art: list[Art] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "parto",
+                    "type": Parto,
+                },
+                {
+                    "name": "sekcio",
+                    "type": Sekcio,
+                },
+                {
+                    "name": "art",
+                    "type": Art,
+                },
+            ),
+            "min_occurs": 1,
         },
     )

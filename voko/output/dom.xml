@@ -157,57 +157,6 @@
         <refgrp>
           <ref cel="best.dom0o">dombesto</ref>
         </refgrp>
-        <trd lng="br">ti</trd>
-        <trd lng="hu">ház</trd>
-        <trd lng="pt">casa</trd>
-        <trdgrp lng="be">
-          <trd>дом</trd>,
-      <trd>будынак</trd>,
-      <trd>ізба</trd>,
-      <trd>хата</trd>
-        </trdgrp>
-        <trdgrp lng="bo">
-          <trd>ཁང་</trd>,
-      <trd>ཁང་པ་</trd>
-        </trdgrp>
-        <trdgrp lng="cv">
-          <trd>ҫурт</trd>,
-      <trd>пӳрт</trd>,
-      <trd>кил-ҫурт</trd>
-        </trdgrp>
-        <trdgrp lng="de">
-          <trd>Haus</trd>,
-      <trd>Gebäude</trd>,
-      <trd>Hütte</trd>
-        </trdgrp>
-        <trdgrp lng="fr">
-          <trd>maison<klr tip="ind"> (construction)</klr>
-          </trd>,
-      <trd>bâtiment</trd>
-        </trdgrp>
-        <trdgrp lng="pl">
-          <trd>dom</trd>,
-      <trd>domostwo</trd>,
-      <trd>budynek</trd>,
-      <trd>blok<klr> (np. mieszkalny)</klr>
-          </trd>,
-      <trd>rezydencja</trd>
-        </trdgrp>
-        <trdgrp lng="ro">
-          <trd>casă</trd>,
-      <trd>locuință</trd>,
-    </trdgrp>
-        <trdgrp lng="ru">
-          <trd>дом</trd>,
-      <trd>здание</trd>,
-      <trd>изба</trd>
-        </trdgrp>
-        <trdgrp lng="zh">
-          <trd>房屋 <pr>fángwū</pr>
-          </trd>,
-      <trd>房 <pr>fáng</pr>
-          </trd>
-        </trdgrp>
         <bld lok="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/1923_villa_ritning.jpg/330px-1923_villa_ritning.jpg" prm="PD">desegno de sveda loĝdomo
         <fnt>
             <aut>http://www.lansmuseum.a.se/</aut>
@@ -226,8 +175,60 @@
           <mrk stl="left:36%;top:68%;color:darkblue" cel="kuir.0ejo">kuirejo</mrk>
           <mrk stl="left:30%;top:84%;width:11%;color:darkblue" cel="ŝtup.0arejo">ŝtup- arejo</mrk>
         </bld>
+        <trdgrp lng="be">
+          <trd>дом</trd>,
+      <trd>будынак</trd>,
+      <trd>ізба</trd>,
+      <trd>хата</trd>
+        </trdgrp>
+        <trdgrp lng="bo">
+          <trd>ཁང་</trd>,
+      <trd>ཁང་པ་</trd>
+        </trdgrp>
+        <trd lng="br">ti</trd>
+        <trdgrp lng="cv">
+          <trd>ҫурт</trd>,
+      <trd>пӳрт</trd>,
+      <trd>кил-ҫурт</trd>
+        </trdgrp>
+        <trdgrp lng="de">
+          <trd>Haus</trd>,
+      <trd>Gebäude</trd>,
+      <trd>Hütte</trd>
+        </trdgrp>
+        <trdgrp lng="fr">
+          <trd>maison<klr tip="ind"> (construction)</klr>
+          </trd>,
+      <trd>bâtiment</trd>
+        </trdgrp>
+        <trd lng="hu">ház</trd>
+        <trdgrp lng="pl">
+          <trd>dom</trd>,
+      <trd>domostwo</trd>,
+      <trd>budynek</trd>,
+      <trd>blok<klr> (np. mieszkalny)</klr>
+          </trd>,
+      <trd>rezydencja</trd>
+        </trdgrp>
+        <trd lng="pt">casa</trd>
+        <trdgrp lng="ro">
+          <trd>casă</trd>,
+      <trd>locuință</trd>,
+    </trdgrp>
+        <trdgrp lng="ru">
+          <trd>дом</trd>,
+      <trd>здание</trd>,
+      <trd>изба</trd>
+        </trdgrp>
+        <trdgrp lng="zh">
+          <trd>房屋 <pr>fángwū</pr>
+          </trd>,
+      <trd>房 <pr>fáng</pr>
+          </trd>
+        </trdgrp>
       </snc>
       <snc mrk="dom.0o.GEN">
+        <tezrad fak="GEN"/>
         <uzo tip="fak">GEN</uzo>
         <dif>
       Nobela, eminenta familianaro:
@@ -257,12 +258,6 @@
         <trd lng="be">дом</trd>
         <trd lng="br">tiegezh<klr tip="ind"> (lignez)</klr>
         </trd>
-        <trd lng="hu">ház</trd>
-        <trd lng="pl">dom</trd>
-        <trd lng="pt">casa</trd>
-        <trd lng="ru">дом</trd>
-        <trd lng="zh">朝 <pr>cháo</pr>
-        </trd>
         <trdgrp lng="de">
           <trd>Haus</trd>,
       <trd>Dynastie</trd>,
@@ -273,7 +268,12 @@
           </trd>,
       <trd>lignée</trd>
         </trdgrp>
-        <tezrad fak="GEN"/>
+        <trd lng="hu">ház</trd>
+        <trd lng="pl">dom</trd>
+        <trd lng="pt">casa</trd>
+        <trd lng="ru">дом</trd>
+        <trd lng="zh">朝 <pr>cháo</pr>
+        </trd>
       </snc>
       <snc mrk="dom.0o.hejmo">
         <uzo tip="stl">ARK</uzo>
@@ -292,12 +292,6 @@
             </fnt>.
       </ekz>
         </dif>
-        <trd lng="en">home</trd>
-        <trd lng="fr">domicile</trd>
-        <trd lng="hu">otthon</trd>
-        <trd lng="pl">dom<klr> rodzinny</klr>
-        </trd>
-        <trd lng="ru">дом</trd>
         <trdgrp lng="be">
           <trd>дом</trd>,
       <trd>дамашні ачаг
@@ -314,11 +308,17 @@
       <trd>trautes <ind>Heim</ind>
           </trd>
         </trdgrp>
+        <trd lng="en">home</trd>
+        <trd lng="fr">domicile</trd>
+        <trd lng="hu">otthon</trd>
+        <trd lng="pl">dom<klr> rodzinny</klr>
+        </trd>
         <trdgrp lng="pt">
           <trd>casa</trd>,
       <trd>lar</trd>,
       <trd>domicílio</trd>
         </trdgrp>
+        <trd lng="ru">дом</trd>
         <trdgrp lng="zh">
           <trd>安乐窝 <pr>ānlèwō</pr>
           </trd>,
@@ -339,6 +339,11 @@
       <trd lng="bs">kuća</trd>
       <trd lng="ca">casa</trd>
       <trd lng="co">gîte</trd>
+      <trdgrp lng="cs">
+        <trd>barák</trd>,
+    <trd>dům</trd>,
+    <trd>dům</trd>
+      </trdgrp>
       <trd lng="cy">tŷ</trd>
       <trd lng="da">hus</trd>
       <trd lng="en">house</trd>
@@ -356,6 +361,12 @@
       <trd lng="hr">kuća</trd>
       <trd lng="ht">kay</trd>
       <trd lng="hy">տուն</trd>
+      <trdgrp lng="id">
+        <trd>rumah</trd>,
+    <trd>griya</trd>,
+    <trd>gerha</trd>,
+    <trd>wisma</trd>
+      </trdgrp>
       <trd lng="ig">ụlọ</trd>
       <trd lng="is">hús</trd>
       <trd lng="ja">家 <pr>ち</pr>
@@ -414,17 +425,6 @@
       <trd lng="yi">הויז</trd>
       <trd lng="yo">ile</trd>
       <trd lng="zu">indlu</trd>
-      <trdgrp lng="cs">
-        <trd>barák</trd>,
-    <trd>dům</trd>,
-    <trd>dům</trd>
-      </trdgrp>
-      <trdgrp lng="id">
-        <trd>rumah</trd>,
-    <trd>griya</trd>,
-    <trd>gerha</trd>,
-    <trd>wisma</trd>
-      </trdgrp>
     </drv>
     <drv mrk="dom.0acxo">
       <kap>
@@ -448,10 +448,6 @@
         </refgrp>
         <trd lng="de">Bruchbude</trd>
       </snc>
-      <trd lng="he">בית מט לנפול</trd>
-      <trd lng="ja">あばらや</trd>
-      <trd lng="sv">ruckel</trd>
-      <trd lng="uk"> халупа</trd>
       <trdgrp lng="be">
         <trd>халупа</trd>,
     <trd>халупіна</trd>
@@ -468,10 +464,12 @@
         <trd>bicoque</trd>,
     <trd>masure</trd>
       </trdgrp>
+      <trd lng="he">בית מט לנפול</trd>
       <trdgrp lng="id">
         <trd>gubuk</trd>,
     <trd>teratak</trd>
       </trdgrp>
+      <trd lng="ja">あばらや</trd>
       <trdgrp lng="nl">
         <trd>hut</trd>,
     <trd>krot</trd>
@@ -486,6 +484,8 @@
     <trd>халупа</trd>,
     <trd>лачуга</trd>
       </trdgrp>
+      <trd lng="sv">ruckel</trd>
+      <trd lng="uk"> халупа</trd>
     </drv>
     <drv mrk="dom.0ano">
       <kap>
@@ -527,11 +527,11 @@
       </ekz>
         </dif>
         <trd lng="de">Mitbewohner</trd>
-        <trd lng="ru">домочадец</trd>
         <trdgrp lng="id">
           <trd>teman serumah</trd>,
       <trd>teman sekamar</trd>
         </trdgrp>
+        <trd lng="ru">домочадец</trd>
         <trdgrp lng="zh">
           <trd>室友 <pr>shìyǒu</pr>
           </trd>,
@@ -542,13 +542,6 @@
       <trd lng="be">дамачадзец
   </trd>
       <trd lng="cs">obyvatel domu</trd>
-      <trd lng="he">דייר</trd>
-      <trd lng="hu">lakótárs</trd>
-      <trd lng="ja">家人  <pr>けにん</pr>
-      </trd>
-      <trd lng="nl">medebewoner</trd>
-      <trd lng="pl">domownik</trd>
-      <trd lng="sk">obyvateľ domu</trd>
       <trdgrp lng="en">
         <trd>housemate</trd>,
     <trd>cohabitant</trd>,
@@ -559,6 +552,13 @@
     <trd>familier<klr> (du même foyer)</klr>
         </trd>
       </trdgrp>
+      <trd lng="he">דייר</trd>
+      <trd lng="hu">lakótárs</trd>
+      <trd lng="ja">家人  <pr>けにん</pr>
+      </trd>
+      <trd lng="nl">medebewoner</trd>
+      <trd lng="pl">domownik</trd>
+      <trd lng="sk">obyvateľ domu</trd>
     </drv>
     <drv mrk="dom.0anaro">
       <kap>
@@ -579,6 +579,10 @@
         </dif>
       </snc>
       <trd lng="be">дамачадцы</trd>
+      <trdgrp lng="cs">
+        <trd>obyvatelstvo domu</trd>,
+    <trd>obyvatelé domu</trd>
+      </trdgrp>
       <trd lng="de">Hausgemeinschaft</trd>
       <trd lng="en">household</trd>
       <trd lng="fr">maisonnée</trd>
@@ -586,15 +590,11 @@
       <trd lng="id">rumah tangga</trd>
       <trd lng="nl">bewoners</trd>
       <trd lng="pl">domownicy</trd>
-      <trd lng="sk">obyvateľ domu</trd>
-      <trdgrp lng="cs">
-        <trd>obyvatelstvo domu</trd>,
-    <trd>obyvatelé domu</trd>
-      </trdgrp>
       <trdgrp lng="ru">
         <trd>домашние</trd>,
     <trd>домочадцы</trd>
       </trdgrp>
+      <trd lng="sk">obyvateľ domu</trd>
       <trdgrp lng="uk">
         <trd>челядь</trd>,
     <trd>мешканці будинку</trd>
@@ -644,10 +644,6 @@
       <ref cel="vila.0o">vilao</ref>
         </refgrp>
       </snc>
-      <trd lng="nl">gebouw</trd>
-      <trd lng="ro">clădire</trd>
-      <trd lng="sw">jumba</trd>
-      <trd lng="tr">bina</trd>
       <trdgrp lng="be">
         <trd>гмах</trd>,
     <trd>хароміна</trd>
@@ -682,11 +678,15 @@
     <trd>ビル  <pr>びる</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">gebouw</trd>
       <trdgrp lng="pl">
         <trd>gmach</trd>,
     <trd>blok<klr> (np. mieszkalny)</klr>
         </trd>
       </trdgrp>
+      <trd lng="ro">clădire</trd>
+      <trd lng="sw">jumba</trd>
+      <trd lng="tr">bina</trd>
     </drv>
     <drv mrk="dom.0estro">
       <kap>
@@ -712,10 +712,6 @@
       </ekz>
         </dif>
       </snc>
-      <trd lng="pl">gospodarz <ind>domu</ind>
-      </trd>
-      <trd lng="zh">东家 <pr>dōngjiā</pr>
-      </trd>
       <trdgrp lng="be">
         <trd>гаспадар <ind>дома</ind>
         </trd>,
@@ -730,6 +726,10 @@
           <baz>milik</baz>pemilik rumah</trd>,
     <trd>tuan rumah</trd>
       </trdgrp>
+      <trd lng="pl">gospodarz <ind>domu</ind>
+      </trd>
+      <trd lng="zh">东家 <pr>dōngjiā</pr>
+      </trd>
     </drv>
     <drv mrk="dom.0eto">
       <kap>
@@ -751,14 +751,6 @@
           <ref cel="kaban.0o">kabano</ref>
         </refgrp>
       </snc>
-      <trd lng="en">cottage</trd>
-      <trd lng="es">casita</trd>
-      <trd lng="he">בקתה</trd>
-      <trd lng="nl">huisje</trd>
-      <trd lng="pl">domek</trd>
-      <trd lng="ro">căsuță</trd>
-      <trd lng="ru">домик</trd>
-      <trd lng="sw">kijumba</trd>
       <trdgrp lng="be">
         <trd>хатка</trd>,
     <trd>хацінка</trd>
@@ -771,10 +763,13 @@
         <trd>Häuschen</trd>,
     <trd>Hütte</trd>
       </trdgrp>
+      <trd lng="en">cottage</trd>
+      <trd lng="es">casita</trd>
       <trdgrp lng="fr">
         <trd>bungalow</trd>,
     <trd>maisonnette</trd>
       </trdgrp>
+      <trd lng="he">בקתה</trd>
       <trdgrp lng="id">
         <trd>bungalo</trd>,
     <trd>pondok</trd>,
@@ -786,6 +781,11 @@
     <trd>小屋  <pr>こや</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">huisje</trd>
+      <trd lng="pl">domek</trd>
+      <trd lng="ro">căsuță</trd>
+      <trd lng="ru">домик</trd>
+      <trd lng="sw">kijumba</trd>
       <trdgrp lng="uk">
         <trd>будиночок</trd>,
     <trd>хатина</trd>,
@@ -847,8 +847,6 @@
         </dif>
         <ref tip="sin" cel="skrap.cxiel0anto">nubskrapanto, ĉielskrapulo</ref>
       </snc>
-      <trd lng="de">Hochhaus</trd>
-      <trd lng="pl">wieżowiec</trd>
       <trdgrp lng="be">
         <trd>шматэтажны
     <ind>будынак</ind>
@@ -856,11 +854,13 @@
     <trd>вышынны <ind>будынак</ind>
         </trd>
       </trdgrp>
+      <trd lng="de">Hochhaus</trd>
       <trdgrp lng="id">
         <trd>gedung tinggi</trd>,
     <trd>menara (gedung)</trd>,
     <trd>bangunan tinggi</trd>
       </trdgrp>
+      <trd lng="pl">wieżowiec</trd>
     </drv>
     <drv mrk="dom.ban0o">
       <kap>ban<tld/>o</kap>
@@ -898,6 +898,10 @@
       <trd lng="de">Badehaus</trd>
       <trd lng="en">bathhouse</trd>
       <trd lng="es">casa de baños</trd>
+      <trdgrp lng="fr">
+        <trd>bains publics</trd>,
+    <trd>hammam</trd>
+      </trdgrp>
       <trd lng="he">בית רחצה</trd>
       <trd lng="id">
         <baz>mandi</baz>pemandian umum</trd>
@@ -910,10 +914,6 @@
       </trd>
       <trd lng="sv">badhus</trd>
       <trd lng="tr">hamam</trd>
-      <trdgrp lng="fr">
-        <trd>bains publics</trd>,
-    <trd>hammam</trd>
-      </trdgrp>
       <trdgrp lng="zh">
         <trd>浴堂 <pr>yùtáng</pr>
         </trd>,
@@ -947,20 +947,20 @@
   паляўнічага</trd>
       <trd lng="ca">pavelló de caça</trd>
       <trd lng="de">Jagdhaus</trd>
-      <trd lng="fr">pavillon de chasse</trd>
-      <trd lng="he">בקתת ציד</trd>
-      <trd lng="id">pondok berburu</trd>
-      <trd lng="nl">jachthuisje</trd>
-      <trd lng="ru">охотничий домик</trd>
-      <trd lng="sv">jaktstuga</trd>
       <trdgrp lng="en">
         <trd>hunting cabin</trd>,
     <trd>hunting lodge</trd>
       </trdgrp>
+      <trd lng="fr">pavillon de chasse</trd>
+      <trd lng="he">בקתת ציד</trd>
+      <trd lng="id">pondok berburu</trd>
+      <trd lng="nl">jachthuisje</trd>
       <trdgrp lng="pl">
         <trd>chatka myśliwska</trd>,
     <trd>schronisko</trd>
       </trdgrp>
+      <trd lng="ru">охотничий домик</trd>
+      <trd lng="sv">jaktstuga</trd>
     </drv>
     <drv mrk="dom.feri0o">
       <kap>
@@ -1002,8 +1002,6 @@
         </refgrp>
       </snc>
       <trd lng="be">дача</trd>
-      <trd lng="de">Ferienhaus</trd>
-      <trd lng="id">pondok liburan</trd>
       <trdgrp lng="ca">
         <trd>casa de vacances</trd>,
     <trd>casa de cap de setmana</trd>,
@@ -1011,10 +1009,12 @@
     <trd>casa d’estiu</trd>,
     <trd>casa de camp</trd>
       </trdgrp>
+      <trd lng="de">Ferienhaus</trd>
       <trdgrp lng="en">
         <trd>holiday cottage</trd>,
     <trd>vacation home</trd>
       </trdgrp>
+      <trd lng="id">pondok liburan</trd>
       <trdgrp lng="pl">
         <trd>domek wakacyjny</trd>,
     <trd>dom wczasowy</trd>
@@ -1037,17 +1037,6 @@
       </ekz>
         </dif>
       </snc>
-      <trd lng="de">Wohnhaus</trd>
-      <trd lng="en">residential building</trd>
-      <trd lng="fr">résidence</trd>
-      <trd lng="he">בֵּית
-  מְℷוּרִים</trd>
-      <trd lng="id">tempat tinggal</trd>
-      <trd lng="nl">woonhuis</trd>
-      <trd lng="ru">жилой <ind>дом</ind>
-      </trd>
-      <trd lng="sv">bostadshus</trd>
-      <trd lng="uk">житловий будинок</trd>
       <trdgrp lng="be">
         <trd>жылы <ind>дом</ind>
         </trd>,
@@ -1059,15 +1048,26 @@
     <trd>casa de veïns</trd>,
     <trd>casa de pisos</trd>
       </trdgrp>
+      <trd lng="de">Wohnhaus</trd>
+      <trd lng="en">residential building</trd>
       <trdgrp lng="es">
         <trd>vivienda</trd>,
     <trd>residencia</trd>
       </trdgrp>
+      <trd lng="fr">résidence</trd>
+      <trd lng="he">בֵּית
+  מְℷוּרִים</trd>
+      <trd lng="id">tempat tinggal</trd>
+      <trd lng="nl">woonhuis</trd>
       <trdgrp lng="pl">
         <trd>dom mieszkalny</trd>,
     <trd>budynek mieszkalny</trd>,
     <trd>blok mieszkalny</trd>
       </trdgrp>
+      <trd lng="ru">жилой <ind>дом</ind>
+      </trd>
+      <trd lng="sv">bostadshus</trd>
+      <trd lng="uk">житловий будинок</trd>
       <trdgrp lng="zh">
         <trd>民宅 <pr>mínzhái</pr>
         </trd>,
@@ -1131,16 +1131,16 @@
         </dif>
       </snc>
       <trd lng="be">панэльны будынак</trd>
-      <trd lng="fr">barre d'immeuble</trd>
-      <trd lng="pl">dom panelowy</trd>
       <trdgrp lng="de">
         <trd>Wohnblock</trd>,
     <trd>Mietskaserne</trd>
       </trdgrp>
+      <trd lng="fr">barre d'immeuble</trd>
       <trdgrp lng="id">
         <trd>rumah susun</trd>,
     <trd>rusun</trd>
       </trdgrp>
+      <trd lng="pl">dom panelowy</trd>
     </drv>
     <drv mrk="dom.rul0o">
       <kap>rul<tld/>o</kap>
@@ -1164,15 +1164,6 @@
           <ref cel="auxt.logx0o.AUT">loĝaŭto</ref>
         </refgrp>
       </snc>
-      <trd lng="es">caravana</trd>
-      <trd lng="fr">caravane<klr tip="amb"> (véhicule)</klr>
-      </trd>
-      <trd lng="he">קָרוֹן</trd>
-      <trd lng="id">karavan</trd>
-      <trd lng="ja">トレーラーハウス</trd>
-      <trd lng="tr">karavan</trd>
-      <trd lng="zh">房車 <pr>fángchē</pr>
-      </trd>
       <trdgrp lng="be">
         <trd>дом на колах</trd>,
     <trd>трэйлер <klr>(жылы)</klr>
@@ -1194,6 +1185,12 @@
         <trd>mobile home</trd>,
     <trd>trailer house</trd>
       </trdgrp>
+      <trd lng="es">caravana</trd>
+      <trd lng="fr">caravane<klr tip="amb"> (véhicule)</klr>
+      </trd>
+      <trd lng="he">קָרוֹן</trd>
+      <trd lng="id">karavan</trd>
+      <trd lng="ja">トレーラーハウス</trd>
       <trdgrp lng="nl">
         <trd>caravan</trd>,
     <trd>sleurhut</trd>
@@ -1217,6 +1214,7 @@
         <trd>maringotka</trd>,
     <trd>obytný príves</trd>
       </trdgrp>
+      <trd lng="tr">karavan</trd>
       <trdgrp lng="uk">
         <trd>житловий
     автофурґон</trd>,
@@ -1226,6 +1224,8 @@
     колесах</trd>,
     <trd>караванінг</trd>
       </trdgrp>
+      <trd lng="zh">房車 <pr>fángchē</pr>
+      </trd>
     </drv>
     <drv mrk="dom.somer0o">
       <kap>somer<tld/>o</kap>
@@ -1247,19 +1247,11 @@
       <ref cel="dacx.0o">daĉo</ref>
         </refgrp>
       </snc>
-      <trd lng="br">ti-hañv</trd>
-      <trd lng="de">Sommerhaus</trd>
-      <trd lng="en">summer house</trd>
-      <trd lng="es">casa de verano</trd>
-      <trd lng="he">בית קיץ</trd>
-      <trd lng="id">rumah musim panas</trd>
-      <trd lng="nl">zomerhuisje</trd>
-      <trd lng="sv">sommarstuga</trd>
-      <trd lng="tr">kır evi</trd>
       <trdgrp lng="be">
         <trd>дача</trd>,
     <trd>лецішча</trd>
       </trdgrp>
+      <trd lng="br">ti-hañv</trd>
       <trdgrp lng="ca">
         <trd>casa d'estiueig</trd>,
     <trd>casa d'estiu</trd>
@@ -1268,15 +1260,21 @@
         <trd>dům pro letní pobyt</trd>,
     <trd>letní sídlo</trd>
       </trdgrp>
+      <trd lng="de">Sommerhaus</trd>
+      <trd lng="en">summer house</trd>
+      <trd lng="es">casa de verano</trd>
       <trdgrp lng="fr">
         <trd>maison de campagne</trd>,
     <trd>résidence secondaire</trd>
       </trdgrp>
+      <trd lng="he">בית קיץ</trd>
+      <trd lng="id">rumah musim panas</trd>
       <trdgrp lng="ja">
         <trd>別荘  <pr>べっそう</pr>
         </trd>,
     <trd>サマーハウス</trd>
       </trdgrp>
+      <trd lng="nl">zomerhuisje</trd>
       <trdgrp lng="pl">
         <trd>domek kempingowy</trd>,
     <trd>domek weekendowy</trd>,
@@ -1294,6 +1292,8 @@
         <trd>chalupa</trd>,
     <trd>chata</trd>
       </trdgrp>
+      <trd lng="sv">sommarstuga</trd>
+      <trd lng="tr">kır evi</trd>
       <trdgrp lng="uk">
         <trd>дача</trd>,
     <trd>літній будиночок</trd>
@@ -1320,9 +1320,23 @@
       </snc>
       <trd lng="be">вакзал</trd>
       <trd lng="bg">гара</trd>
+      <trdgrp lng="br">
+        <trd>porzh-houarn</trd>,
+    <trd>ti-gar</trd>
+      </trdgrp>
       <trd lng="ca">estació</trd>
+      <trdgrp lng="cs">
+        <trd>nádraží</trd>,
+    <trd>staniční dům</trd>
+      </trdgrp>
       <trd lng="de">Bahnhof</trd>
+      <trdgrp lng="en">
+        <trd>terminal</trd>, <trd>station</trd>, <trd>depot</trd>
+      </trdgrp>
       <trd lng="es">estación</trd>
+      <trdgrp lng="fr">
+        <trd>gare</trd>
+      </trdgrp>
       <trd lng="he">תַחֲנָה</trd>
       <trd lng="hu">állomásépület</trd>
       <trd lng="id">stasiun</trd>
@@ -1330,25 +1344,6 @@
       </trd>
       <trd lng="nl">stationsgebouw</trd>
       <trd lng="oc">gara</trd>
-      <trd lng="ru">вокзал</trd>
-      <trd lng="uk">на вокзалі</trd>
-      <trd lng="vo">stejen</trd>
-      <trd lng="zh">駐地 <pr>zhùdì</pr>
-      </trd>
-      <trdgrp lng="br">
-        <trd>porzh-houarn</trd>,
-    <trd>ti-gar</trd>
-      </trdgrp>
-      <trdgrp lng="cs">
-        <trd>nádraží</trd>,
-    <trd>staniční dům</trd>
-      </trdgrp>
-      <trdgrp lng="en">
-        <trd>terminal</trd>, <trd>station</trd>, <trd>depot</trd>
-      </trdgrp>
-      <trdgrp lng="fr">
-        <trd>gare</trd>
-      </trdgrp>
       <trdgrp lng="pl">
         <trd>stacja</trd>,
     <trd>dworzec</trd>
@@ -1357,6 +1352,7 @@
         <trd>stație feroviară</trd>,
     <trd>gară</trd>
       </trdgrp>
+      <trd lng="ru">вокзал</trd>
       <trdgrp lng="sk">
         <trd>stanica</trd>,
     <trd>staničná budova</trd>
@@ -1369,6 +1365,10 @@
         <trd>istasyon</trd>,
     <trd>gar</trd>
       </trdgrp>
+      <trd lng="uk">на вокзалі</trd>
+      <trd lng="vo">stejen</trd>
+      <trd lng="zh">駐地 <pr>zhùdì</pr>
+      </trd>
     </drv>
     <drv mrk="dom.urbo0o">
       <kap>urbo<tld/>o</kap>
@@ -1389,37 +1389,35 @@
       <trd lng="be">ратуша</trd>
       <trd lng="bg">кметство</trd>
       <trd lng="br">ti-kêr</trd>
-      <trd lng="cs">radnice <klr>(budova)</klr>
-      </trd>
-      <trd lng="de">Rathaus</trd>
-      <trd lng="es">ayuntamiento</trd>
-      <trd lng="he">בית העירייה</trd>
-      <trd lng="hu">városháza</trd>
-      <trd lng="id">balai kota</trd>
-      <trd lng="nl">stadhuis</trd>
-      <trd lng="oc">comuna, ostal comunal</trd>
-      <trd lng="pl">ratusz</trd>
-      <trd lng="ro">primărie</trd>
-      <trd lng="sk">radnica</trd>
-      <trd lng="sv">stadshus</trd>
       <trdgrp lng="ca">
         <trd>ajuntament</trd>,
     <trd>casa consistorial</trd>
       </trdgrp>
+      <trd lng="cs">radnice <klr>(budova)</klr>
+      </trd>
+      <trd lng="de">Rathaus</trd>
       <trdgrp lng="en">
         <trd>town hall</trd>,
     <trd>city hall</trd>
       </trdgrp>
+      <trd lng="es">ayuntamiento</trd>
       <trdgrp lng="fr">
         <trd>hôtel de ville</trd>,
     <trd>mairie</trd>
       </trdgrp>
+      <trd lng="he">בית העירייה</trd>
+      <trd lng="hu">városháza</trd>
+      <trd lng="id">balai kota</trd>
       <trdgrp lng="ja">
         <trd>市役所  <pr>しやくしょ</pr>
         </trd>,
     <trd>町役場  <pr>まちやくば</pr>
         </trd>
       </trdgrp>
+      <trd lng="nl">stadhuis</trd>
+      <trd lng="oc">comuna, ostal comunal</trd>
+      <trd lng="pl">ratusz</trd>
+      <trd lng="ro">primărie</trd>
       <trdgrp lng="ru">
         <trd>городская
 управа</trd>,
@@ -1428,6 +1426,8 @@
     </klr>
         </trd>
       </trdgrp>
+      <trd lng="sk">radnica</trd>
+      <trd lng="sv">stadshus</trd>
       <trdgrp lng="tr">
         <trd>belediye</trd>,
     <trd>belediye binası</trd>
@@ -1474,12 +1474,12 @@
       </snc>
       <trd lng="be">дом у шараговай
   забудове</trd>
-      <trd lng="de">Reihenhaus</trd>
-      <trd lng="fr">maison en bande</trd>
       <trdgrp lng="ca">
         <trd>casa aparellada</trd>,
     <trd>casa bessona</trd>
       </trdgrp>
+      <trd lng="de">Reihenhaus</trd>
+      <trd lng="fr">maison en bande</trd>
       <trdgrp lng="id">
         <trd>rumah sambung</trd>,
     <trd>rumah teras</trd>,
