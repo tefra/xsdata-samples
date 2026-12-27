@@ -63,7 +63,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PRDATA'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='prdata'
                                         )
                                     ),
@@ -79,7 +79,7 @@ obj = Component(
                                                 )
                                             )
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='paddr'
                                         )
                                     ),
@@ -88,7 +88,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
                     address_space_ref=BusInterfaceType.Initiator.AddressSpaceRef(
                         address_space_ref='main',
                         base_address=SignedLongintExpression(
@@ -196,7 +196,7 @@ obj = Component(
         memory_map=[
             MemoryMapType(
                 name='processor_MemoryMap',
-                subspace_map=[
+                choice=[
                     SubspaceMap(
                         name='main_SubspaceMap',
                         base_address=SignedLongintExpression(
@@ -213,7 +213,7 @@ obj = Component(
             port=[
                 Port(
                     name='prdata',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -231,7 +231,7 @@ obj = Component(
                 ),
                 Port(
                     name='paddr',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -249,7 +249,7 @@ obj = Component(
                 ),
                 Port(
                     name='pwdata',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[

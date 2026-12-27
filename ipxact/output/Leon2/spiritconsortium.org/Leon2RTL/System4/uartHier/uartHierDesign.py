@@ -33,7 +33,7 @@ obj = Design(
         ]
     ),
     interconnections=Interconnections(
-        interconnection=[
+        interconnection_or_monitor_interconnection=[
             Interconnection(
                 name='APBClk',
                 active_interface=[
@@ -111,13 +111,11 @@ obj = Design(
             AdHocConnection(
                 name='scaler',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='scaler',
                             component_instance_ref='i_uart'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='scaler'
                         ),
@@ -127,13 +125,11 @@ obj = Design(
             AdHocConnection(
                 name='txen',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='txen',
                             component_instance_ref='i_uart'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='txen'
                         ),
@@ -143,13 +139,11 @@ obj = Design(
             AdHocConnection(
                 name='flow',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='flow',
                             component_instance_ref='i_uart'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='flow'
                         ),

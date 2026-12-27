@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.assertions import Assertions
 from ipxact.models.choices import Choices
@@ -175,9 +176,7 @@ class AbstractionDefinition:
             :ivar match: If this element is enabled (true) it is an
                 error if the port is not mapped on both sides of the
                 connection.
-            :ivar wire:
-            :ivar transactional: A port that carries complex information
-                modeled at a high level of abstraction.
+            :ivar wire_or_transactional:
             :ivar packets:
             :ivar vendor_extensions:
             :ivar id:
@@ -216,19 +215,24 @@ class AbstractionDefinition:
                     "empty_value": "false",
                 },
             )
-            wire: Wire | None = field(
-                default=None,
-                metadata={
-                    "type": "Element",
-                },
-            )
-            transactional: (
-                AbstractionDefinition.Ports.Port.Transactional | None
+            wire_or_transactional: (
+                Wire | AbstractionDefinition.Ports.Port.Transactional
             ) = field(
-                default=None,
                 metadata={
-                    "type": "Element",
-                },
+                    "type": "Elements",
+                    "choices": (
+                        {
+                            "name": "wire",
+                            "type": Wire,
+                        },
+                        {
+                            "name": "transactional",
+                            "type": ForwardRef(
+                                "AbstractionDefinition.Ports.Port.Transactional"
+                            ),
+                        },
+                    ),
+                }
             )
             packets: Packets | None = field(
                 default=None,

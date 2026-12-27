@@ -51,7 +51,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HSIZE'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='MirroredMaster0_hsize'
                                         )
                                     ),
@@ -59,7 +59,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HBURST'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='MirroredMaster0_hburst'
                                         )
                                     ),
@@ -67,7 +67,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HGRANTx'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='MirroredMaster0_hgrant'
                                         )
                                     ),
@@ -75,7 +75,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HRESP'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='MirroredMaster0_hresp'
                                         )
                                     ),
@@ -83,7 +83,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HWRITE'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='MirroredMaster0_hwrite'
                                         )
                                     ),
@@ -91,7 +91,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HWDATA'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='MirroredMaster0_hwdata'
                                         )
                                     ),
@@ -99,7 +99,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HBUSREQx'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='MirroredMaster0_hbusreq'
                                         )
                                     ),
@@ -107,7 +107,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HTRANS'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='MirroredMaster0_htrans'
                                         )
                                     ),
@@ -115,7 +115,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HRDATA'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='MirroredMaster0_hrdata'
                                         )
                                     ),
@@ -123,7 +123,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HREADY'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='MirroredMaster0_hready'
                                         )
                                     ),
@@ -131,7 +131,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HADDR'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='MirroredMaster0_haddr'
                                         )
                                     ),
@@ -139,7 +139,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HPROT'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='MirroredMaster0_hprot'
                                         )
                                     ),
@@ -147,7 +147,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HLOCKx'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='MirroredMaster0_hlock'
                                         )
                                     ),
@@ -155,7 +155,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HCLK'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='clk'
                                         )
                                     ),
@@ -163,7 +163,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HRESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rst_an'
                                         )
                                     ),
@@ -172,7 +172,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                mirrored_initiator=''
+                choice=''
             ),
             BusInterface(
                 name='i_ahbbus_slv4',
@@ -197,7 +197,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HSELx'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i_ahbbus_slv4_hsel'
                                         )
                                     ),
@@ -205,7 +205,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HREADYOUT'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i_ahbbus_slv4_hready_resp'
                                         )
                                     ),
@@ -213,7 +213,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HRDATA'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i_ahbbus_slv4_hrdata'
                                         )
                                     ),
@@ -221,7 +221,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HPROT'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i_ahbbus_slv4_hprot'
                                         )
                                     ),
@@ -229,7 +229,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HTRANS'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i_ahbbus_slv4_htrans'
                                         )
                                     ),
@@ -237,7 +237,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HSIZE'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i_ahbbus_slv4_hsize'
                                         )
                                     ),
@@ -245,7 +245,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HMASTLOCK'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i_ahbbus_slv4_hmastlock'
                                         )
                                     ),
@@ -253,7 +253,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HREADY'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i_ahbbus_slv4_hready'
                                         )
                                     ),
@@ -261,7 +261,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HWRITE'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i_ahbbus_slv4_hwrite'
                                         )
                                     ),
@@ -269,7 +269,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HBURST'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i_ahbbus_slv4_hburst'
                                         )
                                     ),
@@ -277,7 +277,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HADDR'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i_ahbbus_slv4_haddr'
                                         )
                                     ),
@@ -285,7 +285,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HRESP'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i_ahbbus_slv4_hresp'
                                         )
                                     ),
@@ -293,7 +293,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HWDATA'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i_ahbbus_slv4_hwdata'
                                         )
                                     ),
@@ -301,7 +301,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HSPLITx'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i_ahbbus_slv4_hsplit'
                                         )
                                     ),
@@ -309,7 +309,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HMASTER'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='i_ahbbus_slv4_hmaster'
                                         )
                                     ),
@@ -317,7 +317,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HCLK'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='clk'
                                         )
                                     ),
@@ -325,7 +325,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='HRESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rst_an'
                                         )
                                     ),
@@ -334,7 +334,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                mirrored_target=BusInterfaceType.MirroredTarget(
+                choice=BusInterfaceType.MirroredTarget(
 
                 )
             ),
@@ -361,7 +361,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='IRQ'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='mp3_dma_Interrupt_IRQ'
                                         )
                                     ),
@@ -370,7 +370,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -391,7 +391,7 @@ obj = Component(
             ]
         ),
         instantiations=ModelType.Instantiations(
-            design_instantiation=[
+            component_instantiation_or_design_instantiation_or_design_configuration_instantiation=[
                 DesignInstantiationType(
                     name='spirit-design',
                     design_ref=ConfigurableLibraryRefType(
@@ -407,7 +407,7 @@ obj = Component(
             port=[
                 Port(
                     name='MirroredMaster0_haddr',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -425,7 +425,7 @@ obj = Component(
                 ),
                 Port(
                     name='MirroredMaster0_hburst',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -443,19 +443,19 @@ obj = Component(
                 ),
                 Port(
                     name='MirroredMaster0_hbusreq',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN
                     )
                 ),
                 Port(
                     name='MirroredMaster0_hlock',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN
                     )
                 ),
                 Port(
                     name='MirroredMaster0_hprot',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -473,7 +473,7 @@ obj = Component(
                 ),
                 Port(
                     name='MirroredMaster0_hsize',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -491,7 +491,7 @@ obj = Component(
                 ),
                 Port(
                     name='MirroredMaster0_htrans',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -509,7 +509,7 @@ obj = Component(
                 ),
                 Port(
                     name='MirroredMaster0_hwdata',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -527,19 +527,19 @@ obj = Component(
                 ),
                 Port(
                     name='MirroredMaster0_hwrite',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN
                     )
                 ),
                 Port(
                     name='MirroredMaster0_hgrant',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT
                     )
                 ),
                 Port(
                     name='MirroredMaster0_hrdata',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -557,13 +557,13 @@ obj = Component(
                 ),
                 Port(
                     name='MirroredMaster0_hready',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT
                     )
                 ),
                 Port(
                     name='MirroredMaster0_hresp',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -581,7 +581,7 @@ obj = Component(
                 ),
                 Port(
                     name='i_ahbbus_slv4_hrdata',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -599,13 +599,13 @@ obj = Component(
                 ),
                 Port(
                     name='i_ahbbus_slv4_hready_resp',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN
                     )
                 ),
                 Port(
                     name='i_ahbbus_slv4_hresp',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -623,7 +623,7 @@ obj = Component(
                 ),
                 Port(
                     name='i_ahbbus_slv4_haddr',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -641,7 +641,7 @@ obj = Component(
                 ),
                 Port(
                     name='i_ahbbus_slv4_hburst',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -659,13 +659,13 @@ obj = Component(
                 ),
                 Port(
                     name='i_ahbbus_slv4_hmastlock',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT
                     )
                 ),
                 Port(
                     name='i_ahbbus_slv4_hprot',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -683,19 +683,19 @@ obj = Component(
                 ),
                 Port(
                     name='i_ahbbus_slv4_hready',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT
                     )
                 ),
                 Port(
                     name='i_ahbbus_slv4_hsel',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT
                     )
                 ),
                 Port(
                     name='i_ahbbus_slv4_hsize',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -713,7 +713,7 @@ obj = Component(
                 ),
                 Port(
                     name='i_ahbbus_slv4_htrans',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -731,7 +731,7 @@ obj = Component(
                 ),
                 Port(
                     name='i_ahbbus_slv4_hwdata',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -749,7 +749,7 @@ obj = Component(
                 ),
                 Port(
                     name='i_ahbbus_slv4_hmaster',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -767,7 +767,7 @@ obj = Component(
                 ),
                 Port(
                     name='i_ahbbus_slv4_hsplit',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -785,51 +785,51 @@ obj = Component(
                 ),
                 Port(
                     name='i_ahbbus_slv4_hwrite',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT
                     )
                 ),
                 Port(
                     name='mp3_dma_Interrupt_IRQ',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT
                     )
                 ),
                 Port(
                     name='clk',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         all_logical_directions_allowed=True
                     )
                 ),
                 Port(
                     name='rst_an',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         all_logical_directions_allowed=True
                     )
                 ),
                 Port(
                     name='i_mp3Decode_dac_clk',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN
                     )
                 ),
                 Port(
                     name='i_mp3Decode_mp3_clk',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN
                     )
                 ),
                 Port(
                     name='i_mp3Decode_mp3_rst_an',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN
                     )
                 ),
                 Port(
                     name='i_mp3Decode_dac_data',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[

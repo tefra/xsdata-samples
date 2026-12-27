@@ -30,10 +30,7 @@ class LocalAddressBankType:
     :ivar description:
     :ivar access_handles:
     :ivar base_address:
-    :ivar address_block: An address block within the bank.  No address
-        information is supplied.
-    :ivar bank: A nested bank of blocks within a bank.  No address
-        information is supplied.
+    :ivar address_block_or_bank:
     :ivar usage: Indicates the usage of this block.  Possible values are
         'memory', 'register' and 'reserved'.
     :ivar volatile:
@@ -93,19 +90,23 @@ class LocalAddressBankType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    address_block: list[BankedBlockType] = field(
+    address_block_or_bank: list[BankedBlockType | LocalBankedBankType] = field(
         default_factory=list,
         metadata={
-            "name": "addressBlock",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    bank: list[LocalBankedBankType] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "addressBlock",
+                    "type": BankedBlockType,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "bank",
+                    "type": LocalBankedBankType,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
+            "min_occurs": 1,
         },
     )
     usage: UsageType | None = field(

@@ -68,7 +68,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PV_TRANS'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='target_port'
                                         )
                                     ),
@@ -77,7 +77,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                mirrored_initiator=''
+                choice=''
             ),
             BusInterface(
                 name='AHB_MirroredMaster1',
@@ -102,7 +102,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PV_TRANS'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='target_port'
                                         )
                                     ),
@@ -111,7 +111,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                mirrored_initiator=''
+                choice=''
             ),
             BusInterface(
                 name='AHB_MirroredSlave0',
@@ -136,7 +136,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PV_TRANS'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='initiator_port'
                                         )
                                     ),
@@ -145,7 +145,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                mirrored_target=BusInterfaceType.MirroredTarget(
+                choice=BusInterfaceType.MirroredTarget(
                     base_addresses=BusInterfaceType.MirroredTarget.BaseAddresses(
                         remap_addresses=[
                             BusInterfaceType.MirroredTarget.BaseAddresses.RemapAddresses(
@@ -214,7 +214,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PV_TRANS'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='initiator_port'
                                         )
                                     ),
@@ -223,7 +223,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                mirrored_target=BusInterfaceType.MirroredTarget(
+                choice=BusInterfaceType.MirroredTarget(
                     base_addresses=BusInterfaceType.MirroredTarget.BaseAddresses(
                         remap_addresses=[
                             BusInterfaceType.MirroredTarget.BaseAddresses.RemapAddresses(
@@ -307,7 +307,7 @@ obj = Component(
             ]
         ),
         instantiations=ModelType.Instantiations(
-            component_instantiation=[
+            component_instantiation_or_design_instantiation_or_design_configuration_instantiation=[
                 ComponentInstantiationType(
                     name='TLM_PV',
                     language=LanguageType(
@@ -338,7 +338,7 @@ obj = Component(
             port=[
                 Port(
                     name='target_port',
-                    transactional=PortTransactionalType(
+                    wire_or_transactional_or_structured=PortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.PROVIDES
                         ),
@@ -386,7 +386,7 @@ obj = Component(
                 ),
                 Port(
                     name='initiator_port',
-                    transactional=PortTransactionalType(
+                    wire_or_transactional_or_structured=PortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.REQUIRES
                         ),

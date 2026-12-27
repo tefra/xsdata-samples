@@ -81,7 +81,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PV_TRANS'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='ahb_master_port'
                                         )
                                     ),
@@ -90,7 +90,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
                     address_space_ref=BusInterfaceType.Initiator.AddressSpaceRef(
                         address_space_ref='AHB_AS'
                     )
@@ -120,7 +120,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PV_TRANS'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='apb_slave_port'
                                         )
                                     ),
@@ -129,10 +129,12 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
-                    memory_map_ref=MemoryMapRef(
-                        memory_map_ref='APB_MM'
-                    )
+                choice=BusInterfaceType.Target(
+                    memory_map_ref_or_transparent_bridge=[
+                        MemoryMapRef(
+                            memory_map_ref='APB_MM'
+                        ),
+                    ]
                 ),
                 connection_required=True
             ),
@@ -159,7 +161,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='IRQ'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='int_master_port'
                                         )
                                     ),
@@ -168,7 +170,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -191,55 +193,57 @@ obj = Component(
         memory_map=[
             MemoryMapType(
                 name='APB_MM',
-                address_block=[
+                choice=[
                     AddressBlock(
                         name='apbMemoryMap',
                         base_address=BaseAddress(
                             value='0'
                         ),
-                        range=UnsignedPositiveLongintExpression(
-                            value='16'
-                        ),
-                        width=UnsignedPositiveIntExpression(
-                            value='width'
-                        ),
-                        parameters=Parameters(
-                            parameter=[
-                                Parameter(
-                                    name='width',
-                                    value=Value(
-                                        value='32'
+                        choice=[
+                            UnsignedPositiveLongintExpression(
+                                value='16'
+                            ),
+                            UnsignedPositiveIntExpression(
+                                value='width'
+                            ),
+                            Parameters(
+                                parameter=[
+                                    Parameter(
+                                        name='width',
+                                        value=Value(
+                                            value='32'
+                                        ),
+                                        parameter_id='width',
+                                        type_value=FormatType.LONGINT
                                     ),
-                                    parameter_id='width',
-                                    type_value=FormatType.LONGINT
-                                ),
-                            ]
-                        ),
-                        register=[
+                                ]
+                            ),
                             AddressBlockType.Register(
                                 name='sourceAddress',
                                 address_offset=UnsignedLongintExpression(
                                     value="'h0"
                                 ),
-                                size=UnsignedPositiveIntExpression(
-                                    value='32'
-                                ),
-                                access_policies=AccessPolicies(
-                                    access_policy=[
-                                        AccessPolicies.AccessPolicy(
-                                            access=AccessType.READ_WRITE
-                                        ),
-                                    ]
-                                ),
-                                field_value=[
+                                choice=[
+                                    UnsignedPositiveIntExpression(
+                                        value='32'
+                                    ),
+                                    AccessPolicies(
+                                        access_policy=[
+                                            AccessPolicies.AccessPolicy(
+                                                access=AccessType.READ_WRITE
+                                            ),
+                                        ]
+                                    ),
                                     FieldType(
                                         name='sourceAddress',
                                         bit_offset=UnsignedIntExpression(
                                             value='0'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                        ]
                                     ),
                                 ]
                             ),
@@ -248,25 +252,27 @@ obj = Component(
                                 address_offset=UnsignedLongintExpression(
                                     value="'h4"
                                 ),
-                                size=UnsignedPositiveIntExpression(
-                                    value='32'
-                                ),
-                                access_policies=AccessPolicies(
-                                    access_policy=[
-                                        AccessPolicies.AccessPolicy(
-                                            access=AccessType.READ_WRITE
-                                        ),
-                                    ]
-                                ),
-                                field_value=[
+                                choice=[
+                                    UnsignedPositiveIntExpression(
+                                        value='32'
+                                    ),
+                                    AccessPolicies(
+                                        access_policy=[
+                                            AccessPolicies.AccessPolicy(
+                                                access=AccessType.READ_WRITE
+                                            ),
+                                        ]
+                                    ),
                                     FieldType(
                                         name='destinationAddress',
                                         bit_offset=UnsignedIntExpression(
                                             value='0'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                        ]
                                     ),
                                 ]
                             ),
@@ -275,17 +281,17 @@ obj = Component(
                                 address_offset=UnsignedLongintExpression(
                                     value="'h8"
                                 ),
-                                size=UnsignedPositiveIntExpression(
-                                    value='32'
-                                ),
-                                access_policies=AccessPolicies(
-                                    access_policy=[
-                                        AccessPolicies.AccessPolicy(
-                                            access=AccessType.READ_WRITE
-                                        ),
-                                    ]
-                                ),
-                                field_value=[
+                                choice=[
+                                    UnsignedPositiveIntExpression(
+                                        value='32'
+                                    ),
+                                    AccessPolicies(
+                                        access_policy=[
+                                            AccessPolicies.AccessPolicy(
+                                                access=AccessType.READ_WRITE
+                                            ),
+                                        ]
+                                    ),
                                     FieldType(
                                         name='length',
                                         description=Description(
@@ -294,18 +300,22 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='0'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='8'
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='8'
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='sourceIncrement',
@@ -315,18 +325,22 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='8'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='2'
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='2'
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='destinationIncrement',
@@ -336,18 +350,22 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='10'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='2'
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='2'
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='enable',
@@ -357,18 +375,22 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='12'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.WRITE_ONLY
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.WRITE_ONLY
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                 ]
                             ),
@@ -393,7 +415,7 @@ obj = Component(
             ]
         ),
         instantiations=ModelType.Instantiations(
-            component_instantiation=[
+            component_instantiation_or_design_instantiation_or_design_configuration_instantiation=[
                 ComponentInstantiationType(
                     name='TLM_PV',
                     language=LanguageType(
@@ -412,7 +434,7 @@ obj = Component(
             port=[
                 Port(
                     name='apb_slave_port',
-                    transactional=PortTransactionalType(
+                    wire_or_transactional_or_structured=PortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.PROVIDES
                         ),
@@ -460,7 +482,7 @@ obj = Component(
                 ),
                 Port(
                     name='ahb_master_port',
-                    transactional=PortTransactionalType(
+                    wire_or_transactional_or_structured=PortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.REQUIRES
                         ),
@@ -508,7 +530,7 @@ obj = Component(
                 ),
                 Port(
                     name='int_master_port',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[

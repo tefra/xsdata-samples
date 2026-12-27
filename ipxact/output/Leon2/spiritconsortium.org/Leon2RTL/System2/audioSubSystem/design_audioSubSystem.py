@@ -210,7 +210,7 @@ obj = Design(
         ]
     ),
     interconnections=Interconnections(
-        interconnection=[
+        interconnection_or_monitor_interconnection=[
             Interconnection(
                 name='defaultid4489998',
                 active_interface=[
@@ -351,13 +351,11 @@ obj = Design(
             AdHocConnection(
                 name='i_mp3Decode_dac_clk',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='dac_clk',
                             component_instance_ref='i_mp3Decode'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='i_mp3Decode_dac_clk'
                         ),
@@ -367,13 +365,11 @@ obj = Design(
             AdHocConnection(
                 name='i_mp3Decode_mp3_clk',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='mp3_clk',
                             component_instance_ref='i_mp3Decode'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='i_mp3Decode_mp3_clk'
                         ),
@@ -383,13 +379,11 @@ obj = Design(
             AdHocConnection(
                 name='i_mp3Decode_mp3_rst_an',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='mp3_rst_an',
                             component_instance_ref='i_mp3Decode'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='i_mp3Decode_mp3_rst_an'
                         ),
@@ -399,23 +393,23 @@ obj = Design(
             AdHocConnection(
                 name='i_mp3Decode_dac_data',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='23'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='23'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='dac_data',
                             component_instance_ref='i_mp3Decode'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='i_mp3Decode_dac_data'
                         ),
@@ -428,45 +422,51 @@ obj = Design(
                     value="'h0000"
                 ),
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='15'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='15'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv0',
                             component_instance_ref='i_ahbbus25'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='15'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='15'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv3',
                             component_instance_ref='i_ahbbus25'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='15'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='15'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv4',
                             component_instance_ref='i_ahbbus25'

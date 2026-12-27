@@ -22,7 +22,7 @@ obj = AbstractionDefinition(
         port=[
             AbstractionDefinition.Ports.Port(
                 logical_name='RW_TRANSACTION',
-                transactional=AbstractionDefinition.Ports.Port.Transactional(
+                wire_or_transactional=AbstractionDefinition.Ports.Port.Transactional(
                     on_initiator=AbstractionDefinition.Ports.Port.Transactional.OnInitiator(
                         presence=Presence(
                             value=PresenceType.REQUIRED

@@ -22,12 +22,7 @@ class LocalMemoryMapType:
     :ivar display_name:
     :ivar short_description:
     :ivar description:
-    :ivar address_block:
-    :ivar bank: Represents a bank of memory made up of address blocks or
-        other banks.  It has a bankAlignment attribute indicating
-        whether its blocks are aligned in 'parallel' (occupying adjacent
-        bit fields) or 'serial' (occupying contiguous addresses). Its
-        child blocks do not contain addresses or bit offsets.
+    :ivar address_block_or_bank:
     :ivar vendor_extensions:
     :ivar id:
     """
@@ -64,19 +59,22 @@ class LocalMemoryMapType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    address_block: list[AddressBlock] = field(
+    address_block_or_bank: list[AddressBlock | LocalAddressBankType] = field(
         default_factory=list,
         metadata={
-            "name": "addressBlock",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    bank: list[LocalAddressBankType] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "addressBlock",
+                    "type": AddressBlock,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "bank",
+                    "type": LocalAddressBankType,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
         },
     )
     vendor_extensions: VendorExtensions | None = field(

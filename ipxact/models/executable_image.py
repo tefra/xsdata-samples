@@ -130,8 +130,7 @@ class ExecutableImage:
             to which the command should be applied, and the flags to be
             used with that command.
         :ivar linker:
-        :ivar linker_flags:
-        :ivar linker_command_file:
+        :ivar linker_flags_or_linker_command_file:
         """
 
         file_builder: list[ExecutableImage.LanguageTools.FileBuilder] = field(
@@ -147,18 +146,23 @@ class ExecutableImage:
                 "type": "Element",
             },
         )
-        linker_flags: StringExpression | None = field(
-            default=None,
+        linker_flags_or_linker_command_file: list[
+            StringExpression | LinkerCommandFile
+        ] = field(
+            default_factory=list,
             metadata={
-                "name": "linkerFlags",
-                "type": "Element",
-            },
-        )
-        linker_command_file: LinkerCommandFile | None = field(
-            default=None,
-            metadata={
-                "name": "linkerCommandFile",
-                "type": "Element",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "linkerFlags",
+                        "type": StringExpression,
+                    },
+                    {
+                        "name": "linkerCommandFile",
+                        "type": LinkerCommandFile,
+                    },
+                ),
+                "max_occurs": 2,
             },
         )
 

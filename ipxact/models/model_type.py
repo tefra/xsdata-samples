@@ -186,37 +186,32 @@ class ModelType:
 
     @dataclass(kw_only=True)
     class Instantiations:
-        """
-        :ivar component_instantiation: Component Instantiation
-        :ivar design_instantiation: Design Instantiation
-        :ivar design_configuration_instantiation: Design Configuration
-            Instantiation
-        """
-
-        component_instantiation: list[ComponentInstantiationType] = field(
-            default_factory=list,
-            metadata={
-                "name": "componentInstantiation",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
-        )
-        design_instantiation: list[DesignInstantiationType] = field(
-            default_factory=list,
-            metadata={
-                "name": "designInstantiation",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
-        )
-        design_configuration_instantiation: list[
-            DesignConfigurationInstantiationType
+        component_instantiation_or_design_instantiation_or_design_configuration_instantiation: list[
+            ComponentInstantiationType
+            | DesignInstantiationType
+            | DesignConfigurationInstantiationType
         ] = field(
             default_factory=list,
             metadata={
-                "name": "designConfigurationInstantiation",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "componentInstantiation",
+                        "type": ComponentInstantiationType,
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                    {
+                        "name": "designInstantiation",
+                        "type": DesignInstantiationType,
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                    {
+                        "name": "designConfigurationInstantiation",
+                        "type": DesignConfigurationInstantiationType,
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                ),
+                "min_occurs": 1,
             },
         )
 

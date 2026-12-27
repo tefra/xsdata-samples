@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.access import Access
 from ipxact.models.access_restrictions import AccessRestrictions
@@ -55,17 +56,7 @@ class FieldType:
     :ivar array:
     :ivar bit_offset: Offset of this field's bit 0 from bit 0 of the
         register.
-    :ivar field_definition_ref:
-    :ivar type_identifier: Identifier name used to indicate that
-        multiple field elements contain the exact same information for
-        the elements in the fieldDefinitionGroup.
-    :ivar bit_width: Width of the field in bits.
-    :ivar volatile: Indicates whether the data is volatile. The presumed
-        value is 'false' if not present.
-    :ivar resets:
-    :ivar alias_of:
-    :ivar field_access_policies:
-    :ivar enumerated_values:
+    :ivar choice:
     :ivar parameters:
     :ivar vendor_extensions:
     :ivar id:
@@ -125,67 +116,64 @@ class FieldType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    field_definition_ref: FieldType.FieldDefinitionRef | None = field(
-        default=None,
+    choice: list[
+        FieldType.FieldDefinitionRef
+        | str
+        | UnsignedPositiveIntExpression
+        | bool
+        | FieldType.Resets
+        | FieldType.AliasOf
+        | FieldType.FieldAccessPolicies
+        | EnumeratedValues
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "fieldDefinitionRef",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    type_identifier: str | None = field(
-        default=None,
-        metadata={
-            "name": "typeIdentifier",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    bit_width: UnsignedPositiveIntExpression | None = field(
-        default=None,
-        metadata={
-            "name": "bitWidth",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    volatile: bool | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            "empty_value": "false",
-        },
-    )
-    resets: FieldType.Resets | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    alias_of: FieldType.AliasOf | None = field(
-        default=None,
-        metadata={
-            "name": "aliasOf",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    field_access_policies: FieldType.FieldAccessPolicies | None = field(
-        default=None,
-        metadata={
-            "name": "fieldAccessPolicies",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    enumerated_values: EnumeratedValues | None = field(
-        default=None,
-        metadata={
-            "name": "enumeratedValues",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "fieldDefinitionRef",
+                    "type": ForwardRef("FieldType.FieldDefinitionRef"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "typeIdentifier",
+                    "type": str,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "bitWidth",
+                    "type": UnsignedPositiveIntExpression,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "volatile",
+                    "type": bool,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    "empty_value": "false",
+                },
+                {
+                    "name": "resets",
+                    "type": ForwardRef("FieldType.Resets"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "aliasOf",
+                    "type": ForwardRef("FieldType.AliasOf"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "fieldAccessPolicies",
+                    "type": ForwardRef("FieldType.FieldAccessPolicies"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "enumeratedValues",
+                    "type": EnumeratedValues,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
+            "min_occurs": 1,
+            "max_occurs": 6,
         },
     )
     parameters: Parameters | None = field(
@@ -269,28 +257,34 @@ class FieldType:
 
     @dataclass(kw_only=True)
     class AliasOf:
-        address_space_ref: FieldType.AliasOf.AddressSpaceRef | None = field(
-            default=None,
+        address_space_ref_or_memory_map_ref_or_memory_remap_ref: list[
+            FieldType.AliasOf.AddressSpaceRef
+            | FieldType.AliasOf.MemoryMapRef
+            | MemoryRemapRef
+        ] = field(
+            default_factory=list,
             metadata={
-                "name": "addressSpaceRef",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
-        )
-        memory_map_ref: FieldType.AliasOf.MemoryMapRef | None = field(
-            default=None,
-            metadata={
-                "name": "memoryMapRef",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
-        )
-        memory_remap_ref: MemoryRemapRef | None = field(
-            default=None,
-            metadata={
-                "name": "memoryRemapRef",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "addressSpaceRef",
+                        "type": ForwardRef(
+                            "FieldType.AliasOf.AddressSpaceRef"
+                        ),
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                    {
+                        "name": "memoryMapRef",
+                        "type": ForwardRef("FieldType.AliasOf.MemoryMapRef"),
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                    {
+                        "name": "memoryRemapRef",
+                        "type": MemoryRemapRef,
+                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    },
+                ),
+                "max_occurs": 2,
             },
         )
         bank_ref: list[BankRef] = field(
@@ -377,12 +371,7 @@ class FieldType:
         class FieldAccessPolicy:
             """
             :ivar mode_ref:
-            :ivar field_access_policy_definition_ref:
-            :ivar access:
-            :ivar modified_write_value:
-            :ivar write_value_constraint:
-            :ivar read_action:
-            :ivar read_response:
+            :ivar choice:
             :ivar broadcasts:
             :ivar access_restrictions: Access restrictions
             :ivar testable: Can the field be tested with an automated
@@ -403,53 +392,50 @@ class FieldType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            field_access_policy_definition_ref: (
-                FieldAccessPolicyDefinitionRef | None
-            ) = field(
-                default=None,
+            choice: list[
+                FieldAccessPolicyDefinitionRef
+                | Access
+                | ModifiedWriteValue
+                | WriteValueConstraint
+                | ReadAction
+                | ReadResponse
+            ] = field(
+                default_factory=list,
                 metadata={
-                    "name": "fieldAccessPolicyDefinitionRef",
-                    "type": "Element",
-                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                },
-            )
-            access: Access | None = field(
-                default=None,
-                metadata={
-                    "type": "Element",
-                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                },
-            )
-            modified_write_value: ModifiedWriteValue | None = field(
-                default=None,
-                metadata={
-                    "name": "modifiedWriteValue",
-                    "type": "Element",
-                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                },
-            )
-            write_value_constraint: WriteValueConstraint | None = field(
-                default=None,
-                metadata={
-                    "name": "writeValueConstraint",
-                    "type": "Element",
-                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                },
-            )
-            read_action: ReadAction | None = field(
-                default=None,
-                metadata={
-                    "name": "readAction",
-                    "type": "Element",
-                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                },
-            )
-            read_response: ReadResponse | None = field(
-                default=None,
-                metadata={
-                    "name": "readResponse",
-                    "type": "Element",
-                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                    "type": "Elements",
+                    "choices": (
+                        {
+                            "name": "fieldAccessPolicyDefinitionRef",
+                            "type": FieldAccessPolicyDefinitionRef,
+                            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                        },
+                        {
+                            "name": "access",
+                            "type": Access,
+                            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                        },
+                        {
+                            "name": "modifiedWriteValue",
+                            "type": ModifiedWriteValue,
+                            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                        },
+                        {
+                            "name": "writeValueConstraint",
+                            "type": WriteValueConstraint,
+                            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                        },
+                        {
+                            "name": "readAction",
+                            "type": ReadAction,
+                            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                        },
+                        {
+                            "name": "readResponse",
+                            "type": ReadResponse,
+                            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                        },
+                    ),
+                    "max_occurs": 5,
                 },
             )
             broadcasts: (
@@ -519,34 +505,36 @@ class FieldType:
 
                 @dataclass(kw_only=True)
                 class BroadcastTo:
-                    address_space_ref: (
+                    address_space_ref_or_memory_map_ref_or_memory_remap_ref: list[
                         FieldType.FieldAccessPolicies.FieldAccessPolicy.Broadcasts.BroadcastTo.AddressSpaceRef
-                        | None
-                    ) = field(
-                        default=None,
+                        | FieldType.FieldAccessPolicies.FieldAccessPolicy.Broadcasts.BroadcastTo.MemoryMapRef
+                        | MemoryRemapRef
+                    ] = field(
+                        default_factory=list,
                         metadata={
-                            "name": "addressSpaceRef",
-                            "type": "Element",
-                            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                        },
-                    )
-                    memory_map_ref: (
-                        FieldType.FieldAccessPolicies.FieldAccessPolicy.Broadcasts.BroadcastTo.MemoryMapRef
-                        | None
-                    ) = field(
-                        default=None,
-                        metadata={
-                            "name": "memoryMapRef",
-                            "type": "Element",
-                            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                        },
-                    )
-                    memory_remap_ref: MemoryRemapRef | None = field(
-                        default=None,
-                        metadata={
-                            "name": "memoryRemapRef",
-                            "type": "Element",
-                            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                            "type": "Elements",
+                            "choices": (
+                                {
+                                    "name": "addressSpaceRef",
+                                    "type": ForwardRef(
+                                        "FieldType.FieldAccessPolicies.FieldAccessPolicy.Broadcasts.BroadcastTo.AddressSpaceRef"
+                                    ),
+                                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                                },
+                                {
+                                    "name": "memoryMapRef",
+                                    "type": ForwardRef(
+                                        "FieldType.FieldAccessPolicies.FieldAccessPolicy.Broadcasts.BroadcastTo.MemoryMapRef"
+                                    ),
+                                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                                },
+                                {
+                                    "name": "memoryRemapRef",
+                                    "type": MemoryRemapRef,
+                                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                                },
+                            ),
+                            "max_occurs": 2,
                         },
                     )
                     bank_ref: list[BankRef] = field(

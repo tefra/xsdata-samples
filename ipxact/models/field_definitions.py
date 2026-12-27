@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.access import Access
 from ipxact.models.access_restrictions import AccessRestrictions
@@ -185,12 +186,7 @@ class FieldDefinitions:
             class FieldAccessPolicy:
                 """
                 :ivar mode_ref:
-                :ivar field_access_policy_definition_ref:
-                :ivar access:
-                :ivar modified_write_value:
-                :ivar write_value_constraint:
-                :ivar read_action:
-                :ivar read_response:
+                :ivar choice:
                 :ivar broadcasts:
                 :ivar access_restrictions: Access restrictions
                 :ivar testable: Can the field be tested with an
@@ -210,47 +206,44 @@ class FieldDefinitions:
                         "type": "Element",
                     },
                 )
-                field_access_policy_definition_ref: (
-                    FieldAccessPolicyDefinitionRef | None
-                ) = field(
-                    default=None,
+                choice: list[
+                    FieldAccessPolicyDefinitionRef
+                    | Access
+                    | ModifiedWriteValue
+                    | WriteValueConstraint
+                    | ReadAction
+                    | ReadResponse
+                ] = field(
+                    default_factory=list,
                     metadata={
-                        "name": "fieldAccessPolicyDefinitionRef",
-                        "type": "Element",
-                    },
-                )
-                access: Access | None = field(
-                    default=None,
-                    metadata={
-                        "type": "Element",
-                    },
-                )
-                modified_write_value: ModifiedWriteValue | None = field(
-                    default=None,
-                    metadata={
-                        "name": "modifiedWriteValue",
-                        "type": "Element",
-                    },
-                )
-                write_value_constraint: WriteValueConstraint | None = field(
-                    default=None,
-                    metadata={
-                        "name": "writeValueConstraint",
-                        "type": "Element",
-                    },
-                )
-                read_action: ReadAction | None = field(
-                    default=None,
-                    metadata={
-                        "name": "readAction",
-                        "type": "Element",
-                    },
-                )
-                read_response: ReadResponse | None = field(
-                    default=None,
-                    metadata={
-                        "name": "readResponse",
-                        "type": "Element",
+                        "type": "Elements",
+                        "choices": (
+                            {
+                                "name": "fieldAccessPolicyDefinitionRef",
+                                "type": FieldAccessPolicyDefinitionRef,
+                            },
+                            {
+                                "name": "access",
+                                "type": Access,
+                            },
+                            {
+                                "name": "modifiedWriteValue",
+                                "type": ModifiedWriteValue,
+                            },
+                            {
+                                "name": "writeValueConstraint",
+                                "type": WriteValueConstraint,
+                            },
+                            {
+                                "name": "readAction",
+                                "type": ReadAction,
+                            },
+                            {
+                                "name": "readResponse",
+                                "type": ReadResponse,
+                            },
+                        ),
+                        "max_occurs": 5,
                     },
                 )
                 broadcasts: (
@@ -315,31 +308,33 @@ class FieldDefinitions:
 
                     @dataclass(kw_only=True)
                     class BroadcastTo:
-                        address_space_ref: (
+                        address_space_ref_or_memory_map_ref_or_memory_remap_ref: list[
                             FieldDefinitions.FieldDefinition.FieldAccessPolicies.FieldAccessPolicy.Broadcasts.BroadcastTo.AddressSpaceRef
-                            | None
-                        ) = field(
-                            default=None,
+                            | FieldDefinitions.FieldDefinition.FieldAccessPolicies.FieldAccessPolicy.Broadcasts.BroadcastTo.MemoryMapRef
+                            | MemoryRemapRef
+                        ] = field(
+                            default_factory=list,
                             metadata={
-                                "name": "addressSpaceRef",
-                                "type": "Element",
-                            },
-                        )
-                        memory_map_ref: (
-                            FieldDefinitions.FieldDefinition.FieldAccessPolicies.FieldAccessPolicy.Broadcasts.BroadcastTo.MemoryMapRef
-                            | None
-                        ) = field(
-                            default=None,
-                            metadata={
-                                "name": "memoryMapRef",
-                                "type": "Element",
-                            },
-                        )
-                        memory_remap_ref: MemoryRemapRef | None = field(
-                            default=None,
-                            metadata={
-                                "name": "memoryRemapRef",
-                                "type": "Element",
+                                "type": "Elements",
+                                "choices": (
+                                    {
+                                        "name": "addressSpaceRef",
+                                        "type": ForwardRef(
+                                            "FieldDefinitions.FieldDefinition.FieldAccessPolicies.FieldAccessPolicy.Broadcasts.BroadcastTo.AddressSpaceRef"
+                                        ),
+                                    },
+                                    {
+                                        "name": "memoryMapRef",
+                                        "type": ForwardRef(
+                                            "FieldDefinitions.FieldDefinition.FieldAccessPolicies.FieldAccessPolicy.Broadcasts.BroadcastTo.MemoryMapRef"
+                                        ),
+                                    },
+                                    {
+                                        "name": "memoryRemapRef",
+                                        "type": MemoryRemapRef,
+                                    },
+                                ),
+                                "max_occurs": 2,
                             },
                         )
                         bank_ref: list[BankRef] = field(

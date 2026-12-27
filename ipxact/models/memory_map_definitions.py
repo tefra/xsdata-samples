@@ -43,9 +43,7 @@ class MemoryMapDefinitions:
         :ivar display_name:
         :ivar short_description:
         :ivar description:
-        :ivar address_block:
-        :ivar bank: An addressable bank of blocks within a bank
-            definition.
+        :ivar address_block_or_bank:
         :ivar memory_remap:
         :ivar address_unit_bits:
         :ivar shared: When the value is 'yes', the contents of the
@@ -82,17 +80,22 @@ class MemoryMapDefinitions:
                 "type": "Element",
             },
         )
-        address_block: list[AddressBlock] = field(
+        address_block_or_bank: list[
+            AddressBlock | AddressBankDefinitionType
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "addressBlock",
-                "type": "Element",
-            },
-        )
-        bank: list[AddressBankDefinitionType] = field(
-            default_factory=list,
-            metadata={
-                "type": "Element",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "addressBlock",
+                        "type": AddressBlock,
+                    },
+                    {
+                        "name": "bank",
+                        "type": AddressBankDefinitionType,
+                    },
+                ),
             },
         )
         memory_remap: list[MemoryRemapDefinitionType] = field(

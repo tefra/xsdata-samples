@@ -163,7 +163,7 @@ obj = Design(
         ]
     ),
     interconnections=Interconnections(
-        interconnection=[
+        interconnection_or_monitor_interconnection=[
             Interconnection(
                 name='defaultid4490143',
                 active_interface=[
@@ -347,13 +347,11 @@ obj = Design(
             AdHocConnection(
                 name='clk_timers',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='clk',
                             component_instance_ref='i_tim'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='clk_timers'
                         ),
@@ -363,13 +361,11 @@ obj = Design(
             AdHocConnection(
                 name='pclk',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='pclk',
                             component_instance_ref='i_apbram'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='pclk'
                         ),
@@ -379,13 +375,11 @@ obj = Design(
             AdHocConnection(
                 name='presetn',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='presetn',
                             component_instance_ref='i_apbram'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='presetn'
                         ),

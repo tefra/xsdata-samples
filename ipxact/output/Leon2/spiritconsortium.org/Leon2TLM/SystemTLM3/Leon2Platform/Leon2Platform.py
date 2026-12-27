@@ -60,7 +60,16 @@ obj = Component(
             ]
         ),
         instantiations=ModelType.Instantiations(
-            component_instantiation=[
+            component_instantiation_or_design_instantiation_or_design_configuration_instantiation=[
+                DesignInstantiationType(
+                    name='spirit-design',
+                    design_ref=ConfigurableLibraryRefType(
+                        vendor='spiritconsortium.org',
+                        library='Leon2TLM',
+                        name='design_Leon2Platform',
+                        version='1.3'
+                    )
+                ),
                 ComponentInstantiationType(
                     name='TLM_PV',
                     language=LanguageType(
@@ -73,24 +82,13 @@ obj = Component(
                         ),
                     ]
                 ),
-            ],
-            design_instantiation=[
-                DesignInstantiationType(
-                    name='spirit-design',
-                    design_ref=ConfigurableLibraryRefType(
-                        vendor='spiritconsortium.org',
-                        library='Leon2TLM',
-                        name='design_Leon2Platform',
-                        version='1.3'
-                    )
-                ),
             ]
         ),
         ports=ModelType.Ports(
             port=[
                 Port(
                     name='clkin',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[
@@ -114,7 +112,7 @@ obj = Component(
                         drivers=Drivers(
                             driver=[
                                 Driver(
-                                    clock_driver=ClockDriver(
+                                    default_value_or_clock_driver_or_single_shot_driver=ClockDriver(
                                         clock_period=ClockDriverType.ClockPeriod(
                                             value='ClockPeriod'
                                         ),
@@ -136,7 +134,7 @@ obj = Component(
                 ),
                 Port(
                     name='rstin_an',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[
@@ -160,7 +158,7 @@ obj = Component(
                         drivers=Drivers(
                             driver=[
                                 Driver(
-                                    single_shot_driver=SingleShotDriver(
+                                    default_value_or_clock_driver_or_single_shot_driver=SingleShotDriver(
                                         single_shot_offset=SingleShotDriver.SingleShotOffset(
                                             value='0.0'
                                         ),

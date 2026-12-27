@@ -46,7 +46,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='SCL'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='scl'
                                         )
                                     ),
@@ -54,7 +54,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='SDA'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='sda'
                                         )
                                     ),
@@ -63,7 +63,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                mirrored_initiator=''
+                choice=''
             ),
             BusInterface(
                 name='i2c_slave1',
@@ -88,7 +88,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='SCL'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='scl'
                                         )
                                     ),
@@ -96,7 +96,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='SDA'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='sda'
                                         )
                                     ),
@@ -105,7 +105,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                mirrored_target=BusInterfaceType.MirroredTarget(
+                choice=BusInterfaceType.MirroredTarget(
 
                 )
             ),
@@ -132,7 +132,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='SCL'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='scl'
                                         )
                                     ),
@@ -140,7 +140,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='SDA'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='sda'
                                         )
                                     ),
@@ -149,7 +149,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                mirrored_target=BusInterfaceType.MirroredTarget(
+                choice=BusInterfaceType.MirroredTarget(
 
                 )
             ),
@@ -178,13 +178,13 @@ obj = Component(
             port=[
                 Port(
                     name='scl',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.PHANTOM
                     )
                 ),
                 Port(
                     name='sda',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.PHANTOM
                     )
                 ),

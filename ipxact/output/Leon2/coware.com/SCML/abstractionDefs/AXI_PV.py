@@ -21,7 +21,7 @@ obj = AbstractionDefinition(
         port=[
             AbstractionDefinition.Ports.Port(
                 logical_name='PV',
-                transactional=AbstractionDefinition.Ports.Port.Transactional(
+                wire_or_transactional=AbstractionDefinition.Ports.Port.Transactional(
                     qualifier=QualifierType(
                         is_address=True,
                         is_data=True

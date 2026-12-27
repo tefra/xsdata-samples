@@ -31,7 +31,7 @@ obj = AbstractionDefinition(
         port=[
             AbstractionDefinition.Ports.Port(
                 logical_name='HCLK',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_clock=True
                     ),
@@ -56,7 +56,7 @@ obj = AbstractionDefinition(
                         ),
                         direction=Direction.IN
                     ),
-                    requires_driver=RequiresDriver(
+                    default_value_or_requires_driver=RequiresDriver(
                         value=True,
                         driver_type=RequiresDriverDriverType.CLOCK
                     )
@@ -64,7 +64,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HRESETn',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_reset=QualifierType.IsReset(
                             value=True
@@ -91,7 +91,7 @@ obj = AbstractionDefinition(
                         ),
                         direction=Direction.IN
                     ),
-                    requires_driver=RequiresDriver(
+                    default_value_or_requires_driver=RequiresDriver(
                         value=True,
                         driver_type=RequiresDriverDriverType.SINGLE_SHOT
                     )
@@ -99,7 +99,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HCLKEN',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_system=[
                         Wire.OnSystem(
                             group='ahb_clk',
@@ -121,14 +121,14 @@ obj = AbstractionDefinition(
                         ),
                         direction=Direction.IN
                     ),
-                    default_value=UnsignedBitVectorExpression(
+                    default_value_or_requires_driver=UnsignedBitVectorExpression(
                         value='1'
                     )
                 )
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HADDR',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_address=True
                     ),
@@ -148,7 +148,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HTRANS',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='2'
@@ -165,7 +165,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HWRITE',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -182,7 +182,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HSIZE',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='3'
@@ -199,7 +199,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HBURST',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='3'
@@ -216,7 +216,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HPROT',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         direction=Direction.OUT
                     ),
@@ -227,7 +227,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HWDATA',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_data=True
                     ),
@@ -241,7 +241,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HSELx',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         presence=Presence(
                             value=PresenceType.ILLEGAL
@@ -257,7 +257,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HRDATA',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_data=True
                     ),
@@ -271,7 +271,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HREADY',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -288,7 +288,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HREADYOUT',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         presence=Presence(
                             value=PresenceType.ILLEGAL
@@ -304,7 +304,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HRESP',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         direction=Direction.IN
                     ),
@@ -315,7 +315,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HBUSREQx',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -331,7 +331,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HLOCKx',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -347,7 +347,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HGRANTx',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -363,7 +363,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HMASTER',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         presence=Presence(
                             value=PresenceType.ILLEGAL
@@ -379,7 +379,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HMASTLOCK',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         presence=Presence(
                             value=PresenceType.ILLEGAL
@@ -395,7 +395,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='HSPLITx',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         presence=Presence(
                             value=PresenceType.ILLEGAL

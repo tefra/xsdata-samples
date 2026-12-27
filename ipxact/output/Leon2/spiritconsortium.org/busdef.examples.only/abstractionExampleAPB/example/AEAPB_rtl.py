@@ -20,7 +20,7 @@ obj = AbstractionDefinition(
         port=[
             AbstractionDefinition.Ports.Port(
                 logical_name='Clock',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_clock=True
                     ),
@@ -43,7 +43,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='Resetn',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_reset=QualifierType.IsReset(
                             value=True
@@ -68,7 +68,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='Address',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_address=True
                     ),
@@ -82,7 +82,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='Select',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         direction=Direction.OUT
                     ),
@@ -96,7 +96,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='Enable',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         direction=Direction.OUT
                     ),
@@ -107,7 +107,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='Write',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         direction=Direction.OUT
                     ),
@@ -118,7 +118,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='ReadData',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_data=True
                     ),
@@ -132,7 +132,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='WriteData',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_data=True
                     ),
@@ -146,7 +146,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='ClockEnable',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_system=[
                         Wire.OnSystem(
                             group='apb_clk',

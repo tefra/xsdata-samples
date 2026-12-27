@@ -89,7 +89,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PV'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='pPVTargetPort'
                                         )
                                     ),
@@ -98,10 +98,12 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
-                    memory_map_ref=MemoryMapRef(
-                        memory_map_ref='uartScmlMemoryMap'
-                    )
+                choice=BusInterfaceType.Target(
+                    memory_map_ref_or_transparent_bridge=[
+                        MemoryMapRef(
+                            memory_map_ref='uartScmlMemoryMap'
+                        ),
+                    ]
                 )
             ),
             BusInterface(
@@ -127,7 +129,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='IRQ'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='pInterrupt'
                                         )
                                     ),
@@ -136,7 +138,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -163,7 +165,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RW_TRANSACTION'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='pSerialOut'
                                         )
                                     ),
@@ -172,7 +174,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -199,7 +201,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RW_TRANSACTION'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='pSerialIn'
                                         )
                                     ),
@@ -208,7 +210,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
+                choice=BusInterfaceType.Target(
 
                 )
             ),
@@ -218,7 +220,7 @@ obj = Component(
         memory_map=[
             MemoryMapType(
                 name='uartScmlMemoryMap',
-                address_block=[
+                choice=[
                     AddressBlock(
                         name='UART_REG',
                         description=Description(
@@ -227,60 +229,62 @@ obj = Component(
                         base_address=BaseAddress(
                             value='uartScmlBaseAddress'
                         ),
-                        range=UnsignedPositiveLongintExpression(
-                            value='24'
-                        ),
-                        width=UnsignedPositiveIntExpression(
-                            value='32'
-                        ),
-                        usage=UsageType.REGISTER,
-                        parameters=Parameters(
-                            parameter=[
-                                Parameter(
-                                    name='uartScmlBaseAddress',
-                                    value=Value(
-                                        value="'hB0000000"
+                        choice=[
+                            UnsignedPositiveLongintExpression(
+                                value='24'
+                            ),
+                            UnsignedPositiveIntExpression(
+                                value='32'
+                            ),
+                            UsageType.REGISTER,
+                            Parameters(
+                                parameter=[
+                                    Parameter(
+                                        name='uartScmlBaseAddress',
+                                        value=Value(
+                                            value="'hB0000000"
+                                        ),
+                                        parameter_id='uartScmlBaseAddress',
+                                        type_value=FormatType.LONGINT,
+                                        resolve=ParameterResolveAttResolve.USER
                                     ),
-                                    parameter_id='uartScmlBaseAddress',
-                                    type_value=FormatType.LONGINT,
-                                    resolve=ParameterResolveAttResolve.USER
-                                ),
-                            ]
-                        ),
-                        register=[
+                                ]
+                            ),
                             AddressBlockType.Register(
                                 name='UART_REG_RBR',
                                 address_offset=UnsignedLongintExpression(
                                     value="'h0"
                                 ),
-                                size=UnsignedPositiveIntExpression(
-                                    value='32'
-                                ),
-                                access_policies=AccessPolicies(
-                                    access_policy=[
-                                        AccessPolicies.AccessPolicy(
-                                            access=AccessType.READ_ONLY
-                                        ),
-                                    ]
-                                ),
-                                field_value=[
+                                choice=[
+                                    UnsignedPositiveIntExpression(
+                                        value='32'
+                                    ),
+                                    AccessPolicies(
+                                        access_policy=[
+                                            AccessPolicies.AccessPolicy(
+                                                access=AccessType.READ_ONLY
+                                            ),
+                                        ]
+                                    ),
                                     FieldType(
                                         name='UART_REG_RBR',
                                         bit_offset=UnsignedIntExpression(
                                             value='0'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="'h00"
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="'h00"
+                                                        )
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                 ]
                             ),
@@ -292,34 +296,36 @@ obj = Component(
                                 address_offset=UnsignedLongintExpression(
                                     value="'h0"
                                 ),
-                                size=UnsignedPositiveIntExpression(
-                                    value='32'
-                                ),
-                                access_policies=AccessPolicies(
-                                    access_policy=[
-                                        AccessPolicies.AccessPolicy(
-                                            access=AccessType.WRITE_ONLY
-                                        ),
-                                    ]
-                                ),
-                                field_value=[
+                                choice=[
+                                    UnsignedPositiveIntExpression(
+                                        value='32'
+                                    ),
+                                    AccessPolicies(
+                                        access_policy=[
+                                            AccessPolicies.AccessPolicy(
+                                                access=AccessType.WRITE_ONLY
+                                            ),
+                                        ]
+                                    ),
                                     FieldType(
                                         name='UART_REG_THR',
                                         bit_offset=UnsignedIntExpression(
                                             value='0'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="'h00"
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="'h00"
+                                                        )
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                 ]
                             ),
@@ -331,34 +337,36 @@ obj = Component(
                                 address_offset=UnsignedLongintExpression(
                                     value="'h4"
                                 ),
-                                size=UnsignedPositiveIntExpression(
-                                    value='32'
-                                ),
-                                access_policies=AccessPolicies(
-                                    access_policy=[
-                                        AccessPolicies.AccessPolicy(
-                                            access=AccessType.READ_WRITE
-                                        ),
-                                    ]
-                                ),
-                                field_value=[
+                                choice=[
+                                    UnsignedPositiveIntExpression(
+                                        value='32'
+                                    ),
+                                    AccessPolicies(
+                                        access_policy=[
+                                            AccessPolicies.AccessPolicy(
+                                                access=AccessType.READ_WRITE
+                                            ),
+                                        ]
+                                    ),
                                     FieldType(
                                         name='UART_REG_IER',
                                         bit_offset=UnsignedIntExpression(
                                             value='0'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="'h00"
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="'h00"
+                                                        )
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                 ]
                             ),
@@ -370,34 +378,36 @@ obj = Component(
                                 address_offset=UnsignedLongintExpression(
                                     value="'h8"
                                 ),
-                                size=UnsignedPositiveIntExpression(
-                                    value='32'
-                                ),
-                                access_policies=AccessPolicies(
-                                    access_policy=[
-                                        AccessPolicies.AccessPolicy(
-                                            access=AccessType.READ_ONLY
-                                        ),
-                                    ]
-                                ),
-                                field_value=[
+                                choice=[
+                                    UnsignedPositiveIntExpression(
+                                        value='32'
+                                    ),
+                                    AccessPolicies(
+                                        access_policy=[
+                                            AccessPolicies.AccessPolicy(
+                                                access=AccessType.READ_ONLY
+                                            ),
+                                        ]
+                                    ),
                                     FieldType(
                                         name='UART_REG_IIR',
                                         bit_offset=UnsignedIntExpression(
                                             value='0'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="'h01"
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="'h01"
+                                                        )
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                 ]
                             ),
@@ -409,34 +419,36 @@ obj = Component(
                                 address_offset=UnsignedLongintExpression(
                                     value="'h8"
                                 ),
-                                size=UnsignedPositiveIntExpression(
-                                    value='32'
-                                ),
-                                access_policies=AccessPolicies(
-                                    access_policy=[
-                                        AccessPolicies.AccessPolicy(
-                                            access=AccessType.WRITE_ONLY
-                                        ),
-                                    ]
-                                ),
-                                field_value=[
+                                choice=[
+                                    UnsignedPositiveIntExpression(
+                                        value='32'
+                                    ),
+                                    AccessPolicies(
+                                        access_policy=[
+                                            AccessPolicies.AccessPolicy(
+                                                access=AccessType.WRITE_ONLY
+                                            ),
+                                        ]
+                                    ),
                                     FieldType(
                                         name='UART_REG_FCR',
                                         bit_offset=UnsignedIntExpression(
                                             value='0'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="'h01"
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="'h01"
+                                                        )
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                 ]
                             ),
@@ -448,34 +460,36 @@ obj = Component(
                                 address_offset=UnsignedLongintExpression(
                                     value="'hC"
                                 ),
-                                size=UnsignedPositiveIntExpression(
-                                    value='32'
-                                ),
-                                access_policies=AccessPolicies(
-                                    access_policy=[
-                                        AccessPolicies.AccessPolicy(
-                                            access=AccessType.READ_WRITE
-                                        ),
-                                    ]
-                                ),
-                                field_value=[
+                                choice=[
+                                    UnsignedPositiveIntExpression(
+                                        value='32'
+                                    ),
+                                    AccessPolicies(
+                                        access_policy=[
+                                            AccessPolicies.AccessPolicy(
+                                                access=AccessType.READ_WRITE
+                                            ),
+                                        ]
+                                    ),
                                     FieldType(
                                         name='UART_REG_LCR',
                                         bit_offset=UnsignedIntExpression(
                                             value='0'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="'h0B"
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="'h0B"
+                                                        )
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                 ]
                             ),
@@ -487,34 +501,36 @@ obj = Component(
                                 address_offset=UnsignedLongintExpression(
                                     value="'h14"
                                 ),
-                                size=UnsignedPositiveIntExpression(
-                                    value='32'
-                                ),
-                                access_policies=AccessPolicies(
-                                    access_policy=[
-                                        AccessPolicies.AccessPolicy(
-                                            access=AccessType.READ_WRITE
-                                        ),
-                                    ]
-                                ),
-                                field_value=[
+                                choice=[
+                                    UnsignedPositiveIntExpression(
+                                        value='32'
+                                    ),
+                                    AccessPolicies(
+                                        access_policy=[
+                                            AccessPolicies.AccessPolicy(
+                                                access=AccessType.READ_WRITE
+                                            ),
+                                        ]
+                                    ),
                                     FieldType(
                                         name='UART_REG_LSR',
                                         bit_offset=UnsignedIntExpression(
                                             value='0'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="'h20"
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="'h20"
+                                                        )
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                 ]
                             ),
@@ -542,7 +558,7 @@ obj = Component(
             ]
         ),
         instantiations=ModelType.Instantiations(
-            component_instantiation=[
+            component_instantiation_or_design_instantiation_or_design_configuration_instantiation=[
                 ComponentInstantiationType(
                     name='PVPVT',
                     language=LanguageType(
@@ -561,7 +577,7 @@ obj = Component(
             port=[
                 Port(
                     name='pPVTargetPort',
-                    transactional=PortTransactionalType(
+                    wire_or_transactional_or_structured=PortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.PROVIDES
                         ),
@@ -629,7 +645,7 @@ obj = Component(
                 ),
                 Port(
                     name='pSerialOut',
-                    transactional=PortTransactionalType(
+                    wire_or_transactional_or_structured=PortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.PROVIDES
                         ),
@@ -695,7 +711,7 @@ obj = Component(
                 ),
                 Port(
                     name='pSerialIn',
-                    transactional=PortTransactionalType(
+                    wire_or_transactional_or_structured=PortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.REQUIRES
                         ),
@@ -761,7 +777,7 @@ obj = Component(
                 ),
                 Port(
                     name='pReset',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[
@@ -786,7 +802,7 @@ obj = Component(
                 ),
                 Port(
                     name='pInterrupt',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[

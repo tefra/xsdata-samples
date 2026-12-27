@@ -20,7 +20,7 @@ obj = AbstractionDefinition(
         port=[
             AbstractionDefinition.Ports.Port(
                 logical_name='IRL',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -33,14 +33,14 @@ obj = AbstractionDefinition(
                         ),
                         direction=Direction.IN
                     ),
-                    default_value=UnsignedBitVectorExpression(
+                    default_value_or_requires_driver=UnsignedBitVectorExpression(
                         value='0'
                     )
                 )
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='IRQVEC',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -57,7 +57,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='INTack',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'

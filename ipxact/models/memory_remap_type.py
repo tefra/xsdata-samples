@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.address_block import AddressBlock
 from ipxact.models.bank import Bank
@@ -25,10 +26,7 @@ class MemoryRemapType:
     :ivar short_description:
     :ivar description:
     :ivar mode_ref:
-    :ivar remap_definition_ref:
-    :ivar address_block:
-    :ivar bank:
-    :ivar subspace_map:
+    :ivar choice:
     :ivar vendor_extensions:
     :ivar id:
     """
@@ -74,35 +72,34 @@ class MemoryRemapType:
             "min_occurs": 1,
         },
     )
-    remap_definition_ref: MemoryRemapType.RemapDefinitionRef | None = field(
-        default=None,
-        metadata={
-            "name": "remapDefinitionRef",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    address_block: list[AddressBlock] = field(
+    choice: list[
+        MemoryRemapType.RemapDefinitionRef | AddressBlock | Bank | SubspaceMap
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "addressBlock",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    bank: list[Bank] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    subspace_map: list[SubspaceMap] = field(
-        default_factory=list,
-        metadata={
-            "name": "subspaceMap",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "remapDefinitionRef",
+                    "type": ForwardRef("MemoryRemapType.RemapDefinitionRef"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "addressBlock",
+                    "type": AddressBlock,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "bank",
+                    "type": Bank,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "subspaceMap",
+                    "type": SubspaceMap,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
         },
     )
     vendor_extensions: VendorExtensions | None = field(

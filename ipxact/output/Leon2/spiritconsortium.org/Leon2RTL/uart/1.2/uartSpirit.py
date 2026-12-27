@@ -94,7 +94,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='CLK'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='clk'
                                         )
                                     ),
@@ -103,7 +103,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
+                choice=BusInterfaceType.Target(
 
                 )
             ),
@@ -130,7 +130,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rst'
                                         )
                                     ),
@@ -139,7 +139,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
+                choice=BusInterfaceType.Target(
 
                 )
             ),
@@ -166,7 +166,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='Select'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='psel'
                                         )
                                     ),
@@ -174,7 +174,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='Enable'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='penable'
                                         )
                                     ),
@@ -182,7 +182,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='Address'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='paddr'
                                         )
                                     ),
@@ -190,7 +190,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='Write'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='pwrite'
                                         )
                                     ),
@@ -198,7 +198,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='WriteData'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='pwdata'
                                         )
                                     ),
@@ -206,7 +206,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='ReadData'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='prdata'
                                         )
                                     ),
@@ -214,7 +214,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='Clock'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='clk'
                                         )
                                     ),
@@ -222,7 +222,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='Resetn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rst'
                                         )
                                     ),
@@ -231,10 +231,12 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
-                    memory_map_ref=MemoryMapRef(
-                        memory_map_ref='ambaAPB'
-                    )
+                choice=BusInterfaceType.Target(
+                    memory_map_ref_or_transparent_bridge=[
+                        MemoryMapRef(
+                            memory_map_ref='ambaAPB'
+                        ),
+                    ]
                 ),
                 connection_required=True
             ),
@@ -261,7 +263,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='IRQ'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq'
                                         )
                                     ),
@@ -270,7 +272,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -297,7 +299,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RxD'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rxd'
                                         )
                                     ),
@@ -305,7 +307,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='TxD'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='txd'
                                         )
                                     ),
@@ -313,7 +315,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='CTSn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='ctsn'
                                         )
                                     ),
@@ -321,7 +323,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RTSn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rtsn'
                                         )
                                     ),
@@ -329,7 +331,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='DTRn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='rxen'
                                         )
                                     ),
@@ -338,7 +340,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
 
                 )
             ),
@@ -348,31 +350,31 @@ obj = Component(
         memory_map=[
             MemoryMapType(
                 name='ambaAPB',
-                address_block=[
+                choice=[
                     AddressBlock(
                         name='defaultid4489950',
                         base_address=BaseAddress(
                             value='0'
                         ),
-                        range=UnsignedPositiveLongintExpression(
-                            value='16'
-                        ),
-                        width=UnsignedPositiveIntExpression(
-                            value='width'
-                        ),
-                        parameters=Parameters(
-                            parameter=[
-                                Parameter(
-                                    name='width',
-                                    value=Value(
-                                        value='32'
+                        choice=[
+                            UnsignedPositiveLongintExpression(
+                                value='16'
+                            ),
+                            UnsignedPositiveIntExpression(
+                                value='width'
+                            ),
+                            Parameters(
+                                parameter=[
+                                    Parameter(
+                                        name='width',
+                                        value=Value(
+                                            value='32'
+                                        ),
+                                        parameter_id='width',
+                                        type_value=FormatType.LONGINT
                                     ),
-                                    parameter_id='width',
-                                    type_value=FormatType.LONGINT
-                                ),
-                            ]
-                        ),
-                        register=[
+                                ]
+                            ),
                             AddressBlockType.Register(
                                 name='data',
                                 description=Description(
@@ -381,28 +383,30 @@ obj = Component(
                                 address_offset=UnsignedLongintExpression(
                                     value="'h0"
                                 ),
-                                size=UnsignedPositiveIntExpression(
-                                    value='32'
-                                ),
-                                volatile=Volatile(
-                                    value=True
-                                ),
-                                access_policies=AccessPolicies(
-                                    access_policy=[
-                                        AccessPolicies.AccessPolicy(
-                                            access=AccessType.READ_WRITE
-                                        ),
-                                    ]
-                                ),
-                                field_value=[
+                                choice=[
+                                    UnsignedPositiveIntExpression(
+                                        value='32'
+                                    ),
+                                    Volatile(
+                                        value=True
+                                    ),
+                                    AccessPolicies(
+                                        access_policy=[
+                                            AccessPolicies.AccessPolicy(
+                                                access=AccessType.READ_WRITE
+                                            ),
+                                        ]
+                                    ),
                                     FieldType(
                                         name='data',
                                         bit_offset=UnsignedIntExpression(
                                             value='0'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                        ]
                                     ),
                                 ]
                             ),
@@ -414,17 +418,17 @@ obj = Component(
                                 address_offset=UnsignedLongintExpression(
                                     value="'h4"
                                 ),
-                                size=UnsignedPositiveIntExpression(
-                                    value='32'
-                                ),
-                                access_policies=AccessPolicies(
-                                    access_policy=[
-                                        AccessPolicies.AccessPolicy(
-                                            access=AccessType.READ_WRITE
-                                        ),
-                                    ]
-                                ),
-                                field_value=[
+                                choice=[
+                                    UnsignedPositiveIntExpression(
+                                        value='32'
+                                    ),
+                                    AccessPolicies(
+                                        access_policy=[
+                                            AccessPolicies.AccessPolicy(
+                                                access=AccessType.READ_WRITE
+                                            ),
+                                        ]
+                                    ),
                                     FieldType(
                                         name='dataReady',
                                         description=Description(
@@ -433,34 +437,38 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='0'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        volatile=True,
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h6) >> 0) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            True,
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h6) >> 0) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h007F) >> 0) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h007F) >> 0) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_ONLY
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_ONLY
+                                                            ),
+                                                        ],
+                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                            value=False
+                                                        )
                                                     ),
-                                                    testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
-                                                        value=False
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='transmitShiftRegisterEmpty',
@@ -470,34 +478,38 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='1'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        volatile=True,
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h6) >> 1) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            True,
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h6) >> 1) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h007F) >> 1) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h007F) >> 1) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_ONLY
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_ONLY
+                                                            ),
+                                                        ],
+                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                            value=False
+                                                        )
                                                     ),
-                                                    testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
-                                                        value=False
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='transmitHoldRegisterEmpty',
@@ -507,34 +519,38 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='2'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        volatile=True,
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h6) >> 2) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            True,
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h6) >> 2) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h007F) >> 2) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h007F) >> 2) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_ONLY
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_ONLY
+                                                            ),
+                                                        ],
+                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                            value=False
+                                                        )
                                                     ),
-                                                    testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
-                                                        value=False
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='breakReceived',
@@ -544,34 +560,38 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='3'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        volatile=True,
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h6) >> 3) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            True,
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h6) >> 3) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h007F) >> 3) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h007F) >> 3) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ],
+                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                            value=False
+                                                        )
                                                     ),
-                                                    testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
-                                                        value=False
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='overrun',
@@ -581,34 +601,38 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='4'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        volatile=True,
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h6) >> 4) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            True,
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h6) >> 4) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h007F) >> 4) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h007F) >> 4) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ],
+                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                            value=False
+                                                        )
                                                     ),
-                                                    testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
-                                                        value=False
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='parityError',
@@ -618,34 +642,38 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='5'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        volatile=True,
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h6) >> 5) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            True,
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h6) >> 5) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h007F) >> 5) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h007F) >> 5) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ],
+                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                            value=False
+                                                        )
                                                     ),
-                                                    testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
-                                                        value=False
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='framingError',
@@ -655,34 +683,38 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='6'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        volatile=True,
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h6) >> 6) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            True,
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h6) >> 6) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h007F) >> 6) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h007F) >> 6) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ],
+                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                            value=False
+                                                        )
                                                     ),
-                                                    testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
-                                                        value=False
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='reserved',
@@ -692,34 +724,38 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='7'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='25'
-                                        ),
-                                        volatile=True,
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h6) >> 7) & {25{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='25'
+                                            ),
+                                            True,
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h6) >> 7) & {25{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h007F) >> 7) & {25{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h007F) >> 7) & {25{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_ONLY
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_ONLY
+                                                            ),
+                                                        ],
+                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                            value=False
+                                                        )
                                                     ),
-                                                    testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
-                                                        value=False
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                 ]
                             ),
@@ -731,17 +767,17 @@ obj = Component(
                                 address_offset=UnsignedLongintExpression(
                                     value="'h8"
                                 ),
-                                size=UnsignedPositiveIntExpression(
-                                    value='32'
-                                ),
-                                access_policies=AccessPolicies(
-                                    access_policy=[
-                                        AccessPolicies.AccessPolicy(
-                                            access=AccessType.READ_WRITE
-                                        ),
-                                    ]
-                                ),
-                                field_value=[
+                                choice=[
+                                    UnsignedPositiveIntExpression(
+                                        value='32'
+                                    ),
+                                    AccessPolicies(
+                                        access_policy=[
+                                            AccessPolicies.AccessPolicy(
+                                                access=AccessType.READ_WRITE
+                                            ),
+                                        ]
+                                    ),
                                     FieldType(
                                         name='receiverEnable',
                                         description=Description(
@@ -750,30 +786,34 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='0'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h0) >> 0) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h0) >> 0) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h0143) >> 0) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h0143) >> 0) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='transmitterEnable',
@@ -783,30 +823,34 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='1'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h0) >> 1) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h0) >> 1) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h0143) >> 1) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h0143) >> 1) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='receiverInterruptEnable',
@@ -816,30 +860,34 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='2'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h0) >> 2) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h0) >> 2) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h0143) >> 2) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h0143) >> 2) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='transmitterInterruptEnable',
@@ -849,30 +897,34 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='3'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h0) >> 3) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h0) >> 3) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h0143) >> 3) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h0143) >> 3) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='paritySelect',
@@ -882,52 +934,56 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='4'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h0) >> 4) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h0) >> 4) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h0143) >> 4) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h0143) >> 4) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        enumerated_values=EnumeratedValues(
-                                            enumerated_value=[
-                                                EnumeratedValueType(
-                                                    name='oddParity',
-                                                    description=Description(
-                                                        value='oddParity'
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ]
                                                     ),
-                                                    value=UnsignedBitVectorExpression(
-                                                        value='0'
-                                                    )
-                                                ),
-                                                EnumeratedValueType(
-                                                    name='evenParity',
-                                                    description=Description(
-                                                        value='evenParity'
+                                                ]
+                                            ),
+                                            EnumeratedValues(
+                                                enumeration_definition_ref_or_enumerated_value=[
+                                                    EnumeratedValueType(
+                                                        name='oddParity',
+                                                        description=Description(
+                                                            value='oddParity'
+                                                        ),
+                                                        value=UnsignedBitVectorExpression(
+                                                            value='0'
+                                                        )
                                                     ),
-                                                    value=UnsignedBitVectorExpression(
-                                                        value='1'
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                    EnumeratedValueType(
+                                                        name='evenParity',
+                                                        description=Description(
+                                                            value='evenParity'
+                                                        ),
+                                                        value=UnsignedBitVectorExpression(
+                                                            value='1'
+                                                        )
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='parityEnable',
@@ -937,30 +993,34 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='5'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h0) >> 5) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h0) >> 5) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h0143) >> 5) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h0143) >> 5) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='flowControl',
@@ -970,30 +1030,34 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='6'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h0) >> 6) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h0) >> 6) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h0143) >> 6) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h0143) >> 6) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='loopBack',
@@ -1003,30 +1067,34 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='7'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h0) >> 7) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h0) >> 7) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h0143) >> 7) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h0143) >> 7) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='externalClock',
@@ -1036,30 +1104,34 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='8'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='1'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h0) >> 8) & {1{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='1'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h0) >> 8) & {1{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h0143) >> 8) & {1{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h0143) >> 8) & {1{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='reserved',
@@ -1069,30 +1141,34 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='9'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='23'
-                                        ),
-                                        resets=FieldType.Resets(
-                                            reset=[
-                                                Reset(
-                                                    value=UnsignedBitVectorExpression(
-                                                        value="(('h0) >> 9) & {23{1'b1}}"
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='23'
+                                            ),
+                                            FieldType.Resets(
+                                                reset=[
+                                                    Reset(
+                                                        value=UnsignedBitVectorExpression(
+                                                            value="(('h0) >> 9) & {23{1'b1}}"
+                                                        ),
+                                                        mask=UnsignedBitVectorExpression(
+                                                            value="(('h0143) >> 9) & {23{1'b1}}"
+                                                        )
                                                     ),
-                                                    mask=UnsignedBitVectorExpression(
-                                                        value="(('h0143) >> 9) & {23{1'b1}}"
-                                                    )
-                                                ),
-                                            ]
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_ONLY
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                                ]
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_ONLY
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                 ]
                             ),
@@ -1104,17 +1180,17 @@ obj = Component(
                                 address_offset=UnsignedLongintExpression(
                                     value="'hc"
                                 ),
-                                size=UnsignedPositiveIntExpression(
-                                    value='32'
-                                ),
-                                access_policies=AccessPolicies(
-                                    access_policy=[
-                                        AccessPolicies.AccessPolicy(
-                                            access=AccessType.READ_WRITE
-                                        ),
-                                    ]
-                                ),
-                                field_value=[
+                                choice=[
+                                    UnsignedPositiveIntExpression(
+                                        value='32'
+                                    ),
+                                    AccessPolicies(
+                                        access_policy=[
+                                            AccessPolicies.AccessPolicy(
+                                                access=AccessType.READ_WRITE
+                                            ),
+                                        ]
+                                    ),
                                     FieldType(
                                         name='scalarReloadValue',
                                         description=Description(
@@ -1123,18 +1199,22 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='0'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='12'
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_WRITE
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='12'
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_WRITE
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                     FieldType(
                                         name='reserved',
@@ -1144,18 +1224,22 @@ obj = Component(
                                         bit_offset=UnsignedIntExpression(
                                             value='12'
                                         ),
-                                        bit_width=UnsignedPositiveIntExpression(
-                                            value='20'
-                                        ),
-                                        field_access_policies=FieldType.FieldAccessPolicies(
-                                            field_access_policy=[
-                                                FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                    access=Access(
-                                                        value=AccessType.READ_ONLY
-                                                    )
-                                                ),
-                                            ]
-                                        )
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='20'
+                                            ),
+                                            FieldType.FieldAccessPolicies(
+                                                field_access_policy=[
+                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                        choice=[
+                                                            Access(
+                                                                value=AccessType.READ_ONLY
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
+                                            ),
+                                        ]
                                     ),
                                 ]
                             ),
@@ -1189,7 +1273,7 @@ obj = Component(
             ]
         ),
         instantiations=ModelType.Instantiations(
-            component_instantiation=[
+            component_instantiation_or_design_instantiation_or_design_configuration_instantiation=[
                 ComponentInstantiationType(
                     name='vhdlsource',
                     language=LanguageType(
@@ -1225,12 +1309,12 @@ obj = Component(
             port=[
                 Port(
                     name='clk',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         drivers=Drivers(
                             driver=[
                                 Driver(
-                                    clock_driver=ClockDriver(
+                                    default_value_or_clock_driver_or_single_shot_driver=ClockDriver(
                                         clock_period=ClockDriverType.ClockPeriod(
                                             value='ClockPeriod'
                                         ),
@@ -1252,7 +1336,7 @@ obj = Component(
                 ),
                 Port(
                     name='rst',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         constraint_sets=ConstraintSets(
                             constraint_set=[
@@ -1271,7 +1355,7 @@ obj = Component(
                 ),
                 Port(
                     name='psel',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         constraint_sets=ConstraintSets(
                             constraint_set=[
@@ -1290,7 +1374,7 @@ obj = Component(
                 ),
                 Port(
                     name='penable',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         constraint_sets=ConstraintSets(
                             constraint_set=[
@@ -1309,7 +1393,7 @@ obj = Component(
                 ),
                 Port(
                     name='paddr',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -1340,7 +1424,7 @@ obj = Component(
                 ),
                 Port(
                     name='pwrite',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         constraint_sets=ConstraintSets(
                             constraint_set=[
@@ -1359,7 +1443,7 @@ obj = Component(
                 ),
                 Port(
                     name='pwdata',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -1390,7 +1474,7 @@ obj = Component(
                 ),
                 Port(
                     name='prdata',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -1421,7 +1505,7 @@ obj = Component(
                 ),
                 Port(
                     name='irq',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         constraint_sets=ConstraintSets(
                             constraint_set=[
@@ -1440,7 +1524,7 @@ obj = Component(
                 ),
                 Port(
                     name='scaler',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -1457,7 +1541,7 @@ obj = Component(
                         drivers=Drivers(
                             driver=[
                                 Driver(
-                                    default_value=DefaultValue(
+                                    default_value_or_clock_driver_or_single_shot_driver=DefaultValue(
                                         value='sigdefVal_scaler'
                                     )
                                 ),
@@ -1480,12 +1564,12 @@ obj = Component(
                 ),
                 Port(
                     name='rxd',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         drivers=Drivers(
                             driver=[
                                 Driver(
-                                    default_value=DefaultValue(
+                                    default_value_or_clock_driver_or_single_shot_driver=DefaultValue(
                                         value='sigdefVal_rxd'
                                     )
                                 ),
@@ -1508,7 +1592,7 @@ obj = Component(
                 ),
                 Port(
                     name='rxen',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         constraint_sets=ConstraintSets(
                             constraint_set=[
@@ -1527,7 +1611,7 @@ obj = Component(
                 ),
                 Port(
                     name='txd',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         constraint_sets=ConstraintSets(
                             constraint_set=[
@@ -1546,7 +1630,7 @@ obj = Component(
                 ),
                 Port(
                     name='txen',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         constraint_sets=ConstraintSets(
                             constraint_set=[
@@ -1565,7 +1649,7 @@ obj = Component(
                 ),
                 Port(
                     name='flow',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         constraint_sets=ConstraintSets(
                             constraint_set=[
@@ -1584,7 +1668,7 @@ obj = Component(
                 ),
                 Port(
                     name='rtsn',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         constraint_sets=ConstraintSets(
                             constraint_set=[
@@ -1603,12 +1687,12 @@ obj = Component(
                 ),
                 Port(
                     name='ctsn',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         drivers=Drivers(
                             driver=[
                                 Driver(
-                                    default_value=DefaultValue(
+                                    default_value_or_clock_driver_or_single_shot_driver=DefaultValue(
                                         value='sigdefVal_ctsn'
                                     )
                                 ),

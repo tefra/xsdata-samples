@@ -29,7 +29,7 @@ obj = AbstractionDefinition(
         port=[
             AbstractionDefinition.Ports.Port(
                 logical_name='PCLK',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_clock=True
                     ),
@@ -54,7 +54,7 @@ obj = AbstractionDefinition(
                         ),
                         direction=Direction.IN
                     ),
-                    requires_driver=RequiresDriver(
+                    default_value_or_requires_driver=RequiresDriver(
                         value=True,
                         driver_type=RequiresDriverDriverType.CLOCK
                     )
@@ -62,7 +62,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='PRESETn',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_reset=QualifierType.IsReset(
                             value=True
@@ -89,7 +89,7 @@ obj = AbstractionDefinition(
                         ),
                         direction=Direction.IN
                     ),
-                    requires_driver=RequiresDriver(
+                    default_value_or_requires_driver=RequiresDriver(
                         value=True,
                         driver_type=RequiresDriverDriverType.SINGLE_SHOT
                     )
@@ -97,7 +97,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='PCLKEN',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_system=[
                         Wire.OnSystem(
                             group='apb_clk',
@@ -119,14 +119,14 @@ obj = AbstractionDefinition(
                         ),
                         direction=Direction.IN
                     ),
-                    default_value=UnsignedBitVectorExpression(
+                    default_value_or_requires_driver=UnsignedBitVectorExpression(
                         value='1'
                     )
                 )
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='PADDR',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_address=True
                     ),
@@ -140,7 +140,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='PSELx',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         direction=Direction.OUT
                     ),
@@ -154,7 +154,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='PENABLE',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -171,7 +171,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='PWRITE',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -188,7 +188,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='PRDATA',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_data=True
                     ),
@@ -202,7 +202,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='PWDATA',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     qualifier=QualifierType(
                         is_data=True
                     ),
@@ -216,7 +216,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='PREADY',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'
@@ -233,7 +233,7 @@ obj = AbstractionDefinition(
             ),
             AbstractionDefinition.Ports.Port(
                 logical_name='PSLVERR',
-                wire=Wire(
+                wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
                         width=Wire.OnInitiator.Width(
                             value='1'

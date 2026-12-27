@@ -78,7 +78,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='CLK'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='pclk'
                                         )
                                     ),
@@ -87,7 +87,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
+                choice=BusInterfaceType.Target(
 
                 )
             ),
@@ -114,7 +114,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='RESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='presetn'
                                         )
                                     ),
@@ -123,7 +123,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
+                choice=BusInterfaceType.Target(
 
                 )
             ),
@@ -150,7 +150,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PSELx'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='psel'
                                         )
                                     ),
@@ -158,7 +158,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PENABLE'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='penable'
                                         )
                                     ),
@@ -174,17 +174,19 @@ obj = Component(
                                                 )
                                             )
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='paddr',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='11'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='11'
+                                                        ),
+                                                        right=Right(
+                                                            value='0'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='0'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -192,7 +194,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PWRITE'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='pwrite'
                                         )
                                     ),
@@ -208,17 +210,19 @@ obj = Component(
                                                 )
                                             )
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='pwdata',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='31'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='31'
+                                                        ),
+                                                        right=Right(
+                                                            value='0'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='0'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -234,17 +238,19 @@ obj = Component(
                                                 )
                                             )
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='prdata',
                                             part_select=PartSelect(
-                                                range=Range(
-                                                    left=Left(
-                                                        value='31'
+                                                range_or_indices=[
+                                                    Range(
+                                                        left=Left(
+                                                            value='31'
+                                                        ),
+                                                        right=Right(
+                                                            value='0'
+                                                        )
                                                     ),
-                                                    right=Right(
-                                                        value='0'
-                                                    )
-                                                )
+                                                ]
                                             )
                                         )
                                     ),
@@ -252,7 +258,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PCLK'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='pclk'
                                         )
                                     ),
@@ -260,7 +266,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PRESETn'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='presetn'
                                         )
                                     ),
@@ -269,10 +275,12 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
-                    memory_map_ref=MemoryMapRef(
-                        memory_map_ref='ambaAPB'
-                    )
+                choice=BusInterfaceType.Target(
+                    memory_map_ref_or_transparent_bridge=[
+                        MemoryMapRef(
+                            memory_map_ref='ambaAPB'
+                        ),
+                    ]
                 ),
                 connection_required=True
             ),
@@ -282,13 +290,13 @@ obj = Component(
         memory_map=[
             MemoryMapType(
                 name='ambaAPB',
-                bank=[
+                choice=[
                     Bank(
                         name='defaultid4490635',
                         base_address=BaseAddress(
                             value='0'
                         ),
-                        address_block=[
+                        choice=[
                             BankedBlockType(
                                 name='RAM',
                                 range=UnsignedPositiveLongintExpression(
@@ -328,7 +336,7 @@ obj = Component(
                                         ),
                                     ]
                                 ),
-                                register=[
+                                register_or_register_file=[
                                     BankedBlockType.Register(
                                         name='IDReg',
                                         description=Description(
@@ -337,17 +345,17 @@ obj = Component(
                                         address_offset=UnsignedLongintExpression(
                                             value="'h0"
                                         ),
-                                        size=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        access_policies=AccessPolicies(
-                                            access_policy=[
-                                                AccessPolicies.AccessPolicy(
-                                                    access=AccessType.READ_ONLY
-                                                ),
-                                            ]
-                                        ),
-                                        field_value=[
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            AccessPolicies(
+                                                access_policy=[
+                                                    AccessPolicies.AccessPolicy(
+                                                        access=AccessType.READ_ONLY
+                                                    ),
+                                                ]
+                                            ),
                                             FieldType(
                                                 name='ID',
                                                 description=Description(
@@ -356,27 +364,31 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='0'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='32'
-                                                ),
-                                                resets=FieldType.Resets(
-                                                    reset=[
-                                                        Reset(
-                                                            value=UnsignedBitVectorExpression(
-                                                                value="(('h00000D08) >> 0) & {32{1'b1}}"
-                                                            )
-                                                        ),
-                                                    ]
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='32'
+                                                    ),
+                                                    FieldType.Resets(
+                                                        reset=[
+                                                            Reset(
+                                                                value=UnsignedBitVectorExpression(
+                                                                    value="(('h00000D08) >> 0) & {32{1'b1}}"
+                                                                )
+                                                            ),
+                                                        ]
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                         ]
                                     ),
@@ -440,7 +452,7 @@ obj = Component(
             ]
         ),
         instantiations=ModelType.Instantiations(
-            component_instantiation=[
+            component_instantiation_or_design_instantiation_or_design_configuration_instantiation=[
                 ComponentInstantiationType(
                     name='verilogsource',
                     language=LanguageType(
@@ -483,7 +495,7 @@ obj = Component(
             port=[
                 Port(
                     name='pclk',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[
@@ -508,7 +520,7 @@ obj = Component(
                 ),
                 Port(
                     name='presetn',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[
@@ -533,7 +545,7 @@ obj = Component(
                 ),
                 Port(
                     name='psel',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[
@@ -558,7 +570,7 @@ obj = Component(
                 ),
                 Port(
                     name='penable',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[
@@ -583,7 +595,7 @@ obj = Component(
                 ),
                 Port(
                     name='paddr',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -620,7 +632,7 @@ obj = Component(
                 ),
                 Port(
                     name='pwrite',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[
@@ -645,7 +657,7 @@ obj = Component(
                 ),
                 Port(
                     name='pwdata',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -682,7 +694,7 @@ obj = Component(
                 ),
                 Port(
                     name='prdata',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[

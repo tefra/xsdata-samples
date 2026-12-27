@@ -83,7 +83,7 @@ obj = Design(
         ]
     ),
     interconnections=Interconnections(
-        interconnection=[
+        interconnection_or_monitor_interconnection=[
             Interconnection(
                 name='defaultid4489761',
                 active_interface=[
@@ -146,13 +146,11 @@ obj = Design(
             AdHocConnection(
                 name='i_i2c_ip_clk',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='ip_clk',
                             component_instance_ref='i_i2c'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='i_i2c_ip_clk'
                         ),
@@ -162,13 +160,11 @@ obj = Design(
             AdHocConnection(
                 name='i_i2c_rst_an',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='rst_an',
                             component_instance_ref='i_i2c'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='i_i2c_rst_an'
                         ),
@@ -181,7 +177,7 @@ obj = Design(
                     value='0'
                 ),
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='scl_out',
                             component_instance_ref='i_i2c_io'

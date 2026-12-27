@@ -43,8 +43,8 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
-                    transparent_bridge=[
+                choice=BusInterfaceType.Target(
+                    memory_map_ref_or_transparent_bridge=[
                         TransparentBridge(
                             initiator_ref='ambaAHBmaster0'
                         ),
@@ -77,8 +77,8 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
-                    transparent_bridge=[
+                choice=BusInterfaceType.Target(
+                    memory_map_ref_or_transparent_bridge=[
                         TransparentBridge(
                             initiator_ref='ambaAHBmaster0'
                         ),
@@ -108,8 +108,8 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
-                    transparent_bridge=[
+                choice=BusInterfaceType.Target(
+                    memory_map_ref_or_transparent_bridge=[
                         TransparentBridge(
                             initiator_ref='ambaAHBmaster0'
                         ),
@@ -139,7 +139,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
                     address_space_ref=BusInterfaceType.Initiator.AddressSpaceRef(
                         address_space_ref='ahb0',
                         base_address=SignedLongintExpression(
@@ -181,7 +181,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
                     address_space_ref=BusInterfaceType.Initiator.AddressSpaceRef(
                         address_space_ref='ahb1',
                         base_address=SignedLongintExpression(
@@ -223,7 +223,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
                     address_space_ref=BusInterfaceType.Initiator.AddressSpaceRef(
                         address_space_ref='ahb2',
                         base_address=SignedLongintExpression(

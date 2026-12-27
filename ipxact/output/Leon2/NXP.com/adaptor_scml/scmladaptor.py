@@ -65,7 +65,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PV_TRANS'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='apb_slave_port'
                                     )
                                 ),
@@ -92,7 +92,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PV'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='scml_master_port'
                                     )
                                 ),
@@ -140,7 +140,7 @@ obj = Abstractor(
             port=[
                 AbstractorPortType(
                     name='apb_slave_port',
-                    transactional=AbstractorPortTransactionalType(
+                    wire_or_transactional_or_structured=AbstractorPortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.PROVIDES
                         ),
@@ -188,7 +188,7 @@ obj = Abstractor(
                 ),
                 AbstractorPortType(
                     name='scml_master_port',
-                    transactional=AbstractorPortTransactionalType(
+                    wire_or_transactional_or_structured=AbstractorPortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.REQUIRES
                         ),

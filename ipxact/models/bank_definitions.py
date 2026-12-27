@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.access_policies import AccessPolicies
 from ipxact.models.address_unit_bits import AddressUnitBits
@@ -39,10 +40,7 @@ class BankDefinitions:
         :ivar display_name:
         :ivar short_description:
         :ivar description:
-        :ivar address_block: An address block within the bank.  No
-            address information is supplied.
-        :ivar bank: A nested bank of blocks within a bank.  No address
-            information is supplied.
+        :ivar address_block_or_bank:
         :ivar usage: Indicates the usage of this block.  Possible values
             are 'memory', 'register' and 'reserved'.
         :ivar volatile:
@@ -79,17 +77,25 @@ class BankDefinitions:
                 "type": "Element",
             },
         )
-        address_block: list[BankedBlockType] = field(
+        address_block_or_bank: list[
+            BankedBlockType | BankDefinitions.BankDefinition.Bank
+        ] = field(
             default_factory=list,
             metadata={
-                "name": "addressBlock",
-                "type": "Element",
-            },
-        )
-        bank: list[BankDefinitions.BankDefinition.Bank] = field(
-            default_factory=list,
-            metadata={
-                "type": "Element",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "addressBlock",
+                        "type": BankedBlockType,
+                    },
+                    {
+                        "name": "bank",
+                        "type": ForwardRef(
+                            "BankDefinitions.BankDefinition.Bank"
+                        ),
+                    },
+                ),
+                "min_occurs": 1,
             },
         )
         usage: UsageType | None = field(

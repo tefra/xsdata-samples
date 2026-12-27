@@ -33,8 +33,7 @@ class Wire:
         in a initiator bus interface.
     :ivar on_target: Defines constraints for this port when present in a
         target bus interface.
-    :ivar default_value: Indicates the default value for this wire port.
-    :ivar requires_driver:
+    :ivar default_value_or_requires_driver:
     """
 
     class Meta:
@@ -68,18 +67,22 @@ class Wire:
             "type": "Element",
         },
     )
-    default_value: UnsignedBitVectorExpression | None = field(
+    default_value_or_requires_driver: (
+        UnsignedBitVectorExpression | RequiresDriver | None
+    ) = field(
         default=None,
         metadata={
-            "name": "defaultValue",
-            "type": "Element",
-        },
-    )
-    requires_driver: RequiresDriver | None = field(
-        default=None,
-        metadata={
-            "name": "requiresDriver",
-            "type": "Element",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "defaultValue",
+                    "type": UnsignedBitVectorExpression,
+                },
+                {
+                    "name": "requiresDriver",
+                    "type": RequiresDriver,
+                },
+            ),
         },
     )
 

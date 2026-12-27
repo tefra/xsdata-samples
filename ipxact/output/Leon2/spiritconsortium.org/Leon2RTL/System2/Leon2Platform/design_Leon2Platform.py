@@ -210,7 +210,7 @@ obj = Design(
         ]
     ),
     interconnections=Interconnections(
-        interconnection=[
+        interconnection_or_monitor_interconnection=[
             Interconnection(
                 name='defaultid4490051',
                 active_interface=[
@@ -453,7 +453,7 @@ obj = Design(
             AdHocConnection(
                 name='clkin',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='ipclk',
                             component_instance_ref='urgu'
@@ -462,8 +462,6 @@ obj = Design(
                             port_ref='clkin',
                             component_instance_ref='ucgu'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='clkin'
                         ),
@@ -473,13 +471,11 @@ obj = Design(
             AdHocConnection(
                 name='rstin_an',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='rstin_an',
                             component_instance_ref='urgu'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='rstin_an'
                         ),
@@ -489,13 +485,11 @@ obj = Design(
             AdHocConnection(
                 name='SimDone',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='SimDone',
                             component_instance_ref='uproc'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='SimDone'
                         ),
@@ -505,23 +499,23 @@ obj = Design(
             AdHocConnection(
                 name='mp3Decode_dac_data',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='23'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='23'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='i_mp3Decode_dac_data',
                             component_instance_ref='uaudioSubSystem'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='mp3Decode_dac_data'
                         ),
@@ -531,21 +525,23 @@ obj = Design(
             AdHocConnection(
                 name='id4490556',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='i_i2c_ip_clk',
                             component_instance_ref='ui2cSubSystem'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='1'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='1'
+                                        ),
+                                        right=Right(
+                                            value='1'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='1'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='clkout',
                             component_instance_ref='ucgu'
@@ -556,21 +552,23 @@ obj = Design(
             AdHocConnection(
                 name='id4490577',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='i_mp3Decode_mp3_clk',
                             component_instance_ref='uaudioSubSystem'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='2'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='2'
+                                        ),
+                                        right=Right(
+                                            value='2'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='2'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='clkout',
                             component_instance_ref='ucgu'
@@ -581,21 +579,23 @@ obj = Design(
             AdHocConnection(
                 name='id4490598',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='i_mp3Decode_dac_clk',
                             component_instance_ref='uaudioSubSystem'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='3'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='3'
+                                        ),
+                                        right=Right(
+                                            value='3'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='3'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='clkout',
                             component_instance_ref='ucgu'
@@ -606,21 +606,23 @@ obj = Design(
             AdHocConnection(
                 name='id4490619',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='i_i2c_rst_an',
                             component_instance_ref='ui2cSubSystem'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='1'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='1'
+                                        ),
+                                        right=Right(
+                                            value='1'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='1'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='rstout_an',
                             component_instance_ref='urgu'
@@ -631,21 +633,23 @@ obj = Design(
             AdHocConnection(
                 name='id4490640',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='i_mp3Decode_mp3_rst_an',
                             component_instance_ref='uaudioSubSystem'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='2'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='2'
+                                        ),
+                                        right=Right(
+                                            value='2'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='2'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='rstout_an',
                             component_instance_ref='urgu'
@@ -659,7 +663,7 @@ obj = Design(
                     value='0'
                 ),
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='hlock_mst0',
                             component_instance_ref='uahbbus'
@@ -670,448 +674,512 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='15'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='15'
+                                        ),
+                                        right=Right(
+                                            value='15'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='15'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='14'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='14'
+                                        ),
+                                        right=Right(
+                                            value='14'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='14'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='13'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='13'
+                                        ),
+                                        right=Right(
+                                            value='13'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='13'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='12'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='12'
+                                        ),
+                                        right=Right(
+                                            value='12'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='12'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='11'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='11'
+                                        ),
+                                        right=Right(
+                                            value='11'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='11'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='10'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='10'
+                                        ),
+                                        right=Right(
+                                            value='10'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='10'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='9'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='9'
+                                        ),
+                                        right=Right(
+                                            value='9'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='9'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='8'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='8'
+                                        ),
+                                        right=Right(
+                                            value='8'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='8'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='7'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='7'
+                                        ),
+                                        right=Right(
+                                            value='7'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='7'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='6'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='6'
+                                        ),
+                                        right=Right(
+                                            value='6'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='6'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='5'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='5'
+                                        ),
+                                        right=Right(
+                                            value='5'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='5'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='4'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='4'
+                                        ),
+                                        right=Right(
+                                            value='4'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='4'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='3'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='3'
+                                        ),
+                                        right=Right(
+                                            value='3'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='3'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='2'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='2'
+                                        ),
+                                        right=Right(
+                                            value='2'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='2'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='1'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='1'
+                                        ),
+                                        right=Right(
+                                            value='1'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='1'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='0'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='0'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv1',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='15'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='15'
+                                        ),
+                                        right=Right(
+                                            value='15'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='15'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='14'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='14'
+                                        ),
+                                        right=Right(
+                                            value='14'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='14'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='13'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='13'
+                                        ),
+                                        right=Right(
+                                            value='13'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='13'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='12'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='12'
+                                        ),
+                                        right=Right(
+                                            value='12'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='12'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='11'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='11'
+                                        ),
+                                        right=Right(
+                                            value='11'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='11'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='10'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='10'
+                                        ),
+                                        right=Right(
+                                            value='10'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='10'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='9'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='9'
+                                        ),
+                                        right=Right(
+                                            value='9'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='9'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='8'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='8'
+                                        ),
+                                        right=Right(
+                                            value='8'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='8'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='7'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='7'
+                                        ),
+                                        right=Right(
+                                            value='7'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='7'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='6'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='6'
+                                        ),
+                                        right=Right(
+                                            value='6'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='6'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='5'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='5'
+                                        ),
+                                        right=Right(
+                                            value='5'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='5'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='4'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='4'
+                                        ),
+                                        right=Right(
+                                            value='4'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='4'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='3'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='3'
+                                        ),
+                                        right=Right(
+                                            value='3'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='3'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='2'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='2'
+                                        ),
+                                        right=Right(
+                                            value='2'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='2'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='1'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='1'
+                                        ),
+                                        right=Right(
+                                            value='1'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='1'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='0'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='0'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='hsplit_slv2',
                             component_instance_ref='uahbbus'

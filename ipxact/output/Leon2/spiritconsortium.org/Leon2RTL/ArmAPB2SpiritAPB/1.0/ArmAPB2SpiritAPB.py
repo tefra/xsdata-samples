@@ -55,7 +55,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PSELx'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='pselMS'
                                     )
                                 ),
@@ -63,7 +63,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PENABLE'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='penableMS'
                                     )
                                 ),
@@ -71,7 +71,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PADDR'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='paddrMS'
                                     )
                                 ),
@@ -79,7 +79,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PWRITE'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='pwriteMS'
                                     )
                                 ),
@@ -87,7 +87,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PWDATA'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='pwdataMS'
                                     )
                                 ),
@@ -95,7 +95,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PRDATA'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='prdataMS'
                                     )
                                 ),
@@ -103,7 +103,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PCLK'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='clkMS'
                                     )
                                 ),
@@ -111,7 +111,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='PRESETn'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='rstMS'
                                     )
                                 ),
@@ -138,7 +138,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='Select'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='pselS'
                                     )
                                 ),
@@ -146,7 +146,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='Enable'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='penableS'
                                     )
                                 ),
@@ -154,7 +154,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='Address'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='paddrS'
                                     )
                                 ),
@@ -162,7 +162,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='Write'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='pwriteS'
                                     )
                                 ),
@@ -170,7 +170,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='WriteData'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='pwdataS'
                                     )
                                 ),
@@ -178,7 +178,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='ReadData'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='prdataS'
                                     )
                                 ),
@@ -186,7 +186,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='Clock'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='clkS'
                                     )
                                 ),
@@ -194,7 +194,7 @@ obj = Abstractor(
                                     logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                         name='Resetn'
                                     ),
-                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                    physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                         name='rstS'
                                     )
                                 ),
@@ -248,31 +248,31 @@ obj = Abstractor(
             port=[
                 AbstractorPortType(
                     name='clkMS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.PHANTOM
                     )
                 ),
                 AbstractorPortType(
                     name='rstMS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.PHANTOM
                     )
                 ),
                 AbstractorPortType(
                     name='pselMS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.IN
                     )
                 ),
                 AbstractorPortType(
                     name='penableMS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.IN
                     )
                 ),
                 AbstractorPortType(
                     name='paddrMS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -290,13 +290,13 @@ obj = Abstractor(
                 ),
                 AbstractorPortType(
                     name='pwriteMS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.IN
                     )
                 ),
                 AbstractorPortType(
                     name='pwdataMS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -314,7 +314,7 @@ obj = Abstractor(
                 ),
                 AbstractorPortType(
                     name='prdataMS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -332,31 +332,31 @@ obj = Abstractor(
                 ),
                 AbstractorPortType(
                     name='clkS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.PHANTOM
                     )
                 ),
                 AbstractorPortType(
                     name='rstS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.PHANTOM
                     )
                 ),
                 AbstractorPortType(
                     name='pselS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.OUT
                     )
                 ),
                 AbstractorPortType(
                     name='penableS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.OUT
                     )
                 ),
                 AbstractorPortType(
                     name='paddrS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -374,13 +374,13 @@ obj = Abstractor(
                 ),
                 AbstractorPortType(
                     name='pwriteS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.OUT
                     )
                 ),
                 AbstractorPortType(
                     name='pwdataS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         vectors=ExtendedVectorsType(
                             vector=[
@@ -398,7 +398,7 @@ obj = Abstractor(
                 ),
                 AbstractorPortType(
                     name='prdataS',
-                    wire=AbstractorPortWireType(
+                    wire_or_transactional_or_structured=AbstractorPortWireType(
                         direction=ComponentPortDirectionType.IN,
                         vectors=ExtendedVectorsType(
                             vector=[

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.address_block_type import AddressBlockType
 from ipxact.models.banked_definition_bank_type import BankedDefinitionBankType
@@ -24,11 +25,7 @@ class MemoryRemapDefinitionType:
     :ivar short_description:
     :ivar description:
     :ivar mode_ref:
-    :ivar remap_definition_ref:
-    :ivar address_block: An address block within the bank.  No address
-        information is supplied.
-    :ivar bank: A nested bank of blocks within a bank.  No address
-        information is supplied.
+    :ivar remap_definition_ref_or_address_block_or_bank:
     :ivar vendor_extensions:
     :ivar id:
     """
@@ -74,29 +71,34 @@ class MemoryRemapDefinitionType:
             "min_occurs": 1,
         },
     )
-    remap_definition_ref: (
-        MemoryRemapDefinitionType.RemapDefinitionRef | None
-    ) = field(
-        default=None,
-        metadata={
-            "name": "remapDefinitionRef",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    address_block: list[AddressBlockType] = field(
+    remap_definition_ref_or_address_block_or_bank: list[
+        MemoryRemapDefinitionType.RemapDefinitionRef
+        | AddressBlockType
+        | MemoryRemapDefinitionType.Bank
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "addressBlock",
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    bank: list[MemoryRemapDefinitionType.Bank] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "remapDefinitionRef",
+                    "type": ForwardRef(
+                        "MemoryRemapDefinitionType.RemapDefinitionRef"
+                    ),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "addressBlock",
+                    "type": AddressBlockType,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "bank",
+                    "type": ForwardRef("MemoryRemapDefinitionType.Bank"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
+            "min_occurs": 1,
         },
     )
     vendor_extensions: VendorExtensions | None = field(

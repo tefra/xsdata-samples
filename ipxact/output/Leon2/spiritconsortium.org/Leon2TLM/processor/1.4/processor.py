@@ -96,7 +96,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PV_TRANS'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='ahb_master_port'
                                         )
                                     ),
@@ -105,7 +105,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                initiator=BusInterfaceType.Initiator(
+                choice=BusInterfaceType.Initiator(
                     address_space_ref=BusInterfaceType.Initiator.AddressSpaceRef(
                         address_space_ref='main_AS'
                     )
@@ -135,7 +135,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='PV_TRANS'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='apb_slave_port'
                                         )
                                     ),
@@ -144,10 +144,12 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
-                    memory_map_ref=MemoryMapRef(
-                        memory_map_ref='APB_MM'
-                    )
+                choice=BusInterfaceType.Target(
+                    memory_map_ref_or_transparent_bridge=[
+                        MemoryMapRef(
+                            memory_map_ref='APB_MM'
+                        ),
+                    ]
                 )
             ),
             BusInterface(
@@ -173,7 +175,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='IRL'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irl_port'
                                         )
                                     ),
@@ -181,7 +183,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='IRQVEC'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irqvec_port'
                                         )
                                     ),
@@ -189,7 +191,7 @@ obj = Component(
                                         logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
                                             name='INTack'
                                         ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='intack_port'
                                         )
                                     ),
@@ -198,7 +200,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                target=BusInterfaceType.Target(
+                choice=BusInterfaceType.Target(
 
                 )
             ),
@@ -216,57 +218,59 @@ obj = Component(
                 ),
                 local_memory_map=LocalMemoryMapType(
                     name='ahbLocalMemoryMap',
-                    address_block=[
+                    address_block_or_bank=[
                         AddressBlock(
                             name='defaultid4490218',
                             base_address=BaseAddress(
                                 value='start_addr_local'
                             ),
-                            range=UnsignedPositiveLongintExpression(
-                                value='range_local'
-                            ),
-                            width=UnsignedPositiveIntExpression(
-                                value='width'
-                            ),
-                            usage=UsageType.MEMORY,
-                            parameters=Parameters(
-                                parameter=[
-                                    Parameter(
-                                        name='start_addr_local',
-                                        value=Value(
-                                            value="'h10000000"
+                            choice=[
+                                UnsignedPositiveLongintExpression(
+                                    value='range_local'
+                                ),
+                                UnsignedPositiveIntExpression(
+                                    value='width'
+                                ),
+                                UsageType.MEMORY,
+                                Parameters(
+                                    parameter=[
+                                        Parameter(
+                                            name='start_addr_local',
+                                            value=Value(
+                                                value="'h10000000"
+                                            ),
+                                            parameter_id='start_addr_local',
+                                            prompt='Local Memory Map Starting Address:',
+                                            choice_ref='BaseAddressChoices',
+                                            config_groups=[
+                                                'requiredConfig',
+                                            ],
+                                            type_value=FormatType.LONGINT
                                         ),
-                                        parameter_id='start_addr_local',
-                                        prompt='Local Memory Map Starting Address:',
-                                        choice_ref='BaseAddressChoices',
-                                        config_groups=[
-                                            'requiredConfig',
-                                        ],
-                                        type_value=FormatType.LONGINT
-                                    ),
-                                    Parameter(
-                                        name='range_local',
-                                        value=Value(
-                                            value='4096'
+                                        Parameter(
+                                            name='range_local',
+                                            value=Value(
+                                                value='4096'
+                                            ),
+                                            parameter_id='range_local',
+                                            prompt='Local Memory Map Range (bytes):',
+                                            choice_ref='RangeChoice',
+                                            config_groups=[
+                                                'requiredConfig',
+                                            ],
+                                            type_value=FormatType.LONGINT
                                         ),
-                                        parameter_id='range_local',
-                                        prompt='Local Memory Map Range (bytes):',
-                                        choice_ref='RangeChoice',
-                                        config_groups=[
-                                            'requiredConfig',
-                                        ],
-                                        type_value=FormatType.LONGINT
-                                    ),
-                                    Parameter(
-                                        name='width',
-                                        value=Value(
-                                            value='32'
+                                        Parameter(
+                                            name='width',
+                                            value=Value(
+                                                value='32'
+                                            ),
+                                            parameter_id='width',
+                                            type_value=FormatType.LONGINT
                                         ),
-                                        parameter_id='width',
-                                        type_value=FormatType.LONGINT
-                                    ),
-                                ]
-                            )
+                                    ]
+                                ),
+                            ]
                         ),
                     ]
                 )
@@ -277,13 +281,13 @@ obj = Component(
         memory_map=[
             MemoryMapType(
                 name='APB_MM',
-                bank=[
+                choice=[
                     Bank(
                         name='defaultid4490282',
                         base_address=BaseAddress(
                             value='0'
                         ),
-                        address_block=[
+                        choice=[
                             BankedBlockType(
                                 name='registers',
                                 range=UnsignedPositiveLongintExpression(
@@ -300,23 +304,23 @@ obj = Component(
                                         ),
                                     ]
                                 ),
-                                register=[
+                                register_or_register_file=[
                                     BankedBlockType.Register(
                                         name='Failures',
                                         address_offset=UnsignedLongintExpression(
                                             value="'h0"
                                         ),
-                                        size=UnsignedPositiveIntExpression(
-                                            value='32'
-                                        ),
-                                        access_policies=AccessPolicies(
-                                            access_policy=[
-                                                AccessPolicies.AccessPolicy(
-                                                    access=AccessType.READ_ONLY
-                                                ),
-                                            ]
-                                        ),
-                                        field_value=[
+                                        choice=[
+                                            UnsignedPositiveIntExpression(
+                                                value='32'
+                                            ),
+                                            AccessPolicies(
+                                                access_policy=[
+                                                    AccessPolicies.AccessPolicy(
+                                                        access=AccessType.READ_ONLY
+                                                    ),
+                                                ]
+                                            ),
                                             FieldType(
                                                 name='NumFailures',
                                                 description=Description(
@@ -325,18 +329,22 @@ obj = Component(
                                                 bit_offset=UnsignedIntExpression(
                                                     value='0'
                                                 ),
-                                                bit_width=UnsignedPositiveIntExpression(
-                                                    value='32'
-                                                ),
-                                                field_access_policies=FieldType.FieldAccessPolicies(
-                                                    field_access_policy=[
-                                                        FieldType.FieldAccessPolicies.FieldAccessPolicy(
-                                                            access=Access(
-                                                                value=AccessType.READ_ONLY
-                                                            )
-                                                        ),
-                                                    ]
-                                                )
+                                                choice=[
+                                                    UnsignedPositiveIntExpression(
+                                                        value='32'
+                                                    ),
+                                                    FieldType.FieldAccessPolicies(
+                                                        field_access_policy=[
+                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                                choice=[
+                                                                    Access(
+                                                                        value=AccessType.READ_ONLY
+                                                                    ),
+                                                                ]
+                                                            ),
+                                                        ]
+                                                    ),
+                                                ]
                                             ),
                                         ]
                                     ),
@@ -393,11 +401,9 @@ obj = Component(
                                     ]
                                 )
                             ),
-                        ],
-                        bank=[
                             AddressBankType.Bank(
                                 name='defaultid4490406',
-                                address_block=[
+                                choice=[
                                     BankedBlockType(
                                         name='highest1kx7_0',
                                         range=UnsignedPositiveLongintExpression(
@@ -466,33 +472,33 @@ obj = Component(
                                             ]
                                         )
                                     ),
+                                    UsageType.MEMORY,
+                                    AccessPolicies(
+                                        access_policy=[
+                                            AccessPolicies.AccessPolicy(
+                                                access=AccessType.READ_WRITE
+                                            ),
+                                        ]
+                                    ),
                                 ],
-                                usage=UsageType.MEMORY,
-                                access_policies=AccessPolicies(
-                                    access_policy=[
-                                        AccessPolicies.AccessPolicy(
-                                            access=AccessType.READ_WRITE
-                                        ),
-                                    ]
-                                ),
                                 bank_alignment=BankAlignmentType.PARALLEL
                             ),
+                            UsageType.MEMORY,
+                            AccessPolicies(
+                                access_policy=[
+                                    AccessPolicies.AccessPolicy(
+                                        access=AccessType.READ_WRITE
+                                    ),
+                                ]
+                            ),
                         ],
-                        usage=UsageType.MEMORY,
-                        access_policies=AccessPolicies(
-                            access_policy=[
-                                AccessPolicies.AccessPolicy(
-                                    access=AccessType.READ_WRITE
-                                ),
-                            ]
-                        ),
                         bank_alignment=BankAlignmentType.SERIAL
                     ),
                 ]
             ),
             MemoryMapType(
                 name='processor_MemoryMap',
-                subspace_map=[
+                choice=[
                     SubspaceMap(
                         name='main_AS_SubspaceMap',
                         base_address=SignedLongintExpression(
@@ -519,7 +525,7 @@ obj = Component(
             ]
         ),
         instantiations=ModelType.Instantiations(
-            component_instantiation=[
+            component_instantiation_or_design_instantiation_or_design_configuration_instantiation=[
                 ComponentInstantiationType(
                     name='TLM_PV',
                     language=LanguageType(
@@ -550,7 +556,7 @@ obj = Component(
             port=[
                 Port(
                     name='ahb_master_port',
-                    transactional=PortTransactionalType(
+                    wire_or_transactional_or_structured=PortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.REQUIRES
                         ),
@@ -598,7 +604,7 @@ obj = Component(
                 ),
                 Port(
                     name='apb_slave_port',
-                    transactional=PortTransactionalType(
+                    wire_or_transactional_or_structured=PortTransactionalType(
                         initiative=Initiative(
                             value=InitiativeType.PROVIDES
                         ),
@@ -646,7 +652,7 @@ obj = Component(
                 ),
                 Port(
                     name='irl_port',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[
@@ -670,7 +676,7 @@ obj = Component(
                         drivers=Drivers(
                             driver=[
                                 Driver(
-                                    default_value=DefaultValue(
+                                    default_value_or_clock_driver_or_single_shot_driver=DefaultValue(
                                         value="'h0"
                                     )
                                 ),
@@ -680,7 +686,7 @@ obj = Component(
                 ),
                 Port(
                     name='irqvec_port',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[
@@ -705,7 +711,7 @@ obj = Component(
                 ),
                 Port(
                     name='intack_port',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.OUT,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[
@@ -730,7 +736,7 @@ obj = Component(
                 ),
                 Port(
                     name='clk',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[
@@ -755,7 +761,7 @@ obj = Component(
                 ),
                 Port(
                     name='rst_an',
-                    wire=PortWireType(
+                    wire_or_transactional_or_structured=PortWireType(
                         direction=ComponentPortDirectionType.IN,
                         wire_type_defs=WireTypeDefs(
                             wire_type_def=[

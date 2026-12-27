@@ -18,6 +18,10 @@
       </ipxact:view>
     </ipxact:views>
     <ipxact:instantiations>
+      <ipxact:designInstantiation>
+        <ipxact:name>spirit-design</ipxact:name>
+        <ipxact:designRef vendor="spiritconsortium.org" library="Leon2TLM" name="design_Leon2Platform" version="1.2"/>
+      </ipxact:designInstantiation>
       <ipxact:componentInstantiation>
         <ipxact:name>TLM_PV</ipxact:name>
         <ipxact:language>systemc</ipxact:language>
@@ -26,10 +30,6 @@
           <ipxact:localName>sourceCode</ipxact:localName>
         </ipxact:fileSetRef>
       </ipxact:componentInstantiation>
-      <ipxact:designInstantiation>
-        <ipxact:name>spirit-design</ipxact:name>
-        <ipxact:designRef vendor="spiritconsortium.org" library="Leon2TLM" name="design_Leon2Platform" version="1.2"/>
-      </ipxact:designInstantiation>
     </ipxact:instantiations>
     <ipxact:ports>
       <ipxact:port>

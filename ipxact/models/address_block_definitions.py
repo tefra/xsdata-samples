@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.access_policies import AccessPolicies
 from ipxact.models.address_unit_bits import AddressUnitBits
@@ -72,8 +73,7 @@ class AddressBlockDefinitions:
         :ivar access_policies:
         :ivar parameters: Any additional parameters needed to describe
             this address block to the generators.
-        :ivar register: A single register
-        :ivar register_file: A structure of registers and register files
+        :ivar register_or_register_file:
         :ivar address_unit_bits:
         :ivar vendor_extensions:
         :ivar id:
@@ -146,19 +146,25 @@ class AddressBlockDefinitions:
                 "type": "Element",
             },
         )
-        register: list[
+        register_or_register_file: list[
             AddressBlockDefinitions.AddressBlockDefinition.Register
+            | RegisterFile
         ] = field(
             default_factory=list,
             metadata={
-                "type": "Element",
-            },
-        )
-        register_file: list[RegisterFile] = field(
-            default_factory=list,
-            metadata={
-                "name": "registerFile",
-                "type": "Element",
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "register",
+                        "type": ForwardRef(
+                            "AddressBlockDefinitions.AddressBlockDefinition.Register"
+                        ),
+                    },
+                    {
+                        "name": "registerFile",
+                        "type": RegisterFile,
+                    },
+                ),
             },
         )
         address_unit_bits: AddressUnitBits | None = field(
@@ -197,16 +203,7 @@ class AddressBlockDefinitions:
                 addressOffset, expressed as the number of
                 addressUnitBits from the containing memoryMap or
                 localMemoryMap.
-            :ivar register_definition_ref:
-            :ivar type_identifier: Identifier name used to indicate that
-                multiple register elements contain the exact same
-                information for the elements in the
-                registerDefinitionGroup.
-            :ivar size: Width of the register in bits.
-            :ivar volatile:
-            :ivar access_policies:
-            :ivar field_value: Describes individual bit fields within
-                the register.
+            :ivar choice:
             :ivar alternate_registers:
             :ivar parameters:
             :ivar vendor_extensions:
@@ -260,47 +257,46 @@ class AddressBlockDefinitions:
                     "type": "Element",
                 }
             )
-            register_definition_ref: (
+            choice: list[
                 AddressBlockDefinitions.AddressBlockDefinition.Register.RegisterDefinitionRef
-                | None
-            ) = field(
-                default=None,
-                metadata={
-                    "name": "registerDefinitionRef",
-                    "type": "Element",
-                },
-            )
-            type_identifier: str | None = field(
-                default=None,
-                metadata={
-                    "name": "typeIdentifier",
-                    "type": "Element",
-                },
-            )
-            size: UnsignedPositiveIntExpression | None = field(
-                default=None,
-                metadata={
-                    "type": "Element",
-                },
-            )
-            volatile: Volatile | None = field(
-                default=None,
-                metadata={
-                    "type": "Element",
-                },
-            )
-            access_policies: AccessPolicies | None = field(
-                default=None,
-                metadata={
-                    "name": "accessPolicies",
-                    "type": "Element",
-                },
-            )
-            field_value: list[FieldType] = field(
+                | str
+                | UnsignedPositiveIntExpression
+                | Volatile
+                | AccessPolicies
+                | FieldType
+            ] = field(
                 default_factory=list,
                 metadata={
-                    "name": "field",
-                    "type": "Element",
+                    "type": "Elements",
+                    "choices": (
+                        {
+                            "name": "registerDefinitionRef",
+                            "type": ForwardRef(
+                                "AddressBlockDefinitions.AddressBlockDefinition.Register.RegisterDefinitionRef"
+                            ),
+                        },
+                        {
+                            "name": "typeIdentifier",
+                            "type": str,
+                        },
+                        {
+                            "name": "size",
+                            "type": UnsignedPositiveIntExpression,
+                        },
+                        {
+                            "name": "volatile",
+                            "type": Volatile,
+                        },
+                        {
+                            "name": "accessPolicies",
+                            "type": AccessPolicies,
+                        },
+                        {
+                            "name": "field",
+                            "type": FieldType,
+                        },
+                    ),
+                    "min_occurs": 1,
                 },
             )
             alternate_registers: AlternateRegisters | None = field(

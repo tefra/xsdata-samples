@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.address_block_ref import AddressBlockRef
 from ipxact.models.alternate_register_ref import AlternateRegisterRef
@@ -24,25 +25,29 @@ class IndirectDataRef:
         name = "indirectDataRef"
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
-    address_space_ref: IndirectDataRef.AddressSpaceRef | None = field(
-        default=None,
+    address_space_ref_or_memory_map_ref_or_memory_remap_ref: list[
+        IndirectDataRef.AddressSpaceRef
+        | IndirectDataRef.MemoryMapRef
+        | MemoryRemapRef
+    ] = field(
+        default_factory=list,
         metadata={
-            "name": "addressSpaceRef",
-            "type": "Element",
-        },
-    )
-    memory_map_ref: IndirectDataRef.MemoryMapRef | None = field(
-        default=None,
-        metadata={
-            "name": "memoryMapRef",
-            "type": "Element",
-        },
-    )
-    memory_remap_ref: MemoryRemapRef | None = field(
-        default=None,
-        metadata={
-            "name": "memoryRemapRef",
-            "type": "Element",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "addressSpaceRef",
+                    "type": ForwardRef("IndirectDataRef.AddressSpaceRef"),
+                },
+                {
+                    "name": "memoryMapRef",
+                    "type": ForwardRef("IndirectDataRef.MemoryMapRef"),
+                },
+                {
+                    "name": "memoryRemapRef",
+                    "type": MemoryRemapRef,
+                },
+            ),
+            "max_occurs": 2,
         },
     )
     bank_ref: list[BankRef] = field(

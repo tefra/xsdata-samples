@@ -108,7 +108,7 @@ obj = Design(
         ]
     ),
     interconnections=Interconnections(
-        interconnection=[
+        interconnection_or_monitor_interconnection=[
             Interconnection(
                 name='defaultid4489793',
                 active_interface=[
@@ -148,8 +148,6 @@ obj = Design(
                     ),
                 ]
             ),
-        ],
-        monitor_interconnection=[
             MonitorInterconnection(
                 name='monitorConnection1',
                 monitored_active_interface=MonitorInterfaceType(
@@ -172,13 +170,11 @@ obj = Design(
             AdHocConnection(
                 name='clkin',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='clkin',
                             component_instance_ref='i_Leon2Platform'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='clkin'
                         ),
@@ -188,13 +184,11 @@ obj = Design(
             AdHocConnection(
                 name='dac_clk',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='clk',
                             component_instance_ref='i_dac'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='dac_clk'
                         ),
@@ -204,13 +198,11 @@ obj = Design(
             AdHocConnection(
                 name='rstin_an',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='rstin_an',
                             component_instance_ref='i_Leon2Platform'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='rstin_an'
                         ),
@@ -220,23 +212,23 @@ obj = Design(
             AdHocConnection(
                 name='gpi',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='3'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='3'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='gpi',
                             component_instance_ref='i_i2c_gpio'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='gpi'
                         ),
@@ -246,23 +238,23 @@ obj = Design(
             AdHocConnection(
                 name='i2c_gpio_address',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='9'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='9'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='address',
                             component_instance_ref='i_i2c_gpio'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='i2c_gpio_address'
                         ),
@@ -272,23 +264,23 @@ obj = Design(
             AdHocConnection(
                 name='i2c_memory_address',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='9'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='9'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='address',
                             component_instance_ref='i_i2c_memory'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='i2c_memory_address'
                         ),
@@ -298,13 +290,11 @@ obj = Design(
             AdHocConnection(
                 name='SimDone',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             port_ref='SimDone',
                             component_instance_ref='i_Leon2Platform'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='SimDone'
                         ),
@@ -314,31 +304,35 @@ obj = Design(
             AdHocConnection(
                 name='id4489985',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='23'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='23'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='data',
                             component_instance_ref='i_dac'
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='23'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='23'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='mp3Decode_dac_data',
                             component_instance_ref='i_Leon2Platform'
@@ -349,23 +343,23 @@ obj = Design(
             AdHocConnection(
                 name='gpo',
                 port_references=AdHocConnection.PortReferences(
-                    internal_port_reference=[
+                    internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range=Range(
-                                    left=Left(
-                                        value='3'
+                                range_or_indices=[
+                                    Range(
+                                        left=Left(
+                                            value='3'
+                                        ),
+                                        right=Right(
+                                            value='0'
+                                        )
                                     ),
-                                    right=Right(
-                                        value='0'
-                                    )
-                                )
+                                ]
                             ),
                             port_ref='gpo',
                             component_instance_ref='i_i2c_gpio'
                         ),
-                    ],
-                    external_port_reference=[
                         ExternalPortReference(
                             port_ref='gpo'
                         ),

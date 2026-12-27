@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 from ipxact.models.abstractor_port_wire_type import AbstractorPortWireType
 from ipxact.models.arrays import Arrays
@@ -28,8 +29,7 @@ class AbstractorSubPortType:
     :ivar display_name:
     :ivar short_description:
     :ivar description:
-    :ivar wire: Defines a port whose type resolves to simple bits.
-    :ivar structured:
+    :ivar wire_or_structured:
     :ivar arrays:
     :ivar access: Port access characteristics.
     :ivar vendor_extensions:
@@ -74,19 +74,24 @@ class AbstractorSubPortType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    wire: AbstractorPortWireType | None = field(
-        default=None,
+    wire_or_structured: (
+        AbstractorPortWireType | AbstractorPortStructuredType
+    ) = field(
         metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    structured: AbstractorPortStructuredType | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "wire",
+                    "type": AbstractorPortWireType,
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "structured",
+                    "type": ForwardRef("AbstractorPortStructuredType"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
+        }
     )
     arrays: Arrays | None = field(
         default=None,
@@ -129,9 +134,7 @@ class AbstractorSubPortType:
 @dataclass(kw_only=True)
 class AbstractorPortStructuredType:
     """
-    :ivar struct:
-    :ivar union:
-    :ivar interface:
+    :ivar struct_or_union_or_interface:
     :ivar vectors: Vectored information.
     :ivar sub_ports:
     :ivar struct_port_type_defs:
@@ -143,26 +146,35 @@ class AbstractorPortStructuredType:
     class Meta:
         name = "abstractorPortStructuredType"
 
-    struct: AbstractorPortStructuredType.Struct | None = field(
-        default=None,
+    struct_or_union_or_interface: (
+        AbstractorPortStructuredType.Struct
+        | AbstractorPortStructuredType.UnionType
+        | AbstractorPortStructuredType.Interface
+    ) = field(
         metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    union: AbstractorPortStructuredType.UnionType | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
-    )
-    interface: AbstractorPortStructuredType.Interface | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "struct",
+                    "type": ForwardRef("AbstractorPortStructuredType.Struct"),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "union",
+                    "type": ForwardRef(
+                        "AbstractorPortStructuredType.UnionType"
+                    ),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+                {
+                    "name": "interface",
+                    "type": ForwardRef(
+                        "AbstractorPortStructuredType.Interface"
+                    ),
+                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
+                },
+            ),
+        }
     )
     vectors: ExtendedVectorsType | None = field(
         default=None,

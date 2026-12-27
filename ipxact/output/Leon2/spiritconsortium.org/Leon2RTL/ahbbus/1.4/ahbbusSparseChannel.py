@@ -41,7 +41,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                mirrored_initiator=''
+                choice=''
             ),
             BusInterface(
                 name='MirroredSlave',
@@ -63,7 +63,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                mirrored_target=BusInterfaceType.MirroredTarget(
+                choice=BusInterfaceType.MirroredTarget(
                     base_addresses=BusInterfaceType.MirroredTarget.BaseAddresses(
                         remap_addresses=[
                             BusInterfaceType.MirroredTarget.BaseAddresses.RemapAddresses(
