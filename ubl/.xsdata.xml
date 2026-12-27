@@ -6,7 +6,7 @@
     <Structure>filenames</Structure>
     <DocstringStyle>Blank</DocstringStyle>
     <RelativeImports>true</RelativeImports>
-    <CompoundFields defaultName="choice" useSubstitutionGroups="false" forceDefaultName="false" maxNameParts="3">false</CompoundFields>
+    <CompoundFields defaultName="choice" useSubstitutionGroups="false" forceDefaultName="false" maxNameParts="3">true</CompoundFields>
     <WrapperFields>false</WrapperFields>
     <UnnestClasses>false</UnnestClasses>
     <IgnorePatterns>false</IgnorePatterns>

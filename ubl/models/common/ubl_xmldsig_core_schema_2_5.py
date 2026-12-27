@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import ForwardRef
 
 __NAMESPACE__ = "http://www.w3.org/2000/09/xmldsig#"
 
@@ -176,31 +177,48 @@ class PgpdataType:
     class Meta:
         name = "PGPDataType"
 
-    pgpkey_id: bytes | None = field(
-        default=None,
-        metadata={
-            "name": "PGPKeyID",
-            "type": "Element",
-            "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "format": "base64",
-        },
-    )
-    pgpkey_packet: bytes | None = field(
-        default=None,
-        metadata={
-            "name": "PGPKeyPacket",
-            "type": "Element",
-            "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "format": "base64",
-        },
-    )
-    other_element: tuple[object, ...] = field(
+    pgpkey_id_or_pgpkey_packet_or_other_element: tuple[
+        PgpdataType.PgpkeyId | PgpdataType.PgpkeyPacket | object, ...
+    ] = field(
         default_factory=tuple,
         metadata={
-            "type": "Wildcard",
-            "namespace": "##other",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "PGPKeyID",
+                    "type": ForwardRef("PgpdataType.PgpkeyId"),
+                    "namespace": "http://www.w3.org/2000/09/xmldsig#",
+                },
+                {
+                    "name": "PGPKeyPacket",
+                    "type": ForwardRef("PgpdataType.PgpkeyPacket"),
+                    "namespace": "http://www.w3.org/2000/09/xmldsig#",
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##other",
+                },
+            ),
+            "min_occurs": 1,
         },
     )
+
+    @dataclass(frozen=True, kw_only=True)
+    class PgpkeyId:
+        value: bytes = field(
+            metadata={
+                "format": "base64",
+            }
+        )
+
+    @dataclass(frozen=True, kw_only=True)
+    class PgpkeyPacket:
+        value: bytes = field(
+            metadata={
+                "format": "base64",
+            }
+        )
 
 
 @dataclass(frozen=True, kw_only=True)
@@ -231,23 +249,24 @@ class SpkidataType:
     class Meta:
         name = "SPKIDataType"
 
-    spkisexp: tuple[bytes, ...] = field(
+    spkisexp_or_other_element: tuple[bytes | object, ...] = field(
         default_factory=tuple,
         metadata={
-            "name": "SPKISexp",
-            "type": "Element",
-            "namespace": "http://www.w3.org/2000/09/xmldsig#",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "SPKISexp",
+                    "type": bytes,
+                    "namespace": "http://www.w3.org/2000/09/xmldsig#",
+                    "format": "base64",
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##other",
+                },
+            ),
             "min_occurs": 1,
-            "sequence": 1,
-            "format": "base64",
-        },
-    )
-    other_element: tuple[object, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##other",
-            "sequence": 1,
         },
     )
 
@@ -433,62 +452,76 @@ class Transform(TransformType):
 
 @dataclass(frozen=True, kw_only=True)
 class X509DataType:
-    x509_issuer_serial: tuple[X509IssuerSerialType, ...] = field(
+    choice: tuple[
+        X509IssuerSerialType
+        | X509DataType.X509Ski
+        | str
+        | X509DataType.X509Certificate
+        | X509DataType.X509Crl
+        | object,
+        ...,
+    ] = field(
         default_factory=tuple,
         metadata={
-            "name": "X509IssuerSerial",
-            "type": "Element",
-            "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "sequence": 1,
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "X509IssuerSerial",
+                    "type": X509IssuerSerialType,
+                    "namespace": "http://www.w3.org/2000/09/xmldsig#",
+                },
+                {
+                    "name": "X509SKI",
+                    "type": ForwardRef("X509DataType.X509Ski"),
+                    "namespace": "http://www.w3.org/2000/09/xmldsig#",
+                },
+                {
+                    "name": "X509SubjectName",
+                    "type": str,
+                    "namespace": "http://www.w3.org/2000/09/xmldsig#",
+                },
+                {
+                    "name": "X509Certificate",
+                    "type": ForwardRef("X509DataType.X509Certificate"),
+                    "namespace": "http://www.w3.org/2000/09/xmldsig#",
+                },
+                {
+                    "name": "X509CRL",
+                    "type": ForwardRef("X509DataType.X509Crl"),
+                    "namespace": "http://www.w3.org/2000/09/xmldsig#",
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##other",
+                },
+            ),
         },
     )
-    x509_ski: tuple[bytes, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "X509SKI",
-            "type": "Element",
-            "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "sequence": 1,
-            "format": "base64",
-        },
-    )
-    x509_subject_name: tuple[str, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "X509SubjectName",
-            "type": "Element",
-            "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "sequence": 1,
-        },
-    )
-    x509_certificate: tuple[bytes, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "X509Certificate",
-            "type": "Element",
-            "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "sequence": 1,
-            "format": "base64",
-        },
-    )
-    x509_crl: tuple[bytes, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "name": "X509CRL",
-            "type": "Element",
-            "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "sequence": 1,
-            "format": "base64",
-        },
-    )
-    other_element: tuple[object, ...] = field(
-        default_factory=tuple,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##other",
-            "sequence": 1,
-        },
-    )
+
+    @dataclass(frozen=True, kw_only=True)
+    class X509Ski:
+        value: bytes = field(
+            metadata={
+                "format": "base64",
+            }
+        )
+
+    @dataclass(frozen=True, kw_only=True)
+    class X509Certificate:
+        value: bytes = field(
+            metadata={
+                "format": "base64",
+            }
+        )
+
+    @dataclass(frozen=True, kw_only=True)
+    class X509Crl:
+        value: bytes = field(
+            metadata={
+                "format": "base64",
+            }
+        )
 
 
 @dataclass(frozen=True, kw_only=True)

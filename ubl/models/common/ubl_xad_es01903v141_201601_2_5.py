@@ -160,22 +160,23 @@ class SignaturePolicyStoreType:
             "namespace": "http://uri.etsi.org/01903/v1.4.1#",
         }
     )
-    signature_policy_document: bytes | None = field(
-        default=None,
+    signature_policy_document_or_sig_pol_doc_local_uri: bytes | str = field(
         metadata={
-            "name": "SignaturePolicyDocument",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.4.1#",
-            "format": "base64",
-        },
-    )
-    sig_pol_doc_local_uri: str | None = field(
-        default=None,
-        metadata={
-            "name": "SigPolDocLocalURI",
-            "type": "Element",
-            "namespace": "http://uri.etsi.org/01903/v1.4.1#",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "SignaturePolicyDocument",
+                    "type": bytes,
+                    "namespace": "http://uri.etsi.org/01903/v1.4.1#",
+                    "format": "base64",
+                },
+                {
+                    "name": "SigPolDocLocalURI",
+                    "type": str,
+                    "namespace": "http://uri.etsi.org/01903/v1.4.1#",
+                },
+            ),
+        }
     )
     id: str | None = field(
         default=None,

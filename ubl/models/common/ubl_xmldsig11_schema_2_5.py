@@ -219,43 +219,37 @@ class FieldIdtype:
     class Meta:
         name = "FieldIDType"
 
-    prime: Prime | None = field(
+    choice: Prime | TnB | PnB | GnB | object | None = field(
         default=None,
         metadata={
-            "name": "Prime",
-            "type": "Element",
-            "namespace": "http://www.w3.org/2009/xmldsig11#",
-        },
-    )
-    tn_b: TnB | None = field(
-        default=None,
-        metadata={
-            "name": "TnB",
-            "type": "Element",
-            "namespace": "http://www.w3.org/2009/xmldsig11#",
-        },
-    )
-    pn_b: PnB | None = field(
-        default=None,
-        metadata={
-            "name": "PnB",
-            "type": "Element",
-            "namespace": "http://www.w3.org/2009/xmldsig11#",
-        },
-    )
-    gn_b: GnB | None = field(
-        default=None,
-        metadata={
-            "name": "GnB",
-            "type": "Element",
-            "namespace": "http://www.w3.org/2009/xmldsig11#",
-        },
-    )
-    other_element: object | None = field(
-        default=None,
-        metadata={
-            "type": "Wildcard",
-            "namespace": "##other",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "Prime",
+                    "type": Prime,
+                    "namespace": "http://www.w3.org/2009/xmldsig11#",
+                },
+                {
+                    "name": "TnB",
+                    "type": TnB,
+                    "namespace": "http://www.w3.org/2009/xmldsig11#",
+                },
+                {
+                    "name": "PnB",
+                    "type": PnB,
+                    "namespace": "http://www.w3.org/2009/xmldsig11#",
+                },
+                {
+                    "name": "GnB",
+                    "type": GnB,
+                    "namespace": "http://www.w3.org/2009/xmldsig11#",
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##other",
+                },
+            ),
         },
     )
 
@@ -318,21 +312,22 @@ class EckeyValueType:
     class Meta:
         name = "ECKeyValueType"
 
-    ecparameters: EcparametersType | None = field(
-        default=None,
+    ecparameters_or_named_curve: EcparametersType | NamedCurveType = field(
         metadata={
-            "name": "ECParameters",
-            "type": "Element",
-            "namespace": "http://www.w3.org/2009/xmldsig11#",
-        },
-    )
-    named_curve: NamedCurveType | None = field(
-        default=None,
-        metadata={
-            "name": "NamedCurve",
-            "type": "Element",
-            "namespace": "http://www.w3.org/2009/xmldsig11#",
-        },
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "ECParameters",
+                    "type": EcparametersType,
+                    "namespace": "http://www.w3.org/2009/xmldsig11#",
+                },
+                {
+                    "name": "NamedCurve",
+                    "type": NamedCurveType,
+                    "namespace": "http://www.w3.org/2009/xmldsig11#",
+                },
+            ),
+        }
     )
     public_key: bytes = field(
         metadata={
