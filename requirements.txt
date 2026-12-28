@@ -2,6 +2,5 @@ invoke
 mypy
 pytest
 pre-commit
-typed_dataclass
 xmlschema
 xsdata[cli,lxml] @ git+https://github.com/tefra/xsdata
