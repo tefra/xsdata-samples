@@ -1,15 +1,15 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import final
 
-from typed_dataclass import typed_dataclass
 from xsdata.models.datatype import XmlDateTime
 
 from spacex.mixins import DictMixin
 
 
 @dataclass(kw_only=True)
-@typed_dataclass
+@final
 class Cores(DictMixin):
     class Meta:
         name = "cores"
@@ -71,7 +71,7 @@ class Cores(DictMixin):
 
 
 @dataclass(kw_only=True)
-@typed_dataclass
+@final
 class Failures(DictMixin):
     class Meta:
         name = "failures"
@@ -95,7 +95,7 @@ class Failures(DictMixin):
 
 
 @dataclass(kw_only=True)
-@typed_dataclass
+@final
 class Fairings(DictMixin):
     class Meta:
         name = "fairings"
@@ -127,7 +127,7 @@ class Fairings(DictMixin):
 
 
 @dataclass(kw_only=True)
-@typed_dataclass
+@final
 class Flickr(DictMixin):
     class Meta:
         name = "flickr"
@@ -147,7 +147,7 @@ class Flickr(DictMixin):
 
 
 @dataclass(kw_only=True)
-@typed_dataclass
+@final
 class Patch(DictMixin):
     class Meta:
         name = "patch"
@@ -167,7 +167,7 @@ class Patch(DictMixin):
 
 
 @dataclass(kw_only=True)
-@typed_dataclass
+@final
 class Reddit(DictMixin):
     class Meta:
         name = "reddit"
@@ -199,7 +199,7 @@ class Reddit(DictMixin):
 
 
 @dataclass(kw_only=True)
-@typed_dataclass
+@final
 class Links(DictMixin):
     class Meta:
         name = "links"
@@ -252,7 +252,7 @@ class Links(DictMixin):
 
 
 @dataclass(kw_only=True)
-@typed_dataclass
+@final
 class Launches(DictMixin):
     class Meta:
         name = "launches"

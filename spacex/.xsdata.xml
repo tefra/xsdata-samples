@@ -28,6 +28,6 @@
   </Substitutions>
   <Extensions>
     <Extension type="class" class=".*" import="spacex.mixins.DictMixin" prepend="false" applyIfDerived="false"/>
-    <Extension type="decorator" class=".*" import="typed_dataclass.typed_dataclass" prepend="false" applyIfDerived="false"/>
+    <Extension type="decorator" class=".*" import="typing.final" prepend="false" applyIfDerived="false"/>
   </Extensions>
 </Config>
