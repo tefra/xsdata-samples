@@ -92,7 +92,7 @@ class ObsType(AnnotableType):
         metadata={
             "name": "type",
             "type": "Attribute",
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         },
     )
     time_period: XmlPeriod | XmlDate | XmlDateTime | str | None = field(

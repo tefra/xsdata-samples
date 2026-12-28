@@ -313,7 +313,7 @@ class FlexibleFaresType:
                 metadata={
                     "name": "Code",
                     "type": "Attribute",
-                    "pattern": r"[A-Za-z]{3}[0-9]{2}",
+                    "pattern": r"^(?:[A-Za-z]{3}[0-9]{2})$",
                 }
             )
 

@@ -58,7 +58,7 @@ class AirTaxType:
         metadata={
             "name": "CurrencyCode",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         },
     )
     decimal_places: int | None = field(
@@ -96,7 +96,7 @@ class AirTaxType:
         metadata={
             "name": "MinMaxCurrency",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         },
     )
     rate_used: float | None = field(
@@ -154,7 +154,7 @@ class AirTaxType:
         metadata={
             "name": "ReissueCurrency",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         },
     )
     published_amount: float | None = field(
@@ -169,6 +169,6 @@ class AirTaxType:
         metadata={
             "name": "PublishedCurrency",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         },
     )

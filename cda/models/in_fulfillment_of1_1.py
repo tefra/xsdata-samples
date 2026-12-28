@@ -71,7 +71,7 @@ class InFulfillmentOf11:
         metadata={
             "name": "inversionInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
     negation_ind: str | None = field(
@@ -79,6 +79,6 @@ class InFulfillmentOf11:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

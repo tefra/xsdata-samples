@@ -83,6 +83,6 @@ class CoctMt030007UvOtherIds:
         metadata={
             "name": "classCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         }
     )

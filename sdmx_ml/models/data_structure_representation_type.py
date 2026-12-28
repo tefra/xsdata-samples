@@ -39,7 +39,7 @@ class DataStructureRepresentationType(RepresentationType):
                     "name": "Enumeration",
                     "type": str,
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-                    "pattern": r".+\.codelist\.Codelist=.+|.+\.codelist\.ValueList=.+",
+                    "pattern": r"^(?:.+\.codelist\.Codelist=.+|.+\.codelist\.ValueList=.+)$",
                 },
                 {
                     "name": "EnumerationFormat",

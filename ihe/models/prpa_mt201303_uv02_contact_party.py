@@ -129,6 +129,6 @@ class PrpaMt201303Uv02ContactParty:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

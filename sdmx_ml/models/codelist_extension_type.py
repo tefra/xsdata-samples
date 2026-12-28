@@ -30,7 +30,7 @@ class CodelistExtensionType:
             "name": "Codelist",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.codelist\.Codelist=.+",
+            "pattern": r"^(?:.+\.codelist\.Codelist=.+)$",
         }
     )
     inclusive_code_selection_or_exclusive_code_selection: (

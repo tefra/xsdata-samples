@@ -80,7 +80,7 @@ class PocdMt000040Component5:
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
 

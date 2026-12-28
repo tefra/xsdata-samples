@@ -176,14 +176,14 @@ class AirTravelerType:
         metadata={
             "name": "CurrencyCode",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         },
     )
     passenger_type_code: str = field(
         metadata={
             "name": "PassengerTypeCode",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         }
     )
     accompanied_by_infant: bool | None = field(
@@ -220,6 +220,6 @@ class AirTravelerType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
                 "min_occurs": 1,
                 "max_occurs": 99,
-                "pattern": r"[0-9]{1,8}",
+                "pattern": r"^(?:[0-9]{1,8})$",
             },
         )

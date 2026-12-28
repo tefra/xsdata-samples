@@ -49,14 +49,14 @@ class Ed(Bin):
         metadata={
             "name": "mediaType",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
     language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
     compression: CompressionAlgorithm | None = field(

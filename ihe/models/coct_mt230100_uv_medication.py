@@ -150,6 +150,6 @@ class CoctMt230100UvMedication:
             "name": "classCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

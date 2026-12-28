@@ -132,6 +132,6 @@ class PrpaMt201301Uv02Member:
             "name": "classCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

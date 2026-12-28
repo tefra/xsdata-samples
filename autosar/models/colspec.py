@@ -53,7 +53,7 @@ class Colspec:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     align: AlignEnumSimple | None = field(
@@ -82,7 +82,7 @@ class Colspec:
         metadata={
             "name": "COLSEP",
             "type": "Attribute",
-            "pattern": r"[0-1]",
+            "pattern": r"^(?:[0-1])$",
         },
     )
     colwidth: str | None = field(
@@ -97,6 +97,6 @@ class Colspec:
         metadata={
             "name": "ROWSEP",
             "type": "Attribute",
-            "pattern": r"[0-1]",
+            "pattern": r"^(?:[0-1])$",
         },
     )

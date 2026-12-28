@@ -121,7 +121,7 @@ class PrpaIn201310Uv02MfmiMt700711Uv01Subject1:
             "name": "typeCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
     context_conduction_ind: str = field(
@@ -129,6 +129,6 @@ class PrpaIn201310Uv02MfmiMt700711Uv01Subject1:
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

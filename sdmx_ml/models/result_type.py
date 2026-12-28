@@ -41,6 +41,6 @@ class ResultType:
             "name": "Constraint",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/registry",
-            "pattern": r".+\.registry\.DataConstraint=.+|.+\.registry\.MetadataConstraint=.+",
+            "pattern": r"^(?:.+\.registry\.DataConstraint=.+|.+\.registry\.MetadataConstraint=.+)$",
         },
     )

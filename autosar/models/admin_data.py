@@ -144,7 +144,7 @@ class AdminData:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
 
@@ -233,7 +233,7 @@ class Annotation:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
 
@@ -272,7 +272,7 @@ class BlueprintFormula:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     content: list[object] = field(
@@ -402,7 +402,7 @@ class BlueprintGenerator:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
 
@@ -506,7 +506,7 @@ class DefItem:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     si: list[str] = field(
@@ -522,7 +522,7 @@ class DefItem:
         metadata={
             "name": "VIEW",
             "type": "Attribute",
-            "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
+            "pattern": r"^(?:(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*)$",
         },
     )
     break_value: ChapterEnumBreakSimple | None = field(
@@ -610,7 +610,7 @@ class ReferrableRefConditional:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
 
@@ -692,7 +692,7 @@ class DefList:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     si: list[str] = field(
@@ -708,7 +708,7 @@ class DefList:
         metadata={
             "name": "VIEW",
             "type": "Attribute",
-            "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
+            "pattern": r"^(?:(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*)$",
         },
     )
     break_value: ChapterEnumBreakSimple | None = field(
@@ -845,7 +845,7 @@ class Sdg:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     gid: str | None = field(
@@ -986,7 +986,7 @@ class DocumentationBlock:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
 
@@ -1043,7 +1043,7 @@ class MsrQueryP2:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
 
@@ -1185,7 +1185,7 @@ class VariationPoint:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
 
@@ -1270,7 +1270,7 @@ class MultiLanguageParagraph:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     si: list[str] = field(
@@ -1286,7 +1286,7 @@ class MultiLanguageParagraph:
         metadata={
             "name": "VIEW",
             "type": "Attribute",
-            "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
+            "pattern": r"^(?:(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*)$",
         },
     )
     break_value: ChapterEnumBreakSimple | None = field(
@@ -1393,7 +1393,7 @@ class MultiLanguageVerbatim:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     si: list[str] = field(
@@ -1409,7 +1409,7 @@ class MultiLanguageVerbatim:
         metadata={
             "name": "VIEW",
             "type": "Attribute",
-            "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
+            "pattern": r"^(?:(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*)$",
         },
     )
     break_value: ChapterEnumBreakSimple | None = field(
@@ -1768,7 +1768,7 @@ class StructuredReq:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     uuid: str | None = field(
@@ -1791,7 +1791,7 @@ class StructuredReq:
         metadata={
             "name": "VIEW",
             "type": "Attribute",
-            "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
+            "pattern": r"^(?:(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*)$",
         },
     )
     break_value: ChapterEnumBreakSimple | None = field(
@@ -1987,7 +1987,7 @@ class MlFigure:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     si: list[str] = field(
@@ -2003,7 +2003,7 @@ class MlFigure:
         metadata={
             "name": "VIEW",
             "type": "Attribute",
-            "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
+            "pattern": r"^(?:(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*)$",
         },
     )
     break_value: ChapterEnumBreakSimple | None = field(
@@ -2157,7 +2157,7 @@ class MlFormula:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     si: list[str] = field(
@@ -2173,7 +2173,7 @@ class MlFormula:
         metadata={
             "name": "VIEW",
             "type": "Attribute",
-            "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
+            "pattern": r"^(?:(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*)$",
         },
     )
     break_value: ChapterEnumBreakSimple | None = field(
@@ -2322,7 +2322,7 @@ class Item:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     si: list[str] = field(
@@ -2338,7 +2338,7 @@ class Item:
         metadata={
             "name": "VIEW",
             "type": "Attribute",
-            "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
+            "pattern": r"^(?:(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*)$",
         },
     )
     break_value: ChapterEnumBreakSimple | None = field(
@@ -2426,7 +2426,7 @@ class List:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     si: list[str] = field(
@@ -2442,7 +2442,7 @@ class List:
         metadata={
             "name": "VIEW",
             "type": "Attribute",
-            "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
+            "pattern": r"^(?:(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*)$",
         },
     )
     break_value: ChapterEnumBreakSimple | None = field(
@@ -2611,7 +2611,7 @@ class LabeledItem:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     si: list[str] = field(
@@ -2627,7 +2627,7 @@ class LabeledItem:
         metadata={
             "name": "VIEW",
             "type": "Attribute",
-            "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
+            "pattern": r"^(?:(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*)$",
         },
     )
     break_value: ChapterEnumBreakSimple | None = field(
@@ -2733,7 +2733,7 @@ class LabeledList:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     si: list[str] = field(
@@ -2749,7 +2749,7 @@ class LabeledList:
         metadata={
             "name": "VIEW",
             "type": "Attribute",
-            "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
+            "pattern": r"^(?:(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*)$",
         },
     )
     break_value: ChapterEnumBreakSimple | None = field(
@@ -2915,7 +2915,7 @@ class Note:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     si: list[str] = field(
@@ -2931,7 +2931,7 @@ class Note:
         metadata={
             "name": "VIEW",
             "type": "Attribute",
-            "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
+            "pattern": r"^(?:(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*)$",
         },
     )
     break_value: ChapterEnumBreakSimple | None = field(
@@ -3212,7 +3212,7 @@ class TraceableText:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     uuid: str | None = field(
@@ -3235,7 +3235,7 @@ class TraceableText:
         metadata={
             "name": "VIEW",
             "type": "Attribute",
-            "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
+            "pattern": r"^(?:(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*)$",
         },
     )
     break_value: ChapterEnumBreakSimple | None = field(

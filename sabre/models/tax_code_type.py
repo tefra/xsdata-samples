@@ -18,6 +18,6 @@ class TaxCodeType:
         metadata={
             "name": "TaxCode",
             "type": "Attribute",
-            "pattern": r"[A-Z0-9]{2}[A-Z0-9]{0,1}",
+            "pattern": r"^(?:[A-Z0-9]{2}[A-Z0-9]{0,1})$",
         }
     )

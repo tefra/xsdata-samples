@@ -72,7 +72,7 @@ class TelephoneType:
         metadata={
             "name": "CountryAccessCode",
             "type": "Attribute",
-            "pattern": r"[0-9]{1,3}",
+            "pattern": r"^(?:[0-9]{1,3})$",
         },
     )
     area_city_code: str | None = field(
@@ -80,7 +80,7 @@ class TelephoneType:
         metadata={
             "name": "AreaCityCode",
             "type": "Attribute",
-            "pattern": r"[0-9]{1,8}",
+            "pattern": r"^(?:[0-9]{1,8})$",
         },
     )
     phone_number: str = field(
@@ -96,7 +96,7 @@ class TelephoneType:
         metadata={
             "name": "Extension",
             "type": "Attribute",
-            "pattern": r"[0-9]{1,5}",
+            "pattern": r"^(?:[0-9]{1,5})$",
         },
     )
     pin: str | None = field(

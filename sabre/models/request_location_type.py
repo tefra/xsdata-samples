@@ -26,7 +26,7 @@ class RequestLocationType:
         metadata={
             "name": "LocationCode",
             "type": "Attribute",
-            "pattern": r"[A-Z]{1,8}",
+            "pattern": r"^(?:[A-Z]{1,8})$",
         },
     )
     airports_group: str | None = field(
@@ -34,7 +34,7 @@ class RequestLocationType:
         metadata={
             "name": "AirportsGroup",
             "type": "Attribute",
-            "pattern": r"[A-Za-z0-9]{1,40}",
+            "pattern": r"^(?:[A-Za-z0-9]{1,40})$",
         },
     )
     code_context: str = field(

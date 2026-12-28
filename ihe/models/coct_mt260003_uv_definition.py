@@ -119,6 +119,6 @@ class CoctMt260003UvDefinition:
         metadata={
             "name": "typeCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

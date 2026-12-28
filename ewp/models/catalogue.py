@@ -128,7 +128,7 @@ class AdminEmail:
 
     value: str = field(
         metadata={
-            "pattern": r"[^@]+@[^.]+\..+",
+            "pattern": r"^(?:[^@]+@[^.]+\..+)$",
         }
     )
 
@@ -168,7 +168,7 @@ class OtherHeiId:
         metadata={
             "name": "type",
             "type": "Attribute",
-            "pattern": r".*",
+            "pattern": r"^(?:.*)$",
         }
     )
 
@@ -197,7 +197,7 @@ class HttpwithOptionalLang:
 
     value: str = field(
         metadata={
-            "pattern": r"https?://.+",
+            "pattern": r"^(?:https?://.+)$",
         }
     )
     lang: str | LangValue | None = field(
@@ -398,7 +398,7 @@ class ManifestApiEntryBase:
     version: str = field(
         metadata={
             "type": "Attribute",
-            "pattern": r"[0-9]+\.[0-9]+\.[0-9]+",
+            "pattern": r"^(?:[0-9]+\.[0-9]+\.[0-9]+)$",
         }
     )
 
@@ -880,7 +880,7 @@ class Catalogue:
                     metadata={
                         "name": "sha-256",
                         "type": "Attribute",
-                        "pattern": r"[0-9a-f]{64}",
+                        "pattern": r"^(?:[0-9a-f]{64})$",
                     }
                 )
 
@@ -894,7 +894,7 @@ class Catalogue:
                     metadata={
                         "name": "sha-256",
                         "type": "Attribute",
-                        "pattern": r"[0-9a-f]{64}",
+                        "pattern": r"^(?:[0-9a-f]{64})$",
                     }
                 )
 
@@ -940,7 +940,7 @@ class Catalogue:
                     metadata={
                         "name": "sha-256",
                         "type": "Attribute",
-                        "pattern": r"[0-9a-f]{64}",
+                        "pattern": r"^(?:[0-9a-f]{64})$",
                     }
                 )
 
@@ -990,7 +990,7 @@ class Catalogue:
                 metadata={
                     "name": "sha-256",
                     "type": "Attribute",
-                    "pattern": r"[0-9a-f]{64}",
+                    "pattern": r"^(?:[0-9a-f]{64})$",
                 }
             )
 

@@ -118,6 +118,6 @@ class PrpaMt201302Uv02BirthPlace:
         metadata={
             "name": "classCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

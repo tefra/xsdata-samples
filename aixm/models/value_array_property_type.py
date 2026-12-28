@@ -860,7 +860,7 @@ class ValueArrayType(CompositeValueType):
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[^: \n\r\t]+|([a-zA-Z][a-zA-Z0-9\-\+\.]*:|\.\./|\./|#).*",
+            "pattern": r"^(?:[^: \n\r\t]+|([a-zA-Z][a-zA-Z0-9\-\+\.]*:|\.\./|\./|#).*)$",
         },
     )
 

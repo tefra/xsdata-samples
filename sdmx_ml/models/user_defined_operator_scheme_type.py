@@ -34,7 +34,7 @@ class UserDefinedOperatorSchemeType(UserDefinedOperatorSchemeBaseType):
             "name": "VtlMappingScheme",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.transformation\.VtlMappingScheme=.+",
+            "pattern": r"^(?:.+\.transformation\.VtlMappingScheme=.+)$",
         },
     )
     ruleset_scheme: tuple[str, ...] = field(
@@ -43,6 +43,6 @@ class UserDefinedOperatorSchemeType(UserDefinedOperatorSchemeBaseType):
             "name": "RulesetScheme",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.transformation\.RulesetScheme=.+",
+            "pattern": r"^(?:.+\.transformation\.RulesetScheme=.+)$",
         },
     )

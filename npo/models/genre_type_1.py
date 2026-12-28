@@ -20,6 +20,6 @@ class GenreType1:
     id: str = field(
         metadata={
             "type": "Attribute",
-            "pattern": r"3(\.[0-9]+)+",
+            "pattern": r"^(?:3(\.[0-9]+)+)$",
         }
     )

@@ -380,7 +380,7 @@ class OtaAirLowFareSearchRs:
                 metadata={
                     "name": "RPH",
                     "type": "Attribute",
-                    "pattern": r"[0-9]{1,8}",
+                    "pattern": r"^(?:[0-9]{1,8})$",
                 }
             )
 
@@ -430,7 +430,7 @@ class OtaAirLowFareSearchRs:
                 metadata={
                     "name": "RPH",
                     "type": "Attribute",
-                    "pattern": r"[0-9]{1,8}",
+                    "pattern": r"^(?:[0-9]{1,8})$",
                 }
             )
 
@@ -585,7 +585,7 @@ class OtaAirLowFareSearchRs:
                     metadata={
                         "name": "RPH",
                         "type": "Attribute",
-                        "pattern": r"[0-9]{1,8}",
+                        "pattern": r"^(?:[0-9]{1,8})$",
                     }
                 )
 
@@ -638,7 +638,7 @@ class OtaAirLowFareSearchRs:
                     metadata={
                         "name": "RPH",
                         "type": "Attribute",
-                        "pattern": r"[0-9]{1,8}",
+                        "pattern": r"^(?:[0-9]{1,8})$",
                     }
                 )
 
@@ -795,7 +795,7 @@ class OtaAirLowFareSearchRs:
                     metadata={
                         "name": "RPH",
                         "type": "Attribute",
-                        "pattern": r"[0-9]{1,8}",
+                        "pattern": r"^(?:[0-9]{1,8})$",
                     }
                 )
 
@@ -848,7 +848,7 @@ class OtaAirLowFareSearchRs:
                     metadata={
                         "name": "RPH",
                         "type": "Attribute",
-                        "pattern": r"[0-9]{1,8}",
+                        "pattern": r"^(?:[0-9]{1,8})$",
                     }
                 )
 
@@ -1005,7 +1005,7 @@ class OtaAirLowFareSearchRs:
                     metadata={
                         "name": "RPH",
                         "type": "Attribute",
-                        "pattern": r"[0-9]{1,8}",
+                        "pattern": r"^(?:[0-9]{1,8})$",
                     }
                 )
 
@@ -1058,7 +1058,7 @@ class OtaAirLowFareSearchRs:
                     metadata={
                         "name": "RPH",
                         "type": "Attribute",
-                        "pattern": r"[0-9]{1,8}",
+                        "pattern": r"^(?:[0-9]{1,8})$",
                     }
                 )
 

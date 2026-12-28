@@ -135,6 +135,6 @@ class CoctMt030000Uv04Employment:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

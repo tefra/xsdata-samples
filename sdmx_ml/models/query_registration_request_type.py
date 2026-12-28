@@ -138,7 +138,7 @@ class QueryRegistrationRequestType:
     class ProvisionAgreement:
         value: str = field(
             metadata={
-                "pattern": r".+\.registry\.ProvisionAgreement=.+",
+                "pattern": r"^(?:.+\.registry\.ProvisionAgreement=.+)$",
             }
         )
 
@@ -146,7 +146,7 @@ class QueryRegistrationRequestType:
     class DataProvider:
         value: str = field(
             metadata={
-                "pattern": r".+\.base\.DataProvider=.+:DATA_PROVIDERS\(.+\).+",
+                "pattern": r"^(?:.+\.base\.DataProvider=.+:DATA_PROVIDERS\(.+\).+)$",
             }
         )
 
@@ -154,7 +154,7 @@ class QueryRegistrationRequestType:
     class Dataflow:
         value: str = field(
             metadata={
-                "pattern": r".+\.datastructure\.Dataflow=.+",
+                "pattern": r"^(?:.+\.datastructure\.Dataflow=.+)$",
             }
         )
 
@@ -162,6 +162,6 @@ class QueryRegistrationRequestType:
     class Metadataflow:
         value: str = field(
             metadata={
-                "pattern": r".+\.metadatastructure\.Metadataflow=.+",
+                "pattern": r"^(?:.+\.metadatastructure\.Metadataflow=.+)$",
             }
         )

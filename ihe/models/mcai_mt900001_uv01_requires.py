@@ -119,7 +119,7 @@ class McaiMt900001Uv01Requires:
             "name": "typeCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
     context_conduction_ind: str | None = field(
@@ -127,7 +127,7 @@ class McaiMt900001Uv01Requires:
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
     negation_ind: str | None = field(
@@ -135,6 +135,6 @@ class McaiMt900001Uv01Requires:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

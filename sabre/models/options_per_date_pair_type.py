@@ -19,7 +19,7 @@ class OptionsPerDatePairType:
         metadata={
             "name": "Departure",
             "type": "Attribute",
-            "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}",
+            "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2})$",
         }
     )
     return_value: str | None = field(
@@ -27,7 +27,7 @@ class OptionsPerDatePairType:
         metadata={
             "name": "Return",
             "type": "Attribute",
-            "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}",
+            "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2})$",
         },
     )
     min: int = field(

@@ -16,7 +16,7 @@ class FacilityLocation:
             "type": "Element",
             "namespace": "http://datex2.eu/schema/3/locationExtension",
             "max_length": 1024,
-            "pattern": r"[-+][0-9][0-9]:[0-9][0-9]|Z",
+            "pattern": r"^(?:[-+][0-9][0-9]:[0-9][0-9]|Z)$",
         },
     )
     address: Address | None = field(

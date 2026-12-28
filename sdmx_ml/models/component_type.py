@@ -43,7 +43,7 @@ class ComponentType(ComponentBaseType):
             "name": "ConceptIdentity",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.conceptscheme\.Concept=.+",
+            "pattern": r"^(?:.+\.conceptscheme\.Concept=.+)$",
         },
     )
     local_representation: RepresentationType | None = field(

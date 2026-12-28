@@ -71,7 +71,7 @@ class Cd(AnyType):
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
     code_system: str | None = field(
@@ -79,7 +79,7 @@ class Cd(AnyType):
         metadata={
             "name": "codeSystem",
             "type": "Attribute",
-            "pattern": r"[0-2](\.(0|[1-9][0-9]*))*|[0-9a-zA-Z]{8}-[0-9a-zA-Z]{4}-[0-9a-zA-Z]{4}-[0-9a-zA-Z]{4}-[0-9a-zA-Z]{12}|[A-Za-z][A-Za-z0-9\-]*",
+            "pattern": r"^(?:[0-2](\.(0|[1-9][0-9]*))*|[0-9a-zA-Z]{8}-[0-9a-zA-Z]{4}-[0-9a-zA-Z]{4}-[0-9a-zA-Z]{4}-[0-9a-zA-Z]{12}|[A-Za-z][A-Za-z0-9\-]*)$",
         },
     )
     code_system_name: str | None = field(
@@ -112,7 +112,7 @@ class Cd(AnyType):
             "name": "valueSet",
             "type": "Attribute",
             "namespace": "urn:hl7-org:sdtc",
-            "pattern": r"[0-2](\.(0|[1-9][0-9]*))*",
+            "pattern": r"^(?:[0-2](\.(0|[1-9][0-9]*))*)$",
         },
     )
     value_set_version: str | None = field(
@@ -226,6 +226,6 @@ class Cr(AnyType):
         default="false",
         metadata={
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

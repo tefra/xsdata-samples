@@ -15,7 +15,7 @@ class RelationType1:
         metadata={
             "name": "type",
             "type": "Attribute",
-            "pattern": r"[A-Z0-9_-]{4,}",
+            "pattern": r"^(?:[A-Z0-9_-]{4,})$",
         }
     )
     broadcaster: str = field(

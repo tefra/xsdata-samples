@@ -43,7 +43,7 @@ class OrganisationRoleType(BaseGborolesType):
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
             "length": 10,
-            "pattern": r"G([0-9]{9})",
+            "pattern": r"^(?:G([0-9]{9}))$",
         },
     )
     dunsnumber: str | None = field(
@@ -53,6 +53,6 @@ class OrganisationRoleType(BaseGborolesType):
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
             "length": 9,
-            "pattern": r"([0-9]{9})",
+            "pattern": r"^(?:([0-9]{9}))$",
         },
     )

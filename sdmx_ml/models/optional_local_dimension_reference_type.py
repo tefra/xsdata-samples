@@ -9,7 +9,7 @@ __NAMESPACE__ = "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure"
 class OptionalLocalDimensionReferenceType:
     value: str = field(
         metadata={
-            "pattern": r"[A-Za-z][A-Za-z0-9_\-]*",
+            "pattern": r"^(?:[A-Za-z][A-Za-z0-9_\-]*)$",
         }
     )
     optional: bool = field(

@@ -23,7 +23,7 @@ class MemberValueType:
 
     value: str = field(
         metadata={
-            "pattern": r"[A-Za-z0-9_@$-%]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$-%]+)$",
         }
     )
     cascade_values: bool | ExcludeRootType | None = field(

@@ -38,7 +38,7 @@ class SubscriptionStatusType:
             "name": "SubscriberAssignedID",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/registry",
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         },
     )
     status_message: StatusMessageType2 = field(

@@ -60,7 +60,7 @@ class MemberSelectionType:
     id: str = field(
         metadata={
             "type": "Attribute",
-            "pattern": r"[A-Za-z][A-Za-z0-9_\-]*(\.[A-Za-z][A-Za-z0-9_\-]*)*",
+            "pattern": r"^(?:[A-Za-z][A-Za-z0-9_\-]*(\.[A-Za-z][A-Za-z0-9_\-]*)*)$",
         }
     )
     include: bool = field(

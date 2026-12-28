@@ -17,6 +17,6 @@ class GoverningCarrierOverrideType:
         metadata={
             "name": "AirlineCode",
             "type": "Attribute",
-            "pattern": r"[0-9A-Z]{2,3}",
+            "pattern": r"^(?:[0-9A-Z]{2,3})$",
         }
     )

@@ -132,6 +132,6 @@ class PrpaMt201310Uv02Employee:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

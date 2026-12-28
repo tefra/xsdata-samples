@@ -688,7 +688,7 @@ class OtaAirLowFareSearchRq:
                     metadata={
                         "name": "LocationCode",
                         "type": "Attribute",
-                        "pattern": r"[A-Z]*",
+                        "pattern": r"^(?:[A-Z]*)$",
                     },
                 )
 
@@ -699,7 +699,7 @@ class OtaAirLowFareSearchRq:
                     metadata={
                         "name": "LocationCode",
                         "type": "Attribute",
-                        "pattern": r"[A-Z]*",
+                        "pattern": r"^(?:[A-Z]*)$",
                     },
                 )
 
@@ -750,7 +750,7 @@ class OtaAirLowFareSearchRq:
             metadata={
                 "name": "RPH",
                 "type": "Attribute",
-                "pattern": r"[0-9]{1,8}",
+                "pattern": r"^(?:[0-9]{1,8})$",
             },
         )
         fixed: bool = field(
@@ -1121,7 +1121,7 @@ class OtaAirLowFareSearchRq:
                     metadata={
                         "name": "ExcludedConnectionBegin",
                         "type": "Attribute",
-                        "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
+                        "pattern": r"^(?:([0-1][0-9]|2[0-3])[0-5][0-9])$",
                     },
                 )
                 excluded_connection_end: str | None = field(
@@ -1129,7 +1129,7 @@ class OtaAirLowFareSearchRq:
                     metadata={
                         "name": "ExcludedConnectionEnd",
                         "type": "Attribute",
-                        "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
+                        "pattern": r"^(?:([0-1][0-9]|2[0-3])[0-5][0-9])$",
                     },
                 )
                 enable_excluded_connection: bool | None = field(
@@ -1229,7 +1229,7 @@ class OtaAirLowFareSearchRq:
             metadata={
                 "name": "RPH",
                 "type": "Attribute",
-                "pattern": r"[0-9]{1,8}",
+                "pattern": r"^(?:[0-9]{1,8})$",
             }
         )
         max_options: int | None = field(

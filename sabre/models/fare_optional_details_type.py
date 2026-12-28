@@ -42,7 +42,7 @@ class FareOptionalDetailsType:
             "type": "Attribute",
             "min_length": 1,
             "max_length": 15,
-            "pattern": r"[A-Z0-9]+(/[A-Z0-9]+)?",
+            "pattern": r"^(?:[A-Z0-9]+(/[A-Z0-9]+)?)$",
         },
     )
     amount: Decimal | None = field(
@@ -65,7 +65,7 @@ class FareOptionalDetailsType:
         metadata={
             "name": "SourceVendor",
             "type": "Attribute",
-            "pattern": r"[0-9A-Z]{2,3}",
+            "pattern": r"^(?:[0-9A-Z]{2,3})$",
         },
     )
     tariff: str | None = field(

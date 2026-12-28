@@ -115,7 +115,7 @@ class ExtendedRecordType:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
             "length": 9,
-            "pattern": r"([0-9]{9})",
+            "pattern": r"^(?:([0-9]{9}))$",
         },
     )
     domestic_ultimate_gunsnumber: str | None = field(
@@ -125,7 +125,7 @@ class ExtendedRecordType:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
             "length": 10,
-            "pattern": r"G([0-9]{9})",
+            "pattern": r"^(?:G([0-9]{9}))$",
         },
     )
     domestic_ultimate_gunsname: str | None = field(
@@ -142,7 +142,7 @@ class ExtendedRecordType:
             "name": "GlobalUltimateCountryCode",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
-            "pattern": r"[A-Z][A-Z]",
+            "pattern": r"^(?:[A-Z][A-Z])$",
         },
     )
     company_levels: ExtendedRecordTypeCompanyLevels | None = field(

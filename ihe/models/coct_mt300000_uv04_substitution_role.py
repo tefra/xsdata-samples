@@ -70,6 +70,6 @@ class CoctMt300000Uv04SubstitutionRole:
         metadata={
             "name": "classCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         }
     )

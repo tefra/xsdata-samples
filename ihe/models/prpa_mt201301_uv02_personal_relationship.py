@@ -163,7 +163,7 @@ class PrpaMt201301Uv02PersonalRelationship:
         metadata={
             "name": "classCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
     negation_ind: str | None = field(
@@ -171,6 +171,6 @@ class PrpaMt201301Uv02PersonalRelationship:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

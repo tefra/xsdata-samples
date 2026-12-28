@@ -33,7 +33,7 @@ class StandardLevelColumnTimeSliceType(AbstractAixmtimeSliceType):
             "name": "unitOfMeasurement",
             "type": "Element",
             "namespace": "http://www.aixm.aero/schema/5.1.1",
-            "pattern": r"OTHER(:(\w|_){1,58})?",
+            "pattern": r"^(?:OTHER(:([^\x00-#%-*,-/:;?@\[-\]_{}\x7f-\xa1\xab\xad\xb7\xbb\xbf\u2000-\u2043\u2045-\u2051\u2053-\u206f\u3000-\u3003\u3008-\u3011\u3014-\u301f]|_){1,58})?)$",
             "nillable": True,
         },
     )

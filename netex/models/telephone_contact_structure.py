@@ -12,7 +12,7 @@ class TelephoneContactStructure:
             "name": "TelNationalNumber",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
-            "pattern": r"[0-9 /-]{1,20}",
+            "pattern": r"^(?:[0-9 /-]{1,20})$",
         }
     )
     tel_extension_number: str | None = field(
@@ -21,7 +21,7 @@ class TelephoneContactStructure:
             "name": "TelExtensionNumber",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
-            "pattern": r"[0-9]{1,6}",
+            "pattern": r"^(?:[0-9]{1,6})$",
         },
     )
     tel_country_code: str | None = field(
@@ -30,6 +30,6 @@ class TelephoneContactStructure:
             "name": "TelCountryCode",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
-            "pattern": r"[0-9]{1,3}",
+            "pattern": r"^(?:[0-9]{1,3})$",
         },
     )

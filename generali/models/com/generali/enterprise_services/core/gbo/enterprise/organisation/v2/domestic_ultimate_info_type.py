@@ -22,7 +22,7 @@ class DomesticUltimateInfoType:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
             "length": 10,
-            "pattern": r"G([0-9]{9})",
+            "pattern": r"^(?:G([0-9]{9}))$",
         },
     )
     full_name_du: str | None = field(
@@ -40,7 +40,7 @@ class DomesticUltimateInfoType:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
             "length": 9,
-            "pattern": r"([0-9]{9})",
+            "pattern": r"^(?:([0-9]{9}))$",
         },
     )
     assigned_turnover_domestic_group: AmountType | None = field(

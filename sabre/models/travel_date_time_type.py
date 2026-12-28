@@ -28,7 +28,7 @@ class TravelDateTimeType:
             "name": "DepartureDateTime",
             "type": "Element",
             "namespace": "http://www.opentravel.org/OTA/2003/05",
-            "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}",
+            "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2})$",
         },
     )
     arrival_date_time: str | None = field(
@@ -37,7 +37,7 @@ class TravelDateTimeType:
             "name": "ArrivalDateTime",
             "type": "Element",
             "namespace": "http://www.opentravel.org/OTA/2003/05",
-            "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}",
+            "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2})$",
         },
     )
     departure_dates: TravelDateTimeType.DepartureDates | None = field(
@@ -62,7 +62,7 @@ class TravelDateTimeType:
             "name": "DepartureWindow",
             "type": "Element",
             "namespace": "http://www.opentravel.org/OTA/2003/05",
-            "pattern": r"([0-2][0-9][0-5][0-9]){2}",
+            "pattern": r"^(?:([0-2][0-9][0-5][0-9]){2})$",
         },
     )
     arrival_window: str | None = field(
@@ -71,7 +71,7 @@ class TravelDateTimeType:
             "name": "ArrivalWindow",
             "type": "Element",
             "namespace": "http://www.opentravel.org/OTA/2003/05",
-            "pattern": r"([0-2][0-9][0-5][0-9]){2}",
+            "pattern": r"^(?:([0-2][0-9][0-5][0-9]){2})$",
         },
     )
 
@@ -165,7 +165,7 @@ class TravelDateTimeType:
                 metadata={
                     "name": "Date",
                     "type": "Attribute",
-                    "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}",
+                    "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2})$",
                 }
             )
 
@@ -175,14 +175,14 @@ class TravelDateTimeType:
                 metadata={
                     "name": "FromDate",
                     "type": "Attribute",
-                    "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}",
+                    "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2})$",
                 }
             )
             to_date: str = field(
                 metadata={
                     "name": "ToDate",
                     "type": "Attribute",
-                    "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}",
+                    "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2})$",
                 }
             )
             week_days: str | None = field(
@@ -190,7 +190,7 @@ class TravelDateTimeType:
                 metadata={
                     "name": "WeekDays",
                     "type": "Attribute",
-                    "pattern": r"[S_][M_][T_][W_][T_][F_][S_]",
+                    "pattern": r"^(?:[S_][M_][T_][W_][T_][F_][S_])$",
                 },
             )
 
@@ -219,7 +219,7 @@ class TravelDateTimeType:
                 metadata={
                     "name": "Date",
                     "type": "Attribute",
-                    "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}",
+                    "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2})$",
                 }
             )
 
@@ -229,14 +229,14 @@ class TravelDateTimeType:
                 metadata={
                     "name": "FromDate",
                     "type": "Attribute",
-                    "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}",
+                    "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2})$",
                 }
             )
             to_date: str = field(
                 metadata={
                     "name": "ToDate",
                     "type": "Attribute",
-                    "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}",
+                    "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2})$",
                 }
             )
             week_days: str | None = field(
@@ -244,6 +244,6 @@ class TravelDateTimeType:
                 metadata={
                     "name": "WeekDays",
                     "type": "Attribute",
-                    "pattern": r"[S_][M_][T_][W_][T_][F_][S_]",
+                    "pattern": r"^(?:[S_][M_][T_][W_][T_][F_][S_])$",
                 },
             )

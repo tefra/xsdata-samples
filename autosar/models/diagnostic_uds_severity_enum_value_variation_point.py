@@ -62,7 +62,7 @@ class DiagnosticUdsSeverityEnumValueVariationPoint:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     binding_time: FullBindingTimeEnumSimple | None = field(
@@ -92,7 +92,7 @@ class DiagnosticUdsSeverityEnumValueVariationPoint:
             "name": "SHORT-LABEL",
             "type": "Attribute",
             "max_length": 128,
-            "pattern": r"[a-zA-Z]([a-zA-Z0-9]|_[a-zA-Z0-9])*_?",
+            "pattern": r"^(?:[a-zA-Z]([a-zA-Z0-9]|_[a-zA-Z0-9])*_?)$",
         },
     )
     base: str | None = field(
@@ -101,7 +101,7 @@ class DiagnosticUdsSeverityEnumValueVariationPoint:
             "name": "BASE",
             "type": "Attribute",
             "max_length": 128,
-            "pattern": r"[a-zA-Z][a-zA-Z0-9_]*",
+            "pattern": r"^(?:[a-zA-Z][a-zA-Z0-9_]*)$",
         },
     )
     enum_table: str | None = field(
@@ -109,7 +109,7 @@ class DiagnosticUdsSeverityEnumValueVariationPoint:
         metadata={
             "name": "ENUM-TABLE",
             "type": "Attribute",
-            "pattern": r"/?[a-zA-Z][a-zA-Z0-9_]{0,127}(/[a-zA-Z][a-zA-Z0-9_]{0,127})*",
+            "pattern": r"^(?:/?[a-zA-Z][a-zA-Z0-9_]{0,127}(/[a-zA-Z][a-zA-Z0-9_]{0,127})*)$",
         },
     )
     content: list[object] = field(

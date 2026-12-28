@@ -97,7 +97,7 @@ class DataSetType(AnnotableType):
             "name": "DataProvider",
             "type": "Element",
             "namespace": "",
-            "pattern": r".+\.base\.DataProvider=.+:DATA_PROVIDERS\(.+\).+",
+            "pattern": r"^(?:.+\.base\.DataProvider=.+:DATA_PROVIDERS\(.+\).+)$",
         },
     )
     choice: tuple[AttsType | GroupTypeAbstract | SeriesType | ObsType, ...] = (
@@ -152,7 +152,7 @@ class DataSetType(AnnotableType):
             "name": "setID",
             "type": "Attribute",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/data/structurespecific",
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         },
     )
     action: ActionType | None = field(

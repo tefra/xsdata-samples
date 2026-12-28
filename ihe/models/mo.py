@@ -42,6 +42,6 @@ class Mo(Qty):
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

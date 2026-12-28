@@ -64,7 +64,7 @@ class ValidatingCarrierInfoType:
             metadata={
                 "name": "Code",
                 "type": "Attribute",
-                "pattern": r"[A-Z][0-9A-Z]|[0-9A-Z][A-Z][0-9A-Z]?|[A-Za-z]{0}",
+                "pattern": r"^(?:[A-Z][0-9A-Z]|[0-9A-Z][A-Z][0-9A-Z]?|[A-Za-z]{0})$",
             },
         )
 
@@ -74,7 +74,7 @@ class ValidatingCarrierInfoType:
                 metadata={
                     "name": "Code",
                     "type": "Attribute",
-                    "pattern": r"[a-zA-Z]{2}",
+                    "pattern": r"^(?:[a-zA-Z]{2})$",
                 }
             )
 
@@ -93,7 +93,7 @@ class ValidatingCarrierInfoType:
             metadata={
                 "name": "Code",
                 "type": "Attribute",
-                "pattern": r"[0-9A-Z]{2,3}",
+                "pattern": r"^(?:[0-9A-Z]{2,3})$",
             },
         )
 
@@ -103,6 +103,6 @@ class ValidatingCarrierInfoType:
                 metadata={
                     "name": "Code",
                     "type": "Attribute",
-                    "pattern": r"[a-zA-Z]{2}",
+                    "pattern": r"^(?:[a-zA-Z]{2})$",
                 }
             )

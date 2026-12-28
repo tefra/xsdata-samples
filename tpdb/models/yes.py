@@ -14,13 +14,13 @@ class Yes:
         default=None,
         metadata={
             "type": "Element",
-            "pattern": r"O\(n\^[0-9]+\)",
+            "pattern": r"^(?:O\(n\^[0-9]+\))$",
         },
     )
     upperbound: str | BoundValue | None = field(
         default=None,
         metadata={
             "type": "Element",
-            "pattern": r"O\(n\^[0-9]+\)",
+            "pattern": r"^(?:O\(n\^[0-9]+\))$",
         },
     )

@@ -81,6 +81,6 @@ class CoctMt300000Uv04PrescriberRole:
         metadata={
             "name": "classCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         }
     )

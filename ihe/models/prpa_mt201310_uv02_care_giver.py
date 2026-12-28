@@ -148,6 +148,6 @@ class PrpaMt201310Uv02CareGiver:
         metadata={
             "name": "classCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

@@ -26,7 +26,7 @@ class BillingInformationType:
         metadata={
             "name": "PartitionID",
             "type": "Attribute",
-            "pattern": r"[0-9A-Z]{2,4}",
+            "pattern": r"^(?:[0-9A-Z]{2,4})$",
         },
     )
     user_set_address: str | None = field(
@@ -34,7 +34,7 @@ class BillingInformationType:
         metadata={
             "name": "UserSetAddress",
             "type": "Attribute",
-            "pattern": r"[0-9A-F]{6}",
+            "pattern": r"^(?:[0-9A-F]{6})$",
         },
     )
     aaacity: str | None = field(
@@ -59,7 +59,7 @@ class BillingInformationType:
         metadata={
             "name": "ServiceName",
             "type": "Attribute",
-            "pattern": r"[0-9a-zA-Z,]{1,8}",
+            "pattern": r"^(?:[0-9a-zA-Z,]{1,8})$",
         },
     )
     action_code: str | None = field(

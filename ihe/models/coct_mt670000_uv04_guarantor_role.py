@@ -172,7 +172,7 @@ class CoctMt670000Uv04GuarantorRole:
             "name": "classCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
     negation_ind: str | None = field(
@@ -180,6 +180,6 @@ class CoctMt670000Uv04GuarantorRole:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

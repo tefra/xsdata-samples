@@ -84,6 +84,6 @@ class CoctMt600000Uv06PertinentInformation:
         metadata={
             "name": "typeCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         }
     )

@@ -36,7 +36,7 @@ class MetadataAttributeUsageType(MetadataAttributeUsageBaseType):
             "name": "MetadataAttributeReference",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r"[A-Za-z][A-Za-z0-9_\-]*",
+            "pattern": r"^(?:[A-Za-z][A-Za-z0-9_\-]*)$",
         }
     )
     attribute_relationship: AttributeRelationshipType = field(

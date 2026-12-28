@@ -15,6 +15,6 @@ class OrganizationType:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[A-Z0-9_-]{2,}",
+            "pattern": r"^(?:[A-Z0-9_-]{2,})$",
         },
     )

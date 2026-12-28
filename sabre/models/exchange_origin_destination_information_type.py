@@ -339,7 +339,7 @@ class ExchangeOriginDestinationInformationType(
             metadata={
                 "name": "ExcludedConnectionBegin",
                 "type": "Attribute",
-                "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
+                "pattern": r"^(?:([0-1][0-9]|2[0-3])[0-5][0-9])$",
             },
         )
         excluded_connection_end: str | None = field(
@@ -347,7 +347,7 @@ class ExchangeOriginDestinationInformationType(
             metadata={
                 "name": "ExcludedConnectionEnd",
                 "type": "Attribute",
-                "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
+                "pattern": r"^(?:([0-1][0-9]|2[0-3])[0-5][0-9])$",
             },
         )
         enable_excluded_connection: bool | None = field(

@@ -27,6 +27,6 @@ class CountryNameType:
         metadata={
             "name": "Code",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{2}",
+            "pattern": r"^(?:[a-zA-Z]{2})$",
         },
     )

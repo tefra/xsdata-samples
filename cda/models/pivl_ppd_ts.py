@@ -64,7 +64,7 @@ class PivlPpdTs(SxcmPpdTs):
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
     institution_specified: str = field(
@@ -72,6 +72,6 @@ class PivlPpdTs(SxcmPpdTs):
         metadata={
             "name": "institutionSpecified",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

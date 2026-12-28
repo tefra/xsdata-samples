@@ -183,7 +183,7 @@ class BookFlightSegmentType:
         metadata={
             "name": "RPH",
             "type": "Attribute",
-            "pattern": r"[0-9]{1,8}",
+            "pattern": r"^(?:[0-9]{1,8})$",
         },
     )
     info_source: str | None = field(
@@ -200,7 +200,7 @@ class BookFlightSegmentType:
         metadata={
             "name": "FlightNumber",
             "type": "Attribute",
-            "pattern": r"[0-9]{1,4}[A-Z]?",
+            "pattern": r"^(?:[0-9]{1,4}[A-Z]?)$",
         },
     )
     tour_operator_flight_id: str | None = field(
@@ -217,7 +217,7 @@ class BookFlightSegmentType:
         metadata={
             "name": "ResBookDesigCode",
             "type": "Attribute",
-            "pattern": r"[A-Z\s]{1,2}",
+            "pattern": r"^(?:[A-Z\t\n\r ]{1,2})$",
         },
     )
     action_code: ActionCodeType | None = field(

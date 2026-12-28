@@ -25,6 +25,6 @@ class SenderType(PartyType):
             "name": "Timezone",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message",
-            "pattern": r"Z|(\+|\-)(14:00|((0[0-9]|1[0-3]):[0-5][0-9]))",
+            "pattern": r"^(?:Z|(\+|\-)(14:00|((0[0-9]|1[0-3]):[0-5][0-9])))$",
         },
     )

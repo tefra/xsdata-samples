@@ -33,7 +33,7 @@ class RecordLayoutIteratorPoint:
 
     value: str = field(
         metadata={
-            "pattern": r"-?([0-9]+|MAX-TEXT-SIZE|ARRAY-SIZE)",
+            "pattern": r"^(?:-?([0-9]+|MAX-TEXT-SIZE|ARRAY-SIZE))$",
         }
     )
     s: str | None = field(
@@ -48,6 +48,6 @@ class RecordLayoutIteratorPoint:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )

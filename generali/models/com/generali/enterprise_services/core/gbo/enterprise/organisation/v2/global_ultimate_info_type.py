@@ -46,7 +46,7 @@ class GlobalUltimateInfoType:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
             "length": 10,
-            "pattern": r"G([0-9]{9})",
+            "pattern": r"^(?:G([0-9]{9}))$",
         },
     )
     full_name_gu: str | None = field(
@@ -64,7 +64,7 @@ class GlobalUltimateInfoType:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
             "length": 9,
-            "pattern": r"([0-9]{9})",
+            "pattern": r"^(?:([0-9]{9}))$",
         },
     )
     country_code_gu: str | None = field(
@@ -73,7 +73,7 @@ class GlobalUltimateInfoType:
             "name": "CountryCodeGU",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
-            "pattern": r"[A-Z][A-Z]",
+            "pattern": r"^(?:[A-Z][A-Z])$",
         },
     )
     assigned_turnover_global_group: AmountType | None = field(

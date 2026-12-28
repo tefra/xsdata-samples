@@ -20,7 +20,7 @@ class LicenseRef:
     value: str = field(
         metadata={
             "min_length": 10,
-            "pattern": r"([hH][tT][tT][pP]|[hH][tT][tT][pP][sS]|[fF][tT][pP])://.*",
+            "pattern": r"^(?:([hH][tT][tT][pP]|[hH][tT][tT][pP][sS]|[fF][tT][pP])://.*)$",
         }
     )
     start_date: XmlDate | None = field(

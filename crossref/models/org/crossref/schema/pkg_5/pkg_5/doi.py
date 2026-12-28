@@ -19,6 +19,6 @@ class Doi:
         metadata={
             "min_length": 6,
             "max_length": 2048,
-            "pattern": r"10\.[0-9]{4,9}/.{1,200}",
+            "pattern": r"^(?:10\.[0-9]{4,9}/.{1,200})$",
         }
     )

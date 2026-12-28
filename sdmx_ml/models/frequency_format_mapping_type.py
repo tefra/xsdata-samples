@@ -16,7 +16,7 @@ class FrequencyFormatMappingType(FrequencyFormatMappingBaseType):
             "name": "FrequencyId",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         }
     )
     date_pattern: str = field(

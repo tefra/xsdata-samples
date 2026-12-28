@@ -22,7 +22,7 @@ class BookingClassPrefType:
         metadata={
             "name": "ResBookDesigCode",
             "type": "Attribute",
-            "pattern": r"[A-Z]{1,2}",
+            "pattern": r"^(?:[A-Z]{1,2})$",
         }
     )
     prefer_level: PreferLevelType = field(

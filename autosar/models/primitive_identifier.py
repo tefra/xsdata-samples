@@ -33,7 +33,7 @@ class PrimitiveIdentifier:
     value: str = field(
         metadata={
             "max_length": 128,
-            "pattern": r"[a-zA-Z]([a-zA-Z0-9]|_[a-zA-Z0-9])*_?",
+            "pattern": r"^(?:[a-zA-Z]([a-zA-Z0-9]|_[a-zA-Z0-9])*_?)$",
         }
     )
     s: str | None = field(
@@ -48,6 +48,6 @@ class PrimitiveIdentifier:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )

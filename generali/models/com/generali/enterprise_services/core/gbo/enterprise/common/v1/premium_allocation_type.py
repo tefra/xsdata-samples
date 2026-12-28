@@ -18,7 +18,7 @@ class PremiumAllocationType:
             "name": "CountryCode",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
-            "pattern": r"[A-Z][A-Z]",
+            "pattern": r"^(?:[A-Z][A-Z])$",
         }
     )
     beginning_of_year: AmountType = field(

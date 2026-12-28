@@ -27,7 +27,7 @@ class DateMapType(IdentifiableType):
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
             "min_occurs": 1,
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
             "sequence": 1,
         },
     )
@@ -38,7 +38,7 @@ class DateMapType(IdentifiableType):
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
             "min_occurs": 1,
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
             "sequence": 1,
         },
     )
@@ -83,7 +83,7 @@ class DateMapType(IdentifiableType):
     class FrequencyDimension:
         value: str = field(
             metadata={
-                "pattern": r"[A-Za-z0-9_@$\-]+",
+                "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
             }
         )
 
@@ -91,7 +91,7 @@ class DateMapType(IdentifiableType):
     class MappedFrequencies:
         value: str = field(
             metadata={
-                "pattern": r"[A-Za-z0-9_@$\-]+",
+                "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
             }
         )
 
@@ -99,6 +99,6 @@ class DateMapType(IdentifiableType):
     class TargetFrequencyId:
         value: str = field(
             metadata={
-                "pattern": r"[A-Za-z0-9_@$\-]+",
+                "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
             }
         )

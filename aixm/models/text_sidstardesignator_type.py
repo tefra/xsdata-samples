@@ -16,7 +16,7 @@ class TextSidstardesignatorType:
         metadata={
             "min_length": 1,
             "max_length": 7,
-            "pattern": r"([A-Z]|[0-9])+([ \+\-/]*([A-Z]|[0-9])+)*",
+            "pattern": r"^(?:([A-Z]|[0-9])+([ \+\-/]*([A-Z]|[0-9])+)*)$",
             "nillable": True,
         }
     )
@@ -25,6 +25,6 @@ class TextSidstardesignatorType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
+            "pattern": r"^(?:other:[^\x00-#%-*,-/:;?@\[-\]_{}\x7f-\xa1\xab\xad\xb7\xbb\xbf\u2000-\u2043\u2045-\u2051\u2053-\u206f\u3000-\u3003\u3008-\u3011\u3014-\u301f]{2,})$",
         },
     )

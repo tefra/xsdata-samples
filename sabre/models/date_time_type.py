@@ -25,7 +25,7 @@ class DateTimeType:
         metadata={
             "name": "TimeWindowStart",
             "type": "Attribute",
-            "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
+            "pattern": r"^(?:([0-1][0-9]|2[0-3])[0-5][0-9])$",
         },
     )
     time_window_end: str | None = field(
@@ -33,7 +33,7 @@ class DateTimeType:
         metadata={
             "name": "TimeWindowEnd",
             "type": "Attribute",
-            "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
+            "pattern": r"^(?:([0-1][0-9]|2[0-3])[0-5][0-9])$",
         },
     )
     time_tolerance: int | None = field(

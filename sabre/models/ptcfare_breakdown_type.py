@@ -96,7 +96,7 @@ class PtcfareBreakdownType:
         metadata={
             "name": "PricingSource",
             "type": "Attribute",
-            "pattern": r"[0-9A-Z_]{1,13}",
+            "pattern": r"^(?:[0-9A-Z_]{1,13})$",
         },
     )
     private_fare_type: str | None = field(
@@ -254,7 +254,7 @@ class PtcfareBreakdownType:
                 metadata={
                     "name": "FareComponentBeginAirport",
                     "type": "Attribute",
-                    "pattern": r"[A-Z]{3}",
+                    "pattern": r"^(?:[A-Z]{3})$",
                 },
             )
             fare_component_end_airport: str | None = field(
@@ -262,7 +262,7 @@ class PtcfareBreakdownType:
                 metadata={
                     "name": "FareComponentEndAirport",
                     "type": "Attribute",
-                    "pattern": r"[A-Z]{3}",
+                    "pattern": r"^(?:[A-Z]{3})$",
                 },
             )
             fare_component_directionality: FareDirectionality | None = field(
@@ -277,7 +277,7 @@ class PtcfareBreakdownType:
                 metadata={
                     "name": "GovCarrier",
                     "type": "Attribute",
-                    "pattern": r"[0-9A-Z]{2,3}",
+                    "pattern": r"^(?:[0-9A-Z]{2,3})$",
                 },
             )
 

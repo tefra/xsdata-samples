@@ -584,7 +584,7 @@ class TInfRespTec:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "max_length": 14,
             "white_space": "preserve",
-            "pattern": r"[0-9]{0}|[0-9A-Z]{12}[0-9]{2}",
+            "pattern": r"^(?:[0-9]{0}|[0-9A-Z]{12}[0-9]{2})$",
         }
     )
     x_contato: str = field(
@@ -595,7 +595,7 @@ class TInfRespTec:
             "min_length": 2,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     email: str = field(
@@ -605,7 +605,7 @@ class TInfRespTec:
             "min_length": 6,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     fone: str = field(
@@ -613,7 +613,7 @@ class TInfRespTec:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{6,14}",
+            "pattern": r"^(?:[0-9]{6,14})$",
         }
     )
     id_csrt: str | None = field(
@@ -623,7 +623,7 @@ class TInfRespTec:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{2}",
+            "pattern": r"^(?:[0-9]{2})$",
         },
     )
     hash_csrt: bytes | None = field(
@@ -928,14 +928,14 @@ class TConsReciNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "max_length": 15,
             "white_space": "preserve",
-            "pattern": r"[0-9]{15}",
+            "pattern": r"^(?:[0-9]{15})$",
         }
     )
     versao: str = field(
         metadata={
             "type": "Attribute",
             "white_space": "preserve",
-            "pattern": r"[1-9]{1}\.[0-9]{2}",
+            "pattern": r"^(?:[1-9]{1}\.[0-9]{2})$",
         }
     )
 
@@ -967,7 +967,7 @@ class TEnderEmi:
             "min_length": 2,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     nro: str = field(
@@ -977,7 +977,7 @@ class TEnderEmi:
             "min_length": 1,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     x_cpl: str | None = field(
@@ -989,7 +989,7 @@ class TEnderEmi:
             "min_length": 1,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         },
     )
     x_bairro: str = field(
@@ -1000,7 +1000,7 @@ class TEnderEmi:
             "min_length": 2,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     c_mun: str = field(
@@ -1009,7 +1009,7 @@ class TEnderEmi:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{7}",
+            "pattern": r"^(?:[0-9]{7})$",
         }
     )
     x_mun: str = field(
@@ -1020,7 +1020,7 @@ class TEnderEmi:
             "min_length": 2,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     uf: TUfEmi = field(
@@ -1036,7 +1036,7 @@ class TEnderEmi:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{8}",
+            "pattern": r"^(?:[0-9]{8})$",
         }
     )
     c_pais: TEnderEmicPais | None = field(
@@ -1061,7 +1061,7 @@ class TEnderEmi:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{6,14}",
+            "pattern": r"^(?:[0-9]{6,14})$",
         },
     )
 
@@ -1096,7 +1096,7 @@ class TEndereco:
             "min_length": 2,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     nro: str = field(
@@ -1106,7 +1106,7 @@ class TEndereco:
             "min_length": 1,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     x_cpl: str | None = field(
@@ -1118,7 +1118,7 @@ class TEndereco:
             "min_length": 1,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         },
     )
     x_bairro: str = field(
@@ -1129,7 +1129,7 @@ class TEndereco:
             "min_length": 2,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     c_mun: str = field(
@@ -1138,7 +1138,7 @@ class TEndereco:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{7}",
+            "pattern": r"^(?:[0-9]{7})$",
         }
     )
     x_mun: str = field(
@@ -1149,7 +1149,7 @@ class TEndereco:
             "min_length": 2,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     uf: TUf = field(
@@ -1166,7 +1166,7 @@ class TEndereco:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{8}",
+            "pattern": r"^(?:[0-9]{8})$",
         },
     )
     c_pais: str | None = field(
@@ -1176,7 +1176,7 @@ class TEndereco:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{1,4}",
+            "pattern": r"^(?:[0-9]{1,4})$",
         },
     )
     x_pais: str | None = field(
@@ -1188,7 +1188,7 @@ class TEndereco:
             "min_length": 2,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         },
     )
     fone: str | None = field(
@@ -1197,7 +1197,7 @@ class TEndereco:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{6,14}",
+            "pattern": r"^(?:[0-9]{6,14})$",
         },
     )
 
@@ -1226,7 +1226,7 @@ class TIpi:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "max_length": 14,
             "white_space": "preserve",
-            "pattern": r"[0-9A-Z]{12}[0-9]{2}",
+            "pattern": r"^(?:[0-9A-Z]{12}[0-9]{2})$",
         },
     )
     c_selo: str | None = field(
@@ -1238,7 +1238,7 @@ class TIpi:
             "min_length": 1,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         },
     )
     q_selo: str | None = field(
@@ -1248,7 +1248,7 @@ class TIpi:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{1,12}",
+            "pattern": r"^(?:[0-9]{1,12})$",
         },
     )
     c_enq: str = field(
@@ -1259,7 +1259,7 @@ class TIpi:
             "min_length": 1,
             "max_length": 3,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     ipitrib: TIpi.IPITrib | None = field(
@@ -1308,7 +1308,7 @@ class TIpi:
                 "type": "Element",
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                 "white_space": "preserve",
-                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
             },
         )
         p_ipi: str | None = field(
@@ -1318,7 +1318,7 @@ class TIpi:
                 "type": "Element",
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                 "white_space": "preserve",
-                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
             },
         )
         q_unid: str | None = field(
@@ -1328,7 +1328,7 @@ class TIpi:
                 "type": "Element",
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                 "white_space": "preserve",
-                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{1,4})?",
+                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{1,4})?)$",
             },
         )
         v_unid: str | None = field(
@@ -1338,7 +1338,7 @@ class TIpi:
                 "type": "Element",
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                 "white_space": "preserve",
-                "pattern": r"0|0\.[0-9]{4}|[1-9]{1}[0-9]{0,10}(\.[0-9]{4})?",
+                "pattern": r"^(?:0|0\.[0-9]{4}|[1-9]{1}[0-9]{0,10}(\.[0-9]{4})?)$",
             },
         )
         v_ipi: str = field(
@@ -1347,7 +1347,7 @@ class TIpi:
                 "type": "Element",
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                 "white_space": "preserve",
-                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
             }
         )
 
@@ -1407,7 +1407,7 @@ class TLocal:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "max_length": 14,
             "white_space": "preserve",
-            "pattern": r"[0-9]{0}|[0-9A-Z]{12}[0-9]{2}",
+            "pattern": r"^(?:[0-9]{0}|[0-9A-Z]{12}[0-9]{2})$",
         },
     )
     cpf: str | None = field(
@@ -1418,7 +1418,7 @@ class TLocal:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "max_length": 11,
             "white_space": "preserve",
-            "pattern": r"[0-9]{11}",
+            "pattern": r"^(?:[0-9]{11})$",
         },
     )
     x_nome: str | None = field(
@@ -1430,7 +1430,7 @@ class TLocal:
             "min_length": 2,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         },
     )
     x_lgr: str = field(
@@ -1441,7 +1441,7 @@ class TLocal:
             "min_length": 2,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     nro: str = field(
@@ -1451,7 +1451,7 @@ class TLocal:
             "min_length": 1,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     x_cpl: str | None = field(
@@ -1463,7 +1463,7 @@ class TLocal:
             "min_length": 1,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         },
     )
     x_bairro: str = field(
@@ -1474,7 +1474,7 @@ class TLocal:
             "min_length": 2,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     c_mun: str = field(
@@ -1483,7 +1483,7 @@ class TLocal:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{7}",
+            "pattern": r"^(?:[0-9]{7})$",
         }
     )
     x_mun: str = field(
@@ -1494,7 +1494,7 @@ class TLocal:
             "min_length": 2,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     uf: TUf = field(
@@ -1511,7 +1511,7 @@ class TLocal:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{8}",
+            "pattern": r"^(?:[0-9]{8})$",
         },
     )
     c_pais: str | None = field(
@@ -1521,7 +1521,7 @@ class TLocal:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{1,4}",
+            "pattern": r"^(?:[0-9]{1,4})$",
         },
     )
     x_pais: str | None = field(
@@ -1533,7 +1533,7 @@ class TLocal:
             "min_length": 2,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         },
     )
     fone: str | None = field(
@@ -1542,7 +1542,7 @@ class TLocal:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{6,14}",
+            "pattern": r"^(?:[0-9]{6,14})$",
         },
     )
     email: str | None = field(
@@ -1553,7 +1553,7 @@ class TLocal:
             "min_length": 1,
             "max_length": 60,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         },
     )
     ie: str | None = field(
@@ -1564,7 +1564,7 @@ class TLocal:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "max_length": 14,
             "white_space": "preserve",
-            "pattern": r"[0-9]{2,14}|ISENTO",
+            "pattern": r"^(?:[0-9]{2,14}|ISENTO)$",
         },
     )
 
@@ -1608,7 +1608,7 @@ class TRetConsReciNFe:
             "min_length": 1,
             "max_length": 20,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     n_rec: str = field(
@@ -1618,7 +1618,7 @@ class TRetConsReciNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "max_length": 15,
             "white_space": "preserve",
-            "pattern": r"[0-9]{15}",
+            "pattern": r"^(?:[0-9]{15})$",
         }
     )
     c_stat: str = field(
@@ -1628,7 +1628,7 @@ class TRetConsReciNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "max_length": 4,
             "white_space": "preserve",
-            "pattern": r"[0-9]{3,4}",
+            "pattern": r"^(?:[0-9]{3,4})$",
         }
     )
     x_motivo: str = field(
@@ -1639,7 +1639,7 @@ class TRetConsReciNFe:
             "min_length": 1,
             "max_length": 255,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     c_uf: TCodUfIBGE = field(
@@ -1655,7 +1655,7 @@ class TRetConsReciNFe:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00))",
+            "pattern": r"^(?:(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00)))$",
         }
     )
     c_msg: str | None = field(
@@ -1665,7 +1665,7 @@ class TRetConsReciNFe:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{1,4}",
+            "pattern": r"^(?:[0-9]{1,4})$",
         },
     )
     x_msg: str | None = field(
@@ -1677,7 +1677,7 @@ class TRetConsReciNFe:
             "min_length": 1,
             "max_length": 200,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         },
     )
     prot_nfe: list[TProtNFe] = field(
@@ -1693,7 +1693,7 @@ class TRetConsReciNFe:
         metadata={
             "type": "Attribute",
             "white_space": "preserve",
-            "pattern": r"[1-9]{1}\.[0-9]{2}",
+            "pattern": r"^(?:[1-9]{1}\.[0-9]{2})$",
         }
     )
 
@@ -1732,7 +1732,7 @@ class TRetEnviNFe:
             "min_length": 1,
             "max_length": 20,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     c_stat: str = field(
@@ -1742,7 +1742,7 @@ class TRetEnviNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "max_length": 4,
             "white_space": "preserve",
-            "pattern": r"[0-9]{3,4}",
+            "pattern": r"^(?:[0-9]{3,4})$",
         }
     )
     x_motivo: str = field(
@@ -1753,7 +1753,7 @@ class TRetEnviNFe:
             "min_length": 1,
             "max_length": 255,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         }
     )
     c_uf: TCodUfIBGE = field(
@@ -1769,7 +1769,7 @@ class TRetEnviNFe:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00))",
+            "pattern": r"^(?:(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00)))$",
         }
     )
     inf_rec: TRetEnviNFe.InfRec | None = field(
@@ -1792,7 +1792,7 @@ class TRetEnviNFe:
         metadata={
             "type": "Attribute",
             "white_space": "preserve",
-            "pattern": r"[1-9]{1}\.[0-9]{2}",
+            "pattern": r"^(?:[1-9]{1}\.[0-9]{2})$",
         }
     )
 
@@ -1811,7 +1811,7 @@ class TRetEnviNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                 "max_length": 15,
                 "white_space": "preserve",
-                "pattern": r"[0-9]{15}",
+                "pattern": r"^(?:[0-9]{15})$",
             }
         )
         t_med: str = field(
@@ -1820,7 +1820,7 @@ class TRetEnviNFe:
                 "type": "Element",
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                 "white_space": "preserve",
-                "pattern": r"[0-9]{1,4}",
+                "pattern": r"^(?:[0-9]{1,4})$",
             }
         )
 
@@ -1840,7 +1840,7 @@ class TVeiculo:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[A-Z]{2,3}[0-9]{4}|[A-Z]{3,4}[0-9]{3}|[A-Z0-9]{7}",
+            "pattern": r"^(?:[A-Z]{2,3}[0-9]{4}|[A-Z]{3,4}[0-9]{3}|[A-Z0-9]{7})$",
         }
     )
     uf: TUf | None = field(
@@ -1860,7 +1860,7 @@ class TVeiculo:
             "min_length": 1,
             "max_length": 20,
             "white_space": "preserve",
-            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
         },
     )
 
@@ -2102,14 +2102,14 @@ class TNFe:
             metadata={
                 "type": "Attribute",
                 "white_space": "preserve",
-                "pattern": r"[1-9]{1}\.[0-9]{2}",
+                "pattern": r"^(?:[1-9]{1}\.[0-9]{2})$",
             }
         )
         id: str = field(
             metadata={
                 "name": "Id",
                 "type": "Attribute",
-                "pattern": r"NFe[0-9]{6}[0-9A-Z]{12}[0-9]{26}",
+                "pattern": r"^(?:NFe[0-9]{6}[0-9A-Z]{12}[0-9]{26})$",
                 "id": True,
             }
         )
@@ -2213,7 +2213,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"[0-9]{8}",
+                    "pattern": r"^(?:[0-9]{8})$",
                 }
             )
             nat_op: str = field(
@@ -2224,7 +2224,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 60,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 }
             )
             mod: TMod = field(
@@ -2238,7 +2238,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"0|[1-9]{1}[0-9]{0,2}",
+                    "pattern": r"^(?:0|[1-9]{1}[0-9]{0,2})$",
                 }
             )
             n_nf: str = field(
@@ -2247,7 +2247,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"[1-9]{1}[0-9]{0,8}",
+                    "pattern": r"^(?:[1-9]{1}[0-9]{0,8})$",
                 }
             )
             dh_emi: str = field(
@@ -2256,7 +2256,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00))",
+                    "pattern": r"^(?:(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00)))$",
                 }
             )
             dh_sai_ent: str | None = field(
@@ -2266,7 +2266,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00))",
+                    "pattern": r"^(?:(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00)))$",
                 },
             )
             d_prev_entrega: str | None = field(
@@ -2276,7 +2276,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))",
+                    "pattern": r"^(?:(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30))))))$",
                 },
             )
             tp_nf: IdetpNF = field(
@@ -2301,7 +2301,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"[0-9]{7}",
+                    "pattern": r"^(?:[0-9]{7})$",
                 }
             )
             c_mun_fgibs: str | None = field(
@@ -2311,7 +2311,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"[0-9]{7}",
+                    "pattern": r"^(?:[0-9]{7})$",
                 },
             )
             tp_imp: IdetpImp = field(
@@ -2336,7 +2336,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"[0-9]{1}",
+                    "pattern": r"^(?:[0-9]{1})$",
                 }
             )
             tp_amb: TAmb = field(
@@ -2401,7 +2401,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"[0-9]{6}",
+                    "pattern": r"^(?:[0-9]{6})$",
                 },
             )
             proc_emi: TProcEmi = field(
@@ -2419,7 +2419,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 20,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 }
             )
             dh_cont: str | None = field(
@@ -2429,7 +2429,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00))",
+                    "pattern": r"^(?:(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00)))$",
                 },
             )
             x_just: str | None = field(
@@ -2441,7 +2441,7 @@ class TNFe:
                     "min_length": 15,
                     "max_length": 256,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
             nfref: list[TNFe.InfNFe.Ide.NFref] = field(
@@ -2499,7 +2499,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "max_length": 44,
                         "white_space": "preserve",
-                        "pattern": r"[0-9]{6}[0-9A-Z]{12}[0-9]{26}",
+                        "pattern": r"^(?:[0-9]{6}[0-9A-Z]{12}[0-9]{26})$",
                     },
                 )
                 ref_nfe_sig: str | None = field(
@@ -2510,7 +2510,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "max_length": 44,
                         "white_space": "preserve",
-                        "pattern": r"[0-9]{6}[0-9A-Z]{12}[0-9]{26}",
+                        "pattern": r"^(?:[0-9]{6}[0-9A-Z]{12}[0-9]{26})$",
                     },
                 )
                 ref_nf: TNFe.InfNFe.Ide.NFref.RefNF | None = field(
@@ -2537,7 +2537,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "max_length": 44,
                         "white_space": "preserve",
-                        "pattern": r"[0-9]{6}[0-9A-Z]{12}[0-9]{26}",
+                        "pattern": r"^(?:[0-9]{6}[0-9A-Z]{12}[0-9]{26})$",
                     },
                 )
                 ref_ecf: TNFe.InfNFe.Ide.NFref.RefECF | None = field(
@@ -2578,7 +2578,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{2}[0]{1}[1-9]{1}|[0-9]{2}[1]{1}[0-2]{1}",
+                            "pattern": r"^(?:[0-9]{2}[0]{1}[1-9]{1}|[0-9]{2}[1]{1}[0-2]{1})$",
                         }
                     )
                     cnpj: str = field(
@@ -2588,7 +2588,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "max_length": 14,
                             "white_space": "preserve",
-                            "pattern": r"[0-9A-Z]{12}[0-9]{2}",
+                            "pattern": r"^(?:[0-9A-Z]{12}[0-9]{2})$",
                         }
                     )
                     mod: RefNFmod = field(
@@ -2603,7 +2603,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|[1-9]{1}[0-9]{0,2}",
+                            "pattern": r"^(?:0|[1-9]{1}[0-9]{0,2})$",
                         }
                     )
                     n_nf: str = field(
@@ -2612,7 +2612,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[1-9]{1}[0-9]{0,8}",
+                            "pattern": r"^(?:[1-9]{1}[0-9]{0,8})$",
                         }
                     )
 
@@ -2648,7 +2648,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{2}[0]{1}[1-9]{1}|[0-9]{2}[1]{1}[0-2]{1}",
+                            "pattern": r"^(?:[0-9]{2}[0]{1}[1-9]{1}|[0-9]{2}[1]{1}[0-2]{1})$",
                         }
                     )
                     cnpj: str | None = field(
@@ -2659,7 +2659,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "max_length": 14,
                             "white_space": "preserve",
-                            "pattern": r"[0-9A-Z]{12}[0-9]{2}",
+                            "pattern": r"^(?:[0-9A-Z]{12}[0-9]{2})$",
                         },
                     )
                     cpf: str | None = field(
@@ -2670,7 +2670,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "max_length": 11,
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{11}",
+                            "pattern": r"^(?:[0-9]{11})$",
                         },
                     )
                     ie: str = field(
@@ -2680,7 +2680,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "max_length": 14,
                             "white_space": "preserve",
-                            "pattern": r"ISENTO|[0-9]{2,14}",
+                            "pattern": r"^(?:ISENTO|[0-9]{2,14})$",
                         }
                     )
                     mod: RefNFPmod = field(
@@ -2695,7 +2695,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|[1-9]{1}[0-9]{0,2}",
+                            "pattern": r"^(?:0|[1-9]{1}[0-9]{0,2})$",
                         }
                     )
                     n_nf: str = field(
@@ -2704,7 +2704,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[1-9]{1}[0-9]{0,8}",
+                            "pattern": r"^(?:[1-9]{1}[0-9]{0,8})$",
                         }
                     )
 
@@ -2737,7 +2737,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{1,3}",
+                            "pattern": r"^(?:[0-9]{1,3})$",
                         }
                     )
                     n_coo: str = field(
@@ -2746,7 +2746,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{1,6}",
+                            "pattern": r"^(?:[0-9]{1,6})$",
                         }
                     )
 
@@ -2767,7 +2767,7 @@ class TNFe:
                         "max_occurs": 99,
                         "max_length": 44,
                         "white_space": "preserve",
-                        "pattern": r"[0-9]{6}[0-9A-Z]{12}[0-9]{26}",
+                        "pattern": r"^(?:[0-9]{6}[0-9A-Z]{12}[0-9]{26})$",
                     },
                 )
 
@@ -2810,7 +2810,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "max_length": 14,
                     "white_space": "preserve",
-                    "pattern": r"[0-9A-Z]{12}[0-9]{2}",
+                    "pattern": r"^(?:[0-9A-Z]{12}[0-9]{2})$",
                 },
             )
             cpf: str | None = field(
@@ -2821,7 +2821,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "max_length": 11,
                     "white_space": "preserve",
-                    "pattern": r"[0-9]{11}",
+                    "pattern": r"^(?:[0-9]{11})$",
                 },
             )
             x_nome: str = field(
@@ -2832,7 +2832,7 @@ class TNFe:
                     "min_length": 2,
                     "max_length": 60,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 }
             )
             x_fant: str | None = field(
@@ -2844,7 +2844,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 60,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
             ender_emit: TEnderEmi = field(
@@ -2862,7 +2862,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "max_length": 14,
                     "white_space": "preserve",
-                    "pattern": r"[0-9]{2,14}|ISENTO",
+                    "pattern": r"^(?:[0-9]{2,14}|ISENTO)$",
                 },
             )
             iest: str | None = field(
@@ -2873,7 +2873,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "max_length": 14,
                     "white_space": "preserve",
-                    "pattern": r"[0-9]{2,14}",
+                    "pattern": r"^(?:[0-9]{2,14})$",
                 },
             )
             im: str | None = field(
@@ -2885,7 +2885,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 15,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
             cnae: str | None = field(
@@ -2895,7 +2895,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"[0-9]{7}",
+                    "pattern": r"^(?:[0-9]{7})$",
                 },
             )
             crt: EmitCRT = field(
@@ -2922,7 +2922,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"[0-9]{8,9}",
+                    "pattern": r"^(?:[0-9]{8,9})$",
                 },
             )
 
@@ -2949,7 +2949,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "max_length": 14,
                     "white_space": "preserve",
-                    "pattern": r"[0-9A-Z]{12}[0-9]{2}",
+                    "pattern": r"^(?:[0-9A-Z]{12}[0-9]{2})$",
                 }
             )
             x_orgao: str = field(
@@ -2960,7 +2960,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 60,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 }
             )
             matr: str = field(
@@ -2970,7 +2970,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 60,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 }
             )
             x_agente: str = field(
@@ -2981,7 +2981,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 60,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 }
             )
             fone: str | None = field(
@@ -2990,7 +2990,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"[0-9]{6,14}",
+                    "pattern": r"^(?:[0-9]{6,14})$",
                 },
             )
             uf: TUfEmi = field(
@@ -3009,7 +3009,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 60,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
             d_emi: str | None = field(
@@ -3019,7 +3019,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))",
+                    "pattern": r"^(?:(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30))))))$",
                 },
             )
             v_dar: str | None = field(
@@ -3029,7 +3029,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                    "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                 },
             )
             rep_emi: str = field(
@@ -3040,7 +3040,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 60,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 }
             )
             d_pag: str | None = field(
@@ -3050,7 +3050,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))",
+                    "pattern": r"^(?:(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30))))))$",
                 },
             )
 
@@ -3086,7 +3086,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "max_length": 14,
                     "white_space": "preserve",
-                    "pattern": r"[0-9A-Z]{12}[0-9]{2}",
+                    "pattern": r"^(?:[0-9A-Z]{12}[0-9]{2})$",
                 },
             )
             cpf: str | None = field(
@@ -3097,7 +3097,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "max_length": 11,
                     "white_space": "preserve",
-                    "pattern": r"[0-9]{11}",
+                    "pattern": r"^(?:[0-9]{11})$",
                 },
             )
             id_estrangeiro: str | None = field(
@@ -3107,7 +3107,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"([!-ÿ]{0}|[!-ÿ]{5,20})?",
+                    "pattern": r"^(?:([!-ÿ]{0}|[!-ÿ]{5,20})?)$",
                 },
             )
             x_nome: str | None = field(
@@ -3119,7 +3119,7 @@ class TNFe:
                     "min_length": 2,
                     "max_length": 60,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
             ender_dest: TEndereco | None = field(
@@ -3146,7 +3146,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "max_length": 14,
                     "white_space": "preserve",
-                    "pattern": r"[0-9]{2,14}",
+                    "pattern": r"^(?:[0-9]{2,14})$",
                 },
             )
             isuf: str | None = field(
@@ -3156,7 +3156,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"[0-9]{8,9}",
+                    "pattern": r"^(?:[0-9]{8,9})$",
                 },
             )
             im: str | None = field(
@@ -3168,7 +3168,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 15,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
             email: str | None = field(
@@ -3179,7 +3179,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 60,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
 
@@ -3198,7 +3198,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "max_length": 14,
                     "white_space": "preserve",
-                    "pattern": r"[0-9A-Z]{12}[0-9]{2}",
+                    "pattern": r"^(?:[0-9A-Z]{12}[0-9]{2})$",
                 },
             )
             cpf: str | None = field(
@@ -3209,7 +3209,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "max_length": 11,
                     "white_space": "preserve",
-                    "pattern": r"[0-9]{11}",
+                    "pattern": r"^(?:[0-9]{11})$",
                 },
             )
 
@@ -3261,7 +3261,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 500,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
             obs_item: TNFe.InfNFe.Det.ObsItem | None = field(
@@ -3279,7 +3279,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                    "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                 },
             )
             dfe_referenciado: TNFe.InfNFe.Det.DFeReferenciado | None = field(
@@ -3295,7 +3295,7 @@ class TNFe:
                     "name": "nItem",
                     "type": "Attribute",
                     "white_space": "preserve",
-                    "pattern": r"[1-9]{1}[0-9]{0,1}|[1-8]{1}[0-9]{2}|[9]{1}[0-8]{1}[0-9]{1}|[9]{1}[9]{1}[0]{1}",
+                    "pattern": r"^(?:[1-9]{1}[0-9]{0,1}|[1-8]{1}[0-9]{2}|[9]{1}[0-8]{1}[0-9]{1}|[9]{1}[9]{1}[0]{1})$",
                 }
             )
 
@@ -3408,7 +3408,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 60,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     }
                 )
                 c_ean: str = field(
@@ -3417,7 +3417,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"SEM GTIN|[0-9]{0}|[0-9]{8}|[0-9]{12,14}",
+                        "pattern": r"^(?:SEM GTIN|[0-9]{0}|[0-9]{8}|[0-9]{12,14})$",
                     }
                 )
                 c_barra: str | None = field(
@@ -3429,7 +3429,7 @@ class TNFe:
                         "min_length": 3,
                         "max_length": 30,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     },
                 )
                 x_prod: str = field(
@@ -3440,7 +3440,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 120,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     }
                 )
                 ncm: str = field(
@@ -3449,7 +3449,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"[0-9]{2}|[0-9]{8}",
+                        "pattern": r"^(?:[0-9]{2}|[0-9]{8})$",
                     }
                 )
                 nve: list[str] = field(
@@ -3460,7 +3460,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "max_occurs": 8,
                         "white_space": "preserve",
-                        "pattern": r"[A-Z]{2}[0-9]{4}",
+                        "pattern": r"^(?:[A-Z]{2}[0-9]{4})$",
                     },
                 )
                 cest: str | None = field(
@@ -3470,7 +3470,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"[0-9]{7}",
+                        "pattern": r"^(?:[0-9]{7})$",
                     },
                 )
                 ind_escala: ProdindEscala | None = field(
@@ -3489,7 +3489,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "max_length": 14,
                         "white_space": "preserve",
-                        "pattern": r"[0-9A-Z]{12}[0-9]{2}",
+                        "pattern": r"^(?:[0-9A-Z]{12}[0-9]{2})$",
                     },
                 )
                 c_benef: str | None = field(
@@ -3499,7 +3499,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"([!-ÿ]{8}|[!-ÿ]{10}|SEM CBENEF)?",
+                        "pattern": r"^(?:([!-ÿ]{8}|[!-ÿ]{10}|SEM CBENEF)?)$",
                     },
                 )
                 g_cred: list[TNFe.InfNFe.Det.Prod.GCred] = field(
@@ -3526,7 +3526,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"[0-9]{2,3}",
+                        "pattern": r"^(?:[0-9]{2,3})$",
                     },
                 )
                 cfop: str = field(
@@ -3535,7 +3535,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"[1,2,3,5,6,7]{1}[0-9]{3}",
+                        "pattern": r"^(?:[1,2,3,5,6,7]{1}[0-9]{3})$",
                     }
                 )
                 u_com: str = field(
@@ -3546,7 +3546,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 6,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     }
                 )
                 q_com: str = field(
@@ -3555,7 +3555,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?",
+                        "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?)$",
                     }
                 )
                 v_un_com: str = field(
@@ -3564,7 +3564,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?",
+                        "pattern": r"^(?:0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?)$",
                     }
                 )
                 v_prod: str = field(
@@ -3573,7 +3573,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_un_com_liq: str | None = field(
@@ -3583,7 +3583,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?",
+                        "pattern": r"^(?:0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?)$",
                     },
                 )
                 v_prod_liq: str | None = field(
@@ -3593,7 +3593,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 c_eantrib: str = field(
@@ -3602,7 +3602,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"SEM GTIN|[0-9]{0}|[0-9]{8}|[0-9]{12,14}",
+                        "pattern": r"^(?:SEM GTIN|[0-9]{0}|[0-9]{8}|[0-9]{12,14})$",
                     }
                 )
                 c_barra_trib: str | None = field(
@@ -3614,7 +3614,7 @@ class TNFe:
                         "min_length": 3,
                         "max_length": 30,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     },
                 )
                 u_trib: str = field(
@@ -3625,7 +3625,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 6,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     }
                 )
                 q_trib: str = field(
@@ -3634,7 +3634,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?",
+                        "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?)$",
                     }
                 )
                 v_un_trib: str = field(
@@ -3643,7 +3643,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?",
+                        "pattern": r"^(?:0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?)$",
                     }
                 )
                 v_frete: str | None = field(
@@ -3653,7 +3653,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_seg: str | None = field(
@@ -3663,7 +3663,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_desc: str | None = field(
@@ -3673,7 +3673,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_outro: str | None = field(
@@ -3683,7 +3683,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 ind_tot: ProdindTot = field(
@@ -3739,7 +3739,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 15,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     },
                 )
                 n_item_ped: str | None = field(
@@ -3749,7 +3749,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"[0-9]{1,6}",
+                        "pattern": r"^(?:[0-9]{1,6})$",
                     },
                 )
                 n_fci: str | None = field(
@@ -3759,7 +3759,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"[A-F0-9]{8}-[A-F0-9]{4}-[A-F0-9]{4}-[A-F0-9]{4}-[A-F0-9]{12}",
+                        "pattern": r"^(?:[A-F0-9]{8}-[A-F0-9]{4}-[A-F0-9]{4}-[A-F0-9]{4}-[A-F0-9]{12})$",
                     },
                 )
                 rastro: list[TNFe.InfNFe.Det.Prod.Rastro] = field(
@@ -3824,7 +3824,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "max_length": 20,
                         "white_space": "preserve",
-                        "pattern": r"[0-9]{20}",
+                        "pattern": r"^(?:[0-9]{20})$",
                     },
                 )
 
@@ -3844,7 +3844,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{8}|[!-ÿ]{10}",
+                            "pattern": r"^(?:[!-ÿ]{8}|[!-ÿ]{10})$",
                         }
                     )
                     p_cred_presumido: str = field(
@@ -3853,7 +3853,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                         }
                     )
                     v_cred_presumido: str = field(
@@ -3862,7 +3862,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         }
                     )
 
@@ -3907,7 +3907,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 15,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     d_di: str = field(
@@ -3916,7 +3916,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))",
+                            "pattern": r"^(?:(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30))))))$",
                         }
                     )
                     x_loc_desemb: str = field(
@@ -3927,7 +3927,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 60,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     ufdesemb: TUfEmi = field(
@@ -3943,7 +3943,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))",
+                            "pattern": r"^(?:(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30))))))$",
                         }
                     )
                     tp_via_transp: DItpViaTransp = field(
@@ -3961,7 +3961,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         },
                     )
                     tp_intermedio: DItpIntermedio = field(
@@ -3980,7 +3980,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "max_length": 14,
                             "white_space": "preserve",
-                            "pattern": r"[0-9A-Z]{12}[0-9]{2}",
+                            "pattern": r"^(?:[0-9A-Z]{12}[0-9]{2})$",
                         },
                     )
                     cpf: str | None = field(
@@ -3991,7 +3991,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "max_length": 11,
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{11}",
+                            "pattern": r"^(?:[0-9]{11})$",
                         },
                     )
                     ufterceiro: TUfEmi | None = field(
@@ -4010,7 +4010,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 60,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     adi: list[TNFe.InfNFe.Det.Prod.DI.Adi] = field(
@@ -4043,7 +4043,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"[1-9]{1}[0-9]{0,2}",
+                                "pattern": r"^(?:[1-9]{1}[0-9]{0,2})$",
                             },
                         )
                         n_seq_adic: str = field(
@@ -4052,7 +4052,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"[1-9]{1}[0-9]{0,4}",
+                                "pattern": r"^(?:[1-9]{1}[0-9]{0,4})$",
                             }
                         )
                         c_fabricante: str = field(
@@ -4063,7 +4063,7 @@ class TNFe:
                                 "min_length": 1,
                                 "max_length": 60,
                                 "white_space": "preserve",
-                                "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                                "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                             }
                         )
                         v_desc_di: str | None = field(
@@ -4073,7 +4073,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         n_draw: str | None = field(
@@ -4085,7 +4085,7 @@ class TNFe:
                                 "min_length": 1,
                                 "max_length": 20,
                                 "white_space": "preserve",
-                                "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                                "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                             },
                         )
 
@@ -4105,7 +4105,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 20,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         },
                     )
                     export_ind: (
@@ -4135,7 +4135,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"[0-9]{0,12}",
+                                "pattern": r"^(?:[0-9]{0,12})$",
                             }
                         )
                         ch_nfe: str = field(
@@ -4145,7 +4145,7 @@ class TNFe:
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "max_length": 44,
                                 "white_space": "preserve",
-                                "pattern": r"[0-9]{6}[0-9A-Z]{12}[0-9]{26}",
+                                "pattern": r"^(?:[0-9]{6}[0-9A-Z]{12}[0-9]{26})$",
                             }
                         )
                         q_export: str = field(
@@ -4154,7 +4154,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?)$",
                             }
                         )
 
@@ -4179,7 +4179,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 20,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     q_lote: str = field(
@@ -4188,7 +4188,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{3}|[1-9]{1}[0-9]{0,7}(\.[0-9]{1,3})?",
+                            "pattern": r"^(?:0|0\.[0-9]{3}|[1-9]{1}[0-9]{0,7}(\.[0-9]{1,3})?)$",
                         }
                     )
                     d_fab: str = field(
@@ -4197,7 +4197,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))",
+                            "pattern": r"^(?:(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30))))))$",
                         }
                     )
                     d_val: str = field(
@@ -4206,7 +4206,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))",
+                            "pattern": r"^(?:(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30))))))$",
                         }
                     )
                     c_agreg: str | None = field(
@@ -4218,7 +4218,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 20,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         },
                     )
 
@@ -4237,7 +4237,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "length": 14,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     c_oper_nff: str = field(
@@ -4246,7 +4246,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{1,5}",
+                            "pattern": r"^(?:[0-9]{1,5})$",
                         }
                     )
 
@@ -4266,7 +4266,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 8,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     q_vol_emb: str = field(
@@ -4275,7 +4275,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{3}|[1-9]{1}[0-9]{0,7}(\.[0-9]{1,3})?",
+                            "pattern": r"^(?:0|0\.[0-9]{3}|[1-9]{1}[0-9]{0,7}(\.[0-9]{1,3})?)$",
                         }
                     )
                     u_emb: str = field(
@@ -4286,7 +4286,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 8,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
 
@@ -4355,7 +4355,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "length": 17,
                             "white_space": "preserve",
-                            "pattern": r"[A-Z0-9]+",
+                            "pattern": r"^(?:[A-Z0-9]+)$",
                         }
                     )
                     c_cor: str = field(
@@ -4366,7 +4366,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 4,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     x_cor: str = field(
@@ -4377,7 +4377,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 40,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     pot: str = field(
@@ -4387,7 +4387,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 4,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     cilin: str = field(
@@ -4397,7 +4397,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 4,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     peso_l: str = field(
@@ -4408,7 +4408,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 9,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     peso_b: str = field(
@@ -4419,7 +4419,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 9,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     n_serie: str = field(
@@ -4430,7 +4430,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 9,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     tp_comb: str = field(
@@ -4441,7 +4441,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 2,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     n_motor: str = field(
@@ -4452,7 +4452,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 21,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     cmt: str = field(
@@ -4463,7 +4463,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 9,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     dist: str = field(
@@ -4473,7 +4473,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 4,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     ano_mod: str = field(
@@ -4482,7 +4482,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{4}",
+                            "pattern": r"^(?:[0-9]{4})$",
                         }
                     )
                     ano_fab: str = field(
@@ -4491,7 +4491,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{4}",
+                            "pattern": r"^(?:[0-9]{4})$",
                         }
                     )
                     tp_pint: str = field(
@@ -4501,7 +4501,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "length": 1,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     tp_veic: str = field(
@@ -4510,7 +4510,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{1,2}",
+                            "pattern": r"^(?:[0-9]{1,2})$",
                         }
                     )
                     esp_veic: str = field(
@@ -4519,7 +4519,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{1}",
+                            "pattern": r"^(?:[0-9]{1})$",
                         }
                     )
                     vin: VeicProdVIN = field(
@@ -4544,7 +4544,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{1,6}",
+                            "pattern": r"^(?:[0-9]{1,6})$",
                         }
                     )
                     c_cor_denatran: str = field(
@@ -4555,7 +4555,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 2,
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{1,2}",
+                            "pattern": r"^(?:[0-9]{1,2})$",
                         }
                     )
                     lota: str = field(
@@ -4565,7 +4565,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 3,
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{1,3}",
+                            "pattern": r"^(?:[0-9]{1,3})$",
                         }
                     )
                     tp_rest: VeicProdtpRest = field(
@@ -4598,7 +4598,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{11}|[0-9]{13}|ISENTO",
+                            "pattern": r"^(?:[0-9]{11}|[0-9]{13}|ISENTO)$",
                         }
                     )
                     x_motivo_isencao: str | None = field(
@@ -4610,7 +4610,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 255,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         },
                     )
                     v_pmc: str = field(
@@ -4619,7 +4619,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         }
                     )
 
@@ -4652,7 +4652,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 15,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     n_cano: str = field(
@@ -4663,7 +4663,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 15,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     descr: str = field(
@@ -4673,7 +4673,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 256,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
 
@@ -4731,7 +4731,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{9}",
+                            "pattern": r"^(?:[0-9]{9})$",
                         }
                     )
                     desc_anp: str = field(
@@ -4742,7 +4742,7 @@ class TNFe:
                             "min_length": 2,
                             "max_length": 95,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     p_glp: str | None = field(
@@ -4752,7 +4752,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?",
+                            "pattern": r"^(?:0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?)$",
                         },
                     )
                     p_gnn: str | None = field(
@@ -4762,7 +4762,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?",
+                            "pattern": r"^(?:0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?)$",
                         },
                     )
                     p_gni: str | None = field(
@@ -4772,7 +4772,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?",
+                            "pattern": r"^(?:0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?)$",
                         },
                     )
                     v_part: str | None = field(
@@ -4782,7 +4782,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         },
                     )
                     codif: str | None = field(
@@ -4792,7 +4792,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{1,21}",
+                            "pattern": r"^(?:[0-9]{1,21})$",
                         },
                     )
                     q_temp: str | None = field(
@@ -4802,7 +4802,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0\.[1-9]{1}[0-9]{3}|0\.[0-9]{3}[1-9]{1}|0\.[0-9]{2}[1-9]{1}[0-9]{1}|0\.[0-9]{1}[1-9]{1}[0-9]{2}|[1-9]{1}[0-9]{0,11}(\.[0-9]{4})?",
+                            "pattern": r"^(?:0\.[1-9]{1}[0-9]{3}|0\.[0-9]{3}[1-9]{1}|0\.[0-9]{2}[1-9]{1}[0-9]{1}|0\.[0-9]{1}[1-9]{1}[0-9]{2}|[1-9]{1}[0-9]{0,11}(\.[0-9]{4})?)$",
                         },
                     )
                     ufcons: TUf = field(
@@ -4836,7 +4836,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0(\.[1-9][0-9]{0,3})|0(\.[0][1-9][0-9]{0,2})|0(\.[0][0][1-9][0-9]{0,1})|0(\.[0][0][0][1-9])|100(\.[0]{1,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{1,4})?",
+                            "pattern": r"^(?:0(\.[1-9][0-9]{0,3})|0(\.[0][1-9][0-9]{0,2})|0(\.[0][0][1-9][0-9]{0,1})|0(\.[0][0][0][1-9])|100(\.[0]{1,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{1,4})?)$",
                         },
                     )
                     orig_comb: list[TNFe.InfNFe.Det.Prod.Comb.OrigComb] = (
@@ -4866,7 +4866,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{1,4})?)$",
                             }
                         )
                         v_aliq_prod: str = field(
@@ -4875,7 +4875,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{4}|[1-9]{1}[0-9]{0,10}(\.[0-9]{4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{4}|[1-9]{1}[0-9]{0,10}(\.[0-9]{4})?)$",
                             }
                         )
                         v_cide: str = field(
@@ -4884,7 +4884,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
 
@@ -4909,7 +4909,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"[0-9]{1,3}",
+                                "pattern": r"^(?:[0-9]{1,3})$",
                             }
                         )
                         n_bomba: str | None = field(
@@ -4919,7 +4919,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"[0-9]{1,3}",
+                                "pattern": r"^(?:[0-9]{1,3})$",
                             },
                         )
                         n_tanque: str = field(
@@ -4928,7 +4928,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"[0-9]{1,3}",
+                                "pattern": r"^(?:[0-9]{1,3})$",
                             }
                         )
                         v_enc_ini: str = field(
@@ -4937,7 +4937,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{3}|[1-9]{1}[0-9]{0,11}(\.[0-9]{3})?",
+                                "pattern": r"^(?:0|0\.[0-9]{3}|[1-9]{1}[0-9]{0,11}(\.[0-9]{3})?)$",
                             }
                         )
                         v_enc_fin: str = field(
@@ -4946,7 +4946,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{3}|[1-9]{1}[0-9]{0,11}(\.[0-9]{3})?",
+                                "pattern": r"^(?:0|0\.[0-9]{3}|[1-9]{1}[0-9]{0,11}(\.[0-9]{3})?)$",
                             }
                         )
 
@@ -4981,7 +4981,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0(\.[1-9][0-9]{0,3})|0(\.[0][1-9][0-9]{0,2})|0(\.[0][0][1-9][0-9]{0,1})|0(\.[0][0][0][1-9])|100(\.[0]{1,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0(\.[1-9][0-9]{0,3})|0(\.[0][1-9][0-9]{0,2})|0(\.[0][0][1-9][0-9]{0,1})|0(\.[0][0][0][1-9])|100(\.[0]{1,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{1,4})?)$",
                             }
                         )
 
@@ -5014,7 +5014,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 icms: TNFe.InfNFe.Det.Imposto.ICMS | None = field(
@@ -5197,7 +5197,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_pis: str = field(
@@ -5206,7 +5206,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_pis: str = field(
@@ -5215,7 +5215,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
 
@@ -5246,7 +5246,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{1,4})?)$",
                             }
                         )
                         v_aliq_prod: str = field(
@@ -5255,7 +5255,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?)$",
                             }
                         )
                         v_pis: str = field(
@@ -5264,7 +5264,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
 
@@ -5318,7 +5318,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_pis: str | None = field(
@@ -5328,7 +5328,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         q_bcprod: str | None = field(
@@ -5338,7 +5338,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{1,4})?)$",
                             },
                         )
                         v_aliq_prod: str | None = field(
@@ -5348,7 +5348,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?)$",
                             },
                         )
                         v_pis: str = field(
@@ -5357,7 +5357,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
 
@@ -5380,7 +5380,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         },
                     )
                     p_pis: str | None = field(
@@ -5390,7 +5390,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                         },
                     )
                     q_bcprod: str | None = field(
@@ -5400,7 +5400,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{4})?",
+                            "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{4})?)$",
                         },
                     )
                     v_aliq_prod: str | None = field(
@@ -5410,7 +5410,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{4}|[1-9]{1}[0-9]{0,10}(\.[0-9]{4})?",
+                            "pattern": r"^(?:0|0\.[0-9]{4}|[1-9]{1}[0-9]{0,10}(\.[0-9]{4})?)$",
                         },
                     )
                     v_pis: str = field(
@@ -5419,7 +5419,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         }
                     )
                     ind_soma_pisst: PISSTindSomaPISST | None = field(
@@ -5568,7 +5568,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_cofins: str = field(
@@ -5577,7 +5577,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_cofins: str = field(
@@ -5586,7 +5586,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
 
@@ -5616,7 +5616,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{1,4})?)$",
                             }
                         )
                         v_aliq_prod: str = field(
@@ -5625,7 +5625,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?)$",
                             }
                         )
                         v_cofins: str = field(
@@ -5634,7 +5634,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
 
@@ -5735,7 +5735,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_cofins: str | None = field(
@@ -5745,7 +5745,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         q_bcprod: str | None = field(
@@ -5755,7 +5755,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{1,4})?)$",
                             },
                         )
                         v_aliq_prod: str | None = field(
@@ -5765,7 +5765,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?)$",
                             },
                         )
                         v_cofins: str = field(
@@ -5774,7 +5774,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
 
@@ -5797,7 +5797,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         },
                     )
                     p_cofins: str | None = field(
@@ -5807,7 +5807,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                         },
                     )
                     q_bcprod: str | None = field(
@@ -5817,7 +5817,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{4})?",
+                            "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{4})?)$",
                         },
                     )
                     v_aliq_prod: str | None = field(
@@ -5827,7 +5827,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{4}|[1-9]{1}[0-9]{0,10}(\.[0-9]{4})?",
+                            "pattern": r"^(?:0|0\.[0-9]{4}|[1-9]{1}[0-9]{0,10}(\.[0-9]{4})?)$",
                         },
                     )
                     v_cofins: str = field(
@@ -5836,7 +5836,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         }
                     )
                     ind_soma_cofinsst: COFINSSTindSomaCOFINSST | None = field(
@@ -5886,7 +5886,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         }
                     )
                     v_bcfcpufdest: str | None = field(
@@ -5896,7 +5896,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         },
                     )
                     p_fcpufdest: str | None = field(
@@ -5906,7 +5906,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                         },
                     )
                     p_icmsufdest: str = field(
@@ -5915,7 +5915,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                         }
                     )
                     p_icmsinter: ICMSUFDestpICMSInter = field(
@@ -5932,7 +5932,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                         }
                     )
                     v_fcpufdest: str | None = field(
@@ -5942,7 +5942,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         },
                     )
                     v_icmsufdest: str = field(
@@ -5951,7 +5951,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         }
                     )
                     v_icmsufremet: str = field(
@@ -5960,7 +5960,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         }
                     )
 
@@ -6270,7 +6270,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_icms: str = field(
@@ -6279,7 +6279,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_icms: str = field(
@@ -6288,7 +6288,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_fcp: str | None = field(
@@ -6298,7 +6298,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcp: str | None = field(
@@ -6308,7 +6308,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
 
@@ -6344,7 +6344,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?)$",
                             },
                         )
                         ad_rem_icms: str = field(
@@ -6353,7 +6353,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_icmsmono: str = field(
@@ -6362,7 +6362,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
 
@@ -6440,7 +6440,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_icms: str = field(
@@ -6449,7 +6449,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_icms: str = field(
@@ -6458,7 +6458,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         v_bcfcp: str | None = field(
@@ -6468,7 +6468,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcp: str | None = field(
@@ -6478,7 +6478,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcp: str | None = field(
@@ -6488,7 +6488,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         mod_bcst: ICMS10modBCST = field(
@@ -6506,7 +6506,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         p_red_bcst: str | None = field(
@@ -6516,7 +6516,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_bcst: str = field(
@@ -6525,7 +6525,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_icmsst: str = field(
@@ -6534,7 +6534,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_icmsst: str = field(
@@ -6543,7 +6543,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         v_bcfcpst: str | None = field(
@@ -6553,7 +6553,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcpst: str | None = field(
@@ -6563,7 +6563,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcpst: str | None = field(
@@ -6573,7 +6573,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_icmsstdeson: str | None = field(
@@ -6583,7 +6583,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         mot_des_icmsst: ICMS10motDesICMSST | None = field(
@@ -6640,7 +6640,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?)$",
                             },
                         )
                         ad_rem_icms: str = field(
@@ -6649,7 +6649,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_icmsmono: str = field(
@@ -6658,7 +6658,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         q_bcmono_reten: str | None = field(
@@ -6668,7 +6668,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?)$",
                             },
                         )
                         ad_rem_icmsreten: str = field(
@@ -6677,7 +6677,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_icmsmono_reten: str = field(
@@ -6686,7 +6686,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_red_ad_rem: str | None = field(
@@ -6696,7 +6696,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0(\.[0-9]{2})?|100(\.00)?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0(\.[0-9]{2})?|100(\.00)?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2})?)$",
                             },
                         )
                         mot_red_ad_rem: ICMS15motRedAdRem | None = field(
@@ -6773,7 +6773,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_bc: str = field(
@@ -6782,7 +6782,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_icms: str = field(
@@ -6791,7 +6791,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_icms: str = field(
@@ -6800,7 +6800,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         v_bcfcp: str | None = field(
@@ -6810,7 +6810,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcp: str | None = field(
@@ -6820,7 +6820,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcp: str | None = field(
@@ -6830,7 +6830,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_icmsdeson: str | None = field(
@@ -6840,7 +6840,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         mot_des_icms: ICMS20motDesICMS | None = field(
@@ -6932,7 +6932,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         p_red_bcst: str | None = field(
@@ -6942,7 +6942,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_bcst: str = field(
@@ -6951,7 +6951,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_icmsst: str = field(
@@ -6960,7 +6960,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_icmsst: str = field(
@@ -6969,7 +6969,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         v_bcfcpst: str | None = field(
@@ -6979,7 +6979,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcpst: str | None = field(
@@ -6989,7 +6989,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcpst: str | None = field(
@@ -6999,7 +6999,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_icmsdeson: str | None = field(
@@ -7009,7 +7009,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         mot_des_icms: ICMS30motDesICMS | None = field(
@@ -7086,7 +7086,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         mot_des_icms: ICMS40motDesICMS | None = field(
@@ -7173,7 +7173,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         c_benef_rbc: str | None = field(
@@ -7183,7 +7183,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"[!-ÿ]{8}|[!-ÿ]{10}",
+                                "pattern": r"^(?:[!-ÿ]{8}|[!-ÿ]{10})$",
                             },
                         )
                         v_bc: str | None = field(
@@ -7193,7 +7193,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_icms: str | None = field(
@@ -7203,7 +7203,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_icmsop: str | None = field(
@@ -7213,7 +7213,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_dif: str | None = field(
@@ -7223,7 +7223,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?",
+                                "pattern": r"^(?:0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?)$",
                             },
                         )
                         v_icmsdif: str | None = field(
@@ -7233,7 +7233,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_icms: str | None = field(
@@ -7243,7 +7243,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_bcfcp: str | None = field(
@@ -7253,7 +7253,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcp: str | None = field(
@@ -7263,7 +7263,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcp: str | None = field(
@@ -7273,7 +7273,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcpdif: str | None = field(
@@ -7283,7 +7283,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcpdif: str | None = field(
@@ -7293,7 +7293,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_fcpefet: str | None = field(
@@ -7303,7 +7303,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
 
@@ -7347,7 +7347,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?)$",
                             },
                         )
                         ad_rem_icms: str | None = field(
@@ -7357,7 +7357,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_icmsmono_op: str | None = field(
@@ -7367,7 +7367,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_dif: str | None = field(
@@ -7377,7 +7377,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?",
+                                "pattern": r"^(?:0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?)$",
                             },
                         )
                         v_icmsmono_dif: str | None = field(
@@ -7387,7 +7387,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_icmsmono: str | None = field(
@@ -7397,7 +7397,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         q_bcmono_dif: str | None = field(
@@ -7407,7 +7407,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?)$",
                             },
                         )
                         ad_rem_icmsdif: str | None = field(
@@ -7417,7 +7417,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
 
@@ -7473,7 +7473,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_st: str | None = field(
@@ -7483,7 +7483,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_icmssubstituto: str | None = field(
@@ -7493,7 +7493,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_icmsstret: str | None = field(
@@ -7503,7 +7503,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_bcfcpstret: str | None = field(
@@ -7513,7 +7513,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcpstret: str | None = field(
@@ -7523,7 +7523,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcpstret: str | None = field(
@@ -7533,7 +7533,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_red_bcefet: str | None = field(
@@ -7543,7 +7543,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_bcefet: str | None = field(
@@ -7553,7 +7553,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_icmsefet: str | None = field(
@@ -7563,7 +7563,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_icmsefet: str | None = field(
@@ -7573,7 +7573,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
 
@@ -7613,7 +7613,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?)$",
                             },
                         )
                         ad_rem_icmsret: str = field(
@@ -7622,7 +7622,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_icmsmono_ret: str = field(
@@ -7631,7 +7631,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
 
@@ -7723,7 +7723,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_bc: str = field(
@@ -7732,7 +7732,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_icms: str = field(
@@ -7741,7 +7741,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_icms: str = field(
@@ -7750,7 +7750,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         v_bcfcp: str | None = field(
@@ -7760,7 +7760,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcp: str | None = field(
@@ -7770,7 +7770,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcp: str | None = field(
@@ -7780,7 +7780,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         mod_bcst: ICMS70modBCST = field(
@@ -7798,7 +7798,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         p_red_bcst: str | None = field(
@@ -7808,7 +7808,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_bcst: str = field(
@@ -7817,7 +7817,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_icmsst: str = field(
@@ -7826,7 +7826,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_icmsst: str = field(
@@ -7835,7 +7835,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         v_bcfcpst: str | None = field(
@@ -7845,7 +7845,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcpst: str | None = field(
@@ -7855,7 +7855,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcpst: str | None = field(
@@ -7865,7 +7865,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_icmsdeson: str | None = field(
@@ -7875,7 +7875,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         mot_des_icms: ICMS70motDesICMS | None = field(
@@ -7903,7 +7903,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         mot_des_icmsst: ICMS70motDesICMSST | None = field(
@@ -8016,7 +8016,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_red_bc: str | None = field(
@@ -8026,7 +8026,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         c_benef_rbc: str | None = field(
@@ -8036,7 +8036,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"[!-ÿ]{8}|[!-ÿ]{10}",
+                                "pattern": r"^(?:[!-ÿ]{8}|[!-ÿ]{10})$",
                             },
                         )
                         p_icms: str | None = field(
@@ -8046,7 +8046,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_icmsop: str | None = field(
@@ -8056,7 +8056,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_dif: str | None = field(
@@ -8066,7 +8066,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?",
+                                "pattern": r"^(?:0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?)$",
                             },
                         )
                         v_icmsdif: str | None = field(
@@ -8076,7 +8076,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_icms: str | None = field(
@@ -8086,7 +8086,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_bcfcp: str | None = field(
@@ -8096,7 +8096,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcp: str | None = field(
@@ -8106,7 +8106,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcp: str | None = field(
@@ -8116,7 +8116,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcpdif: str | None = field(
@@ -8126,7 +8126,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcpdif: str | None = field(
@@ -8136,7 +8136,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_fcpefet: str | None = field(
@@ -8146,7 +8146,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         mod_bcst: ICMS90modBCST | None = field(
@@ -8165,7 +8165,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         p_red_bcst: str | None = field(
@@ -8175,7 +8175,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_bcst: str | None = field(
@@ -8185,7 +8185,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_icmsst: str | None = field(
@@ -8195,7 +8195,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_icmsst: str | None = field(
@@ -8205,7 +8205,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_bcfcpst: str | None = field(
@@ -8215,7 +8215,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcpst: str | None = field(
@@ -8225,7 +8225,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcpst: str | None = field(
@@ -8235,7 +8235,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_icmsdeson: str | None = field(
@@ -8245,7 +8245,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         mot_des_icms: ICMS90motDesICMS | None = field(
@@ -8273,7 +8273,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         mot_des_icmsst: ICMS90motDesICMSST | None = field(
@@ -8370,7 +8370,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_red_bc: str | None = field(
@@ -8380,7 +8380,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         p_icms: str = field(
@@ -8389,7 +8389,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_icms: str = field(
@@ -8398,7 +8398,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         mod_bcst: ICMSPartmodBCST = field(
@@ -8416,7 +8416,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         p_red_bcst: str | None = field(
@@ -8426,7 +8426,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_bcst: str = field(
@@ -8435,7 +8435,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_icmsst: str = field(
@@ -8444,7 +8444,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_icmsst: str = field(
@@ -8453,7 +8453,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         v_bcfcpst: str | None = field(
@@ -8463,7 +8463,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcpst: str | None = field(
@@ -8473,7 +8473,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcpst: str | None = field(
@@ -8483,7 +8483,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_bcop: str = field(
@@ -8492,7 +8492,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         ufst: TUf = field(
@@ -8509,7 +8509,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         mot_des_icms: ICMSPartmotDesICMS | None = field(
@@ -8588,7 +8588,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_st: str | None = field(
@@ -8598,7 +8598,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_icmssubstituto: str | None = field(
@@ -8608,7 +8608,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_icmsstret: str = field(
@@ -8617,7 +8617,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         v_bcfcpstret: str | None = field(
@@ -8627,7 +8627,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcpstret: str | None = field(
@@ -8637,7 +8637,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcpstret: str | None = field(
@@ -8647,7 +8647,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_bcstdest: str = field(
@@ -8656,7 +8656,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         v_icmsstdest: str = field(
@@ -8665,7 +8665,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_red_bcefet: str | None = field(
@@ -8675,7 +8675,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_bcefet: str | None = field(
@@ -8685,7 +8685,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_icmsefet: str | None = field(
@@ -8695,7 +8695,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_icmsefet: str | None = field(
@@ -8705,7 +8705,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
 
@@ -8745,7 +8745,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_cred_icmssn: str = field(
@@ -8754,7 +8754,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
 
@@ -8855,7 +8855,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         p_red_bcst: str | None = field(
@@ -8865,7 +8865,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_bcst: str = field(
@@ -8874,7 +8874,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_icmsst: str = field(
@@ -8883,7 +8883,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_icmsst: str = field(
@@ -8892,7 +8892,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         v_bcfcpst: str | None = field(
@@ -8902,7 +8902,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcpst: str | None = field(
@@ -8912,7 +8912,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcpst: str | None = field(
@@ -8922,7 +8922,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_cred_sn: str = field(
@@ -8931,7 +8931,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_cred_icmssn: str = field(
@@ -8940,7 +8940,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
 
@@ -9008,7 +9008,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         p_red_bcst: str | None = field(
@@ -9018,7 +9018,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_bcst: str = field(
@@ -9027,7 +9027,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         p_icmsst: str = field(
@@ -9036,7 +9036,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             }
                         )
                         v_icmsst: str = field(
@@ -9045,7 +9045,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
                         v_bcfcpst: str | None = field(
@@ -9055,7 +9055,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcpst: str | None = field(
@@ -9065,7 +9065,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcpst: str | None = field(
@@ -9075,7 +9075,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
 
@@ -9131,7 +9131,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_st: str | None = field(
@@ -9141,7 +9141,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_icmssubstituto: str | None = field(
@@ -9151,7 +9151,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_icmsstret: str | None = field(
@@ -9161,7 +9161,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_bcfcpstret: str | None = field(
@@ -9171,7 +9171,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcpstret: str | None = field(
@@ -9181,7 +9181,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcpstret: str | None = field(
@@ -9191,7 +9191,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_red_bcefet: str | None = field(
@@ -9201,7 +9201,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_bcefet: str | None = field(
@@ -9211,7 +9211,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_icmsefet: str | None = field(
@@ -9221,7 +9221,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_icmsefet: str | None = field(
@@ -9231,7 +9231,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
 
@@ -9308,7 +9308,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_red_bc: str | None = field(
@@ -9318,7 +9318,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         p_icms: str | None = field(
@@ -9328,7 +9328,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_icms: str | None = field(
@@ -9338,7 +9338,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         mod_bcst: ICMSSN900modBCST | None = field(
@@ -9357,7 +9357,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         p_red_bcst: str | None = field(
@@ -9367,7 +9367,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_bcst: str | None = field(
@@ -9377,7 +9377,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_icmsst: str | None = field(
@@ -9387,7 +9387,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_icmsst: str | None = field(
@@ -9397,7 +9397,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         v_bcfcpst: str | None = field(
@@ -9407,7 +9407,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_fcpst: str | None = field(
@@ -9417,7 +9417,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_fcpst: str | None = field(
@@ -9427,7 +9427,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
                         p_cred_sn: str | None = field(
@@ -9437,7 +9437,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                             },
                         )
                         v_cred_icmssn: str | None = field(
@@ -9447,7 +9447,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             },
                         )
 
@@ -9464,7 +9464,7 @@ class TNFe:
                                 "type": "Element",
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                                 "white_space": "preserve",
-                                "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                                "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                             }
                         )
 
@@ -9484,7 +9484,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         }
                     )
                     v_desp_adu: str = field(
@@ -9493,7 +9493,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         }
                     )
                     v_ii: str = field(
@@ -9502,7 +9502,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         }
                     )
                     v_iof: str = field(
@@ -9511,7 +9511,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         }
                     )
 
@@ -9555,7 +9555,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         }
                     )
                     v_aliq: str = field(
@@ -9564,7 +9564,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                         }
                     )
                     v_issqn: str = field(
@@ -9573,7 +9573,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         }
                     )
                     c_mun_fg: str = field(
@@ -9582,7 +9582,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{7}",
+                            "pattern": r"^(?:[0-9]{7})$",
                         }
                     )
                     c_list_serv: str = field(
@@ -9591,7 +9591,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{2}.[0-9]{2}",
+                            "pattern": r"^(?:[0-9]{2}.[0-9]{2})$",
                         }
                     )
                     v_deducao: str | None = field(
@@ -9601,7 +9601,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         },
                     )
                     v_outro: str | None = field(
@@ -9611,7 +9611,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         },
                     )
                     v_desc_incond: str | None = field(
@@ -9621,7 +9621,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         },
                     )
                     v_desc_cond: str | None = field(
@@ -9631,7 +9631,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         },
                     )
                     v_issret: str | None = field(
@@ -9641,7 +9641,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         },
                     )
                     ind_iss: ISSQNindISS = field(
@@ -9661,7 +9661,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 20,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         },
                     )
                     c_mun: str | None = field(
@@ -9671,7 +9671,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{7}",
+                            "pattern": r"^(?:[0-9]{7})$",
                         },
                     )
                     c_pais: str | None = field(
@@ -9681,7 +9681,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{1,4}",
+                            "pattern": r"^(?:[0-9]{1,4})$",
                         },
                     )
                     n_processo: str | None = field(
@@ -9693,7 +9693,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 30,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         },
                     )
                     ind_incentivo: ISSQNindIncentivo = field(
@@ -9718,7 +9718,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0(\.[0-9]{2})?|100(\.00)?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0(\.[0-9]{2})?|100(\.00)?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2})?)$",
                     }
                 )
                 ipi: TNFe.InfNFe.Det.ImpostoDevol.IPI = field(
@@ -9741,7 +9741,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                            "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                         }
                     )
 
@@ -9781,7 +9781,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 60,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     x_campo: str = field(
@@ -9791,7 +9791,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 20,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
 
@@ -9805,7 +9805,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 60,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
                     x_campo: str = field(
@@ -9815,7 +9815,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 20,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
 
@@ -9835,7 +9835,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "max_length": 44,
                         "white_space": "preserve",
-                        "pattern": r"[0-9]{6}[0-9A-Z]{12}[0-9]{26}",
+                        "pattern": r"^(?:[0-9]{6}[0-9A-Z]{12}[0-9]{26})$",
                     }
                 )
                 n_item: str | None = field(
@@ -9845,7 +9845,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"[1-9]{1}[0-9]{0,1}|[1-8]{1}[0-9]{2}|[9]{1}[0-8]{1}[0-9]{1}|[9]{1}[9]{1}[0]{1}",
+                        "pattern": r"^(?:[1-9]{1}[0-9]{0,1}|[1-8]{1}[0-9]{2}|[9]{1}[0-8]{1}[0-9]{1}|[9]{1}[9]{1}[0]{1})$",
                     },
                 )
 
@@ -9870,7 +9870,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                    "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                 },
             )
             icmstot: TNFe.InfNFe.Total.ICMSTot = field(
@@ -9919,7 +9919,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                    "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                 },
             )
 
@@ -9980,7 +9980,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_icms: str = field(
@@ -9989,7 +9989,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_icmsdeson: str = field(
@@ -9998,7 +9998,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_fcpufdest: str | None = field(
@@ -10008,7 +10008,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_icmsufdest: str | None = field(
@@ -10018,7 +10018,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_icmsufremet: str | None = field(
@@ -10028,7 +10028,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_fcp: str = field(
@@ -10037,7 +10037,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_bcst: str = field(
@@ -10046,7 +10046,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_st: str = field(
@@ -10055,7 +10055,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_fcpst: str = field(
@@ -10064,7 +10064,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_fcpstret: str = field(
@@ -10073,7 +10073,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 q_bcmono: str | None = field(
@@ -10083,7 +10083,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_icmsmono: str | None = field(
@@ -10093,7 +10093,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 q_bcmono_reten: str | None = field(
@@ -10103,7 +10103,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_icmsmono_reten: str | None = field(
@@ -10113,7 +10113,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 q_bcmono_ret: str | None = field(
@@ -10123,7 +10123,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_icmsmono_ret: str | None = field(
@@ -10133,7 +10133,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_prod: str = field(
@@ -10142,7 +10142,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_frete: str = field(
@@ -10151,7 +10151,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_seg: str = field(
@@ -10160,7 +10160,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_desc: str = field(
@@ -10169,7 +10169,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_ii: str = field(
@@ -10178,7 +10178,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_ipi: str = field(
@@ -10187,7 +10187,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_ipidevol: str = field(
@@ -10196,7 +10196,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_pis: str = field(
@@ -10205,7 +10205,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_cofins: str = field(
@@ -10214,7 +10214,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_outro: str = field(
@@ -10223,7 +10223,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_nf: str = field(
@@ -10232,7 +10232,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_tot_trib: str | None = field(
@@ -10242,7 +10242,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
 
@@ -10274,7 +10274,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_bc: str | None = field(
@@ -10284,7 +10284,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_iss: str | None = field(
@@ -10294,7 +10294,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_pis: str | None = field(
@@ -10304,7 +10304,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_cofins: str | None = field(
@@ -10314,7 +10314,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 d_compet: str = field(
@@ -10323,7 +10323,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))",
+                        "pattern": r"^(?:(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30))))))$",
                     }
                 )
                 v_deducao: str | None = field(
@@ -10333,7 +10333,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_outro: str | None = field(
@@ -10343,7 +10343,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_desc_incond: str | None = field(
@@ -10353,7 +10353,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_desc_cond: str | None = field(
@@ -10363,7 +10363,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_issret: str | None = field(
@@ -10373,7 +10373,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 c_reg_trib: ISSQNtotcRegTrib | None = field(
@@ -10407,7 +10407,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_ret_cofins: str | None = field(
@@ -10417,7 +10417,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_ret_csll: str | None = field(
@@ -10427,7 +10427,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_bcirrf: str | None = field(
@@ -10437,7 +10437,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_irrf: str | None = field(
@@ -10447,7 +10447,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_bcret_prev: str | None = field(
@@ -10457,7 +10457,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_ret_prev: str | None = field(
@@ -10467,7 +10467,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
 
@@ -10537,7 +10537,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 20,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
             balsa: str | None = field(
@@ -10548,7 +10548,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 20,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
             vol: list[TNFe.InfNFe.Transp.Vol] = field(
@@ -10580,7 +10580,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "max_length": 14,
                         "white_space": "preserve",
-                        "pattern": r"[0-9A-Z]{12}[0-9]{2}",
+                        "pattern": r"^(?:[0-9A-Z]{12}[0-9]{2})$",
                     },
                 )
                 cpf: str | None = field(
@@ -10591,7 +10591,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "max_length": 11,
                         "white_space": "preserve",
-                        "pattern": r"[0-9]{11}",
+                        "pattern": r"^(?:[0-9]{11})$",
                     },
                 )
                 x_nome: str | None = field(
@@ -10603,7 +10603,7 @@ class TNFe:
                         "min_length": 2,
                         "max_length": 60,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     },
                 )
                 ie: str | None = field(
@@ -10614,7 +10614,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "max_length": 14,
                         "white_space": "preserve",
-                        "pattern": r"ISENTO|[0-9]{2,14}",
+                        "pattern": r"^(?:ISENTO|[0-9]{2,14})$",
                     },
                 )
                 x_ender: str | None = field(
@@ -10626,7 +10626,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 60,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     },
                 )
                 x_mun: str | None = field(
@@ -10638,7 +10638,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 60,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     },
                 )
                 uf: TUf | None = field(
@@ -10668,7 +10668,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 v_bcret: str = field(
@@ -10677,7 +10677,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 p_icmsret: str = field(
@@ -10686,7 +10686,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?)$",
                     }
                 )
                 v_icmsret: str = field(
@@ -10695,7 +10695,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 cfop: str = field(
@@ -10704,7 +10704,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"[1,2,3,5,6,7]{1}[0-9]{3}",
+                        "pattern": r"^(?:[1,2,3,5,6,7]{1}[0-9]{3})$",
                     }
                 )
                 c_mun_fg: str = field(
@@ -10713,7 +10713,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"[0-9]{7}",
+                        "pattern": r"^(?:[0-9]{7})$",
                     }
                 )
 
@@ -10736,7 +10736,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"[0-9]{1,15}",
+                        "pattern": r"^(?:[0-9]{1,15})$",
                     },
                 )
                 esp: str | None = field(
@@ -10747,7 +10747,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 60,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     },
                 )
                 marca: str | None = field(
@@ -10758,7 +10758,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 60,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     },
                 )
                 n_vol: str | None = field(
@@ -10770,7 +10770,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 60,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     },
                 )
                 peso_l: str | None = field(
@@ -10780,7 +10780,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{3}|[1-9]{1}[0-9]{0,11}(\.[0-9]{3})?",
+                        "pattern": r"^(?:0|0\.[0-9]{3}|[1-9]{1}[0-9]{0,11}(\.[0-9]{3})?)$",
                     },
                 )
                 peso_b: str | None = field(
@@ -10790,7 +10790,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{3}|[1-9]{1}[0-9]{0,11}(\.[0-9]{3})?",
+                        "pattern": r"^(?:0|0\.[0-9]{3}|[1-9]{1}[0-9]{0,11}(\.[0-9]{3})?)$",
                     },
                 )
                 lacres: list[TNFe.InfNFe.Transp.Vol.Lacres] = field(
@@ -10816,7 +10816,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 60,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         }
                     )
 
@@ -10861,7 +10861,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 60,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     },
                 )
                 v_orig: str | None = field(
@@ -10871,7 +10871,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_desc: str | None = field(
@@ -10881,7 +10881,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
                 v_liq: str | None = field(
@@ -10891,7 +10891,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     },
                 )
 
@@ -10913,7 +10913,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 60,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     },
                 )
                 d_venc: str | None = field(
@@ -10923,7 +10923,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))",
+                        "pattern": r"^(?:(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30))))))$",
                     },
                 )
                 v_dup: str = field(
@@ -10932,7 +10932,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
 
@@ -10960,7 +10960,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                    "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                 },
             )
 
@@ -11001,7 +11001,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"[0-9]{2}",
+                        "pattern": r"^(?:[0-9]{2})$",
                     }
                 )
                 x_pag: str | None = field(
@@ -11013,7 +11013,7 @@ class TNFe:
                         "min_length": 2,
                         "max_length": 60,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     },
                 )
                 v_pag: str = field(
@@ -11022,7 +11022,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
                 d_pag: str | None = field(
@@ -11032,7 +11032,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))",
+                        "pattern": r"^(?:(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30))))))$",
                     },
                 )
                 cnpjpag: str | None = field(
@@ -11043,7 +11043,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "max_length": 14,
                         "white_space": "preserve",
-                        "pattern": r"[0-9A-Z]{12}[0-9]{2}",
+                        "pattern": r"^(?:[0-9A-Z]{12}[0-9]{2})$",
                     },
                 )
                 ufpag: TUfEmi | None = field(
@@ -11099,7 +11099,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "max_length": 14,
                             "white_space": "preserve",
-                            "pattern": r"[0-9A-Z]{12}[0-9]{2}",
+                            "pattern": r"^(?:[0-9A-Z]{12}[0-9]{2})$",
                         },
                     )
                     t_band: str | None = field(
@@ -11109,7 +11109,7 @@ class TNFe:
                             "type": "Element",
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "white_space": "preserve",
-                            "pattern": r"[0-9]{2}",
+                            "pattern": r"^(?:[0-9]{2})$",
                         },
                     )
                     c_aut: str | None = field(
@@ -11121,7 +11121,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 128,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         },
                     )
                     cnpjreceb: str | None = field(
@@ -11132,7 +11132,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                             "max_length": 14,
                             "white_space": "preserve",
-                            "pattern": r"[0-9A-Z]{12}[0-9]{2}",
+                            "pattern": r"^(?:[0-9A-Z]{12}[0-9]{2})$",
                         },
                     )
                     id_term_pag: str | None = field(
@@ -11144,7 +11144,7 @@ class TNFe:
                             "min_length": 1,
                             "max_length": 40,
                             "white_space": "preserve",
-                            "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                            "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                         },
                     )
 
@@ -11165,7 +11165,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "max_length": 14,
                     "white_space": "preserve",
-                    "pattern": r"[0-9A-Z]{12}[0-9]{2}",
+                    "pattern": r"^(?:[0-9A-Z]{12}[0-9]{2})$",
                 }
             )
             id_cad_int_tran: str = field(
@@ -11176,7 +11176,7 @@ class TNFe:
                     "min_length": 2,
                     "max_length": 60,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 }
             )
 
@@ -11206,7 +11206,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 2000,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
             inf_cpl: str | None = field(
@@ -11218,7 +11218,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 5000,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
             obs_cont: list[TNFe.InfNFe.InfAdic.ObsCont] = field(
@@ -11259,7 +11259,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 60,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     }
                 )
                 x_campo: str = field(
@@ -11269,7 +11269,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 20,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     }
                 )
 
@@ -11283,7 +11283,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 60,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     }
                 )
                 x_campo: str = field(
@@ -11293,7 +11293,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 20,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     }
                 )
 
@@ -11320,7 +11320,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 60,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     }
                 )
                 ind_proc: ProcRefindProc = field(
@@ -11366,7 +11366,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 60,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 }
             )
             x_loc_despacho: str | None = field(
@@ -11378,7 +11378,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 60,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
 
@@ -11400,7 +11400,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 22,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
             x_ped: str | None = field(
@@ -11412,7 +11412,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 60,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
             x_cont: str | None = field(
@@ -11424,7 +11424,7 @@ class TNFe:
                     "min_length": 1,
                     "max_length": 60,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 },
             )
 
@@ -11450,7 +11450,7 @@ class TNFe:
                     "min_length": 4,
                     "max_length": 9,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 }
             )
             ref: str = field(
@@ -11458,7 +11458,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"(0[1-9]|1[0-2])([/][2][0-9][0-9][0-9])",
+                    "pattern": r"^(?:(0[1-9]|1[0-2])([/][2][0-9][0-9][0-9]))$",
                 }
             )
             for_dia: list[TNFe.InfNFe.Cana.ForDia] = field(
@@ -11477,7 +11477,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?",
+                    "pattern": r"^(?:0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?)$",
                 }
             )
             q_tot_ant: str = field(
@@ -11486,7 +11486,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?",
+                    "pattern": r"^(?:0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?)$",
                 }
             )
             q_tot_ger: str = field(
@@ -11495,7 +11495,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?",
+                    "pattern": r"^(?:0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?)$",
                 }
             )
             deduc: list[TNFe.InfNFe.Cana.Deduc] = field(
@@ -11512,7 +11512,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                    "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                 }
             )
             v_tot_ded: str = field(
@@ -11521,7 +11521,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                    "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                 }
             )
             v_liq_for: str = field(
@@ -11530,7 +11530,7 @@ class TNFe:
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "white_space": "preserve",
-                    "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                    "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                 }
             )
 
@@ -11546,14 +11546,14 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?",
+                        "pattern": r"^(?:0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?)$",
                     }
                 )
                 dia: str = field(
                     metadata={
                         "type": "Attribute",
                         "white_space": "preserve",
-                        "pattern": r"[1-9]|[1][0-9]|[2][0-9]|[3][0-1]",
+                        "pattern": r"^(?:[1-9]|[1][0-9]|[2][0-9]|[3][0-1])$",
                     }
                 )
 
@@ -11572,7 +11572,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 60,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     }
                 )
                 v_ded: str = field(
@@ -11581,7 +11581,7 @@ class TNFe:
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "white_space": "preserve",
-                        "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
+                        "pattern": r"^(?:0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)$",
                     }
                 )
 
@@ -11599,7 +11599,7 @@ class TNFe:
                     "min_length": 2,
                     "max_length": 5000,
                     "white_space": "preserve",
-                    "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                    "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                 }
             )
 
@@ -11647,7 +11647,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 30,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     }
                 )
                 cpfresp_tec: str = field(
@@ -11657,7 +11657,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                         "max_length": 11,
                         "white_space": "preserve",
-                        "pattern": r"[0-9]{11}",
+                        "pattern": r"^(?:[0-9]{11})$",
                     }
                 )
 
@@ -11696,7 +11696,7 @@ class TNFe:
                         "min_length": 1,
                         "max_length": 9,
                         "white_space": "preserve",
-                        "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                        "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
                     },
                 )
                 n_guia: str = field(
@@ -11704,7 +11704,7 @@ class TNFe:
                         "name": "nGuia",
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
-                        "pattern": r"[0-9]{1,9}",
+                        "pattern": r"^(?:[0-9]{1,9})$",
                     }
                 )
 
@@ -11723,7 +11723,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                     "max_length": 14,
                     "white_space": "preserve",
-                    "pattern": r"[0-9A-Z]{12}[0-9]{2}",
+                    "pattern": r"^(?:[0-9A-Z]{12}[0-9]{2})$",
                 }
             )
             paasignature: TNFe.InfNFe.InfPAA.PAASignature = field(
@@ -11777,7 +11777,7 @@ class TNFe:
                 "min_length": 60,
                 "max_length": 1000,
                 "white_space": "preserve",
-                "pattern": r"((HTTPS?|https?)://.*\?chNFe=[0-9]{6}[0-9A-Z]{12}[0-9]{26}&nVersao=100&tpAmb=[1-2](&cDest=([A-Za-z0-9.:+-/)(]{0}|[A-Za-z0-9.:+-/)(]{5,20})?)?&dhEmi=[A-Fa-f0-9]{50}&vNF=(0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)&vICMS=(0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)&digVal=[A-Fa-f0-9]{56}&cIdToken=[0-9]{6}&cHashQRCode=[A-Fa-f0-9]{40})|((HTTPS?|https?)://.*\?p=([0-9]{6}[0-9A-Z]{12}[0-9]{16}(1|3|4)[0-9]{9})\|[2]\|[1-2]\|(0|[1-9]{1}([0-9]{1,5})?)\|[A-Fa-f0-9]{40})|((HTTPS?|https?)://.*\?p=([0-9]{6}[0-9A-Z]{12}[0-9]{16}9[0-9]{9})\|[2]\|[1-2]\|([0]{1}[1-9]{1}|[1-2]{1}[0-9]{1}|[3]{1}[0-1]{1})\|(0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)\|[A-Fa-f0-9]{56}\|(0|[1-9]{1}([0-9]{1,5})?)\|[A-Fa-f0-9]{40})|((HTTPS?|https?)://.*\?p=([0-9]{6}[0-9A-Z]{12}[0-9]{16}(1|3|4)[0-9]{9})\|[3]\|[1-2])|((HTTPS?|https?)://.*\?p=([0-9]{6}[0-9A-Z]{12}[0-9]{16}(9)[0-9]{9})\|[3]\|[1-2]\|([0]{1}[1-9]{1}|[1-2]{1}[0-9]{1}|[3]{1}[0-1]{1})\|(0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)\|((1|2|3)?)\|((([0-9A-Z]{12}[0-9]{2})|([0-9]{11}))?)\|([a-zA-Z0-9+/]+[=]{0,2}))",
+                "pattern": r"^(?:((HTTPS?|https?)://.*\?chNFe=[0-9]{6}[0-9A-Z]{12}[0-9]{26}&nVersao=100&tpAmb=[1-2](&cDest=([A-Za-z0-9.:+-/)(]{0}|[A-Za-z0-9.:+-/)(]{5,20})?)?&dhEmi=[A-Fa-f0-9]{50}&vNF=(0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)&vICMS=(0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)&digVal=[A-Fa-f0-9]{56}&cIdToken=[0-9]{6}&cHashQRCode=[A-Fa-f0-9]{40})|((HTTPS?|https?)://.*\?p=([0-9]{6}[0-9A-Z]{12}[0-9]{16}(1|3|4)[0-9]{9})\|[2]\|[1-2]\|(0|[1-9]{1}([0-9]{1,5})?)\|[A-Fa-f0-9]{40})|((HTTPS?|https?)://.*\?p=([0-9]{6}[0-9A-Z]{12}[0-9]{16}9[0-9]{9})\|[2]\|[1-2]\|([0]{1}[1-9]{1}|[1-2]{1}[0-9]{1}|[3]{1}[0-1]{1})\|(0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)\|[A-Fa-f0-9]{56}\|(0|[1-9]{1}([0-9]{1,5})?)\|[A-Fa-f0-9]{40})|((HTTPS?|https?)://.*\?p=([0-9]{6}[0-9A-Z]{12}[0-9]{16}(1|3|4)[0-9]{9})\|[3]\|[1-2])|((HTTPS?|https?)://.*\?p=([0-9]{6}[0-9A-Z]{12}[0-9]{16}(9)[0-9]{9})\|[3]\|[1-2]\|([0]{1}[1-9]{1}|[1-2]{1}[0-9]{1}|[3]{1}[0-1]{1})\|(0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?)\|((1|2|3)?)\|((([0-9A-Z]{12}[0-9]{2})|([0-9]{11}))?)\|([a-zA-Z0-9+/]+[=]{0,2})))$",
             }
         )
         url_chave: str = field(
@@ -11788,7 +11788,7 @@ class TNFe:
                 "min_length": 21,
                 "max_length": 85,
                 "white_space": "preserve",
-                "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
+                "pattern": r"^(?:[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1})$",
             }
         )
 
@@ -11811,7 +11811,7 @@ class TEnviNFe:
             "type": "Element",
             "namespace": "http://www.portalfiscal.inf.br/nfe",
             "white_space": "preserve",
-            "pattern": r"[0-9]{1,15}",
+            "pattern": r"^(?:[0-9]{1,15})$",
         }
     )
     ind_sinc: TEnviNFeindSinc = field(
@@ -11836,7 +11836,7 @@ class TEnviNFe:
         metadata={
             "type": "Attribute",
             "white_space": "preserve",
-            "pattern": r"[1-9]{1}\.[0-9]{2}",
+            "pattern": r"^(?:[1-9]{1}\.[0-9]{2})$",
         }
     )
 
@@ -11865,6 +11865,6 @@ class TNfeProc:
         metadata={
             "type": "Attribute",
             "white_space": "preserve",
-            "pattern": r"[1-9]{1}\.[0-9]{2}",
+            "pattern": r"^(?:[1-9]{1}\.[0-9]{2})$",
         }
     )

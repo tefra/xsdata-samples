@@ -71,6 +71,6 @@ class MfmiMt700701Uv01PriorRegisteredRole:
         metadata={
             "name": "classCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         }
     )

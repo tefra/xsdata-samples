@@ -22,7 +22,7 @@ class CountryGbotype:
             "name": "ISOCode2",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
-            "pattern": r"[A-Z][A-Z]",
+            "pattern": r"^(?:[A-Z][A-Z])$",
         }
     )
     isocode3: str | None = field(
@@ -31,7 +31,7 @@ class CountryGbotype:
             "name": "ISOCode3",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
-            "pattern": r"[A-Z][A-Z][A-Z]",
+            "pattern": r"^(?:[A-Z][A-Z][A-Z])$",
         },
     )
     name: TextType | None = field(

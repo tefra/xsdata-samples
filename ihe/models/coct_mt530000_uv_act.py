@@ -370,7 +370,7 @@ class CoctMt530000UvAct:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -976,7 +976,7 @@ class CoctMt530000UvObservation:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -1286,7 +1286,7 @@ class CoctMt530000UvProcedure:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -1428,7 +1428,7 @@ class CoctMt530000UvComponent:
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -1834,7 +1834,7 @@ class CoctMt530000UvSourceOf2:
         metadata={
             "name": "typeCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         }
     )
     context_control_code: ContextControl = field(
@@ -1849,7 +1849,7 @@ class CoctMt530000UvSourceOf2:
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
     negation_ind: str | None = field(
@@ -1857,7 +1857,7 @@ class CoctMt530000UvSourceOf2:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -2014,7 +2014,7 @@ class CoctMt530000UvSourceOf3:
         metadata={
             "name": "typeCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         }
     )
     context_control_code: ContextControl = field(
@@ -2029,7 +2029,7 @@ class CoctMt530000UvSourceOf3:
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
     negation_ind: str | None = field(
@@ -2037,7 +2037,7 @@ class CoctMt530000UvSourceOf3:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -2366,7 +2366,7 @@ class CoctMt530000UvSubstanceAdministration:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
 

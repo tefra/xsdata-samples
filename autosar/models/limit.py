@@ -67,7 +67,7 @@ class Limit:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     binding_time: FullBindingTimeEnumSimple | None = field(
@@ -97,7 +97,7 @@ class Limit:
             "name": "SHORT-LABEL",
             "type": "Attribute",
             "max_length": 128,
-            "pattern": r"[a-zA-Z]([a-zA-Z0-9]|_[a-zA-Z0-9])*_?",
+            "pattern": r"^(?:[a-zA-Z]([a-zA-Z0-9]|_[a-zA-Z0-9])*_?)$",
         },
     )
     interval_type: IntervalTypeEnumSimple | None = field(

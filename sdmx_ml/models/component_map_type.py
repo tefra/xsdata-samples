@@ -21,7 +21,7 @@ class ComponentMapType(AnnotableType):
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
             "min_occurs": 1,
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         },
     )
     target: tuple[str, ...] = field(
@@ -31,7 +31,7 @@ class ComponentMapType(AnnotableType):
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
             "min_occurs": 1,
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         },
     )
     representation_map: str | None = field(
@@ -40,6 +40,6 @@ class ComponentMapType(AnnotableType):
             "name": "RepresentationMap",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.structuremapping\.RepresentationMap=.+",
+            "pattern": r"^(?:.+\.structuremapping\.RepresentationMap=.+)$",
         },
     )

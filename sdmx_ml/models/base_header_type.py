@@ -71,7 +71,7 @@ class BaseHeaderType:
             "name": "ID",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message",
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         }
     )
     test: bool = field(
@@ -126,7 +126,7 @@ class BaseHeaderType:
             "name": "DataProvider",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message",
-            "pattern": r".+\.base\.DataProvider=.+:DATA_PROVIDERS\(.+\).+",
+            "pattern": r"^(?:.+\.base\.DataProvider=.+:DATA_PROVIDERS\(.+\).+)$",
         },
     )
     metadata_provider: str | None = field(
@@ -135,7 +135,7 @@ class BaseHeaderType:
             "name": "MetadataProvider",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message",
-            "pattern": r".+\.base\.MetadataProvider=.+:METADATA_PROVIDERS\(.+\).+",
+            "pattern": r"^(?:.+\.base\.MetadataProvider=.+:METADATA_PROVIDERS\(.+\).+)$",
         },
     )
     data_set_action: ActionType | None = field(
@@ -152,7 +152,7 @@ class BaseHeaderType:
             "name": "DataSetID",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message",
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         },
     )
     extracted: XmlDateTime | None = field(

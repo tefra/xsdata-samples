@@ -48,7 +48,7 @@ class MaintainableType(MaintainableBaseType):
         metadata={
             "name": "agencyID",
             "type": "Attribute",
-            "pattern": r"[A-Za-z][A-Za-z0-9_\-]*(\.[A-Za-z][A-Za-z0-9_\-]*)*",
+            "pattern": r"^(?:[A-Za-z][A-Za-z0-9_\-]*(\.[A-Za-z][A-Za-z0-9_\-]*)*)$",
         }
     )
     is_partial_language: bool = field(

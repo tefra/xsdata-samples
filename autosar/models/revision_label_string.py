@@ -35,7 +35,7 @@ class RevisionLabelString:
 
     value: str = field(
         metadata={
-            "pattern": r"[0-9]+\.[0-9]+\.[0-9]+([\._;].*)?",
+            "pattern": r"^(?:[0-9]+\.[0-9]+\.[0-9]+([\._;].*)?)$",
         }
     )
     s: str | None = field(
@@ -50,6 +50,6 @@ class RevisionLabelString:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )

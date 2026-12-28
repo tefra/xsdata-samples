@@ -40,14 +40,14 @@ class ExchangeFareType:
         metadata={
             "name": "BaseFareCurrency",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         }
     )
     fare_calc_currency: str = field(
         metadata={
             "name": "FareCalcCurrency",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         }
     )
     validating_carrier: str | None = field(
@@ -55,7 +55,7 @@ class ExchangeFareType:
         metadata={
             "name": "ValidatingCarrier",
             "type": "Attribute",
-            "pattern": r"[0-9A-Z]{2,3}",
+            "pattern": r"^(?:[0-9A-Z]{2,3})$",
         },
     )
     roe: float | None = field(

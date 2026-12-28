@@ -50,7 +50,7 @@ class FixedValueMapType(AnnotableType):
     class Source:
         value: str = field(
             metadata={
-                "pattern": r"[A-Za-z0-9_@$\-]+",
+                "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
             }
         )
 
@@ -58,6 +58,6 @@ class FixedValueMapType(AnnotableType):
     class Target:
         value: str = field(
             metadata={
-                "pattern": r"[A-Za-z0-9_@$\-]+",
+                "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
             }
         )

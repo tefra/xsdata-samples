@@ -112,7 +112,7 @@ class CoctMt490000Uv04ContentPackagedProduct:
             "name": "classCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
 
@@ -200,6 +200,6 @@ class CoctMt490000Uv04ManufacturedMaterial:
         metadata={
             "name": "determinerCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         }
     )

@@ -68,7 +68,7 @@ class OcfeeType:
         metadata={
             "name": "PassengerCode",
             "type": "Attribute",
-            "pattern": r"[A-Za-z0-9]{2,3}",
+            "pattern": r"^(?:[A-Za-z0-9]{2,3})$",
         }
     )
     date: str | None = field(

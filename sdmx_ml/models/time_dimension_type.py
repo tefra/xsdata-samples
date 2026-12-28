@@ -64,7 +64,7 @@ class TimeDimensionType(BaseDimensionType):
         default="TIME_PERIOD",
         metadata={
             "type": "Attribute",
-            "pattern": r"[A-Za-z][A-Za-z0-9_\-]*",
+            "pattern": r"^(?:[A-Za-z][A-Za-z0-9_\-]*)$",
         },
     )
     position: Any = field(

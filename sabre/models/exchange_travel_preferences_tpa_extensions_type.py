@@ -64,7 +64,7 @@ class ExchangeTravelPreferencesTpaExtensionsType:
             "name": "SettlementMethod",
             "type": "Element",
             "namespace": "http://www.opentravel.org/OTA/2003/05",
-            "pattern": r"[a-zA-Z0-9]{3}",
+            "pattern": r"^(?:[a-zA-Z0-9]{3})$",
         },
     )
 

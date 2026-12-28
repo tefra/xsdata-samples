@@ -120,6 +120,6 @@ class CoctMt600000Uv06HealthCareProvider:
             "name": "classCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

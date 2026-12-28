@@ -98,7 +98,7 @@ class SourceType:
         metadata={
             "name": "ISOCountry",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{2}",
+            "pattern": r"^(?:[a-zA-Z]{2})$",
         },
     )
     isocurrency: str | None = field(
@@ -106,7 +106,7 @@ class SourceType:
         metadata={
             "name": "ISOCurrency",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         },
     )
     agent_duty_code: str | None = field(
@@ -123,7 +123,7 @@ class SourceType:
         metadata={
             "name": "AirlineVendorID",
             "type": "Attribute",
-            "pattern": r"[A-Z0-9]{2,3}",
+            "pattern": r"^(?:[A-Z0-9]{2,3})$",
         },
     )
     airport_code: str | None = field(
@@ -131,7 +131,7 @@ class SourceType:
         metadata={
             "name": "AirportCode",
             "type": "Attribute",
-            "pattern": r"[A-Z0-9]{3,5}",
+            "pattern": r"^(?:[A-Z0-9]{3,5})$",
         },
     )
     first_depart_point: str | None = field(
@@ -157,7 +157,7 @@ class SourceType:
         metadata={
             "name": "PersonalCityCode",
             "type": "Attribute",
-            "pattern": r"[0-9A-Z]{3,4}",
+            "pattern": r"^(?:[0-9A-Z]{3,4})$",
         },
     )
     accounting_code: str | None = field(
@@ -165,7 +165,7 @@ class SourceType:
         metadata={
             "name": "AccountingCode",
             "type": "Attribute",
-            "pattern": r"[0-9a-zA-Z]{2,3}",
+            "pattern": r"^(?:[0-9a-zA-Z]{2,3})$",
         },
     )
     office_code: str | None = field(
@@ -173,7 +173,7 @@ class SourceType:
         metadata={
             "name": "OfficeCode",
             "type": "Attribute",
-            "pattern": r"[0-9]{7}",
+            "pattern": r"^(?:[0-9]{7})$",
         },
     )
     default_ticketing_carrier: str | None = field(
@@ -181,7 +181,7 @@ class SourceType:
         metadata={
             "name": "DefaultTicketingCarrier",
             "type": "Attribute",
-            "pattern": r"[A-Z0-9]{2}[A-Z]?",
+            "pattern": r"^(?:[A-Z0-9]{2}[A-Z]?)$",
         },
     )
     airline_channel_code: str | None = field(
@@ -189,7 +189,7 @@ class SourceType:
         metadata={
             "name": "AirlineChannelCode",
             "type": "Attribute",
-            "pattern": r"[A-Z]{3}",
+            "pattern": r"^(?:[A-Z]{3})$",
         },
     )
     agent_department_code: str | None = field(
@@ -213,7 +213,7 @@ class SourceType:
         metadata={
             "name": "TravelAgencyIATA",
             "type": "Attribute",
-            "pattern": r"[0-9]{1,14}",
+            "pattern": r"^(?:[0-9]{1,14})$",
         },
     )
     home_agency_iata: str | None = field(
@@ -221,7 +221,7 @@ class SourceType:
         metadata={
             "name": "HomeAgencyIATA",
             "type": "Attribute",
-            "pattern": r"[0-9]{1,14}",
+            "pattern": r"^(?:[0-9]{1,14})$",
         },
     )
     agent_iata: str | None = field(
@@ -229,7 +229,7 @@ class SourceType:
         metadata={
             "name": "AgentIATA",
             "type": "Attribute",
-            "pattern": r"[0-9]{1,14}",
+            "pattern": r"^(?:[0-9]{1,14})$",
         },
     )
     vendor_crscode: str | None = field(
@@ -259,7 +259,7 @@ class SourceType:
         metadata={
             "name": "AgentCity",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         },
     )
     carrier: str | None = field(
@@ -267,7 +267,7 @@ class SourceType:
         metadata={
             "name": "Carrier",
             "type": "Attribute",
-            "pattern": r"[0-9A-Z]{2,3}",
+            "pattern": r"^(?:[0-9A-Z]{2,3})$",
         },
     )
     main_travel_agency_pcc: str | None = field(
