@@ -69,7 +69,7 @@ class RegistrationType:
             "name": "ProvisionAgreement",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/registry",
-            "pattern": r".+\.registry\.ProvisionAgreement=.+",
+            "pattern": r"^(?:.+\.registry\.ProvisionAgreement=.+)$",
         }
     )
     datasource: DataSourceType = field(
@@ -83,7 +83,7 @@ class RegistrationType:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         },
     )
     valid_from: XmlDateTime | None = field(

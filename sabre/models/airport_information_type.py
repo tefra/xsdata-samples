@@ -21,6 +21,6 @@ class AirportInformationType(ResponseLocationType):
         metadata={
             "name": "TerminalID",
             "type": "Attribute",
-            "pattern": r"[0-9A-Z]{1,}",
+            "pattern": r"^(?:[0-9A-Z]{1,})$",
         },
     )

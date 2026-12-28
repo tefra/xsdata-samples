@@ -18,7 +18,7 @@ class AdministrativeAreaVersionedRefStructure:
 
     value: str = field(
         metadata={
-            "pattern": r"[0-9]{3}",
+            "pattern": r"^(?:[0-9]{3})$",
         }
     )
     created: XmlDateTime | None = field(

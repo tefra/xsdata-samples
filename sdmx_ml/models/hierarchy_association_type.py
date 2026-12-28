@@ -27,7 +27,7 @@ class HierarchyAssociationType(MaintainableType):
             "name": "LinkedHierarchy",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.codelist\.Hierarchy=.+",
+            "pattern": r"^(?:.+\.codelist\.Hierarchy=.+)$",
         }
     )
     linked_object: str = field(
@@ -35,7 +35,7 @@ class HierarchyAssociationType(MaintainableType):
             "name": "LinkedObject",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?",
+            "pattern": r"^(?:.+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?)$",
         }
     )
     context_object: str | None = field(
@@ -44,6 +44,6 @@ class HierarchyAssociationType(MaintainableType):
             "name": "ContextObject",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?",
+            "pattern": r"^(?:.+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?)$",
         },
     )

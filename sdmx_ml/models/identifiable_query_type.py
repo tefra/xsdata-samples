@@ -22,6 +22,6 @@ class IdentifiableQueryType:
         default=WildCardValueType.PERCENT_SIGN,
         metadata={
             "type": "Attribute",
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         },
     )

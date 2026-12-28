@@ -174,7 +174,7 @@ class ModelType:
             class EnvIdentifier:
                 value: str = field(
                     metadata={
-                        "pattern": r"[a-zA-Z0-9_+\*\.]*:[a-zA-Z0-9_+\*\.]*:[a-zA-Z0-9_+\*\.]*",
+                        "pattern": r"^(?:[a-zA-Z0-9_+\*\.]*:[a-zA-Z0-9_+\*\.]*:[a-zA-Z0-9_+\*\.]*)$",
                     }
                 )
                 id: str | None = field(

@@ -84,7 +84,7 @@ class AdvResTicketingType:
             metadata={
                 "name": "LatestPeriod",
                 "type": "Attribute",
-                "pattern": r"[0-9]{1,3}",
+                "pattern": r"^(?:[0-9]{1,3})$",
             },
         )
         latest_unit: StayUnitType | None = field(
@@ -131,7 +131,7 @@ class AdvResTicketingType:
             metadata={
                 "name": "FromResPeriod",
                 "type": "Attribute",
-                "pattern": r"[0-9]{1,3}",
+                "pattern": r"^(?:[0-9]{1,3})$",
             },
         )
         from_res_unit: StayUnitType | None = field(
@@ -153,7 +153,7 @@ class AdvResTicketingType:
             metadata={
                 "name": "FromDepartPeriod",
                 "type": "Attribute",
-                "pattern": r"[0-9]{1,3}",
+                "pattern": r"^(?:[0-9]{1,3})$",
             },
         )
         from_depart_unit: StayUnitType | None = field(

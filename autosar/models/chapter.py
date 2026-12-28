@@ -353,7 +353,7 @@ class Chapter:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     uuid: str | None = field(
@@ -376,7 +376,7 @@ class Chapter:
         metadata={
             "name": "VIEW",
             "type": "Attribute",
-            "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
+            "pattern": r"^(?:(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*)$",
         },
     )
     break_value: ChapterEnumBreakSimple | None = field(
@@ -469,7 +469,7 @@ class MsrQueryResultChapter:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
 
@@ -539,7 +539,7 @@ class MsrQueryChapter:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     si: list[str] = field(
@@ -555,7 +555,7 @@ class MsrQueryChapter:
         metadata={
             "name": "VIEW",
             "type": "Attribute",
-            "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
+            "pattern": r"^(?:(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*)$",
         },
     )
     break_value: ChapterEnumBreakSimple | None = field(

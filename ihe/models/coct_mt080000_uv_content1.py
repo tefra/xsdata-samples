@@ -99,6 +99,6 @@ class CoctMt080000UvContent1:
             "name": "classCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

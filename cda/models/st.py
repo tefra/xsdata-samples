@@ -33,7 +33,7 @@ class St(Ed):
         metadata={
             "name": "mediaType",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
     compression: Any = field(

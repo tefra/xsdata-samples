@@ -25,7 +25,7 @@ class MileageDisplayType:
         metadata={
             "name": "City",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         },
     )
     surcharge: int | None = field(

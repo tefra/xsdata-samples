@@ -119,6 +119,6 @@ class CoctMt490000Uv04HealthCareProvider:
             "name": "classCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

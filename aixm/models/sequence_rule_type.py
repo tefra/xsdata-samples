@@ -32,7 +32,7 @@ class SequenceRuleType:
         metadata={
             "name": "axisOrder",
             "type": "Attribute",
-            "pattern": r"[\+\-][1-9][0-9]*",
+            "pattern": r"^(?:[\+\-][1-9][0-9]*)$",
             "tokens": True,
         },
     )

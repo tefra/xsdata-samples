@@ -22,7 +22,7 @@ class RepresentationMapType(RepresentationMapBaseType):
                     "name": "SourceCodelist",
                     "type": str,
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-                    "pattern": r".+\.codelist\.Codelist=.+|.+\.codelist\.ValueList=.+",
+                    "pattern": r"^(?:.+\.codelist\.Codelist=.+|.+\.codelist\.ValueList=.+)$",
                 },
                 {
                     "name": "SourceDataType",
@@ -42,7 +42,7 @@ class RepresentationMapType(RepresentationMapBaseType):
                     "name": "TargetCodelist",
                     "type": str,
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-                    "pattern": r".+\.codelist\.Codelist=.+|.+\.codelist\.ValueList=.+",
+                    "pattern": r"^(?:.+\.codelist\.Codelist=.+|.+\.codelist\.ValueList=.+)$",
                 },
                 {
                     "name": "TargetDataType",

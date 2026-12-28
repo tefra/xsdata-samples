@@ -18,7 +18,7 @@ class RoutingLegType:
             "name": "InboundOutboundCarrier",
             "type": "Element",
             "namespace": "http://www.opentravel.org/OTA/2003/05",
-            "pattern": r"\*|[A-Z][A-Z0-9]{1}|[A-Z0-9][A-Z][A-Z0-9]?",
+            "pattern": r"^(?:\*|[A-Z][A-Z0-9]{1}|[A-Z0-9][A-Z][A-Z0-9]?)$",
         },
     )
     inbound_carrier: list[str] = field(
@@ -27,7 +27,7 @@ class RoutingLegType:
             "name": "InboundCarrier",
             "type": "Element",
             "namespace": "http://www.opentravel.org/OTA/2003/05",
-            "pattern": r"\*|[A-Z][A-Z0-9]{1}|[A-Z0-9][A-Z][A-Z0-9]?",
+            "pattern": r"^(?:\*|[A-Z][A-Z0-9]{1}|[A-Z0-9][A-Z][A-Z0-9]?)$",
         },
     )
     outbound_carrier: list[str] = field(
@@ -36,7 +36,7 @@ class RoutingLegType:
             "name": "OutboundCarrier",
             "type": "Element",
             "namespace": "http://www.opentravel.org/OTA/2003/05",
-            "pattern": r"\*|[A-Z][A-Z0-9]{1}|[A-Z0-9][A-Z][A-Z0-9]?",
+            "pattern": r"^(?:\*|[A-Z][A-Z0-9]{1}|[A-Z0-9][A-Z][A-Z0-9]?)$",
         },
     )
     connect_point: list[str] = field(
@@ -45,6 +45,6 @@ class RoutingLegType:
             "name": "ConnectPoint",
             "type": "Element",
             "namespace": "http://www.opentravel.org/OTA/2003/05",
-            "pattern": r"\*|\?|\+|\.|[A-Z]{3,5}",
+            "pattern": r"^(?:\*|\?|\+|\.|[A-Z]{3,5})$",
         },
     )

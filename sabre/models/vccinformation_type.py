@@ -42,7 +42,7 @@ class VccinformationType:
         metadata={
             "name": "ValidatingCarrier",
             "type": "Attribute",
-            "pattern": r"[0-9A-Z]{2,3}",
+            "pattern": r"^(?:[0-9A-Z]{2,3})$",
         },
     )
     commission_amount: Decimal = field(

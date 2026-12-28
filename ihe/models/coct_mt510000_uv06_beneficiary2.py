@@ -85,6 +85,6 @@ class CoctMt510000Uv06Beneficiary2:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

@@ -29,6 +29,6 @@ class DimensionConstraintType:
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
             "min_occurs": 1,
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         },
     )

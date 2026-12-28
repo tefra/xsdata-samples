@@ -126,6 +126,6 @@ class CoctMt510000Uv06PersonalRelationship:
             "name": "classCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

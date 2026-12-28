@@ -42,7 +42,7 @@ class CompuGenericMath:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     level: str | None = field(
@@ -51,7 +51,7 @@ class CompuGenericMath:
             "name": "LEVEL",
             "type": "Attribute",
             "max_length": 128,
-            "pattern": r"[a-zA-Z]([a-zA-Z0-9]|_[a-zA-Z0-9])*_?",
+            "pattern": r"^(?:[a-zA-Z]([a-zA-Z0-9]|_[a-zA-Z0-9])*_?)$",
         },
     )
     content: list[object] = field(

@@ -118,6 +118,6 @@ class CoctMt290000Uv06Subject:
             "name": "typeCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

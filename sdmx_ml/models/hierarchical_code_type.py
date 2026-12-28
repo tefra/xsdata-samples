@@ -47,7 +47,7 @@ class HierarchicalCodeType(HierarchicalCodeBaseType):
             "name": "Code",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.codelist\.Code=.+",
+            "pattern": r"^(?:.+\.codelist\.Code=.+)$",
         }
     )
     hierarchical_code: tuple[HierarchicalCodeType, ...] = field(
@@ -64,7 +64,7 @@ class HierarchicalCodeType(HierarchicalCodeBaseType):
             "name": "Level",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         },
     )
     valid_from: XmlDateTime | None = field(

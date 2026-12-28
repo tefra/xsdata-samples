@@ -28,7 +28,7 @@ class ClinicalTrialNumber:
             "type": "Attribute",
             "min_length": 12,
             "max_length": 200,
-            "pattern": r"10.18810/[a-z-]+",
+            "pattern": r"^(?:10.18810/[a-z-]+)$",
         }
     )
     type_value: ClinicalTrialNumberType | None = field(

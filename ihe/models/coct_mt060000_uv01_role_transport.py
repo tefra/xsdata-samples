@@ -73,6 +73,6 @@ class CoctMt060000Uv01RoleTransport:
         metadata={
             "name": "classCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         }
     )

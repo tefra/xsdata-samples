@@ -121,6 +121,6 @@ class CoctMt510000Uv06ReplacementOf:
             "name": "typeCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

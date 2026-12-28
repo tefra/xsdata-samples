@@ -78,7 +78,7 @@ class Ad(AnyType):
         metadata={
             "name": "isNotOrdered",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
     content: list[object] = field(

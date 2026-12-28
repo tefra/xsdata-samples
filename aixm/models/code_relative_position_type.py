@@ -14,7 +14,7 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 class CodeRelativePositionType:
     value: str | CodeRelativePositionBaseTypeValue | None = field(
         metadata={
-            "pattern": r"OTHER(:(\w|_){1,58})?",
+            "pattern": r"^(?:OTHER(:([^\x00-#%-*,-/:;?@\[-\]_{}\x7f-\xa1\xab\xad\xb7\xbb\xbf\u2000-\u2043\u2045-\u2051\u2053-\u206f\u3000-\u3003\u3008-\u3011\u3014-\u301f]|_){1,58})?)$",
             "nillable": True,
         }
     )
@@ -23,6 +23,6 @@ class CodeRelativePositionType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
+            "pattern": r"^(?:other:[^\x00-#%-*,-/:;?@\[-\]_{}\x7f-\xa1\xab\xad\xb7\xbb\xbf\u2000-\u2043\u2045-\u2051\u2053-\u206f\u3000-\u3003\u3008-\u3011\u3014-\u301f]{2,})$",
         },
     )

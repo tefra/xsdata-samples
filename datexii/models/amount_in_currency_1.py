@@ -28,7 +28,7 @@ class AmountInCurrency1:
             "type": "Element",
             "namespace": "http://datex2.eu/schema/3/facilities",
             "max_length": 1024,
-            "pattern": r"[A-Z][A-Z][A-Z]",
+            "pattern": r"^(?:[A-Z][A-Z][A-Z])$",
         }
     )
     amount_in_currency_extension: ExtensionType | None = field(

@@ -32,6 +32,6 @@ class AttributeListBaseType(ComponentListType):
         default="AttributeDescriptor",
         metadata={
             "type": "Attribute",
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         },
     )

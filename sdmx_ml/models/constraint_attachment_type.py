@@ -91,7 +91,7 @@ class ConstraintAttachmentType:
     class DataProvider:
         value: str = field(
             metadata={
-                "pattern": r".+\.base\.DataProvider=.+:DATA_PROVIDERS\(.+\).+",
+                "pattern": r"^(?:.+\.base\.DataProvider=.+:DATA_PROVIDERS\(.+\).+)$",
             }
         )
 
@@ -99,7 +99,7 @@ class ConstraintAttachmentType:
     class MetadataProvider:
         value: str = field(
             metadata={
-                "pattern": r".+\.base\.MetadataProvider=.+:METADATA_PROVIDERS\(.+\).+",
+                "pattern": r"^(?:.+\.base\.MetadataProvider=.+:METADATA_PROVIDERS\(.+\).+)$",
             }
         )
 
@@ -107,7 +107,7 @@ class ConstraintAttachmentType:
     class DataStructure:
         value: str = field(
             metadata={
-                "pattern": r".+\.datastructure\.DataStructure=.+",
+                "pattern": r"^(?:.+\.datastructure\.DataStructure=.+)$",
             }
         )
 
@@ -115,7 +115,7 @@ class ConstraintAttachmentType:
     class MetadataStructure:
         value: str = field(
             metadata={
-                "pattern": r".+\.metadatastructure\.MetadataStructure=.+",
+                "pattern": r"^(?:.+\.metadatastructure\.MetadataStructure=.+)$",
             }
         )
 
@@ -123,7 +123,7 @@ class ConstraintAttachmentType:
     class Dataflow:
         value: str = field(
             metadata={
-                "pattern": r".+\.datastructure\.Dataflow=.+",
+                "pattern": r"^(?:.+\.datastructure\.Dataflow=.+)$",
             }
         )
 
@@ -131,7 +131,7 @@ class ConstraintAttachmentType:
     class Metadataflow:
         value: str = field(
             metadata={
-                "pattern": r".+\.metadatastructure\.Metadataflow=.+",
+                "pattern": r"^(?:.+\.metadatastructure\.Metadataflow=.+)$",
             }
         )
 
@@ -139,7 +139,7 @@ class ConstraintAttachmentType:
     class ProvisionAgreement:
         value: str = field(
             metadata={
-                "pattern": r".+\.registry\.ProvisionAgreement=.+",
+                "pattern": r"^(?:.+\.registry\.ProvisionAgreement=.+)$",
             }
         )
 
@@ -147,6 +147,6 @@ class ConstraintAttachmentType:
     class MetadataProvisionAgreement:
         value: str = field(
             metadata={
-                "pattern": r".+\.registry\.MetadataProvisionAgreement=.+",
+                "pattern": r"^(?:.+\.registry\.MetadataProvisionAgreement=.+)$",
             }
         )

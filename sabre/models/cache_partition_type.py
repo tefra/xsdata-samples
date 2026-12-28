@@ -11,6 +11,6 @@ class CachePartitionType:
         metadata={
             "name": "Name",
             "type": "Attribute",
-            "pattern": r"[A-Z0-9_]{1,}",
+            "pattern": r"^(?:[A-Z0-9_]{1,})$",
         }
     )

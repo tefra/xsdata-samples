@@ -18,7 +18,7 @@ class ReservationType:
         metadata={
             "name": "Status",
             "type": "Attribute",
-            "pattern": r"[A-Z]{1,2}",
+            "pattern": r"^(?:[A-Z]{1,2})$",
         },
     )
     real_status: str | None = field(
@@ -26,6 +26,6 @@ class ReservationType:
         metadata={
             "name": "RealStatus",
             "type": "Attribute",
-            "pattern": r"[A-Z]{1,2}",
+            "pattern": r"^(?:[A-Z]{1,2})$",
         },
     )

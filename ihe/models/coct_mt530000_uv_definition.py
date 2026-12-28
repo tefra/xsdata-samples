@@ -120,7 +120,7 @@ class CoctMt530000UvDefinition:
             "name": "typeCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
     context_control_code: ContextControl = field(
@@ -135,6 +135,6 @@ class CoctMt530000UvDefinition:
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

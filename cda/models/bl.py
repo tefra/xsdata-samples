@@ -23,6 +23,6 @@ class Bl(AnyType):
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

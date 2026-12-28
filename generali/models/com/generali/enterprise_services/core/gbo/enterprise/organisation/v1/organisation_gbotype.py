@@ -63,7 +63,7 @@ class OrganisationGbotype:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
             "length": 9,
-            "pattern": r"([0-9]{9})",
+            "pattern": r"^(?:([0-9]{9}))$",
         },
     )
     gunsnumber: str | None = field(
@@ -73,7 +73,7 @@ class OrganisationGbotype:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
             "length": 10,
-            "pattern": r"G([0-9]{9})",
+            "pattern": r"^(?:G([0-9]{9}))$",
         },
     )
     full_name: str | None = field(
@@ -98,7 +98,7 @@ class OrganisationGbotype:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
             "length": 10,
-            "pattern": r"G([0-9]{9})",
+            "pattern": r"^(?:G([0-9]{9}))$",
         },
     )
     ultimate_gunsname: str | None = field(
@@ -116,7 +116,7 @@ class OrganisationGbotype:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
             "length": 9,
-            "pattern": r"([0-9]{9})",
+            "pattern": r"^(?:([0-9]{9}))$",
         },
     )
     national_id: str | None = field(

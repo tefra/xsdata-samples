@@ -161,7 +161,7 @@ class Entry:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )
     align: AlignEnumSimple | None = field(
@@ -190,7 +190,7 @@ class Entry:
         metadata={
             "name": "COLSEP",
             "type": "Attribute",
-            "pattern": r"[0-1]",
+            "pattern": r"^(?:[0-1])$",
         },
     )
     morerows: str | None = field(
@@ -226,7 +226,7 @@ class Entry:
         metadata={
             "name": "ROWSEP",
             "type": "Attribute",
-            "pattern": r"[0-1]",
+            "pattern": r"^(?:[0-1])$",
         },
     )
     spanname: str | None = field(

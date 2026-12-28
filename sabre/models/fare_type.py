@@ -436,7 +436,7 @@ class FareType:
                 metadata={
                     "name": "CurrencyCode",
                     "type": "Attribute",
-                    "pattern": r"[a-zA-Z]{3}",
+                    "pattern": r"^(?:[a-zA-Z]{3})$",
                 },
             )
             decimal_places: int | None = field(
@@ -468,7 +468,7 @@ class FareType:
                         "type": "Attribute",
                         "min_length": 1,
                         "max_length": 15,
-                        "pattern": r"[A-Z0-9]+(/[A-Z0-9]+)?",
+                        "pattern": r"^(?:[A-Z0-9]+(/[A-Z0-9]+)?)$",
                     }
                 )
                 fare_component_id: int = field(
@@ -940,7 +940,7 @@ class FareType:
                         metadata={
                             "name": "AmountCurrency",
                             "type": "Attribute",
-                            "pattern": r"[a-zA-Z]{3}",
+                            "pattern": r"^(?:[a-zA-Z]{3})$",
                         },
                     )
                     markup_rule_source_pcc: str | None = field(
@@ -948,7 +948,7 @@ class FareType:
                         metadata={
                             "name": "MarkupRuleSourcePCC",
                             "type": "Attribute",
-                            "pattern": r"[0-9A-Z]{3,4}",
+                            "pattern": r"^(?:[0-9A-Z]{3,4})$",
                         },
                     )
                     markup_rule_item_number: int | None = field(
@@ -972,14 +972,14 @@ class FareType:
                         metadata={
                             "name": "TransactionType",
                             "type": "Attribute",
-                            "pattern": r"[0-9A-Za-z]+",
+                            "pattern": r"^(?:[0-9A-Za-z]+)$",
                         }
                     )
                     code: str = field(
                         metadata={
                             "name": "Code",
                             "type": "Attribute",
-                            "pattern": r"[0-9A-Za-z]{2,20}",
+                            "pattern": r"^(?:[0-9A-Za-z]{2,20})$",
                         }
                     )
 

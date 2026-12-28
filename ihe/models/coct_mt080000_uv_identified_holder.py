@@ -104,6 +104,6 @@ class CoctMt080000UvIdentifiedHolder:
         metadata={
             "name": "classCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

@@ -75,7 +75,7 @@ class PerilStructureType(BaseIdentifiedComponentType):
             "name": "CountryOfPerilCode",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
-            "pattern": r"[A-Z][A-Z]",
+            "pattern": r"^(?:[A-Z][A-Z])$",
         },
     )
     country_of_peril_name: str | None = field(

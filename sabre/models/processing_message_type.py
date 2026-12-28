@@ -19,7 +19,7 @@ class ProcessingMessageType:
         metadata={
             "name": "PricingSource",
             "type": "Attribute",
-            "pattern": r"[0-9A-Z_]{1,13}",
+            "pattern": r"^(?:[0-9A-Z_]{1,13})$",
         }
     )
     message: str = field(

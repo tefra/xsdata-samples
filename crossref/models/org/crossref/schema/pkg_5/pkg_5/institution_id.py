@@ -24,7 +24,7 @@ class InstitutionId:
 
     value: str = field(
         metadata={
-            "pattern": r"[hH][tT][tT][pP][sS]://.{1,50}",
+            "pattern": r"^(?:[hH][tT][tT][pP][sS]://.{1,50})$",
         }
     )
     type_value: InstitutionIdType = field(

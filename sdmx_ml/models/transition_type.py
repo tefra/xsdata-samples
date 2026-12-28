@@ -31,7 +31,7 @@ class TransitionType(TransitionBaseType):
             "name": "TargetStep",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r"[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)$",
         }
     )
     condition: tuple[TextType, ...] = field(
@@ -48,6 +48,6 @@ class TransitionType(TransitionBaseType):
         metadata={
             "name": "localID",
             "type": "Attribute",
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         },
     )

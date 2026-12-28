@@ -47,6 +47,6 @@ class Pq(Qty):
         default="1",
         metadata={
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

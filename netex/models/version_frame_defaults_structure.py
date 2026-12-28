@@ -72,6 +72,6 @@ class VersionFrameDefaultsStructure:
             "namespace": "http://www.netex.org.uk/netex",
             "min_length": 3,
             "max_length": 3,
-            "pattern": r"[A-Z][A-Z][A-Z]",
+            "pattern": r"^(?:[A-Z][A-Z][A-Z])$",
         },
     )

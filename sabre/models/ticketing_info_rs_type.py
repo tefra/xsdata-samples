@@ -55,7 +55,7 @@ class TicketingInfoRsType:
         metadata={
             "name": "eTicketNumber",
             "type": "Attribute",
-            "pattern": r"[0-9a-zA-Z]{1,14}",
+            "pattern": r"^(?:[0-9a-zA-Z]{1,14})$",
         },
     )
     ticket_time_limit: str | None = field(

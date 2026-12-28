@@ -56,7 +56,7 @@ class TransformationSchemeType(TransformationSchemeBaseType):
             "name": "VtlMappingScheme",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.transformation\.VtlMappingScheme=.+",
+            "pattern": r"^(?:.+\.transformation\.VtlMappingScheme=.+)$",
         },
     )
     name_personalisation_scheme: str | None = field(
@@ -65,7 +65,7 @@ class TransformationSchemeType(TransformationSchemeBaseType):
             "name": "NamePersonalisationScheme",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.transformation\.NamePersonalisationScheme=.+",
+            "pattern": r"^(?:.+\.transformation\.NamePersonalisationScheme=.+)$",
         },
     )
     custom_type_scheme: str | None = field(
@@ -74,7 +74,7 @@ class TransformationSchemeType(TransformationSchemeBaseType):
             "name": "CustomTypeScheme",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.transformation\.CustomTypeScheme=.+",
+            "pattern": r"^(?:.+\.transformation\.CustomTypeScheme=.+)$",
         },
     )
     ruleset_scheme: tuple[str, ...] = field(
@@ -83,7 +83,7 @@ class TransformationSchemeType(TransformationSchemeBaseType):
             "name": "RulesetScheme",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.transformation\.RulesetScheme=.+",
+            "pattern": r"^(?:.+\.transformation\.RulesetScheme=.+)$",
         },
     )
     user_defined_operator_scheme: tuple[str, ...] = field(
@@ -92,6 +92,6 @@ class TransformationSchemeType(TransformationSchemeBaseType):
             "name": "UserDefinedOperatorScheme",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.transformation\.UserDefinedOperatorScheme=.+",
+            "pattern": r"^(?:.+\.transformation\.UserDefinedOperatorScheme=.+)$",
         },
     )

@@ -156,7 +156,7 @@ class CoverGbotype(AgreementType):
             "name": "CountryOfBusiness",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
-            "pattern": r"[A-Z][A-Z]",
+            "pattern": r"^(?:[A-Z][A-Z])$",
         },
     )
     cedants: CoverGbotypeCedants | None = field(
@@ -360,7 +360,7 @@ class CoverGbotype(AgreementType):
             "name": "CountryOfRisk",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
-            "pattern": r"[A-Z][A-Z]",
+            "pattern": r"^(?:[A-Z][A-Z])$",
         }
     )
     claims: CoverGbotypeClaims | None = field(

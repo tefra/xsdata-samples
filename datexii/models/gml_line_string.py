@@ -14,7 +14,7 @@ class GmlLineString:
             "name": "posList",
             "type": "Element",
             "namespace": "http://datex2.eu/schema/3/locationReferencing",
-            "pattern": r"[-+]?[0-9]*\.?[0-9]+(\s[-+]?[0-9]*\.?[0-9]+){3,}",
+            "pattern": r"^(?:[-+]?[0-9]*\.?[0-9]+([\t\n\r ][-+]?[0-9]*\.?[0-9]+){3,})$",
         }
     )
     gml_line_string_extension: ExtensionType | None = field(

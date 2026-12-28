@@ -152,7 +152,7 @@ class CoctMt530000UvSourceOf1:
         metadata={
             "name": "typeCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         }
     )
     inversion_ind: str | None = field(
@@ -160,7 +160,7 @@ class CoctMt530000UvSourceOf1:
         metadata={
             "name": "inversionInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
     context_control_code: ContextControl | None = field(
@@ -175,7 +175,7 @@ class CoctMt530000UvSourceOf1:
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
     negation_ind: str | None = field(
@@ -183,6 +183,6 @@ class CoctMt530000UvSourceOf1:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

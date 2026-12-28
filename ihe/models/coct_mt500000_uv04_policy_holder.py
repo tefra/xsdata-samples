@@ -126,6 +126,6 @@ class CoctMt500000Uv04PolicyHolder:
             "name": "classCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

@@ -365,7 +365,7 @@ class BaseMediaType:
             "type": "Attribute",
             "min_length": 4,
             "max_length": 255,
-            "pattern": r"[ .a-zA-Z0-9_-]+",
+            "pattern": r"^(?:[ .a-zA-Z0-9_-]+)$",
         },
     )
     av_type: AvTypeEnum = field(
@@ -448,7 +448,7 @@ class BaseMediaType:
             "type": "Attribute",
             "min_length": 4,
             "max_length": 255,
-            "pattern": r"[ .a-zA-Z0-9_-]+",
+            "pattern": r"^(?:[ .a-zA-Z0-9_-]+)$",
         },
     )
     adopt_quality_from_plus: bool | None = field(

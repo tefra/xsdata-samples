@@ -26,7 +26,7 @@ class CategorisationType(CategorisationBaseType):
             "name": "Source",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?",
+            "pattern": r"^(?:.+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?)$",
         },
     )
     target: str | None = field(
@@ -35,6 +35,6 @@ class CategorisationType(CategorisationBaseType):
             "name": "Target",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.categoryscheme\.Category=.+",
+            "pattern": r"^(?:.+\.categoryscheme\.Category=.+)$",
         },
     )

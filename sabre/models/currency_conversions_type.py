@@ -31,7 +31,7 @@ class CurrencyConversionsType:
             metadata={
                 "name": "From",
                 "type": "Attribute",
-                "pattern": r"[a-zA-Z]{3}",
+                "pattern": r"^(?:[a-zA-Z]{3})$",
             },
         )
         to: str | None = field(
@@ -39,7 +39,7 @@ class CurrencyConversionsType:
             metadata={
                 "name": "To",
                 "type": "Attribute",
-                "pattern": r"[a-zA-Z]{3}",
+                "pattern": r"^(?:[a-zA-Z]{3})$",
             },
         )
         rate_of_exchange: float | None = field(

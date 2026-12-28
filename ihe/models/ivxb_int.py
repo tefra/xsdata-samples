@@ -24,6 +24,6 @@ class IvxbInt(Int):
         default="true",
         metadata={
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

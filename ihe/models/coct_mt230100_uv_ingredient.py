@@ -74,6 +74,6 @@ class CoctMt230100UvIngredient:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

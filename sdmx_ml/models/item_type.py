@@ -53,7 +53,7 @@ class ItemType(ItemBaseType):
                     "name": "Parent",
                     "type": str,
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-                    "pattern": r"[A-Za-z0-9_@$\-]+",
+                    "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
                 },
                 {
                     "name": "CustomType",
@@ -161,7 +161,7 @@ class BaseOrganisationType(ItemType):
                     "name": "Parent",
                     "type": str,
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-                    "pattern": r"[A-Za-z0-9_@$\-]+",
+                    "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
                 },
             ),
         },
@@ -213,7 +213,7 @@ class CodeType(ItemType):
                     "name": "Parent",
                     "type": str,
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-                    "pattern": r"[A-Za-z0-9_@$\-]+",
+                    "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
                 },
             ),
         },
@@ -237,7 +237,7 @@ class ConceptBaseType(ItemType):
                     "name": "Parent",
                     "type": str,
                     "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-                    "pattern": r"[A-Za-z0-9_@$\-]+",
+                    "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
                 },
             ),
         },
@@ -451,7 +451,7 @@ class ReportingCategoryType(ReportingCategoryBaseType):
     class StructuralMetadata:
         value: str = field(
             metadata={
-                "pattern": r".+\.datastructure\.DataStructure=.+|.+\.metadatastructure\.MetadataStructure=.+",
+                "pattern": r"^(?:.+\.datastructure\.DataStructure=.+|.+\.metadatastructure\.MetadataStructure=.+)$",
             }
         )
 
@@ -459,7 +459,7 @@ class ReportingCategoryType(ReportingCategoryBaseType):
     class ProvisioningMetadata:
         value: str = field(
             metadata={
-                "pattern": r".+\.datastructure\.Dataflow=.+|.+\.metadatastructure\.Metadataflow=.+",
+                "pattern": r"^(?:.+\.datastructure\.Dataflow=.+|.+\.metadatastructure\.Metadataflow=.+)$",
             }
         )
 
@@ -980,7 +980,7 @@ class VtlMappingType(VtlMappingBaseType):
     class Dataflow:
         value: str = field(
             metadata={
-                "pattern": r".+\.datastructure\.Dataflow=.+",
+                "pattern": r"^(?:.+\.datastructure\.Dataflow=.+)$",
             }
         )
 
@@ -988,7 +988,7 @@ class VtlMappingType(VtlMappingBaseType):
     class Codelist:
         value: str = field(
             metadata={
-                "pattern": r".+\.codelist\.Codelist=.+",
+                "pattern": r"^(?:.+\.codelist\.Codelist=.+)$",
             }
         )
 
@@ -996,7 +996,7 @@ class VtlMappingType(VtlMappingBaseType):
     class Concept:
         value: str = field(
             metadata={
-                "pattern": r".+\.conceptscheme\.Concept=.+",
+                "pattern": r"^(?:.+\.conceptscheme\.Concept=.+)$",
             }
         )
 

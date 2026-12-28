@@ -34,7 +34,7 @@ class StructureSpecificDataStructureType(DataStructureTypeAbstract):
         metadata={
             "name": "dimensionAtObservation",
             "type": "Attribute",
-            "pattern": r"[A-Za-z][A-Za-z0-9_\-]*",
+            "pattern": r"^(?:[A-Za-z][A-Za-z0-9_\-]*)$",
         }
     )
     explicit_measures: bool = field(

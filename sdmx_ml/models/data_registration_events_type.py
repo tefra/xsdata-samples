@@ -102,7 +102,7 @@ class DataRegistrationEventsType:
     class RegistrationId:
         value: str = field(
             metadata={
-                "pattern": r"[A-Za-z0-9_@$\-]+",
+                "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
             }
         )
 
@@ -110,7 +110,7 @@ class DataRegistrationEventsType:
     class ProvisionAgreement:
         value: str = field(
             metadata={
-                "pattern": r".+\.registry\.ProvisionAgreement=.+",
+                "pattern": r"^(?:.+\.registry\.ProvisionAgreement=.+)$",
             }
         )
 
@@ -118,7 +118,7 @@ class DataRegistrationEventsType:
     class DataProvider:
         value: str = field(
             metadata={
-                "pattern": r".+\.base\.DataProvider=.+:DATA_PROVIDERS\(.+\).+",
+                "pattern": r"^(?:.+\.base\.DataProvider=.+:DATA_PROVIDERS\(.+\).+)$",
             }
         )
 
@@ -134,6 +134,6 @@ class DataRegistrationEventsType:
     class Category:
         value: str = field(
             metadata={
-                "pattern": r".+\.categoryscheme\.Category=.+",
+                "pattern": r"^(?:.+\.categoryscheme\.Category=.+)$",
             }
         )

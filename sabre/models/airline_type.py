@@ -17,13 +17,13 @@ class AirlineType:
         metadata={
             "name": "Operating",
             "type": "Attribute",
-            "pattern": r"[0-9A-Z]{2,3}",
+            "pattern": r"^(?:[0-9A-Z]{2,3})$",
         }
     )
     marketing: str = field(
         metadata={
             "name": "Marketing",
             "type": "Attribute",
-            "pattern": r"[0-9A-Z]{2,3}",
+            "pattern": r"^(?:[0-9A-Z]{2,3})$",
         }
     )

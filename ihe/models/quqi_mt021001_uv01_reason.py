@@ -68,6 +68,6 @@ class QuqiMt021001Uv01Reason:
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

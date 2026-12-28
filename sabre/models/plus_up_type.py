@@ -31,14 +31,14 @@ class PlusUpType:
         metadata={
             "name": "OriginCity",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         }
     )
     destination_city: str = field(
         metadata={
             "name": "DestinationCity",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         }
     )
     fare_origin_city: str | None = field(
@@ -46,7 +46,7 @@ class PlusUpType:
         metadata={
             "name": "FareOriginCity",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         },
     )
     fare_destination_city: str | None = field(
@@ -54,7 +54,7 @@ class PlusUpType:
         metadata={
             "name": "FareDestinationCity",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         },
     )
     via_city: str | None = field(
@@ -62,7 +62,7 @@ class PlusUpType:
         metadata={
             "name": "ViaCity",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         },
     )
     message: str | None = field(
@@ -77,6 +77,6 @@ class PlusUpType:
         metadata={
             "name": "CountryOfPayment",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{2}",
+            "pattern": r"^(?:[a-zA-Z]{2})$",
         },
     )

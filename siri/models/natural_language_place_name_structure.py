@@ -20,7 +20,7 @@ class NaturalLanguagePlaceNameStructure:
     value: str = field(
         metadata={
             "min_length": 1,
-            "pattern": r"[^,\[\]\{\}\?$%\^=@#;:]+",
+            "pattern": r"^(?:[^,\[\]\{\}\?$%\^=@#;:]+)$",
         }
     )
     lang: str | LangValue | None = field(

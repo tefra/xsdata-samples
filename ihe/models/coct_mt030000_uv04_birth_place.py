@@ -100,6 +100,6 @@ class CoctMt030000Uv04BirthPlace:
         metadata={
             "name": "classCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )

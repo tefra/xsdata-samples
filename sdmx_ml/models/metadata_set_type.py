@@ -82,7 +82,7 @@ class MetadataSetType(MetadataSetBaseType):
             "name": "Target",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/metadata/generic",
-            "pattern": r".+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?|.+\)(\.\*(\.\*)*)?",
+            "pattern": r"^(?:.+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?|.+\)(\.\*(\.\*)*)?)$",
         },
     )
     attribute: tuple[Attribute1, ...] = field(
@@ -132,7 +132,7 @@ class MetadataSetType(MetadataSetBaseType):
     class MetadataProvisionAgreement:
         value: str = field(
             metadata={
-                "pattern": r".+\.registry\.MetadataProvisionAgreement=.+",
+                "pattern": r"^(?:.+\.registry\.MetadataProvisionAgreement=.+)$",
             }
         )
 
@@ -140,6 +140,6 @@ class MetadataSetType(MetadataSetBaseType):
     class Metadataflow:
         value: str = field(
             metadata={
-                "pattern": r".+\.metadatastructure\.Metadataflow=.+",
+                "pattern": r"^(?:.+\.metadatastructure\.Metadataflow=.+)$",
             }
         )

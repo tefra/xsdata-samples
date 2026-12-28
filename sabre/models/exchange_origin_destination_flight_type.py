@@ -87,7 +87,7 @@ class ExchangeOriginDestinationFlightType:
             "name": "BookingDateTime",
             "type": "Element",
             "namespace": "http://www.opentravel.org/OTA/2003/05",
-            "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?",
+            "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?)$",
         },
     )
     fare: ExchangeOriginDestinationFlightType.Fare = field(
@@ -115,14 +115,14 @@ class ExchangeOriginDestinationFlightType:
         metadata={
             "name": "DepartureDateTime",
             "type": "Attribute",
-            "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?",
+            "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?)$",
         }
     )
     arrival_date_time: str = field(
         metadata={
             "name": "ArrivalDateTime",
             "type": "Attribute",
-            "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?",
+            "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?)$",
         }
     )
     marriage_status: str | None = field(
@@ -136,7 +136,7 @@ class ExchangeOriginDestinationFlightType:
         metadata={
             "name": "Type",
             "type": "Attribute",
-            "pattern": r"[AKO]",
+            "pattern": r"^(?:[AKO])$",
         }
     )
     flown: bool = field(
@@ -150,7 +150,7 @@ class ExchangeOriginDestinationFlightType:
         metadata={
             "name": "ClassOfService",
             "type": "Attribute",
-            "pattern": r"[A-Z]{1,2}",
+            "pattern": r"^(?:[A-Z]{1,2})$",
         }
     )
 
@@ -181,7 +181,7 @@ class ExchangeOriginDestinationFlightType:
                 metadata={
                     "name": "Value",
                     "type": "Attribute",
-                    "pattern": r"(\+|-)?([0-9]+(\.[0-9]*)?|\.[0-9]+)%?",
+                    "pattern": r"^(?:(\+|-)?([0-9]+(\.[0-9]*)?|\.[0-9]+)%?)$",
                 }
             )
             currency: str | None = field(
@@ -189,7 +189,7 @@ class ExchangeOriginDestinationFlightType:
                 metadata={
                     "name": "Currency",
                     "type": "Attribute",
-                    "pattern": r"[a-zA-Z]{3}",
+                    "pattern": r"^(?:[a-zA-Z]{3})$",
                 },
             )
             group: int | None = field(

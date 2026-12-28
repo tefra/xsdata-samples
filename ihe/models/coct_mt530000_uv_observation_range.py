@@ -101,6 +101,6 @@ class CoctMt530000UvObservationRange:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

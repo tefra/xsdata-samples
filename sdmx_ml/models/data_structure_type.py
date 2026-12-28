@@ -38,7 +38,7 @@ class DataStructureType(DataStructureBaseType):
             "name": "Metadata",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.metadatastructure\.MetadataStructure=.+",
+            "pattern": r"^(?:.+\.metadatastructure\.MetadataStructure=.+)$",
         },
     )
     evolving_structure: bool = field(

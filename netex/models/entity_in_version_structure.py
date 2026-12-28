@@ -820,7 +820,7 @@ class ValidDuringVersionStructure(ValidBetweenVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                     "min_length": 7,
                     "max_length": 7,
-                    "pattern": r"([Y | N])*",
+                    "pattern": r"^(?:([Y | N])*)$",
                 },
             ),
         },

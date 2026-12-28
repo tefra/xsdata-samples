@@ -3277,7 +3277,7 @@ class ByteSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"1|2",
+            "pattern": r"^(?:1|2)$",
         }
     )
 
@@ -3299,7 +3299,7 @@ class DateSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"[^\-]{4}\-[^\-]{2}\-[^\-]{2}",
+            "pattern": r"^(?:[^\-]{4}\-[^\-]{2}\-[^\-]{2})$",
         }
     )
 
@@ -3343,7 +3343,7 @@ class DecimalSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{4}\.\d{2}",
+            "pattern": r"^(?:\d{4}\.\d{2})$",
         }
     )
 
@@ -3391,7 +3391,7 @@ class DoubleSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{3}",
+            "pattern": r"^(?:\d{3})$",
         }
     )
 
@@ -3463,7 +3463,7 @@ class FloatSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{3}",
+            "pattern": r"^(?:\d{3})$",
         }
     )
 
@@ -3485,7 +3485,7 @@ class GDaySimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"---01|---11|---31",
+            "pattern": r"^(?:---01|---11|---31)$",
         }
     )
 
@@ -3507,7 +3507,7 @@ class GMonthDaySimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"--12-01|--11-01|--10-01",
+            "pattern": r"^(?:--12-01|--11-01|--10-01)$",
         }
     )
 
@@ -3529,7 +3529,7 @@ class GMonthSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"--10|--11|--12",
+            "pattern": r"^(?:--10|--11|--12)$",
         }
     )
 
@@ -3560,7 +3560,7 @@ class GYearMonthSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"2001-12|2002-12|2003-12",
+            "pattern": r"^(?:2001-12|2002-12|2003-12)$",
         }
     )
 
@@ -3573,7 +3573,7 @@ class GYearSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"2008|2009|2010",
+            "pattern": r"^(?:2008|2009|2010)$",
         }
     )
 
@@ -3816,7 +3816,7 @@ class IntSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{3}",
+            "pattern": r"^(?:\d{3})$",
         }
     )
 
@@ -3838,7 +3838,7 @@ class IntegerSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"[+\-]?([1-9][0-9]*)|0",
+            "pattern": r"^(?:[+\-]?([1-9][0-9]*)|0)$",
         }
     )
 
@@ -3892,7 +3892,7 @@ class LongSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{3}",
+            "pattern": r"^(?:\d{3})$",
         }
     )
 
@@ -3941,7 +3941,7 @@ class NonNegativeIntegerSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{3}",
+            "pattern": r"^(?:\d{3})$",
         }
     )
 
@@ -3981,7 +3981,7 @@ class PositiveIntegerSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{3}",
+            "pattern": r"^(?:\d{3})$",
         }
     )
 
@@ -4134,7 +4134,7 @@ class ShortSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{3}",
+            "pattern": r"^(?:\d{3})$",
         }
     )
 
@@ -4174,7 +4174,7 @@ class StringSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{3}",
+            "pattern": r"^(?:\d{3})$",
         }
     )
 
@@ -4223,7 +4223,7 @@ class TokenSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"1|2",
+            "pattern": r"^(?:1|2)$",
         }
     )
 
@@ -4290,7 +4290,7 @@ class UnsignedIntSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{3}",
+            "pattern": r"^(?:\d{3})$",
         }
     )
 
@@ -4312,7 +4312,7 @@ class UnsignedLongSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{3}",
+            "pattern": r"^(?:\d{3})$",
         }
     )
 
@@ -4334,7 +4334,7 @@ class UnsignedShortSimpleTypePattern:
 
     value: str = field(
         metadata={
-            "pattern": r"\d{3}",
+            "pattern": r"^(?:\d{3})$",
         }
     )
 

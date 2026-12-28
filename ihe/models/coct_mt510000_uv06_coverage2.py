@@ -116,7 +116,7 @@ class CoctMt510000Uv06Coverage2:
             "name": "typeCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
     negation_ind: str | None = field(
@@ -124,6 +124,6 @@ class CoctMt510000Uv06Coverage2:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

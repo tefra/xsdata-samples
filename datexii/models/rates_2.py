@@ -21,7 +21,7 @@ class Rates2:
             "type": "Element",
             "namespace": "http://datex2.eu/schema/3/afirFacilities",
             "max_length": 1024,
-            "pattern": r"[A-Z][A-Z][A-Z]",
+            "pattern": r"^(?:[A-Z][A-Z][A-Z])$",
         },
     )
     payment: Payment | None = field(

@@ -146,7 +146,7 @@ class CoctMt530000UvCriterion:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -237,7 +237,7 @@ class CoctMt530000UvPrecondition2:
             "name": "typeCode",
             "type": "Attribute",
             "required": True,
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
     context_control_code: ContextControl = field(
@@ -252,6 +252,6 @@ class CoctMt530000UvPrecondition2:
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

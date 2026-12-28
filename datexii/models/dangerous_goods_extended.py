@@ -18,7 +18,7 @@ class DangerousGoodsExtended(HazardousMaterials):
             "namespace": "http://datex2.eu/schema/3/commonExtension",
             "max_occurs": 13,
             "max_length": 1024,
-            "pattern": r"[1-9]|[4-6].[1-2]|4.3",
+            "pattern": r"^(?:[1-9]|[4-6].[1-2]|4.3)$",
         },
     )
     dangerous_goods_extended_extension: ExtensionType | None = field(

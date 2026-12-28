@@ -97,7 +97,7 @@ class ExchangeType:
         metadata={
             "name": "OriginalTktIssueDateTime",
             "type": "Attribute",
-            "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}(T[0-9]{2}:[0-9]{2}:[0-9]{2})?",
+            "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2}(T[0-9]{2}:[0-9]{2}:[0-9]{2})?)$",
         }
     )
     exchanged_tkt_issue_date_time: str | None = field(
@@ -105,7 +105,7 @@ class ExchangeType:
         metadata={
             "name": "ExchangedTktIssueDateTime",
             "type": "Attribute",
-            "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}(T[0-9]{2}:[0-9]{2}:[0-9]{2})?",
+            "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2}(T[0-9]{2}:[0-9]{2}:[0-9]{2})?)$",
         },
     )
     previous_exchange_date_time: str | None = field(
@@ -113,7 +113,7 @@ class ExchangeType:
         metadata={
             "name": "PreviousExchangeDateTime",
             "type": "Attribute",
-            "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}(T[0-9]{2}:[0-9]{2}:[0-9]{2})?",
+            "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2}(T[0-9]{2}:[0-9]{2}:[0-9]{2})?)$",
         },
     )
     number_of_tax_boxes: int | None = field(

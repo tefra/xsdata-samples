@@ -81,7 +81,7 @@ class VoluntaryChangesType:
             metadata={
                 "name": "CurrencyCode",
                 "type": "Attribute",
-                "pattern": r"[a-zA-Z]{3}",
+                "pattern": r"^(?:[a-zA-Z]{3})$",
             },
         )
         decimal_places: int | None = field(

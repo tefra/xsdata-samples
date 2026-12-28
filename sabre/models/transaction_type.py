@@ -451,7 +451,7 @@ class TransactionType:
                 metadata={
                     "name": "Code",
                     "type": "Attribute",
-                    "pattern": r"[A-Za-z0-9_]+(/[A-Za-z0-9_]+)*",
+                    "pattern": r"^(?:[A-Za-z0-9_]+(/[A-Za-z0-9_]+)*)$",
                 }
             )
 

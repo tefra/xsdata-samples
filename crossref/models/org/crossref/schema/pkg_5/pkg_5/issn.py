@@ -23,7 +23,7 @@ class Issn:
         metadata={
             "min_length": 8,
             "max_length": 9,
-            "pattern": r"\d{4}-?\d{3}[\dX]",
+            "pattern": r"^(?:\d{4}-?\d{3}[\dX])$",
         }
     )
     media_type: MediaTypeAttsMediaType = field(

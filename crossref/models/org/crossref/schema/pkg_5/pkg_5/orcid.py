@@ -17,7 +17,7 @@ class Orcid:
 
     value: str = field(
         metadata={
-            "pattern": r"https?://orcid.org/[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9]{3}[X0-9]{1}",
+            "pattern": r"^(?:https?://orcid.org/[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9]{3}[X0-9]{1})$",
         }
     )
     authenticated: bool = field(

@@ -23,7 +23,7 @@ class Isbn:
         metadata={
             "min_length": 10,
             "max_length": 17,
-            "pattern": r"(97(8|9)-)?\d[\d \-]+[\dX]",
+            "pattern": r"^(?:(97(8|9)-)?\d[\d \-]+[\dX])$",
         }
     )
     media_type: MediaTypeAttsMediaType = field(

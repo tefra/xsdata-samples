@@ -69,6 +69,6 @@ class CoctMt510000Uv06CoveredParty2:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )

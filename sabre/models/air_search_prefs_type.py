@@ -424,7 +424,7 @@ class AirSearchPrefsType:
                 "name": "DepartureWindow",
                 "type": "Element",
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
-                "pattern": r"([0-2][0-9][0-5][0-9]){2}",
+                "pattern": r"^(?:([0-2][0-9][0-5][0-9]){2})$",
             },
         )
         arrival_window: str | None = field(
@@ -433,7 +433,7 @@ class AirSearchPrefsType:
                 "name": "ArrivalWindow",
                 "type": "Element",
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
-                "pattern": r"([0-2][0-9][0-5][0-9]){2}",
+                "pattern": r"^(?:([0-2][0-9][0-5][0-9]){2})$",
             },
         )
         exclude_vendor_pref: list[
@@ -1108,7 +1108,7 @@ class AirSearchPrefsType:
                 "name": "SettlementMethod",
                 "type": "Element",
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
-                "pattern": r"[a-zA-Z0-9]{3}",
+                "pattern": r"^(?:[a-zA-Z0-9]{3})$",
             },
         )
         flight_repeat_limit: (
@@ -1790,7 +1790,7 @@ class AirSearchPrefsType:
                     metadata={
                         "name": "Code",
                         "type": "Attribute",
-                        "pattern": r"[0-9A-Z]{2,3}",
+                        "pattern": r"^(?:[0-9A-Z]{2,3})$",
                     }
                 )
 
@@ -1800,7 +1800,7 @@ class AirSearchPrefsType:
                     metadata={
                         "name": "Code",
                         "type": "Attribute",
-                        "pattern": r"[a-zA-Z]{2}",
+                        "pattern": r"^(?:[a-zA-Z]{2})$",
                     }
                 )
 
@@ -1948,14 +1948,14 @@ class AirSearchPrefsType:
                         metadata={
                             "name": "Begin",
                             "type": "Attribute",
-                            "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
+                            "pattern": r"^(?:([0-1][0-9]|2[0-3])[0-5][0-9])$",
                         }
                     )
                     end: str = field(
                         metadata={
                             "name": "End",
                             "type": "Attribute",
-                            "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
+                            "pattern": r"^(?:([0-1][0-9]|2[0-3])[0-5][0-9])$",
                         }
                     )
                     percentage: int = field(
@@ -2090,7 +2090,7 @@ class AirSearchPrefsType:
                 metadata={
                     "name": "RelativePriceThreshold",
                     "type": "Attribute",
-                    "pattern": r"0|-?[1-9][0-9]*%?",
+                    "pattern": r"^(?:0|-?[1-9][0-9]*%?)$",
                 },
             )
 
@@ -2112,14 +2112,14 @@ class AirSearchPrefsType:
                 metadata={
                     "name": "Code",
                     "type": "Attribute",
-                    "pattern": r"[a-zA-Z]{2}",
+                    "pattern": r"^(?:[a-zA-Z]{2})$",
                 }
             )
             prefer_level: str = field(
                 metadata={
                     "name": "PreferLevel",
                     "type": "Attribute",
-                    "pattern": r"Unacceptable",
+                    "pattern": r"^(?:Unacceptable)$",
                 }
             )
 

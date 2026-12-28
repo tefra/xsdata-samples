@@ -99,6 +99,6 @@ class PrpaMt201303Uv02OtherIds:
         metadata={
             "name": "classCode",
             "type": "Attribute",
-            "pattern": r"[^\s]+",
+            "pattern": r"^(?:[^\t\n\r ]+)$",
         }
     )

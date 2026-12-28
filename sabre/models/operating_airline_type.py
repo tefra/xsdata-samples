@@ -18,6 +18,6 @@ class OperatingAirlineType(CompanyNameType):
         metadata={
             "name": "FlightNumber",
             "type": "Attribute",
-            "pattern": r"[0-9]{1,4}[A-Z]?",
+            "pattern": r"^(?:[0-9]{1,4}[A-Z]?)$",
         },
     )

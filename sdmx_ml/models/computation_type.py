@@ -43,7 +43,7 @@ class ComputationType(AnnotableType):
         metadata={
             "name": "localID",
             "type": "Attribute",
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         },
     )
     software_package: str | None = field(

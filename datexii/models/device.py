@@ -81,7 +81,7 @@ class Device:
             "type": "Element",
             "namespace": "http://datex2.eu/schema/3/faultAndStatus",
             "max_length": 1024,
-            "pattern": r"((1?[0-9]?[0-9]|2[0-4][0-9]|25[0-5])\.){3}(1?[0-9]?[0-9]|2[0-4][0-9]|25[0-5])",
+            "pattern": r"^(?:((1?[0-9]?[0-9]|2[0-4][0-9]|25[0-5])\.){3}(1?[0-9]?[0-9]|2[0-4][0-9]|25[0-5]))$",
         },
     )
     port_number: int | None = field(

@@ -93,7 +93,7 @@ class PriceRequestInformationType:
         metadata={
             "name": "CurrencyCode",
             "type": "Attribute",
-            "pattern": r"[a-zA-Z]{3}",
+            "pattern": r"^(?:[a-zA-Z]{3})$",
         },
     )
     pricing_source: RequestPricingSourceType | None = field(
@@ -724,7 +724,7 @@ class PriceRequestInformationType:
                     "name": "CountryCode",
                     "type": "Element",
                     "namespace": "http://www.opentravel.org/OTA/2003/05",
-                    "pattern": r"[a-zA-Z]{2}",
+                    "pattern": r"^(?:[a-zA-Z]{2})$",
                 },
             )
             city_code: str | None = field(
@@ -733,7 +733,7 @@ class PriceRequestInformationType:
                     "name": "CityCode",
                     "type": "Element",
                     "namespace": "http://www.opentravel.org/OTA/2003/05",
-                    "pattern": r"[a-zA-Z]{3}",
+                    "pattern": r"^(?:[a-zA-Z]{3})$",
                 },
             )
             type_value: PassengerStatusType = field(
@@ -771,7 +771,7 @@ class PriceRequestInformationType:
                 metadata={
                     "name": "Dual",
                     "type": "Attribute",
-                    "pattern": r"[a-zA-Z]{3}",
+                    "pattern": r"^(?:[a-zA-Z]{3})$",
                 },
             )
             moverride: bool | None = field(
@@ -838,7 +838,7 @@ class PriceRequestInformationType:
                 metadata={
                     "name": "Value",
                     "type": "Attribute",
-                    "pattern": r"(\+|-)?([0-9]+(\.[0-9]*)?|\.[0-9]+)%?",
+                    "pattern": r"^(?:(\+|-)?([0-9]+(\.[0-9]*)?|\.[0-9]+)%?)$",
                 }
             )
             currency: str | None = field(
@@ -846,7 +846,7 @@ class PriceRequestInformationType:
                 metadata={
                     "name": "Currency",
                     "type": "Attribute",
-                    "pattern": r"[a-zA-Z]{3}",
+                    "pattern": r"^(?:[a-zA-Z]{3})$",
                 },
             )
 
@@ -874,7 +874,7 @@ class PriceRequestInformationType:
             metadata={
                 "name": "Code",
                 "type": "Attribute",
-                "pattern": r"[A-Za-z]{3}[0-9]{2}",
+                "pattern": r"^(?:[A-Za-z]{3}[0-9]{2})$",
             },
         )
         code_context: str | None = field(

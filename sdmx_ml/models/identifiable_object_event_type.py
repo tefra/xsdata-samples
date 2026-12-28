@@ -55,6 +55,6 @@ class IdentifiableObjectEventType:
         value: str | WildCardValueType = field(
             default=WildCardValueType.PERCENT_SIGN,
             metadata={
-                "pattern": r"[A-Za-z0-9_@$\-]+",
+                "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
             },
         )

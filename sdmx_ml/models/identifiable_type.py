@@ -34,14 +34,14 @@ class IdentifiableType(AnnotableType):
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         },
     )
     urn: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r".+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?",
+            "pattern": r"^(?:.+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?)$",
         },
     )
     uri: str | None = field(

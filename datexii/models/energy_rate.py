@@ -39,7 +39,7 @@ class EnergyRate:
             "namespace": "http://datex2.eu/schema/3/afirEnergyInfrastructure",
             "min_occurs": 1,
             "max_length": 1024,
-            "pattern": r"[A-Z][A-Z][A-Z]",
+            "pattern": r"^(?:[A-Z][A-Z][A-Z])$",
         },
     )
     rate_name: MultilingualString | None = field(

@@ -37,7 +37,7 @@ class BaseSystemTraceabilityType(BaseHeaderType):
             "name": "CountryCode",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/headers/v1",
-            "pattern": r"[A-Z][A-Z]",
+            "pattern": r"^(?:[A-Z][A-Z])$",
         },
     )
     country_name: str | None = field(

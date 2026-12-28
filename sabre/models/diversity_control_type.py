@@ -38,7 +38,7 @@ class DiversityControlType:
             metadata={
                 "name": "Options",
                 "type": "Attribute",
-                "pattern": r"[1-9][0-9]*|0%?|100%|[1-9][0-9]?%",
+                "pattern": r"^(?:[1-9][0-9]*|0%?|100%|[1-9][0-9]?%)$",
             },
         )
         fare_cut_off: str | None = field(
@@ -46,7 +46,7 @@ class DiversityControlType:
             metadata={
                 "name": "FareCutOff",
                 "type": "Attribute",
-                "pattern": r"(0|100|[1-9][0-9]?)%",
+                "pattern": r"^(?:(0|100|[1-9][0-9]?)%)$",
             },
         )
 
@@ -171,7 +171,7 @@ class DiversityControlType:
                     metadata={
                         "name": "Options",
                         "type": "Attribute",
-                        "pattern": r"[1-9][0-9]*|0%?|100%|[1-9][0-9]?%",
+                        "pattern": r"^(?:[1-9][0-9]*|0%?|100%|[1-9][0-9]?%)$",
                     }
                 )
 
@@ -181,14 +181,14 @@ class DiversityControlType:
                     metadata={
                         "name": "Code",
                         "type": "Attribute",
-                        "pattern": r"[0-9A-Z]{2,3}",
+                        "pattern": r"^(?:[0-9A-Z]{2,3})$",
                     }
                 )
                 options: str = field(
                     metadata={
                         "name": "Options",
                         "type": "Attribute",
-                        "pattern": r"[1-9][0-9]*|0%?|100%|[1-9][0-9]?%",
+                        "pattern": r"^(?:[1-9][0-9]*|0%?|100%|[1-9][0-9]?%)$",
                     }
                 )
 
@@ -219,7 +219,7 @@ class DiversityControlType:
                     metadata={
                         "name": "Code",
                         "type": "Attribute",
-                        "pattern": r"[0-9A-Z]{2,3}",
+                        "pattern": r"^(?:[0-9A-Z]{2,3})$",
                     }
                 )
 
@@ -317,14 +317,14 @@ class DiversityControlType:
                         metadata={
                             "name": "Begin",
                             "type": "Attribute",
-                            "pattern": r"([0-1]?[0-9]|2[0-3]):[0-5][0-9]",
+                            "pattern": r"^(?:([0-1]?[0-9]|2[0-3]):[0-5][0-9])$",
                         }
                     )
                     end: str = field(
                         metadata={
                             "name": "End",
                             "type": "Attribute",
-                            "pattern": r"([0-1]?[0-9]|2[0-3]):[0-5][0-9]",
+                            "pattern": r"^(?:([0-1]?[0-9]|2[0-3]):[0-5][0-9])$",
                         }
                     )
                     options: str | None = field(
@@ -332,7 +332,7 @@ class DiversityControlType:
                         metadata={
                             "name": "Options",
                             "type": "Attribute",
-                            "pattern": r"[1-9][0-9]*|0%?|100%|[1-9][0-9]?%",
+                            "pattern": r"^(?:[1-9][0-9]*|0%?|100%|[1-9][0-9]?%)$",
                         },
                     )
 

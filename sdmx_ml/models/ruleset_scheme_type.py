@@ -30,6 +30,6 @@ class RulesetSchemeType(RulesetSchemeBaseType):
             "name": "VtlMappingScheme",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.transformation\.VtlMappingScheme=.+",
+            "pattern": r"^(?:.+\.transformation\.VtlMappingScheme=.+)$",
         },
     )

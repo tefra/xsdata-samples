@@ -252,7 +252,7 @@ class PocdMt000040Act:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -581,7 +581,7 @@ class PocdMt000040Component4:
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -880,7 +880,7 @@ class PocdMt000040EntryRelationship:
         metadata={
             "name": "inversionInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
     context_conduction_ind: str = field(
@@ -888,7 +888,7 @@ class PocdMt000040EntryRelationship:
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
     negation_ind: str | None = field(
@@ -896,7 +896,7 @@ class PocdMt000040EntryRelationship:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -1147,7 +1147,7 @@ class PocdMt000040Observation:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -1518,7 +1518,7 @@ class PocdMt000040Procedure:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -1915,7 +1915,7 @@ class PocdMt000040SubstanceAdministration:
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"true|false",
+            "pattern": r"^(?:true|false)$",
         },
     )
 

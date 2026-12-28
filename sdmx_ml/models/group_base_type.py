@@ -32,6 +32,6 @@ class GroupBaseType(ComponentListType):
     id: str = field(
         metadata={
             "type": "Attribute",
-            "pattern": r"[A-Za-z0-9_@$\-]+",
+            "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
         }
     )

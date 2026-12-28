@@ -30,7 +30,7 @@ class ValidatingCarrierType:
         metadata={
             "name": "Code",
             "type": "Attribute",
-            "pattern": r"[0-9A-Z]{2,3}",
+            "pattern": r"^(?:[0-9A-Z]{2,3})$",
         },
     )
 
@@ -40,7 +40,7 @@ class ValidatingCarrierType:
             metadata={
                 "name": "Code",
                 "type": "Attribute",
-                "pattern": r"[0-9A-Z]{2,3}",
+                "pattern": r"^(?:[0-9A-Z]{2,3})$",
             }
         )
         level: ValidatingCarrierPreferLevelType = field(

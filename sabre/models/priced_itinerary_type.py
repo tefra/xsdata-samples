@@ -108,7 +108,7 @@ class PricedItineraryType:
         metadata={
             "name": "OriginDestinationRPH",
             "type": "Attribute",
-            "pattern": r"[0-9]{1,8}",
+            "pattern": r"^(?:[0-9]{1,8})$",
         },
     )
     campaign_id: str | None = field(
@@ -359,7 +359,7 @@ class PricedItineraryType:
                         metadata={
                             "name": "Code",
                             "type": "Attribute",
-                            "pattern": r"[0-9A-Z]{1,3}",
+                            "pattern": r"^(?:[0-9A-Z]{1,3})$",
                         }
                     )
 
@@ -411,7 +411,7 @@ class PricedItineraryType:
                 metadata={
                     "name": "Code",
                     "type": "Attribute",
-                    "pattern": r"[A-Z][0-9A-Z]|[0-9A-Z][A-Z][0-9A-Z]?|[A-Za-z]{0}",
+                    "pattern": r"^(?:[A-Z][0-9A-Z]|[0-9A-Z][A-Z][0-9A-Z]?|[A-Za-z]{0})$",
                 }
             )
 

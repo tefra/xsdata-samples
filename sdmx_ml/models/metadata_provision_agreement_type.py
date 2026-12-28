@@ -37,7 +37,7 @@ class MetadataProvisionAgreementType(MetadataProvisionAgreementBaseType):
             "name": "Metadataflow",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.metadatastructure\.Metadataflow=.+",
+            "pattern": r"^(?:.+\.metadatastructure\.Metadataflow=.+)$",
         }
     )
     metadata_provider: str = field(
@@ -45,7 +45,7 @@ class MetadataProvisionAgreementType(MetadataProvisionAgreementBaseType):
             "name": "MetadataProvider",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.base\.MetadataProvider=.+:METADATA_PROVIDERS\(.+\).+",
+            "pattern": r"^(?:.+\.base\.MetadataProvider=.+:METADATA_PROVIDERS\(.+\).+)$",
         }
     )
     target: tuple[str, ...] = field(
@@ -54,6 +54,6 @@ class MetadataProvisionAgreementType(MetadataProvisionAgreementBaseType):
             "name": "Target",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?|.+\)(\.\*(\.\*)*)?",
+            "pattern": r"^(?:.+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?|.+\)(\.\*(\.\*)*)?)$",
         },
     )

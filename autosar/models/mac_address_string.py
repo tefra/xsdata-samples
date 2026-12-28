@@ -31,7 +31,7 @@ class MacAddressString:
 
     value: str = field(
         metadata={
-            "pattern": r"([0-9a-fA-F]{2}:){5}[0-9a-fA-F]{2}",
+            "pattern": r"^(?:([0-9a-fA-F]{2}:){5}[0-9a-fA-F]{2})$",
         }
     )
     s: str | None = field(
@@ -46,6 +46,6 @@ class MacAddressString:
         metadata={
             "name": "T",
             "type": "Attribute",
-            "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
+            "pattern": r"^(?:([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?)$",
         },
     )

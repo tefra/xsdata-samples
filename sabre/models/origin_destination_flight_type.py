@@ -88,7 +88,7 @@ class OriginDestinationFlightType:
             "name": "BookingDateTime",
             "type": "Element",
             "namespace": "http://www.opentravel.org/OTA/2003/05",
-            "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?",
+            "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?)$",
         },
     )
     fare: FareOptionalDetailsType | None = field(
@@ -117,14 +117,14 @@ class OriginDestinationFlightType:
         metadata={
             "name": "DepartureDateTime",
             "type": "Attribute",
-            "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?",
+            "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?)$",
         }
     )
     arrival_date_time: str = field(
         metadata={
             "name": "ArrivalDateTime",
             "type": "Attribute",
-            "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?",
+            "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?)$",
         }
     )
     marriage_status: str | None = field(
@@ -138,7 +138,7 @@ class OriginDestinationFlightType:
         metadata={
             "name": "Type",
             "type": "Attribute",
-            "pattern": r"[AKO]",
+            "pattern": r"^(?:[AKO])$",
         }
     )
     flown: bool = field(
@@ -153,7 +153,7 @@ class OriginDestinationFlightType:
         metadata={
             "name": "ClassOfService",
             "type": "Attribute",
-            "pattern": r"[A-Z]{1,2}",
+            "pattern": r"^(?:[A-Z]{1,2})$",
         },
     )
     shopped: bool = field(

@@ -28,6 +28,6 @@ class StructureUsageType(MaintainableType):
             "name": "Structure",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.datastructure\.DataStructure=.+|.+\.metadatastructure\.MetadataStructure=.+",
+            "pattern": r"^(?:.+\.datastructure\.DataStructure=.+|.+\.metadatastructure\.MetadataStructure=.+)$",
         },
     )

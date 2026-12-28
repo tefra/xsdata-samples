@@ -110,6 +110,6 @@ class NotifyRegistryEventType:
     class RegistrationId:
         value: str = field(
             metadata={
-                "pattern": r"[A-Za-z0-9_@$\-]+",
+                "pattern": r"^(?:[A-Za-z0-9_@$\-]+)$",
             }
         )

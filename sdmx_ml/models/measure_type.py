@@ -28,7 +28,7 @@ class MeasureType(MeasureBaseType):
             "name": "ConceptRole",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
-            "pattern": r".+\.conceptscheme\.Concept=.+",
+            "pattern": r"^(?:.+\.conceptscheme\.Concept=.+)$",
         },
     )
     usage: UsageType = field(

@@ -111,7 +111,7 @@ class AirItineraryPricingInfoType:
         metadata={
             "name": "PricingSource",
             "type": "Attribute",
-            "pattern": r"[0-9A-Z_]{1,13}",
+            "pattern": r"^(?:[0-9A-Z_]{1,13})$",
         },
     )
     pricing_sub_source: str | None = field(
@@ -120,7 +120,7 @@ class AirItineraryPricingInfoType:
             "name": "PricingSubSource",
             "type": "Attribute",
             "min_length": 1,
-            "pattern": r"[A-Z_]{1,}",
+            "pattern": r"^(?:[A-Z_]{1,})$",
         },
     )
     pseudo_city_code: str | None = field(
