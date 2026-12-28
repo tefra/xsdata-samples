@@ -2,6 +2,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from xsdata.models.datatype import XmlDate, XmlDateTime, XmlPeriod
+
 __NAMESPACE__ = "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure"
 
 
@@ -16,11 +18,7 @@ class TimePeriodRangeType:
         that the time period specified is included in the range.
     """
 
-    value: str = field(
-        metadata={
-            "pattern": r".{5}A1.*",
-        }
-    )
+    value: XmlPeriod | XmlDate | XmlDateTime | str = field()
     is_inclusive: bool = field(
         default=True,
         metadata={

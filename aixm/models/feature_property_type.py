@@ -1113,7 +1113,6 @@ class FeaturePropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -3040,7 +3039,6 @@ class ProcedurePropertyType1:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -4143,7 +4141,6 @@ class TargetPropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(

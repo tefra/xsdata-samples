@@ -96,7 +96,6 @@ class RegionType(AnnotableType):
         metadata={
             "name": "validFrom",
             "type": "Attribute",
-            "pattern": r".{5}A1.*",
         },
     )
     valid_to: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
@@ -104,6 +103,5 @@ class RegionType(AnnotableType):
         metadata={
             "name": "validTo",
             "type": "Attribute",
-            "pattern": r".{5}A1.*",
         },
     )

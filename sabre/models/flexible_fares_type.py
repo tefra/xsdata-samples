@@ -286,8 +286,6 @@ class FlexibleFaresType:
                 metadata={
                     "name": "Code",
                     "type": "Attribute",
-                    "min_length": 1,
-                    "max_length": 8,
                 }
             )
 

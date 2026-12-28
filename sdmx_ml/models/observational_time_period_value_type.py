@@ -24,8 +24,4 @@ class ObservationalTimePeriodValueType(ValueType):
             "type": "Ignore",
         },
     )
-    value: XmlPeriod | XmlDate | XmlDateTime | str = field(
-        metadata={
-            "pattern": r".{5}A1.*",
-        }
-    )
+    value: XmlPeriod | XmlDate | XmlDateTime | str = field()

@@ -147,7 +147,6 @@ class TimeInstantPropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -361,7 +360,6 @@ class TimeNodePropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -453,7 +451,6 @@ class TimePeriodPropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -581,7 +578,6 @@ class TimeEdgePropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -694,7 +690,6 @@ class TimePrimitivePropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(

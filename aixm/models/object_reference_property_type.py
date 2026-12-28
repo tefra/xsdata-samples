@@ -80,6 +80,5 @@ class ObjectReferencePropertyType:
             "name": "nilReason",
             "type": "Attribute",
             "namespace": "http://www.isotc211.org/2005/gco",
-            "pattern": r"other:\w{2,}",
         },
     )

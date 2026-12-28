@@ -205,7 +205,6 @@ class ScCrsPropertyType:
             "name": "nilReason",
             "type": "Attribute",
             "namespace": "http://www.isotc211.org/2005/gco",
-            "pattern": r"other:\w{2,}",
         },
     )
 
@@ -329,7 +328,6 @@ class ExVerticalExtentPropertyType:
             "name": "nilReason",
             "type": "Attribute",
             "namespace": "http://www.isotc211.org/2005/gco",
-            "pattern": r"other:\w{2,}",
         },
     )
 
@@ -462,7 +460,6 @@ class DomainOfValidity:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -798,7 +795,6 @@ class EngineeringDatumPropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -888,7 +884,6 @@ class GeodeticDatumPropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -978,7 +973,6 @@ class ImageDatumPropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -1082,7 +1076,6 @@ class VerticalDatumPropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -1172,7 +1165,6 @@ class TemporalDatumPropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -1827,7 +1819,6 @@ class GeodeticCrspropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -1912,7 +1903,6 @@ class GeographicCrspropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -2077,7 +2067,6 @@ class CrspropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -2364,7 +2353,6 @@ class GeneralConversionPropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -2619,7 +2607,6 @@ class SingleCrspropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(

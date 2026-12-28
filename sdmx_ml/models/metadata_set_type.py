@@ -125,7 +125,6 @@ class MetadataSetType(MetadataSetBaseType):
         metadata={
             "name": "publicationPeriod",
             "type": "Attribute",
-            "pattern": r".{5}A1.*",
         },
     )
 

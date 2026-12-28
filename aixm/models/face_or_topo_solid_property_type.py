@@ -96,7 +96,6 @@ class FaceOrTopoSolidPropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -193,7 +192,6 @@ class NodeOrEdgePropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -280,7 +278,6 @@ class NodePropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -367,7 +364,6 @@ class TopoSolidPropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -521,7 +517,6 @@ class DirectedNodePropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -694,7 +689,6 @@ class DirectedEdgePropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -891,7 +885,6 @@ class DirectedFacePropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -1073,7 +1066,6 @@ class DirectedTopoSolidPropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(

@@ -11,7 +11,6 @@ __NAMESPACE__ = "http://www.aixm.aero/schema/5.1.1"
 class CodeCommunicationChannelType:
     value: str | None = field(
         metadata={
-            "pattern": r"OTHER(:(\w|_){1,58})?",
             "nillable": True,
         }
     )

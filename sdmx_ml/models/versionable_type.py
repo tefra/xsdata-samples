@@ -29,7 +29,7 @@ class VersionableType(NameableType):
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"(0|[1-9]\d*)(\.(0|[1-9]\d*))?",
+            "pattern": r"(0|[1-9]\d*)(\.(0|[1-9]\d*))?|(0|[1-9]\d*)(\.(0|[1-9]\d*)){2}(\-(([A-Za-z\-]|([A-Za-z\-][A-Za-z0-9\-]+)|([A-Za-z0-9\-]+[A-Za-z\-][A-Za-z0-9\-]*))|(0|[1-9][0-9]*))(\.(([A-Za-z\-]|([A-Za-z\-][A-Za-z0-9\-]+)|([A-Za-z0-9\-]+[A-Za-z\-][A-Za-z0-9\-]*))|(0|[1-9][0-9]*)))*)?",
         },
     )
     valid_from: XmlDateTime | None = field(

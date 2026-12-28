@@ -1497,6 +1497,7 @@ class Math:
         default_factory=list,
         metadata={
             "type": "Attribute",
+            "min_length": 1,
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
             "tokens": True,
         },

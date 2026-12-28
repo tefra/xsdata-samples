@@ -379,7 +379,6 @@ class MdMetadataPropertyType:
             "name": "nilReason",
             "type": "Attribute",
             "namespace": "http://www.isotc211.org/2005/gco",
-            "pattern": r"other:\w{2,}",
         },
     )
 
@@ -640,7 +639,6 @@ class DsAggregatePropertyType:
             "name": "nilReason",
             "type": "Attribute",
             "namespace": "http://www.isotc211.org/2005/gco",
-            "pattern": r"other:\w{2,}",
         },
     )
 
@@ -757,6 +755,5 @@ class DsDataSetPropertyType:
             "name": "nilReason",
             "type": "Attribute",
             "namespace": "http://www.isotc211.org/2005/gco",
-            "pattern": r"other:\w{2,}",
         },
     )

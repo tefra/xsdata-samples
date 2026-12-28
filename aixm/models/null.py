@@ -12,8 +12,4 @@ class Null:
     class Meta:
         namespace = "http://www.opengis.net/gml/3.2"
 
-    value: str | NilReasonEnumerationValue = field(
-        metadata={
-            "pattern": r"other:\w{2,}",
-        }
-    )
+    value: str | NilReasonEnumerationValue = field()
