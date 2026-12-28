@@ -35,6 +35,7 @@ class ResourceId:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     resource_id_type: str | None = field(

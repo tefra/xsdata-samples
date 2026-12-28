@@ -23,6 +23,7 @@ class HarpPedals:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     valign: HarpPedalsValign | None = field(

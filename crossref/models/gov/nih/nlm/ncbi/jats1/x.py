@@ -29,6 +29,7 @@ class X:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(

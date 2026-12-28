@@ -28,6 +28,7 @@ class JournalId:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     journal_id_type: str | None = field(

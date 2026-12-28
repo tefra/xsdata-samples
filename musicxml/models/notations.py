@@ -37,6 +37,7 @@ class Notations:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     footnote: Footnote | None = field(

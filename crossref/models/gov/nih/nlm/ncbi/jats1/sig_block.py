@@ -52,6 +52,7 @@ class SigBlock:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rid: list[str] = field(
@@ -59,6 +60,7 @@ class SigBlock:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     specific_use: str | None = field(

@@ -32,6 +32,7 @@ class Subdrv:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     choice: list[

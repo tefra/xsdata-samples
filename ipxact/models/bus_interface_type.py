@@ -213,6 +213,7 @@ class BusInterfaceType:
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
+            "id": True,
         },
     )
     other_attributes: dict[str, str] = field(
@@ -280,6 +281,7 @@ class BusInterfaceType:
                     metadata={
                         "type": "Attribute",
                         "namespace": "http://www.w3.org/XML/1998/namespace",
+                        "id": True,
                     },
                 )
 
@@ -354,6 +356,7 @@ class BusInterfaceType:
                 metadata={
                     "type": "Attribute",
                     "namespace": "http://www.w3.org/XML/1998/namespace",
+                    "id": True,
                 },
             )
 
@@ -441,6 +444,7 @@ class BusInterfaceType:
                     metadata={
                         "type": "Attribute",
                         "namespace": "http://www.w3.org/XML/1998/namespace",
+                        "id": True,
                     },
                 )
 

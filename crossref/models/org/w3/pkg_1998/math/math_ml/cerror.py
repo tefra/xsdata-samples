@@ -423,6 +423,7 @@ class Piecewise:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -1325,6 +1326,7 @@ class Cerror:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -1884,6 +1886,7 @@ class Ci(CiContent):
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -1957,6 +1960,7 @@ class Cn(CnContent):
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -2036,6 +2040,7 @@ class Csymbol(CsymbolContent):
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -3173,6 +3178,7 @@ class Bvar:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -3246,6 +3252,7 @@ class Bvar:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -3324,6 +3331,7 @@ class Apply(ApplyContent):
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -3383,6 +3391,7 @@ class Bind(BindContent):
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -10348,6 +10357,7 @@ class IntervalType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -11294,6 +11304,7 @@ class LambdaType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -12236,6 +12247,7 @@ class Set:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -13178,6 +13190,7 @@ class List:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -14117,6 +14130,7 @@ class NaryConstructorType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -16584,6 +16598,7 @@ class ImpliedMrow:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -20026,6 +20041,7 @@ class Otherwise:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -21065,6 +21081,7 @@ class Piece:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -21130,6 +21147,7 @@ class TableCellExpression(ImpliedMrow):
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -21228,6 +21246,7 @@ class Menclose(ImpliedMrow):
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -21301,6 +21320,7 @@ class Merror(ImpliedMrow):
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -21368,6 +21388,7 @@ class Mpadded(ImpliedMrow):
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -21470,6 +21491,7 @@ class Mphantom(ImpliedMrow):
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -21537,6 +21559,7 @@ class Msqrt(ImpliedMrow):
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -21604,6 +21627,7 @@ class Mstyle(ImpliedMrow):
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -22308,6 +22332,7 @@ class Mlabeledtr:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -22401,6 +22426,7 @@ class Mtr:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -22500,6 +22526,7 @@ class Mtable:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -23710,6 +23737,7 @@ class Mrow:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -24806,6 +24834,7 @@ class Mrow:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -26067,6 +26096,7 @@ class Mfrac:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -27182,6 +27212,7 @@ class Mfrac:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -28443,6 +28474,7 @@ class Mroot:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -29533,6 +29565,7 @@ class Mroot:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -30626,6 +30659,7 @@ class Mfenced:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -31734,6 +31768,7 @@ class Mfenced:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -32995,6 +33030,7 @@ class Msub:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -34092,6 +34128,7 @@ class Msub:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -35353,6 +35390,7 @@ class Msup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -36450,6 +36488,7 @@ class Msup:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -37711,6 +37750,7 @@ class Msubsup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -38815,6 +38855,7 @@ class Msubsup:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -40076,6 +40117,7 @@ class Munder:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -41178,6 +41220,7 @@ class Munder:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -42439,6 +42482,7 @@ class Mover:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -43541,6 +43585,7 @@ class Mover:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -44802,6 +44847,7 @@ class Munderover:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -45910,6 +45956,7 @@ class Munderover:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -47015,6 +47062,7 @@ class Mmultiscripts:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -48119,6 +48167,7 @@ class Mmultiscripts:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -49236,6 +49285,7 @@ class Mstack:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -50352,6 +50402,7 @@ class Mstack:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -51469,6 +51520,7 @@ class Mlongdiv:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -52577,6 +52629,7 @@ class Mlongdiv:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -53670,6 +53723,7 @@ class Maction:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -54771,6 +54825,7 @@ class Maction:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -55870,6 +55925,7 @@ class Mscarry:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -56973,6 +57029,7 @@ class Mscarry:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -58072,6 +58129,7 @@ class Msrow:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -59168,6 +59226,7 @@ class Msrow:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -60273,6 +60332,7 @@ class Mscarries:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -61388,6 +61448,7 @@ class Mscarries:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(
@@ -62505,6 +62566,7 @@ class Msgroup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(
@@ -63607,6 +63669,7 @@ class Msgroup:
             default=None,
             metadata={
                 "type": "Attribute",
+                "id": True,
             },
         )
         xref: object | None = field(

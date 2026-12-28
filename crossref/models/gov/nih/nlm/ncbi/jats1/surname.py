@@ -19,6 +19,7 @@ class Surname:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     initials: str | None = field(

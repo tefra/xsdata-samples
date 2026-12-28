@@ -15,6 +15,7 @@ class Divide:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     xref: object | None = field(

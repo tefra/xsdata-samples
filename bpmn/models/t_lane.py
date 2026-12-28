@@ -27,6 +27,7 @@ class TLane(TBaseElement):
             "name": "flowNodeRef",
             "type": "Element",
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+            "idref": True,
         },
     )
     child_lane_set: TLaneSet | None = field(

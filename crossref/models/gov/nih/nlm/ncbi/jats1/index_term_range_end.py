@@ -19,11 +19,13 @@ class IndexTermRangeEnd:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rid: str = field(
         metadata={
             "type": "Attribute",
+            "idref": True,
         }
     )
     base: str | None = field(

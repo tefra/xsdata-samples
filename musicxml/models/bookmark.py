@@ -11,6 +11,7 @@ class Bookmark:
     id: str = field(
         metadata={
             "type": "Attribute",
+            "id": True,
         }
     )
     position: str | None = field(

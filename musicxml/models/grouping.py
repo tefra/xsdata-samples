@@ -21,6 +21,7 @@ class Grouping:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     member_of: str | None = field(

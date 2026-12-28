@@ -28,6 +28,7 @@ class Segno:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     valign: SegnoValign | None = field(

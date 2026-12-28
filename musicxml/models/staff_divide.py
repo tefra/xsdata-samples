@@ -22,6 +22,7 @@ class StaffDivide:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     valign: StaffDivideValign | None = field(

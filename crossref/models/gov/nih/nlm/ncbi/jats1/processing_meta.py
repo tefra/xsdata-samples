@@ -65,6 +65,7 @@ class ProcessingMeta:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     math_representation: list[str] = field(

@@ -247,6 +247,7 @@ class CompoundKwd:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     vocab: str | None = field(
@@ -321,6 +322,7 @@ class CompoundSubject:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     vocab: str | None = field(
@@ -392,6 +394,7 @@ class Abbrev:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -528,6 +531,7 @@ class Abstract:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -673,6 +677,7 @@ class Alternatives:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(
@@ -712,6 +717,7 @@ class Annotation:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -771,6 +777,7 @@ class AuthorComment:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -851,6 +858,7 @@ class BlockAlternatives:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(
@@ -895,6 +903,7 @@ class Caption:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -968,6 +977,7 @@ class CitationAlternatives:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(
@@ -1000,6 +1010,7 @@ class ConfSponsor:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -1064,6 +1075,7 @@ class CopyrightHolder:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -1136,6 +1148,7 @@ class Def:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rid: list[str] = field(
@@ -1143,6 +1156,7 @@ class Def:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     specific_use: str | None = field(
@@ -1195,6 +1209,7 @@ class Edition:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -1279,6 +1294,7 @@ class Fn:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -1356,6 +1372,7 @@ class IndexTerm:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     index_type: list[str] = field(
@@ -1443,6 +1460,7 @@ class Institution:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -1565,6 +1583,7 @@ class License:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     license_type: str | None = field(
@@ -1663,6 +1682,7 @@ class OpenAccess:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -1709,6 +1729,7 @@ class AddrLine:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -1901,6 +1922,7 @@ class AltTitle:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -2179,6 +2201,7 @@ class Array:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     orientation: ArrayOrientation = field(
@@ -2224,6 +2247,7 @@ class ArticleTitle:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(
@@ -2419,6 +2443,7 @@ class Attrib:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -2644,6 +2669,7 @@ class AwardId:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rid: list[str] = field(
@@ -2651,6 +2677,7 @@ class AwardId:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     specific_use: str | None = field(
@@ -2849,6 +2876,7 @@ class Bold:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -3058,6 +3086,7 @@ class DefItem:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -3123,6 +3152,7 @@ class FnGroup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -3175,6 +3205,7 @@ class InstitutionWrap:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(
@@ -3207,6 +3238,7 @@ class Speaker:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -3371,6 +3403,7 @@ class Address:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -3417,6 +3450,7 @@ class Aff:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rid: list[str] = field(
@@ -3424,6 +3458,7 @@ class Aff:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     specific_use: str | None = field(
@@ -3605,6 +3640,7 @@ class ChapterTitle:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -3788,6 +3824,7 @@ class ChemStruct:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -4043,6 +4080,7 @@ class Code:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -4254,6 +4292,7 @@ class ConfLoc:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -4346,6 +4385,7 @@ class CopyrightStatement:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -4474,6 +4514,7 @@ class DataTitle:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -4627,6 +4668,7 @@ class ExtLink:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -4781,6 +4823,7 @@ class PublisherName:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -4845,6 +4888,7 @@ class AffAlternatives:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(
@@ -5159,6 +5203,7 @@ class Answer:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     pointer_to_question: list[str] = field(
@@ -5167,6 +5212,7 @@ class Answer:
             "name": "pointer-to-question",
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
             "required": True,
         },
     )
@@ -5342,6 +5388,7 @@ class ChemStructWrap:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     orientation: ChemStructWrapOrientation = field(
@@ -5400,6 +5447,7 @@ class Comment:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -5598,6 +5646,7 @@ class DefHead:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(
@@ -5789,6 +5838,7 @@ class DispFormula:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -6006,6 +6056,7 @@ class FixedCase:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -6300,6 +6351,7 @@ class Graphic:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     mime_subtype: str | None = field(
@@ -6442,6 +6494,7 @@ class Permissions:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(
@@ -6467,6 +6520,7 @@ class PublisherLoc:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -6621,6 +6675,7 @@ class AnswerSet:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -6701,12 +6756,14 @@ class DefList:
         metadata={
             "name": "continued-from",
             "type": "Attribute",
+            "idref": True,
         },
     )
     id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     list_content: str | None = field(
@@ -6860,6 +6917,7 @@ class DispFormulaGroup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -6911,6 +6969,7 @@ class FundingSource:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rid: list[str] = field(
@@ -6918,6 +6977,7 @@ class FundingSource:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     source_type: str | None = field(
@@ -7138,6 +7198,7 @@ class Gov:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -7254,6 +7315,7 @@ class InlineFormula:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -7417,6 +7479,7 @@ class InlineMedia:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     mime_subtype: str | None = field(
@@ -7643,6 +7706,7 @@ class InlineSupplementaryMaterial:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     mime_subtype: str | None = field(
@@ -8112,6 +8176,7 @@ class Bio:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rid: list[str] = field(
@@ -8119,6 +8184,7 @@ class Bio:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     specific_use: str | None = field(
@@ -8499,6 +8565,7 @@ class BoxedText:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     orientation: BoxedTextOrientation = field(
@@ -8550,6 +8617,7 @@ class Italic:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -8760,6 +8828,7 @@ class Collab:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -9307,6 +9376,7 @@ class DispQuote:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -9360,6 +9430,7 @@ class Kwd:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     vocab: str | None = field(
@@ -9488,6 +9559,7 @@ class Label:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(
@@ -9606,6 +9678,7 @@ class Monospace:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -9810,6 +9883,7 @@ class CollabAlternatives:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(
@@ -10118,6 +10192,7 @@ class Explanation:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     pointer_to_explained: list[str] = field(
@@ -10126,6 +10201,7 @@ class Explanation:
             "name": "pointer-to-explained",
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
             "required": True,
         },
     )
@@ -10373,6 +10449,7 @@ class Fig:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     orientation: FigOrientation = field(
@@ -10452,12 +10529,14 @@ class List:
         metadata={
             "name": "continued-from",
             "type": "Attribute",
+            "idref": True,
         },
     )
     id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     list_content: str | None = field(
@@ -10552,6 +10631,7 @@ class NestedKwd:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     vocab: str | None = field(
@@ -10799,6 +10879,7 @@ class NlmCitation:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     publication_format: str | None = field(
@@ -10929,6 +11010,7 @@ class Note:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -11122,6 +11204,7 @@ class Contrib:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rid: list[str] = field(
@@ -11129,6 +11212,7 @@ class Contrib:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     specific_use: str | None = field(
@@ -11779,6 +11863,7 @@ class ElementCitation:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     publication_format: str | None = field(
@@ -12008,6 +12093,7 @@ class FigGroup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     orientation: FigGroupOrientation = field(
@@ -12098,6 +12184,7 @@ class KwdGroup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     kwd_group_type: str | None = field(
@@ -12163,6 +12250,7 @@ class MixedCitation:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     publication_format: str | None = field(
@@ -12640,6 +12728,7 @@ class PersonGroup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     person_group_type: PersonGroupPersonGroupType | None = field(
@@ -12820,6 +12909,7 @@ class ContribGroup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -13108,6 +13198,7 @@ class Glossary:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -13250,6 +13341,7 @@ class Media:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     mime_subtype: str | None = field(
@@ -13405,6 +13497,7 @@ class Ref:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -13462,6 +13555,7 @@ class NamedContent:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rid: list[str] = field(
@@ -13469,6 +13563,7 @@ class NamedContent:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     specific_use: str | None = field(
@@ -14146,6 +14241,7 @@ class Option:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -14185,6 +14281,7 @@ class Overline:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -14389,6 +14486,7 @@ class P:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -14727,6 +14825,7 @@ class PartTitle:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -14897,6 +14996,7 @@ class Preformat:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     orientation: PreformatOrientation = field(
@@ -15088,6 +15188,7 @@ class Rb:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -15479,6 +15580,7 @@ class Question:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     question_response_type: QuestionQuestionResponseType | None = field(
@@ -15542,6 +15644,7 @@ class Ruby:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -15600,6 +15703,7 @@ class Speech:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -15702,6 +15806,7 @@ class Statement:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -15785,6 +15890,7 @@ class QuestionWrap:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -15844,6 +15950,7 @@ class RelatedArticle:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     issue: str | None = field(
@@ -16321,6 +16428,7 @@ class RelatedObject:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     link_type: str | None = field(
@@ -17033,6 +17141,7 @@ class QuestionPreamble:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -17072,6 +17181,7 @@ class Roman:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -17329,6 +17439,7 @@ class QuestionWrapGroup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -17368,6 +17479,7 @@ class SansSerif:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -17565,6 +17677,7 @@ class Sc:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -17762,6 +17875,7 @@ class Strike:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -17965,6 +18079,7 @@ class StyledContent:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -18307,6 +18422,7 @@ class Sub:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -18504,6 +18620,7 @@ class Sup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -18702,6 +18819,7 @@ class StdOrganization:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -18766,6 +18884,7 @@ class Target:
     id: str = field(
         metadata={
             "type": "Attribute",
+            "id": True,
         }
     )
     specific_use: str | None = field(
@@ -18895,6 +19014,7 @@ class Version:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -18952,6 +19072,7 @@ class Underline:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -19163,6 +19284,7 @@ class CompoundSubjectPart:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(
@@ -19295,6 +19417,7 @@ class Price:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -19409,6 +19532,7 @@ class Role:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -19552,6 +19676,7 @@ class Series:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -19675,6 +19800,7 @@ class Subject:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     vocab: str | None = field(
@@ -19821,6 +19947,7 @@ class TextualForm:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -19964,6 +20091,7 @@ class Xref:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     ref_type: XrefRefType | None = field(
@@ -19978,6 +20106,7 @@ class Xref:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     specific_use: str | None = field(
@@ -20094,6 +20223,7 @@ class CompoundKwdPart:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(
@@ -20225,6 +20355,7 @@ class OnBehalfOf:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -20361,6 +20492,7 @@ class See:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rid: list[str] = field(
@@ -20368,6 +20500,7 @@ class See:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     specific_use: str | None = field(
@@ -20601,6 +20734,7 @@ class SeeAlso:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rid: list[str] = field(
@@ -20608,6 +20742,7 @@ class SeeAlso:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     specific_use: str | None = field(
@@ -20868,6 +21003,7 @@ class Source:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -21061,6 +21197,7 @@ class SubjGroup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -21127,6 +21264,7 @@ class Subtitle:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -21329,6 +21467,7 @@ class Term:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rid: list[str] = field(
@@ -21336,6 +21475,7 @@ class Term:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     specific_use: str | None = field(
@@ -21603,6 +21743,7 @@ class TermHead:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(
@@ -21794,6 +21935,7 @@ class Title:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -22012,6 +22154,7 @@ class TransSource:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -22189,6 +22332,7 @@ class TransTitle:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -22398,6 +22542,7 @@ class VerseLine:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     indent_level: str | None = field(
@@ -22622,6 +22767,7 @@ class ListItem:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -22701,6 +22847,7 @@ class SecMeta:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(
@@ -22733,6 +22880,7 @@ class Std:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -22878,6 +23026,7 @@ class Supplement:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -23083,6 +23232,7 @@ class TableWrapFoot:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(
@@ -23159,6 +23309,7 @@ class VerseGroup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -23224,6 +23375,7 @@ class Product:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     product_type: str | None = field(
@@ -23741,12 +23893,14 @@ class Td:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rowspan: str = field(
@@ -24099,12 +24253,14 @@ class Th:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rowspan: str = field(
@@ -24450,6 +24606,7 @@ class Tr:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     style: str | None = field(
@@ -24515,6 +24672,7 @@ class Tbody:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     style: str | None = field(
@@ -24580,6 +24738,7 @@ class Tfoot:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     style: str | None = field(
@@ -24645,6 +24804,7 @@ class Thead:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     style: str | None = field(
@@ -24750,6 +24910,7 @@ class Table:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rules: TableRules | None = field(
@@ -25000,6 +25161,7 @@ class TableWrap:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     orientation: TableWrapOrientation = field(
@@ -25264,6 +25426,7 @@ class SupplementaryMaterial:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     mime_subtype: str | None = field(
@@ -25465,6 +25628,7 @@ class TableWrapGroup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     orientation: TableWrapGroupOrientation = field(
@@ -25523,6 +25687,7 @@ class LicenseP:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -26121,6 +26286,7 @@ class RefList:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     specific_use: str | None = field(
@@ -26429,6 +26595,7 @@ class Sec:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     sec_type: str | None = field(

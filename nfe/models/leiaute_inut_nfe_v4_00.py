@@ -153,6 +153,7 @@ class TInutNFe:
                 "name": "Id",
                 "type": "Attribute",
                 "pattern": r"ID[0-9]{41}",
+                "id": True,
             }
         )
 
@@ -344,6 +345,7 @@ class TRetInutNFe:
             metadata={
                 "name": "Id",
                 "type": "Attribute",
+                "id": True,
             },
         )
 

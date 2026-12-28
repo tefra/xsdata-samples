@@ -23,6 +23,7 @@ class StrucDocTitle:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(

@@ -26,6 +26,7 @@ class Frame:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     unplayed: str | None = field(

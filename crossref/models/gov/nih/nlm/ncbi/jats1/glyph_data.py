@@ -39,6 +39,7 @@ class GlyphData:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     resolution: str | None = field(

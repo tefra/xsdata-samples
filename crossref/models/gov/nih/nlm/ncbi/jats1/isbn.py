@@ -33,6 +33,7 @@ class Isbn:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     publication_format: str | None = field(

@@ -47,6 +47,7 @@ class ContributedResourceGroup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     resource_type: str | None = field(

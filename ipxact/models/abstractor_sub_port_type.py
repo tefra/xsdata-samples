@@ -120,6 +120,7 @@ class AbstractorSubPortType:
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
+            "id": True,
         },
     )
     is_io: bool | None = field(

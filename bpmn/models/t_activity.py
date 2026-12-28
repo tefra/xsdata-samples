@@ -139,5 +139,6 @@ class TActivity(TFlowNode):
         default=None,
         metadata={
             "type": "Attribute",
+            "idref": True,
         },
     )

@@ -121,6 +121,7 @@ class MeasurementSiteRecord:
     id: str = field(
         metadata={
             "type": "Attribute",
+            "id": True,
         }
     )
 

@@ -20,6 +20,7 @@ class CreditImage:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     valign: CreditImageValign | None = field(

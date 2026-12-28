@@ -51,6 +51,7 @@ class Sig:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rid: list[str] = field(
@@ -58,6 +59,7 @@ class Sig:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     specific_use: str | None = field(

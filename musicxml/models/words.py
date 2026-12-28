@@ -28,6 +28,7 @@ class Words:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     enclosure: WordsEnclosure | None = field(

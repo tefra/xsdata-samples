@@ -14,6 +14,7 @@ class TDocumentation:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     text_format: str = field(

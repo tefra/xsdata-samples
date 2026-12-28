@@ -34,5 +34,6 @@ class TDataObjectReference(TFlowElement):
         metadata={
             "name": "dataObjectRef",
             "type": "Attribute",
+            "idref": True,
         },
     )

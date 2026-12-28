@@ -18,6 +18,7 @@ class TOutputSet(TBaseElement):
             "name": "dataOutputRefs",
             "type": "Element",
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+            "idref": True,
         },
     )
     optional_output_refs: list[str] = field(
@@ -26,6 +27,7 @@ class TOutputSet(TBaseElement):
             "name": "optionalOutputRefs",
             "type": "Element",
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+            "idref": True,
         },
     )
     while_executing_output_refs: list[str] = field(
@@ -34,6 +36,7 @@ class TOutputSet(TBaseElement):
             "name": "whileExecutingOutputRefs",
             "type": "Element",
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+            "idref": True,
         },
     )
     input_set_refs: list[str] = field(
@@ -42,6 +45,7 @@ class TOutputSet(TBaseElement):
             "name": "inputSetRefs",
             "type": "Element",
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+            "idref": True,
         },
     )
     name: str | None = field(

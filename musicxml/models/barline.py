@@ -29,6 +29,7 @@ class Barline:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     divisions: str | None = field(

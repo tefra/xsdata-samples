@@ -22,6 +22,7 @@ class DampAll:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     valign: DampAllValign | None = field(

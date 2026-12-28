@@ -18,6 +18,7 @@ class SignatureValueType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -57,6 +58,7 @@ class KeyInfoType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -122,6 +124,7 @@ class ReferenceType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
     uri: str = field(
@@ -180,6 +183,7 @@ class SignedInfoType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -236,6 +240,7 @@ class SignatureType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 

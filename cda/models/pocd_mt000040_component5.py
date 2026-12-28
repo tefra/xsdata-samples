@@ -198,6 +198,7 @@ class PocdMt000040Section:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     null_flavor: NullFlavor | None = field(

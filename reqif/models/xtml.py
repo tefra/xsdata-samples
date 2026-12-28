@@ -83,6 +83,7 @@ class XhtmlBrType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -117,6 +118,7 @@ class XhtmlColType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -203,6 +205,7 @@ class XhtmlHrType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -242,6 +245,7 @@ class XhtmlParamType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     name: str = field(
@@ -287,6 +291,7 @@ class XhtmlInlPresType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -464,6 +469,7 @@ class XhtmlAddressType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -648,6 +654,7 @@ class XhtmlColgroupType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -776,6 +783,7 @@ class XhtmlEditType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -1085,6 +1093,7 @@ class XhtmlAbbrType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -1425,6 +1434,7 @@ class XhtmlBlockquoteType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -1478,6 +1488,7 @@ class XhtmlH1Type:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -1691,6 +1702,7 @@ class XhtmlH2Type:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -1904,6 +1916,7 @@ class XhtmlH3Type:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -2117,6 +2130,7 @@ class XhtmlH4Type:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -2330,6 +2344,7 @@ class XhtmlH5Type:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -2543,6 +2558,7 @@ class XhtmlH6Type:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -2756,6 +2772,7 @@ class XhtmlPType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -2969,6 +2986,7 @@ class XhtmlPreType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -3141,6 +3159,7 @@ class XhtmlAcronymType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -3354,6 +3373,7 @@ class XhtmlDivType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -3647,6 +3667,7 @@ class XhtmlCiteType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -3860,6 +3881,7 @@ class XhtmlCodeType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -4073,6 +4095,7 @@ class XhtmlDfnType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -4286,6 +4309,7 @@ class XhtmlEmType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -4499,6 +4523,7 @@ class XhtmlKbdType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -4712,6 +4737,7 @@ class XhtmlSampType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -4925,6 +4951,7 @@ class XhtmlStrongType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -5138,6 +5165,7 @@ class XhtmlVarType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -5351,6 +5379,7 @@ class XhtmlQType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -5570,6 +5599,7 @@ class XhtmlSpanType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -5783,6 +5813,7 @@ class XhtmlAType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -6043,6 +6074,7 @@ class XhtmlDdType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -6336,6 +6368,7 @@ class XhtmlDtType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -6563,6 +6596,7 @@ class XhtmlDlType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -6610,6 +6644,7 @@ class XhtmlLiType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -6911,6 +6946,7 @@ class XhtmlOlType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -6966,6 +7002,7 @@ class XhtmlUlType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -7013,6 +7050,7 @@ class XhtmlObjectType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -7387,6 +7425,7 @@ class XhtmlCaptionType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -7600,6 +7639,7 @@ class XhtmlHeadingType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -7813,6 +7853,7 @@ class XhtmlTdType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -7858,6 +7899,7 @@ class XhtmlTdType:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     scope: XhtmlScopeAttribScope | None = field(
@@ -8169,6 +8211,7 @@ class XhtmlThType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -8214,6 +8257,7 @@ class XhtmlThType:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     scope: XhtmlScopeAttribScope | None = field(
@@ -8539,6 +8583,7 @@ class XhtmlTrType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -8620,6 +8665,7 @@ class XhtmlTbodyType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -8701,6 +8747,7 @@ class XhtmlTfootType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -8782,6 +8829,7 @@ class XhtmlTheadType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(
@@ -8904,6 +8952,7 @@ class XhtmlTableType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     class_value: str | None = field(

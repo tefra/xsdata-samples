@@ -25,5 +25,6 @@ class TComplexGateway(TGateway):
         default=None,
         metadata={
             "type": "Attribute",
+            "idref": True,
         },
     )

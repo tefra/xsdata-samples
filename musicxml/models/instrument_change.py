@@ -16,6 +16,7 @@ class InstrumentChange:
     id: str = field(
         metadata={
             "type": "Attribute",
+            "idref": True,
         }
     )
     instrument_sound: InstrumentSound | None = field(

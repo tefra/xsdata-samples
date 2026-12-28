@@ -37,6 +37,7 @@ class ArticleId:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     pub_id_type: ArticleIdPubIdType | None = field(

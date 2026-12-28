@@ -20,6 +20,7 @@ class StrucDocTitleContent:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -89,6 +90,7 @@ class StrucDocTitleFootnote:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(

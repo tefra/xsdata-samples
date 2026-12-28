@@ -50,6 +50,7 @@ class PrivateChar:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     name: str | None = field(

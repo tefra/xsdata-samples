@@ -33,6 +33,7 @@ class Issn:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     pub_type: str | None = field(

@@ -27,6 +27,7 @@ class Key:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     print_object: KeyPrintObject | None = field(

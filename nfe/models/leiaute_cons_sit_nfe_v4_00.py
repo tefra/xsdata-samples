@@ -219,6 +219,7 @@ class TEvento:
                 "name": "Id",
                 "type": "Attribute",
                 "pattern": r"ID[0-9]{52}",
+                "id": True,
             }
         )
 
@@ -380,6 +381,7 @@ class TProtNFe:
             metadata={
                 "name": "Id",
                 "type": "Attribute",
+                "id": True,
             },
         )
 
@@ -522,6 +524,7 @@ class TRetCancNFe:
             metadata={
                 "name": "Id",
                 "type": "Attribute",
+                "id": True,
             },
         )
 
@@ -729,6 +732,7 @@ class TRetEvento:
                 "name": "Id",
                 "type": "Attribute",
                 "pattern": r"ID[0-9]{15}",
+                "id": True,
             },
         )
 

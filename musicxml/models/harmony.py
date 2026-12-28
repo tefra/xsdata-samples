@@ -38,6 +38,7 @@ class Harmony:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     system: HarmonySystem | None = field(

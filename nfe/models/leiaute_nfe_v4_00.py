@@ -2110,6 +2110,7 @@ class TNFe:
                 "name": "Id",
                 "type": "Attribute",
                 "pattern": r"NFe[0-9]{6}[0-9A-Z]{12}[0-9]{26}",
+                "id": True,
             }
         )
 

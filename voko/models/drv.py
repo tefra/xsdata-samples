@@ -33,6 +33,7 @@ class Drv:
     mrk: str = field(
         metadata={
             "type": "Attribute",
+            "id": True,
         }
     )
     kap: Kap = field(

@@ -16,5 +16,6 @@ class TInclusiveGateway(TGateway):
         default=None,
         metadata={
             "type": "Attribute",
+            "idref": True,
         },
     )

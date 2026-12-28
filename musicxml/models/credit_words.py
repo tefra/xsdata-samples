@@ -28,6 +28,7 @@ class CreditWords:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     enclosure: CreditWordsEnclosure | None = field(

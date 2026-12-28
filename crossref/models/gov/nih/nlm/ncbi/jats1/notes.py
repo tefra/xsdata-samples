@@ -333,6 +333,7 @@ class Notes:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     notes_type: str | None = field(

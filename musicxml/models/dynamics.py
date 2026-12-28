@@ -54,6 +54,7 @@ class Dynamics:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     enclosure: DynamicsEnclosure | None = field(

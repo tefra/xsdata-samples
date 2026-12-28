@@ -27,5 +27,6 @@ class Assess:
         default=None,
         metadata={
             "type": "Attribute",
+            "idref": True,
         },
     )

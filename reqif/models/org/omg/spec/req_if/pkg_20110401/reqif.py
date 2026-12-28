@@ -52,6 +52,7 @@ class AttributeValueBoolean:
                 "name": "ATTRIBUTE-DEFINITION-BOOLEAN-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -82,6 +83,7 @@ class AttributeValueDate:
                 "name": "ATTRIBUTE-DEFINITION-DATE-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -114,6 +116,7 @@ class AttributeValueEnumeration:
                 "name": "ATTRIBUTE-DEFINITION-ENUMERATION-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -125,6 +128,7 @@ class AttributeValueEnumeration:
                 "name": "ENUM-VALUE-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             },
         )
 
@@ -155,6 +159,7 @@ class AttributeValueInteger:
                 "name": "ATTRIBUTE-DEFINITION-INTEGER-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -185,6 +190,7 @@ class AttributeValueReal:
                 "name": "ATTRIBUTE-DEFINITION-REAL-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -215,6 +221,7 @@ class AttributeValueString:
                 "name": "ATTRIBUTE-DEFINITION-STRING-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -300,6 +307,7 @@ class ReqIfHeader:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
 
@@ -357,6 +365,7 @@ class AttributeDefinitionBoolean:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     is_editable: bool | None = field(
@@ -409,6 +418,7 @@ class AttributeDefinitionBoolean:
                 "name": "DATATYPE-DEFINITION-BOOLEAN-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -452,6 +462,7 @@ class AttributeDefinitionDate:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     is_editable: bool | None = field(
@@ -504,6 +515,7 @@ class AttributeDefinitionDate:
                 "name": "DATATYPE-DEFINITION-DATE-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -549,6 +561,7 @@ class AttributeDefinitionEnumeration:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     is_editable: bool | None = field(
@@ -607,6 +620,7 @@ class AttributeDefinitionEnumeration:
                 "name": "DATATYPE-DEFINITION-ENUMERATION-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -650,6 +664,7 @@ class AttributeDefinitionInteger:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     is_editable: bool | None = field(
@@ -702,6 +717,7 @@ class AttributeDefinitionInteger:
                 "name": "DATATYPE-DEFINITION-INTEGER-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -745,6 +761,7 @@ class AttributeDefinitionReal:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     is_editable: bool | None = field(
@@ -797,6 +814,7 @@ class AttributeDefinitionReal:
                 "name": "DATATYPE-DEFINITION-REAL-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -840,6 +858,7 @@ class AttributeDefinitionString:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     is_editable: bool | None = field(
@@ -892,6 +911,7 @@ class AttributeDefinitionString:
                 "name": "DATATYPE-DEFINITION-STRING-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -920,6 +940,7 @@ class DatatypeDefinitionBoolean:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(
@@ -972,6 +993,7 @@ class DatatypeDefinitionDate:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(
@@ -1024,6 +1046,7 @@ class DatatypeDefinitionInteger:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(
@@ -1094,6 +1117,7 @@ class DatatypeDefinitionReal:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(
@@ -1158,6 +1182,7 @@ class DatatypeDefinitionString:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(
@@ -1216,6 +1241,7 @@ class DatatypeDefinitionXhtml:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(
@@ -1275,6 +1301,7 @@ class EnumValue:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(
@@ -1366,6 +1393,7 @@ class RelationGroup:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(
@@ -1411,6 +1439,7 @@ class RelationGroup:
                 "name": "SPEC-RELATION-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             },
         )
 
@@ -1431,6 +1460,7 @@ class RelationGroup:
                 "name": "RELATION-GROUP-TYPE-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -1482,6 +1512,7 @@ class SpecHierarchy:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     is_editable: bool | None = field(
@@ -1542,6 +1573,7 @@ class SpecHierarchy:
                 "name": "ATTRIBUTE-DEFINITION-BOOLEAN-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             },
         )
         attribute_definition_date_ref: list[str] = field(
@@ -1550,6 +1582,7 @@ class SpecHierarchy:
                 "name": "ATTRIBUTE-DEFINITION-DATE-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             },
         )
         attribute_definition_enumeration_ref: list[str] = field(
@@ -1558,6 +1591,7 @@ class SpecHierarchy:
                 "name": "ATTRIBUTE-DEFINITION-ENUMERATION-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             },
         )
         attribute_definition_integer_ref: list[str] = field(
@@ -1566,6 +1600,7 @@ class SpecHierarchy:
                 "name": "ATTRIBUTE-DEFINITION-INTEGER-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             },
         )
         attribute_definition_real_ref: list[str] = field(
@@ -1574,6 +1609,7 @@ class SpecHierarchy:
                 "name": "ATTRIBUTE-DEFINITION-REAL-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             },
         )
         attribute_definition_string_ref: list[str] = field(
@@ -1582,6 +1618,7 @@ class SpecHierarchy:
                 "name": "ATTRIBUTE-DEFINITION-STRING-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             },
         )
         attribute_definition_xhtml_ref: list[str] = field(
@@ -1590,6 +1627,7 @@ class SpecHierarchy:
                 "name": "ATTRIBUTE-DEFINITION-XHTML-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             },
         )
 
@@ -1600,6 +1638,7 @@ class SpecHierarchy:
                 "name": "SPEC-OBJECT-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -1667,6 +1706,7 @@ class AttributeValueXhtml:
                 "name": "ATTRIBUTE-DEFINITION-XHTML-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -1705,6 +1745,7 @@ class DatatypeDefinitionEnumeration:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(
@@ -1783,6 +1824,7 @@ class AttributeDefinitionXhtml:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     is_editable: bool | None = field(
@@ -1835,6 +1877,7 @@ class AttributeDefinitionXhtml:
                 "name": "DATATYPE-DEFINITION-XHTML-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -1878,6 +1921,7 @@ class SpecObject:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(
@@ -1971,6 +2015,7 @@ class SpecObject:
                 "name": "SPEC-OBJECT-TYPE-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -2028,6 +2073,7 @@ class SpecRelation:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(
@@ -2141,6 +2187,7 @@ class SpecRelation:
                 "name": "SPEC-RELATION-TYPE-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -2192,6 +2239,7 @@ class Specification:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(
@@ -2296,6 +2344,7 @@ class Specification:
                 "name": "SPECIFICATION-TYPE-REF",
                 "type": "Element",
                 "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
+                "idref": True,
             }
         )
 
@@ -2332,6 +2381,7 @@ class RelationGroupType:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(
@@ -2453,6 +2503,7 @@ class SpecObjectType:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(
@@ -2574,6 +2625,7 @@ class SpecRelationType:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(
@@ -2695,6 +2747,7 @@ class SpecificationType:
         metadata={
             "name": "IDENTIFIER",
             "type": "Attribute",
+            "id": True,
         }
     )
     last_change: XmlDateTime = field(

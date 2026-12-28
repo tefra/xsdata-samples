@@ -32,6 +32,7 @@ class Metronome:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     parentheses: MetronomeParentheses | None = field(
