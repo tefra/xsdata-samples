@@ -172,8 +172,6 @@ class OtaAirLowFareSearchRs:
         metadata={
             "name": "EchoToken",
             "type": "Attribute",
-            "min_length": 1,
-            "max_length": 64,
         },
     )
     time_stamp: str | None = field(

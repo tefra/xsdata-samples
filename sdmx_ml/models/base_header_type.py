@@ -169,7 +169,6 @@ class BaseHeaderType:
             "name": "ReportingBegin",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message",
-            "pattern": r".{5}A1.*",
         },
     )
     reporting_end: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
@@ -178,7 +177,6 @@ class BaseHeaderType:
             "name": "ReportingEnd",
             "type": "Element",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message",
-            "pattern": r".{5}A1.*",
         },
     )
     embargo_date: XmlDateTime | None = field(

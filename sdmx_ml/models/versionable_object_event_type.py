@@ -75,6 +75,6 @@ class VersionableObjectEventType:
         value: str | WildcardType | WildCardValueType = field(
             default=WildCardValueType.PERCENT_SIGN,
             metadata={
-                "pattern": r"(0|[1-9]\d*)(\.(0|[1-9]\d*))?",
+                "pattern": r"(0|[1-9]\d*)(\.(0|[1-9]\d*))?|(0|[1-9]\d*)(\.(0|[1-9]\d*)){2}(\-(([A-Za-z\-]|([A-Za-z\-][A-Za-z0-9\-]+)|([A-Za-z0-9\-]+[A-Za-z\-][A-Za-z0-9\-]*))|(0|[1-9][0-9]*))(\.(([A-Za-z\-]|([A-Za-z\-][A-Za-z0-9\-]+)|([A-Za-z0-9\-]+[A-Za-z\-][A-Za-z0-9\-]*))|(0|[1-9][0-9]*)))*)?|((0|[1-9]\d*)\+?)(\.((0|[1-9]\d*))){2}|((0|[1-9]\d*))(\.((0|[1-9]\d*)\+?))(\.((0|[1-9]\d*)))|((0|[1-9]\d*))(\.((0|[1-9]\d*)))(\.((0|[1-9]\d*)\+?))",
             },
         )

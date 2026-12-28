@@ -208,7 +208,6 @@ class DataSetType(AnnotableType):
             "name": "publicationPeriod",
             "type": "Attribute",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/data/structurespecific",
-            "pattern": r".{5}A1.*",
         },
     )
     local_attributes: dict[str, str] = field(

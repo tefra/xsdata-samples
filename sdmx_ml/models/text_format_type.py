@@ -142,7 +142,6 @@ class TextFormatType:
         metadata={
             "name": "startTime",
             "type": "Attribute",
-            "pattern": r".{5}A1.*",
         },
     )
     end_time: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
@@ -150,7 +149,6 @@ class TextFormatType:
         metadata={
             "name": "endTime",
             "type": "Attribute",
-            "pattern": r".{5}A1.*",
         },
     )
     min_length: int | None = field(

@@ -35,8 +35,6 @@ class TravelerCountType:
         metadata={
             "name": "Code",
             "type": "Attribute",
-            "min_length": 1,
-            "max_length": 8,
         },
     )
     code_context: str | None = field(

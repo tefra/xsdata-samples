@@ -15,7 +15,6 @@ class CountList:
     value: list[str | NilReasonEnumerationValue] = field(
         default_factory=list,
         metadata={
-            "pattern": r"other:\w{2,}",
             "tokens": True,
         },
     )

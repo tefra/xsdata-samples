@@ -13,7 +13,6 @@ class CodeOrNilReasonListType:
     value: Sequence[str | NilReasonEnumerationValue] = field(
         default_factory=list,
         metadata={
-            "pattern": r"other:\w{2,}",
             "tokens": True,
         },
     )

@@ -765,7 +765,6 @@ class ValuePropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     remote_schema: str | None = field(
@@ -861,7 +860,7 @@ class ValueArrayType(CompositeValueType):
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"[^: \n\r\t]+",
+            "pattern": r"[^: \n\r\t]+|([a-zA-Z][a-zA-Z0-9\-\+\.]*:|\.\./|\./|#).*",
         },
     )
 

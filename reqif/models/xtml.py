@@ -157,7 +157,6 @@ class XhtmlColType:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\d*\*",
         },
     )
     align: XhtmlCellHalignAttribAlign | None = field(
@@ -177,7 +176,6 @@ class XhtmlColType:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
     valign: XhtmlCellValignAttribValign | None = field(
@@ -693,7 +691,6 @@ class XhtmlColgroupType:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\d*\*",
         },
     )
     align: XhtmlCellHalignAttribAlign | None = field(
@@ -713,7 +710,6 @@ class XhtmlColgroupType:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
     valign: XhtmlCellValignAttribValign | None = field(
@@ -7133,14 +7129,12 @@ class XhtmlObjectType:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
     width: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
     name: str | None = field(
@@ -7937,7 +7931,6 @@ class XhtmlTdType:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
     valign: XhtmlCellValignAttribValign | None = field(
@@ -8295,7 +8288,6 @@ class XhtmlThType:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
     valign: XhtmlCellValignAttribValign | None = field(
@@ -8629,7 +8621,6 @@ class XhtmlTrType:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
     valign: XhtmlCellValignAttribValign | None = field(
@@ -8711,7 +8702,6 @@ class XhtmlTbodyType:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
     valign: XhtmlCellValignAttribValign | None = field(
@@ -8793,7 +8783,6 @@ class XhtmlTfootType:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
     valign: XhtmlCellValignAttribValign | None = field(
@@ -8875,7 +8864,6 @@ class XhtmlTheadType:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
     valign: XhtmlCellValignAttribValign | None = field(
@@ -8991,7 +8979,6 @@ class XhtmlTableType:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
     border: int | None = field(
@@ -9016,13 +9003,11 @@ class XhtmlTableType:
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
     cellpadding: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )

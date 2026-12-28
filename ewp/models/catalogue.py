@@ -168,6 +168,7 @@ class OtherHeiId:
         metadata={
             "name": "type",
             "type": "Attribute",
+            "pattern": r".*",
         }
     )
 

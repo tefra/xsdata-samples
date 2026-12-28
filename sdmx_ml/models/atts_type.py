@@ -73,7 +73,6 @@ class AttsType(AnnotableType):
         metadata={
             "name": "TIME_PERIOD",
             "type": "Attribute",
-            "pattern": r".{5}A1.*",
         },
     )
     local_attributes: dict[str, str] = field(

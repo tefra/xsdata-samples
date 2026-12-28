@@ -54,7 +54,6 @@ class GeometryPropertyType:
         metadata={
             "name": "nilReason",
             "type": "Attribute",
-            "pattern": r"other:\w{2,}",
         },
     )
     owns: bool = field(

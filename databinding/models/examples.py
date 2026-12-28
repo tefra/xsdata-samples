@@ -7165,11 +7165,7 @@ class PrecisionDecimal:
         name = "precisionDecimal"
         namespace = "http://www.w3.org/2002/ws/databinding/examples/6/09/"
 
-    value: Decimal | float | PrecisionDecimalValue = field(
-        metadata={
-            "total_digits": 16,
-        }
-    )
+    value: Decimal | float | PrecisionDecimalValue = field()
 
 
 @dataclass(kw_only=True)

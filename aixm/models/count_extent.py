@@ -16,7 +16,6 @@ class CountExtent:
         default_factory=list,
         metadata={
             "length": 2,
-            "pattern": r"other:\w{2,}",
             "tokens": True,
         },
     )
