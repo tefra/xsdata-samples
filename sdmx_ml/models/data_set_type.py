@@ -143,6 +143,7 @@ class DataSetType(AnnotableType):
             "name": "structureRef",
             "type": "Attribute",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/data/structurespecific",
+            "idref": True,
         }
     )
     set_id: str | None = field(

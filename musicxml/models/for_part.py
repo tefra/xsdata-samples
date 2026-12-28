@@ -21,6 +21,7 @@ class ForPart:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     part_clef: PartClef | None = field(

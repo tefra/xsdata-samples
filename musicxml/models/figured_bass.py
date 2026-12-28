@@ -32,6 +32,7 @@ class FiguredBass:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     parentheses: FiguredBassParentheses | None = field(

@@ -23,6 +23,7 @@ class ScorePart:
     id: str = field(
         metadata={
             "type": "Attribute",
+            "id": True,
         }
     )
     identification: Identification | None = field(

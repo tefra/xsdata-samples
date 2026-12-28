@@ -19,6 +19,7 @@ class Rp:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(

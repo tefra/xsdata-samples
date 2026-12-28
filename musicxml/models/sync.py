@@ -27,6 +27,7 @@ class Sync:
         default=None,
         metadata={
             "type": "Attribute",
+            "idref": True,
         },
     )
     latency: str | None = field(

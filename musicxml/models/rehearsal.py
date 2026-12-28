@@ -28,6 +28,7 @@ class Rehearsal:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     enclosure: RehearsalEnclosure | None = field(

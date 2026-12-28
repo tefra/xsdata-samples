@@ -23,11 +23,13 @@ class TInputOutputBinding(TBaseElement):
         metadata={
             "name": "inputDataRef",
             "type": "Attribute",
+            "idref": True,
         }
     )
     output_data_ref: str = field(
         metadata={
             "name": "outputDataRef",
             "type": "Attribute",
+            "idref": True,
         }
     )

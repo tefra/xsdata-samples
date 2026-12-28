@@ -22,6 +22,7 @@ class Eyeglasses:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     valign: EyeglassesValign | None = field(

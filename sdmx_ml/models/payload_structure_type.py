@@ -82,6 +82,7 @@ class PayloadStructureType:
         metadata={
             "name": "structureID",
             "type": "Attribute",
+            "id": True,
         }
     )
     schema_url: str | None = field(

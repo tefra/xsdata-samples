@@ -29,6 +29,7 @@ class Print:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     page_number: str | None = field(

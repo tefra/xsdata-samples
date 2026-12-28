@@ -60,6 +60,7 @@ class Name:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     name_style: NameNameStyle = field(

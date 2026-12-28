@@ -20,6 +20,7 @@ class Image:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     valign: ImageValign | None = field(

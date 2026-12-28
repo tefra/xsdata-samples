@@ -25,6 +25,7 @@ class Credit:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     credit_type: list[CreditType] = field(

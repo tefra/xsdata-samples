@@ -142,6 +142,7 @@ class IndirectInterfaceType:
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
+            "id": True,
         },
     )
     any_attributes: dict[str, str] = field(

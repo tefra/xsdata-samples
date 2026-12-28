@@ -39,6 +39,7 @@ class DateInCitation:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     iso_8601_date: str | None = field(

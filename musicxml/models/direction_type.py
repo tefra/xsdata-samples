@@ -37,6 +37,7 @@ class DirectionType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     choice: list[

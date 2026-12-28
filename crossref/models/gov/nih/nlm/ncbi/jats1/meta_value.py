@@ -63,6 +63,7 @@ class MetaValue:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(

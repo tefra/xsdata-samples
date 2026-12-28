@@ -33,6 +33,7 @@ class ObjectId:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     pub_id_type: str | None = field(

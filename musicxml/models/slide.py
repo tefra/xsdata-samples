@@ -23,6 +23,7 @@ class Slide:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     last_beat: str | None = field(

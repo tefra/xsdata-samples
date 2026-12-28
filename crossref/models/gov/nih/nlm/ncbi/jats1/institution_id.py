@@ -35,6 +35,7 @@ class InstitutionId:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     institution_id_type: str | None = field(

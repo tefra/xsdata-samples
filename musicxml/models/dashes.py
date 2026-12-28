@@ -21,6 +21,7 @@ class Dashes:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     color: str | None = field(

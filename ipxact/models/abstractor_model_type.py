@@ -146,6 +146,7 @@ class AbstractorModelType:
                 metadata={
                     "type": "Attribute",
                     "namespace": "http://www.w3.org/XML/1998/namespace",
+                    "id": True,
                 },
             )
 
@@ -161,6 +162,7 @@ class AbstractorModelType:
                     metadata={
                         "type": "Attribute",
                         "namespace": "http://www.w3.org/XML/1998/namespace",
+                        "id": True,
                     },
                 )
 

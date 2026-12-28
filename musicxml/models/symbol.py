@@ -27,6 +27,7 @@ class Symbol:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     enclosure: SymbolEnclosure | None = field(

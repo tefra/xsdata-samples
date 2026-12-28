@@ -146,6 +146,7 @@ class ObjectType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
     mime_type: str | None = field(
@@ -309,6 +310,7 @@ class SignaturePropertyType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
     content: tuple[object, ...] = field(
@@ -333,6 +335,7 @@ class SignatureValueType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -564,6 +567,7 @@ class SignaturePropertiesType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -634,6 +638,7 @@ class ReferenceType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
     uri: str | None = field(
@@ -697,6 +702,7 @@ class KeyInfoType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
     content: tuple[object, ...] = field(
@@ -762,6 +768,7 @@ class ManifestType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -796,6 +803,7 @@ class SignedInfoType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -855,6 +863,7 @@ class SignatureType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 

@@ -30,6 +30,7 @@ class Direction:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     system: DirectionSystem | None = field(

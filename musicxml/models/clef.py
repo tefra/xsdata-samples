@@ -26,6 +26,7 @@ class Clef:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     print_object: ClefPrintObject | None = field(

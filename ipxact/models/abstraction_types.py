@@ -77,6 +77,7 @@ class AbstractionTypes:
             metadata={
                 "type": "Attribute",
                 "namespace": "http://www.w3.org/XML/1998/namespace",
+                "id": True,
             },
         )
 
@@ -161,6 +162,7 @@ class AbstractionTypes:
                     metadata={
                         "type": "Attribute",
                         "namespace": "http://www.w3.org/XML/1998/namespace",
+                        "id": True,
                     },
                 )
                 invert: object = field(
@@ -195,6 +197,7 @@ class AbstractionTypes:
                         metadata={
                             "type": "Attribute",
                             "namespace": "http://www.w3.org/XML/1998/namespace",
+                            "id": True,
                         },
                     )
 
@@ -236,6 +239,7 @@ class AbstractionTypes:
                         metadata={
                             "type": "Attribute",
                             "namespace": "http://www.w3.org/XML/1998/namespace",
+                            "id": True,
                         },
                     )
 
@@ -267,5 +271,6 @@ class AbstractionTypes:
                             metadata={
                                 "type": "Attribute",
                                 "namespace": "http://www.w3.org/XML/1998/namespace",
+                                "id": True,
                             },
                         )

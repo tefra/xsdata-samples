@@ -441,6 +441,7 @@ class AttributeGroup1:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -1033,6 +1034,7 @@ class ComplexTypeOnlyAttributeGroup1:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -1818,6 +1820,7 @@ class Idattribute:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -1828,7 +1831,11 @@ class Idelement:
         name = "IDElement"
         namespace = "http://www.w3.org/2002/ws/databinding/examples/6/09/"
 
-    value: str = field()
+    value: str = field(
+        metadata={
+            "id": True,
+        }
+    )
 
 
 @dataclass(kw_only=True)
@@ -1848,6 +1855,7 @@ class Idrefattribute:
         metadata={
             "name": "IDREF",
             "type": "Attribute",
+            "idref": True,
         },
     )
 
@@ -1858,7 +1866,11 @@ class Idrefelement:
         name = "IDREFElement"
         namespace = "http://www.w3.org/2002/ws/databinding/examples/6/09/"
 
-    value: str = field()
+    value: str = field(
+        metadata={
+            "idref": True,
+        }
+    )
 
 
 @dataclass(kw_only=True)
@@ -1879,6 +1891,7 @@ class Idrefsattribute:
             "name": "IDREFS",
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
 
@@ -1893,6 +1906,7 @@ class Idrefselement:
         default_factory=list,
         metadata={
             "tokens": True,
+            "idref": True,
         },
     )
 

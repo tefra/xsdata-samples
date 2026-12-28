@@ -17,6 +17,7 @@ class Play:
         default=None,
         metadata={
             "type": "Attribute",
+            "idref": True,
         },
     )
     choice: list[Ipa | Mute | SemiPitched | OtherPlay] = field(

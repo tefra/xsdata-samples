@@ -34,6 +34,7 @@ class Measure:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     width: str | None = field(

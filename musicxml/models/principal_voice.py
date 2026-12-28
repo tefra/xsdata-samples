@@ -23,6 +23,7 @@ class PrincipalVoice:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     valign: PrincipalVoiceValign | None = field(

@@ -23,6 +23,7 @@ class Transpose:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     diatonic: Diatonic | None = field(

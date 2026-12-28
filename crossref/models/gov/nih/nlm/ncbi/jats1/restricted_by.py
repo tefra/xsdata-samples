@@ -42,6 +42,7 @@ class RestrictedBy:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     vocab: str | None = field(

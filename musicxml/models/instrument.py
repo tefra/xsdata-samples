@@ -11,5 +11,6 @@ class Instrument:
     id: str = field(
         metadata={
             "type": "Attribute",
+            "idref": True,
         }
     )

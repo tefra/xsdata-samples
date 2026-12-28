@@ -28,6 +28,7 @@ class UnstructuredKwdGroup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     kwd_group_type: str | None = field(

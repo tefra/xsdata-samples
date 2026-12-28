@@ -13,6 +13,7 @@ class Player:
     id: str = field(
         metadata={
             "type": "Attribute",
+            "id": True,
         }
     )
     player_name: PlayerName = field(

@@ -14,6 +14,7 @@ class Scordatura:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     accord: list[Accord] = field(

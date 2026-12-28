@@ -25,6 +25,7 @@ class OtherListen:
         default=None,
         metadata={
             "type": "Attribute",
+            "idref": True,
         },
     )
     value: str = field()

@@ -28,6 +28,7 @@ class Time:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     print_object: TimePrintObject | None = field(

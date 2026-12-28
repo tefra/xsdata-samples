@@ -26,6 +26,7 @@ class StrucDocColgroup:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(

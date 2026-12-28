@@ -13,6 +13,7 @@ class Part:
     id: str = field(
         metadata={
             "type": "Attribute",
+            "idref": True,
         }
     )
     measure: list[Measure] = field(

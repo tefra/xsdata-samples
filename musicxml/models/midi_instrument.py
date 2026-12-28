@@ -20,6 +20,7 @@ class MidiInstrument:
     id: str = field(
         metadata={
             "type": "Attribute",
+            "idref": True,
         }
     )
     midi_channel: MidiChannel | None = field(

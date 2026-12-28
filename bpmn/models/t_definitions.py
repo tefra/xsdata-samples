@@ -303,6 +303,7 @@ class TDefinitions:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     name: str | None = field(

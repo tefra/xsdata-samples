@@ -51,6 +51,7 @@ class DerencodedKeyValueType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -88,6 +89,7 @@ class KeyInfoReferenceType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -342,6 +344,7 @@ class EckeyValueType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 

@@ -25,12 +25,14 @@ class TSequenceFlow(TFlowElement):
         metadata={
             "name": "sourceRef",
             "type": "Attribute",
+            "idref": True,
         }
     )
     target_ref: str = field(
         metadata={
             "name": "targetRef",
             "type": "Attribute",
+            "idref": True,
         }
     )
     is_immediate: bool | None = field(

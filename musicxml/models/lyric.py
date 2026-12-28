@@ -32,6 +32,7 @@ class Lyric:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     time_only: str | None = field(

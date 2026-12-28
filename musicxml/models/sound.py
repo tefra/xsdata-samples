@@ -28,6 +28,7 @@ class Sound:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     sostenuto_pedal: str | None = field(

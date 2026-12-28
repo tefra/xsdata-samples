@@ -15,6 +15,7 @@ class LocalisedCharacterStringType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     locale: str | None = field(

@@ -25,6 +25,7 @@ class OtherNotation:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     smufl: str | None = field(

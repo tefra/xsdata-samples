@@ -20,6 +20,7 @@ class TDataAssociation(TBaseElement):
             "name": "sourceRef",
             "type": "Element",
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+            "idref": True,
         },
     )
     target_ref: str = field(
@@ -27,6 +28,7 @@ class TDataAssociation(TBaseElement):
             "name": "targetRef",
             "type": "Element",
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
+            "idref": True,
         }
     )
     transformation: TFormalExpression | None = field(

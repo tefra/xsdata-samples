@@ -28,6 +28,7 @@ class MilestoneEnd:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     rationale: str | None = field(
@@ -40,6 +41,7 @@ class MilestoneEnd:
         default=None,
         metadata={
             "type": "Attribute",
+            "idref": True,
         },
     )
     specific_use: str | None = field(

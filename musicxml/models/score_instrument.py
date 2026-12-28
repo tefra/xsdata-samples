@@ -18,6 +18,7 @@ class ScoreInstrument:
     id: str = field(
         metadata={
             "type": "Attribute",
+            "id": True,
         }
     )
     instrument_name: InstrumentName = field(

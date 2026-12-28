@@ -31,6 +31,7 @@ class Subsnc:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     ref_attribute: str | None = field(

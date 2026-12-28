@@ -30,6 +30,7 @@ class TexMath:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     notation: TexMathNotation | None = field(

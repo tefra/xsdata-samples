@@ -12,6 +12,7 @@ class Wait:
         default=None,
         metadata={
             "type": "Attribute",
+            "idref": True,
         },
     )
     time_only: str | None = field(

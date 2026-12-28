@@ -32,6 +32,7 @@ class TBaseElement:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     other_attributes: dict[str, str] = field(

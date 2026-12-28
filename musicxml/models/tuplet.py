@@ -28,6 +28,7 @@ class Tuplet:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     placement: TupletPlacement | None = field(

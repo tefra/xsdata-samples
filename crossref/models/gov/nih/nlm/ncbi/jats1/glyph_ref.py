@@ -20,12 +20,14 @@ class GlyphRef:
         metadata={
             "name": "glyph-data",
             "type": "Attribute",
+            "idref": True,
         },
     )
     id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     base: str | None = field(

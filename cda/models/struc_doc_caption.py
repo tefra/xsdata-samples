@@ -40,6 +40,7 @@ class StrucDocCaption:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -111,6 +112,7 @@ class StrucDocRenderMultiMedia:
             "name": "referencedObject",
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
             "required": True,
         },
     )
@@ -119,6 +121,7 @@ class StrucDocRenderMultiMedia:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -147,6 +150,7 @@ class StrucDocContent:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -232,6 +236,7 @@ class StrucDocFootnote:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -346,6 +351,7 @@ class StrucDocLinkHtml:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -394,6 +400,7 @@ class StrucDocParagraph:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -478,6 +485,7 @@ class StrucDocTh:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -511,6 +519,7 @@ class StrucDocTh:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     scope: StrucDocThScope | None = field(
@@ -618,6 +627,7 @@ class StrucDocItem:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -732,6 +742,7 @@ class StrucDocList:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -767,6 +778,7 @@ class StrucDocTd:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -800,6 +812,7 @@ class StrucDocTd:
         metadata={
             "type": "Attribute",
             "tokens": True,
+            "idref": True,
         },
     )
     scope: StrucDocTdScope | None = field(
@@ -931,6 +944,7 @@ class StrucDocTr:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -991,6 +1005,7 @@ class StrucDocTbody:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -1051,6 +1066,7 @@ class StrucDocTfoot:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -1111,6 +1127,7 @@ class StrucDocThead:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(
@@ -1206,6 +1223,7 @@ class StrucDocTable:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     language: str | None = field(

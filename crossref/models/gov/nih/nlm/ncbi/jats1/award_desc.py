@@ -30,6 +30,7 @@ class AwardDesc:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     actuate: ActuateType | None = field(

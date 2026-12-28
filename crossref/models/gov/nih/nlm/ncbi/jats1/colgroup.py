@@ -52,6 +52,7 @@ class Colgroup:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     span: str = field(

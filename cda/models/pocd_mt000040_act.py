@@ -1278,6 +1278,7 @@ class PocdMt000040ObservationMedia:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     null_flavor: NullFlavor | None = field(
@@ -1649,6 +1650,7 @@ class PocdMt000040RegionOfInterest:
         metadata={
             "name": "ID",
             "type": "Attribute",
+            "id": True,
         },
     )
     null_flavor: NullFlavor | None = field(

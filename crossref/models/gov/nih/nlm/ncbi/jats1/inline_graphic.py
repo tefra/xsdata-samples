@@ -60,6 +60,7 @@ class InlineGraphic:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     mime_subtype: str | None = field(

@@ -160,5 +160,6 @@ class SituationRecord:
     id: str = field(
         metadata={
             "type": "Attribute",
+            "id": True,
         }
     )

@@ -68,6 +68,7 @@ class Response:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     response_type: str | None = field(

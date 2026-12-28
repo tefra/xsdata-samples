@@ -14,6 +14,7 @@ class AbstractObjectType:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     uuid: str | None = field(

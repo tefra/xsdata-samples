@@ -49,6 +49,7 @@ class CompleteCertificateRefsTypeV2:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -101,6 +102,7 @@ class ValidationDataType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
     uri: str | None = field(
@@ -147,6 +149,7 @@ class RenewedDigestsType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -183,6 +186,7 @@ class SignaturePolicyStoreType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 

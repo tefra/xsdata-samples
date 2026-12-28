@@ -52,6 +52,7 @@ class Bld:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     content: list[object] = field(

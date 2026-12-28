@@ -32,5 +32,6 @@ class Diagram:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )

@@ -42,6 +42,7 @@ class ExtendedBy:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     vocab: str | None = field(

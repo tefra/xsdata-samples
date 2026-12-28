@@ -51,6 +51,7 @@ class Note:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     pizzicato: NotePizzicato | None = field(

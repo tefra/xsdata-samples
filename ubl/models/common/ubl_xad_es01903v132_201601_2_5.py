@@ -100,6 +100,7 @@ class EncapsulatedPkidataType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
     encoding: str | None = field(
@@ -158,6 +159,7 @@ class QualifyingPropertiesReferenceType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -334,6 +336,7 @@ class CertificateValuesType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -390,6 +393,7 @@ class CounterSignatureType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -558,6 +562,7 @@ class ReferenceInfoType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
     uri: str | None = field(
@@ -616,6 +621,7 @@ class UnsignedDataObjectPropertiesType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -839,6 +845,7 @@ class RevocationValuesType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -1110,6 +1117,7 @@ class GenericTimeStampType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -1221,6 +1229,7 @@ class CompleteCertificateRefsType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -1256,6 +1265,7 @@ class CompleteRevocationRefsType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -1494,6 +1504,7 @@ class SignedDataObjectPropertiesType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -1605,6 +1616,7 @@ class UnsignedSignaturePropertiesType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -1693,6 +1705,7 @@ class SignedSignaturePropertiesType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -1734,6 +1747,7 @@ class UnsignedPropertiesType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -1761,6 +1775,7 @@ class SignedPropertiesType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 
@@ -1806,6 +1821,7 @@ class QualifyingPropertiesType:
         metadata={
             "name": "Id",
             "type": "Attribute",
+            "id": True,
         },
     )
 

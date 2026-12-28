@@ -34,6 +34,7 @@ class Percussion:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     enclosure: PercussionEnclosure | None = field(

@@ -28,6 +28,7 @@ class Coda:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     valign: CodaValign | None = field(

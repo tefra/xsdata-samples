@@ -27,6 +27,7 @@ class CreditSymbol:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     enclosure: CreditSymbolEnclosure | None = field(

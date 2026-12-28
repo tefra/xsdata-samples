@@ -26,6 +26,7 @@ class ElocationId:
         default=None,
         metadata={
             "type": "Attribute",
+            "id": True,
         },
     )
     seq: str | None = field(
