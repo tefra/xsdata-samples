@@ -16,7 +16,7 @@ class IvlPpdTs(SxcmPpdTs):
     class Meta:
         name = "IVL_PPD_TS"
 
-    choice: list[IvlPpdTs.Low | PpdPq | IvlPpdTs.High | PpdTs] = field(
+    choice: list[IvlPpdTs.Low | PpdTs | PpdPq | IvlPpdTs.High] = field(
         default_factory=list,
         metadata={
             "type": "Elements",
@@ -27,6 +27,11 @@ class IvlPpdTs(SxcmPpdTs):
                     "namespace": "urn:hl7-org:v3",
                 },
                 {
+                    "name": "center",
+                    "type": PpdTs,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
                     "name": "width",
                     "type": PpdPq,
                     "namespace": "urn:hl7-org:v3",
@@ -34,11 +39,6 @@ class IvlPpdTs(SxcmPpdTs):
                 {
                     "name": "high",
                     "type": ForwardRef("IvlPpdTs.High"),
-                    "namespace": "urn:hl7-org:v3",
-                },
-                {
-                    "name": "center",
-                    "type": PpdTs,
                     "namespace": "urn:hl7-org:v3",
                 },
             ),

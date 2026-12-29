@@ -304,7 +304,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='14'

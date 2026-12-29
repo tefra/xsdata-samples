@@ -35,11 +35,11 @@ class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
 
     choice: Sequence[
         JourneyFrequencyGroupVersionStructure.FirstDepartureTime
+        | JourneyFrequencyGroupVersionStructure.FirstArrivalTime
         | JourneyFrequencyGroupVersionStructure.FirstDayOffset
         | JourneyFrequencyGroupVersionStructure.LastDepartureTime
-        | JourneyFrequencyGroupVersionStructure.LastDayOffset
-        | JourneyFrequencyGroupVersionStructure.FirstArrivalTime
         | JourneyFrequencyGroupVersionStructure.LastArrivalTime
+        | JourneyFrequencyGroupVersionStructure.LastDayOffset
     ] = field(
         default_factory=list,
         metadata={
@@ -49,6 +49,13 @@ class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
                     "name": "FirstDepartureTime",
                     "type": ForwardRef(
                         "JourneyFrequencyGroupVersionStructure.FirstDepartureTime"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "FirstArrivalTime",
+                    "type": ForwardRef(
+                        "JourneyFrequencyGroupVersionStructure.FirstArrivalTime"
                     ),
                     "namespace": "http://www.netex.org.uk/netex",
                 },
@@ -67,23 +74,16 @@ class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
                     "namespace": "http://www.netex.org.uk/netex",
                 },
                 {
-                    "name": "LastDayOffset",
-                    "type": ForwardRef(
-                        "JourneyFrequencyGroupVersionStructure.LastDayOffset"
-                    ),
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "FirstArrivalTime",
-                    "type": ForwardRef(
-                        "JourneyFrequencyGroupVersionStructure.FirstArrivalTime"
-                    ),
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
                     "name": "LastArrivalTime",
                     "type": ForwardRef(
                         "JourneyFrequencyGroupVersionStructure.LastArrivalTime"
+                    ),
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "LastDayOffset",
+                    "type": ForwardRef(
+                        "JourneyFrequencyGroupVersionStructure.LastDayOffset"
                     ),
                     "namespace": "http://www.netex.org.uk/netex",
                 },
@@ -113,6 +113,10 @@ class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
         value: XmlTime = field()
 
     @dataclass(kw_only=True)
+    class FirstArrivalTime:
+        value: XmlTime = field()
+
+    @dataclass(kw_only=True)
     class FirstDayOffset:
         value: int = field(default=0)
 
@@ -121,13 +125,9 @@ class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
         value: XmlTime = field()
 
     @dataclass(kw_only=True)
-    class LastDayOffset:
-        value: int = field(default=0)
-
-    @dataclass(kw_only=True)
-    class FirstArrivalTime:
-        value: XmlTime = field()
-
-    @dataclass(kw_only=True)
     class LastArrivalTime:
         value: XmlTime = field()
+
+    @dataclass(kw_only=True)
+    class LastDayOffset:
+        value: int = field(default=0)

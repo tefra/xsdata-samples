@@ -18,18 +18,18 @@ class PartSelect:
         name = "partSelect"
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
-    range_or_indices: list[Range | Indices] = field(
+    indices_or_range: list[Indices | Range] = field(
         default_factory=list,
         metadata={
             "type": "Elements",
             "choices": (
                 {
-                    "name": "range",
-                    "type": Range,
-                },
-                {
                     "name": "indices",
                     "type": Indices,
+                },
+                {
+                    "name": "range",
+                    "type": Range,
                 },
             ),
             "min_occurs": 1,

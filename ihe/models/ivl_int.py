@@ -15,7 +15,7 @@ class IvlInt(SxcmInt):
     class Meta:
         name = "IVL_INT"
 
-    choice: list[IvlInt.Low | IvlInt.Width | IvlInt.High | IvlInt.Center] = (
+    choice: list[IvlInt.Low | IvlInt.Center | IvlInt.Width | IvlInt.High] = (
         field(
             default_factory=list,
             metadata={
@@ -27,6 +27,11 @@ class IvlInt(SxcmInt):
                         "namespace": "urn:hl7-org:v3",
                     },
                     {
+                        "name": "center",
+                        "type": ForwardRef("IvlInt.Center"),
+                        "namespace": "urn:hl7-org:v3",
+                    },
+                    {
                         "name": "width",
                         "type": ForwardRef("IvlInt.Width"),
                         "namespace": "urn:hl7-org:v3",
@@ -34,11 +39,6 @@ class IvlInt(SxcmInt):
                     {
                         "name": "high",
                         "type": ForwardRef("IvlInt.High"),
-                        "namespace": "urn:hl7-org:v3",
-                    },
-                    {
-                        "name": "center",
-                        "type": ForwardRef("IvlInt.Center"),
                         "namespace": "urn:hl7-org:v3",
                     },
                 ),
@@ -52,13 +52,13 @@ class IvlInt(SxcmInt):
         pass
 
     @dataclass(kw_only=True)
+    class Center(Int):
+        pass
+
+    @dataclass(kw_only=True)
     class Width(Int):
         pass
 
     @dataclass(kw_only=True)
     class High(IvxbInt):
-        pass
-
-    @dataclass(kw_only=True)
-    class Center(Int):
         pass

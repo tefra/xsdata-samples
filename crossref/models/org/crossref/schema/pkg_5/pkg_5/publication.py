@@ -33,6 +33,12 @@ class Publication:
             "max_occurs": 10,
         },
     )
+    doi: Doi | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
     issn: Issn | None = field(
         default=None,
         metadata={
@@ -40,12 +46,6 @@ class Publication:
         },
     )
     isbn: Isbn | None = field(
-        default=None,
-        metadata={
-            "type": "Element",
-        },
-    )
-    doi: Doi | None = field(
         default=None,
         metadata={
             "type": "Element",

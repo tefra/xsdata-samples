@@ -311,7 +311,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='14'
@@ -359,7 +359,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='13'
@@ -407,7 +407,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='12'
@@ -455,7 +455,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='11'
@@ -503,7 +503,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='10'
@@ -551,7 +551,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='9'
@@ -599,7 +599,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='8'
@@ -647,7 +647,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='7'
@@ -695,7 +695,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='6'
@@ -743,7 +743,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='5'
@@ -791,7 +791,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='4'
@@ -839,7 +839,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='3'
@@ -887,7 +887,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='2'
@@ -935,7 +935,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='1'
@@ -983,7 +983,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='irq',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='0'

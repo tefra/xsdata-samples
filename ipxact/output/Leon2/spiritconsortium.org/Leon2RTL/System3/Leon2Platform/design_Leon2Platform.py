@@ -389,7 +389,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='2'
@@ -416,7 +416,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='1'
@@ -446,7 +446,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='15'
@@ -462,7 +462,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='14'
@@ -478,7 +478,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='13'
@@ -494,7 +494,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='12'
@@ -510,7 +510,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='11'
@@ -526,7 +526,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='10'
@@ -542,7 +542,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='9'
@@ -558,7 +558,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='8'
@@ -574,7 +574,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='7'
@@ -590,7 +590,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='6'
@@ -606,7 +606,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='5'
@@ -622,7 +622,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='4'
@@ -638,7 +638,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='3'
@@ -654,7 +654,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='2'
@@ -670,7 +670,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='1'
@@ -686,7 +686,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='0'
@@ -706,7 +706,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='3'
@@ -722,7 +722,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='2'
@@ -738,7 +738,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='1'
@@ -754,7 +754,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='0'

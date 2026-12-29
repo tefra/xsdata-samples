@@ -177,7 +177,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='paddr',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='11'
@@ -213,7 +213,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='pwdata',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='31'
@@ -241,7 +241,7 @@ obj = Component(
                                         physical_port_or_logical_tie_off=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
                                             name='prdata',
                                             part_select=PartSelect(
-                                                range_or_indices=[
+                                                indices_or_range=[
                                                     Range(
                                                         left=Left(
                                                             value='31'

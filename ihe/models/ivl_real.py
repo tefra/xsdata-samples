@@ -16,7 +16,7 @@ class IvlReal(SxcmReal):
         name = "IVL_REAL"
 
     choice: list[
-        IvlReal.Low | IvlReal.Width | IvlReal.High | IvlReal.Center
+        IvlReal.Low | IvlReal.Center | IvlReal.Width | IvlReal.High
     ] = field(
         default_factory=list,
         metadata={
@@ -25,6 +25,11 @@ class IvlReal(SxcmReal):
                 {
                     "name": "low",
                     "type": ForwardRef("IvlReal.Low"),
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "center",
+                    "type": ForwardRef("IvlReal.Center"),
                     "namespace": "urn:hl7-org:v3",
                 },
                 {
@@ -37,11 +42,6 @@ class IvlReal(SxcmReal):
                     "type": ForwardRef("IvlReal.High"),
                     "namespace": "urn:hl7-org:v3",
                 },
-                {
-                    "name": "center",
-                    "type": ForwardRef("IvlReal.Center"),
-                    "namespace": "urn:hl7-org:v3",
-                },
             ),
             "max_occurs": 2,
         },
@@ -52,13 +52,13 @@ class IvlReal(SxcmReal):
         pass
 
     @dataclass(kw_only=True)
+    class Center(Real):
+        pass
+
+    @dataclass(kw_only=True)
     class Width(Real):
         pass
 
     @dataclass(kw_only=True)
     class High(IvxbReal):
-        pass
-
-    @dataclass(kw_only=True)
-    class Center(Real):
         pass
