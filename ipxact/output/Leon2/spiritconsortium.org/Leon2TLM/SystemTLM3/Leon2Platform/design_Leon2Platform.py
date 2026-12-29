@@ -345,7 +345,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='0'
@@ -372,7 +372,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='0'

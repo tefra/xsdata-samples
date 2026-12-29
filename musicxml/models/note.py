@@ -183,7 +183,7 @@ class Note:
         },
     )
     choice: list[
-        Grace | Chord | Pitch | Unpitched | Rest | Tie | Cue | Duration
+        Grace | Cue | Chord | Pitch | Unpitched | Rest | Duration | Tie
     ] = field(
         default_factory=list,
         metadata={
@@ -192,6 +192,10 @@ class Note:
                 {
                     "name": "grace",
                     "type": Grace,
+                },
+                {
+                    "name": "cue",
+                    "type": Cue,
                 },
                 {
                     "name": "chord",
@@ -210,17 +214,13 @@ class Note:
                     "type": Rest,
                 },
                 {
+                    "name": "duration",
+                    "type": Duration,
+                },
+                {
                     "name": "tie",
                     "type": Tie,
                     "max_occurs": 2,
-                },
-                {
-                    "name": "cue",
-                    "type": Cue,
-                },
-                {
-                    "name": "duration",
-                    "type": Duration,
                 },
             ),
             "min_occurs": 2,

@@ -4942,12 +4942,6 @@ class Answer:
             "type": "Element",
         },
     )
-    sec: list[Sec] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
     address: list[Address] = field(
         default_factory=list,
         metadata={
@@ -5163,6 +5157,12 @@ class Answer:
         default_factory=list,
         metadata={
             "name": "verse-group",
+            "type": "Element",
+        },
+    )
+    sec: list[Sec] = field(
+        default_factory=list,
+        metadata={
             "type": "Element",
         },
     )
@@ -9937,12 +9937,6 @@ class Explanation:
             "type": "Element",
         },
     )
-    sec: list[Sec] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
     address: list[Address] = field(
         default_factory=list,
         metadata={
@@ -10158,6 +10152,12 @@ class Explanation:
         default_factory=list,
         metadata={
             "name": "verse-group",
+            "type": "Element",
+        },
+    )
+    sec: list[Sec] = field(
+        default_factory=list,
+        metadata={
             "type": "Element",
         },
     )
@@ -13974,12 +13974,6 @@ class Option:
             "type": "Element",
         },
     )
-    sec: list[Sec] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
     address: list[Address] = field(
         default_factory=list,
         metadata={
@@ -14195,6 +14189,12 @@ class Option:
         default_factory=list,
         metadata={
             "name": "verse-group",
+            "type": "Element",
+        },
+    )
+    sec: list[Sec] = field(
+        default_factory=list,
+        metadata={
             "type": "Element",
         },
     )
@@ -15313,12 +15313,6 @@ class Question:
             "type": "Element",
         },
     )
-    sec: list[Sec] = field(
-        default_factory=list,
-        metadata={
-            "type": "Element",
-        },
-    )
     address: list[Address] = field(
         default_factory=list,
         metadata={
@@ -15540,6 +15534,12 @@ class Question:
         default_factory=list,
         metadata={
             "name": "verse-group",
+            "type": "Element",
+        },
+    )
+    sec: list[Sec] = field(
+        default_factory=list,
+        metadata={
             "type": "Element",
         },
     )

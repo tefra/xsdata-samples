@@ -16,7 +16,7 @@ class IvlTs(SxcmTs):
     class Meta:
         name = "IVL_TS"
 
-    choice: list[IvlTs.Low | Pq | IvlTs.High | Ts] = field(
+    choice: list[IvlTs.Low | Ts | Pq | IvlTs.High] = field(
         default_factory=list,
         metadata={
             "type": "Elements",
@@ -27,6 +27,11 @@ class IvlTs(SxcmTs):
                     "namespace": "urn:hl7-org:v3",
                 },
                 {
+                    "name": "center",
+                    "type": Ts,
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
                     "name": "width",
                     "type": Pq,
                     "namespace": "urn:hl7-org:v3",
@@ -34,11 +39,6 @@ class IvlTs(SxcmTs):
                 {
                     "name": "high",
                     "type": ForwardRef("IvlTs.High"),
-                    "namespace": "urn:hl7-org:v3",
-                },
-                {
-                    "name": "center",
-                    "type": Ts,
                     "namespace": "urn:hl7-org:v3",
                 },
             ),

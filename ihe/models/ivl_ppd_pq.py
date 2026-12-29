@@ -16,7 +16,7 @@ class IvlPpdPq(SxcmPpdPq):
         name = "IVL_PPD_PQ"
 
     choice: list[
-        IvlPpdPq.Low | IvlPpdPq.Width | IvlPpdPq.High | IvlPpdPq.Center
+        IvlPpdPq.Low | IvlPpdPq.Center | IvlPpdPq.Width | IvlPpdPq.High
     ] = field(
         default_factory=list,
         metadata={
@@ -25,6 +25,11 @@ class IvlPpdPq(SxcmPpdPq):
                 {
                     "name": "low",
                     "type": ForwardRef("IvlPpdPq.Low"),
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "center",
+                    "type": ForwardRef("IvlPpdPq.Center"),
                     "namespace": "urn:hl7-org:v3",
                 },
                 {
@@ -37,11 +42,6 @@ class IvlPpdPq(SxcmPpdPq):
                     "type": ForwardRef("IvlPpdPq.High"),
                     "namespace": "urn:hl7-org:v3",
                 },
-                {
-                    "name": "center",
-                    "type": ForwardRef("IvlPpdPq.Center"),
-                    "namespace": "urn:hl7-org:v3",
-                },
             ),
             "max_occurs": 2,
         },
@@ -52,13 +52,13 @@ class IvlPpdPq(SxcmPpdPq):
         pass
 
     @dataclass(kw_only=True)
+    class Center(PpdPq):
+        pass
+
+    @dataclass(kw_only=True)
     class Width(PpdPq):
         pass
 
     @dataclass(kw_only=True)
     class High(IvxbPpdPq):
-        pass
-
-    @dataclass(kw_only=True)
-    class Center(PpdPq):
         pass

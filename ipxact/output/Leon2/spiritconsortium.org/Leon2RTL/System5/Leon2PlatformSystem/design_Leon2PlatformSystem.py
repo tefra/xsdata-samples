@@ -198,7 +198,7 @@ obj = Design(
                     internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='3'
@@ -224,7 +224,7 @@ obj = Design(
                     internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='9'
@@ -250,7 +250,7 @@ obj = Design(
                     internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='9'
@@ -290,7 +290,7 @@ obj = Design(
                     internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='23'
@@ -306,7 +306,7 @@ obj = Design(
                         ),
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='23'
@@ -329,7 +329,7 @@ obj = Design(
                     internal_port_reference_or_external_port_reference=[
                         AdHocConnection.PortReferences.InternalPortReference(
                             part_select=PartSelect(
-                                range_or_indices=[
+                                indices_or_range=[
                                     Range(
                                         left=Left(
                                             value='3'

@@ -15,7 +15,7 @@ class IvlMo(SxcmMo):
     class Meta:
         name = "IVL_MO"
 
-    choice: list[IvlMo.Low | IvlMo.Width | IvlMo.High | IvlMo.Center] = field(
+    choice: list[IvlMo.Low | IvlMo.Center | IvlMo.Width | IvlMo.High] = field(
         default_factory=list,
         metadata={
             "type": "Elements",
@@ -23,6 +23,11 @@ class IvlMo(SxcmMo):
                 {
                     "name": "low",
                     "type": ForwardRef("IvlMo.Low"),
+                    "namespace": "urn:hl7-org:v3",
+                },
+                {
+                    "name": "center",
+                    "type": ForwardRef("IvlMo.Center"),
                     "namespace": "urn:hl7-org:v3",
                 },
                 {
@@ -35,11 +40,6 @@ class IvlMo(SxcmMo):
                     "type": ForwardRef("IvlMo.High"),
                     "namespace": "urn:hl7-org:v3",
                 },
-                {
-                    "name": "center",
-                    "type": ForwardRef("IvlMo.Center"),
-                    "namespace": "urn:hl7-org:v3",
-                },
             ),
             "max_occurs": 2,
         },
@@ -50,13 +50,13 @@ class IvlMo(SxcmMo):
         pass
 
     @dataclass(kw_only=True)
+    class Center(Mo):
+        pass
+
+    @dataclass(kw_only=True)
     class Width(Mo):
         pass
 
     @dataclass(kw_only=True)
     class High(IvxbMo):
-        pass
-
-    @dataclass(kw_only=True)
-    class Center(Mo):
         pass
